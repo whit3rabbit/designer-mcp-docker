@@ -14,6 +14,7 @@
   - Updated [designer-ui/frontend-design](plugins/designer-mcp/skills/designer-ui/frontend-design/SKILL.md) with the matching hero, type-scale, and decorative-chrome rules.
   - **Fixed a casing contradiction:** `references/craft-details.md` mandated Title Case for buttons while `frontend-design` mandated sentence case. Both now use sentence case.
   - Provenance: craft guidance adapted from Google's Apache-2.0 `gemini-frontend-design` skill (`google-gemini/demolab`), rewritten for this deployment's research-first workflow.
+- **Fixed a stale assertion in `frontend/test-browser.mjs`:** the gallery's design-system count was hardcoded to `/17\d\d/`, so the check broke once the baked catalog grew past that range and `publish.yml` failed before pushing the image. Both assertions now read the live catalog total from `/api/designs-index.json`.
 
 ## v2.1.1 (2026-11-25)
 
