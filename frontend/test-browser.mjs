@@ -124,7 +124,11 @@ try {
   // Unified Design Systems gallery: multi-facet filtering, color swatches, hex matcher & theme toggle
   await page.goto(origin + "/");
   await expect(page.locator("#ds-grid .ds-card").first()).toBeVisible();
-  await expect(page.locator("#ds-count")).toContainText(/17\d\d design systems/);
+  // The catalog grows as upstream sources are fetched, so assert against the
+  // live index total rather than a hardcoded count that goes stale.
+  const { total: designTotal } = await json("/api/designs-index.json");
+  assert.ok(designTotal > 0, "the gallery index reports a non-zero design system count");
+  await expect(page.locator("#ds-count")).toContainText(new RegExp(`${designTotal} design systems`));
   // Toggle light/dark scheme via header button
   const metaBefore = await page.locator('meta[name="color-scheme"]').getAttribute("content");
   await page.locator("#theme-toggle").click();
@@ -133,7 +137,7 @@ try {
   await page.locator("#theme-toggle").click(); // revert back to system default
   // Filter by theme + accent color + source + advanced drawer
   await page.locator('[data-theme="dark"]').click();
-  await expect(page.locator("#ds-count")).toContainText(/of 17\d\d design systems/);
+  await expect(page.locator("#ds-count")).toContainText(new RegExp(`of ${designTotal} design systems`));
   await page.locator('[data-hue="blue"]').click();
   await expect(page.locator("#ds-active .active-chip")).toHaveCount(2);
   await page.locator("#ds-more-btn").click();
