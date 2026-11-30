@@ -271,6 +271,10 @@ Before shipping any design:
 □ You can explain WHY each design choice was made
 ```
 
+Run the [decorative-clutter.md](decorative-clutter.md) checklist as well — it covers the
+layout chrome that reads as generated (eyebrows, decorative chips, button walls,
+decorative numbering, fake telemetry, nested cards) that this list does not repeat.
+
 ---
 
 ## Litmus Tests

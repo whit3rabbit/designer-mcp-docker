@@ -42,7 +42,7 @@ Ground every visual decision in real product evidence before implementation—ne
 ## Craft & Workflow References (Load On Demand)
 
 - **Workflows:** [design-md-workflow.md](references/design-md-workflow.md) · [research-playbook.md](references/research-playbook.md) · [visual-workflow.md](references/visual-workflow.md) · [example-workflow.md](references/example-workflow.md)
-- **Craft:** [anti-ai-slop.md](references/anti-ai-slop.md) · [typography.md](references/typography.md) · [color.md](references/color.md) · [craft-details.md](references/craft-details.md) · [motion.md](references/motion.md) · [copywriting.md](references/copywriting.md) · [icons.md](references/icons.md)
+- **Craft:** [anti-ai-slop.md](references/anti-ai-slop.md) · [decorative-clutter.md](references/decorative-clutter.md) · [hero-and-opening-screen.md](references/hero-and-opening-screen.md) · [typography.md](references/typography.md) · [color.md](references/color.md) · [craft-details.md](references/craft-details.md) · [motion.md](references/motion.md) · [copywriting.md](references/copywriting.md) · [icons.md](references/icons.md)
 
 ## Provenance
 

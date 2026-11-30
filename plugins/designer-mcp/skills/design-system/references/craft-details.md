@@ -525,9 +525,9 @@ Writing that converts.
 | Rule | Example |
 |------|---------|
 | **Active voice** | "Install the CLI" not "The CLI will be installed" |
-| **Title Case for headings/buttons** | "Save Changes" not "Save changes" |
+| **Sentence case for buttons and labels** | "Save changes" not "Save Changes" |
 | **Numerals for counts** | "8 deployments" not "eight deployments" |
-| **Specific labels** | "Save API Key" not "Continue" |
+| **Specific labels** | "Save API key" not "Continue" |
 | **Error messages include fix** | "Email invalid. Use format: name@domain.com" |
 | **Second person** | "Your account" not "My account" |
 | **& over "and"** (space-constrained) | "Terms & Privacy" |

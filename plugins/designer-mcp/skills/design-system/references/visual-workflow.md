@@ -101,6 +101,31 @@ Check typography, spacing/layout, colors/tokens, imagery/assets, relevant compon
 states, and product copy. Use the relevant craft references during QA when judging
 typography, color, motion, icons, accessibility, images, copy, and generic-design drift.
 
+### What to Capture
+
+When browser or screenshot tools are available, run the local dev or HTTP server so
+web fonts and project assets actually load, then capture and inspect the rendered
+screenshots directly:
+
+- **Desktop, opening viewport** — the first screen at true desktop viewport height.
+- **Desktop, below the fold** — scroll down and capture at least one further section.
+  A page that only looks right on screen one is not verified.
+- **Mobile, `390x844`** — the standard iPhone viewport.
+
+Inspect for:
+
+- Single-line desktop navigation, and clean separation once a fixed header is scrolled.
+- No text or visual collisions.
+- The visual ambition and body-type hierarchy sustained all the way to the footer —
+  not collapsing into generic three-column card rows on screen two.
+- **Zero horizontal overflow** and no clipped display words, on desktop and mobile.
+- Motion that renders visibly at rest (never stuck at `opacity: 0`) and honors
+  `prefers-reduced-motion`.
+
+Apply the fixes in a single focused pass rather than one edit per screenshot.
+
+### Classify Findings
+
 Classify issues by severity:
 
 - `P0`: broken task, unreadable/overlapping UI, or severe accessibility issue

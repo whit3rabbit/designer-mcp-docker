@@ -14,6 +14,9 @@ How to write copy people read, trust, remember, and act on.
   - [Errors](#errors)
   - [Empty States](#empty-states)
 - [Marketing Hero Section](#marketing-hero-section)
+  - [Lead With the Benefit, Not the Spec](#lead-with-the-benefit-not-the-spec)
+  - [Hero Copy Budget](#hero-copy-budget)
+  - [Punctuation](#punctuation)
 - [Write in Scenes, Not Claims](#write-in-scenes-not-claims)
 - [Proof Beats Hype](#proof-beats-hype)
 - [Rhythm](#rhythm)
@@ -137,6 +140,31 @@ Example:
 > Proof: "English and Spanish supported. 60-minute meetings."
 > CTA: "Try it free"
 
+### Lead With the Benefit, Not the Spec
+
+A headline that opens with a number the customer cannot evaluate is a spec, not a
+promise. Name what changes for the reader.
+
+| Instead of | Write |
+|---|---|
+| "2.6 kg Cabin Mass" | "Lightweight shell" |
+| "256 GB RAM Tier" | "Instant local reasoning" |
+
+Keep headlines whole. Do not split them with `<br><em>` and a single italicized word —
+that treatment is a tell (see [anti-ai-slop.md](anti-ai-slop.md)).
+
+### Hero Copy Budget
+
+On a hero-led page, keep supporting copy to 1–2 short lines (≤25 words) and one
+primary action. No KPI or spec strip at the bottom of the hero. See
+[hero-and-opening-screen.md](hero-and-opening-screen.md).
+
+### Punctuation
+
+Generated copy contains no em-dashes and no spaced en-dashes. Use a sentence boundary,
+a colon, or a comma. Preserve user-supplied text verbatim — this rule applies to copy
+the agent writes, never to copy the user wrote.
+
 ---
 
 ## Write in Scenes, Not Claims
@@ -230,6 +258,8 @@ Even here: one line of warmth, then back to function.
 5. Are expectations honest (limits included)?
 6. Is the next step obvious?
 7. Does it sound human, not corporate?
+8. Does the headline lead with the benefit, not a raw spec?
+9. Are there no em-dashes or spaced en-dashes in generated copy?
 
 Two or more "no" = rewrite.
 

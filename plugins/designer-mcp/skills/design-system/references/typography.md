@@ -167,6 +167,46 @@ A consistent scale creates visual rhythm. Pick a ratio, stick to it.
 
 **Rule:** Maximum 6-8 sizes in production. More = chaos.
 
+### The Three-Size Body Rule
+
+Six-to-eight sizes is the ceiling for a whole product. A single landing page is
+tighter still.
+
+**Rule: At most 3 distinct font sizes across the body of a page.** Differentiate
+sub-headings (`<h3>`), buttons, and labels with **weight, family, and color** rather
+than inventing intermediate `20px–24px` steps.
+
+Allow a 4th compact step only when the user explicitly asks for a dense dashboard or
+a multi-column data table. Two exemptions:
+
+- The **above-the-fold hero display type** (or the page's primary `<h1>`) does not
+  count against the limit. Give it bold, architectural scale.
+- The **navbar brand wordmark** does not count either.
+
+```css
+/* ✅ Three steps, differentiated by weight and color */
+:root {
+  --text-body: 1rem;        /* 16px — paragraphs and lists */
+  --text-heading: 1.5rem;   /* 24px — h2, h3, card titles */
+  --text-sm: 0.8125rem;     /* 13px — labels, buttons, metadata */
+}
+```
+
+### Keep Prose at One Scale
+
+Render all body paragraphs and body bullet/numbered lists at the same body scale. Do
+not split consecutive paragraphs into an oversized `.lead` above smaller paragraphs,
+and do not shrink body bullet lists down to caption size. A page that reads as one
+voice reads as one page.
+
+### No Third Monospace Family
+
+Do not add a third monospace font for prices, timers, counts, or tables. Use
+`font-variant-numeric: tabular-nums` on the body font instead.
+
+A third family is only justified when the product is a code, documentation, or
+terminal tool — where monospace is the content, not the annotation.
+
 ---
 
 ## 3. Font Pairing

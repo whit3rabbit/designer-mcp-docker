@@ -377,6 +377,28 @@ Browser-level settings that most developers miss:
 
 When there's no brand yet:
 
+### Step 0: Escape the Reflex
+
+Two palettes arrive on autopilot, and neither is a choice:
+
+- **Warm beige or cream** paired with rust or terracotta — even when the brief only
+  says "artisanal," "craft," "food," "warm," or names a vintage decade.
+- **Dark slate** with a neon purple glow.
+
+**Unless the brief explicitly calls for beige or dark neon, explore a wider spectrum
+first:**
+
+- Bold chromatic color-blocking
+- Deep roast, forest, ink, or marine darks
+- Cool architectural stone or silver
+- Sunlit pastels
+- Crisp gallery light
+
+Then apply the research-first rule from
+[anti-ai-slop.md](anti-ai-slop.md): the palette must come from the subject's real
+materials, environment, and audience. A broader spectrum is the search space; research
+is what picks from it.
+
 ### Step 1: Choose Neutral Character
 
 Decide warm or cool. This affects the entire feel.

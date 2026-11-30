@@ -1,5 +1,20 @@
 # Changelog
 
+## v2.1.2 (2026-11-30)
+
+- Image: `ghcr.io/whit3rabbit/designer-mcp:v2.1.2`
+- **Design-system skill: Gemini frontend-design practices folded in:**
+  - Added [references/hero-and-opening-screen.md](plugins/designer-mcp/skills/design-system/references/hero-and-opening-screen.md) — opening-screen format fit (content and workspace formats open into live content instead of a marketing banner), hero composition without the two-column split, the ≤25-word copy budget and one-primary-action rule, the no-KPI-strip rule, masthead/wordmark prominence, above-the-fold type rules, and below-the-fold continuity.
+  - Added [references/decorative-clutter.md](plugins/designer-mcp/skills/design-system/references/decorative-clutter.md) — pre-heading eyebrows, decorative chips and badges, button walls and non-button selection controls, decorative numbering, fake telemetry, nested card cages, and the em-dash ban in generated copy.
+  - Extended [references/typography.md](plugins/designer-mcp/skills/design-system/references/typography.md) with the three-size body rule (hero `<h1>` and wordmark exempt), single-scale body prose, and the no-third-monospace-family rule.
+  - Extended [references/color.md](plugins/designer-mcp/skills/design-system/references/color.md) with a "Step 0: Escape the Reflex" palette step covering the beige-and-terracotta and dark-slate-and-neon-purple reflexes.
+  - Extended [references/copywriting.md](plugins/designer-mcp/skills/design-system/references/copywriting.md) with lead-with-the-benefit headlines, the hero copy budget, and generated-copy punctuation rules.
+  - Extended [references/visual-workflow.md](plugins/designer-mcp/skills/design-system/references/visual-workflow.md) with concrete visual-QA capture targets (desktop opening viewport, desktop below the fold, `390x844` mobile) and the overflow, clipping, and collision checks.
+  - Extended [references/research-playbook.md](plugins/designer-mcp/skills/design-system/references/research-playbook.md) with opening-format and decorative-chrome quality-gate questions.
+  - Updated [designer-ui/frontend-design](plugins/designer-mcp/skills/designer-ui/frontend-design/SKILL.md) with the matching hero, type-scale, and decorative-chrome rules.
+  - **Fixed a casing contradiction:** `references/craft-details.md` mandated Title Case for buttons while `frontend-design` mandated sentence case. Both now use sentence case.
+  - Provenance: craft guidance adapted from Google's Apache-2.0 `gemini-frontend-design` skill (`google-gemini/demolab`), rewritten for this deployment's research-first workflow.
+
 ## v2.1.1 (2026-11-25)
 
 - Image: `ghcr.io/whit3rabbit/designer-mcp:v2.1.1`

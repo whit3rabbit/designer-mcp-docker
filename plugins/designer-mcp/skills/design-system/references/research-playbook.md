@@ -187,6 +187,11 @@ Before final delivery, confirm:
 - Does the implementation avoid generic AI design defaults?
 - Did I avoid decorative serif/italic/color word swaps unless reference and
   content role justify them?
+- Does the opening screen's form match the page's job — live content instead of a
+  marketing banner for tools, feeds, docs, and dashboards?
+- Does the implementation avoid decorative chrome — eyebrows, decorative chips,
+  button walls, decorative numbering, fake telemetry, nested cards? See
+  [decorative-clutter.md](decorative-clutter.md).
 - Does the result fit the user's product, audience, and constraints?
 
 If any answer is no, research or refine more before delivering. For
