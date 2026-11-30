@@ -1,8 +1,8 @@
 # Changelog
 
-## v2.1.2 (2026-11-30)
+## v2.1.3 (2026-11-30)
 
-- Image: `ghcr.io/whit3rabbit/designer-mcp:v2.1.2`
+- Image: `ghcr.io/whit3rabbit/designer-mcp:v2.1.3`
 - **Design-system skill: Gemini frontend-design practices folded in:**
   - Added [references/hero-and-opening-screen.md](plugins/designer-mcp/skills/design-system/references/hero-and-opening-screen.md) — opening-screen format fit (content and workspace formats open into live content instead of a marketing banner), hero composition without the two-column split, the ≤25-word copy budget and one-primary-action rule, the no-KPI-strip rule, masthead/wordmark prominence, above-the-fold type rules, and below-the-fold continuity.
   - Added [references/decorative-clutter.md](plugins/designer-mcp/skills/design-system/references/decorative-clutter.md) — pre-heading eyebrows, decorative chips and badges, button walls and non-button selection controls, decorative numbering, fake telemetry, nested card cages, and the em-dash ban in generated copy.
