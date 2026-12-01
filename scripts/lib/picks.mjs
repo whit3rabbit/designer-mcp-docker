@@ -39,13 +39,14 @@ export function picksFilePath() {
  *   - designer:daisyui:<slug>[?theme=<theme>]
  *   - designer:baseui:<slug>
  *   - designer:uikit:<kit>:<slug>
+ *   - designer:tailwind:<shadcn|hyperui>:<group>
  *   - designer:preset:<presetKind>:<id>
  *   - designer:reui:<category>[:<item>]
  *   - designer:compare:<concept>
  *   - designer:dashboard:<slug>
  *   - designer:icon:<set>:<name>
  *   - designer:font:<familySlug>
- *   - designer:chart:<library>
+ *   - designer:chart:<library>[:<example>]
  *   - designer:library:<id>
  */
 export function parseDesignerRef(raw) {
@@ -81,10 +82,21 @@ export function parseDesignerRef(raw) {
     case "compare":
     case "dashboard":
     case "font":
-    case "chart":
     case "library":
       if (rest.length !== 1) return null;
       return { kind, id: rest[0], ref: `designer:${kind}:${rest[0]}` };
+
+    case "chart": {
+      if (rest.length < 1 || rest.length > 2) return null;
+      const [library, example] = rest;
+      return {
+        kind,
+        library,
+        id: example || library,
+        ...(example ? { example } : {}),
+        ref: example ? `designer:chart:${library}:${example}` : `designer:chart:${library}`,
+      };
+    }
 
     case "daisyui": {
       if (rest.length !== 1) return null;
@@ -124,6 +136,13 @@ export function parseDesignerRef(raw) {
       if (rest.length !== 2) return null;
       const [kit, id] = rest;
       return { kind, kit, id, ref: `designer:uikit:${kit}:${id}` };
+    }
+
+    case "tailwind": {
+      // Gallery routes /tailwind/<source>/<group>; only these two sources exist.
+      if (rest.length !== 2 || !["shadcn", "hyperui"].includes(rest[0])) return null;
+      const [source, id] = rest;
+      return { kind, source, id, ref: `designer:tailwind:${source}:${id}` };
     }
 
     case "preset": {

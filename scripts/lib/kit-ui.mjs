@@ -16,7 +16,7 @@
  * page loads no third-party code, no fonts and no images.
  */
 
-import { BASE_CSS, NAV_CSS, nav, themeHead, shellHead, shellStyle } from "./ui.mjs";
+import { BASE_CSS, NAV_CSS, nav, themeHead, shellHead, shellStyle, designsSubnav } from "./ui.mjs";
 
 const esc = (s) =>
   String(s ?? "")
@@ -156,6 +156,7 @@ ${shellHead(KIT_STYLE_LINK)}
 </head>
 <body>
 ${kitNav("designs")}
+${designsSubnav("designs")}
 <div class="wrap">
 <header class="site">
   <h1>Design systems</h1>
@@ -248,6 +249,7 @@ ${shellHead(KIT_STYLE_LINK)}
 </head>
 <body>
 ${kitNav("designs")}
+${designsSubnav("designs")}
 <div class="wrap">
 <a href="/">&larr; All design systems</a>
 <h1>${esc(design.siteName)}</h1>

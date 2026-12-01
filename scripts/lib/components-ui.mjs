@@ -8,7 +8,7 @@
  *   - /components/compare/:slug    Cross-library comparator with live offline preview switcher
  */
 
-import { shellHead, shellStyle, nav, subnav } from "./ui.mjs";
+import { shellHead, shellStyle, nav, subnav, mcpButton, componentsSubnav } from "./ui.mjs";
 
 const esc = (s) =>
   String(s ?? "")
@@ -21,25 +21,8 @@ function categoryLabel(value) {
   return value ? value.charAt(0).toUpperCase() + value.slice(1) : "";
 }
 
-export function componentsSubnav(active, counts = {}) {
-  return subnav(
-    [
-      { href: "/components", label: "All Components", key: "components" },
-      { href: "/components/compare", label: "Compare Across Libraries", key: "compare", count: counts.concepts },
-      { href: "/components/icons", label: "Icons (Lucide)", key: "icons", sep: true },
-      { href: "/components/charts", label: "Charts & Data Viz", key: "charts" },
-      { href: "/components/fonts", label: "Local Fonts", key: "fonts" },
-      { href: "/reui", label: "ReUI", key: "reui", sep: true },
-      { href: "/heroui", label: "HeroUI", key: "heroui" },
-      { href: "/mantine", label: "Mantine", key: "mantine" },
-      { href: "/daisyui", label: "daisyUI", key: "daisyui" },
-      { href: "/baseui", label: "Base UI", key: "baseui" },
-      { href: "/uikits", label: "UI Kits", key: "uikits" },
-      { href: "/tailwind", label: "Tailwind", key: "tailwind" },
-    ],
-    active,
-  );
-}
+// componentsSubnav lives in ui.mjs so library pages can render it without an import cycle.
+export { componentsSubnav };
 
 const HUB_CSS = `
   .hub { max-width: 1540px; margin: 0 auto; padding: 24px clamp(14px, 3vw, 32px) 68px; }
@@ -125,6 +108,8 @@ const HUB_CSS = `
     content-visibility: auto; contain-intrinsic-size: auto 290px;
   }
   .browse-card:hover, .browse-card:focus-within { border-color: var(--accent); }
+  .browse-card-link { display: flex; flex-direction: column; flex: 1; min-width: 0; color: inherit; text-decoration: none; }
+  .browse-card-foot { display: flex; justify-content: flex-end; padding: 0 13px 11px; }
   .browse-visual {
     display: grid; place-items: center; position: relative; isolation: isolate; aspect-ratio: 16 / 10;
     width: 100%; border-bottom: 1px solid var(--line); background: var(--panel2); color: var(--muted);
@@ -186,7 +171,10 @@ export function unifiedComponentsHtml({
         .join(" ")
         .toLowerCase();
       const loadAttr = idx < 6 ? 'decoding="async"' : 'loading="lazy" decoding="async"';
-      return `<a class="browse-card" href="/component/${encodeURIComponent(slug)}" data-ssr="1" data-lib="${isSlop ? "slopstrap" : "gradientdeck"}" data-stack="${esc(stack.toLowerCase())}" data-live="1" data-category="${esc(category || "")}" data-search="${esc(search)}">
+      // Outer div, not <a>, so the + MCP button is not nested inside a link.
+      const ref = isSlop ? "" : `designer:component:${slug}`;
+      return `<div class="browse-card" data-ssr="1" data-lib="${isSlop ? "slopstrap" : "gradientdeck"}" data-stack="${esc(stack.toLowerCase())}" data-live="1" data-category="${esc(category || "")}" data-search="${esc(search)}">
+      <a class="browse-card-link" href="/component/${encodeURIComponent(slug)}">
       <span class="browse-visual"><span class="thumb-fallback">${esc(libName)}</span>
         ${thumb ? `<img src="${esc(thumb)}" alt="" width="640" height="400" ${loadAttr}>` : ""}
       </span>
@@ -199,7 +187,9 @@ export function unifiedComponentsHtml({
           <span class="cbadge live">Live</span>
         </span>
       </span>
-    </a>`;
+      </a>
+      ${ref ? `<div class="browse-card-foot">${mcpButton(ref, `${libName} — ${name}`, { compact: true })}</div>` : ""}
+    </div>`;
     })
     .join("");
 
@@ -407,7 +397,10 @@ ${componentsSubnav("components", { concepts: hub?.concepts?.length || 0 })}
     var visual = it.thumb
       ? '<span class="browse-visual"><span class="thumb-fallback">' + esc(it.libName) + '</span><img src="' + esc(it.thumb) + '" alt="" loading="lazy" decoding="async" onerror="this.hidden=true"></span>'
       : '';
-    return '<a class="browse-card" href="' + esc(it.href) + '">' +
+    var mcp = it.ref
+      ? '<div class="browse-card-foot"><button type="button" class="mcp-send-btn compact" data-mcp-ref="' + esc(it.ref) + '" data-mcp-label="' + esc(it.libName + ' — ' + it.name) + '" aria-pressed="false" title="Send ' + esc(it.ref) + ' to MCP">+ MCP</button></div>'
+      : '';
+    return '<div class="browse-card"><a class="browse-card-link" href="' + esc(it.href) + '">' +
       visual +
       '<span class="browse-meta"><strong>' + esc(it.name) + '</strong>' +
         '<small>' + esc(it.category || '') + (it.variantCount > 1 ? ' · ' + it.variantCount + ' variants' : '') + '</small>' +
@@ -417,7 +410,7 @@ ${componentsSubnav("components", { concepts: hub?.concepts?.length || 0 })}
           '<span class="cbadge">' + esc(it.stack) + '</span>' +
           (it.previewable ? '<span class="cbadge live">Live</span>' : '<span class="cbadge">Docs</span>') +
         '</span>' +
-      '</span></a>';
+      '</span></a>' + mcp + '</div>';
   }
 
   function renderDynamic(resetPage) {
@@ -453,6 +446,7 @@ ${componentsSubnav("components", { concepts: hub?.concepts?.length || 0 })}
     currentDynamicList = list;
     var slice = list.slice(0, dynamicShown);
     grid.innerHTML = slice.map(renderDynamicCard).join('');
+    if (window.DesignerMCP) window.DesignerMCP.syncButtons();
     dynamicRendered = slice.length;
     countEl.textContent = list.length + (activeLib === 'compare' ? ' generic components' : ' components');
     emptyEl.hidden = list.length > 0;
@@ -509,7 +503,7 @@ ${componentsSubnav("components", { concepts: hub?.concepts?.length || 0 })}
   function setLibrary(lib) {
     activeLib = lib || 'gradientdeck';
     activeCat = '';
-    document.querySelectorAll('[data-lib]').forEach(function(b){
+    document.querySelectorAll('button[data-lib]').forEach(function(b){
       b.setAttribute('aria-pressed', String(b.dataset.lib === activeLib));
     });
     if (moreSelect) moreSelect.value = moreSelect.querySelector('option[value="' + activeLib + '"]') ? activeLib : '';
@@ -574,7 +568,8 @@ ${componentsSubnav("components", { concepts: hub?.concepts?.length || 0 })}
     }
   });
 
-  document.querySelectorAll('[data-lib]').forEach(function(btn){
+  // Chips only: SSR cards also carry data-lib, and their + MCP button must not reset filters.
+  document.querySelectorAll('button[data-lib]').forEach(function(btn){
     btn.addEventListener('click', function(){ setLibrary(btn.dataset.lib); });
   });
   if (moreSelect) {
@@ -606,6 +601,7 @@ ${componentsSubnav("components", { concepts: hub?.concepts?.length || 0 })}
     var next = Math.min(currentDynamicList.length, dynamicShown);
     if (next > prev) {
       grid.insertAdjacentHTML('beforeend', currentDynamicList.slice(prev, next).map(renderDynamicCard).join(''));
+      if (window.DesignerMCP) window.DesignerMCP.syncButtons();
       dynamicRendered = next;
     }
     pagerEl.hidden = currentDynamicList.length <= dynamicShown;
@@ -861,16 +857,12 @@ ${componentsSubnav("compare", { concepts: hub?.concepts?.length || 0 })}
   function esc(s) {
     return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
   }
+  // im.ref comes from hubItemRef() in components-index.mjs; daisyUI adds the active theme.
   function implMcpRef(im) {
     if (!im) return '';
-    if (im.lib === 'heroui') return 'designer:heroui:' + im.slug;
-    if (im.lib === 'mantine') return 'designer:mantine:' + im.slug;
-    if (im.lib === 'daisyui') return 'designer:daisyui:' + im.slug + (daisyThemeEl.value ? '?theme=' + daisyThemeEl.value : '');
-    if (im.lib === 'baseui') return 'designer:baseui:' + im.slug;
-    if (im.lib === 'reui') return 'designer:reui:' + im.slug;
-    if (im.lib === 'gradientdeck') return 'designer:component:' + im.slug;
-    if (im.lib && im.lib.indexOf('uikit:') === 0) return 'designer:uikit:' + im.lib.slice(6) + ':' + im.slug;
-    return 'designer:compare:' + ${JSON.stringify(concept.slug)};
+    if (!im.ref) return 'designer:compare:' + ${JSON.stringify(concept.slug)};
+    if (im.lib === 'daisyui' && daisyThemeEl.value) return im.ref + '?theme=' + daisyThemeEl.value;
+    return im.ref;
   }
 
   function renderImpl(idx) {

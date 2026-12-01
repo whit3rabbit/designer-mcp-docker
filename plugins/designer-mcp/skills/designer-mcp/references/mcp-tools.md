@@ -53,12 +53,14 @@ Render a `DESIGN.md` draft from `name` (required), `tokens?`, and `body?`.
 ## UI Kits & Components (4 tools)
 
 ### `design_kit_list`
-List all 24+ UI kits and component libraries, or page items inside one `kit` (`offset`, `limit` default 40, max 500).
-- Kits: `heroui`, `mantine`, `daisyui`, `baseui`, `ui-sdk`, `gradientdeck`, `reui`, `hyperui`, `shadcn`, `slopstrap`, plus 16 `uikits` (`chakra`, `mui`, `antd`, `primereact`, `coss`, `magicui`, `motion`, `unocss`, `panda`, `vanilla-extract`, `stylex`, `openprops`, `ark`, `reactbits`, `aceternity`, `twentyfirst`).
+List all 24+ UI kits and component libraries, page items inside one `kit` (`offset`, `limit` default 40, max 500, `detail`), or pass `kit: "concepts"` for the 49 cross-library concepts (Button, Dialog, Tabs...) with the kits that implement each.
+- Kits: `heroui`, `mantine`, `daisyui`, `baseui`, `ui-sdk`, `gradientdeck`, `reui`, `hyperui`, `shadcn`, `slopstrap`, plus 16 `uikits` (`chakra`, `mui`, `antd`, `primereact`, `coss`, `magicui`, `motion`, `unocss`, `panda`, `vanilla-extract`, `stylex`, `openprops`, `ark`, `reactbits`, `aceternity`, `twentyfirst`). `kit: "uikits"` lists only those 16. `uikit:chakra` and `chakra` are both accepted.
+- A kit page has one shape for every kit: `total`, `offset`, `returned`, `nextOffset`, `categories` (`name`, `count`: the valid `section` values), and `items` (`slug`, `ref`, `name`, `category`, `previewable`, `concept`, `desc`). HeroUI and Base UI add `guides`, daisyUI adds `themes`, UI kits add `license`.
 
 ### `design_kit_search`
-Search components, guides, and docs across all kits or within one `kit` (accepts aliases like `magic-ui`, `21st-dev`, `open-props`, `ui-sdk`).
-- `query?`, `kit?`, `kind?` (`component` | `guide` | `topic` | `tokens` | `index`), `section?`, `limit?`.
+Ranked component search across all kits or within one `kit` (accepts aliases like `magic-ui`, `21st-dev`, `open-props`, `ui-sdk`, and `uikits`). Exact name matches rank first, then prefix matches, and libraries are interleaved before repeats. A term that names a concept also matches it: `modal` finds dialogs, `date picker` finds calendars (`expandedConcepts` says so).
+- `query?`, `kit?`, `kind?` (`component` | `guide` | `topic` | `tokens` | `index`), `section?` (a category from `design_kit_list`), `stack?` (`React`, `HTML`, `CSS`), `styling?` (`Tailwind`, `Headless`, ...), `previewable?`, `concept?` (`dialog`, `modal`, `date picker`), `offset?`, `limit?`, `detail?`.
+- With only `query`, `kind` and the kit's own filter, `heroui`, `baseui`, `mantine`, `daisyui`, `gradientdeck`, and the UI kits use their own searchers (which also match guides and docs). Any other filter uses the cross-library index, whose rows carry `kit`, `stack`, `styling`, and `previewable`. An unknown `kit` or `concept` is an error.
 
 ### `design_kit_docs`
 Read offline component docs, guides, or migration guides for `ui-sdk`, `heroui`, `baseui`, or any `uikit`. Supports `outline: true` and `section: "<heading>"`.

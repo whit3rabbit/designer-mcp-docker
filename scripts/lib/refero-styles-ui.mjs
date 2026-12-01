@@ -7,7 +7,7 @@
  * assets through the assetPath helper the caller passes in.
  */
 
-import { shellHead, shellStyle, nav, mcpButton } from "./ui.mjs";
+import { shellHead, shellStyle, nav, mcpButton, designsSubnav } from "./ui.mjs";
 
 const esc = (s) =>
   String(s ?? "")
@@ -100,6 +100,7 @@ ${shellHead(REFSTYLES_STYLE_LINK)}
 </head>
 <body>
 ${nav(active)}
+${designsSubnav("refero-styles")}
 ${body}
 </body>
 </html>`;

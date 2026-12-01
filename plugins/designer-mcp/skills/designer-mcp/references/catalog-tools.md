@@ -11,8 +11,8 @@ Quick task-to-tool routing over the **17 consolidated `design_*` tools** ([mcp-t
 
 ## UI Kits & Components
 
-- **Discover kits:** `design_kit_list` (no `kit`) lists all 24+ kits (`heroui`, `mantine`, `daisyui`, `baseui`, `ui-sdk`, `gradientdeck`, `reui`, `hyperui`, `shadcn`, `slopstrap`, plus 16 `uikits`). Pass `kit` to page items (default 40).
-- **Search across or inside kits:** `design_kit_search` (`query`, optional `kit`, `kind`, `section`, `limit`; accepts aliases like `magic-ui`, `21st-dev`, `ui-sdk`).
+- **Discover kits:** `design_kit_list` (no `kit`) lists all 24+ kits (`heroui`, `mantine`, `daisyui`, `baseui`, `ui-sdk`, `gradientdeck`, `reui`, `hyperui`, `shadcn`, `slopstrap`, plus 16 `uikits`). Pass `kit` to page items (default 40) with category counts, or `kit: "concepts"` for cross-library concepts.
+- **Search across or inside kits:** `design_kit_search` (`query`, optional `kit`, `kind`, `section`, `stack`, `styling`, `previewable`, `concept`, `offset`, `limit`; ranked, synonym-aware; accepts aliases like `magic-ui`, `21st-dev`, `ui-sdk`).
 - **Read docs / guides (with `outline` & `section`):** `design_kit_docs` (`kit`: `ui-sdk` | `heroui` | `baseui` | uikit id, `item`, `kind`: `component` | `guide` | `migration`). Pass `outline: true` first on large docs, then `section: "<heading>"`.
 - **Read component source / CSS / theme:** `design_kit_code` (`kit`: `gradientdeck` | `heroui` | `mantine` | `daisyui` | `reui` | `hyperui` | `shadcn` | uikit id, `item`, `variant?`, `path?`, `kind?`: `source` | `styles` | `theme`).
 

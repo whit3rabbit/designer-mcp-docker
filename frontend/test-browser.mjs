@@ -173,6 +173,16 @@ try {
   await expect(page.locator("#hub-lib-banner")).toContainText("HeroUI v3");
   await expect(page.locator("#browse-grid .browse-card").first()).toBeVisible();
   await expect(page.locator("#browse-grid .browse-card .cbadge.lib").first()).toContainText("HeroUI v3");
+  // + MCP on a hub card queues the item without navigating or resetting the library filter, and toggles off.
+  const heroCardMcp = page.locator("#browse-grid .browse-card .mcp-send-btn").first();
+  await expect(heroCardMcp).toHaveAttribute("data-mcp-ref", /^designer:heroui:/);
+  await heroCardMcp.click();
+  await expect(page.locator("#mcp-tray-cnt")).toHaveText("2");
+  await expect(heroCardMcp).toHaveAttribute("aria-pressed", "true");
+  await expect(page).toHaveURL(/\/components\?lib=heroui/);
+  await expect(page.locator("#hub-lib-banner")).toContainText("HeroUI v3");
+  await heroCardMcp.click();
+  await expect(page.locator("#mcp-tray-cnt")).toHaveText("1");
   // Switch library filter to shadcn/ui
   await page.locator('[data-lib="shadcn"]').click();
   await expect(page.locator("#hub-lib-banner")).toContainText("shadcn/ui");
@@ -224,6 +234,40 @@ try {
   await expect.poll(() => page.locator("#viz-chartjs").evaluate((c) => Boolean(window.Chart?.getChart(c)))).toBe(true);
   await expect(page.locator("#viz-d3 svg rect").first()).toBeVisible();
   await expect(page.locator("#viz-tabulator .tabulator-row").first()).toBeVisible();
+  await expect(page.locator("#viz-grid .viz-card")).toHaveCount(50);
+
+  // Filter by Chart.js and verify all 9 Chart.js types remain visible
+  await page.locator('[data-viz-lib="chartjs"]').click();
+  await expect(page.locator("#viz-grid .viz-card:visible")).toHaveCount(9);
+  await expect(page.locator("#viz-count")).toContainText("Showing 9 of 50");
+
+  // Open Library Docs and click a type chip (polarArea)
+  await page.locator("#viz-docs summary").click();
+  await page.locator('.viz-type-chip[data-doc-owner="chartjs"][data-doc-type="polarArea"]').click();
+  await expect(page.locator("#viz-grid .viz-card:visible")).toHaveCount(1);
+
+  await page.locator('[data-viz-lib=""]').click();
+  await page.locator("#viz-q").fill("");
+  await page.locator("#viz-q").dispatchEvent("input");
+  await expect(page.locator("#viz-grid .viz-card:visible")).toHaveCount(50);
+
+  // Verify dark mode axis/tick color is light (not dark/black)
+  await page.evaluate(() => {
+    document.querySelector('meta[name="color-scheme"]').content = "dark";
+  });
+  await expect.poll(async () => {
+    return page.locator("#viz-d3 svg text").first().evaluate((t) => t.getAttribute("fill") || "");
+  }).toMatch(/rgb\(\s*1[5-9]\d|rgb\(\s*2\d\d/);
+  await expect.poll(async () => {
+    return page.locator("#viz-chartjs").evaluate((c) => window.Chart?.getChart(c)?.options?.scales?.x?.ticks?.color || "");
+  }).toMatch(/rgb\(\s*1[5-9]\d|rgb\(\s*2\d\d/);
+  await page.evaluate(() => {
+    document.querySelector('meta[name="color-scheme"]').content = "light dark";
+  });
+
+  // Copy code button on first chart card
+  await page.locator("#viz-grid .viz-card .viz-copy").first().click();
+  assert.match(await page.evaluate(() => navigator.clipboard.readText()), /new Chart\(/);
 
   // Offline Local Fonts Specimen Tester
   await page.goto(origin + "/components/fonts");

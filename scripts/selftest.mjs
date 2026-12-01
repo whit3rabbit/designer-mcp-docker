@@ -334,6 +334,28 @@ try {
     const compHtml = await fetch(`http://127.0.0.1:${PORT}/components`).then((r) => r.text());
     compHtml.includes("Components") ? ok("component library page renders") : bad("component page wrong");
 
+    // Hub cards send to MCP: sweep every hub item, not a sample.
+    const { parseDesignerRef } = await import("./lib/picks.mjs");
+    const hub = await fetch(`http://127.0.0.1:${PORT}/api/components-hub.json`).then((r) => r.json());
+    const badRefs = hub.items.filter((it) => {
+      const parsed = it.ref && parseDesignerRef(it.ref);
+      return !parsed || !String(parsed.id ?? "").length;
+    });
+    badRefs.length === 0 && hub.items.length > 0
+      ? ok(`all ${hub.items.length} hub items carry a parseable designer:* ref`)
+      : bad(`${badRefs.length} hub items lack a valid ref, e.g. ${badRefs.slice(0, 3).map((i) => i.id).join(", ")}`);
+    compHtml.includes('class="browse-card-foot"><button type="button" class="mcp-send-btn compact" data-mcp-ref="designer:component:')
+      ? ok("SSR component cards carry + MCP buttons outside the card link")
+      : bad("SSR component cards are missing + MCP buttons");
+
+    // Every library page and Design Systems page shows its pillar strip.
+    for (const [path, label] of [["/heroui", "HeroUI"], ["/mantine", "Mantine"], ["/uikits", "UI Kits"], ["/tailwind", "Tailwind"], ["/refero-styles", "Refero Deep Styles"], ["/templates", "System Templates"]]) {
+      const html = await fetch(`http://127.0.0.1:${PORT}${path}`).then((r) => r.text());
+      new RegExp(`class="sub-tab on" href="[^"]*" aria-current="page">${label}<`).test(html)
+        ? ok(`${path} renders its pillar subnav with ${label} active`)
+        : bad(`${path} is missing its pillar subnav`);
+    }
+
     const first = comps.components[0];
     const one = await fetch(`http://127.0.0.1:${PORT}/api/component/${first.slug}`).then((r) => r.json());
     const variant = one.variants?.[0];
@@ -768,6 +790,25 @@ try {
     resolvedDaisy?.found === true && resolvedDaisy?.data?.theme === "dracula"
     ? ok("design_resolve resolves icons, themed daisyUI components, and cross-layer refs")
     : bad("design_resolve failed on icon or themed daisyUI ref");
+
+  // Tailwind groups (shadcn, HyperUI) live in the built frontend, not /cache.
+  if (existsSync(join(ROOT, "dist", "frontend", "manifest.json"))) {
+    const resolvedTw = toolJson(await dcall("tools/call", {
+      name: "design_resolve", arguments: { ref: "designer:tailwind:hyperui:marketing-banners" },
+    }));
+    const twCode = toolJson(await dcall("tools/call", {
+      name: "design_kit_code", arguments: { kit: "shadcn", item: "button" },
+    }));
+    const twVariant = resolvedTw?.data?.variants?.[0];
+    const twOne = twVariant && toolJson(await dcall("tools/call", {
+      name: "design_kit_code", arguments: { kit: "hyperui", item: "marketing-banners", variant: twVariant },
+    }));
+    resolvedTw?.found === true && resolvedTw.nextTools?.includes("design_kit_code") &&
+      twCode?.examples?.length > 0 && typeof twCode.examples[0].code?.code === "string" &&
+      twOne?.examples?.length === 1
+      ? ok("design_resolve resolves Tailwind groups; design_kit_code returns their code and narrows by variant")
+      : bad("Tailwind ref resolution or design_kit_code examples are broken");
+  }
 
   await dcall("tools/call", { name: "design_picks", arguments: { action: "clear" } });
   const afterClear = toolJson(await dcall("tools/call", { name: "design_picks", arguments: { action: "list" } }));
@@ -3732,6 +3773,73 @@ section("15. Consolidated v2 MCP surface (default 17 tools)");
     magicPage.returned === 40
       ? ok("design_kit_list accepts alias 'magic-ui' and defaults to 40 rows")
       : bad(`design_kit_list magic-ui returned ${magicPage.returned} rows, expected 40`);
+
+    // Every kit the list names must page through design_kit_list with its
+    // own id (round-trip), report the hub count, honour limit, and return
+    // one row shape with refs. Sweeps all kits, not a sample.
+    kitList.totalComponents > 0
+      ? ok(`design_kit_list totalComponents is ${kitList.totalComponents}`)
+      : bad("design_kit_list totalComponents is 0");
+    const kitFailures = [];
+    for (const k of kitList.kits || []) {
+      if (k.kit === "ui-sdk") continue;
+      const res = await v2Call("tools/call", { name: "design_kit_list", arguments: { kit: k.kit, limit: 3 } });
+      if (toolFailed(res)) { kitFailures.push(`${k.kit}: ${res.result?.content?.[0]?.text}`); continue; }
+      const page = toolJson(res);
+      const rowsOk = Array.isArray(page.items) && page.items.every((r) => r.slug && r.name && (k.kit === "slopstrap" || r.ref));
+      if (page.total !== k.count && k.kit !== "slopstrap") kitFailures.push(`${k.kit}: total ${page.total} != listed ${k.count}`);
+      else if (k.count > 0 && k.kit !== "slopstrap" && (page.returned !== Math.min(3, k.count) || !rowsOk || !Array.isArray(page.categories))) kitFailures.push(`${k.kit}: bad page`);
+    }
+    kitFailures.length === 0
+      ? ok(`design_kit_list pages every listed kit by its own id (${kitList.kits.length - 1} kits)`)
+      : bad(`design_kit_list kit pages failed: ${kitFailures.slice(0, 5).join("; ")}`);
+    const prefixed = toolJson(await v2Call("tools/call", { name: "design_kit_list", arguments: { kit: "uikit:chakra", limit: 1 } }));
+    prefixed.kit === "chakra" && prefixed.total > 0
+      ? ok("design_kit_list accepts hub id 'uikit:chakra'")
+      : bad("design_kit_list rejected 'uikit:chakra'");
+
+    const searchChecks = [
+      [{ kit: "reui", query: "" }, (j) => j.total === 87, "kit reui lists 87 hub rows"],
+      [{ kit: "shadcn", query: "button" }, (j) => j.results?.[0]?.slug === "button", "kit shadcn finds button"],
+      [{ query: "heroui button" }, (j) => j.results?.[0]?.kit === "heroui" && j.results[0].slug === "button", "library name + term ranks the exact match first"],
+      [{ query: "modal" }, (j) => j.expandedConcepts?.includes("dialog") && j.results.some((r) => r.slug === "dialog"), "modal expands to dialog"],
+      [{ query: "datepicker" }, (j) => j.results?.some((r) => r.slug === "date-picker"), "datepicker finds date-picker"],
+      [{ query: "button" }, (j) => new Set(j.results.slice(0, 10).map((r) => r.kit)).size === 10, "first 10 button hits come from 10 libraries"],
+      [{ query: "dialog", styling: "headless" }, (j) => j.total > 0 && j.results.every((r) => /headless/i.test(r.styling)), "styling filter"],
+      [{ stack: "html", previewable: true, limit: 100 }, (j) => j.total > 0 && j.results.every((r) => /html/i.test(r.stack) && r.previewable), "stack + previewable filter"],
+      [{ concept: "dialog" }, (j) => j.total > 0 && j.results.every((r) => r.concept === "dialog"), "concept filter"],
+      [{ kit: "heroui", section: "buttons" }, (j) => j.total > 0 && j.results.every((r) => r.category === "Buttons"), "section honoured for heroui"],
+      [{ kit: "uikits", query: "tabs" }, (j) => j.total > 0 && j.results.every((r) => !["heroui", "shadcn", "reui"].includes(r.kit)), "kit uikits searches the UI kits"],
+      [{ query: "button", limit: 5, offset: 5 }, (j) => j.offset === 5 && j.returned === 5 && j.nextOffset === 10, "search pages with offset"],
+    ];
+    const searchFailures = [];
+    for (const [args, pass, label] of searchChecks) {
+      const res = await v2Call("tools/call", { name: "design_kit_search", arguments: args });
+      if (toolFailed(res) || !pass(toolJson(res))) searchFailures.push(label);
+    }
+    searchFailures.length === 0
+      ? ok(`design_kit_search hub checks pass (${searchChecks.length})`)
+      : bad(`design_kit_search failed: ${searchFailures.join("; ")}`);
+    for (const args of [{ kit: "bogus", query: "x" }, { concept: "not-a-concept" }, { kit: "ui-sdk", stack: "react" }]) {
+      toolFailed(await v2Call("tools/call", { name: "design_kit_search", arguments: args }))
+        ? ok(`design_kit_search rejects ${JSON.stringify(args)}`)
+        : bad(`design_kit_search accepted ${JSON.stringify(args)}`);
+    }
+
+    const conceptPage = toolJson(await v2Call("tools/call", { name: "design_kit_list", arguments: { kit: "concepts", limit: 100 } }));
+    const conceptFailures = [];
+    for (const c of conceptPage.concepts || []) {
+      const r = toolJson(await v2Call("tools/call", { name: "design_resolve", arguments: { ref: c.ref } }));
+      const impls = r.data?.implementations || [];
+      if (!r.found || impls.length !== c.libCount || impls.some((im) => !im.ref)) conceptFailures.push(c.slug);
+    }
+    (conceptPage.total || 0) >= 40 && conceptFailures.length === 0
+      ? ok(`design_resolve returns implementations with refs for all ${conceptPage.total} concepts`)
+      : bad(`concepts: total ${conceptPage.total}, failed ${conceptFailures.slice(0, 5).join(", ")}`);
+    const fakeConcept = toolJson(await v2Call("tools/call", { name: "design_resolve", arguments: { ref: "designer:compare:not-a-concept" } }));
+    fakeConcept.found === false
+      ? ok("design_resolve reports an unknown concept as not found")
+      : bad("design_resolve claims an unknown concept exists");
 
     const docOutline = toolJson(await v2Call("tools/call", { name: "design_kit_docs", arguments: { kit: "baseui", item: "combobox", outline: true } }));
     Array.isArray(docOutline.outline) && docOutline.outline.length > 0

@@ -146,6 +146,7 @@ import {
   shellHead,
   themeHead,
   mcpButton,
+  designsSubnav,
 } from "./lib/ui.mjs";
 import { readPicks, addPick, removePick, clearPicks, picksFilePath } from "./lib/picks.mjs";
 import { buildUnifiedDesignsIndex } from "./lib/designs-index.mjs";
@@ -604,6 +605,7 @@ ${shellHead(KIT_STYLE_LINK)}
   h2{font-size:13px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:26px 0 10px}
 </style></head><body>
 ${kitNav("designs")}
+${designsSubnav("designs")}
 <div class="wrap">
 <a href="/">&larr; All design systems</a>
 <h1>${esc(s.siteName)}</h1>

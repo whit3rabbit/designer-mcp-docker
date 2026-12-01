@@ -183,6 +183,7 @@ five concrete ways:
      `designer:component:<slug>[:<variant>]`, `designer:heroui:<slug>`,
      `designer:mantine:<slug>`, `designer:daisyui:<slug>[?theme=<t>]`,
      `designer:baseui:<slug>`, `designer:uikit:<kit>:<slug>`,
+     `designer:tailwind:<shadcn|hyperui>:<group>`,
      `designer:preset:<kind>:<id>`, `designer:reui:<cat>[:<item>]`,
      `designer:dashboard:<slug>`, `designer:compare:<concept>`,
      `designer:icon:<set>:<name>`, `designer:font:<slug>`,
@@ -212,7 +213,7 @@ five concrete ways:
        items in the browser and tell their agent *"use what I sent from
        Designer"*. Also exposed as MCP Resource `designer://picks`.
      - `design_resolve` (`ref: "designer:..."`) resolves any canonical URI
-       across all 17 kinds into a compact summary + `nextTools` hints, handling
+       across all 18 kinds into a compact summary + `nextTools` hints, handling
        both live picks and prompts pasted from GitHub Pages.
    - **Docker-to-Docker bridge**: If `preview.mjs` and `mcp-server.mjs` run in
      two separate containers, share picks either by bind-mounting the same host

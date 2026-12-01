@@ -11,7 +11,7 @@
  * so both `preview.mjs` and `build-static.mjs` stay byte-for-byte consistent.
  */
 
-import { shellHead, shellStyle, nav } from "./ui.mjs";
+import { shellHead, shellStyle, nav, designsSubnav } from "./ui.mjs";
 import { HUE_FAMILIES } from "./designs-index.mjs";
 
 const esc = (s) =>
@@ -359,6 +359,7 @@ ${shellHead(DESIGNS_STYLE_LINK)}
 </head>
 <body>
 ${nav("designs")}
+${designsSubnav("designs")}
 <main class="ds-wrap">
   <header class="ds-head">
     <div>

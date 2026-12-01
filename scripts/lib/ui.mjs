@@ -651,6 +651,9 @@ const SHELL_NAV_JS = `(function(){
     { name: 'Effects & Presets', sub: '159 background patterns, gradients & Liquid Glass', kind: 'page', route: '/presets', tags: 'gradient pattern liquid glass css backdrop' },
     { name: 'Assets & Offline CDN', sub: 'Import map, starter ZIP, vendor JS/CSS & library manifests', kind: 'page', route: '/assets', tags: 'cdn importmap zip manifest npm' },
     { name: 'UI SDK Offline Docs', sub: '@ui-sdk/core, react & web headless references', kind: 'page', route: '/docs', tags: 'documentation headless accessibility' },
+    { name: 'System Templates', sub: 'Vendored design-system templates with tokens & live previews', kind: 'page', route: '/templates', tags: 'template tokens theme starter kit' },
+    { name: 'Dashboard Starters', sub: 'Offline dashboard starter zips with bundled fonts', kind: 'page', route: '/dashboards', tags: 'dashboard admin starter zip' },
+    { name: 'Slopstrap', sub: 'The vendored joke CSS framework, live', kind: 'page', route: '/slopstrap', tags: 'slopstrap css framework joke' },
     { name: 'Refero Deep Styles', sub: '788 deep design-system profiles with CSS recipes', kind: 'page', route: '/refero-styles', tags: 'refero styles recipes tokens' },
     { name: 'ReUI Components', sub: '1,264 shadcn/ui Radix + Base UI live components', kind: 'page', route: '/reui', tags: 'reui shadcn radix baseui' },
     { name: 'HeroUI v3', sub: '73 components, guides & live CSS previews', kind: 'page', route: '/heroui', tags: 'heroui react aria tailwind' },
@@ -929,6 +932,39 @@ export function subnav(items, active) {
     })
     .join("");
   return `<nav class="subnav" aria-label="Section">${links}</nav>`;
+}
+
+/** Design Systems pillar strip: makes /refero-styles and /templates reachable from the gallery. */
+export function designsSubnav(active) {
+  return subnav(
+    [
+      { href: "/", label: "All Design Systems", key: "designs" },
+      { href: "/refero-styles", label: "Refero Deep Styles", key: "refero-styles" },
+      { href: "/templates", label: "System Templates", key: "templates" },
+    ],
+    active,
+  );
+}
+
+/** Components pillar strip, shown on the hub, tool pages, and every library page. */
+export function componentsSubnav(active, counts = {}) {
+  return subnav(
+    [
+      { href: "/components", label: "All Components", key: "components" },
+      { href: "/components/compare", label: "Compare Across Libraries", key: "compare", count: counts.concepts },
+      { href: "/components/icons", label: "Icons (Lucide)", key: "icons", sep: true },
+      { href: "/components/charts", label: "Charts & Data Viz", key: "charts" },
+      { href: "/components/fonts", label: "Local Fonts", key: "fonts" },
+      { href: "/reui", label: "ReUI", key: "reui", sep: true },
+      { href: "/heroui", label: "HeroUI", key: "heroui" },
+      { href: "/mantine", label: "Mantine", key: "mantine" },
+      { href: "/daisyui", label: "daisyUI", key: "daisyui" },
+      { href: "/baseui", label: "Base UI", key: "baseui" },
+      { href: "/uikits", label: "UI Kits", key: "uikits" },
+      { href: "/tailwind", label: "Tailwind", key: "tailwind" },
+    ],
+    active,
+  );
 }
 
 export const NAV_CSS = `
@@ -1333,9 +1369,6 @@ export function assetsHtml(manifest, importMap = null, origin = "", libraries = 
   const secNav = subnav([
     { href: "/assets", label: "Offline CDN & Assets", key: "assets" },
     { href: "/docs", label: "UI SDK Offline Docs", key: "docs" },
-    { href: "/components/icons", label: "Icons Browser", key: "icons" },
-    { href: "/components/charts", label: "Charts & Data Viz", key: "charts" },
-    { href: "/components/fonts", label: "Local Fonts", key: "fonts" },
   ], "assets");
   return `<!doctype html>
 <html lang="en">
@@ -1381,9 +1414,6 @@ ${secNav}
 <main>
 <h1>Offline frontend assets &amp; docs</h1>
 <div class="cdn-tiles">
-  <a class="cdn-tile" href="/components/icons"><strong>Icons Browser</strong><span>Search &amp; copy 1,500+ Lucide icons from local vendor bundle</span></a>
-  <a class="cdn-tile" href="/components/charts"><strong>Charts &amp; Data Viz</strong><span>Live Chart.js, ECharts, ApexCharts, D3, Tabulator &amp; Gridstack</span></a>
-  <a class="cdn-tile" href="/components/fonts"><strong>Local Fonts</strong><span>Live type specimens for all 11 baked @fontsource families</span></a>
   <a class="cdn-tile" href="/docs"><strong>UI SDK Offline Docs</strong><span>Browse @ui-sdk/core, react &amp; web markdown references</span></a>
 </div>
 ${manifest ? `
@@ -1610,6 +1640,7 @@ ${shellHead()}
 </head>
 <body>
 ${nav(active)}
+${PILLAR_FOR[active] === "components" ? componentsSubnav(active) : ""}
 <main class="browse browse-${active}">
   ${back}
   <h1>${esc(heading)}</h1>
@@ -1734,6 +1765,7 @@ ${shellHead()}
   padding: 12px; max-height: 420px; overflow: auto; }
 </style></head><body>
 ${nav("tailwind")}
+${componentsSubnav("tailwind")}
 <main class="browse example">
   <a class="back" href="${tailwindIndex(source)}">← ${sourceName} components</a>
   <h1>${esc(group.name)}</h1>
@@ -1857,6 +1889,7 @@ ${shellHead()}
 </head>
 <body>
 ${nav("components")}
+${componentsSubnav("components")}
 <div class="wrap">
   <a class="back" href="/components">← All components</a>
   <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:4px 0">
@@ -2417,9 +2450,6 @@ export function uiSdkDocsHtml(docs = []) {
   const secNav = subnav([
     { href: "/assets", label: "Offline CDN & Assets", key: "assets" },
     { href: "/docs", label: "UI SDK Offline Docs", key: "docs" },
-    { href: "/components/icons", label: "Icons Browser", key: "icons" },
-    { href: "/components/charts", label: "Charts & Data Viz", key: "charts" },
-    { href: "/components/fonts", label: "Local Fonts", key: "fonts" },
   ], "docs");
   return `<!doctype html>
 <html lang="en">
@@ -2560,6 +2590,7 @@ ${SHARED_CSS}
 </head>
 <body>
 ${nav("templates")}
+${designsSubnav("templates")}
 <div class="bar"><h1>System templates <span>· ${total} generic design systems</span></h1></div>
 <div class="count">Vendored starting points: copy one whole and build on its tokens. The MCP exposes these as design_template and design_file (kind: "template").</div>
 <div class="grid">
@@ -2686,6 +2717,7 @@ ${shellHead()}
 </head>
 <body>
 ${nav("templates")}
+${designsSubnav("templates")}
 <div class="wrap">
   <a class="back" href="/templates">← All templates</a>
   <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:4px 0">

@@ -15,7 +15,7 @@
  */
 
 import MarkdownIt from "markdown-it";
-import { shellHead, shellStyle, nav, mcpButton } from "./ui.mjs";
+import { shellHead, shellStyle, nav, mcpButton, componentsSubnav } from "./ui.mjs";
 
 const esc = (s) =>
   String(s ?? "")
@@ -144,6 +144,7 @@ ${shellHead(UIKIT_STYLE_LINK)}
 <title>${esc(title)} · Designer</title>
 </head><body>
 ${nav(active)}
+${componentsSubnav(active)}
 <main class="uik-shell">${mainHtml}</main>
 </body></html>`;
 }
@@ -359,6 +360,7 @@ ${shellHead(UIKIT_STYLE_LINK)}
 <link rel="stylesheet" href="${esc(cssUrl)}">
 </head><body>
 ${nav("uikits")}
+${componentsSubnav("uikits")}
 <main class="uik-shell">${main}</main>
 </body></html>`;
 }

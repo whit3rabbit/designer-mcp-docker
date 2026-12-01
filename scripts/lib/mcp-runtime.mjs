@@ -2516,6 +2516,33 @@ async function resolveOneRef(rawRef) {
         },
       };
     }
+    case "tailwind": {
+      const frontend = await loadFrontendOnce().catch(() => null);
+      const group = (frontend?.tailwindGroups?.(parsed.source) || []).find((g) => g.slug === parsed.id);
+      if (!group) {
+        return {
+          ref: parsed.ref,
+          kind: parsed.kind,
+          found: false,
+          error: frontend
+            ? `${parsed.source} group ${parsed.id} not found`
+            : "Built frontend not found (DESIGN_FRONTEND_DIR); run npm run frontend:build",
+        };
+      }
+      return {
+        ref: parsed.ref,
+        kind: parsed.kind,
+        found: true,
+        name: `${parsed.source === "shadcn" ? "shadcn/ui" : "HyperUI"} — ${group.name || group.slug}`,
+        nextTools: ["design_kit_code"],
+        data: {
+          kit: parsed.source,
+          slug: group.slug,
+          variants: (group.variants || []).map((v) => v.id),
+          galleryRoute: `/tailwind/${parsed.source}/${group.slug}`,
+        },
+      };
+    }
     case "preset": {
       const cat = await readPresetCatalog(parsed.presetKind);
       const hit = (cat?.presets || []).find((p) => (p.id || p.slug || p.name) === parsed.id);
@@ -2606,14 +2633,57 @@ async function resolveOneRef(rawRef) {
       };
     }
     case "chart": {
+      const { findChartExample, buildChartSnippet } = await import("./chart-examples.mjs");
+      const match = findChartExample(parsed.library || parsed.id, parsed.example || null);
+      if (!match) {
+        return {
+          ref: parsed.ref,
+          kind: parsed.kind,
+          found: true,
+          name: parsed.id,
+          nextTools: LEGACY_TOOLS_MODE ? ["design_asset_list", "design_asset_importmap"] : ["design_assets"],
+          data: {
+            library: parsed.library || parsed.id,
+            note: "Bundled offline under /assets/<version>/starter/vendor/ and showcased at /components/charts.",
+          },
+        };
+      }
+      if (match.example) {
+        return {
+          ref: parsed.ref,
+          kind: parsed.kind,
+          found: true,
+          name: `${match.library.name} — ${match.example.title}`,
+          nextTools: LEGACY_TOOLS_MODE ? ["design_asset_list", "design_asset_importmap"] : ["design_assets"],
+          data: {
+            library: match.library.id,
+            libraryName: match.library.name,
+            package: match.library.pkg,
+            example: match.example.slug,
+            title: match.example.title,
+            category: match.example.category,
+            description: match.example.description,
+            code: buildChartSnippet(match.example),
+            note: "Bundled offline under /assets/<version>/starter/vendor/ and showcased at /components/charts.",
+          },
+        };
+      }
       return {
         ref: parsed.ref,
         kind: parsed.kind,
         found: true,
-        name: parsed.id,
+        name: match.library.name,
         nextTools: LEGACY_TOOLS_MODE ? ["design_asset_list", "design_asset_importmap"] : ["design_assets"],
         data: {
-          library: parsed.id,
+          library: match.library.id,
+          libraryName: match.library.name,
+          package: match.library.pkg,
+          examples: match.examples.map((e) => ({
+            ref: `designer:chart:${e.lib}:${e.slug}`,
+            title: e.title,
+            category: e.category,
+            description: e.description,
+          })),
           note: "Bundled offline under /assets/<version>/starter/vendor/ and showcased at /components/charts.",
         },
       };
@@ -2631,11 +2701,20 @@ async function resolveOneRef(rawRef) {
       };
     }
     case "compare": {
+      const c = await findHubConcept(parsed.id);
+      if (!c) {
+        return {
+          ref: parsed.ref,
+          kind: parsed.kind,
+          found: false,
+          error: `Concept '${parsed.id}' not found. design_kit_list with kit:'concepts' lists the ${(await getUnifiedComponentsHub()).concepts?.length || 0} concepts.`,
+        };
+      }
       return {
         ref: parsed.ref,
         kind: parsed.kind,
         found: true,
-        name: `Generic component: ${parsed.id}`,
+        name: c.name,
         nextTools: LEGACY_TOOLS_MODE
           ? [
               "design_heroui_search",
@@ -2644,8 +2723,15 @@ async function resolveOneRef(rawRef) {
               "design_baseui_search",
               "design_uikit_search",
             ]
-          : ["design_kit_search"],
-        data: { concept: parsed.id, galleryRoute: `/components/compare/${parsed.id}` },
+          : ["design_kit_code", "design_kit_search"],
+        data: {
+          concept: c.slug,
+          category: c.category,
+          libCount: c.libCount,
+          liveCount: c.liveCount,
+          implementations: c.implementations.map(conceptImplRow),
+          galleryRoute: `/components/compare/${c.slug}`,
+        },
       };
     }
     default:
@@ -2779,8 +2865,89 @@ const KIT_ALIASES = {
 };
 function normalizeKitId(raw) {
   if (typeof raw !== "string") return "";
-  const s = raw.trim().toLowerCase();
+  // Hub library ids are "uikit:<kit>"; accept them so ids round-trip.
+  const s = raw.trim().toLowerCase().replace(/^uikit:/, "");
   return KIT_ALIASES[s] || s;
+}
+
+// Kit id <-> hub library id. Hub items for the UI kits carry "uikit:<kit>".
+function hubLibId(kit) {
+  return UIKIT_IDS.includes(kit) ? `uikit:${kit}` : kit;
+}
+function kitIdFromLib(lib) {
+  return String(lib || "").replace(/^uikit:/, "");
+}
+
+// item.id -> canonical concept slug, built once per hub. Uses the same
+// resolveConcept() as the gallery comparator so "modal" finds dialogs.
+let cachedItemConcepts = null;
+async function hubItemConcepts() {
+  if (cachedItemConcepts) return cachedItemConcepts;
+  const [hub, { resolveConcept }] = await Promise.all([getUnifiedComponentsHub(), loadComponentsIndex()]);
+  cachedItemConcepts = new Map();
+  for (const it of hub.items || []) {
+    const c = resolveConcept(it.slug, it.name);
+    if (c) cachedItemConcepts.set(it.id, c);
+  }
+  return cachedItemConcepts;
+}
+
+const HUB_DESC_MAX = 160;
+// Summary row for one hub item. Gallery-only fields (previewUrl, thumb,
+// href, variantCount) stay behind detail: "full".
+function hubRow(it, concepts, { detail, withKit = true } = {}) {
+  const concept = concepts.get(it.id) || null;
+  if (detail === "full") return { ...it, kit: kitIdFromLib(it.lib), concept };
+  const row = { slug: it.slug, ref: it.ref || null, name: it.name };
+  if (withKit) row.kit = kitIdFromLib(it.lib);
+  row.category = it.category || null;
+  if (it.kind) row.kind = it.kind;
+  if (withKit) {
+    row.stack = it.stack || null;
+    row.styling = it.styling || null;
+  }
+  row.previewable = Boolean(it.previewable);
+  if (concept) row.concept = concept;
+  if (it.desc) row.desc = it.desc.length > HUB_DESC_MAX ? `${it.desc.slice(0, HUB_DESC_MAX - 3).trimEnd()}...` : it.desc;
+  return row;
+}
+
+function countCategories(items) {
+  const counts = new Map();
+  for (const it of items) counts.set(it.category || "Uncategorized", (counts.get(it.category || "Uncategorized") || 0) + 1);
+  return [...counts].map(([name, count]) => ({ name, count })).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+}
+
+function pageRows(rows, args, defLimit = UIKIT_PAGE_ROWS) {
+  const limit = asLimit(args.limit, defLimit, UIKIT_MAX_ROWS);
+  const offset = asLimit(args.offset, 0, 1_000_000, 0, "offset");
+  if (offset > 0 && offset >= rows.length) {
+    throw new Error(`offset ${offset} is past the end of the list (${rows.length} rows)`);
+  }
+  const page = rows.slice(offset, offset + limit);
+  return {
+    total: rows.length,
+    offset,
+    limit,
+    returned: page.length,
+    ...(offset + page.length < rows.length && { nextOffset: offset + page.length }),
+    page,
+  };
+}
+
+// Resolve a concept argument ("modal", "date picker", "dialog") to a hub
+// concept, or null.
+async function findHubConcept(raw) {
+  const hub = await getUnifiedComponentsHub();
+  const { resolveConcept } = await loadComponentsIndex();
+  const q = String(raw || "").trim().toLowerCase();
+  if (!q) return null;
+  const slug = resolveConcept(q, q) || resolveConcept(q.replace(/\s+/g, ""), "") || q.replace(/\s+/g, "-");
+  return (hub.concepts || []).find((c) => c.slug === slug) || null;
+}
+
+function conceptImplRow(im) {
+  return { kit: kitIdFromLib(im.lib), slug: im.slug, ref: im.ref || null, name: im.name, previewable: Boolean(im.previewable) };
 }
 
 async function handleUnifiedSearch(args = {}) {
@@ -2957,109 +3124,232 @@ async function handleMarkdownCheck(args = {}) {
 
 async function handleKitList(args = {}) {
   const kit = normalizeKitId(optionalString(args.kit, "kit"));
-  if (!kit) {
-    const hub = await getUnifiedComponentsHub();
-    const uiSdk = await listUiSdkDocs().catch(() => ({ total: 0 }));
-    const kits = (hub.libraries || []).map((l) => ({
-      kit: l.id,
-      name: l.name,
-      stack: l.stack,
-      styling: l.styling,
-      count: l.count,
-      previewable: Boolean(l.previewable),
-    }));
+  const detail = asEnum(args.detail, "detail", DETAIL_LEVELS) || "summary";
+  const hub = await getUnifiedComponentsHub();
+  if (!kit || kit === "uikits") {
+    const uiSdk = kit ? { total: 0 } : await listUiSdkDocs().catch(() => ({ total: 0 }));
+    const kits = (hub.libraries || [])
+      .filter((l) => !kit || String(l.id).startsWith("uikit:"))
+      .map((l) => ({
+        kit: kitIdFromLib(l.id),
+        name: l.name,
+        stack: l.stack,
+        styling: l.styling,
+        count: l.count,
+        previewable: Boolean(l.previewable),
+      }));
     if (uiSdk?.total) {
       kits.push({ kit: "ui-sdk", name: "@ui-sdk/* Docs", stack: "React / Web", styling: "Headless", count: uiSdk.total, previewable: false });
     }
-    return { totalKits: kits.length, totalComponents: hub.total || 0, kits };
-  }
-  if (kit === "heroui") return handleHeroUiList();
-  if (kit === "mantine") return handleMantineList();
-  if (kit === "daisyui") return handleDaisyuiList();
-  if (kit === "baseui") return handleBaseUiList(args);
-  if (kit === "ui-sdk") return listUiSdkDocs();
-  if (UIKIT_IDS.includes(kit)) return handleUikitList({ kit, offset: args.offset, limit: args.limit });
-  const { LIBRARY_META } = await loadComponentsIndex();
-  if (LIBRARY_META[kit]) {
-    const hub = await getUnifiedComponentsHub();
-    const items = (hub.items || []).filter((it) => it.library === kit);
-    const limit = asLimit(args.limit, UIKIT_PAGE_ROWS, UIKIT_MAX_ROWS);
-    const offset = asLimit(args.offset, 0, 100_000, 0, "offset");
-    const page = items.slice(offset, offset + limit);
     return {
-      kit,
-      name: LIBRARY_META[kit].name,
-      total: items.length,
-      offset,
-      returned: page.length,
-      ...(offset + page.length < items.length && { nextOffset: offset + page.length }),
-      items: page,
+      totalKits: kits.length,
+      totalComponents: hub.totals?.items || 0,
+      concepts: hub.totals?.concepts || 0,
+      kits,
+      next: "Pass kit to page one library; kit:'concepts' lists cross-library concepts.",
     };
   }
-  throw new Error(`Unknown kit '${kit}'. Run design_kit_list without kit to list all available kits.`);
+  if (kit === "concepts" || kit === "compare") {
+    const rows = (hub.concepts || []).map((c) => ({
+      slug: c.slug,
+      ref: `designer:compare:${c.slug}`,
+      name: c.name,
+      category: c.category,
+      libCount: c.libCount,
+      liveCount: c.liveCount,
+      kits: c.implementations.map((im) => kitIdFromLib(im.lib)),
+    }));
+    const { page, ...paging } = pageRows(rows, args, 50);
+    return { kit: "concepts", ...paging, concepts: page };
+  }
+  if (kit === "ui-sdk") return listUiSdkDocs();
+
+  const lib = hubLibId(kit);
+  const meta = (hub.libraries || []).find((l) => l.id === lib);
+  if (!meta) throw new Error(`Unknown kit '${kit}'. Run design_kit_list without kit to list all available kits.`);
+  const items = (hub.items || []).filter((it) => it.lib === lib);
+  const concepts = await hubItemConcepts();
+  const { page, ...paging } = pageRows(items, args);
+  const out = {
+    kit,
+    name: meta.name,
+    stack: meta.stack,
+    styling: meta.styling,
+    ...paging,
+    categories: countCategories(items),
+    items: page.map((it) => hubRow(it, concepts, { detail, withKit: false })),
+  };
+  // Kit-specific extras the hub rows do not carry.
+  if (kit === "heroui" || kit === "baseui") {
+    const cat = await (kit === "heroui" ? readHeroUiCatalog() : readBaseUiCatalog()).catch(() => null);
+    if (cat?.guides?.length) out.guides = cat.guides.map((g) => ({ slug: g.slug, name: g.name || g.title || g.slug }));
+  } else if (kit === "daisyui") {
+    const cat = await readDaisyuiCatalog().catch(() => null);
+    if (cat?.themes?.length) out.themes = cat.themes.map((t) => (typeof t === "string" ? t : t.name || t.id));
+  } else if (UIKIT_IDS.includes(kit)) {
+    const cat = await readUikitCatalog(kit).catch(() => null);
+    if (cat) {
+      out.license = cat.license?.spdx || null;
+      if (cat.note) out.note = cat.note;
+      if (cat.pointer) out.pointer = cat.pointer;
+    }
+  }
+  return out;
 }
 
+// Which narrowing arguments each kit's own searcher understands. Anything
+// else routes to the cross-library hub search, which handles section,
+// stack, styling, previewable, and concept for every kit.
+const NATIVE_SEARCH_ARGS = {
+  heroui: ["kind"],
+  baseui: ["kind"],
+  mantine: ["section"],
+  daisyui: ["section"],
+  gradientdeck: ["section"],
+  uikit: ["kind"],
+};
+
 async function handleKitSearch(args = {}) {
-  const query = optionalString(args.query, "query");
+  const query = optionalString(args.query, "query").trim();
   const kit = normalizeKitId(optionalString(args.kit, "kit"));
   const limit = asLimit(args.limit, 20, 100);
+  const section = optionalString(args.section, "section").trim();
+  const kind = optionalString(args.kind, "kind").trim();
+  const stack = optionalString(args.stack, "stack").trim().toLowerCase();
+  const styling = optionalString(args.styling, "styling").trim().toLowerCase();
+  const conceptArg = optionalString(args.concept, "concept").trim();
+  const detail = asEnum(args.detail, "detail", DETAIL_LEVELS) || "summary";
+  if (args.previewable !== undefined && typeof args.previewable !== "boolean") throw new Error("previewable must be a boolean");
+  const hubFilters = Boolean(stack || styling || conceptArg || args.previewable !== undefined);
 
   if (kit === "ui-sdk") {
+    if (hubFilters) throw new Error("ui-sdk is docs-only: stack, styling, previewable, and concept do not apply. Use query and section.");
     const idx = await listUiSdkDocs();
     if (!idx.total) return { available: false, note: uiSdkUnavailableNote() };
     return searchUiSdkDocs({ query, section: asEnum(args.section, "section", DOC_SECTIONS) ?? "", limit });
   }
-  if (kit === "heroui") {
-    const cat = await readHeroUiCatalog();
-    if (!cat.components?.length) return { available: false, note: herouiUnavailableNote() };
-    return searchHeroUiDocs({ query, kind: asEnum(args.kind, "kind", DOC_KINDS) ?? "", limit });
-  }
-  if (kit === "mantine") {
-    const cat = await readMantineCatalog();
-    if (!cat.components?.length) return { available: false, note: mantineUnavailableNote() };
-    return searchMantine({ query, category: optionalString(args.section, "section"), limit });
-  }
-  if (kit === "daisyui") {
-    const cat = await readDaisyuiCatalog();
-    if (!cat.components?.length) return { available: false, note: daisyuiUnavailableNote() };
-    const res = await searchDaisyui({ query, group: optionalString(args.section, "section"), limit });
-    if (Array.isArray(res.results)) res.results = res.results.map(({ classes: _c, ...row }) => row);
-    return res;
-  }
-  if (kit === "baseui") {
-    const cat = await readBaseUiCatalog();
-    if (!cat.components?.length) return { available: false, note: baseUiUnavailableNote() };
-    return searchBaseUiDocs({ query, kind: asEnum(args.kind, "kind", DOC_KINDS) ?? "", limit });
-  }
-  if (kit === "gradientdeck") {
-    return handleComponentSearch({ query, category: optionalString(args.section, "section"), limit });
-  }
-  if (kit && UIKIT_IDS.includes(kit)) {
+
+  const nativeKey = UIKIT_IDS.includes(kit) ? "uikit" : kit;
+  const supported = NATIVE_SEARCH_ARGS[nativeKey];
+  const usesNative = supported && !hubFilters && args.offset === undefined && detail === "summary" &&
+    (!section || supported.includes("section")) && (!kind || supported.includes("kind"));
+  if (usesNative) {
+    if (kit === "heroui") {
+      const cat = await readHeroUiCatalog();
+      if (!cat.components?.length) return { available: false, note: heroUiUnavailableNote() };
+      return searchHeroUiDocs({ query, kind: asEnum(args.kind, "kind", DOC_KINDS) ?? "", limit });
+    }
+    if (kit === "mantine") {
+      const cat = await readMantineCatalog();
+      if (!cat.components?.length) return { available: false, note: mantineUnavailableNote() };
+      return searchMantine({ query, category: section, limit });
+    }
+    if (kit === "daisyui") {
+      const cat = await readDaisyuiCatalog();
+      if (!cat.components?.length) return { available: false, note: daisyuiUnavailableNote() };
+      const res = await searchDaisyui({ query, group: section, limit });
+      if (Array.isArray(res.results)) res.results = res.results.map(({ classes: _c, themes: _t, ...row }) => row);
+      return res;
+    }
+    if (kit === "baseui") {
+      const cat = await readBaseUiCatalog();
+      if (!cat.components?.length) return { available: false, note: baseUiUnavailableNote() };
+      return searchBaseUiDocs({ query, kind: asEnum(args.kind, "kind", DOC_KINDS) ?? "", limit });
+    }
+    if (kit === "gradientdeck") {
+      return handleComponentSearch({ query, category: section, limit });
+    }
     const idx = await readUikitsIndex();
     if (!idx.kits?.length) return { available: false, note: uikitsUnavailableNote() };
     return searchUikits({ query, kit, kind: asEnum(args.kind, "kind", UIKIT_KINDS) ?? "", limit });
   }
 
+  // ---- cross-library hub search
   const hub = await getUnifiedComponentsHub();
+  const concepts = await hubItemConcepts();
   let pool = hub.items || [];
-  if (kit) pool = pool.filter((it) => it.library === kit);
-  if (args.section) {
-    const sec = args.section.toLowerCase();
+  if (kit === "uikits") {
+    pool = pool.filter((it) => String(it.lib).startsWith("uikit:"));
+  } else if (kit) {
+    const lib = hubLibId(kit);
+    if (!(hub.libraries || []).some((l) => l.id === lib)) {
+      throw new Error(`Unknown kit '${kit}'. Run design_kit_list without kit to list all available kits.`);
+    }
+    pool = pool.filter((it) => it.lib === lib);
+  }
+  if (kind) {
+    // Only UI-kit items carry a kind; every other hub item is a component.
+    pool = pool.filter((it) => (it.kind || "component") === kind.toLowerCase());
+  }
+  if (section) {
+    const sec = section.toLowerCase();
     pool = pool.filter((it) => String(it.category || "").toLowerCase().includes(sec));
   }
-  const terms = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  const matches = terms.length
-    ? pool.filter((it) => {
-        const hay = `${it.name} ${it.slug} ${it.library} ${it.category || ""} ${it.concept || ""} ${it.summary || ""}`.toLowerCase();
-        return terms.every((t) => hay.includes(t));
-      })
-    : pool;
+  if (stack) pool = pool.filter((it) => String(it.stack || "").toLowerCase().includes(stack));
+  if (styling) pool = pool.filter((it) => String(it.styling || "").toLowerCase().includes(styling));
+  if (args.previewable !== undefined) pool = pool.filter((it) => Boolean(it.previewable) === args.previewable);
+  if (conceptArg) {
+    const c = await findHubConcept(conceptArg);
+    if (!c) throw new Error(`Unknown concept '${conceptArg}'. Run design_kit_list with kit:'concepts' for the list.`);
+    pool = pool.filter((it) => concepts.get(it.id) === c.slug);
+  }
+
+  const { resolveConcept } = await loadComponentsIndex();
+  const q = query.toLowerCase();
+  const terms = q.split(/\s+/).filter(Boolean);
+  // Synonyms: a term (or the whole query) that names a concept also matches
+  // items of that concept, so "modal" finds dialogs and "date picker"
+  // finds calendars.
+  const termConcepts = terms.map((t) => resolveConcept(t, t));
+  const queryConcept = terms.length > 1 ? resolveConcept(q, q) || resolveConcept(q.replace(/\s+/g, ""), "") : null;
+  const scored = [];
+  pool.forEach((it, index) => {
+    const name = String(it.name || "").toLowerCase();
+    const slug = String(it.slug || "").toLowerCase();
+    const concept = concepts.get(it.id) || null;
+    if (!terms.length) {
+      scored.push({ it, index, score: 0 });
+      return;
+    }
+    const hay = `${name} ${slug} ${it.lib} ${String(it.libName || "").toLowerCase()} ${String(it.category || "").toLowerCase()} ${String(it.desc || "").toLowerCase()} ${concept || ""} ${String(it.stack || "").toLowerCase()} ${String(it.styling || "").toLowerCase()}`;
+    const byConcept = queryConcept && concept === queryConcept;
+    const termsOk = terms.every((t, i) => hay.includes(t) || (termConcepts[i] && concept === termConcepts[i]));
+    if (!termsOk && !byConcept) return;
+    // Terms that name the library ("heroui button") filter, but do not
+    // count against the name match.
+    const libText = `${it.lib} ${String(it.libName || "").toLowerCase()}`;
+    const nameTerms = terms.filter((t) => !libText.includes(t));
+    const nq = nameTerms.join(" ");
+    let score = 10;
+    if (nq && (name === nq || slug === nq || slug === nq.replace(/\s+/g, "-"))) score = 100;
+    else if (nq && (name.startsWith(nq) || slug.startsWith(nq))) score = 60;
+    else if (nameTerms.length && nameTerms.every((t) => name.includes(t) || slug.includes(t))) score = 40;
+    else if (byConcept || termConcepts.some((c) => c && c === concept)) score = 30;
+    if (it.previewable) score += 1;
+    scored.push({ it, index, score });
+  });
+  // Rank by score, then spread libraries: the nth hit from one library sorts
+  // after the first hit from every other library in the same score band.
+  scored.sort((a, b) => b.score - a.score || a.index - b.index);
+  const seen = new Map();
+  for (const s of scored) {
+    const key = `${s.score}|${s.it.lib}`;
+    s.nth = seen.get(key) || 0;
+    seen.set(key, s.nth + 1);
+  }
+  scored.sort((a, b) => b.score - a.score || a.nth - b.nth || a.index - b.index);
+
+  const { page, ...paging } = pageRows(scored, { offset: args.offset, limit }, 20);
+  const filters = Object.fromEntries(
+    Object.entries({ section, kind, stack, styling, concept: conceptArg, previewable: args.previewable }).filter(([, v]) => v !== "" && v !== undefined),
+  );
   return {
     query,
     ...(kit ? { kit } : {}),
-    total: matches.length,
-    returned: Math.min(limit, matches.length),
-    results: matches.slice(0, limit),
+    ...(Object.keys(filters).length ? { filters } : {}),
+    ...(queryConcept || termConcepts.some(Boolean) ? { expandedConcepts: [...new Set([queryConcept, ...termConcepts].filter(Boolean))] } : {}),
+    ...paging,
+    results: page.map((s) => hubRow(s.it, concepts, { detail })),
   };
 }
 
@@ -3119,12 +3409,22 @@ async function handleKitCode(args = {}) {
     const groups = frontend?.tailwindGroups?.(kit) || [];
     const group = groups.find((g) => g.slug === item);
     if (!group) throw new Error(`Unknown ${kit} group '${item}'. Run design_kit_list with kit:'${kit}'.`);
+    // Manifest groups carry name + variants (not title + items); reading the
+    // wrong keys returned examples: [] for every group.
+    // variant narrows to one example: the largest HyperUI groups exceed the reply limit whole.
+    let picked = group.variants || [];
+    if (args.variant) {
+      picked = picked.filter((v) => v.id === String(args.variant));
+      if (!picked.length) {
+        throw new Error(`Unknown variant '${args.variant}' in ${kit} group '${item}'. Variants: ${(group.variants || []).map((v) => v.id).join(", ")}.`);
+      }
+    }
     const examples = [];
-    for (const ex of (group.items || []).slice(0, 10)) {
+    for (const ex of picked.slice(0, 10)) {
       const code = await frontend.tailwindExample(ex).catch(() => null);
       examples.push({ id: ex.id, title: ex.title || ex.id, code });
     }
-    return { kit, slug: group.slug, title: group.title, examples };
+    return { kit, slug: group.slug, title: group.name || group.slug, examples };
   }
   throw new Error(`No code/source endpoint for kit '${kit}'.`);
 }

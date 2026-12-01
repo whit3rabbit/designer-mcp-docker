@@ -10,6 +10,7 @@
 
 import { shellHead, shellStyle, nav } from "./ui.mjs";
 import { componentsSubnav } from "./components-ui.mjs";
+import { CHART_LIBRARIES, CHART_CATEGORIES, CHART_EXAMPLES, buildChartSnippet } from "./chart-examples.mjs";
 
 const esc = (s) =>
   String(s ?? "")
@@ -337,11 +338,97 @@ export function chartsBrowserHtml({ manifest, counts = {} }) {
   const tabJs = assetUrl(manifest, "vendor/tabulator.min.js");
   const tabCss = assetUrl(manifest, "css/tabulator.min.css");
 
-  const vChart = pkgVersion(manifest, "chart.js");
-  const vEcharts = pkgVersion(manifest, "echarts");
-  const vApex = pkgVersion(manifest, "apexcharts");
-  const vD3 = pkgVersion(manifest, "d3");
-  const vTab = pkgVersion(manifest, "tabulator-tables");
+  const assets = { chartJs, echartsJs, apexJs, apexCss, d3Js, tabJs, tabCss };
+  const libMeta = new Map(
+    CHART_LIBRARIES.map((l) => [l.id, { ...l, version: pkgVersion(manifest, l.pkg) }])
+  );
+  const libCounts = CHART_LIBRARIES.map((l) => ({
+    ...l,
+    version: pkgVersion(manifest, l.pkg),
+    count: CHART_EXAMPLES.filter((e) => e.lib === l.id).length,
+  }));
+
+  const cardsHtml = CHART_EXAMPLES.map((ex) => {
+    const lib = libMeta.get(ex.lib);
+    const cat = CHART_CATEGORIES.find((c) => c.id === ex.category);
+    const badgeText = lib ? `${lib.name}${lib.version ? " " + lib.version : ""}` : ex.lib;
+    const mcpRef = `designer:chart:${ex.lib}:${ex.slug}`;
+    const mcpLabel = `${lib?.name || ex.lib}: ${ex.title}`;
+    const stageHtml = ex.lib === "chartjs"
+      ? `<div class="viz-canvas-wrap"><canvas id="${esc(ex.domId)}"></canvas></div>`
+      : ex.lib === "tabulator"
+      ? `<div id="${esc(ex.domId)}"></div>`
+      : `<div id="${esc(ex.domId)}" style="width:100%;height:245px"></div>`;
+    const snippet = buildChartSnippet(ex, assets);
+    const searchBlob = `${ex.title} ${ex.chartType || ""} ${ex.description} ${ex.docNote || ""} ${lib?.name || ex.lib} ${cat?.label || ex.category}`.toLowerCase();
+
+    return `
+    <section class="viz-card${ex.fullWidth ? " viz-full" : ""}" data-lib="${esc(ex.lib)}" data-cat="${esc(ex.category)}" data-search="${esc(searchBlob)}">
+      <div class="viz-head">
+        <div class="viz-title-wrap">
+          <strong>${esc(ex.title)}</strong>
+          <span class="viz-cat">${esc(cat?.label || ex.category)}</span>
+          ${ex.chartType ? `<code class="viz-type">${esc(ex.chartType)}</code>` : ""}
+        </div>
+        <div class="viz-head-actions">
+          <span class="viz-badge">${esc(badgeText)}</span>
+          <button type="button" class="mcp-send-btn compact" data-mcp-ref="${esc(mcpRef)}" data-mcp-label="${esc(mcpLabel)}">+ MCP</button>
+        </div>
+      </div>
+      <p class="viz-desc">${esc(ex.description)}</p>
+      <div class="viz-stage">${stageHtml}</div>
+      <div class="viz-foot">
+        <div class="viz-foot-bar">
+          <details class="viz-details">
+            <summary>Source code &amp; docs</summary>
+            ${ex.docNote ? `<p class="viz-doc-note">${esc(ex.docNote)}</p>` : ""}
+            <pre><code>${esc(snippet)}</code></pre>
+          </details>
+          <button type="button" class="cdn-btn viz-copy" data-copy-id="${esc(ex.id)}">Copy code</button>
+        </div>
+      </div>
+    </section>`;
+  }).join("");
+
+  const libDocsHtml = libCounts.map((l) => `
+    <article class="viz-doc-card" data-doc-lib="${esc(l.id)}">
+      <div class="viz-doc-head">
+        <strong>${esc(l.name)}${l.version ? ` <span class="viz-badge">v${esc(l.version)}</span>` : ""}</strong>
+        <button type="button" class="mcp-send-btn compact" data-mcp-ref="designer:chart:${esc(l.id)}" data-mcp-label="${esc(l.name)} (all examples)">+ MCP Library</button>
+      </div>
+      <p class="viz-doc-summary">${esc(l.summary)}</p>
+      <pre class="viz-doc-init"><code>${esc(l.initPattern)}</code></pre>
+      <div class="viz-doc-types">
+        ${l.allTypes.map((t) => `<button type="button" class="viz-type-chip" data-doc-type="${esc(t)}" data-doc-owner="${esc(l.id)}">${esc(t)}</button>`).join("")}
+      </div>
+      <ul class="viz-doc-tips">
+        ${l.docTips.map((tip) => `<li>${esc(tip)}</li>`).join("")}
+      </ul>
+    </article>
+  `).join("");
+
+  const libPills = [
+    `<button type="button" class="cdn-pill" data-viz-lib="" aria-pressed="true">All (${CHART_EXAMPLES.length})</button>`,
+    ...libCounts.map(
+      (l) => `<button type="button" class="cdn-pill" data-viz-lib="${esc(l.id)}" aria-pressed="false">${esc(l.name)} (${l.count})</button>`
+    ),
+  ].join("");
+
+  const catOptions = [
+    `<option value="">All chart types</option>`,
+    ...CHART_CATEGORIES.map((c) => `<option value="${esc(c.id)}">${esc(c.label)}</option>`),
+  ].join("");
+
+  const runnerEntries = CHART_EXAMPLES.map((ex) => {
+    const wrappedBody = ex.lib === "apexcharts"
+      ? ex.initJs
+          .replace(/new ApexCharts\(/, "var __apx = new ApexCharts(")
+          .replace(/\)\.render\(\);?\s*$/, "); __apx.render(); return __apx;")
+      : ex.lib === "tabulator"
+      ? ex.initJs.replace(/new Tabulator\(/, "return new Tabulator(")
+      : ex.initJs;
+    return `${JSON.stringify(ex.id)}: { lib: ${JSON.stringify(ex.lib)}, domId: ${JSON.stringify(ex.domId)}, run: function(el, theme) {\n${wrappedBody}\n} }`;
+  }).join(",\n");
 
   return `<!doctype html>
 <html lang="en">
@@ -353,23 +440,66 @@ ${shellHead(CDN_STYLE_LINK)}
 ${apexCss ? `<link rel="stylesheet" href="${esc(apexCss)}">` : ""}
 ${tabCss ? `<link rel="stylesheet" href="${esc(tabCss)}">` : ""}
 <style>
+.viz-filters { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .viz-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 16px; }
 .viz-card {
   display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 12px;
   background: var(--panel); overflow: hidden;
 }
+.viz-card[hidden] { display: none; }
 .viz-head {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
   padding: 12px 14px; border-bottom: 1px solid var(--line); background: var(--panel2);
 }
+.viz-title-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; min-width: 0; }
 .viz-head strong { font-size: 14.5px; color: var(--strong); }
+.viz-cat { font-size: 11px; padding: 2px 7px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--muted); }
+.viz-type { font-size: 11px; padding: 2px 6px; border-radius: 6px; border: 1px solid var(--line); background: var(--code-bg); color: var(--code-fg); font-family: var(--mono); }
+.viz-doc-note { margin: 8px 0 0; font-size: 12px; color: var(--fg); line-height: 1.45; }
+.viz-docs-wrap { margin-bottom: 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 10px 14px; }
+.viz-docs-wrap summary { cursor: pointer; font-weight: 600; font-size: 13px; color: var(--strong); user-select: none; }
+.viz-docs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 12px; margin-top: 12px; }
+.viz-doc-card { border: 1px solid var(--line); border-radius: 10px; background: var(--panel2); padding: 12px; }
+.viz-doc-card[hidden] { display: none; }
+.viz-doc-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+.viz-doc-head strong { font-size: 13.5px; color: var(--strong); display: flex; align-items: center; gap: 6px; }
+.viz-doc-summary { margin: 0 0 8px; font-size: 12px; color: var(--muted); line-height: 1.45; }
+.viz-doc-init { margin: 0 0 8px; padding: 7px 9px; border-radius: 7px; border: 1px solid var(--line); background: var(--code-bg); color: var(--code-fg); font-family: var(--mono); font-size: 11px; overflow-x: auto; }
+.viz-doc-types { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px; }
+.viz-type-chip { font-size: 11px; font-family: var(--mono); padding: 2px 7px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); cursor: pointer; }
+.viz-type-chip:hover { border-color: var(--accent); color: var(--strong); }
+.viz-doc-tips { margin: 0; padding-left: 16px; font-size: 11.5px; color: var(--muted); line-height: 1.5; }
+.viz-head-actions { display: flex; gap: 6px; align-items: center; }
 .viz-badge { font-size: 11px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--accent-line); background: var(--accent-bg); color: var(--strong); font-family: var(--mono); }
-.viz-stage { padding: 14px; min-height: 270px; position: relative; }
-.viz-stage canvas { max-height: 250px; }
-.viz-foot { padding: 10px 14px; border-top: 1px solid var(--line); font-size: 12px; }
-.viz-foot summary { cursor: pointer; color: var(--muted); font-weight: 550; }
-.viz-foot pre { background: var(--code-bg); color: var(--code-fg); border: 1px solid var(--line); border-radius: 8px; padding: 10px; overflow-x: auto; font-size: 11.5px; margin: 8px 0 0; font-family: var(--mono); }
+.viz-desc { margin: 0; padding: 10px 14px 0; font-size: 12.5px; color: var(--muted); }
+.viz-stage { padding: 12px 14px 14px; min-height: 268px; position: relative; }
+.viz-canvas-wrap { position: relative; width: 100%; height: 245px; }
+.viz-foot { padding: 10px 14px; border-top: 1px solid var(--line); font-size: 12px; background: var(--panel2); }
+.viz-foot-bar { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.viz-details { flex: 1 1 auto; min-width: 0; }
+.viz-foot summary { cursor: pointer; color: var(--muted); font-weight: 550; line-height: 28px; user-select: none; }
+.viz-foot pre { background: var(--code-bg); color: var(--code-fg); border: 1px solid var(--line); border-radius: 8px; padding: 10px; overflow-x: auto; font-size: 11.5px; margin: 8px 0 0; font-family: var(--mono); max-height: 260px; }
+.viz-copy { flex: 0 0 auto; }
 .viz-full { grid-column: 1 / -1; }
+.viz-empty { padding: 36px 20px; text-align: center; border: 1px dashed var(--line); border-radius: 12px; color: var(--muted); }
+.viz-empty[hidden] { display: none; }
+
+/* Theme-aware overrides for ApexCharts & Tabulator in light/dark mode */
+.apexcharts-tooltip { background: var(--panel2) !important; color: var(--fg) !important; border-color: var(--line) !important; }
+.apexcharts-tooltip-title { background: var(--panel) !important; border-bottom-color: var(--line) !important; color: var(--strong) !important; }
+.apexcharts-text, .apexcharts-legend-text { color: var(--fg) !important; fill: var(--muted) !important; }
+.tabulator { background: var(--panel) !important; border: 1px solid var(--line) !important; color: var(--fg) !important; border-radius: 8px; }
+.tabulator .tabulator-header { background: var(--panel2) !important; border-bottom: 1px solid var(--line) !important; color: var(--strong) !important; }
+.tabulator .tabulator-header .tabulator-col { background: var(--panel2) !important; border-right-color: var(--line) !important; }
+.tabulator .tabulator-header .tabulator-col input { background: var(--panel) !important; color: var(--fg) !important; border: 1px solid var(--line) !important; border-radius: 4px; padding: 3px 6px; }
+.tabulator .tabulator-tableholder .tabulator-table { background: var(--panel) !important; color: var(--fg) !important; }
+.tabulator-row { background: var(--panel) !important; border-bottom: 1px solid var(--line) !important; color: var(--fg) !important; }
+.tabulator-row.tabulator-row-even { background: var(--panel2) !important; }
+.tabulator-row.tabulator-selectable:hover { background: var(--accent-bg) !important; }
+.tabulator .tabulator-cell { border-right-color: var(--line) !important; }
+.tabulator .tabulator-footer { background: var(--panel2) !important; border-top: 1px solid var(--line) !important; color: var(--muted) !important; }
+.tabulator .tabulator-footer .tabulator-page { background: var(--panel) !important; color: var(--fg) !important; border: 1px solid var(--line) !important; }
+.tabulator .tabulator-footer .tabulator-page.active { background: var(--accent-bg) !important; border-color: var(--accent-line) !important; color: var(--strong) !important; }
 </style>
 </head>
 <body>
@@ -377,49 +507,27 @@ ${nav("charts")}
 ${componentsSubnav("charts", counts)}
 <main class="cdn-wrap">
   <h1>Charts &amp; Data Visualization</h1>
-  <p class="cdn-lead">Live interactive charts and data tables powered directly by the cached offline vendor bundles under <code>/assets/</code> — zero CDN requests, ready to embed in dashboards and prototypes.</p>
+  <p class="cdn-lead">${CHART_EXAMPLES.length} live interactive charts and data tables across ${CHART_LIBRARIES.length} libraries powered directly by the cached offline vendor bundles under <code>/assets/</code>. Filter by library or chart type, copy complete source code, or send any example to MCP.</p>
 
   ${chartJs ? `
-  <div class="viz-grid">
-    <section class="viz-card">
-      <div class="viz-head"><strong>Area &amp; Line Series</strong><div style="display:flex;gap:6px;align-items:center"><span class="viz-badge">Chart.js ${esc(vChart)}</span><button type="button" class="mcp-send-btn compact" data-mcp-ref="designer:chart:chartjs" data-mcp-label="Chart.js ${esc(vChart)}">+ MCP</button></div></div>
-      <div class="viz-stage"><canvas id="viz-chartjs"></canvas></div>
-      <div class="viz-foot"><details><summary>Offline embed snippet</summary><pre><code>&lt;script src="${esc(chartJs)}"&gt;&lt;/script&gt;
-&lt;canvas id="chart"&gt;&lt;/canvas&gt;
-&lt;script&gt;new Chart(document.getElementById('chart'), { type: 'line', data: { ... } });&lt;/script&gt;</code></pre></details></div>
-    </section>
-
-    <section class="viz-card">
-      <div class="viz-head"><strong>Multi-Series Bar &amp; Trend</strong><div style="display:flex;gap:6px;align-items:center"><span class="viz-badge">Apache ECharts ${esc(vEcharts)}</span><button type="button" class="mcp-send-btn compact" data-mcp-ref="designer:chart:echarts" data-mcp-label="Apache ECharts ${esc(vEcharts)}">+ MCP</button></div></div>
-      <div class="viz-stage"><div id="viz-echarts" style="width:100%;height:250px"></div></div>
-      <div class="viz-foot"><details><summary>Offline embed snippet</summary><pre><code>&lt;script src="${esc(echartsJs)}"&gt;&lt;/script&gt;
-&lt;div id="ec" style="height:260px"&gt;&lt;/div&gt;
-&lt;script&gt;echarts.init(document.getElementById('ec')).setOption({ ... });&lt;/script&gt;</code></pre></details></div>
-    </section>
-
-    <section class="viz-card">
-      <div class="viz-head"><strong>Smooth Area Sparkline</strong><div style="display:flex;gap:6px;align-items:center"><span class="viz-badge">ApexCharts ${esc(vApex)}</span><button type="button" class="mcp-send-btn compact" data-mcp-ref="designer:chart:apexcharts" data-mcp-label="ApexCharts ${esc(vApex)}">+ MCP</button></div></div>
-      <div class="viz-stage"><div id="viz-apex" style="width:100%;min-height:245px"></div></div>
-      <div class="viz-foot"><details><summary>Offline embed snippet</summary><pre><code>&lt;link rel="stylesheet" href="${esc(apexCss)}"&gt;
-&lt;script src="${esc(apexJs)}"&gt;&lt;/script&gt;
-&lt;script&gt;new ApexCharts(document.querySelector('#apex'), { chart: { type: 'area' }, ... }).render();&lt;/script&gt;</code></pre></details></div>
-    </section>
-
-    <section class="viz-card">
-      <div class="viz-head"><strong>Responsive SVG Bar Distribution</strong><div style="display:flex;gap:6px;align-items:center"><span class="viz-badge">D3.js ${esc(vD3)}</span><button type="button" class="mcp-send-btn compact" data-mcp-ref="designer:chart:d3" data-mcp-label="D3.js ${esc(vD3)}">+ MCP</button></div></div>
-      <div class="viz-stage"><div id="viz-d3" style="width:100%;height:250px"></div></div>
-      <div class="viz-foot"><details><summary>Offline embed snippet</summary><pre><code>&lt;script src="${esc(d3Js)}"&gt;&lt;/script&gt;
-&lt;script&gt;d3.select('#viz').append('svg')...&lt;/script&gt;</code></pre></details></div>
-    </section>
-
-    <section class="viz-card viz-full">
-      <div class="viz-head"><strong>Interactive Sortable Data Grid</strong><div style="display:flex;gap:6px;align-items:center"><span class="viz-badge">Tabulator ${esc(vTab)}</span><button type="button" class="mcp-send-btn compact" data-mcp-ref="designer:chart:tabulator" data-mcp-label="Tabulator ${esc(vTab)}">+ MCP</button></div></div>
-      <div class="viz-stage"><div id="viz-tabulator"></div></div>
-      <div class="viz-foot"><details><summary>Offline embed snippet</summary><pre><code>&lt;link rel="stylesheet" href="${esc(tabCss)}"&gt;
-&lt;script src="${esc(tabJs)}"&gt;&lt;/script&gt;
-&lt;script&gt;new Tabulator('#grid', { data: rows, layout: 'fitColumns', columns: [...] });&lt;/script&gt;</code></pre></details></div>
-    </section>
+  <div class="cdn-bar">
+    <div class="viz-filters" role="group" aria-label="Filter by chart library">
+      ${libPills}
+    </div>
+    <select id="viz-cat" aria-label="Filter by chart type">${catOptions}</select>
+    <input id="viz-q" type="search" placeholder="Search charts (e.g. bar, donut, scatter, gauge)…" aria-label="Search charts">
   </div>
+  <p class="cdn-count" id="viz-count">Showing ${CHART_EXAMPLES.length} of ${CHART_EXAMPLES.length} examples</p>
+
+  <details class="viz-docs-wrap" id="viz-docs">
+    <summary>Library Documentation &amp; Supported Chart Types (${CHART_LIBRARIES.length} libraries · click any type chip to filter)</summary>
+    <div class="viz-docs-grid">${libDocsHtml}</div>
+  </details>
+
+  <div class="viz-grid" id="viz-grid">
+    ${cardsHtml}
+  </div>
+  <div class="viz-empty" id="viz-empty" hidden>No charts match the current filter. <button type="button" class="cdn-btn" id="viz-reset" style="margin-left:8px">Reset filters</button></div>
 
   <script src="${esc(chartJs)}" defer></script>
   <script src="${esc(echartsJs)}" defer></script>
@@ -428,106 +536,222 @@ ${componentsSubnav("charts", counts)}
   <script src="${esc(tabJs)}" defer></script>
   <script>
   window.addEventListener('DOMContentLoaded', function(){
-    var muted = getComputedStyle(document.documentElement).getPropertyValue('--muted').trim() || '#64748b';
-    var line = getComputedStyle(document.documentElement).getPropertyValue('--line').trim() || '#334155';
+    var RUNNERS = {
+      ${runnerEntries}
+    };
+    var instances = {};
 
-    // 1. Chart.js
-    if (window.Chart) {
-      new Chart(document.getElementById('viz-chartjs'), {
-        type: 'line',
-        data: {
-          labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul'],
-          datasets: [
-            { label: 'Design Systems', data: [420, 680, 910, 1180, 1420, 1540, 1747], borderColor: '#6366f1', backgroundColor: 'rgba(99,102,241,0.16)', fill: true, tension: 0.35 },
-            { label: 'Live Components', data: [120, 340, 560, 890, 1210, 1490, 1620], borderColor: '#14b8a6', backgroundColor: 'rgba(20,184,166,0.12)', fill: true, tension: 0.35 }
-          ]
-        },
-        options: {
-          responsive: true, maintainAspectRatio: false,
-          plugins: { legend: { labels: { color: muted } } },
-          scales: { x: { ticks: { color: muted }, grid: { color: line } }, y: { ticks: { color: muted }, grid: { color: line } } }
+    function resolveCssColor(cssVar, fallback) {
+      try {
+        var probe = document.createElement('span');
+        probe.style.color = 'var(' + cssVar + ')';
+        probe.style.display = 'none';
+        document.body.appendChild(probe);
+        var val = getComputedStyle(probe).color;
+        probe.remove();
+        return val || fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function getTheme() {
+      var panel = resolveCssColor('--panel', '#ffffff');
+      var m = panel.match(/\\d+/g);
+      var lum = m ? (0.299 * Number(m[0]) + 0.587 * Number(m[1]) + 0.114 * Number(m[2])) : 255;
+      return {
+        dark: lum < 128,
+        fg: resolveCssColor('--fg', '#18181b'),
+        strong: resolveCssColor('--strong', '#09090b'),
+        muted: resolveCssColor('--muted', '#71717a'),
+        line: resolveCssColor('--line', '#e4e4e7'),
+        panel: panel,
+        panel2: resolveCssColor('--panel2', '#f4f4f5'),
+        accent: resolveCssColor('--accent', '#2563eb')
+      };
+    }
+
+    function destroyAll() {
+      Object.keys(instances).forEach(function(id){
+        var inst = instances[id];
+        if (!inst) return;
+        try {
+          if (inst.type === 'chartjs' && inst.ref && inst.ref.destroy) inst.ref.destroy();
+          else if (inst.type === 'echarts' && inst.ref && inst.ref.dispose) inst.ref.dispose();
+          else if (inst.type === 'apexcharts' && inst.ref && inst.ref.destroy) inst.ref.destroy();
+          else if (inst.type === 'tabulator' && inst.ref && inst.ref.destroy) inst.ref.destroy();
+        } catch (e) {}
+      });
+      instances = {};
+    }
+
+    function renderAll() {
+      destroyAll();
+      var theme = getTheme();
+      Object.keys(RUNNERS).forEach(function(id){
+        var spec = RUNNERS[id];
+        var el = document.getElementById(spec.domId);
+        if (!el) return;
+        try {
+          if (spec.lib === 'chartjs' && window.Chart) {
+            spec.run(el, theme);
+            var c = window.Chart.getChart(el);
+            if (c) instances[id] = { type: 'chartjs', ref: c };
+          } else if (spec.lib === 'echarts' && window.echarts) {
+            el.innerHTML = '';
+            spec.run(el, theme);
+            var ec = window.echarts.getInstanceByDom(el);
+            if (ec) instances[id] = { type: 'echarts', ref: ec };
+          } else if (spec.lib === 'apexcharts' && window.ApexCharts) {
+            el.innerHTML = '';
+            var created = spec.run(el, theme);
+            if (created) instances[id] = { type: 'apexcharts', ref: created };
+          } else if (spec.lib === 'd3' && window.d3) {
+            el.innerHTML = '';
+            spec.run(el, theme);
+          } else if (spec.lib === 'tabulator' && window.Tabulator) {
+            el.innerHTML = '';
+            var createdTab = spec.run(el, theme);
+            if (createdTab) instances[id] = { type: 'tabulator', ref: createdTab };
+          }
+        } catch (err) {
+          console.error('Chart init error for ' + id, err);
         }
       });
     }
 
-    // 2. Apache ECharts
-    if (window.echarts) {
-      var ec = echarts.init(document.getElementById('viz-echarts'));
-      ec.setOption({
-        tooltip: { trigger: 'axis' },
-        legend: { textStyle: { color: muted }, bottom: 0 },
-        grid: { left: 40, right: 16, top: 18, bottom: 36 },
-        xAxis: { type: 'category', data: ['ReUI', 'Mantine', 'HeroUI', 'daisyUI', 'HyperUI', 'AI UI'], axisLabel: { color: muted } },
-        yAxis: { type: 'value', axisLabel: { color: muted }, splitLine: { lineStyle: { color: line, opacity: 0.45 } } },
-        series: [
-          { name: 'Components', type: 'bar', data: [87, 123, 73, 68, 68, 109], itemStyle: { color: '#6366f1', borderRadius: [5,5,0,0] } },
-          { name: 'Live Previews', type: 'line', smooth: true, data: [87, 123, 24, 67, 68, 109], itemStyle: { color: '#f59e0b' } }
-        ]
+    renderAll();
+
+    // Resize ECharts on window resize
+    window.addEventListener('resize', function(){
+      Object.keys(instances).forEach(function(id){
+        var inst = instances[id];
+        if (inst && inst.type === 'echarts' && inst.ref && !inst.ref.isDisposed()) inst.ref.resize();
       });
-      window.addEventListener('resize', function(){ ec.resize(); });
+    });
+
+    // Live theme reactivity (Light/Dark toggle, OS preference, cross-tab storage)
+    var themeMeta = document.querySelector('meta[name="color-scheme"]');
+    var themeTimer = null;
+    function scheduleThemeSync() {
+      clearTimeout(themeTimer);
+      themeTimer = setTimeout(renderAll, 30);
+    }
+    if (themeMeta && window.MutationObserver) {
+      new MutationObserver(scheduleThemeSync).observe(themeMeta, { attributes: true, attributeFilter: ['content'] });
+    }
+    window.addEventListener('storage', function(ev){ if (ev.key === 'color-scheme') scheduleThemeSync(); });
+    if (window.matchMedia) {
+      var mq = window.matchMedia('(prefers-color-scheme: dark)');
+      if (mq.addEventListener) mq.addEventListener('change', scheduleThemeSync);
     }
 
-    // 3. ApexCharts
-    if (window.ApexCharts) {
-      new ApexCharts(document.getElementById('viz-apex'), {
-        chart: { type: 'area', height: 240, toolbar: { show: false }, background: 'transparent', foreColor: muted },
-        series: [{ name: 'Token Coverage', data: [48, 64, 72, 81, 88, 94, 100] }],
-        xaxis: { categories: ['v1.0', 'v1.2', 'v1.4', 'v1.6', 'v1.8', 'v2.0', 'v2.2'] },
-        colors: ['#22c55e'],
-        stroke: { curve: 'smooth', width: 2.5 },
-        fill: { type: 'gradient', gradient: { opacityFrom: 0.38, opacityTo: 0.04 } },
-        grid: { borderColor: line, strokeDashArray: 4 },
-        dataLabels: { enabled: false }
-      }).render();
-    }
+    // Filtering: library pills + chart type select + search input
+    var cards = [].slice.call(document.querySelectorAll('#viz-grid .viz-card'));
+    var libBtns = [].slice.call(document.querySelectorAll('[data-viz-lib]'));
+    var catSel = document.getElementById('viz-cat');
+    var qEl = document.getElementById('viz-q');
+    var countEl = document.getElementById('viz-count');
+    var emptyEl = document.getElementById('viz-empty');
+    var resetBtn = document.getElementById('viz-reset');
+    var activeLib = '';
 
-    // 4. D3.js
-    if (window.d3) {
-      var data = [
-        { label: 'Light', value: 1180, color: '#3b82f6' },
-        { label: 'Dark', value: 425, color: '#6366f1' },
-        { label: 'Mixed', value: 142, color: '#14b8a6' },
-        { label: 'Warm', value: 310, color: '#f97316' },
-        { label: 'Vibrant', value: 490, color: '#ec4899' }
-      ];
-      var host = document.getElementById('viz-d3');
-      var w = host.clientWidth || 440, h = 240, pad = { t: 16, r: 16, b: 30, l: 42 };
-      var svg = d3.select(host).append('svg').attr('viewBox', '0 0 ' + w + ' ' + h).style('width', '100%').style('height', '100%');
-      var x = d3.scaleBand().domain(data.map(function(d){ return d.label; })).range([pad.l, w - pad.r]).padding(0.28);
-      var y = d3.scaleLinear().domain([0, d3.max(data, function(d){ return d.value; }) * 1.1]).range([h - pad.b, pad.t]);
-      svg.selectAll('rect').data(data).join('rect')
-        .attr('x', function(d){ return x(d.label); })
-        .attr('y', function(d){ return y(d.value); })
-        .attr('width', x.bandwidth())
-        .attr('height', function(d){ return (h - pad.b) - y(d.value); })
-        .attr('rx', 6).attr('fill', function(d){ return d.color; });
-      svg.append('g').attr('transform', 'translate(0,' + (h - pad.b) + ')').call(d3.axisBottom(x)).attr('color', muted);
-      svg.append('g').attr('transform', 'translate(' + pad.l + ',0)').call(d3.axisLeft(y).ticks(4)).attr('color', muted);
-    }
+    // Restore filters from URL params if present
+    try {
+      var params = new URLSearchParams(location.search);
+      if (params.get('lib')) activeLib = params.get('lib');
+      if (params.get('cat')) catSel.value = params.get('cat');
+      if (params.get('q')) qEl.value = params.get('q');
+    } catch (e) {}
 
-    // 5. Tabulator
-    if (window.Tabulator) {
-      new Tabulator('#viz-tabulator', {
-        layout: 'fitColumns',
-        height: '240px',
-        data: [
-          { library: 'ReUI (shadcn)', stack: 'React + Tailwind', items: 1264, preview: 'Live (Radix + Base UI)', license: 'MIT' },
-          { library: 'Mantine UI', stack: 'React + CSS Modules', items: 123, preview: 'Live (Vendored)', license: 'MIT' },
-          { library: 'GradientDeck AI', stack: 'React + Motion', items: 109, preview: 'Live (Interactive)', license: 'MIT' },
-          { library: 'HeroUI v3', stack: 'React + React Aria', items: 73, preview: 'Live CSS + Docs', license: 'MIT' },
-          { library: 'daisyUI 5', stack: 'HTML + Tailwind CSS', items: 68, preview: 'Live (35 Themes)', license: 'MIT' },
-          { library: 'HyperUI', stack: 'HTML + Tailwind CSS', items: 68, preview: 'Live (Light/Dark)', license: 'MIT' },
-          { library: 'Base UI', stack: 'React Headless', items: 37, preview: 'Docs + ReUI Render', license: 'MIT' }
-        ],
-        columns: [
-          { title: 'Library', field: 'library', sorter: 'string', headerFilter: 'input' },
-          { title: 'Stack', field: 'stack', sorter: 'string' },
-          { title: 'Items', field: 'items', sorter: 'number', hozAlign: 'right', width: 95 },
-          { title: 'Preview Mode', field: 'preview', sorter: 'string' },
-          { title: 'License', field: 'license', width: 95 }
-        ]
+    function syncLibButtons() {
+      libBtns.forEach(function(b){
+        b.setAttribute('aria-pressed', String(b.getAttribute('data-viz-lib') === activeLib));
       });
     }
+
+    function applyFilters() {
+      var cat = catSel.value;
+      var q = qEl.value.trim().toLowerCase();
+      var shown = 0;
+      cards.forEach(function(card){
+        var okLib = !activeLib || card.getAttribute('data-lib') === activeLib;
+        var okCat = !cat || card.getAttribute('data-cat') === cat;
+        var okQ = !q || (card.getAttribute('data-search') || '').indexOf(q) !== -1;
+        var visible = okLib && okCat && okQ;
+        card.hidden = !visible;
+        if (visible) shown++;
+      });
+      countEl.textContent = 'Showing ' + shown + ' of ' + cards.length + ' examples';
+      emptyEl.hidden = shown > 0;
+      syncLibButtons();
+
+      // Filter documentation cards to match selected library
+      document.querySelectorAll('[data-doc-lib]').forEach(function(docCard){
+        docCard.hidden = Boolean(activeLib && docCard.getAttribute('data-doc-lib') !== activeLib);
+      });
+
+      // Resize any newly revealed ECharts / Chart.js instances
+      setTimeout(function(){
+        Object.keys(instances).forEach(function(id){
+          var inst = instances[id];
+          if (inst && inst.type === 'echarts' && inst.ref && !inst.ref.isDisposed()) inst.ref.resize();
+          if (inst && inst.type === 'chartjs' && inst.ref) inst.ref.resize();
+        });
+      }, 10);
+
+      try {
+        var next = new URLSearchParams();
+        if (activeLib) next.set('lib', activeLib);
+        if (cat) next.set('cat', cat);
+        if (q) next.set('q', q);
+        var qs = next.toString();
+        history.replaceState(null, '', qs ? ('?' + qs) : location.pathname);
+      } catch (e) {}
+    }
+
+    libBtns.forEach(function(btn){
+      btn.addEventListener('click', function(){
+        activeLib = btn.getAttribute('data-viz-lib') || '';
+        applyFilters();
+      });
+    });
+    catSel.addEventListener('change', applyFilters);
+    qEl.addEventListener('input', applyFilters);
+    if (resetBtn) {
+      resetBtn.addEventListener('click', function(){
+        activeLib = '';
+        catSel.value = '';
+        qEl.value = '';
+        applyFilters();
+      });
+    }
+
+    // Clicking a type chip in the Library Docs filters by that library + type
+    document.querySelectorAll('.viz-type-chip').forEach(function(chip){
+      chip.addEventListener('click', function(){
+        activeLib = chip.getAttribute('data-doc-owner') || '';
+        catSel.value = '';
+        qEl.value = chip.getAttribute('data-doc-type') || '';
+        applyFilters();
+      });
+    });
+
+    if (activeLib || catSel.value || qEl.value) applyFilters();
+
+    // Copy code buttons
+    document.querySelectorAll('.viz-copy').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        var card = btn.closest('.viz-card');
+        var code = card ? card.querySelector('pre code') : null;
+        if (!code || !navigator.clipboard) return;
+        navigator.clipboard.writeText(code.textContent || '').then(function(){
+          var prev = btn.textContent;
+          btn.textContent = 'Copied!';
+          setTimeout(function(){ btn.textContent = prev; }, 1400);
+        });
+      });
+    });
   });
   </script>` : '<p class="cdn-lead">Frontend assets have not been built yet. Run <code>npm run frontend:build</code>.</p>'}
 </main>

@@ -11,7 +11,7 @@
  */
 
 import MarkdownIt from "markdown-it";
-import { shellHead, shellStyle, nav, mcpButton } from "./ui.mjs";
+import { shellHead, shellStyle, nav, mcpButton, componentsSubnav } from "./ui.mjs";
 import { hasHeroUiPreview } from "./heroui-preview.mjs";
 
 const esc = (s) =>
@@ -180,6 +180,7 @@ ${shellHead(HEROUI_STYLE_LINK)}
 <title>${esc(title)} · Designer</title>
 </head><body>
 ${nav("heroui")}
+${componentsSubnav("heroui")}
 <div class="heroui-shell">
   ${renderSidebar(catalog, activePath)}
   <main class="heroui-main">${mainHtml}</main>

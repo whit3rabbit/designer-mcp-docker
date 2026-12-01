@@ -138,7 +138,7 @@ const UIKIT_STACK = {
 // Canonical generic UI component taxonomy: alias -> { slug, name, category }
 const CANONICAL_SPECS = [
   ["button", "Button", "Actions", ["button", "buttons", "button-group", "icon-button", "close-button", "application-buttons", "loading-button"]],
-  ["dialog", "Dialog & Modal", "Overlays", ["dialog", "modal", "modals", "alert-dialog", "application-modals", "confirm-dialog"]],
+  ["dialog", "Dialog & Modal", "Overlays", ["dialog", "dialogs", "modal", "modals", "alert-dialog", "application-modals", "confirm-dialog"]],
   ["accordion", "Accordion", "Data Display", ["accordion", "accordions", "application-accordions", "disclosure", "collapse"]],
   ["tabs", "Tabs", "Navigation", ["tab", "tabs", "application-tabs"]],
   ["tooltip", "Tooltip", "Overlays", ["tooltip", "tooltips"]],
@@ -164,7 +164,7 @@ const CANONICAL_SPECS = [
   ["breadcrumb", "Breadcrumbs", "Navigation", ["breadcrumb", "breadcrumbs", "application-breadcrumbs"]],
   ["pagination", "Pagination", "Navigation", ["pagination", "application-pagination"]],
   ["steps", "Steps & Stepper", "Navigation", ["step", "steps", "stepper", "application-steps"]],
-  ["calendar", "Calendar & Date Picker", "Forms", ["calendar", "date-picker", "date-field", "date-range-picker", "time-field", "date-input"]],
+  ["calendar", "Calendar & Date Picker", "Forms", ["calendar", "date-picker", "datepicker", "date-range", "date-field", "date-range-picker", "time-field", "date-input"]],
   ["carousel", "Carousel", "Data Display", ["carousel", "carousels"]],
   ["timeline", "Timeline", "Data Display", ["timeline", "timelines", "application-timelines"]],
   ["fieldset", "Form & Fieldset", "Forms", ["form", "fieldset", "field", "label", "application-forms", "authentication"]],
@@ -219,6 +219,21 @@ export function resolveConcept(slug, name) {
 /**
  * Build the complete cross-library component hub index.
  */
+/**
+ * Canonical designer:* ref for a hub item, so hub cards and the compare page
+ * share one mapping (previously client-only in components-ui.mjs implMcpRef).
+ */
+export function hubItemRef(item) {
+  const lib = item?.lib || "";
+  const slug = item?.slug;
+  if (!slug) return null;
+  if (lib === "gradientdeck") return `designer:component:${slug}`;
+  if (["heroui", "mantine", "daisyui", "baseui", "reui"].includes(lib)) return `designer:${lib}:${slug}`;
+  if (lib.startsWith("uikit:")) return `designer:uikit:${lib.slice(6)}:${slug}`;
+  if (lib === "shadcn" || lib === "hyperui") return `designer:tailwind:${lib}:${slug}`;
+  return null;
+}
+
 export function buildUnifiedComponentsHub({
   componentsIndex = null,
   reuiIndex = null,
@@ -520,9 +535,11 @@ export function buildUnifiedComponentsHub({
         lib: libId,
         libName: kitRow.name,
         slug: it.slug,
-        name: it.name || it.slug,
+        // UI-kit catalogs carry title/summary, not name/description.
+        name: it.title || it.name || it.slug,
         category: it.group || kitRow.category || "Components",
-        desc: it.description || "",
+        desc: it.summary || it.description || "",
+        kind: it.kind || null,
         stack: meta.stack,
         styling: meta.styling,
         previewable: Boolean(previewUrl),
@@ -565,6 +582,12 @@ export function buildUnifiedComponentsHub({
       };
     })
     .sort((a, b) => b.libCount - a.libCount || a.name.localeCompare(b.name));
+
+  // Items are shared by reference with concept implementations, so this covers both.
+  for (const it of items) {
+    const ref = hubItemRef(it);
+    if (ref) it.ref = ref;
+  }
 
   return {
     totals: {

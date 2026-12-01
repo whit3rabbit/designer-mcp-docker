@@ -6,7 +6,7 @@
  *   - /reui/:category  Live interactive component grid + slide-over Radix/Base code sheet
  */
 
-import { shellHead, shellStyle, nav, mcpButton } from "./ui.mjs";
+import { shellHead, shellStyle, nav, mcpButton, componentsSubnav } from "./ui.mjs";
 
 const esc = (s) =>
   String(s ?? "")
@@ -203,6 +203,7 @@ ${shellHead(REUI_STYLE_LINK)}
 <title>ReUI Components · Designer</title>
 </head><body>
 ${nav("reui")}
+${componentsSubnav("reui")}
 <div class="reui-shell">
   ${renderSidebar(categories, null, total)}
   <main class="reui-main">
@@ -300,6 +301,7 @@ ${shellHead(REUI_STYLE_LINK)}
 <title>${esc(category.label)} · ReUI Components</title>
 </head><body>
 ${nav("reui")}
+${componentsSubnav("reui")}
 <div class="reui-shell">
   ${renderSidebar(categories, category.slug, total)}
   <main class="reui-main">

@@ -11,7 +11,7 @@
  * module documents framed in an iframe. Zero remote URLs.
  */
 
-import { shellHead, shellStyle, nav, mcpButton } from "./ui.mjs";
+import { shellHead, shellStyle, nav, mcpButton, componentsSubnav } from "./ui.mjs";
 
 const esc = (s) =>
   String(s ?? "")
@@ -156,6 +156,7 @@ ${shellHead(MANTINE_STYLE_LINK)}
 <title>${esc(title)} · Designer</title>
 </head><body>
 ${nav("mantine")}
+${componentsSubnav("mantine")}
 <div class="mant-shell">
   ${renderSidebar(catalog, activePath)}
   <main class="mant-main">${mainHtml}</main>
