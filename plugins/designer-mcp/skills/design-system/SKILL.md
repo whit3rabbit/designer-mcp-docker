@@ -1,6 +1,6 @@
 ---
 name: design-system
-description: "Capture pages and documents as DESIGN.md, research an offline design catalog, and verify builds. Use for UI design and themes."
+description: "Design UI from real references: capture a page or document as DESIGN.md, research and lock a direction, build it with craft rules, and verify the render. Use for UI design, redesigns, and themes."
 ---
 
 # Design System: Research-First Design
@@ -14,17 +14,18 @@ Ground every visual decision in real product evidence before implementation—ne
 | **Capture** a webpage or document as `DESIGN.md` + `DESIGN.evidence.json` | Inspect on host, extract tokens, build reproducible package | [references/design-md-workflow.md](references/design-md-workflow.md) |
 | **Build from a theme** (`designer:*` ref or supplied `DESIGN.md`) | `design_get` (use `design_file` for `opendesign`/`claude` files), preserve hierarchy | [references/design-md-workflow.md](references/design-md-workflow.md) |
 | **Explore / design from scratch** | Research 3–5 angles → synthesize 1 dominant direction → lock target → build | [references/research-playbook.md](references/research-playbook.md) |
+| **Build** the locked direction as web UI | Apply the craft rules, plan, build, critique against the lock | [frontend-design/SKILL.md](frontend-design/SKILL.md) |
 | **Visual QA / Verify a build** | Render target, resample applied roles, check coverage & visual fidelity | [references/visual-workflow.md](references/visual-workflow.md) |
 
-> **Scope note:** This offline deployment covers **1,747 `DESIGN.md` systems** (1,342 Refero, 788 Refero Styles deep profiles, 198 OpenDesign, 7 System Templates), UI kits, presets, and library manifests via `design_*` tools ([designer-mcp](../designer-mcp/SKILL.md)). Paid Refero **Screens** and **Flows** are not included—for screen/journey questions, use the craft references below and the user's material, and say so plainly rather than inventing precedent.
+> **Scope note:** This offline deployment covers `DESIGN.md` systems from four sources (Refero, Refero Styles deep profiles, OpenDesign, System Templates), plus UI kits, presets, and library manifests. The [designer-mcp](../designer-mcp/SKILL.md) skill says which `design_*` tool to call for each. Paid Refero **Screens** and **Flows** are not included: for screen or journey questions, use the craft references below and the user's material, and say so plainly rather than inventing precedent.
 
 ## Non-Negotiables
 
 1. **Research before designing.** Ground open-ended work in real styles (`design_search` / `design_get`). If MCP is unavailable, use the craft references below.
 2. **One dominant direction.** When references conflict, commit to one primary direction and preserve its sharp traits—never average references into a safe middle.
 3. **Preserve token roles & media.** Use colors, fonts, radii, and shadows only for their stated roles. Preserve photography/illustration roles; never fake complex imagery with weak CSS boxes.
-4. **Lock before building.** A brief is not a build target—lock a user source, existing system, selected mockup, or explicit reference-locked direction first.
-5. **Single design authority.** Do not use generic external design skills as a parallel authority. Use `designer-ui` (`frontend-design`, `ui-sdk`, `heroui-*`) as the implementation-craft layer.
+4. **Lock before building.** A brief is not a build target: lock a user source, existing system, selected mockup, or explicit reference-locked direction first. A **reference lock** is a short block stated before any code: the primary reference, the traits to preserve, what is borrowed from other references, and the role rules for color, type, and media. [example-workflow.md](references/example-workflow.md) shows one filled in, and the Decision Ledger in [research-playbook.md](references/research-playbook.md) traces each choice to its source.
+5. **Single design authority.** Do not use generic external design skills as a parallel authority. The bundled [frontend-design](frontend-design/SKILL.md) sub-skill is the build pass, and component-library docs and code come from the [designer-mcp](../designer-mcp/SKILL.md) skill.
 6. **Verify after building.** Compare the rendered output against the locked target before handoff and fix concrete defects.
 
 ## Deliverable Routing
@@ -37,7 +38,8 @@ Ground every visual decision in real product evidence before implementation—ne
 | Spreadsheets (`.xlsx`, `.xlsm`, `.csv`) | [../designer-documents/xlsx/SKILL.md](../designer-documents/xlsx/SKILL.md) |
 | PDFs (`.pdf`) | [../designer-documents/pdf/SKILL.md](../designer-documents/pdf/SKILL.md) |
 | New vendored design-system template | [design-template-authoring/SKILL.md](design-template-authoring/SKILL.md) |
-| Web UI craft, `@ui-sdk/*`, HeroUI v3 | [../designer-ui/SKILL.md](../designer-ui/SKILL.md) |
+| Web UI craft for the locked direction | [frontend-design/SKILL.md](frontend-design/SKILL.md) |
+| Component libraries (HeroUI, Mantine, daisyUI, Base UI, shadcn, UI kits, `@ui-sdk/*`) | [../designer-mcp/SKILL.md](../designer-mcp/SKILL.md) |
 
 ## Craft & Workflow References (Load On Demand)
 

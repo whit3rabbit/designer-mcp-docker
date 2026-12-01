@@ -13,6 +13,7 @@ import { captureThumbnails } from "./thumbnails.mjs";
 import { buildKitPreviews } from "./kit-previews.mjs";
 import { stageIconPacks } from "./icon-packs.mjs";
 import { shadcnThemeCss } from "./shadcn-theme.mjs";
+import { buildShadcnRegistry } from "./shadcn-registry.mjs";
 import { stageTailwindGallery } from "./tailwind-gallery.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -1094,16 +1095,19 @@ try {
     buildNativePreviews(scratch, out),
     buildMantinePreviews(scratch, out),
     buildDaisyuiPreviews(out),
-    stageTailwindGallery(out, hyperui, cache, modules, shadcn),
+    stageTailwindGallery(out, hyperui, cache, modules),
   ]);
   // ReUI previews share `out/previews/chunks/` with `buildPreviews`, so run after it completes.
   const { reuiPreviews, packages: reuiPackages } = await buildReuiPreviews(scratch, out);
   // UI kit live demos (antd, mui, primereact, ...). Sequential like ReUI:
   // one esbuild pass at a time keeps memory flat.
   const { kitPreviews, packages: kitPackages } = await buildKitPreviews({ scratch, out, cache, modules, here, vendor, bundle, write, copy, readJson, tailwind });
+  // Every shadcn/ui component with its docs example, from the pinned registry snapshot.
+  const { groups: shadcnGroups, packages: shadcnPackages } = await buildShadcnRegistry({ scratch, out, here, modules, vendor, bundle, write, readJson, tailwind });
+  tailwindGallery.shadcn = shadcnGroups;
   await captureThumbnails(out, previews, tailwindGallery, nativePreviews, mantinePreviews, daisyuiPreviews);
   const browserPackages = packages.filter((name) => !["esbuild", "parse5", "@tailwindcss/cli"].includes(name));
-  const licenses = await stageLicenses(pack, browserPackages, deckPackages, new Set([...starterPackages, ...previewPackages, ...reuiPackages, ...kitPackages]), vendorFiles);
+  const licenses = await stageLicenses(pack, browserPackages, deckPackages, new Set([...starterPackages, ...previewPackages, ...reuiPackages, ...kitPackages, ...shadcnPackages]), vendorFiles);
   await writeJson(join(pack, "packages.json"), { packages: licenses, vendorSnapshot: vendorFiles });
   await write(join(pack, "README.txt"), `Offline design starter
 

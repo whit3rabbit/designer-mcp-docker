@@ -186,7 +186,8 @@ try {
   // Switch library filter to shadcn/ui
   await page.locator('[data-lib="shadcn"]').click();
   await expect(page.locator("#hub-lib-banner")).toContainText("shadcn/ui");
-  await expect(page.locator("#browse-grid .browse-card")).toHaveCount(9);
+  // Every registry component with source (63 at the current pin).
+  await expect.poll(() => page.locator("#browse-grid .browse-card").count()).toBeGreaterThanOrEqual(60);
 
   // Cross-Library Comparator (/components/compare/button): live library switcher + HeroUI live CSS preview
   await page.goto(origin + "/components/compare/button");
@@ -388,8 +389,8 @@ try {
   await page.goto(origin + "/tailwind/shadcn");
   await page.getByRole("link", { name: /^Dialog / }).click();
   const shadcn = page.locator("iframe").contentFrame();
-  await shadcn.getByRole("button", { name: "Open dialog" }).click();
-  await expect(shadcn.getByRole("dialog", { name: "Project settings" })).toBeVisible();
+  await shadcn.getByRole("button", { name: "Edit Profile" }).click();
+  await expect(shadcn.getByRole("dialog", { name: "Edit profile" })).toBeVisible();
   console.log("Verified thumbnail grids, pattern filtering and copy, and both Tailwind catalogs");
 
   const { components } = await json("/api/components");

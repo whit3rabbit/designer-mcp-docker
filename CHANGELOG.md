@@ -1,5 +1,18 @@
 # Changelog
 
+## v2.3.0 (2026-12-01)
+
+- Image: `ghcr.io/whit3rabbit/designer-mcp:v2.3.0`
+- **Breaking for skills-CLI installs: four skills, `designer-ui` is gone.** `frontend-design` moved into `design-system/`, and the `heroui/*` sub-skills and `ui-sdk/` docs moved into `designer-mcp/`. Run `npx -y skills remove designer-ui` once after updating; plugin installs update in place. The `designer-mcp` skill now covers catalog usage (picks, `designer:*` refs, themes, kits, presets, templates), not just install.
+- **Icons:** `/components/icons` adds Tabler (5,525 outline + 1,056 filled), Phosphor (1,512 regular + 1,512 fill), Hugeicons (6,059) and Radix (318) beside Lucide. `frontend/icon-packs.mjs` bakes each pack to `/assets/<v>/icons/<pack>.json` at build time (outside `starter/`, so the starter ZIP does not grow); the page loads one pack at a time and syncs `?pack=` / `?style=`.
+- **Fonts:** twelve new `@fontsource` families: Geist, DM Sans, Plus Jakarta Sans, Space Grotesk, IBM Plex Sans, Fraunces, Playfair Display, Instrument Serif, Geist Mono, JetBrains Mono, IBM Plex Mono, Bricolage Grotesque (23 in total). `/components/fonts` adds search, a Monospace filter, italic, 300/800 weights and a per-category fallback.
+- **shadcn/ui:** `/tailwind/shadcn` covers every component in the radix-vega registry with its docs example and source (was 9), pinned in `frontend/vendor/shadcn/` by `npm run frontend:fetch-shadcn`. Examples that need the AI SDK or other unpinned packages ship source-only.
+- **Refero Styles cards** show the site screenshot, with the type-glyph preview on hover.
+- **MCP:** `design_resolve` returns each icon pack's own React import (it answered `lucide-react` for every set) and `found: false` for an unknown set. Font slugs resolve to the family the CSS declares (`ibm-plex-mono` is "IBM Plex Mono" with a `monospace` fallback, not "Ibm Plex Mono").
+- **MCP server instructions** name the gallery picks handoff (`design_picks` with `resolve: true`, `design_resolve` for `designer:*` refs).
+- **Fixed:** `design_kit_docs` with `kind: "migration"` failed with "name must be a string".
+- **Fixed: outbound requests on GitHub/GitLab Pages.** Some upstream ReUI and MUI demos hard-code remote images (picsum.photos, github.com avatars, flagcdn.com). `preview.mjs` and the image blocked them with CSP headers, but Pages cannot send headers, so the static site fetched them. `build-static.mjs` now writes a same-origin-only CSP `<meta>` into every HTML document it emits.
+
 ## v2.2.0 (2026-11-30)
 
 - Image: `ghcr.io/whit3rabbit/designer-mcp:v2.2.0`

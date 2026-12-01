@@ -1,13 +1,14 @@
 # designer-mcp plugin
 
-`plugins/designer-mcp/` is a marketplace plugin with five skills. It carries
+`plugins/designer-mcp/` is a marketplace plugin with four skills. It carries
 the research-first design methodology (`design-system`, which bundles the
-`design-template-authoring` sub-skill), the offline catalog and MCP setup
-(`designer-mcp`), the document toolchains (`designer-documents`, which
-bundles docx, pptx, xlsx, pdf, and pdf-reading), and the UI craft and SDK
-layers (`designer-ui`, which bundles frontend-design, heroui, and ui-sdk). The Docker
+`frontend-design` and `design-template-authoring` sub-skills), the offline
+catalog, its component-library guides, and MCP setup (`designer-mcp`, which
+bundles heroui and ui-sdk), the document toolchains (`designer-documents`,
+which bundles docx, pptx, xlsx, pdf, and pdf-reading), and the dashboard
+builder (`designer-dashboards`). The Docker
 image copies the whole directory into the image, and
-`scripts/package-skill.mjs` zips the five skills into the single
+`scripts/package-skill.mjs` zips the four skills into the single
 `designer-mcp-skill.zip` served at `/skill`, so treat every file as
 distributable: no secrets, no scratch material.
 
@@ -15,18 +16,17 @@ distributable: no secrets, no scratch material.
 
 | Path | What it is | License |
 |---|---|---|
-| `skills/design-system/` | Primary skill: research-first design methodology, DESIGN.md capture workflow, craft references, capture scripts, evals, and the bundled `design-template-authoring/` sub-skill | See repo (sub-skill: Apache-2.0 `LICENSE.txt`) |
-| `skills/designer-mcp/` | Catalog access skill: MCP server setup, tool routing, install snippets, tool evals | See repo |
+| `skills/design-system/` | Primary skill: research-first design methodology, DESIGN.md capture workflow, craft references, capture scripts, evals, and the bundled `frontend-design/` (the build pass, executed inside the research-first workflow) and `design-template-authoring/` sub-skills | See repo (sub-skills: Apache-2.0 `LICENSE.txt` in each) |
+| `skills/designer-mcp/` | Catalog usage skill: which `design_*` tool to call for which ask (picks, `designer:*` refs, themes, component libraries, presets), MCP server setup, install snippets, tool evals, and the bundled `heroui/` (four HeroUI sub-skills) and `ui-sdk/` (offline docs for the `@ui-sdk/*` headless packages) | See repo (sub-skills: Apache-2.0 `LICENSE.txt` files) |
 | `skills/designer-mcp/install/` | Ready-made MCP registration snippets for 24 agent harnesses: config location per harness, Docker image and local-checkout variants | See repo |
-| `skills/designer-mcp/references/`, `skills/designer-mcp/evals/` | Tool reference, catalog workflows, skill directory (routes and recommends the sibling skills), eval harness | See repo |
+| `skills/designer-mcp/references/`, `skills/designer-mcp/evals/` | Tool reference, library setup, skill directory (routes and recommends the sibling skills), eval harness | See repo |
 | `skills/design-system/references/`, `agents/`, `evals/` | Craft references, agent interface metadata, eval harness | See repo |
 | `skills/designer-documents/` | Routing skill bundling `docx/`, `pptx/`, `xlsx/`, `pdf/`, `pdf-reading/`: file mechanics and render-and-inspect QA, design decisions come from a design-system reference lock | See repo (sub-skills: Apache-2.0 `LICENSE.txt` in each, verbatim from [anthropics/skills](https://github.com/anthropics/skills)) |
-| `skills/designer-ui/` | Routing skill bundling `frontend-design/` (implementation craft executed inside design-system's research-first workflow) and `ui-sdk/` (offline docs for the `@ui-sdk/*` headless packages, searchable via `design_kit_search` / `design_kit_docs`) | See repo (sub-skills: Apache-2.0 `LICENSE.txt` files) |
 | `skills/designer-dashboards/` | Multi-framework dashboard builder (`init`, `design`, `ui`, `login`, `pages`, `audit`) with 24 starters, 26 tech-stack profiles, 20 UI/CSS framework kits, 21 OpenDesign presets, 16 industry verticals, and `design_dashboards` MCP tool | See repo |
 | `.zcode-plugin/plugin.json`, `.claude-plugin/plugin.json`, `.codex-plugin/plugin.json`, `.cursor-plugin/plugin.json`, `.mcp.json` | Plugin manifests and the auto-registered Docker MCP server | See repo |
 | `requirements.txt`, `package.json` | Dependency manifests for the sub-skills' scripts | See repo |
 
-The five top-level skills carry their own `SKILL.md`, and the bundled
+The four top-level skills carry their own `SKILL.md`, and the bundled
 sub-skills keep theirs, so a harness that scans nested skill files can still
 route by trigger descriptions. The top-level skills route by path otherwise.
 
@@ -40,7 +40,7 @@ route by trigger descriptions. The top-level skills route by path otherwise.
   then `claude plugin install designer-mcp@designer-mcp-docker`. The
   marketplace command also takes a path, so a checkout can install itself:
   `claude plugin marketplace add /path/to/this-repo`.
-- **Codex and other harnesses.** The skills CLI discovers the five skills
+- **Codex and other harnesses.** The skills CLI discovers the four skills
   and asks which to install: `npx -y skills add whit3rabbit/designer-mcp-docker`.
   Add `--all` to install everything without prompts, or `-s <skill>` for
   one. This path copies the skill directories only, so the plugin-root
@@ -48,7 +48,7 @@ route by trigger descriptions. The top-level skills route by path otherwise.
   check-then-install guidance covers the rest.
 - **Manual.** Grab `designer-mcp-skill.zip` from the gallery `/skill` route
   or build it with `node scripts/package-skill.mjs`. The zip contains
-  `skills/<five skill directories, with the bundled sub-skills inside>`, the
+  `skills/<four skill directories, with the bundled sub-skills inside>`, the
   plugin-root `evals/` routing suite, and the dependency manifests at the
   zip root. Unzip it into your skills directory.
 
@@ -136,13 +136,14 @@ loops) is preserved as-is, and only harness-specific prose was rewritten.
   presets research, then a reference lock, then the quality gate). Its
   bundled `design-template-authoring` sub-skill scaffolds new vendored
   templates.
-- `designer-mcp` owns the offline catalog: MCP setup, tool routing, and the
-  install snippets. Research loops start at `design-system`, and tool
-  mechanics live here.
-- `designer-ui` bundles the craft and behavior layers: `frontend-design`
-  executes within design-system as implementation craft (self-sufficient
-  when copied out standalone), and `ui-sdk` documents the headless
-  behavior/accessibility primitives.
+  Its bundled `frontend-design` sub-skill is the build pass: implementation
+  craft that executes inside the locked direction (self-sufficient when
+  copied out standalone).
+- `designer-mcp` owns the offline catalog: which tool to call for which
+  ask, MCP setup, and the install snippets. Research loops start at
+  `design-system`, and tool mechanics live here. Its bundled `heroui`
+  sub-skills and `ui-sdk` docs cover the component libraries that need
+  more than a tool call.
 - `designer-documents` bundles the delivery and inspection mechanics: decks,
   spec documents, token matrices, PDF deliverables, and the
   render-and-inspect QA loop that design-system's visual workflow

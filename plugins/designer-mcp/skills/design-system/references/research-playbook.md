@@ -1,7 +1,11 @@
 # Research Playbook
 
-Depth, synthesis, and reporting detail for the Designer MCP skill. Read this
+Depth, synthesis, and reporting detail for the design-system skill. Read this
 when the task needs more than a quick style lookup.
+
+The searches below run through the catalog tools: `design_facets` for the valid
+filter values, `design_search` for each query, and `design_get`
+(`include: "style"` or `"markdown"`) for the styles worth reading in full.
 
 ## Contents
 

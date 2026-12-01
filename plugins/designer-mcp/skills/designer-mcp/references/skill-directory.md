@@ -6,18 +6,17 @@ matches an entry below, name the skill exactly, say one line about what it
 covers, and follow it. If its files are missing from this install, offer to
 install it before proceeding.
 
-## The five skills
+## The four skills
 
 Paths resolve relative to this skill's own directory, the same convention as
 script paths elsewhere in the plugin.
 
 | Skill | Covers | Path from here |
 |---|---|---|
-| design-system | The research-first design methodology: capture DESIGN.md from a page or document, research references from the offline catalog, lock a direction, craft references (typography, color, motion, icons, copy), quality gate, visual QA | [../../design-system/SKILL.md](../../design-system/SKILL.md) |
+| design-system | The research-first design methodology: capture DESIGN.md from a page or document, research references from the offline catalog, lock a direction, build with the craft rules (typography, color, motion, icons, copy), quality gate, visual QA | [../../design-system/SKILL.md](../../design-system/SKILL.md) |
 | designer-documents | Document toolchains, one bundled sub-skill per format, with render-and-inspect QA loops | [../../designer-documents/SKILL.md](../../designer-documents/SKILL.md) |
-| designer-ui | Implementation craft for web UI plus headless behavior and accessibility primitives | [../../designer-ui/SKILL.md](../../designer-ui/SKILL.md) |
 | designer-dashboards | Multi-framework dashboard builder & scaffolder (24 starters, 26 tech stacks, 20 UI/CSS framework kits, 21 presets, 16 verticals, `design_dashboards` MCP tools) | [../../designer-dashboards/SKILL.md](../../designer-dashboards/SKILL.md) |
-| designer-mcp | This skill: catalog tools, MCP setup, install snippets | [SKILL.md](../SKILL.md) |
+| designer-mcp | This skill: which catalog tool to call for which ask (gallery picks, `designer:*` refs, themes, component libraries, presets), plus MCP setup and install snippets | [SKILL.md](../SKILL.md) |
 
 ## Bundled sub-skills
 
@@ -29,12 +28,12 @@ script paths elsewhere in the plugin.
 | xlsx | designer-documents | Spreadsheets: .xlsx/.xlsm/.csv create, edit, recalculate, validate | [../../designer-documents/xlsx/SKILL.md](../../designer-documents/xlsx/SKILL.md) |
 | pdf | designer-documents | PDF creation, form filling, merge, split, watermark, OCR | [../../designer-documents/pdf/SKILL.md](../../designer-documents/pdf/SKILL.md) |
 | pdf-reading | designer-documents | Reading and extracting content from PDFs on disk (text, tables, images, page rasterization) | [../../designer-documents/pdf-reading/SKILL.md](../../designer-documents/pdf-reading/SKILL.md) |
-| frontend-design | designer-ui | Distinctive UI implementation craft: aesthetic direction, typography, color, layout, motion restraint, avoiding templated AI defaults | [../../designer-ui/frontend-design/SKILL.md](../../designer-ui/frontend-design/SKILL.md) |
-| ui-sdk | designer-ui | Headless behavior and accessibility for @ui-sdk/core, @ui-sdk/react, @ui-sdk/web, with offline docs via design_kit_search / design_kit_docs | [../../designer-ui/ui-sdk/SKILL.md](../../designer-ui/ui-sdk/SKILL.md) |
-| heroui-react | designer-ui | HeroUI v3 (@heroui/react) UI building: component usage, offline docs, project setup, oklch dark/light basics, via design_kit_* (kit: "heroui") tools | [../../designer-ui/heroui/heroui-react/SKILL.md](../../designer-ui/heroui/heroui-react/SKILL.md) |
-| heroui-theming | designer-ui | HeroUI theming: custom themes, design tokens, BEM class overrides, @heroui/styles on plain HTML and non-React stacks | [../../designer-ui/heroui/heroui-theming/SKILL.md](../../designer-ui/heroui/heroui-theming/SKILL.md) |
-| heroui-native | designer-ui | HeroUI Native for React Native (Uniwind): mobile components, install, dark/light themes | [../../designer-ui/heroui/heroui-native/SKILL.md](../../designer-ui/heroui/heroui-native/SKILL.md) |
-| heroui-migration | designer-ui | HeroUI v2-to-v3 migration: provider removal, compound components, styling, hooks, per-component changes | [../../designer-ui/heroui/heroui-migration/SKILL.md](../../designer-ui/heroui/heroui-migration/SKILL.md) |
+| frontend-design | design-system | The build pass: distinctive UI implementation craft inside the locked direction (typography, color, layout, motion restraint, avoiding templated AI defaults) | [../../design-system/frontend-design/SKILL.md](../../design-system/frontend-design/SKILL.md) |
+| ui-sdk | designer-mcp | Headless behavior and accessibility for @ui-sdk/core, @ui-sdk/react, @ui-sdk/web, with offline docs via design_kit_search / design_kit_docs | [../ui-sdk/SKILL.md](../ui-sdk/SKILL.md) |
+| heroui-react | designer-mcp | HeroUI v3 (@heroui/react) UI building: component usage, offline docs, project setup, oklch dark/light basics, via design_kit_* (kit: "heroui") tools | [../heroui/heroui-react/SKILL.md](../heroui/heroui-react/SKILL.md) |
+| heroui-theming | designer-mcp | HeroUI theming: custom themes, design tokens, BEM class overrides, @heroui/styles on plain HTML and non-React stacks | [../heroui/heroui-theming/SKILL.md](../heroui/heroui-theming/SKILL.md) |
+| heroui-native | designer-mcp | HeroUI Native for React Native (Uniwind): mobile components, install, dark/light themes | [../heroui/heroui-native/SKILL.md](../heroui/heroui-native/SKILL.md) |
+| heroui-migration | designer-mcp | HeroUI v2-to-v3 migration: provider removal, compound components, styling, hooks, per-component changes | [../heroui/heroui-migration/SKILL.md](../heroui/heroui-migration/SKILL.md) |
 | init | designer-dashboards | Interactive dashboard stack wizard & scaffolder (24 starters, 26 tech stacks, 20 UI/CSS framework kits) | [../../designer-dashboards/init/SKILL.md](../../designer-dashboards/init/SKILL.md) |
 | design | designer-dashboards | OpenDesign token compiler, soft/tonal ladders, FOUC-free dark mode, `_adherence.oxlintrc.json` | [../../designer-dashboards/design/SKILL.md](../../designer-dashboards/design/SKILL.md) |
 | ui | designer-dashboards | Dashboard UI primitives, ApexCharts/Recharts, TanStack DataGrid, KPI cards, forms, overlays | [../../designer-dashboards/ui/SKILL.md](../../designer-dashboards/ui/SKILL.md) |
@@ -45,7 +44,7 @@ script paths elsewhere in the plugin.
 The Mantine, daisyUI, Base UI, Refero Styles, and UI Kits catalog layers have MCP
 tools (`design_kit_* (kit: "mantine")`, `design_kit_* (kit: "daisyui")`, `design_kit_* (kit: "baseui")`,
 `design_search / design_get`, `design_kit_*`) but no sub-skill. Route those asks to
-designer-ui or designer-mcp, which name the tools to start with.
+this skill's [SKILL.md](../SKILL.md), which names the tools to start with.
 
 ## How to tell what is installed
 
@@ -71,6 +70,15 @@ To check, look inside the installed `designer-mcp` folder. If it contains
 and on their go-ahead remove that folder and install the current skills.
 Do not delete it without asking.
 
+### Leftovers from the five-skill layout
+
+A fifth skill, `designer-ui`, used to hold `frontend-design/`, `ui-sdk/`
+and `heroui/`. Those now sit under design-system and designer-mcp. An
+installer that copies skill folders does not remove a folder that no longer
+exists upstream, so an old `designer-ui` folder can linger and point at
+tools and paths that have moved. If one is installed, tell the user and
+offer `npx -y skills remove designer-ui`. Do not delete it without asking.
+
 ## Recommend and offer install
 
 When the task matches a skill that is missing:
@@ -81,7 +89,7 @@ When the task matches a skill that is missing:
    command:
 
    ```bash
-   # Full plugin: all five skills, and the .mcp.json registers the MCP server
+   # Full plugin: all four skills, and the .mcp.json registers the MCP server
    claude plugin marketplace add whit3rabbit/designer-mcp-docker
    claude plugin install designer-mcp@designer-mcp-docker
 
@@ -94,7 +102,7 @@ When the task matches a skill that is missing:
 
    On ZCode the full plugin also installs through the Plugin Marketplace UI:
    Add, paste the repo, install Designer MCP. The zip from the `/skill`
-   route installs all five skills at once.
+   route installs all four skills at once.
 
 4. After installing, read the new skill's SKILL.md and follow it for the
    task.
@@ -104,7 +112,10 @@ Rules:
 - Do not install without asking.
 - Do not bundle the sibling skills here, and do not duplicate their content.
   The directory is metadata only.
-- Do not invent skills outside this plugin. If nothing above covers the
+- Do not invent skills outside this plugin. The one companion named here is
+  `apple-design` (`npx -y skills add whit3rabbit/apple-design-skill`), for
+  Apple HIG review of native iOS, iPadOS, and macOS UI, which this plugin's
+  web-first craft references do not cover. If nothing above covers the
   task, say so plainly, fall back to the craft references in design-system
   or the user's own material, and only mention the skills CLI
   (`npx -y skills add <repo>` for any GitHub skill repo) if the user asks
@@ -119,12 +130,14 @@ Rules:
 - "Turn this website into a reusable template" → design-system's
   design-template-authoring.
 - "Make this landing page less generic" → design-system's research loop,
-  then designer-ui's frontend-design for execution craft.
+  then its bundled frontend-design for execution craft.
 - "Install shadcn / tailwind / react" → this skill's `design_library`
-  and `design_library`.
-- "Build this in Mantine / daisyUI / Base UI" → designer-ui, which routes to
+  (see [library-setup.md](library-setup.md)).
+- "Build this in Mantine / daisyUI / Base UI" → this skill's kit table, which routes to
   the `design_kit_* (kit: "mantine")`, `design_kit_* (kit: "daisyui")`, or `design_kit_* (kit: "baseui")` tools.
+- "Use what I sent from Designer" or a pasted `designer:...` ref → this
+  skill's `design_picks` and `design_resolve`.
 - "Imitate this product's design language" → the `design_search / design_get` tools for
   the Refero Styles profile of that site.
 - "What skills do I have for documents?" → walk the directory above and
-  report the five skills and their sub-skills with install status.
+  report the four skills and their sub-skills with install status.

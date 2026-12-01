@@ -1,0 +1,1649 @@
+{
+  "registry": "https://ui.shadcn.com/r/styles/radix-vega/",
+  "components": [
+    "accordion",
+    "alert",
+    "alert-dialog",
+    "aspect-ratio",
+    "avatar",
+    "badge",
+    "breadcrumb",
+    "button",
+    "button-group",
+    "calendar",
+    "card",
+    "carousel",
+    "chart",
+    "checkbox",
+    "collapsible",
+    "combobox",
+    "command",
+    "context-menu",
+    "dialog",
+    "drawer",
+    "dropdown-menu",
+    "empty",
+    "field",
+    "form",
+    "hover-card",
+    "input",
+    "input-group",
+    "input-otp",
+    "item",
+    "label",
+    "menubar",
+    "navigation-menu",
+    "pagination",
+    "popover",
+    "progress",
+    "radio-group",
+    "resizable",
+    "scroll-area",
+    "select",
+    "separator",
+    "sheet",
+    "sidebar",
+    "skeleton",
+    "slider",
+    "sonner",
+    "spinner",
+    "switch",
+    "table",
+    "tabs",
+    "textarea",
+    "toggle",
+    "toggle-group",
+    "tooltip",
+    "kbd",
+    "native-select",
+    "direction",
+    "attachment",
+    "bubble",
+    "message-scroller",
+    "questionnaire",
+    "marker",
+    "trace",
+    "code-block",
+    "message"
+  ],
+  "examples": [
+    "accordion-example",
+    "alert-example",
+    "alert-dialog-example",
+    "aspect-ratio-example",
+    "avatar-example",
+    "badge-example",
+    "breadcrumb-example",
+    "button-example",
+    "button-group-example",
+    "calendar-example",
+    "card-example",
+    "carousel-example",
+    "chart-example",
+    "checkbox-example",
+    "collapsible-example",
+    "combobox-example",
+    "command-example",
+    "context-menu-example",
+    "dialog-example",
+    "drawer-example",
+    "dropdown-menu-example",
+    "empty-example",
+    "field-example",
+    "hover-card-example",
+    "input-example",
+    "input-group-example",
+    "input-otp-example",
+    "item-example",
+    "kbd-example",
+    "label-example",
+    "menubar-example",
+    "native-select-example",
+    "navigation-menu-example",
+    "pagination-example",
+    "popover-example",
+    "progress-example",
+    "radio-group-example",
+    "resizable-example",
+    "scroll-area-example",
+    "select-example",
+    "separator-example",
+    "sheet-example",
+    "sidebar-example",
+    "sidebar-icon-example",
+    "sidebar-inset-example",
+    "sidebar-floating-example",
+    "skeleton-example",
+    "slider-example",
+    "sonner-example",
+    "spinner-example",
+    "switch-example",
+    "table-example",
+    "tabs-example",
+    "textarea-example",
+    "toggle-example",
+    "toggle-group-example",
+    "tooltip-example",
+    "attachment-example",
+    "bubble-example",
+    "message-scroller-example",
+    "questionnaire-example",
+    "marker-example",
+    "trace-example",
+    "code-block-example",
+    "message-example"
+  ],
+  "items": [
+    {
+      "name": "accordion",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "accordion-example",
+      "type": "registry:example",
+      "title": "Accordion",
+      "description": null,
+      "registryDependencies": [
+        "accordion",
+        "button",
+        "card",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "alert",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "alert-dialog",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [
+        "button"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "alert-dialog-example",
+      "type": "registry:example",
+      "title": "Alert Dialog",
+      "description": null,
+      "registryDependencies": [
+        "alert-dialog",
+        "button",
+        "dialog",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "alert-example",
+      "type": "registry:example",
+      "title": "Alert",
+      "description": null,
+      "registryDependencies": [
+        "alert",
+        "badge",
+        "button",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "aspect-ratio",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "aspect-ratio-example",
+      "type": "registry:example",
+      "title": "Aspect Ratio",
+      "description": null,
+      "registryDependencies": [
+        "aspect-ratio",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "attachment",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [
+        "button"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "attachment-example",
+      "type": "registry:example",
+      "title": "Attachment",
+      "description": null,
+      "registryDependencies": [
+        "attachment",
+        "button",
+        "dialog",
+        "example",
+        "spinner"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "avatar",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "avatar-example",
+      "type": "registry:example",
+      "title": "Avatar",
+      "description": null,
+      "registryDependencies": [
+        "avatar",
+        "button",
+        "empty",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "badge",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "badge-example",
+      "type": "registry:example",
+      "title": "Badge",
+      "description": null,
+      "registryDependencies": [
+        "badge",
+        "spinner",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "breadcrumb",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "breadcrumb-example",
+      "type": "registry:example",
+      "title": "Breadcrumb",
+      "description": null,
+      "registryDependencies": [
+        "breadcrumb",
+        "dropdown-menu",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "bubble",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "bubble-example",
+      "type": "registry:example",
+      "title": "Bubble",
+      "description": null,
+      "registryDependencies": [
+        "bubble",
+        "button",
+        "collapsible",
+        "example",
+        "marker",
+        "sonner"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "button-example",
+      "type": "registry:example",
+      "title": "Button",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "button-group",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [
+        "separator"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "button-group-example",
+      "type": "registry:example",
+      "title": "Button Group",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "button-group",
+        "dropdown-menu",
+        "field",
+        "input",
+        "input-group",
+        "label",
+        "popover",
+        "select",
+        "tooltip",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "calendar",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [
+        "button"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "calendar-example",
+      "type": "registry:example",
+      "title": "Calendar",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "calendar",
+        "card",
+        "field",
+        "input",
+        "label",
+        "popover",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "card",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "card-example",
+      "type": "registry:example",
+      "title": "Card",
+      "description": null,
+      "registryDependencies": [
+        "avatar",
+        "button",
+        "card",
+        "field",
+        "input",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "carousel",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [
+        "button"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "carousel-example",
+      "type": "registry:example",
+      "title": "Carousel",
+      "description": null,
+      "registryDependencies": [
+        "card",
+        "carousel",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "chart",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "chart-example",
+      "type": "registry:example",
+      "title": "Chart",
+      "description": null,
+      "registryDependencies": [
+        "chart",
+        "card",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "checkbox",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "checkbox-example",
+      "type": "registry:example",
+      "title": "Checkbox",
+      "description": null,
+      "registryDependencies": [
+        "checkbox",
+        "field",
+        "table",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "code-block",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "use-highlighted-code"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "code-block-example",
+      "type": "registry:example",
+      "title": "Code Block",
+      "description": null,
+      "registryDependencies": [
+        "code-block",
+        "use-highlighted-code",
+        "bubble",
+        "button",
+        "card",
+        "dialog",
+        "message",
+        "tabs",
+        "trace",
+        "example"
+      ],
+      "missingPackages": [
+        "streamdown"
+      ]
+    },
+    {
+      "name": "collapsible",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "collapsible-example",
+      "type": "registry:example",
+      "title": "Collapsible",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "card",
+        "collapsible",
+        "field",
+        "input",
+        "tabs",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "combobox",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "input-group"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "combobox-example",
+      "type": "registry:example",
+      "title": "Combobox",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "card",
+        "combobox",
+        "dialog",
+        "field",
+        "input",
+        "input-group",
+        "item",
+        "select",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "command",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [
+        "dialog",
+        "input-group"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "command-example",
+      "type": "registry:example",
+      "title": "Command",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "command",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "context-menu",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "context-menu-example",
+      "type": "registry:example",
+      "title": "Context Menu",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "context-menu",
+        "dialog",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "dialog",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [
+        "button"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "dialog-example",
+      "type": "registry:example",
+      "title": "Dialog",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "checkbox",
+        "dialog",
+        "field",
+        "input",
+        "input-group",
+        "kbd",
+        "native-select",
+        "select",
+        "switch",
+        "tabs",
+        "textarea",
+        "tooltip",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "direction",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "drawer",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "drawer-example",
+      "type": "registry:example",
+      "title": "Drawer",
+      "description": null,
+      "registryDependencies": [
+        "drawer",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "dropdown-menu",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "dropdown-menu-example",
+      "type": "registry:example",
+      "title": "Dropdown Menu",
+      "description": null,
+      "registryDependencies": [
+        "avatar",
+        "button",
+        "dialog",
+        "dropdown-menu",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "empty",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "empty-example",
+      "type": "registry:example",
+      "title": "Empty",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "empty",
+        "input-group",
+        "kbd",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "example",
+      "type": "registry:component",
+      "title": "Example",
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "field",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [
+        "label",
+        "separator"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "field-example",
+      "type": "registry:example",
+      "title": "Field",
+      "description": null,
+      "registryDependencies": [
+        "badge",
+        "checkbox",
+        "field",
+        "input",
+        "input-otp",
+        "native-select",
+        "radio-group",
+        "select",
+        "slider",
+        "switch",
+        "textarea",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "form",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "hover-card",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "hover-card-example",
+      "type": "registry:example",
+      "title": "Hover Card",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "dialog",
+        "hover-card",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "input",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "input-example",
+      "type": "registry:example",
+      "title": "Input",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "field",
+        "input",
+        "native-select",
+        "select",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "input-group",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "input",
+        "textarea"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "input-group-example",
+      "type": "registry:example",
+      "title": "Input Group",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "button-group",
+        "card",
+        "dropdown-menu",
+        "field",
+        "input",
+        "input-group",
+        "kbd",
+        "popover",
+        "spinner",
+        "textarea",
+        "tooltip",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "input-otp",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "input-otp-example",
+      "type": "registry:example",
+      "title": "Input OTP",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "card",
+        "field",
+        "input-otp",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "item",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [
+        "separator"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "item-example",
+      "type": "registry:example",
+      "title": "Item",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "drawer",
+        "item",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "kbd",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "kbd-example",
+      "type": "registry:example",
+      "title": "Kbd",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "input-group",
+        "kbd",
+        "tooltip",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "label",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "label-example",
+      "type": "registry:example",
+      "title": "Label",
+      "description": null,
+      "registryDependencies": [
+        "checkbox",
+        "field",
+        "input",
+        "label",
+        "textarea",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "marker",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "marker-example",
+      "type": "registry:example",
+      "title": "Marker",
+      "description": null,
+      "registryDependencies": [
+        "marker",
+        "button",
+        "collapsible",
+        "drawer",
+        "spinner",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "menubar",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "menubar-example",
+      "type": "registry:example",
+      "title": "Menubar",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "dialog",
+        "menubar",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "message",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "message-example",
+      "type": "registry:example",
+      "title": "Message",
+      "description": null,
+      "registryDependencies": [
+        "bubble",
+        "message",
+        "button",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "message-scroller",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [
+        "button"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "message-scroller-example",
+      "type": "registry:example",
+      "title": "Message Scroller",
+      "description": null,
+      "registryDependencies": [
+        "attachment",
+        "bubble",
+        "button",
+        "card",
+        "example",
+        "input-group",
+        "marker",
+        "message",
+        "message-scroller",
+        "spinner"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "native-select",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "native-select-example",
+      "type": "registry:example",
+      "title": "Native Select",
+      "description": null,
+      "registryDependencies": [
+        "field",
+        "native-select",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "navigation-menu",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "navigation-menu-example",
+      "type": "registry:example",
+      "title": "Navigation Menu",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "dialog",
+        "navigation-menu",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "pagination",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [
+        "button"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "pagination-example",
+      "type": "registry:example",
+      "title": "Pagination",
+      "description": null,
+      "registryDependencies": [
+        "field",
+        "pagination",
+        "select",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "popover",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "popover-example",
+      "type": "registry:example",
+      "title": "Popover",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "dialog",
+        "field",
+        "input",
+        "popover",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "progress",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "progress-example",
+      "type": "registry:example",
+      "title": "Progress",
+      "description": null,
+      "registryDependencies": [
+        "field",
+        "item",
+        "progress",
+        "slider",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "questionnaire",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [
+        "button"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "questionnaire-example",
+      "type": "registry:example",
+      "title": "Questionnaire",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "card",
+        "dialog",
+        "example",
+        "questionnaire",
+        "sonner"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "radio-group",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "radio-group-example",
+      "type": "registry:example",
+      "title": "Radio Group",
+      "description": null,
+      "registryDependencies": [
+        "field",
+        "radio-group",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "resizable",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "resizable-example",
+      "type": "registry:example",
+      "title": "Resizable",
+      "description": null,
+      "registryDependencies": [
+        "resizable",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "scroll-area",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "scroll-area-example",
+      "type": "registry:example",
+      "title": "Scroll Area",
+      "description": null,
+      "registryDependencies": [
+        "scroll-area",
+        "separator",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "select",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "select-example",
+      "type": "registry:example",
+      "title": "Select",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "dialog",
+        "field",
+        "input",
+        "item",
+        "native-select",
+        "select",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "separator",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "separator-example",
+      "type": "registry:example",
+      "title": "Separator",
+      "description": null,
+      "registryDependencies": [
+        "separator",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "sheet",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [
+        "button"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "sheet-example",
+      "type": "registry:example",
+      "title": "Sheet",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "field",
+        "input",
+        "sheet",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "sidebar",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "separator",
+        "sheet",
+        "tooltip",
+        "input",
+        "use-mobile",
+        "skeleton"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "sidebar-example",
+      "type": "registry:example",
+      "title": "Sidebar",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "dropdown-menu",
+        "item",
+        "label",
+        "sidebar",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "sidebar-floating-example",
+      "type": "registry:example",
+      "title": "Sidebar (Floating)",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "card",
+        "dropdown-menu",
+        "field",
+        "item",
+        "sidebar",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "sidebar-icon-example",
+      "type": "registry:example",
+      "title": "Sidebar (Icon)",
+      "description": null,
+      "registryDependencies": [
+        "avatar",
+        "button",
+        "collapsible",
+        "dropdown-menu",
+        "item",
+        "sidebar",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "sidebar-inset-example",
+      "type": "registry:example",
+      "title": "Sidebar (Inset)",
+      "description": null,
+      "registryDependencies": [
+        "collapsible",
+        "sidebar",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "skeleton",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "skeleton-example",
+      "type": "registry:example",
+      "title": "Skeleton",
+      "description": null,
+      "registryDependencies": [
+        "skeleton",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "slider",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "slider-example",
+      "type": "registry:example",
+      "title": "Slider",
+      "description": null,
+      "registryDependencies": [
+        "label",
+        "slider",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "sonner",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": [
+        "next-themes"
+      ]
+    },
+    {
+      "name": "sonner-example",
+      "type": "registry:example",
+      "title": "Sonner",
+      "description": null,
+      "registryDependencies": [
+        "sonner",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "spinner",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "spinner-example",
+      "type": "registry:example",
+      "title": "Spinner",
+      "description": null,
+      "registryDependencies": [
+        "badge",
+        "button",
+        "empty",
+        "field",
+        "input-group",
+        "spinner",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "switch",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "switch-example",
+      "type": "registry:example",
+      "title": "Switch",
+      "description": null,
+      "registryDependencies": [
+        "field",
+        "label",
+        "switch",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "table",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "table-example",
+      "type": "registry:example",
+      "title": "Table",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "dropdown-menu",
+        "input",
+        "select",
+        "table",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "tabs",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "tabs-example",
+      "type": "registry:example",
+      "title": "Tabs",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "dropdown-menu",
+        "tabs",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "textarea",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "textarea-example",
+      "type": "registry:example",
+      "title": "Textarea",
+      "description": null,
+      "registryDependencies": [
+        "field",
+        "textarea",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "toggle",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "toggle-example",
+      "type": "registry:example",
+      "title": "Toggle",
+      "description": null,
+      "registryDependencies": [
+        "toggle",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "toggle-group",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [
+        "toggle"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "toggle-group-example",
+      "type": "registry:example",
+      "title": "Toggle Group",
+      "description": null,
+      "registryDependencies": [
+        "input",
+        "select",
+        "toggle-group",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "tooltip",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "tooltip-example",
+      "type": "registry:example",
+      "title": "Tooltip",
+      "description": null,
+      "registryDependencies": [
+        "button",
+        "kbd",
+        "tooltip",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "trace",
+      "type": "registry:ui",
+      "title": null,
+      "description": null,
+      "registryDependencies": [
+        "collapsible"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "trace-example",
+      "type": "registry:example",
+      "title": "Trace",
+      "description": null,
+      "registryDependencies": [
+        "trace",
+        "code-block",
+        "badge",
+        "bubble",
+        "button",
+        "dialog",
+        "item",
+        "message",
+        "sheet",
+        "example"
+      ],
+      "missingPackages": []
+    },
+    {
+      "name": "use-highlighted-code",
+      "type": "registry:hook",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    },
+    {
+      "name": "use-mobile",
+      "type": "registry:hook",
+      "title": null,
+      "description": null,
+      "registryDependencies": [],
+      "missingPackages": []
+    }
+  ]
+}

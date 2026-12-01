@@ -187,9 +187,9 @@ Paths in this section are rooted at the designer-mcp-docker checkout, not this s
 
 Per-request tweaks are token edits: retune `--color-*` and `--font-*` in
 `styles.css`, keep the ramps on their lightness scale, keep the motifs. Then
-generate deliverables from the template. Decks via
-[../../designer-mcp/references/catalog-tools.md](../../designer-mcp/references/catalog-tools.md)
-("Generate a slide deck from a template") and the `pptx` skill.
+generate deliverables from the template. Decks via `design_template` and
+`design_file` (`kind: "template"`), as routed in the
+[designer-mcp skill](../../designer-mcp/SKILL.md), and the `pptx` skill.
 Web pages by copying the landing starter. The template is the contract, the
 deliverable is a build artifact, and build artifacts stay out of `data/`.
 

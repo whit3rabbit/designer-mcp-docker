@@ -67,7 +67,7 @@ local cache and built frontend with zero outbound network calls:
 | `/baseui` and `/baseui/doc/:section/:slug` | 37 Base UI (`@base-ui/react`) headless component docs and 42 guides (overview, handbook, utilities), baked from first-party `llms.txt` docs; docs-only, cross-linked to the ReUI gallery's Base UI variants; `/api/baseui*` serves JSON |
 | `/uikits`, `/uikits/:kit`, `/uikits/:kit/item/:slug`, `/uikits/:kit/file/:path`, `/uikits/:kit/preview/:slug`, `/uikits/:kit/demo/:slug` | 16 UI kits in one generic layer: Chakra UI, Material UI, Ant Design, PrimeReact 10 (MIT line), coss ui, Magic UI, Motion Primitives, UnoCSS, Panda CSS, vanilla-extract, StyleX, Open Props, Ark UI baked (docs + demo/component source + registry JSONs + css assets); React Bits, Aceternity UI and 21st.dev as licence-restricted `llms.txt` pointer kits; Open Props token sheets render live previews against baked css; seven kits frame their documented upstream demos live on item pages: Ant Design, MUI, PrimeReact, Chakra UI, Magic UI, coss ui and Motion Primitives (runtime packages pinned in `frontend/package.json`, one spec per kit in `frontend/kit-previews.mjs`; `?demo=<id>` narrows to one; CDN images swapped for a local placeholder; demos that fetch, embed remote frames, load remote scripts or need uninstalled packages are skipped and logged). Ark is headless and UnoCSS, Panda, vanilla-extract and StyleX are styling engines, so they stay docs-only; `/api/uikits*` serves JSON |
 | `/daisyui` and `/daisyui/component/:slug` | 68 daisyUI 5 components with upstream agent docs, class tables and copyable example HTML; `/daisyui/preview/:slug` (+`?theme=`) frames the native offline preview rendered by the vendored compiled css (all 35 themes); `/api/daisyui*` serves JSON |
-| `/tailwind`, `/tailwind/shadcn`, `/tailwind/:source/:slug` | HyperUI (68 HTML/Tailwind groups, light/dark) and shadcn/ui (9 React/Tailwind groups) rendered live offline from cached bundles |
+| `/tailwind`, `/tailwind/shadcn`, `/tailwind/:source/:slug` | HyperUI (68 HTML/Tailwind groups, light/dark) and shadcn/ui (every component in the radix-vega registry, each with its docs example and component source; pinned in `frontend/vendor/shadcn/` by `npm run frontend:fetch-shadcn`) rendered live offline from cached bundles. Examples that need the AI SDK or other unpinned packages ship source-only with a notice frame |
 | `/starters` | Unified Starters hub combining Offline Dashboard Starters, Design System Starter Kits, and Slopstrap |
 | `/dashboards` and `/dashboard/:slug` | 2 dashboard starters with offline zips and bundled fonts |
 | `/templates` and `/template/:slug` | 7 vendored design-system templates: tokens, theme knobs, manifest, files, live Landing & Deck previews (loam ships the slide-first deck starter) |
@@ -78,7 +78,7 @@ local cache and built frontend with zero outbound network calls:
 | `/api/designs`, `/api/search?q=`, `/api/facets`, `/api/libraries`, `/api/library/:id` | JSON endpoints for programmatic picking and MCP remote mode |
 | `/api/picks` and `/api/picks/:ref` | Live `GET`/`POST`/`DELETE` MCP Picks queue on `preview.mjs` (`DESIGN_PICKS_FILE`, default `~/.designer-mcp/picks.json`), powering the floating **MCP Picks Tray** and `+ Send to MCP` buttons (disabled cleanly on static Pages builds via `data-picks-api=""`) |
 | `/thumb/:id` | Local WebP thumbnail bytes (jpg/png/SVG fallback; never redirects to a CDN) |
-| `/skill` and `/skill/marketplace.zip` | The plugin skills zip for offline download (five skills), and the same plugin as a local marketplace for offline `claude plugin marketplace add` |
+| `/skill` and `/skill/marketplace.zip` | The plugin skills zip for offline download (four skills), and the same plugin as a local marketplace for offline `claude plugin marketplace add` |
 
 - New pages/routes must be answerable from the cache alone (Rule 1).
 - Keep the `DESIGN.md` output byte-identical to what `refero_design_md` returns.
@@ -269,7 +269,10 @@ five concrete ways:
   `sandbox allow-scripts` and `connect-src 'none'`. `frontend/test-browser.mjs`
   aborts and fails on any off-origin request, CSP violation, HTTP `>= 400`, or
   `pageerror`. Never add external font/CDN URLs or `fetch()` inside preview
-  iframes.
+  iframes. Pages cannot send headers, so `build-static.mjs` writes a
+  same-origin-only CSP `<meta>` (`STATIC_CSP`) into every emitted HTML file;
+  it is the only thing stopping third-party demo code that hard-codes remote
+  images from fetching them on Pages.
 - **Keep `/components` SSR-ready**: The initial SSR render of `/components`
   keeps the 110 GradientDeck AI + Slopstrap cards with real 640px thumbnails
   and category filter buttons (`Voice`, etc.) directly in HTML (lazy-loading
@@ -375,7 +378,7 @@ five concrete ways:
   `node_modules/fidgetcoding-refero-mcp`. Adapt in `scripts/` so upstream
   updates drop in cleanly.
 - The plugin (`plugins/designer-mcp/`) ships inside the image, is zipped at
-  build time (`scripts/package-skill.mjs`, five skills under its `skills/`
+  build time (`scripts/package-skill.mjs`, four skills under its `skills/`
   with the bundled sub-skills inside them, manifests at the zip root) and
   served at `/skill`. The Dockerfile runs the packager itself, so the zip
   always matches the tagged checkout.
@@ -413,9 +416,14 @@ five concrete ways:
     Code only accepts `category` on each `plugins[]` entry; `claude plugin
     validate .` warns otherwise).
   - The `@ui-sdk/*` offline docs live under
-    `plugins/designer-mcp/skills/designer-ui/ui-sdk/` (not `designer-mcp/`).
-    `scripts/lib/ui-sdk-docs.mjs` and `scripts/build-static.mjs` must point
-    there, and `selftest.mjs` verifies `design_kit_search` / `design_kit_docs`.
+    `plugins/designer-mcp/skills/designer-mcp/ui-sdk/` (they moved from
+    `designer-ui/` when that skill was dissolved). Both
+    `scripts/lib/ui-sdk-docs.mjs` and `scripts/build-static.mjs` resolve
+    the directory through `uiSdkDirIn()`, which falls back to the old
+    `designer-ui/ui-sdk` path. Keep the fallback until a released image
+    carries the new layout: `pages.yml` runs the checked-out `scripts/`
+    over `:latest`, whose skills tree is the previous release's.
+    `selftest.mjs` verifies `design_kit_search` / `design_kit_docs`.
   - Relative links inside `plugins/designer-mcp/skills/designer-mcp/references/skill-directory.md`
     resolve from `references/`, so sibling skills need `../../<skill>/SKILL.md`
     (whereas the shell `test -f ../design-system/SKILL.md` check resolves
@@ -427,7 +435,7 @@ five concrete ways:
   the Pages output and never packages one.
 - The skills install remotely with the skills CLI
   (`npx skills add whit3rabbit/designer-mcp-docker`). Discovery offers
-  five skills: a shallower `SKILL.md` shadows any nested one, so the
+  four skills: a shallower `SKILL.md` shadows any nested one, so the
   bundled sub-skills ride along inside their parents.
 - Do not publish deeper `SKILL.md` files expecting separate listings.
 - Remote installs serve the last-pushed commit on main. A skill change is
@@ -443,16 +451,17 @@ five concrete ways:
   actual servers and their scope honest: no screens/flows layer exists. Route
   those asks to the craft references. Never invent precedent.
 - The designer-mcp skill carries the plugin's skill directory
-  (`skills/designer-mcp/references/skill-directory.md`): the five skills,
+  (`skills/designer-mcp/references/skill-directory.md`): the four skills,
   their bundled sub-skills, trigger phrases, an installed-check, and the
   offer-to-install commands. Keep it in sync when skills move or change
   names. It routes and recommends, and never bundles the other skills.
-- Five skills carry the surface: `design-system` (methodology, capture,
-  craft references, and the bundled `design-template-authoring/`),
-  `designer-mcp` (catalog tools, MCP setup, install snippets),
-  `designer-documents` (bundled `docx/`, `pptx/`, `xlsx/`, `pdf/`,
-  `pdf-reading/`), `designer-ui` (bundled `frontend-design/`,
-  `ui-sdk/`, and the four `heroui/` sub-skills), and `designer-dashboards`
+- Four skills carry the surface: `design-system` (methodology, capture,
+  craft references, and the bundled `frontend-design/` build pass and
+  `design-template-authoring/`), `designer-mcp` (which catalog tool to
+  call for which ask, MCP setup, install snippets, and the bundled
+  `ui-sdk/` and four `heroui/` sub-skills), `designer-documents`
+  (bundled `docx/`, `pptx/`, `xlsx/`, `pdf/`, `pdf-reading/`), and
+  `designer-dashboards`
   (multi-framework dashboard scaffolder, OpenDesign token compiler, and the
   six bundled sub-skills `init/`, `design/`, `ui/`, `login/`, `pages/`,
   `audit/`).
@@ -667,8 +676,13 @@ selftest.
   text in front of you. A tool the skill names but the client lacks means an
   old image, not a bug in the skill.
 - A `SKILL.md` `description` is always in context for every session of
-  every user. Keep each to about one line. Routing detail goes in the body
-  or in `skill-directory.md`.
+  every user, and it is the only thing that triggers the skill. Keep each
+  to one or two lines that name the job and the phrases a user would say.
+  Never list bundled folder names in it: a description that read as a
+  package inventory is why `designer-ui` was dissolved and why
+  `designer-mcp` never fired outside install asks. A top-level `SKILL.md`
+  body opens with what to do first for each kind of ask. Routing detail
+  goes below that or in `skill-directory.md`.
 - Scratch goes in `skills/tmp/` or `plugins/designer-mcp/skills/tmp/`, both
   ignored by git and Docker. The working tree usually holds uncommitted
   release work: stage files by name, never with `git add -A`.

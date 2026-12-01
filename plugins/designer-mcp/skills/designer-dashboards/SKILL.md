@@ -1,6 +1,6 @@
 ---
 name: designer-dashboards
-description: "Scaffold, style, and audit multi-framework admin dashboards, SaaS consoles, and internal tools (init, design, ui, login, pages, audit)."
+description: "Scaffold, style, and audit multi-framework admin dashboards, SaaS consoles, and internal tools."
 ---
 
 # Designer Dashboards (`designer-dashboards`)
@@ -9,7 +9,7 @@ description: "Scaffold, style, and audit multi-framework admin dashboards, SaaS 
 
 ## Subskill Routing
 
-Read [rules/AGENTS.md](rules/AGENTS.md) before generating any dashboard code. Activate the matching subskill based on what the user needs right now:
+Read [rules/AGENTS.md](rules/AGENTS.md) before generating any dashboard code. Activate the subskill that matches what the user needs right now. For a dashboard built from scratch, run all six in the order listed:
 
 | Need | Subskill | Path |
 |---|---|---|
@@ -38,24 +38,21 @@ Read [rules/AGENTS.md](rules/AGENTS.md) before generating any dashboard code. Ac
   | `21st-dev` | `design_kit_*` | `twentyfirst` (index only, licence-restricted) |
   | `base-ui` | `design_kit_*` | `baseui` (docs only, headless) |
 
-- **Design authority:** The [design-system](../design-system/SKILL.md) skill owns the research workflow, reference lock, and `DESIGN.md` contract. Use [designer-ui](../designer-ui/SKILL.md) for general UI craft and component-library docs (`design_kit_list`, `design_kit_search`, `design_kit_docs`, `design_kit_code`), [designer-documents](../designer-documents/SKILL.md) for file deliverables, and [designer-mcp](../designer-mcp/SKILL.md) for catalog setup.
+- **Design authority:** The [design-system](../design-system/SKILL.md) skill owns the research workflow, reference lock, and `DESIGN.md` contract. Use [designer-mcp](../designer-mcp/SKILL.md) for component-library docs and code (`design_kit_list`, `design_kit_search`, `design_kit_docs`, `design_kit_code`) and catalog setup, and [designer-documents](../designer-documents/SKILL.md) for file deliverables.
 
-## Recommended Full-Project Order
+## Audit Command
 
-In commands below, `<designer-dashboards-root>` is the directory holding this `SKILL.md`. When building a dashboard from scratch, run the subskills in sequence:
-1. `designer-dashboards:init` -> scaffold stack, `@core/@layouts/@menu` layers, package manager, hosting config, and FOUC-free pre-paint theme bootstrap.
-2. `designer-dashboards:design` -> lock `DESIGN.md` + `theme.json` + contrast-verified OKLCH `styles.css` (`--chart-1..10`, `--chart-seq-1..5`, `--chart-grid`, `--chart-tooltip-bg`, `@layer vendor` chart skin) + `_adherence.oxlintrc.json`.
-3. `designer-dashboards:ui` -> wire IconRegistry, Button grammar, `chartPresets` (`<slug>.charts.ts` config-as-data) + `<ChartWrapper>` + `<LiveChart>`, `<RegionMap>`, `<KpiCard>`, `<WidgetCard>` (`@container`, `skeletonVariant`, `collapsible`, `tabs`, `fullscreen`, `pin`), `<EmptyState>`, `<DataGrid>` (`ColumnMeta.skeleton`), `<FilterBar>`, forms, single-engine Sonner toasts + native `<dialog>`/Popover API (or `radix-ui`/`@base-ui/react`) overlays (`--z-*` shell ladder, `--color-scrim`, `CommandPalette`, `NotificationsSheet`), and derived `<PageHeader>`/`<Breadcrumb>` chrome.
-4. `designer-dashboards:login` -> generate auth shell, 7-page auth suite, RBAC `authority` guards, and real auth adapter.
-5. `designer-dashboards:pages` -> author `navigation.config.ts`, vertical dashboards, app shells, and optional AI assistant panel.
-6. `designer-dashboards:audit` -> run `node <designer-dashboards-root>/scripts/verify-dashboard.mjs <project>` and complete the WCAG 2.1 AA + RTL + security gate.
+`<designer-dashboards-root>` is the directory holding this `SKILL.md`. The last step of every build is `node <designer-dashboards-root>/scripts/verify-dashboard.mjs <project>`, then the WCAG 2.1 AA, RTL, and security gate in [audit/SKILL.md](audit/SKILL.md).
 
-## Security & Auth Baseline (Backend-Aware)
+## Security & Auth Baseline
 
-Even when scaffolding frontend dashboards, enforce production security defaults (full details & checklist in [05-auth-and-security.md](references/05-auth-and-security.md)):
-- **Real Auth Only in Prod:** Wire **Auth.js/NextAuth + Prisma**, **Better Auth**, **Supabase Auth** (roles in `app_metadata` + RLS, never `user_metadata`), or **Custom JWT + Local DB** (`Argon2id`/`bcrypt >= 12`). Keep demo auth strictly behind `AUTH_MODE=demo`.
-- **Tokens, Cookies & Passwords:** `HttpOnly`, `Secure`, `SameSite=Lax|Strict` cookies with explicit TTLs (access JWT `5–15m`, rotating refresh/session `7–30d`, reset/verify tokens `15–60m` hashed); enforce `min 8–12` (`12+` admin), `max 128` passwords with `type="password"` toggle and `autoComplete` tokens.
-- **Server-Side Enforcement:** Guard layouts AND every `/api/*` route / Server Action (`getServerSession(authOptions)` + RBAC); fail-closed `useAuthority` on empty roles; sanitize HTML sinks with `DOMPurify`; use parameterized ORMs (no raw SQL); validate redirects with `resolvePostLoginRedirect()`; ship CSP/HSTS/`X-Frame-Options` headers and `.env.example` (never `NEXT_PUBLIC_`/`VITE_` on secrets).
+A frontend-only scaffold still ships production security defaults. Three rules hold everywhere:
+
+- **Real auth in production.** Demo auth stays behind `AUTH_MODE=demo`.
+- **Enforce on the server.** Guard layouts and every `/api/*` route or Server Action, and fail closed on empty roles.
+- **No secrets in client env.** Never put one behind `NEXT_PUBLIC_` or `VITE_`.
+
+The providers, cookie flags, token lifetimes, password policy, sanitizing, redirect validation, and headers are in [05-auth-and-security.md](references/05-auth-and-security.md) and [login/SKILL.md](login/SKILL.md). Read both before any auth work.
 
 ## Progressive-Disclosure References
 

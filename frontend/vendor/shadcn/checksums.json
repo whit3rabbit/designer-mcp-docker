@@ -1,0 +1,667 @@
+[
+  {
+    "file": "accordion-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/accordion-example.json",
+    "sha256": "082ccdb0a3557509f1438cb453d2277426028efafb0cc238c72a166e15a61d75"
+  },
+  {
+    "file": "accordion.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/accordion.json",
+    "sha256": "af975ad9e25db1a5b291fa76db8ad4f6e3d734b5a02fe7a29128427ca0222f23"
+  },
+  {
+    "file": "alert-dialog-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/alert-dialog-example.json",
+    "sha256": "a70fcca681dc85938ed72675d3ebbb1ae28763d3c41c78daed89830e135f0712"
+  },
+  {
+    "file": "alert-dialog.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/alert-dialog.json",
+    "sha256": "983845a88e38023d4f590704ee76f12a289ea23fc051f44a75e5da33c596eb3f"
+  },
+  {
+    "file": "alert-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/alert-example.json",
+    "sha256": "cb8122bb73e62cb36f079bb645825a4c2f18bfec7f9775999b303a294a1126b9"
+  },
+  {
+    "file": "alert.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/alert.json",
+    "sha256": "9e17be8b50ed5ff3e98d14adb58e723a4ad69208874c30bb20b7fbe8c606a878"
+  },
+  {
+    "file": "aspect-ratio-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/aspect-ratio-example.json",
+    "sha256": "fd078921563c73bbd03d4754dbc3cfa591d66c4994e765fe495ab2beacdbe068"
+  },
+  {
+    "file": "aspect-ratio.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/aspect-ratio.json",
+    "sha256": "6a196475a898b33cda48df35ddf94508b2bbe32c3c9412fadf9f24378c5abd21"
+  },
+  {
+    "file": "attachment-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/attachment-example.json",
+    "sha256": "780e6eb3e049f0e0e36730fb81039a957b8a51daa4d3a70d68ccffaf53bdaaa2"
+  },
+  {
+    "file": "attachment.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/attachment.json",
+    "sha256": "0aa4b74a6f2e2099a46308c3714e98131efab3ad1a5f16b1ae8981f3d7fb2d0e"
+  },
+  {
+    "file": "avatar-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/avatar-example.json",
+    "sha256": "1b5f9088dec662cf22c2dcaa7d80a528638c5e0a12f3f8a134b33de077ef0f74"
+  },
+  {
+    "file": "avatar.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/avatar.json",
+    "sha256": "e07271f32690a76c71755da291106d336325b2d7678f5b50dd7bdcfdc9e01e73"
+  },
+  {
+    "file": "badge-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/badge-example.json",
+    "sha256": "8bce9f83ebd307cbb2cd5adb6a22179d3ef5c547d969e9f49a054a4d7718ec47"
+  },
+  {
+    "file": "badge.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/badge.json",
+    "sha256": "4913cf83e8c7a1ba89bbd636fb0730d8ec7fae703ecf0b08a5ca08502e9d63c2"
+  },
+  {
+    "file": "breadcrumb-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/breadcrumb-example.json",
+    "sha256": "db3c1ed9563109736b5bfc93ab625c84c7543fb08591c407e5efd0d9fc688d25"
+  },
+  {
+    "file": "breadcrumb.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/breadcrumb.json",
+    "sha256": "58dcfacaaa89dcac046c8e432190b8b0d0a9df5f06d9a033a3412871e0880d8b"
+  },
+  {
+    "file": "bubble-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/bubble-example.json",
+    "sha256": "cf5469eb5e898383238ce7cbdba6bf1b19a959718a97f57df73f3d4571ee5921"
+  },
+  {
+    "file": "bubble.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/bubble.json",
+    "sha256": "5ad9f47cc8b67fb28a021286e2a5995cb4d1fc8804e06f4775c911645fbf5aca"
+  },
+  {
+    "file": "button-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/button-example.json",
+    "sha256": "2170abbbc75412cf757a8b43f799bd2f709e1d31933f3221965ca4f1cf255039"
+  },
+  {
+    "file": "button-group-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/button-group-example.json",
+    "sha256": "b5d504ba9b6e742930a641a0fa695ab4c4285dfc36d8bee1c8e17c0d38396b24"
+  },
+  {
+    "file": "button-group.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/button-group.json",
+    "sha256": "2df2daaf655137208e02c67b68c8b2e4150efc754febb8173f0ef9c92b928e5a"
+  },
+  {
+    "file": "button.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/button.json",
+    "sha256": "60478b560fd65cf1bc90506a5b3484142dad269a15c298d7e2c58a3bd82442bb"
+  },
+  {
+    "file": "calendar-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/calendar-example.json",
+    "sha256": "e75134ea237c31d3af185ab29954fba37ba9538d92cedf6df85970aa896de875"
+  },
+  {
+    "file": "calendar.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/calendar.json",
+    "sha256": "3205dd2dcca2483ffc0b800edf1455c6b238e1802946ad9f7a66c9f35704a3dc"
+  },
+  {
+    "file": "card-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/card-example.json",
+    "sha256": "b14a09df47a25cef64dc067584f63f9cee35681e91ccf811051ea41338ac61ca"
+  },
+  {
+    "file": "card.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/card.json",
+    "sha256": "de51cd4bbcc943c96c4ea344286c9075b932680fa06befe9ae4b158b46bab4b6"
+  },
+  {
+    "file": "carousel-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/carousel-example.json",
+    "sha256": "285a5a2784d73175be9cfb25d253bb958b4af9a4a46e39807109a890d90278c0"
+  },
+  {
+    "file": "carousel.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/carousel.json",
+    "sha256": "daf1474cbe077615a37936dd2528c4ccf1edb4a903ff54a4d8ae4d753f6f6942"
+  },
+  {
+    "file": "chart-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/chart-example.json",
+    "sha256": "80062f21e4c6823d5c57922644e0c41bc22e7c2d0148006551ccb12c39d2aaf7"
+  },
+  {
+    "file": "chart.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/chart.json",
+    "sha256": "ba745fcab3f9972985147fead4940ffe0a874b3231ae2ec8bc708b9546e9f384"
+  },
+  {
+    "file": "checkbox-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/checkbox-example.json",
+    "sha256": "b63d40e3db96faa516464b98bb5fcaf03e826fbfe605e9910208cdba2ea81a3a"
+  },
+  {
+    "file": "checkbox.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/checkbox.json",
+    "sha256": "e98103a036adf511da752427af29fd2b40fe93a77bfa1b14de6d019a04e33a6d"
+  },
+  {
+    "file": "code-block-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/code-block-example.json",
+    "sha256": "95c434b36ea5fce7c57d97857a4952b2c467dbb583768dbeae2bb42277927c5c"
+  },
+  {
+    "file": "code-block.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/code-block.json",
+    "sha256": "2364e03948d5f6eeb6323124f0be4cc3319a70e431af36744973ff30e70eea14"
+  },
+  {
+    "file": "collapsible-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/collapsible-example.json",
+    "sha256": "37fc7dffe057fbaad5b491545c96108c99555686ea06e6f102f8aa1d8c09c462"
+  },
+  {
+    "file": "collapsible.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/collapsible.json",
+    "sha256": "f0c094da6933a8726cef3a35090f46ae0073037b32363f0c341299f51ed552ea"
+  },
+  {
+    "file": "combobox-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/combobox-example.json",
+    "sha256": "91abb58b8893c6d0f7e365cf9885fad2dbba5c92bda14149e56f237f8d9276aa"
+  },
+  {
+    "file": "combobox.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/combobox.json",
+    "sha256": "44ab2d7dd660fed009c14ac2dd00bc3bdcce8e04b61e612f6d2dbe24355f7707"
+  },
+  {
+    "file": "command-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/command-example.json",
+    "sha256": "c0015dbaefab8967639a7758425843de2307239f78504d5a24d86361c263845b"
+  },
+  {
+    "file": "command.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/command.json",
+    "sha256": "7d32e1a5a6a7905841a0dcebdde5365bae17ceac25c904ef64b818d5d3ccf08b"
+  },
+  {
+    "file": "context-menu-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/context-menu-example.json",
+    "sha256": "31a18be0a148dc61acddaa688d9564e4d4d90e6cedb3defa0317988452a9edc2"
+  },
+  {
+    "file": "context-menu.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/context-menu.json",
+    "sha256": "64d66146ba07702619d7e69b56526e7dd6eb5d0447ab7f0a8eed2ce1424d4f48"
+  },
+  {
+    "file": "dialog-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/dialog-example.json",
+    "sha256": "b7d183ef51a1ed29c04b8495879532f62bbb2b54db47019e5bfd575bafd0a4ef"
+  },
+  {
+    "file": "dialog.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/dialog.json",
+    "sha256": "b243f8fbf8f32ab619fda077086c24c08fb495380476593cf6a1e980d9a966f5"
+  },
+  {
+    "file": "direction.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/direction.json",
+    "sha256": "513b79ca536f184e51d573897fac4e11ac463ca30f61b08b73b06d3c556024c3"
+  },
+  {
+    "file": "drawer-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/drawer-example.json",
+    "sha256": "cd9dd0bb9a2d053913d0af1a97bdcdb15a429ad203daac8c23d3f73ce2ded3c6"
+  },
+  {
+    "file": "drawer.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/drawer.json",
+    "sha256": "273dc42a697edcb8486c8f14d8c313fd056fdea47bc72c63ce60826e97f706f8"
+  },
+  {
+    "file": "dropdown-menu-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/dropdown-menu-example.json",
+    "sha256": "c20a95c6192d505da719999dfc9e08641433c35d96ee875b171c1965ebb7f3d8"
+  },
+  {
+    "file": "dropdown-menu.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/dropdown-menu.json",
+    "sha256": "6705a26ba632f91d9dd5a1c5a07fd5569c502eab1fccb791b8d2a22d48210c57"
+  },
+  {
+    "file": "empty-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/empty-example.json",
+    "sha256": "78522fcc83af6f88ccbd2868605d193086bc2a6e569b3d46acd878e7412cbc60"
+  },
+  {
+    "file": "empty.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/empty.json",
+    "sha256": "0a1a9a55bde6789b4fea3493a9f4bd4b90788700361be5cee342ac97dfb6c93b"
+  },
+  {
+    "file": "example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/example.json",
+    "sha256": "5ce7f0dee290071040b41bb68e6ebb75a25622a9d25e9c45c0f11b4b8a2f8d84"
+  },
+  {
+    "file": "field-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/field-example.json",
+    "sha256": "37f2385702c9d2ad5d4369e6c1dfa5824e2edd450a0c2a6fc762d02fcf8d8d07"
+  },
+  {
+    "file": "field.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/field.json",
+    "sha256": "7eb6272e4cde65b212f9eae88a2255468bd4a78950cad1508aef0f5eeaa8e2c3"
+  },
+  {
+    "file": "form.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/form.json",
+    "sha256": "4293b9c0411b69fed2da7874f338bb255aa05dc97d084076311a62a1341adc01"
+  },
+  {
+    "file": "hover-card-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/hover-card-example.json",
+    "sha256": "e562d56e9acbcbd6a36598c52cbaaf7395f0053b83402f06c045fa49a6ca06c0"
+  },
+  {
+    "file": "hover-card.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/hover-card.json",
+    "sha256": "be3a17557e4133b09076321fd4acd90885ff30b70de679b6d2c434d3cdbf6e9f"
+  },
+  {
+    "file": "input-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/input-example.json",
+    "sha256": "d55bfb02e0d2cc92d8a6162917ac7a1f9eed6d103e7fef4f44f44b8716d6c11e"
+  },
+  {
+    "file": "input-group-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/input-group-example.json",
+    "sha256": "157bb6de25a45230a734f4f24c2f13167d074e2aa25e35e1d2b0b2fbe5462047"
+  },
+  {
+    "file": "input-group.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/input-group.json",
+    "sha256": "1cb50d0c017bb14b7a1ecb9ea13574c32d74b5a734bbd279d4ac5b67a3ba1a52"
+  },
+  {
+    "file": "input-otp-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/input-otp-example.json",
+    "sha256": "3b5fe6a1ce15d2a4fd5e50170cb2b99098c424c67e513a1ae7045822d4719345"
+  },
+  {
+    "file": "input-otp.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/input-otp.json",
+    "sha256": "4fe89f8b103148868bbf01274898d2d6906672b912aa4e3700447c27bea70205"
+  },
+  {
+    "file": "input.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/input.json",
+    "sha256": "44e054a4b0836c2f75656ebe47c3c61679176d1d716e57a3bcbf5012f4adfe63"
+  },
+  {
+    "file": "item-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/item-example.json",
+    "sha256": "200e18df890e7160236e8c93cbae6d74401049df63ef426c3aff6ebf603553d2"
+  },
+  {
+    "file": "item.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/item.json",
+    "sha256": "bdab6423883bf6da4f193e2dd66ed83fe6c7faf053a7220b98f81da89f7d1a35"
+  },
+  {
+    "file": "kbd-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/kbd-example.json",
+    "sha256": "931390f033dd1d59b156333ceb3fa5a4b74fe75e2d9dba4299c324ea61f23afa"
+  },
+  {
+    "file": "kbd.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/kbd.json",
+    "sha256": "33edc29e13dbe1214af8556a8e837561cac97698053efd56756bd20a011989bd"
+  },
+  {
+    "file": "label-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/label-example.json",
+    "sha256": "5024a868281422bbc1c1bf40aa0062cca94684fbfb36f8af75c724906ab5805b"
+  },
+  {
+    "file": "label.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/label.json",
+    "sha256": "9d41facc81283ac770a3a20667bf0e63f03de57e8577653ca4a3681c30ae894a"
+  },
+  {
+    "file": "marker-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/marker-example.json",
+    "sha256": "c39801415c2b680dabaa0df7d498c37f57611e8e1123c2eea435e88143a153b6"
+  },
+  {
+    "file": "marker.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/marker.json",
+    "sha256": "ff1db94c311027bb92d22b09feb1e115699a18a6ea0b41a6675318ae9da8b2d9"
+  },
+  {
+    "file": "menubar-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/menubar-example.json",
+    "sha256": "2e048a8b9888e0a14e35b8951f91c9734393619d5f2f1bae07212c896faa421d"
+  },
+  {
+    "file": "menubar.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/menubar.json",
+    "sha256": "4666afc94bf2236c5a971c069a6bbe76d013f701222582fabd36a0858858f9dd"
+  },
+  {
+    "file": "message-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/message-example.json",
+    "sha256": "e1963400bf7c8f1872fb986b2e8010e7977b23d0bea6e590c3a4153af7ab6aa3"
+  },
+  {
+    "file": "message-scroller-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/message-scroller-example.json",
+    "sha256": "b5a0742d452a98d7fe3073c038957e1742996c47e0bf1d2401abfd30e1d5df59"
+  },
+  {
+    "file": "message-scroller.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/message-scroller.json",
+    "sha256": "0017a5af8d3f2c6a01586a1e4f44ee86366a4993fe5b71b820b4f3980910d2f6"
+  },
+  {
+    "file": "message.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/message.json",
+    "sha256": "9cb221fa07c8be0d783eea77ff15026370e1aeb4bdda01d078a4c7050c737698"
+  },
+  {
+    "file": "native-select-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/native-select-example.json",
+    "sha256": "8ebe0398a310294d8ede96d6a0cdff261f90150980f85d5409fe63c2f49bdefe"
+  },
+  {
+    "file": "native-select.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/native-select.json",
+    "sha256": "67014c4f9d1d7c2f99a4497f2bb60ab2e2b18ee5df2bb59145c48c45aa653a01"
+  },
+  {
+    "file": "navigation-menu-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/navigation-menu-example.json",
+    "sha256": "99d4591bd00e0ba078da7d37d1869210d6beda95b296f971984dd4beba7fa8d2"
+  },
+  {
+    "file": "navigation-menu.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/navigation-menu.json",
+    "sha256": "aac97463af77293a584b8b7c7a403012587869450ce5ac79b89b51ab99c46723"
+  },
+  {
+    "file": "pagination-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/pagination-example.json",
+    "sha256": "35b1bc0dc5cdf6fbbe5dc68675519f859429b45634897d5bc25576fea2959207"
+  },
+  {
+    "file": "pagination.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/pagination.json",
+    "sha256": "12b0bf46dd49942058e22713f6dc0dc92ea0fe1f70358c471d64c882a1dd4c5c"
+  },
+  {
+    "file": "popover-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/popover-example.json",
+    "sha256": "fc15b2b460809fb1baa0e1a8936bd62313bc29c76f913130c1f829cd945d7d13"
+  },
+  {
+    "file": "popover.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/popover.json",
+    "sha256": "cecdb226a8954c95fc2d5b4ef7d6e69e0d018696fef24ba6fe7a10e12c00c357"
+  },
+  {
+    "file": "progress-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/progress-example.json",
+    "sha256": "3934a2818bcb6ab34cb0b735f496111870cefb4f6647727896153670c9df1ce2"
+  },
+  {
+    "file": "progress.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/progress.json",
+    "sha256": "70a59538bf32d5ecfa6836402a2db7d956700fedd82c05355bab301a019b1c35"
+  },
+  {
+    "file": "questionnaire-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/questionnaire-example.json",
+    "sha256": "6cee68d999c45a656cf67df09f9616b7baa127434f0ccb194ae4e48a5f9001ca"
+  },
+  {
+    "file": "questionnaire.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/questionnaire.json",
+    "sha256": "494ca9bf72dd6de2b151faa1770f2583eaecb5db8336196409005edbe579c634"
+  },
+  {
+    "file": "radio-group-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/radio-group-example.json",
+    "sha256": "c47440e7d8934268f0c3fee04725b8d5acf1afefb90cb71f3f9db527aaca1541"
+  },
+  {
+    "file": "radio-group.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/radio-group.json",
+    "sha256": "2e5fc340ba17e48f1fc76880d9fc3099348981ff2a6173fb870f426a4269244f"
+  },
+  {
+    "file": "resizable-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/resizable-example.json",
+    "sha256": "01c9091cec2070d96cc651f39dbb684b9af42a21cd536d113130c6df8b8c3143"
+  },
+  {
+    "file": "resizable.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/resizable.json",
+    "sha256": "b483f9725be96ec3888a2e1fb38b355e3391065551fc8e51ed7006b61914811b"
+  },
+  {
+    "file": "scroll-area-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/scroll-area-example.json",
+    "sha256": "3bd4754b16b3a675a40b86cd6bb3ba0aab4a1438178ba9be34324942adfba54c"
+  },
+  {
+    "file": "scroll-area.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/scroll-area.json",
+    "sha256": "8b72a8ef46d854b6fae1a1a72dd548df83e67e35159cc3ff72d42305b522f193"
+  },
+  {
+    "file": "select-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/select-example.json",
+    "sha256": "067666abb93e8ebf99f9a42f87b920ddbd1f9df24a821d54fb3fa67816436a50"
+  },
+  {
+    "file": "select.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/select.json",
+    "sha256": "7bb50fe16bc821947fd82ea44011149abcf634053e5a0f3ff12866b380f4d98b"
+  },
+  {
+    "file": "separator-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/separator-example.json",
+    "sha256": "4c2a3cef57664ce48250945714c4393c0e5057ae80f945bf68ac088aa88568d2"
+  },
+  {
+    "file": "separator.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/separator.json",
+    "sha256": "91b3e86da1b42e21d8fa9a4a3a47cb35835ff076477a56f220470b1208dee768"
+  },
+  {
+    "file": "sheet-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/sheet-example.json",
+    "sha256": "4704ccb5722d8421d9d01dbeacecff8cbe3b2e3018e7a178ff6b1260d50551ff"
+  },
+  {
+    "file": "sheet.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/sheet.json",
+    "sha256": "79f58c54af3a565e4ab697fc0c863060e5c76e0e0df721414ac111cf4b1c64bd"
+  },
+  {
+    "file": "sidebar-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/sidebar-example.json",
+    "sha256": "d6f2d3607074ff6655f7fa99a098bb51ae702be03eaaa2fded1d7bba682d629c"
+  },
+  {
+    "file": "sidebar-floating-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/sidebar-floating-example.json",
+    "sha256": "a1c12706db2c5d450e64cd9e32748ae6207542f0854ece3c4e2d294c0f5612f0"
+  },
+  {
+    "file": "sidebar-icon-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/sidebar-icon-example.json",
+    "sha256": "432cfdd8eb90d8626254f497198dfcb13caddb12c606abe2ac69e2eca623c9ba"
+  },
+  {
+    "file": "sidebar-inset-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/sidebar-inset-example.json",
+    "sha256": "e40b141d8884f9fca71635cb5821babe12c4d64f88912c92e47c0f67ae31bc0c"
+  },
+  {
+    "file": "sidebar.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/sidebar.json",
+    "sha256": "360130c6ccb2ea6a88957129b00d78007b40672052edad465c50411273e2f467"
+  },
+  {
+    "file": "skeleton-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/skeleton-example.json",
+    "sha256": "6c5174ad771b474220e55544e19ca39610b3e49fb5f88d15d4bd979414f0f515"
+  },
+  {
+    "file": "skeleton.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/skeleton.json",
+    "sha256": "a014cb2e0168f8b9bbc88fdb890847029004e8a0ece985c1b7683236f5a16402"
+  },
+  {
+    "file": "slider-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/slider-example.json",
+    "sha256": "98ba988bf799b3148311e42811db0a98577eae7722288aeec5ef26e9a415b95b"
+  },
+  {
+    "file": "slider.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/slider.json",
+    "sha256": "1ce22bac3164630a7c626e577676b23a24c576baf78af7fd5c939405645585d5"
+  },
+  {
+    "file": "sonner-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/sonner-example.json",
+    "sha256": "17080b224e461752012e2fb00523f5093714d733ffae4d938984a5ca2c51d498"
+  },
+  {
+    "file": "sonner.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/sonner.json",
+    "sha256": "845df0f2f0bb2bdf9d5fab1d46bef580e40dbf593b573b39fa88fc8c826decdd"
+  },
+  {
+    "file": "spinner-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/spinner-example.json",
+    "sha256": "358bc0610e804e3e6217642694645d5cb705484f8e469644efbdfc3c295bcfe1"
+  },
+  {
+    "file": "spinner.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/spinner.json",
+    "sha256": "08bdf998aa66ffd297551d0156af8520636d061232dcd1892e3164327e262135"
+  },
+  {
+    "file": "switch-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/switch-example.json",
+    "sha256": "db18248f02df0a1f840e66901511b46c055642f492c528927c4fb56a472286de"
+  },
+  {
+    "file": "switch.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/switch.json",
+    "sha256": "8195ae216d4bdffd462d9810fd56682a2419dcdc96d112c0c933aeb6d0eb8ce2"
+  },
+  {
+    "file": "table-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/table-example.json",
+    "sha256": "511d50fe8dd5331f8bd2865032967fbfdc0519aee1aca62c4262a4f46ba27d8a"
+  },
+  {
+    "file": "table.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/table.json",
+    "sha256": "389a586d3129e9a99d04d32195f2627f099591d31516d36ca6993b99bbcac37c"
+  },
+  {
+    "file": "tabs-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/tabs-example.json",
+    "sha256": "126de35aaf32ed001dc82e82b65db63091791a5768061a52cd5fdbcdba3491aa"
+  },
+  {
+    "file": "tabs.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/tabs.json",
+    "sha256": "c26b1276a2c1669c690ea7d7e070e69098e60deba4df51fcd1265b154d6b2786"
+  },
+  {
+    "file": "textarea-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/textarea-example.json",
+    "sha256": "bba4cea4d94271d0cfd6cf99bf12a9a4934ddd66452199697760c25456b2cd5d"
+  },
+  {
+    "file": "textarea.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/textarea.json",
+    "sha256": "36e39b06b3e3554f8078a7b85cce0399142732e3a1e61e293be4d202313b4974"
+  },
+  {
+    "file": "toggle-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/toggle-example.json",
+    "sha256": "d0bfb69b749e6f1cc4ab203cae3bd275986b4c61f3d41e4359f344c54e4c1c97"
+  },
+  {
+    "file": "toggle-group-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/toggle-group-example.json",
+    "sha256": "64ed7c18b17e6ffd4e79e0175023155707533ebbf766af0e003dfa7e08339ea5"
+  },
+  {
+    "file": "toggle-group.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/toggle-group.json",
+    "sha256": "3ff702471b848c9d5f449ce3c46a8aeafb4a68974f0a99aa148b74697792635d"
+  },
+  {
+    "file": "toggle.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/toggle.json",
+    "sha256": "196f25d8adf110939a6a1ce52b80a96afdfb92df448f70b31958599ded39744a"
+  },
+  {
+    "file": "tooltip-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/tooltip-example.json",
+    "sha256": "aa16e20c290b093e2538bab079674118ed330ad2ff20773b86c474f215910dcc"
+  },
+  {
+    "file": "tooltip.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/tooltip.json",
+    "sha256": "e29e8f322ad793fb7c8032e7980d836e2b87d64134f502ec2e64fe5a8a8a4438"
+  },
+  {
+    "file": "trace-example.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/trace-example.json",
+    "sha256": "19e7020bea7ecd79469ed5a6e65739c9c9aa03da0cff1c40d1259fbfce41cd74"
+  },
+  {
+    "file": "trace.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/trace.json",
+    "sha256": "0968375348a27450ff9c764f66a9ef90ca2c1d765ed96337a9762d0ec6aae56d"
+  },
+  {
+    "file": "use-highlighted-code.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/use-highlighted-code.json",
+    "sha256": "4a19d1152583d4242014cbf5ee697d6f1171b55a75f40383fe6dfd320b0133e4"
+  },
+  {
+    "file": "use-mobile.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/use-mobile.json",
+    "sha256": "be950f7eb92c10a73390f9baf7f995c758db192d1dd5d9301c057607177d7693"
+  },
+  {
+    "file": "index.json",
+    "url": "https://ui.shadcn.com/r/styles/radix-vega/registry.json",
+    "sha256": "261752d62b23b43d1789f6419ff4444eb57dc8b4b04adb0c5a575149cba646ad"
+  }
+]

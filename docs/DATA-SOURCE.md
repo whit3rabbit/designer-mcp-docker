@@ -146,7 +146,7 @@ file's sha256 lands in `heroui/provenance.json`.
 | npm `@heroui/styles` | Apache-2.0 | per-component CSS, the oklch theme variables, and the prebuilt `heroui.min.css` |
 | GitHub `heroui-inc/heroui` at the pinned tag | Apache-2.0 | component TSX source (`packages/react/src`) and the v2-to-v3 migration guides (`apps/docs/content/docs/en/react/migration`) |
 
-The pinned HeroUI skills bundled under `plugins/designer-mcp/skills/designer-ui/heroui/`
+The pinned HeroUI skills bundled under `plugins/designer-mcp/skills/designer-mcp/heroui/`
 are likewise Apache-2.0, each shipping the upstream `LICENSE.txt` verbatim.
 
 ### Base UI

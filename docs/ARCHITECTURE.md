@@ -156,10 +156,11 @@ deployment can hand out the skill without the repo.
 
 `plugins/designer-mcp/skills/design-system/` — research-first design
 methodology plus reference files, adapted from Refero's MIT-licensed
-`refero_skill`. `plugins/designer-mcp/skills/designer-mcp/` — catalog tool
-routing, MCP setup, and install snippets. Two more skills sit beside them
-at the plugin's `skills/` root, `designer-documents` and `designer-ui`, with
-the delivery sub-skills bundled inside them.
+`refero_skill`, with the `frontend-design` build pass bundled inside it.
+`plugins/designer-mcp/skills/designer-mcp/` — catalog tool routing, the
+bundled HeroUI and ui-sdk guides, MCP setup, and install snippets. Two more
+skills sit beside them at the plugin's `skills/` root, `designer-documents`
+and `designer-dashboards`, with their sub-skills bundled inside them.
 
 Two adaptations matter:
 

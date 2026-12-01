@@ -1,6 +1,6 @@
 {
   "name": "designer-mcp-docker",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "private": true,
   "type": "module",
   "description": "Containerised design-system MCP server with a live offline thumbnail gallery",
@@ -31,6 +31,7 @@
     "preview:static": "node scripts/static-serve.mjs",
     "frontend:build": "node frontend/build.mjs",
     "frontend:fetch-tailwind": "node scripts/fetch-tailwind.mjs",
+    "frontend:fetch-shadcn": "node scripts/fetch-shadcn.mjs",
     "frontend:refresh": "node scripts/fetch-frontend.mjs --latest",
     "frontend:test": "node frontend/test-browser.mjs",
     "preview": "node scripts/preview.mjs",

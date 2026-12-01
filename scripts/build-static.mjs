@@ -116,7 +116,7 @@ import { buildUnifiedComponentsHub, loadComponentRecords } from "./lib/component
 import { unifiedComponentsHtml, compareIndexHtml, compareConceptHtml } from "./lib/components-ui.mjs";
 import { iconsBrowserHtml, chartsBrowserHtml, fontsBrowserHtml } from "./lib/cdn-ui.mjs";
 import { heroUiPreviewDocument, listHeroUiPreviewSlugs } from "./lib/heroui-preview.mjs";
-import { listUiSdkDocs, readUiSdkDoc } from "./lib/ui-sdk-docs.mjs";
+import { listUiSdkDocs, readUiSdkDoc, uiSdkDirIn } from "./lib/ui-sdk-docs.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, "..");
@@ -1231,7 +1231,7 @@ document.getElementById('copy-theme').addEventListener('click', async () => {
   await writeOut("templates/index.html", relativizeHtml(templatesHtml(dsIndex), 1, { assetBase, templateThumbMap }));
 
   // 11. Offline UI SDK docs
-  const uiSdkDir = join(SKILLS_ROOT, "designer-ui", "ui-sdk");
+  const uiSdkDir = uiSdkDirIn(SKILLS_ROOT);
   const uiSdkIndex = await listUiSdkDocs(uiSdkDir);
   await writeJson("api/ui-sdk-docs.json", uiSdkIndex);
   for (const doc of uiSdkIndex.docs || []) {
@@ -1407,7 +1407,49 @@ document.getElementById('copy-theme').addEventListener('click', async () => {
     await writeOut(`shell/${asset.filename}`, asset.content);
   }
 
+  // 14. Pages hosts cannot send the CSP headers preview.mjs sets, and some
+  // third-party demo code (ReUI cards, MUI Autocomplete flags) hard-codes
+  // remote image URLs. A same-origin-only meta policy in every document makes
+  // the browser refuse any off-origin load on Pages too (Rule 1).
+  const csp = await injectStaticCsp(OUT_DIR);
+  console.log(`Added the same-origin CSP meta to ${csp.patched} HTML documents${csp.skipped.length ? `; no <head> in ${csp.skipped.length}: ${csp.skipped.slice(0, 5).join(", ")}` : ""}`);
+
   console.log(`Static site built at ${OUT_DIR} (${unifiedDesigns.total} unified designs, ${componentsHub.totals.items} components across ${componentsHub.totals.libraries} libraries, ${componentsHub.concepts.length} cross-library comparisons, ${SHELL_ASSETS.size} shared shell assets).`);
+}
+
+// Same-origin only: inline and eval stay allowed because the gallery,
+// decks and previews rely on them, and the header policies in
+// scripts/lib/frontend.mjs keep the stricter per-kind rules on preview.mjs.
+// This meta exists to stop off-origin requests where no header can be sent.
+const STATIC_CSP = [
+  "default-src 'self' data: blob: 'unsafe-inline' 'unsafe-eval'",
+  "base-uri 'self'", "form-action 'self'", "object-src 'none'",
+].join("; ");
+const STATIC_CSP_META = `<meta http-equiv="Content-Security-Policy" content="${STATIC_CSP}">`;
+
+async function listHtml(dir, out = []) {
+  for (const entry of await readdir(dir, { withFileTypes: true })) {
+    const p = join(dir, entry.name);
+    if (entry.isDirectory()) await listHtml(p, out);
+    else if (entry.name.endsWith(".html")) out.push(p);
+  }
+  return out;
+}
+
+async function injectStaticCsp(root) {
+  const files = await listHtml(root);
+  let patched = 0;
+  const skipped = [];
+  await mapLimit(files, 32, async (file) => {
+    const html = await readFile(file, "utf8");
+    if (html.includes('http-equiv="Content-Security-Policy"')) return;
+    // A meta CSP governs only what comes after it, so it goes first in <head>.
+    const next = html.replace(/<head(\s[^>]*)?>/i, (tag) => `${tag}\n${STATIC_CSP_META}`);
+    if (next === html) { skipped.push(file.slice(root.length + 1)); return; }
+    await writeFile(file, next);
+    patched += 1;
+  });
+  return { patched, skipped };
 }
 
 main().catch((err) => {

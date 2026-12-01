@@ -151,4 +151,5 @@ docker run --rm -v designer-cache:/cache \
 ## Upgrade Notes
 
 - **Skills newer than the Docker image:** `npx skills add` installs from `main`, while manual `:latest` registrations keep using a previously pulled image. If a skill references a tool your client does not list, run `docker pull ghcr.io/whit3rabbit/designer-mcp:latest` and restart your client. (Plugin installs pin the matching image tag in `.mcp.json`.)
+- **Upgrading from the five-skill layout:** the `designer-ui` skill was dissolved. `frontend-design` now sits under `design-system`, and `heroui` and `ui-sdk` under `designer-mcp`. A plugin update replaces the folders. A skills CLI install does not remove a skill that no longer exists upstream, so run `npx -y skills remove designer-ui` once.
 - **Upgrading from v1.7.0 or earlier:** v1.8.0 split the single `designer-mcp` skill into four skills. If your installed `designer-mcp` folder still has `docx/` at its top level, delete that folder and reinstall.

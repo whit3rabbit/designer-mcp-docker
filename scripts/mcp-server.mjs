@@ -36,7 +36,8 @@ const SERVER_INSTRUCTIONS =
   "design-mcp provides 100% offline access to local design systems, components, presets, templates, UI kit docs, and styles. " +
   "Rules: (1) Do not guess names or slugs; use the appropriate *_list or *_search tools to discover exact identifiers. " +
   "(2) Large documents and source files are paged via offset and nextOffset; use outline: true on doc tools to view sections before reading. " +
-  "(3) All operations execute offline against cached assets; no outbound network calls are made.";
+  "(3) All operations execute offline against cached assets; no outbound network calls are made. " +
+  "(4) When the user says they sent or picked items in the Designer gallery, call design_picks with resolve: true; resolve any designer:* ref with design_resolve.";
 
 const DEFAULT_ANNOTATIONS = {
   readOnlyHint: true,

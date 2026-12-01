@@ -1443,7 +1443,7 @@ try {
       console.log("  (no Claude Design packages cached — skipping the kit checks)");
     }
 
-    // Offline @ui-sdk/* documentation layer (moved to skills/designer-ui/ui-sdk).
+    // Offline @ui-sdk/* documentation layer (skills/designer-mcp/ui-sdk).
     const docsSearch = await call("design_docs_search", { query: "select", limit: 5 });
     const docsIndex = data(docsSearch);
     if (docsIndex.total > 0 && docsIndex.docs?.length > 0) {
@@ -3570,12 +3570,12 @@ section("13. Offline install archives (skill zip, local marketplace)");
     bad(`package-skill.mjs failed: ${(packed.stderr || packed.stdout).slice(0, 200)}`);
   } else {
     const skillEntries = list("designer-mcp-skill.zip");
-    const skillTops = ["design-system", "designer-mcp", "designer-documents", "designer-ui", "designer-dashboards"];
+    const skillTops = ["design-system", "designer-mcp", "designer-documents", "designer-dashboards"];
     // The README's install command copies skills/. out of an extracted
     // copy; this keeps that command true to the real layout.
     skillTops.every((t) => skillEntries.includes(`skills/${t}/SKILL.md`)) &&
     !skillEntries.some((e) => /^[^/]+\/SKILL\.md$/.test(e))
-      ? ok("skill zip keeps the five skills under skills/ (matches the documented copy command)")
+      ? ok("skill zip keeps the four skills under skills/ (matches the documented copy command)")
       : bad("skill zip layout changed: update the README install command");
     const mEntries = list("designer-mcp-marketplace.zip");
     const mRequired = [
@@ -3971,7 +3971,18 @@ section("15. Consolidated v2 MCP surface (default 17 tools)");
       ? ok(`design_kit_docs outline: true returns ${docOutline.outline.length} headings`)
       : bad("design_kit_docs outline: true failed");
 
-    const resPick = toolJson(await v2Call("tools/call", { name: "design_resolve", arguments: { ref: "designer:heroui:button" } }));
+    // The consolidated tool takes `item`, the legacy handler behind it reads
+    // `name`. The mapping was once missing, so kind: "migration" could not be
+    // called with its documented arguments while the legacy-name test passed.
+    const migIndexV2 = toolJson(await v2Call("tools/call", { name: "design_kit_docs", arguments: { kit: "heroui", kind: "migration", item: "index" } }));
+    const migDocV2 = toolJson(await v2Call("tools/call", { name: "design_kit_docs", arguments: { kit: "heroui", kind: "migration", item: "button", maxBytes: 2000 } }));
+    migIndexV2.available === false
+      ? ok("design_kit_docs kind: migration: guides not baked (skipped)")
+      : (migIndexV2.total || 0) > 0 && typeof migDocV2.content === "string" && migDocV2.content.length > 0
+        ? ok(`design_kit_docs kind: migration lists ${migIndexV2.total} guides and reads 'button' by item`)
+        : bad(`design_kit_docs kind: migration failed: ${migIndexV2.error || migDocV2.error || "empty"}`);
+
+    const resPick =toolJson(await v2Call("tools/call", { name: "design_resolve", arguments: { ref: "designer:heroui:button" } }));
     Array.isArray(resPick.nextTools) && resPick.nextTools.includes("design_kit_docs")
       ? ok(`design_resolve recommends consolidated nextTools (${resPick.nextTools.join(", ")})`)
       : bad("design_resolve did not recommend consolidated nextTools");

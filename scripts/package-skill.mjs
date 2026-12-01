@@ -95,9 +95,9 @@ const entries = list.stdout.trim().split("\n").filter(Boolean);
 // The four top-level skills must ship with their SKILL.md, and every
 // bundled sub-skill must ship its SKILL.md and Apache-2.0 LICENSE.txt.
 const BUNDLED = {
-  "design-system": ["design-template-authoring"],
+  "design-system": ["design-template-authoring", "frontend-design"],
   "designer-documents": ["docx", "pptx", "xlsx", "pdf", "pdf-reading"],
-  "designer-ui": ["frontend-design", "ui-sdk"],
+  "designer-mcp": ["ui-sdk"],
 };
 const required = [
   "requirements.txt",
@@ -111,11 +111,9 @@ const required = [
   "skills/designer-mcp/SKILL.md",
   "skills/designer-mcp/install/README.md",
   "skills/designer-mcp/references/mcp-tools.md",
-  "skills/designer-mcp/references/catalog-tools.md",
   "skills/designer-mcp/references/library-setup.md",
   "skills/designer-mcp/references/skill-directory.md",
   "skills/designer-documents/SKILL.md",
-  "skills/designer-ui/SKILL.md",
   "skills/designer-dashboards/SKILL.md",
   "skills/designer-dashboards/LICENSE.txt",
   "skills/designer-dashboards/rules/AGENTS.md",
@@ -133,18 +131,18 @@ const required = [
   "skills/designer-dashboards/templates/tech-stacks/catalog.json",
   // The four HeroUI sub-skills nest one level deeper (under heroui/), so
   // they are listed by hand instead of through the BUNDLED map above.
-  "skills/designer-ui/heroui/heroui-react/SKILL.md",
-  "skills/designer-ui/heroui/heroui-react/LICENSE.txt",
-  "skills/designer-ui/heroui/heroui-theming/SKILL.md",
-  "skills/designer-ui/heroui/heroui-theming/LICENSE.txt",
-  "skills/designer-ui/heroui/heroui-theming/references/any-framework.md",
-  "skills/designer-ui/heroui/heroui-theming/references/components.md",
-  "skills/designer-ui/heroui/heroui-theming/references/theme-recipe.md",
-  "skills/designer-ui/heroui/heroui-theming/references/tokens.md",
-  "skills/designer-ui/heroui/heroui-native/SKILL.md",
-  "skills/designer-ui/heroui/heroui-native/LICENSE.txt",
-  "skills/designer-ui/heroui/heroui-migration/SKILL.md",
-  "skills/designer-ui/heroui/heroui-migration/LICENSE.txt",
+  "skills/designer-mcp/heroui/heroui-react/SKILL.md",
+  "skills/designer-mcp/heroui/heroui-react/LICENSE.txt",
+  "skills/designer-mcp/heroui/heroui-theming/SKILL.md",
+  "skills/designer-mcp/heroui/heroui-theming/LICENSE.txt",
+  "skills/designer-mcp/heroui/heroui-theming/references/any-framework.md",
+  "skills/designer-mcp/heroui/heroui-theming/references/components.md",
+  "skills/designer-mcp/heroui/heroui-theming/references/theme-recipe.md",
+  "skills/designer-mcp/heroui/heroui-theming/references/tokens.md",
+  "skills/designer-mcp/heroui/heroui-native/SKILL.md",
+  "skills/designer-mcp/heroui/heroui-native/LICENSE.txt",
+  "skills/designer-mcp/heroui/heroui-migration/SKILL.md",
+  "skills/designer-mcp/heroui/heroui-migration/LICENSE.txt",
   "evals/route-design-capture/prompt.md",
   "evals/route-design-capture/graders/rubric.md",
   "evals/route-doc-deliverable/prompt.md",
@@ -210,10 +208,10 @@ console.log(`built ${marketplaceZip} (${(statSync(marketplaceZip).size / 1024).t
 
 // Print the install commands the user will need.
 console.log(`
-Install the plugin (five skills in one archive, sub-skills bundled inside):
+Install the plugin (four skills in one archive, sub-skills bundled inside):
 
   # any client that takes a zip: the archive keeps a skills/ prefix, so
-  # extract it aside and copy the five skill folders into your skills root
+  # extract it aside and copy the four skill folders into your skills root
   unzip -o designer-mcp-skill.zip -d /tmp/designer-mcp-skill
   cp -R /tmp/designer-mcp-skill/skills/. ~/.claude/skills/
 
@@ -222,7 +220,7 @@ Install the plugin (five skills in one archive, sub-skills bundled inside):
   claude plugin marketplace add ~/designer-mcp-marketplace
   claude plugin install designer-mcp@designer-mcp-docker
 
-  # skills CLI: discovers the five skills
+  # skills CLI: discovers the four skills
   npx -y skills add whit3rabbit/designer-mcp-docker
 
   # Claude Code plugin, online (from GitHub)

@@ -33,6 +33,11 @@ const REFSTYLES_CSS = `
   .visual { display:grid; place-items:center; position:relative; isolation:isolate; aspect-ratio:16/10; width:100%;
     border-bottom:1px solid var(--line); background:var(--panel2); color:var(--muted); }
   .visual img { position:absolute; inset:0; width:100%; height:100%; object-fit:contain; padding:10px; }
+  /* The site screenshot is the card image; the type-glyph preview fades in over it on hover/focus. */
+  .visual img.shot { object-fit:cover; object-position:top; padding:0; }
+  .visual img.shot + img.glyph { background:var(--panel2); opacity:0; transition:opacity .15s ease; }
+  .card:hover .visual img.glyph, .card:focus-visible .visual img.glyph { opacity:1; }
+  @media (prefers-reduced-motion: reduce) { .visual img.glyph { transition:none; } }
   .fallback { font-size:11px; }
   .dots { display:flex; gap:0; padding:0 12px; margin-top:10px; }
   .dots span { width:18px; height:18px; border-radius:5px; border:1px solid rgba(255,255,255,.15); }
@@ -129,6 +134,12 @@ export function referoStylesCatalogHtml(catalog, { assetPath }) {
   const cards = styles
     .map((row) => {
       const preview = row.preview && assetPath ? assetPath(row.preview) : null;
+      // Every style has mirrored screenshots; ~6% have no type-glyph SVG.
+      const shot = row.screenshots?.[0] && assetPath ? assetPath(row.screenshots[0]) : null;
+      const imgs = [
+        shot && `<img class="shot" src="${esc(shot)}" alt="" loading="lazy" decoding="async">`,
+        preview && `<img class="glyph" src="${esc(preview)}" alt="" loading="lazy" decoding="async">`,
+      ].filter(Boolean).join("");
       const search = [
         row.name,
         row.domain,
@@ -141,7 +152,7 @@ export function referoStylesCatalogHtml(catalog, { assetPath }) {
         .toLowerCase();
       return `<a class="card" href="/refero-styles/style/${esc(row.uuid)}" data-search="${esc(search)}">
       <span class="visual">
-        ${preview ? `<img src="${esc(preview)}" alt="" loading="lazy" decoding="async">` : `<span class="fallback">No preview</span>`}
+        ${imgs || `<span class="fallback">No preview</span>`}
       </span>
       ${paletteDots(row)}
       <span class="meta"><strong>${esc(row.name)}</strong>
@@ -190,6 +201,8 @@ query.addEventListener('input', () => {
 });
 document.querySelector('.grid').addEventListener('error', (event) => {
   if (event.target instanceof HTMLImageElement) {
+    // Drop just the broken layer when the other image can stand in for it.
+    if (event.target.parentElement.querySelectorAll("img").length > 1) { event.target.remove(); return; }
     const span = document.createElement('span');
     span.className = 'fallback';
     span.textContent = 'No preview';

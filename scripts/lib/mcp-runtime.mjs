@@ -3442,7 +3442,8 @@ async function handleKitDocs(args = {}) {
   }
   if (kit === "heroui") {
     if (kind === "guide") return handleHeroUiGetGuide({ path: item, ...args });
-    if (kind === "migration") return handleHeroUiMigration({ path: item, ...args });
+    // handleHeroUiMigration reads `name`, not `path`.
+    if (kind === "migration") return handleHeroUiMigration({ ...args, name: item });
     const res = await handleHeroUiGetDocs({ components: [item], ...args });
     return res.results?.length === 1 ? { kit, ...res.results[0] } : res;
   }

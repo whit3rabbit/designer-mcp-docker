@@ -21,7 +21,7 @@
 
 ### 1. Install the Plugin (Claude Code & ZCode)
 
-Installing the plugin sets up all five agent skills and registers the Docker MCP server automatically.
+Installing the plugin sets up all four agent skills and registers the Docker MCP server automatically.
 
 **Claude Code:**
 
@@ -60,10 +60,9 @@ docker run -d --name designer-mcp-gallery \
 
 ## Bundled Skills
 
-- **`designer-mcp`**: Query the catalog via the 17-tool MCP server and configure agent harnesses.
-- **`design-system`**: Design system methodology, `DESIGN.md` capture workflow, and template authoring.
+- **`designer-mcp`**: Use the catalog through the 17-tool MCP server: gallery picks and `designer:*` refs, theme lookup, component-library docs and code (bundled HeroUI v3 and `@ui-sdk/*` guides), presets. Also configures agent harnesses.
+- **`design-system`**: Design system methodology, `DESIGN.md` capture workflow, frontend UI craft for the build pass, and template authoring.
 - **`designer-dashboards`**: Multi-framework admin dashboards, SaaS consoles, and internal tools (`init`, `design`, `ui`, `login`, `pages`, `audit`).
-- **`designer-ui`**: Frontend UI craft, `@ui-sdk/*` behavior/accessibility docs, and HeroUI v3 guides.
 - **`designer-documents`**: Create, edit, and convert Word, PowerPoint, Excel, and PDF deliverables.
 
 ---

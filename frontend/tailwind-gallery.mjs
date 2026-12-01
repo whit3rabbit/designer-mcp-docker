@@ -1,12 +1,9 @@
 import { readFile } from "node:fs/promises";
 import { join, relative } from "node:path";
 import { parse, serialize } from "parse5";
-import { previewHtml } from "../scripts/lib/frontend.mjs";
 import { copy, listFiles, write } from "./templates.mjs";
 
 const groupPath = /^(application|marketing|neobrutalism)\/([a-z0-9-]+)\/(\d+(?:-dark)?)\.html$/;
-const labels = { accordion: "Accordion", badge: "Badge", button: "Button", card: "Card",
-  dialog: "Dialog", "dropdown-menu": "Dropdown menu", input: "Input", tabs: "Tabs", tooltip: "Tooltip" };
 
 function humanize(slug) {
   return slug.split("-").map((part) => part[0].toUpperCase() + part.slice(1)).join(" ");
@@ -48,7 +45,7 @@ function offlineHtml(source) {
   return serialize(document);
 }
 
-export async function stageTailwindGallery(output, hyperui, cache, modules, shadcnFiles) {
+export async function stageTailwindGallery(output, hyperui, cache, modules) {
   const root = join(output, "tailwind");
   const source = join(hyperui, "examples");
   const css = (await readFile(join(hyperui, "component.css"), "utf8")).replace(
@@ -79,20 +76,10 @@ export async function stageTailwindGallery(output, hyperui, cache, modules, shad
   }
   if (!hyperuiGroups.size) throw new Error("The pinned HyperUI snapshot has no component examples");
 
-  const shadcn = [];
-  for (const file of shadcnFiles) {
-    const slug = file.replace(/\.tsx$/, "");
-    if (!Object.hasOwn(labels, slug)) continue;
-    const preview = `tailwind/shadcn/${slug}/index.html`;
-    const html = previewHtml("../../../starter/modules/shadcn-gallery.mjs", "../../../starter/starter.css")
-      .replace('data-preview="loading"', `data-preview="loading" data-demo="${slug}"`);
-    await write(join(output, preview), html);
-    shadcn.push({ slug, name: labels[slug], variants: [{ id: "default", preview, source: `starter/shadcn/${file}` }] });
-  }
   const hyperuiCatalog = [...hyperuiGroups.values()];
   for (const { variants } of hyperuiCatalog) {
     variants.sort((a, b) => parseInt(a.id, 10) - parseInt(b.id, 10) ||
       Number(a.id.endsWith("-dark")) - Number(b.id.endsWith("-dark")));
   }
-  return { hyperui: hyperuiCatalog, shadcn };
+  return { hyperui: hyperuiCatalog };
 }

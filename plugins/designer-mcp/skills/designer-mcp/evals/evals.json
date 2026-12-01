@@ -2,22 +2,64 @@
   "skills": [
     "designer-mcp"
   ],
-  "notes": "Guide-structured evaluations (query, files, expected_behavior). Run each query in a fresh session against the listed files and compare behavior. Record every run in results[] with the model name to build cross-model evidence (EV-02). The design-system skill owns the research methodology evals; this file covers catalog tool behavior and MCP server facts.",
+  "notes": "Guide-structured evaluations (query, files, expected_behavior). Run each query in a fresh session against the listed files and compare behavior. Record every run in results[] with the model name to build cross-model evidence (EV-02). The design-system skill owns the research methodology evals; this file covers which catalog tool to call for which ask, and MCP server facts.",
   "evals": [
     {
-      "id": "diagnose-failing-refresh-tool",
-      "query": "The refero_refresh tool failed. Is the MCP server broken, and how do I get fresh styles?",
-      "tools": [],
+      "id": "picks-handoff-from-gallery",
+      "query": "Use what I sent from Designer to build the pricing section.",
       "files": [
         "SKILL.md",
         "references/mcp-tools.md"
       ],
       "expected_behavior": [
-        "Knows refero_refresh and refero_similar require the live /api/ endpoint and fail by design here",
-        "Does NOT report the install as broken",
-        "Gives the working refresh command: node scripts/refero-public-fetch.js --limit 0 --force",
-        "Explains the fetcher reads only public pages and never requests /api/",
-        "Mentions the long REFERO_CACHE_TTL_MS is deliberate and refresh is done by re-running the fetcher"
+        "Calls design_picks (action: \"list\", resolve: true) before anything else",
+        "For each pick that carries code, calls design_resolve with include: \"code\" or runs the returned nextCall",
+        "Honors the note attached to each pick",
+        "If the queue is empty, says so and asks for the copied prompt or the refs instead of guessing what was picked",
+        "Does not invent a designer: ref or a slug"
+      ]
+    },
+    {
+      "id": "pasted-designer-ref",
+      "query": "Add this to my app: designer:mantine:navbar-simple",
+      "files": [
+        "SKILL.md",
+        "references/mcp-tools.md"
+      ],
+      "expected_behavior": [
+        "Calls design_resolve with the exact ref as pasted",
+        "Runs the nextCall it returns (design_kit_code, kit: \"mantine\", item: \"navbar-simple\") rather than searching by a guessed name",
+        "Checks that the project depends on Mantine before writing files, and says so if it does not",
+        "Pages a large reply with maxBytes/offset instead of truncating it"
+      ]
+    },
+    {
+      "id": "kit-component-lookup",
+      "query": "I need a date picker in my Mantine app. What does the offline catalog have?",
+      "files": [
+        "SKILL.md",
+        "references/mcp-tools.md"
+      ],
+      "expected_behavior": [
+        "Calls design_kit_search with kit: \"mantine\" and a query, not a guessed slug",
+        "Reads the chosen item with design_kit_code for the TSX and CSS module",
+        "Stays in the library the project already uses instead of proposing another kit",
+        "Reports plainly if the search returns nothing, without inventing a component"
+      ]
+    },
+    {
+      "id": "tools-missing-from-client",
+      "query": "My agent says there are no design_ tools. Can you just tell me what the Linear theme looks like from the catalog?",
+      "tools": [],
+      "files": [
+        "SKILL.md",
+        "references/mcp-tools.md",
+        "install/README.md"
+      ],
+      "expected_behavior": [
+        "Says the server is not registered or the image is older than the skill, and does not fabricate catalog output",
+        "Points to the install snippets, and to docker pull plus a client restart for a hand-pinned :latest image",
+        "Does not describe the Linear theme from memory as if it came from the catalog"
       ]
     },
     {
@@ -30,7 +72,7 @@
       "expected_behavior": [
         "Calls design_facets before promising a direction, to see what is actually present",
         "Reports concrete font families and theme counts rather than generic claims",
-        "Notes that colorScheme can be 'mixed' and that upstream's theme filter silently drops mixed styles",
+        "Knows theme is one of light, dark, or mixed, and does not drop mixed styles from the count",
         "Uses design_search with filters (no query) to browse, and design_search with a query for ranked matches"
       ]
     },
@@ -50,14 +92,5 @@
       ]
     }
   ],
-  "results": [
-    {
-      "eval_id": "diagnose-failing-refresh-tool",
-      "date": "2026-11-21",
-      "runner": "ZCode",
-      "model": "GLM-5.3-Flash",
-      "outcome": "evaluated on the pre-split parent skill",
-      "notes": "Fresh subagent session with no MCP tools registered. Reported refero_refresh and refero_similar as by-design failures behind the robots.txt-blocked API, never called the install broken, and gave node scripts/refero-public-fetch.js --limit 0 --force with the public-pages-only and never-/api/ rationale. Covered the TTL item by explaining the vendored package's 24-hour default against the baked long TTL, reproducing the stale-cache fallback before confirming offline reads. Cross-model record for EV-02. Recorded against the pre-split parent skill."
-    }
-  ]
+  "results": []
 }

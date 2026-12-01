@@ -42,7 +42,7 @@ export const LIBRARY_META = {
     styling: "Tailwind + Radix",
     previewable: true,
     href: "/tailwind/shadcn",
-    summary: "Core shadcn/ui React components rendered live from the cached offline import map.",
+    summary: "Every shadcn/ui component with its docs example rendered live offline, plus the component source.",
   },
   reui: {
     id: "reui",

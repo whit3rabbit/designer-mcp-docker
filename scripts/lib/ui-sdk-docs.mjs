@@ -1,7 +1,7 @@
 /**
  * ui-sdk-docs.mjs — offline index and reader for bundled @ui-sdk/* documentation.
  *
- * Reads Markdown docs from `plugins/designer-mcp/skills/designer-ui/ui-sdk/`
+ * Reads Markdown docs from `plugins/designer-mcp/skills/designer-mcp/ui-sdk/`
  * on disk (offline) or from `DESIGN_REMOTE_URL/api/ui-sdk-docs.json` when
  * pointed at a static host.
  */
@@ -13,16 +13,29 @@ import { fileURLToPath } from "node:url";
 import { getRemoteUrl, remoteJson, remoteText, REMOTE_DOWN, createBoundedCache } from "./cache.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
+
+/**
+ * The ui-sdk docs dir under a skills root. The docs moved from designer-ui/
+ * to designer-mcp/ when designer-ui was dissolved. pages.yml runs the
+ * checked-out scripts over the last released image, whose skills tree still
+ * has the old layout, so fall back to it when the new path is absent.
+ */
+export function uiSdkDirIn(skillsRoot) {
+  const current = join(skillsRoot, "designer-mcp", "ui-sdk");
+  const legacy = join(skillsRoot, "designer-ui", "ui-sdk");
+  return !existsSync(current) && existsSync(legacy) ? legacy : current;
+}
+
 // SKILL_DIR keeps two legacy meanings: the old single-skill dir (which held
 // ui-sdk/ directly) or the skills root. Prefer whichever layout exists.
 const DEFAULT_UI_SDK_DIR = resolve(
   process.env.SKILLS_ROOT
-    ? join(process.env.SKILLS_ROOT, "designer-ui", "ui-sdk")
+    ? uiSdkDirIn(process.env.SKILLS_ROOT)
     : process.env.SKILL_DIR && existsSync(join(process.env.SKILL_DIR, "ui-sdk"))
       ? join(process.env.SKILL_DIR, "ui-sdk")
       : process.env.SKILL_DIR
-        ? join(process.env.SKILL_DIR, "designer-ui", "ui-sdk")
-        : join(HERE, "..", "..", "plugins", "designer-mcp", "skills", "designer-ui", "ui-sdk"),
+        ? uiSdkDirIn(process.env.SKILL_DIR)
+        : uiSdkDirIn(join(HERE, "..", "..", "plugins", "designer-mcp", "skills")),
 );
 
 let cachedIndex = null;
