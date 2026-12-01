@@ -729,6 +729,12 @@ function json(res, code, body) {
   res.end(req?.method === "HEAD" ? undefined : out);
 }
 
+/** Live demo frame for a UI kit item, when the frontend build rendered one. */
+function uikitLive(kit, slug) {
+  const url = kit === "antd" ? frontend.antdPreviewPath(slug) : null;
+  return url ? { url, demos: frontend.antdDemos(slug) } : null;
+}
+
 function sendHtml(res, body, kind) {
   const raw = Buffer.isBuffer(body) ? body : Buffer.from(body, "utf8");
   const req = res._req;
@@ -1183,6 +1189,11 @@ const server = createServer(async (req, res) => {
       res.writeHead(200, { "content-type": "text/css; charset=utf-8" });
       return res.end(content);
     }
+    const mAntdDemo = p.match(/^\/uikits\/antd\/demo\/([a-z0-9-]+)$/);
+    if (mAntdDemo) {
+      const doc = frontend.antdPreviewDocument(mAntdDemo[1]);
+      return doc ? sendHtml(res, doc, "demo") : json(res, 404, { error: "antd preview not built", slug: mAntdDemo[1] });
+    }
     const mUikitPreview = p.match(/^\/uikits\/([a-z0-9-]+)\/preview\/([a-z0-9-]+)$/);
     if (mUikitPreview) {
       const catalog = await readUikitCatalog(mUikitPreview[1]);
@@ -1210,7 +1221,7 @@ const server = createServer(async (req, res) => {
         const primary = item.primaryDoc && item.docs.includes(item.primaryDoc) ? item.primaryDoc : item.docs[0];
         docsContent = (await readUikitFile(catalog.kit, primary)) || "";
       }
-      return sendHtml(res, uikitItemHtml(catalog, item, docsContent, itemFiles));
+      return sendHtml(res, uikitItemHtml(catalog, item, docsContent, itemFiles, uikitLive(catalog.kit, item.slug)));
     }
     const mUikitFile = p.match(/^\/uikits\/([a-z0-9-]+)\/file\/([\w./-]+)$/);
     if (mUikitFile) {

@@ -388,6 +388,22 @@ export async function loadFrontend(directory) {
       if (!entry || !Object.hasOwn(files, entry.module) || !Object.hasOwn(files, "previews/reui.css")) return null;
       return previewHtml(assetUrl(entry.module), assetUrl("previews/reui.css"), "style-nova");
     },
+    // Ant Design: one module per component mounting all of its documented
+    // demos; ?demo=<id> narrows the document to one of them client side.
+    antdPreviewPath(slug) {
+      const entry = manifest?.antdPreviews?.previews?.[slug];
+      return validSlug(slug) && entry && Object.hasOwn(files, entry.module) && Object.hasOwn(files, manifest.antdPreviews.css)
+        ? `/uikits/antd/demo/${slug}`
+        : null;
+    },
+    antdDemos(slug) {
+      return validSlug(slug) ? manifest?.antdPreviews?.previews?.[slug]?.demos ?? [] : [];
+    },
+    antdPreviewDocument(slug) {
+      if (!this.antdPreviewPath(slug)) return null;
+      const layer = manifest.antdPreviews;
+      return previewHtml(assetUrl(layer.previews[slug].module), assetUrl(layer.css));
+    },
     // The Mantine previews: module demos that resolve react and the vendored
     // @mantine chunk through an import map embedded in the preview document.
     // react rides the starter's module re-exports so demos, the vendor chunk

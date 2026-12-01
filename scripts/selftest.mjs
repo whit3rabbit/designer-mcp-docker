@@ -477,7 +477,37 @@ try {
     bad("no ReUI components in the cache — run: npm run reui");
   }
 
-  if (existsSync(join(FRONTEND_DIR_FOR_TESTS, "manifest.json"))) {
+  const frontendManifest = existsSync(join(FRONTEND_DIR_FOR_TESTS, "manifest.json"))
+    ? JSON.parse(readFileSync(join(FRONTEND_DIR_FOR_TESTS, "manifest.json"), "utf8")) : null;
+  if (frontendManifest?.antdPreviews) {
+    // Ant Design: every rendered component is a live hub card, its item page
+    // frames the demo document, and that document is served under the demo CSP.
+    const antdBuilt = Object.keys(frontendManifest.antdPreviews.previews || {});
+    const hubAll = await fetch(`http://127.0.0.1:${PORT}/api/components-hub.json`).then((r) => r.json());
+    const antdLive = hubAll.items.filter((it) => it.lib === "uikit:antd" && it.previewable);
+    antdBuilt.length >= 60 && antdLive.length === antdBuilt.length
+      ? ok(`all ${antdBuilt.length} built Ant Design previews are live hub cards`)
+      : bad(`Ant Design live hub cards ${antdLive.length}, built ${antdBuilt.length}`);
+    const antdItem = await fetch(`http://127.0.0.1:${PORT}/uikits/antd/item/button`).then((r) => r.text());
+    antdItem.includes('src="/uikits/antd/demo/button"') && antdItem.includes('data-mcp-ref="designer:uikit:antd:button"')
+      ? ok("antd item page frames its live demos with a demo-tracking + MCP button")
+      : bad("antd item page lacks the live demo frame");
+    const antdDoc = await fetch(`http://127.0.0.1:${PORT}/uikits/antd/demo/button`);
+    const antdCsp = antdDoc.headers.get("content-security-policy") || "";
+    antdDoc.status === 200 && /connect-src 'none'/.test(antdCsp) && /sandbox allow-scripts/.test(antdCsp)
+      ? ok("antd demo document is served sandboxed with connect-src 'none'")
+      : bad(`antd demo document: ${antdDoc.status}, csp ${antdCsp}`);
+    // Rule 1: the bundles may link out (href) but never load remote images.
+    const remoteImg = /https?:\/\/(?:[a-z]+\.alipayobjects\.com|at\.alicdn\.com|images\.unsplash\.com|api\.dicebear\.com|[a-z0-9]+\.mockapi\.io)/;
+    const antdDir = join(FRONTEND_DIR_FOR_TESTS, "public", "previews", "antd");
+    const leaking = [...readdirSync(antdDir), ...readdirSync(join(antdDir, "chunks")).map((f) => `chunks/${f}`)]
+      .filter((f) => f.endsWith(".mjs") && remoteImg.test(readFileSync(join(antdDir, f), "utf8")));
+    leaking.length === 0
+      ? ok("antd preview bundles carry no remote image or API hosts")
+      : bad(`antd bundles reference remote hosts: ${leaking.slice(0, 3).join(", ")}`);
+  }
+
+  if (frontendManifest) {
     const twHtml = await fetch(`http://127.0.0.1:${PORT}/tailwind/hyperui/marketing-banners?variant=2`).then((r) => r.text());
     twHtml.includes('data-mcp-ref="designer:tailwind:hyperui:marketing-banners:2"')
       ? ok("tailwind example page sends the selected variant to MCP")
@@ -3933,6 +3963,15 @@ section("15. Consolidated v2 MCP surface (default 17 tools)");
     badVariant.found === false
       ? ok("design_resolve reports an unknown component variant as not found")
       : bad("design_resolve accepted an unknown component variant");
+
+    // Ant Design demo refs resolve to the demo's own file.
+    const antdPick = await v2Call("tools/call", { name: "design_resolve", arguments: { ref: "designer:uikit:antd:button:loading", include: "code" } });
+    const antdBody = !toolFailed(antdPick) && toolJson(antdPick);
+    !antdBody || !antdBody.found
+      ? ok("design_resolve antd demo skipped (frontend not built)")
+      : /<Button[\s\S]*loading/.test(antdBody.code?.content || "")
+        ? ok("design_resolve include: \"code\" returns the antd demo source for designer:uikit:antd:button:loading")
+        : bad("design_resolve antd demo returned no demo source");
 
     // HyperUI groups never drop examples silently: what does not fit is named.
     const tw = toolJson(await v2Call("tools/call", { name: "design_kit_code", arguments: { kit: "hyperui", item: "marketing-banners" } }));

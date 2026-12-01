@@ -540,7 +540,9 @@ export function buildUnifiedComponentsHub({
       summary: kitRow.note || `${kitItems.length} baked items (${kitRow.kind || "docs"}).`,
     });
     for (const it of kitItems) {
-      const previewUrl = it.previewable ? `/uikits/${encodeURIComponent(kitRow.kit)}/preview/${encodeURIComponent(it.slug)}` : null;
+      const previewUrl = it.previewable
+        ? `/uikits/${encodeURIComponent(kitRow.kit)}/preview/${encodeURIComponent(it.slug)}`
+        : (kitRow.kit === "antd" && frontend?.antdPreviewPath?.(it.slug)) || null;
       const item = {
         id: `${libId}:${it.slug}`,
         lib: libId,

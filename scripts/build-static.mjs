@@ -349,6 +349,9 @@ function relativizeHtml(html, depth, { assetBase, thumbMap, templateThumbMap } =
       }
       if (raw.startsWith("/uikits/")) {
         let m;
+        if ((m = raw.match(/^\/uikits\/antd\/demo\/([a-z0-9-]+)(\?[^"]*)?$/))) {
+          return `${attr}="${p}uikits/antd/demo/${m[1]}.html${m[2] || ""}"`;
+        }
         if ((m = raw.match(/^\/uikits\/([a-z0-9-]+)\/(item|preview)\/([a-z0-9-]+)$/))) {
           return `${attr}="${p}uikits/${m[1]}/${m[2]}/${m[3]}/index.html"`;
         }
@@ -1060,9 +1063,19 @@ document.getElementById('copy-theme').addEventListener('click', async () => {
           const docSrc = join(kitDir, primary);
           if (existsSync(docSrc)) docsContent = await readFile(docSrc, "utf8");
         }
+        const antdUrl = row.kit === "antd" ? frontend.antdPreviewPath(item.slug) : null;
+        if (antdUrl) {
+          const layer = manifest.antdPreviews;
+          const p3 = prefixFor(3);
+          await writeOut(`uikits/antd/demo/${item.slug}.html`, previewHtml(
+            `${p3}assets/${manifest.version}/${layer.previews[item.slug].module}`,
+            `${p3}assets/${manifest.version}/${layer.css}`,
+          ));
+        }
+        const live = antdUrl ? { url: antdUrl, demos: frontend.antdDemos(item.slug) } : null;
         await writeOut(
           `uikits/${row.kit}/item/${item.slug}/index.html`,
-          relativizeHtml(uikitItemHtml(kitCatalog, item, docsContent, itemFiles), 4, { assetBase }),
+          relativizeHtml(uikitItemHtml(kitCatalog, item, docsContent, itemFiles, live), 4, { assetBase }),
         );
         if (item.previewable) {
           const cssRel = (item.source || []).find((f) => f.startsWith("assets/") && f.endsWith(".css"));
@@ -1241,6 +1254,7 @@ document.getElementById('copy-theme').addEventListener('click', async () => {
     if (/^\/mantine\/preview\/([a-z0-9-]+)$/.test(raw)) return `${p}${raw.slice(1)}.html`;
     if (/^\/daisyui\/preview\/([a-z0-9-]+)$/.test(raw)) return `${p}${raw.slice(1)}.html`;
     if (/^\/heroui\/preview\/([a-z0-9-]+)$/.test(raw)) return `${p}${raw.slice(1)}.html`;
+    if (/^\/uikits\/antd\/demo\/([a-z0-9-]+)$/.test(raw)) return `${p}${raw.slice(1)}.html`;
     if (/^\/component\/([a-z0-9-]+)\/preview\/([a-z0-9-]+)$/.test(raw)) return `${p}${raw.slice(1)}.html`;
     if (/^\/component\/([a-z0-9-]+)\/thumbnail\/([a-z0-9-]+)$/.test(raw)) {
       const slug = raw.split("/")[2];

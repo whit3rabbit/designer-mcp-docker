@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- **More live examples:**
+  - HeroUI: all 73 components now have an offline CSS preview (was 24). Overlays render open in place.
+  - Ant Design: item pages frame 794 upstream demos across 72 components, bundled at image build time against `antd` 6.7.2 (pinned in `frontend/package.json`). Remote CDN images become a local placeholder; demos that fetch data or load remote scripts (17) are skipped and logged.
+- **Send to MCP per example:** GradientDeck variants, ReUI examples, Tailwind variants, Ant Design demos, and daisyUI themes each get a specific `designer:*` ref. Slopstrap's hub card now has one too.
+- **MCP returns working code:** `design_resolve` adds `nextCall` (the exact `design_kit_code` call) and `include: "code"`. `design_kit_code` reads one ReUI example (`<category>:<example>`, `variant` radix|base); whole categories overflowed the reply limit for 20 of 87. HeroUI adds the preview markup as `example.html`, daisyUI `detail: "full"` adds a themed `previewHtml`, and antd lists `liveDemos`. HyperUI groups no longer cut to 10 examples silently.
+- **Fixed:** GradientDeck hub and comparator cards showed no live preview (fingerprints were checked against index rows with no code). The HeroUI `textarea` preview keyed a slug the catalog does not have.
+
 ## v2.1.3 (2026-11-30)
 
 - Image: `ghcr.io/whit3rabbit/designer-mcp:v2.1.3`

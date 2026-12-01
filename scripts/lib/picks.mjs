@@ -38,7 +38,7 @@ export function picksFilePath() {
  *   - designer:mantine:<slug>
  *   - designer:daisyui:<slug>[?theme=<theme>]
  *   - designer:baseui:<slug>
- *   - designer:uikit:<kit>:<slug>
+ *   - designer:uikit:<kit>:<slug>[:<demo>]
  *   - designer:tailwind:<shadcn|hyperui>:<group>[:<variant>]
  *   - designer:preset:<presetKind>:<id>
  *   - designer:reui:<category>[:<item>]
@@ -133,9 +133,16 @@ export function parseDesignerRef(raw) {
     }
 
     case "uikit": {
-      if (rest.length !== 2) return null;
-      const [kit, id] = rest;
-      return { kind, kit, id, ref: `designer:uikit:${kit}:${id}` };
+      // An optional third part names one demo of the item (antd live demos).
+      if (rest.length < 2 || rest.length > 3) return null;
+      const [kit, id, demo] = rest;
+      return {
+        kind,
+        kit,
+        id,
+        ...(demo ? { demo } : {}),
+        ref: demo ? `designer:uikit:${kit}:${id}:${demo}` : `designer:uikit:${kit}:${id}`,
+      };
     }
 
     case "tailwind": {

@@ -220,6 +220,17 @@ try {
   await page.locator("#dai-theme").selectOption("dracula");
   await expect(daisyMcp).toHaveAttribute("data-mcp-ref", "designer:daisyui:button?theme=dracula");
 
+  // Ant Design item page: live demos render offline; a demo chip narrows the
+  // frame and the + MCP ref follows it.
+  await page.goto(origin + "/uikits/antd/item/button");
+  const antdFrame = page.locator("#uik-frame").contentFrame();
+  await expect(antdFrame.locator("html")).toHaveAttribute("data-preview", "ready");
+  await expect(antdFrame.locator(".ant-btn").first()).toBeVisible();
+  await page.locator('.uik-demos button[data-demo="loading"]').click();
+  await expect(page.locator(".uik-demo-mcp")).toHaveAttribute("data-mcp-ref", "designer:uikit:antd:button:loading");
+  await expect(antdFrame.locator("#demo-loading")).toBeVisible();
+  await expect(antdFrame.locator(".antd-demo")).toHaveCount(1);
+
   // GradientDeck detail: each variant panel sends its own example.
   await page.goto(origin + "/component/agent-card");
   await expect(page.locator('.panel.on [data-mcp-ref^="designer:component:agent-card:"]')).toHaveCount(1);

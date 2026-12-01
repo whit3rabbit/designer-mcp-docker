@@ -2054,6 +2054,17 @@ async function handleUikitGetDocs(args) {
   };
 }
 
+// Demos the frontend build rendered offline, each with the baked file that
+// holds its code. Only antd has them; other kits return [].
+async function uikitLiveDemos(kit, item) {
+  if (kit !== "antd") return [];
+  const frontend = await loadFrontendOnce().catch(() => null);
+  return (frontend?.antdDemos?.(item.slug) || []).map((d) => {
+    const path = (item.demo || []).find((f) => f.endsWith(`/demo/${d.id}.tsx`));
+    return path ? { id: d.id, title: d.title, path, ref: `designer:uikit:${kit}:${item.slug}:${d.id}` } : null;
+  }).filter(Boolean);
+}
+
 async function handleUikitGetSource(args) {
   const kit = asUikitId(args.kit, "kit", { required: true });
   const catalog = await readUikitCatalog(kit);
@@ -2078,7 +2089,8 @@ async function handleUikitGetSource(args) {
   if (!pathArg) {
     // An item with no files of its own still answers a kit-wide path below.
     if (!files.length) return { kit, item: item.slug, files: [], note: "no source files are baked for this item" };
-    return { kit, item: item.slug, total: files.length, files };
+    const liveDemos = await uikitLiveDemos(kit, item);
+    return { kit, item: item.slug, total: files.length, files, ...(liveDemos.length && { liveDemos }) };
   }
   // An exact path wins. Otherwise the argument may be the tail of one path,
   // on a "/" boundary ("index.tsx" is a file named index.tsx, never
@@ -2518,13 +2530,21 @@ async function resolveOneRef(rawRef) {
       const cat = await readUikitCatalog(parsed.kit);
       const item = cat ? findUikitItem(cat, parsed.id) : null;
       if (!item) return { ref: parsed.ref, kind: parsed.kind, found: false, error: `UI kit item ${parsed.kit}:${parsed.id} not found` };
+      const liveDemos = await uikitLiveDemos(parsed.kit, item);
+      const demo = parsed.demo ? liveDemos.find((d) => d.id === parsed.demo) : liveDemos[0];
+      if (parsed.demo && !demo) {
+        return { ref: parsed.ref, kind: parsed.kind, found: false, error: `Demo ${parsed.demo} not found. Demos: ${liveDemos.map((d) => d.id).join(", ") || "none"}` };
+      }
       return {
         ref: parsed.ref,
         kind: parsed.kind,
         found: true,
         name: `${cat.name} — ${item.title || item.slug}`,
         nextTools: LEGACY_TOOLS_MODE ? ["design_uikit_get_docs", "design_uikit_get_source"] : ["design_kit_docs", "design_kit_code"],
-        ...((item.source?.length || item.demo?.length) && { nextCall: kitCodeCall({ kit: parsed.kit, item: item.slug }) }),
+        // A live demo is runnable as is, so it beats the bare file listing.
+        ...(demo
+          ? { nextCall: kitCodeCall({ kit: parsed.kit, item: item.slug, path: demo.path }) }
+          : (item.source?.length || item.demo?.length) && { nextCall: kitCodeCall({ kit: parsed.kit, item: item.slug }) }),
         data: {
           kit: parsed.kit,
           slug: item.slug,
@@ -2532,6 +2552,7 @@ async function resolveOneRef(rawRef) {
           docs: item.docs || [],
           source: (item.source || []).slice(0, 12),
           demo: (item.demo || []).slice(0, 12),
+          ...(liveDemos.length && { liveDemos: liveDemos.map(({ id, title, ref }) => ({ id, title, ref })) }),
         },
       };
     }

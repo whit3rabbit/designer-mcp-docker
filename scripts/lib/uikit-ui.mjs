@@ -70,6 +70,13 @@ const UIKIT_CSS = `
   .uik-header h1 { margin: 0; font-size: 22px; font-weight: 650; letter-spacing: -.02em; }
   .uik-header p { margin: 6px 0 0; color: var(--muted); font-size: 13.5px; max-width: 780px; }
   .uik-badges { display: flex; gap: 6px; flex-wrap: wrap; margin: 12px 0 18px; }
+  .uik-live { margin: 0 0 18px; }
+  .uik-live h2 { font-size: 14px; margin: 0 0 8px; }
+  .uik-demos { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
+  .uik-demos button { font: inherit; font-size: 12px; color: var(--fg); background: var(--panel2); border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px; cursor: pointer; }
+  .uik-demos button[aria-pressed="true"] { background: var(--accent-bg); border-color: var(--accent-line); color: var(--strong); }
+  .uik-live .frame-host { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: #fff; }
+  .uik-live iframe { display: block; width: 100%; height: 480px; border: 0; }
   .uik-badge { font-size: 11.5px; color: var(--muted); border: 1px solid var(--line); background: var(--panel); border-radius: 999px; padding: 3px 10px; }
   .uik-badge b { color: var(--fg); font-weight: 600; }
   .uik-note {
@@ -249,7 +256,54 @@ export function uikitKitHtml(catalog) {
  * `docsContent` is the raw primary doc text (rendered here); `files` is
  * [{path, bytes}] from the kit manifest, restricted to the item.
  */
-export function uikitItemHtml(catalog, item, docsContent, files) {
+/**
+ * The live demos block: one framed document that mounts every rendered
+ * demo, plus a chip per demo that narrows the frame with ?demo=<id>.
+ * `live` is { url, demos } from the frontend build, or null.
+ */
+function uikitLiveHtml(catalog, item, live) {
+  if (!live?.url) return "";
+  const chips = [`<button type="button" data-demo="" aria-pressed="true">All ${live.demos.length}</button>`,
+    ...live.demos.map((d) => `<button type="button" data-demo="${esc(d.id)}" aria-pressed="false">${esc(d.title)}</button>`)].join("");
+  return `<section class="uik-live" aria-labelledby="uik-live-h">
+    <h2 id="uik-live-h">Live demos (${live.demos.length}), rendered offline</h2>
+    <div class="uik-demos" role="group" aria-label="Demos">${chips}</div>
+    <p style="margin:0 0 10px">${mcpButton(`designer:uikit:${catalog.kit}:${item.slug}`, `${catalog.name} — ${item.title}`, { compact: true, extraClass: "uik-demo-mcp" })} <span style="color:var(--muted);font-size:12px">sends the selected demo</span></p>
+    <div class="frame-host" id="uik-frame-host"><iframe id="uik-frame" sandbox="allow-scripts" src="${esc(live.url)}" title="${esc(item.title)} demos"></iframe></div>
+  </section>
+  <script>
+  (function () {
+    var frame = document.getElementById('uik-frame');
+    var host = document.getElementById('uik-frame-host');
+    if (window.DesignerUI) window.DesignerUI.watchFrame(host, frame);
+    var base = frame.getAttribute('src').split('?')[0];
+    document.querySelectorAll('.uik-demos button').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        document.querySelectorAll('.uik-demos button').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+        var id = btn.getAttribute('data-demo');
+        frame.src = id ? base + '?demo=' + encodeURIComponent(id) : base;
+        var mcp = document.querySelector('.uik-demo-mcp');
+        if (mcp) {
+          var root = mcp.getAttribute('data-mcp-ref').split(':').slice(0, 4).join(':');
+          var ref = id ? root + ':' + id : root;
+          mcp.setAttribute('data-mcp-ref', ref);
+          mcp.setAttribute('data-mcp-label', (mcp.getAttribute('data-mcp-label') || '').split(' / ')[0] + (id ? ' / ' + btn.textContent : ''));
+          mcp.title = 'Send ' + ref + ' to MCP';
+          if (window.DesignerMCP) window.DesignerMCP.syncButtons();
+        }
+        if (window.DesignerUI) window.DesignerUI.watchFrame(host, frame);
+      });
+    });
+    window.addEventListener('message', function (e) {
+      var d = e.data;
+      if (!d || d.source !== 'design-preview' || d.type !== 'height' || e.source !== frame.contentWindow) return;
+      frame.style.height = Math.max(160, Math.min(2400, Math.ceil(d.height))) + 'px';
+    });
+  }());
+  </script>`;
+}
+
+export function uikitItemHtml(catalog, item, docsContent, files, live = null) {
   const docsHtml = docsContent ? renderUikitDoc(catalog, item, docsContent) : "";
   const kitUrl = `/uikits/${urlPath(catalog.kit)}`;
   const fileRows = (files || [])
@@ -266,7 +320,8 @@ export function uikitItemHtml(catalog, item, docsContent, files) {
   const main = `
     <div class="uik-crumb"><a href="/uikits">UI kits</a> / <a href="${kitUrl}">${esc(catalog.name)}</a> / ${esc(item.slug)}</div>
     <div class="uik-header"><div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px"><h1>${esc(item.title)}</h1>${mcpButton(`designer:uikit:${catalog.kit}:${item.slug}`, `${catalog.name} — ${item.title}`)}</div><p>${esc(item.summary || "")}</p></div>
-    <div class="uik-badges">${kitBadges(catalog)}${preview}</div>
+    <div class="uik-badges">${kitBadges(catalog)}${preview}${live?.url ? `<span class="uik-badge"><b>live</b> demos</span>` : ""}</div>
+    ${uikitLiveHtml(catalog, item, live)}
     ${docsSection}
     ${fileRows ? `<div class="uik-files"><h2>Baked files (${files.length})</h2><div class="uik-filelist">${fileRows}</div></div>` : ""}
     <div class="uik-mcp">Docs: <code>design_kit_docs {"kit": "${esc(catalog.kit)}", "item": "${esc(item.slug)}"}</code>${
