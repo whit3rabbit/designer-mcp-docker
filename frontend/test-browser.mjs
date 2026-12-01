@@ -213,6 +213,17 @@ try {
   await expect(page.locator("#cmp-daisy-theme")).toBeVisible();
   await expect(page.locator("#cmp-stage-body iframe")).toHaveAttribute("src", /\/daisyui\/preview\/button/);
 
+  // daisyUI detail: the + MCP ref follows the theme picker.
+  await page.goto(origin + "/daisyui/component/button");
+  const daisyMcp = page.locator(".dai-mcp-send");
+  await expect(daisyMcp).toHaveAttribute("data-mcp-ref", "designer:daisyui:button");
+  await page.locator("#dai-theme").selectOption("dracula");
+  await expect(daisyMcp).toHaveAttribute("data-mcp-ref", "designer:daisyui:button?theme=dracula");
+
+  // GradientDeck detail: each variant panel sends its own example.
+  await page.goto(origin + "/component/agent-card");
+  await expect(page.locator('.panel.on [data-mcp-ref^="designer:component:agent-card:"]')).toHaveCount(1);
+
   // HeroUI dedicated component page embeds live CSS preview
   await page.goto(origin + "/heroui/component/button");
   await expect(page.locator("#heroui-frame")).toBeVisible();

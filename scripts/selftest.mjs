@@ -384,6 +384,11 @@ try {
 
     const detailHtml = await fetch(`http://127.0.0.1:${PORT}/component/${first.slug}`).then((r) => r.text());
     detailHtml.includes("Copy") ? ok("component detail page renders") : bad("component detail wrong");
+    // Each variant panel sends its own example, not just the component.
+    const variantRefs = (one.variants || []).filter((v) => detailHtml.includes(`data-mcp-ref="designer:component:${first.slug}:${v.id}"`));
+    variantRefs.length === (one.variants || []).length && variantRefs.length > 0
+      ? ok(`component detail carries a per-variant + MCP button (${variantRefs.length})`)
+      : bad(`component detail per-variant MCP buttons: ${variantRefs.length}/${(one.variants || []).length}`);
   } else {
     bad("no components in the cache — run: node scripts/fetch-gradientdeck.mjs");
   }
@@ -460,12 +465,23 @@ try {
     const catHtml = await fetch(`http://127.0.0.1:${PORT}/reui/${catSlug}`).then((r) => r.text());
     catHtml.includes("reui-card") ? ok(`reui category page renders (${catSlug})`) : bad("reui category wrong");
     const firstItem = reui.categories[0].items?.[0]?.name;
+    const exampleRefs = (catHtml.match(new RegExp(`data-mcp-ref="designer:reui:${catSlug}:[^"]+"`, "g")) || []).length;
+    exampleRefs === (reui.categories[0].items?.length || -1)
+      ? ok(`reui category page has a + MCP button per example (${exampleRefs})`)
+      : bad(`reui per-example MCP buttons: ${exampleRefs}/${reui.categories[0].items?.length}`);
     if (firstItem) {
       const prevRes = await fetch(`http://127.0.0.1:${PORT}/reui/preview/${catSlug}/${firstItem}`);
       prevRes.status === 200 ? ok(`reui preview HTML served (${catSlug}/${firstItem})`) : bad(`reui preview returned ${prevRes.status}`);
     }
   } else {
     bad("no ReUI components in the cache — run: npm run reui");
+  }
+
+  if (existsSync(join(FRONTEND_DIR_FOR_TESTS, "manifest.json"))) {
+    const twHtml = await fetch(`http://127.0.0.1:${PORT}/tailwind/hyperui/marketing-banners?variant=2`).then((r) => r.text());
+    twHtml.includes('data-mcp-ref="designer:tailwind:hyperui:marketing-banners:2"')
+      ? ok("tailwind example page sends the selected variant to MCP")
+      : bad("tailwind example page lacks a variant-specific + MCP button");
   }
 
   // ------------------------------------------------------------- Dashboards

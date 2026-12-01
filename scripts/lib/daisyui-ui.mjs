@@ -318,7 +318,7 @@ export function daisyuiComponentHtml(catalog, detail, { previewPath, thumbnailPa
     <div class="dai-header">
       <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px">
         <h1>${esc(detail.name)}</h1>
-        ${mcpButton(`designer:daisyui:${detail.slug}`, `daisyUI 5 — ${detail.name}`)}
+        ${mcpButton(`designer:daisyui:${detail.slug}`, `daisyUI 5 — ${detail.name}`, { extraClass: "dai-mcp-send" })}
       </div>
       <p>${esc(detail.description || "")}</p>
     </div>
@@ -369,6 +369,15 @@ if (theme && frame) {
     const url = new URL(frame.src);
     url.searchParams.set('theme', theme.value);
     frame.src = url.toString();
+    // The pick carries the theme on screen; light is the default and stays bare.
+    const mcp = document.querySelector('.dai-mcp-send');
+    if (mcp) {
+      const base = mcp.getAttribute('data-mcp-ref').split('?')[0];
+      const ref = theme.value === 'light' ? base : base + '?theme=' + theme.value;
+      mcp.setAttribute('data-mcp-ref', ref);
+      mcp.title = 'Send ' + ref + ' to MCP';
+      if (window.DesignerMCP) window.DesignerMCP.syncButtons();
+    }
   });
 }
 `;

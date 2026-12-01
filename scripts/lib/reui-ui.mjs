@@ -279,6 +279,7 @@ export function reuiCategoryHtml(index, category, previewPath = () => null) {
           <div class="reui-card-actions">
             <button type="button" class="reui-btn copy-item-btn" data-index="${idx}">Copy</button>
             <button type="button" class="reui-btn view-item-btn" data-index="${idx}">View code</button>
+            ${mcpButton(`designer:reui:${category.slug}:${item.name}`, `ReUI — ${category.label} — ${item.label || item.name}`, { compact: true })}
           </div>
         </div>
       </article>`;

@@ -1768,7 +1768,10 @@ ${nav("tailwind")}
 ${componentsSubnav("tailwind")}
 <main class="browse example">
   <a class="back" href="${tailwindIndex(source)}">← ${sourceName} components</a>
-  <h1>${esc(group.name)}</h1>
+  <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px">
+    <h1>${esc(group.name)}</h1>
+    ${mcpButton(`designer:tailwind:${source}:${group.slug}:${selected}`, `${sourceName} — ${group.name} (${selected})`)}
+  </div>
   ${group.variants.length > 1 ? `<nav class="source-tabs" aria-label="Examples">${links}</nav>` : ""}
   ${group.slug === "application-skip-links" ? "<p>Focus the preview, then press Tab to show the skip link.</p>" : ""}
   <div class="viewport-bar" role="group" aria-label="Preview viewport">
@@ -1832,6 +1835,7 @@ export function componentDetailHtml(component, previewPaths = []) {
     <span class="file">${esc(v.filename)}</span>
     ${deps ? `<span class="deps">deps: ${esc(deps)}</span>` : ""}
     <button class="copy" data-i="${i}">Copy</button>
+    ${component?.slug && v.id ? mcpButton(`designer:component:${component.slug}:${v.id}`, `${component.title || component.slug} — ${v.name || v.id}`, { compact: true }) : ""}
   </div>
   <pre><code>${esc(v.code)}</code></pre>
 </section>`;

@@ -172,7 +172,7 @@ export function unifiedComponentsHtml({
         .toLowerCase();
       const loadAttr = idx < 6 ? 'decoding="async"' : 'loading="lazy" decoding="async"';
       // Outer div, not <a>, so the + MCP button is not nested inside a link.
-      const ref = isSlop ? "" : `designer:component:${slug}`;
+      const ref = `designer:component:${slug}`;
       return `<div class="browse-card" data-ssr="1" data-lib="${isSlop ? "slopstrap" : "gradientdeck"}" data-stack="${esc(stack.toLowerCase())}" data-live="1" data-category="${esc(category || "")}" data-search="${esc(search)}">
       <a class="browse-card-link" href="/component/${encodeURIComponent(slug)}">
       <span class="browse-visual"><span class="thumb-fallback">${esc(libName)}</span>
