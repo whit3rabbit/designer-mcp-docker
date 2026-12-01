@@ -40,6 +40,7 @@
  * Usage:
  *   npm run refero-styles                # incremental refresh
  *   node scripts/fetch-refero-styles.mjs --force   # refetch every record
+ *   node scripts/fetch-refero-styles.mjs --recompress-only  # offline: favicons -> 64px WebP
  *   REFERO_FETCH_DELAY_MS / REFERO_FETCH_CONC      # list+detail pacing
  */
 
@@ -154,8 +155,103 @@ async function compressToWebp(bytes, { width = THUMB_WIDTH, height = null, quali
     .toBuffer();
 }
 
+/**
+ * Recompress bitmap favicons (PNG/JPEG, or WebP over 16 KB) to 64px WebP,
+ * mutating `assets` in place. Replaced files are returned as `obsolete`
+ * rather than deleted, so the caller removes them only after assets.json
+ * and catalog.json point at the new names: a crash midway never leaves a
+ * mapping to a missing file.
+ */
+async function recompressFavicons(assets, faviconUrls, assetDir, gaps) {
+  const obsolete = [];
+  const renamed = new Map(); // old file -> new file
+  if (!(await getSharp())) {
+    gaps.push("favicons: sharp unavailable, bitmap favicons left as-is");
+    return { obsolete, renamed };
+  }
+  let recompressed = 0;
+  for (const url of faviconUrls) {
+    const entry = assets[url];
+    if (!entry || entry.mime === "image/svg+xml" || (entry.mime === "image/webp" && entry.bytes <= 16384)) continue;
+    const oldPath = join(assetDir, entry.file);
+    if (!existsSync(oldPath)) continue;
+    try {
+      const raw = await readFile(oldPath);
+      const webp = await compressToWebp(raw, { width: FAVICON_SIZE, height: FAVICON_SIZE, quality: FAVICON_QUALITY });
+      if (webp && webp.length < raw.length) {
+        const nextFile = `${hashKey(url)}.webp`;
+        await writeFile(join(assetDir, nextFile), webp);
+        if (nextFile !== entry.file) {
+          obsolete.push(entry.file);
+          renamed.set(entry.file, nextFile);
+        }
+        assets[url] = { file: nextFile, bytes: webp.length, mime: "image/webp", sourceBytes: raw.length };
+        recompressed++;
+      }
+    } catch (e) {
+      gaps.push(`favicons: ${entry.file} not recompressed (${e.message})`);
+    }
+  }
+  if (recompressed) console.log(`  favicons: compressed ${recompressed} bitmap favicon(s) to ${FAVICON_SIZE}px WebP`);
+  return { obsolete, renamed };
+}
+
+async function removeObsolete(assetDir, files) {
+  for (const file of files) await rm(join(assetDir, file), { force: true });
+}
+
+/**
+ * --recompress-only: the favicon pass alone, against what is already on
+ * disk. No robots check, no list, no request of any kind (Rule 4 / Rule 1),
+ * so it can upgrade a bake made before the pass existed.
+ */
+async function recompressOnly() {
+  console.log(`Refero Styles favicon recompress (offline) -> ${REFERO_STYLES_DIR}`);
+  const assetsPath = join(REFERO_STYLES_DIR, "assets.json");
+  const catalogPath = join(REFERO_STYLES_DIR, "catalog.json");
+  const assetDir = join(REFERO_STYLES_DIR, "assets");
+  const stylesDir = join(REFERO_STYLES_DIR, "styles");
+  const assets = await readJsonSafe(assetsPath);
+  const catalog = await readJsonSafe(catalogPath);
+  if (!assets || !Array.isArray(catalog?.styles) || !existsSync(stylesDir)) {
+    throw new Error(`no Refero Styles layer at ${REFERO_STYLES_DIR} (set DESIGN_CACHE_DIR)`);
+  }
+  // Favicon urls come from the stored records, the same field the fetch reads.
+  const faviconUrls = new Set();
+  for (const f of (await readdir(stylesDir)).filter((n) => n.endsWith(".json"))) {
+    collectAssetUrls(await readJsonSafe(join(stylesDir, f)), new Set(), faviconUrls);
+  }
+  const gaps = [];
+  const { obsolete, renamed } = await recompressFavicons(assets, faviconUrls, assetDir, gaps);
+  for (const g of gaps) console.warn(`    - ${g}`);
+  if (!renamed.size && !obsolete.length) {
+    console.log("  nothing to recompress");
+    return;
+  }
+  await writeJsonAtomic(assetsPath, assets);
+  // The gallery and static build read file names off the catalog rows.
+  const remap = (f) => (f && renamed.has(f) ? renamed.get(f) : f);
+  for (const row of catalog.styles) {
+    row.favicon = remap(row.favicon);
+    row.preview = remap(row.preview);
+    row.fontsPreview = remap(row.fontsPreview);
+    if (Array.isArray(row.screenshots)) row.screenshots = row.screenshots.map(remap);
+  }
+  await writeJsonAtomic(catalogPath, catalog);
+  await removeObsolete(assetDir, obsolete);
+  const provPath = join(REFERO_STYLES_DIR, "provenance.json");
+  const provenance = await readJsonSafe(provPath);
+  if (provenance) {
+    provenance.checksums = await checksumTree(REFERO_STYLES_DIR);
+    await writeJsonAtomic(provPath, provenance);
+  }
+  console.log(`  assets: ${Object.keys(assets).length} mapped, ${obsolete.length} replaced file(s) removed`);
+  console.log("done");
+}
+
 // ------------------------------------------------------------------- main
 async function main() {
+  if (process.argv.includes("--recompress-only")) return recompressOnly();
   const force = process.argv.includes("--force");
   const pin = await readJsonSafe(PIN_PATH);
   if (!pin?.source?.list || !pin?.source?.detail || !Array.isArray(pin?.source?.robots)) {
@@ -320,29 +416,7 @@ async function main() {
   };
   await Promise.all(Array.from({ length: Math.min(Math.max(1, assetConc), 8) }, assetWorker));
 
-  // Compress any previously-cached oversized bitmap favicons (> 16 KB) in place.
-  const sharp = await getSharp();
-  if (sharp) {
-    let recompressed = 0;
-    for (const url of faviconUrls) {
-      const entry = assets[url];
-      if (!entry || entry.mime === "image/svg+xml" || (entry.mime === "image/webp" && entry.bytes <= 16384)) continue;
-      const oldPath = join(assetDir, entry.file);
-      if (!existsSync(oldPath)) continue;
-      try {
-        const raw = await readFile(oldPath);
-        const webp = await compressToWebp(raw, { width: FAVICON_SIZE, height: FAVICON_SIZE, quality: FAVICON_QUALITY });
-        if (webp && webp.length < raw.length) {
-          const nextFile = `${hashKey(url)}.webp`;
-          await writeFile(join(assetDir, nextFile), webp);
-          if (nextFile !== entry.file) await rm(oldPath, { force: true });
-          assets[url] = { file: nextFile, bytes: webp.length, mime: "image/webp", sourceBytes: raw.length };
-          recompressed++;
-        }
-      } catch {}
-    }
-    if (recompressed) console.log(`  favicons: compressed ${recompressed} oversized bitmap favicon(s) to 64px WebP`);
-  }
+  const { obsolete } = await recompressFavicons(assets, faviconUrls, assetDir, gaps);
 
   console.log(`  assets: ${assetOk} mirrored, ${Object.keys(assets).length} mapped`);
   await writeJsonAtomic(assetsPath, assets);
@@ -392,6 +466,7 @@ async function main() {
   };
   await writeJsonAtomic(join(REFERO_STYLES_DIR, "catalog.json"), catalog);
   console.log(`  catalog: ${catalog.totals.styles} styles (${catalog.totals.withDesignMd} with DESIGN.md, ${catalog.totals.withPreviews} with type previews)`);
+  await removeObsolete(assetDir, obsolete);
 
   // ---------------------------------------------------------------- NOTICE
   const noticePath = join(REFERO_STYLES_DIR, "NOTICE.md");

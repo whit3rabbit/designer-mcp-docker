@@ -35,6 +35,12 @@ import { fileURLToPath } from "node:url";
 import { tmpdir } from "node:os";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
+
+// Deep-freeze every cached reader result (scripts/lib/cache.mjs) in this
+// process and in every gallery and MCP server spawned below, which inherit
+// process.env. Cached objects are shared across calls, so a caller that
+// mutates one throws here instead of corrupting the next reply in production.
+process.env.DESIGN_FREEZE_CACHE = "1";
 const ROOT = resolve(HERE, "..");
 
 const argv = process.argv.slice(2);

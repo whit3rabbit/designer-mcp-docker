@@ -3027,6 +3027,22 @@ function conceptImplRow(im) {
   return { kit: kitIdFromLib(im.lib), slug: im.slug, ref: im.ref || null, name: im.name, previewable: Boolean(im.previewable) };
 }
 
+// One scorer doc per unified index row, reused across calls so score()'s
+// per-doc `_tokens` memo survives. Keyed by the row object: a rebuilt index
+// gets fresh rows and so fresh docs, and the old ones are collected.
+const unifiedSearchDocs = new WeakMap();
+function unifiedSearchDoc(it) {
+  let doc = unifiedSearchDocs.get(it);
+  if (!doc) {
+    doc = {
+      id: it.id,
+      text: `${it.name || ""} ${it.domain || ""} ${it.industry || ""} ${it.northStar || ""} ${(it.moods || []).join(" ")} ${(it.fonts || []).join(" ")}`,
+    };
+    unifiedSearchDocs.set(it, doc);
+  }
+  return doc;
+}
+
 async function handleUnifiedSearch(args = {}) {
   const query = optionalString(args.query, "query").trim();
   const source = args.source ? asEnum(args.source, "source", ["all", "refero", "opendesign", "style", "template"]) : undefined;
@@ -3063,10 +3079,7 @@ async function handleUnifiedSearch(args = {}) {
 
   if (query) {
     const limit = asLimit(args.limit, 10, 50);
-    const docs = pool.map((it) => ({
-      id: it.id,
-      text: `${it.name || ""} ${it.domain || ""} ${it.industry || ""} ${it.northStar || ""} ${(it.moods || []).join(" ")} ${(it.fonts || []).join(" ")}`,
-    }));
+    const docs = pool.map(unifiedSearchDoc);
     const scored = score(query, docs).filter((s) => s.score > 0).sort((a, b) => b.score - a.score).slice(0, limit);
     const byId = new Map(pool.map((it) => [it.id, it]));
     return {

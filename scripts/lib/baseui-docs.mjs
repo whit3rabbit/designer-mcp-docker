@@ -21,7 +21,7 @@
 import { existsSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import { join, resolve, sep } from "node:path";
-import { getRemoteUrl, remoteJson, remoteOr, REMOTE_DOWN, BASEUI_DIR, createBoundedCache } from "./cache.mjs";
+import { getRemoteUrl, remoteJson, remoteOr, REMOTE_DOWN, BASEUI_DIR, createBoundedCache, parseJsonCached } from "./cache.mjs";
 
 const EMPTY_CATALOG = {
   updatedAt: null,
@@ -80,7 +80,7 @@ export async function readBaseUiCatalog() {
   const raw = await readTextUnder(BASEUI_DIR, "catalog.json");
   if (!raw) return EMPTY_CATALOG;
   try {
-    return JSON.parse(raw);
+    return parseJsonCached(raw);
   } catch {
     return EMPTY_CATALOG;
   }

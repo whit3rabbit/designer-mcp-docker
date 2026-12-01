@@ -69,3 +69,9 @@ Temporary Items
 
 # Agent session plan scratch files
 .zcode/plans/
+
+# designer-tailwindcss scrape intermediates (~78 MB raw HTML + parsed md).
+# Only data/<version>/organized/ is read at use time; rebuild the rest with
+# the skill's scrape.mjs -> parse.mjs -> organize.mjs.
+plugins/designer-mcp/skills/designer-tailwindcss/data/*/raw/
+plugins/designer-mcp/skills/designer-tailwindcss/data/*/parsed/

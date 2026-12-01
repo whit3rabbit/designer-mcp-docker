@@ -61,6 +61,16 @@ RUN apk add --no-cache zip git
 COPY package.json package-lock.json ./
 RUN npm ci --omit=dev --ignore-scripts && npm cache clean --force
 
+# The two large layers (bake ~570 MB, frontend ~120 MB) sit before
+# `COPY scripts/` so a script edit does not re-copy them. Nothing above
+# reads them; the RUNs below that do (warmup) still come after.
+# The baked catalog: designs, AI components and preset catalogs.
+# Produced by `npm run bake`.
+COPY bake/ /cache/
+
+# A catalog volume can hide /cache, so keep immutable browser assets alongside the skill.
+COPY --from=frontend-build /frontend-cache/ /app/frontend-cache/
+
 # Fetchers, preview server, MCP entrypoints.
 COPY scripts/ ./scripts/
 
@@ -74,32 +84,61 @@ COPY .claude-plugin/marketplace.json ./.claude-plugin/
 COPY .cursor-plugin/marketplace.json ./.cursor-plugin/
 COPY .agents/plugins/marketplace.json ./.agents/plugins/
 
-# A catalog volume can hide /cache, so keep immutable browser assets alongside the skill.
-COPY --from=frontend-build /frontend-cache/ /app/frontend-cache/
-
-# The baked catalog: designs, AI components and preset catalogs.
-# Produced by `npm run bake`. Kept last so it is one layer.
-COPY bake/ /cache/
-
 # Prebuilt zip so /skill serves a proper .zip rather than a tarball.
 # It lands beside the skills root, where the /skill route looks for it.
 RUN node scripts/package-skill.mjs --out /app/dist && \
     cp /app/dist/designer-mcp-skill.zip /app/dist/designer-mcp-marketplace.zip /app/plugins/designer-mcp/ && \
     rm -rf /app/dist
 
-# Pre-warm Node's V8 bytecode compile cache so MCP stdio containers skip
-# script parsing/compilation on cold startup.
-RUN mkdir -p /app/.compile-cache && \
-    NODE_COMPILE_CACHE=/app/.compile-cache node --input-type=module -e ' \
+# Pre-warm Node's V8 bytecode compile cache so cold starts skip parsing and
+# compiling. Each server only compiles the modules it actually loads, so the
+# warmup drives the lazy paths too: catalog, kit and markdown tools for the
+# MCP servers, and `/` + `/components` for the gallery (the image CMD).
+# --network=none: loopback only, the warmup must not depend on the network.
+# Node writes the cache at exit, and preview.mjs has no SIGTERM handler, so
+# the gallery runs with a preloaded handler that exits cleanly.
+RUN --network=none mkdir -p /app/.compile-cache && \
+    export NODE_COMPILE_CACHE=/app/.compile-cache DESIGN_CACHE_DIR=/cache REFERO_CACHE_DIR=/cache \
+      DESIGN_FRONTEND_DIR=/app/frontend-cache REFERO_CACHE_TTL_MS=315360000000 NODE_ENV=production && \
+    node --input-type=module -e ' \
       await Promise.all([ \
         import("./scripts/lib/mcp-runtime.mjs"), \
         import("./scripts/lib/mcp-legacy-tools.mjs"), \
       ]); \
     ' && \
-    printf '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"warmup","version":"1"}}}\n{"jsonrpc":"2.0","id":2,"method":"tools/list","params":{}}\n' \
-      | DESIGN_CACHE_DIR=/cache NODE_COMPILE_CACHE=/app/.compile-cache node scripts/mcp-server.mjs > /dev/null && \
+    printf '%s\n' \
+      '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"warmup","version":"1"}}}' \
+      '{"jsonrpc":"2.0","method":"notifications/initialized"}' \
+      '{"jsonrpc":"2.0","id":2,"method":"tools/list","params":{}}' \
+      '{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"design_search","arguments":{"query":"dark fintech"}}}' \
+      '{"jsonrpc":"2.0","id":4,"method":"tools/call","params":{"name":"design_facets","arguments":{}}}' \
+      '{"jsonrpc":"2.0","id":5,"method":"tools/call","params":{"name":"design_kit_search","arguments":{"query":"dialog"}}}' \
+      '{"jsonrpc":"2.0","id":6,"method":"tools/call","params":{"name":"design_get","arguments":{"identifier":"stripe","include":"markdown"}}}' \
+      | node scripts/mcp-server.mjs > /tmp/warm-mcp.out && \
+    test "$(grep -c '"id":[3-6]' /tmp/warm-mcp.out)" = 4 && rm /tmp/warm-mcp.out && \
     printf '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"warmup","version":"1"}}}\n' \
-      | DESIGN_CACHE_DIR=/cache REFERO_CACHE_DIR=/cache NODE_COMPILE_CACHE=/app/.compile-cache node scripts/mcp-entry.mjs > /dev/null
+      | node scripts/mcp-entry.mjs > /dev/null && \
+    node --input-type=module -e ' \
+      import { spawn } from "node:child_process"; \
+      const port = "18787"; \
+      const child = spawn(process.execPath, ["--import", "data:text/javascript,process.on(\"SIGTERM\",()=>process.exit(0))", "scripts/preview.mjs"], \
+        { env: { ...process.env, PORT: port, HOST: "127.0.0.1" }, stdio: ["ignore", "ignore", "inherit"] }); \
+      const exited = new Promise((r) => child.on("exit", r)); \
+      const base = `http://127.0.0.1:${port}`; \
+      let up = false; \
+      for (let i = 0; i < 200 && !up; i++) { \
+        up = await fetch(`${base}/healthz`).then((r) => r.ok, () => false); \
+        if (!up) await new Promise((r) => setTimeout(r, 50)); \
+      } \
+      if (!up) { child.kill("SIGKILL"); throw new Error("gallery warmup: /healthz never answered"); } \
+      for (const p of ["/", "/components"]) { \
+        const r = await fetch(base + p); await r.arrayBuffer(); \
+        if (!r.ok) throw new Error(`gallery warmup: ${p} -> ${r.status}`); \
+      } \
+      child.kill("SIGTERM"); \
+      const code = await exited; \
+      if (code !== 0) throw new Error(`gallery warmup: exit ${code}`); \
+    '
 
 ENV DESIGN_CACHE_DIR=/cache \
     DESIGN_FRONTEND_DIR=/app/frontend-cache \

@@ -18,7 +18,7 @@
 import { existsSync } from "node:fs";
 import { readFile, readdir } from "node:fs/promises";
 import { join, resolve, sep } from "node:path";
-import { getRemoteUrl, remoteJson, remoteOr, REMOTE_DOWN, HEROUI_DIR, createBoundedCache } from "./cache.mjs";
+import { getRemoteUrl, remoteJson, remoteOr, REMOTE_DOWN, HEROUI_DIR, createBoundedCache, parseJsonCached } from "./cache.mjs";
 
 const EMPTY_CATALOG = {
   updatedAt: null,
@@ -89,7 +89,7 @@ export async function readHeroUiCatalog() {
   const raw = await readTextUnder(HEROUI_DIR, "catalog.json");
   if (!raw) return EMPTY_CATALOG;
   try {
-    return JSON.parse(raw);
+    return parseJsonCached(raw);
   } catch {
     return EMPTY_CATALOG;
   }
@@ -190,7 +190,7 @@ async function readHeroUiMigrationIndexLocal() {
   const raw = await readTextUnder(join(HEROUI_DIR, "migration"), "index.json");
   if (!raw) return null;
   try {
-    return JSON.parse(raw);
+    return parseJsonCached(raw);
   } catch {
     return null;
   }

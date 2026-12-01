@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.4.0 (2026-12-01)
+
+- Image: `ghcr.io/whit3rabbit/designer-mcp:v2.4.0`
+- **New skill: `designer-tailwindcss`.** Offline Tailwind CSS v4.3 docs (198 pages, 18 sections, 10,298 utility rows) with a class linter (`lint.mjs --code`: removed v3 utilities, the v4 `outline-none` change, conflicting display/align, arbitrary hex, focus rings without a replacement) and a design helper (`search`, `lookup`, `tokens`, `patterns`). Only `data/<version>/organized/` ships; the scrape intermediates are ignored by git, Docker and the zips. The scraper honours robots.txt and is a maintainer step that needs network.
+- **Faster gallery:** fixed pages and JSON render once per process and are served pre-compressed (gzip, brotli q11 built off the event loop); dynamic bodies compress on demand; large binaries stream from disk; the thumbnail path probe is memoized.
+- **Faster cold starts:** the image pre-warms Node's V8 compile cache for the MCP servers and the gallery, with `--network=none` during warmup. The large bake and frontend layers sit before `COPY scripts/`, so a script change no longer re-copies them.
+- **GitLab Pages:** `scripts/precompress-static.mjs` writes `.br`/`.gz` siblings (GitLab Pages never compresses on the fly). GitHub Pages compresses at its CDN and skips the step.
+- **Refero Styles:** bitmap favicons recompress to 64px WebP; `fetch-refero-styles.mjs --recompress-only` upgrades an existing bake offline.
+- **Safety:** cached reader results are shared across callers; the selftest deep-freezes them (`DESIGN_FREEZE_CACHE=1`) so a mutation throws instead of corrupting the next reply. Mantine vendor `.d.ts` and source maps (~18 MB) leave the Docker context.
+
 ## v2.3.0 (2026-12-01)
 
 - Image: `ghcr.io/whit3rabbit/designer-mcp:v2.3.0`

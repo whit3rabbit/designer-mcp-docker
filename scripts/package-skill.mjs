@@ -69,13 +69,16 @@ rmSync(zipPath, { force: true });
 
 // Zip from the plugin root so the archive preserves the skills/ prefix and
 // carries the dependency manifests beside it. Bytecode and macOS metadata
-// never ship, and skills/tmp scratch is excluded.
+// never ship, and skills/tmp scratch is excluded. The Tailwind skill's
+// raw/ and parsed/ trees are scrape intermediates (~78 MB) that no script
+// reads at use time; only data/<version>/organized/ ships.
 const res = spawnSync(
   "zip",
   [
     "-r", "-q", "-X", zipPath,
     "skills", "evals", "requirements.txt", "package.json",
     "-x", "*.DS_Store", "*__pycache__*", "*.pyc", "skills/tmp/*",
+    "skills/designer-tailwindcss/data/*/raw/*", "skills/designer-tailwindcss/data/*/parsed/*",
   ],
   { cwd: PLUGIN_ROOT, stdio: "inherit" },
 );
@@ -186,6 +189,8 @@ const mres = spawnSync(
     // The built zips may sit inside the plugin root (the Dockerfile copies
     // the skill zip there); never nest an archive in the archive.
     "-x", "*.DS_Store", "*__pycache__*", "*.pyc", "plugins/designer-mcp/skills/tmp/*", "plugins/designer-mcp/*.zip",
+    "plugins/designer-mcp/skills/designer-tailwindcss/data/*/raw/*",
+    "plugins/designer-mcp/skills/designer-tailwindcss/data/*/parsed/*",
   ],
   { cwd: ROOT, stdio: "inherit" },
 );

@@ -1,11 +1,113 @@
-import { readFile } from "node:fs/promises";
+import { createReadStream } from "node:fs";
+import { readFile, stat } from "node:fs/promises";
 import { extname, join } from "node:path";
-import { gzipSync } from "node:zlib";
+import { promisify } from "node:util";
+import { brotliCompress, constants as zlibConstants, gzip } from "node:zlib";
 import { validAssetPath, validSlug, variantFingerprint } from "./frontend-paths.mjs";
 
 const COMPRESSIBLE_EXT = new Set([".css", ".js", ".mjs", ".html", ".json", ".md", ".txt", ".ts", ".tsx", ".svg"]);
-const gzipAssetCache = new Map();
-const GZIP_CACHE_LIMIT = 256;
+// Compressed asset bodies keyed by `${encoding}:${etag}`. Bounded by bytes,
+// not entries: a few multi-MB icon packs would otherwise pin hundreds of MB.
+const ASSET_CACHE_MAX_BYTES = 64 * 1024 * 1024;
+// Files at or above this size that are not compressed (zips, images) stream
+// from disk instead of being buffered whole.
+const STREAM_THRESHOLD = 256 * 1024;
+
+const gzipAsync = promisify(gzip);
+const brotliAsync = promisify(brotliCompress);
+
+/**
+ * The best encoding the client accepts: br, then gzip, else null. An explicit
+ * `q=0` refuses an encoding.
+ */
+export function pickEncoding(req) {
+  const accepted = acceptedEncodings(req);
+  if (accepted.has("br")) return "br";
+  if (accepted.has("gzip")) return "gzip";
+  return null;
+}
+
+/** The set of content codings the client accepts (q=0 excluded). */
+export function acceptedEncodings(req) {
+  const header = String(req?.headers?.["accept-encoding"] || "").toLowerCase();
+  const accepted = new Set();
+  if (!header) return accepted;
+  for (const part of header.split(",")) {
+    const [name, ...params] = part.trim().split(";");
+    const q = params.map((x) => x.trim()).find((x) => x.startsWith("q="));
+    if (q && Number(q.slice(2)) === 0) continue;
+    accepted.add(name.trim());
+  }
+  return accepted;
+}
+
+/**
+ * Compress off the event loop (zlib runs on the libuv threadpool). Brotli
+ * quality: 11 for bodies built once and served many times, 5 for on-demand
+ * bodies, where q11 costs ~100x more CPU for a few percent more savings.
+ */
+export function compressAsync(buf, encoding, { once = false } = {}) {
+  if (encoding === "br") {
+    return brotliAsync(buf, {
+      params: {
+        [zlibConstants.BROTLI_PARAM_QUALITY]: once ? 11 : 5,
+        [zlibConstants.BROTLI_PARAM_SIZE_HINT]: buf.length,
+      },
+    });
+  }
+  return gzipAsync(buf, { level: 6 });
+}
+
+/** LRU of Buffers bounded by total bytes. Stores promises so concurrent misses share one job. */
+export function byteLru(maxBytes) {
+  const map = new Map();
+  let bytes = 0;
+  return {
+    get(key, make) {
+      const hit = map.get(key);
+      if (hit) {
+        map.delete(key);
+        map.set(key, hit);
+        return hit.value;
+      }
+      const entry = { value: null, size: 0 };
+      entry.value = Promise.resolve().then(make).then((buf) => {
+        if (map.get(key) !== entry) return buf;
+        entry.size = buf.length;
+        bytes += buf.length;
+        while (bytes > maxBytes && map.size > 1) {
+          const [oldKey, old] = map.entries().next().value;
+          map.delete(oldKey);
+          bytes -= old.size;
+        }
+        return buf;
+      }, (error) => {
+        if (map.get(key) === entry) map.delete(key);
+        throw error;
+      });
+      map.set(key, entry);
+      return entry.value;
+    },
+  };
+}
+
+const assetBodyCache = byteLru(ASSET_CACHE_MAX_BYTES);
+
+/** Pipe a file to the response; resolves when sent or the client went away. */
+export function streamFile(path, res) {
+  return new Promise((resolve) => {
+    const stream = createReadStream(path);
+    stream.on("error", () => {
+      res.destroy();
+      resolve();
+    });
+    res.on("close", () => {
+      stream.destroy();
+      resolve();
+    });
+    stream.pipe(res);
+  });
+}
 
 const MIME = {
   ".css": "text/css; charset=utf-8",
@@ -280,38 +382,56 @@ export async function loadFrontend(directory) {
       return true;
     }
 
-    let bytes;
-    try {
-      bytes = await readFile(join(directory, "public", file));
-    } catch (error) {
-      if (error.code === "ENOENT") return false;
-      throw error;
-    }
+    const path = join(directory, "public", file);
     const [, slug, entry] = /^templates\/([a-z0-9-]+)\/(.+)$/.exec(file) ?? [];
     const kind = file.startsWith("tailwind/") ? "tailwind" : manifest.templates[slug]?.[entry]?.kind;
-    const acceptsGzip = /\bgzip\b/i.test(String(req.headers["accept-encoding"] || ""));
-    const shouldCompress = acceptsGzip && bytes.length >= 1024 && COMPRESSIBLE_EXT.has(extension);
-    let body = bytes;
-    if (shouldCompress) {
-      let gz = gzipAssetCache.get(etag);
-      if (!gz) {
-        gz = gzipSync(bytes, { level: 6 });
-        if (gzipAssetCache.size >= GZIP_CACHE_LIMIT) gzipAssetCache.delete(gzipAssetCache.keys().next().value);
-        gzipAssetCache.set(etag, gz);
-      }
-      body = gz;
-    }
-    const headers = {
+    const compressible = COMPRESSIBLE_EXT.has(extension);
+    const encoding = compressible ? pickEncoding(req) : null;
+    const baseHeaders = {
       ...(extension === ".html" ? htmlHeaders(kind ?? "starter") : {}),
       "content-type": MIME[extension] ?? "application/octet-stream",
-      "content-length": body.length,
       "x-content-type-options": "nosniff",
       // Sandboxed documents have opaque origins. Only these public, built assets need CORS.
       "access-control-allow-origin": "*",
       "cache-control": cacheHeader,
       etag,
-      ...(shouldCompress ? { "content-encoding": "gzip", vary: "accept-encoding" } : {}),
+      ...(compressible ? { vary: "accept-encoding" } : {}),
       ...(file === "starter.zip" ? { "content-disposition": 'attachment; filename="designer-frontend-starter.zip"' } : {}),
+    };
+
+    // Large binaries (starter.zip, images) stream instead of loading whole.
+    if (!compressible) {
+      let info;
+      try {
+        info = await stat(path);
+      } catch (error) {
+        if (error.code === "ENOENT") return false;
+        throw error;
+      }
+      if (info.size >= STREAM_THRESHOLD) {
+        res.writeHead(200, { ...baseHeaders, "content-length": info.size });
+        if (req.method === "HEAD") res.end();
+        else await streamFile(path, res);
+        return true;
+      }
+    }
+
+    let bytes;
+    try {
+      bytes = await readFile(path);
+    } catch (error) {
+      if (error.code === "ENOENT") return false;
+      throw error;
+    }
+    let body = bytes;
+    const shouldCompress = Boolean(encoding) && bytes.length >= 1024;
+    if (shouldCompress) {
+      body = await assetBodyCache.get(`${encoding}:${etag}`, () => compressAsync(bytes, encoding));
+    }
+    const headers = {
+      ...baseHeaders,
+      "content-length": body.length,
+      ...(shouldCompress ? { "content-encoding": encoding } : {}),
     };
     res.writeHead(200, headers);
     res.end(req.method === "HEAD" ? undefined : body);

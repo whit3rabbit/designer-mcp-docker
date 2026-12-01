@@ -282,6 +282,40 @@ export const SOURCE = {
 
 const localJsonCache = createBoundedCache(128);
 
+// Cached JSON is shared by every caller (gallery, static build, MCP), so a
+// caller that mutates a result corrupts the next one. The test suite sets
+// DESIGN_FREEZE_CACHE=1 so such a mutation throws instead of passing silently.
+// Off by default: freezing walks the whole object once per parse. Read per
+// call so a process that sets the flag after import still gets it.
+
+function deepFreeze(value) {
+  if (value === null || typeof value !== "object" || Object.isFrozen(value)) return value;
+  Object.freeze(value);
+  for (const key of Object.keys(value)) deepFreeze(value[key]);
+  return value;
+}
+
+function sealCached(value) {
+  return process.env.DESIGN_FREEZE_CACHE === "1" ? deepFreeze(value) : value;
+}
+
+// Parsed objects keyed by the raw text they came from. The kit readers keep
+// raw text in their own LRU, which hands back the same string for the same
+// file, so a hit here follows exactly that cache's key and invalidation.
+const parsedTextCache = createBoundedCache(64);
+
+/** JSON.parse with a shared cache keyed by the text. Throws on bad JSON, like JSON.parse. */
+export function parseJsonCached(raw) {
+  const hit = parsedTextCache.get(raw);
+  if (hit !== undefined) return hit;
+  return parsedTextCache.set(raw, sealCached(JSON.parse(raw)));
+}
+
+/** Cached `readJson` with a fallback for a missing or unparseable file. */
+async function readJsonOr(path, fallback) {
+  return (await readJson(path)) ?? fallback;
+}
+
 /** Atomic write — a crash mid-write must not leave a truncated JSON file. */
 export async function writeJsonAtomic(path, value) {
   await mkdir(dirname(path), { recursive: true });
@@ -304,7 +338,7 @@ export async function readJson(path) {
     return hit.data;
   }
   try {
-    const data = JSON.parse(await readFile(path, "utf8"));
+    const data = sealCached(JSON.parse(await readFile(path, "utf8")));
     localJsonCache.set(path, { mtimeMs: info.mtimeMs, size: info.size, data });
     return data;
   } catch {
@@ -512,13 +546,7 @@ export async function readComponentsIndex() {
     const remote = await remoteJson("api/components.json");
     if (remote !== REMOTE_DOWN) return remote ?? { updatedAt: null, total: 0, variants: 0, components: [] };
   }
-  const path = join(CACHE_DIR, "components.json");
-  if (!existsSync(path)) return { updatedAt: null, total: 0, variants: 0, components: [] };
-  try {
-    return JSON.parse(await readFile(path, "utf8"));
-  } catch {
-    return { updatedAt: null, total: 0, variants: 0, components: [] };
-  }
+  return readJsonOr(join(CACHE_DIR, "components.json"), { updatedAt: null, total: 0, variants: 0, components: [] });
 }
 
 /** One component's full record, including every variant's source code. */
@@ -528,13 +556,7 @@ export async function readComponent(slug) {
     const remote = await remoteJson(`api/component/${encodeURIComponent(slug)}.json`);
     if (remote !== REMOTE_DOWN) return remote;
   }
-  const path = join(CACHE_DIR, "components", `${slug}.json`);
-  if (!existsSync(path)) return null;
-  try {
-    return JSON.parse(await readFile(path, "utf8"));
-  } catch {
-    return null;
-  }
+  return readJson(join(CACHE_DIR, "components", `${slug}.json`));
 }
 
 /** The preset catalog index (which catalogs exist). */
@@ -543,13 +565,7 @@ export async function readPresetsIndex() {
     const remote = await remoteJson("api/presets.json");
     if (remote !== REMOTE_DOWN) return remote ?? { updatedAt: null, total: 0, catalogs: [] };
   }
-  const path = join(CACHE_DIR, "presets.json");
-  if (!existsSync(path)) return { updatedAt: null, total: 0, catalogs: [] };
-  try {
-    return JSON.parse(await readFile(path, "utf8"));
-  } catch {
-    return { updatedAt: null, total: 0, catalogs: [] };
-  }
+  return readJsonOr(join(CACHE_DIR, "presets.json"), { updatedAt: null, total: 0, catalogs: [] });
 }
 
 /** One preset catalog, with every preset record. */
@@ -559,13 +575,7 @@ export async function readPresetCatalog(kind) {
     const remote = await remoteJson(`api/presets/${encodeURIComponent(kind)}.json`);
     if (remote !== REMOTE_DOWN) return remote;
   }
-  const path = join(CACHE_DIR, "presets", `${kind}.json`);
-  if (!existsSync(path)) return null;
-  try {
-    return JSON.parse(await readFile(path, "utf8"));
-  } catch {
-    return null;
-  }
+  return readJson(join(CACHE_DIR, "presets", `${kind}.json`));
 }
 
 /**
@@ -581,13 +591,7 @@ export async function readLibrariesIndex() {
     const remote = await remoteJson("api/libraries.json");
     if (remote !== REMOTE_DOWN) return remote ?? empty;
   }
-  const path = join(CACHE_DIR, "libraries.json");
-  if (!existsSync(path)) return empty;
-  try {
-    return JSON.parse(await readFile(path, "utf8"));
-  } catch {
-    return empty;
-  }
+  return readJsonOr(join(CACHE_DIR, "libraries.json"), empty);
 }
 
 /** One library entry, including the setup files it carries. */
@@ -597,13 +601,7 @@ export async function readLibraryEntry(id) {
     const remote = await remoteJson(`api/library/${encodeURIComponent(id)}.json`);
     if (remote !== REMOTE_DOWN) return remote;
   }
-  const path = join(CACHE_DIR, "libraries", `${id}.json`);
-  if (!existsSync(path)) return null;
-  try {
-    return JSON.parse(await readFile(path, "utf8"));
-  } catch {
-    return null;
-  }
+  return readJson(join(CACHE_DIR, "libraries", `${id}.json`));
 }
 
 /**
@@ -619,13 +617,7 @@ export async function readDesignSystemsIndex() {
     const remote = await remoteJson("api/templates.json");
     if (remote !== REMOTE_DOWN) return remote ?? empty;
   }
-  const path = join(CACHE_DIR, "design-systems.json");
-  if (!existsSync(path)) return empty;
-  try {
-    return JSON.parse(await readFile(path, "utf8"));
-  } catch {
-    return empty;
-  }
+  return readJsonOr(join(CACHE_DIR, "design-systems.json"), empty);
 }
 
 /**
@@ -639,13 +631,7 @@ export async function readDesignSystem(slug) {
     const remote = await remoteJson(`api/template/${encodeURIComponent(slug)}.json`);
     if (remote !== REMOTE_DOWN) return remote;
   }
-  const path = join(CACHE_DIR, "design-systems", `${slug}.json`);
-  if (!existsSync(path)) return null;
-  try {
-    return JSON.parse(await readFile(path, "utf8"));
-  } catch {
-    return null;
-  }
+  return readJson(join(CACHE_DIR, "design-systems", `${slug}.json`));
 }
 
 /**

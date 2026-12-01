@@ -1,0 +1,45 @@
+---
+title: "scroll-behavior"
+section: "Interactivity"
+section_slug: "interactivity"
+slug: "scroll-behavior"
+version: "v4.3"
+npm_version: "4.3.5"
+description: "Utilities for controlling the scroll behavior of an element."
+source_url: "https://tailwindcss.com/docs/scroll-behavior"
+scraped_at: "2026-12-01T13:22:09.766Z"
+utility_count: 2
+---
+
+# scroll-behavior
+
+> Utilities for controlling the scroll behavior of an element.
+
+| Class | Styles |
+| --- | --- |
+| `scroll-auto` | `scroll-behavior: auto;` |
+| `scroll-smooth` | `scroll-behavior: smooth;` |
+
+## Examples
+
+### Using smooth scrolling
+
+Use the `scroll-smooth` utility to enable smooth scrolling within an element:
+
+```html
+<html class="scroll-smooth">
+  <!-- ... -->
+</html>
+```
+
+Setting the `scroll-behavior` only affects scroll events that are triggered by the browser.
+
+### Using normal scrolling
+
+Use the `scroll-auto` utility to revert to the default browser behavior for scrolling:
+
+```html
+<html class="scroll-smooth md:scroll-auto">
+  <!-- ... -->
+</html>
+```

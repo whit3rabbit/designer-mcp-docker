@@ -19,7 +19,7 @@
 import { existsSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import { join, resolve, sep } from "node:path";
-import { getRemoteUrl, remoteJson, remoteOr, REMOTE_DOWN, REFERO_STYLES_DIR, createBoundedCache } from "./cache.mjs";
+import { getRemoteUrl, remoteJson, remoteOr, REMOTE_DOWN, REFERO_STYLES_DIR, createBoundedCache, parseJsonCached } from "./cache.mjs";
 
 const EMPTY_CATALOG = {
   updatedAt: null,
@@ -65,7 +65,7 @@ export async function readReferoStylesCatalog() {
   const raw = await readTextUnder(REFERO_STYLES_DIR, "catalog.json");
   if (!raw) return EMPTY_CATALOG;
   try {
-    const parsed = JSON.parse(raw);
+    const parsed = parseJsonCached(raw);
     return Array.isArray(parsed?.styles) ? parsed : EMPTY_CATALOG;
   } catch {
     return EMPTY_CATALOG;
@@ -83,7 +83,7 @@ async function readReferoStyleLocal(clean) {
   const raw = await readTextUnder(REFERO_STYLES_DIR, `styles/${clean}.json`);
   if (!raw) return null;
   try {
-    return JSON.parse(raw);
+    return parseJsonCached(raw);
   } catch {
     return null;
   }
@@ -125,7 +125,7 @@ async function readReferoStylesProvenanceLocal() {
   const raw = await readTextUnder(REFERO_STYLES_DIR, "provenance.json");
   if (!raw) return null;
   try {
-    return JSON.parse(raw);
+    return parseJsonCached(raw);
   } catch {
     return null;
   }

@@ -66,3 +66,18 @@ $RECYCLE.BIN/
 skills/tmp/
 plugins/designer-mcp/skills/tmp/
 CHANGELOG.md
+
+# Type declarations and source maps inside the vendored Mantine npm tree
+# (~18 MB, incl. an 8 MB tabler-icons-react.d.ts). Only frontend/build.mjs
+# reads that tree, through esbuild with no sourcemap option, so neither kind
+# is ever read; no runtime reader serves it. Scoped to mantine/vendor on
+# purpose: uikits/primereact lists its .d.ts files in files.json for the
+# /uikits file browser, and dashboard source trees ship theirs in the zips.
+bake/mantine/vendor/**/*.map
+bake/mantine/vendor/**/*.d.ts
+
+# designer-tailwindcss scrape intermediates (~78 MB raw HTML + parsed md).
+# Only data/<version>/organized/ is read at use time; rebuild the rest with
+# the skill's scrape.mjs -> parse.mjs -> organize.mjs.
+plugins/designer-mcp/skills/designer-tailwindcss/data/*/raw/
+plugins/designer-mcp/skills/designer-tailwindcss/data/*/parsed/

@@ -105,7 +105,11 @@ network requests**:
      `ghcr.io/whit3rabbit/designer-mcp:latest` with `--network none`,
      bind-mounting the checked-out `scripts/` over `/app/scripts:ro`, and
      writing into `/out` (`public/`).
-   - `.gitlab-ci.yml` runs `node /app/scripts/build-static.mjs --out public`
+   - `.gitlab-ci.yml` runs `node /app/scripts/build-static.mjs --out public`,
+     then `scripts/precompress-static.mjs` from the checkout to write `.br`/`.gz`
+     siblings (GitLab Pages serves them and never compresses on the fly; this
+     adds about 45% to the text bytes; GitLab.com caps a Pages site at 1 GB).
+     GitHub Pages compresses at its CDN, so `pages.yml` skips this step.
      inside the same image.
    - **No MCP runs on Pages**: GitHub/GitLab Pages hosts only static HTML,
      cached assets, skill zips, and `api/*.json` endpoints.

@@ -42,14 +42,22 @@
 
 import { createHash } from "node:crypto";
 import { createServer } from "node:http";
-import { readFile, readdir } from "node:fs/promises";
+import { readFile, readdir, stat } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { homedir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { spawnSync } from "node:child_process";
 import { gzipSync } from "node:zlib";
-import { htmlHeaders, loadFrontend, contentTypeFor } from "./lib/frontend.mjs";
+import {
+  acceptedEncodings,
+  compressAsync,
+  contentTypeFor,
+  htmlHeaders,
+  loadFrontend,
+  pickEncoding,
+  streamFile,
+} from "./lib/frontend.mjs";
 import {
   mergeDesign,
   readComponentsIndex,
@@ -281,16 +289,32 @@ async function loadFull(id) {
  * original `.jpg`, because `compress-thumbs.mjs` writes the WebP alongside
  * the source and the source may still be present.
  */
-async function loadThumb(id) {
+// id -> { path, type } or null. The cache dir is fixed for the process, so the
+// extension probe (up to four existsSync calls) runs once per id. Only ids in
+// the catalog are memoized, which bounds the map.
+const thumbLookup = new Map();
+function thumbFile(id) {
+  if (thumbLookup.has(id)) return thumbLookup.get(id);
+  let found = null;
   for (const ext of [".webp", ".jpg", ".jpeg", ".png"]) {
     const p = join(CACHE_DIR, "thumbs", `${id}${ext}`);
     if (!existsSync(p)) continue;
-    const buf = await readFile(p);
-    const type =
-      ext === ".png" ? "image/png" : ext === ".webp" ? "image/webp" : "image/jpeg";
-    return { buf, type };
+    found = { path: p, type: ext === ".png" ? "image/png" : ext === ".webp" ? "image/webp" : "image/jpeg" };
+    break;
   }
-  return null;
+  if (byId.has(id)) thumbLookup.set(id, found);
+  return found;
+}
+
+async function loadThumb(id) {
+  const file = thumbFile(id);
+  if (!file) return null;
+  try {
+    return { buf: await readFile(file.path), type: file.type };
+  } catch {
+    thumbLookup.delete(id);
+    return null;
+  }
 }
 
 /**
@@ -394,14 +418,54 @@ let referoStylesByDomain = null;
 let componentsHubCache = null;
 let componentsHubSerialized = null;
 
-function serializePayload(data) {
-  const raw = Buffer.from(JSON.stringify(data), "utf8");
-  const gzip = gzipSync(raw, { level: 6 });
-  const etag = `"${createHash("sha256").update(raw).digest("hex").slice(0, 16)}"`;
-  return { raw, gzip, etag };
+/**
+ * A body built once and served many times: raw bytes, gzip, and a brotli
+ * (q11) copy computed off the event loop. Until brotli lands, br clients get
+ * gzip. `weak` keeps the W/ ETag form the HTML pages have always sent.
+ */
+function preparePayload(raw, { weak = false } = {}) {
+  const hash = createHash("sha256").update(raw).digest("hex");
+  const compress = raw.length >= 1024;
+  const payload = {
+    raw,
+    gzip: compress ? gzipSync(raw, { level: 6 }) : null,
+    br: null,
+    etag: weak ? `W/"${hash.slice(0, 14)}"` : `"${hash.slice(0, 16)}"`,
+  };
+  if (compress) compressAsync(raw, "br", { once: true }).then((br) => { payload.br = br; }, () => {});
+  return payload;
 }
 
-async function getUnifiedDesigns() {
+function serializePayload(data) {
+  return preparePayload(Buffer.from(JSON.stringify(data), "utf8"));
+}
+
+// Pages and JSON whose inputs are fixed for the life of the process (the
+// catalog and layer indexes are never reloaded), rendered once per key.
+// Promises are cached so concurrent cold requests share one build.
+const pageCache = new Map();
+function cachedPayload(key, build, opts) {
+  let entry = pageCache.get(key);
+  if (!entry) {
+    entry = Promise.resolve()
+      .then(build)
+      .then((body) => preparePayload(Buffer.isBuffer(body) ? body : Buffer.from(body, "utf8"), opts));
+    entry.catch(() => pageCache.delete(key));
+    pageCache.set(key, entry);
+  }
+  return entry;
+}
+
+let unifiedDesignsPromise = null;
+function getUnifiedDesigns() {
+  unifiedDesignsPromise ??= buildUnifiedDesigns().catch((error) => {
+    unifiedDesignsPromise = null;
+    throw error;
+  });
+  return unifiedDesignsPromise;
+}
+
+async function buildUnifiedDesigns() {
   if (unifiedDesignsCache) return unifiedDesignsCache;
   const [rsCatalog, templatesIndex] = await Promise.all([
     readReferoStylesCatalog().catch(() => null),
@@ -432,7 +496,16 @@ async function getUnifiedDesigns() {
   return unifiedDesignsCache;
 }
 
-async function getComponentsHub() {
+let componentsHubPromise = null;
+function getComponentsHub() {
+  componentsHubPromise ??= buildComponentsHub().catch((error) => {
+    componentsHubPromise = null;
+    throw error;
+  });
+  return componentsHubPromise;
+}
+
+async function buildComponentsHub() {
   if (componentsHubCache) return componentsHubCache;
   const [
     componentsIndex,
@@ -509,10 +582,11 @@ async function detailHtml(s) {
   // The Open Design preview and the Claude Design view.
   const views = [];
   if (src === "opendesign") {
-    if (await readGalleryArtifact(s.id, "preview.html")) {
+    // Existence only: the artifact bytes are served by /preview/:id/*.
+    if (existsSync(join(CACHE_DIR, "gallery", s.id, "preview.html"))) {
       views.push({ label: "Open Design", src: `/preview/${encodeURIComponent(s.id)}/open-design`, hash: "" });
     }
-    if (await readGalleryArtifact(s.id, "claude/view.html")) {
+    if (existsSync(join(CACHE_DIR, "gallery", s.id, "claude", "view.html"))) {
       views.push({
         label: "Claude Design",
         src: `/preview/${encodeURIComponent(s.id)}/claude`,
@@ -699,34 +773,70 @@ function acceptsGzip(req) {
   return /\bgzip\b/i.test(String(req?.headers?.["accept-encoding"] || ""));
 }
 
-function sendPrebuilt(req, res, payload, contentType, cacheControl = "public, max-age=60, must-revalidate") {
+const PAGE_CACHE_CONTROL = "public, max-age=60, must-revalidate";
+
+/** Serve a prepared payload: 304 on a matching ETag, else the best encoding ready. */
+function sendPayload(req, res, payload, headers) {
+  const cacheControl = headers["cache-control"] ?? PAGE_CACHE_CONTROL;
   if (req?.headers?.["if-none-match"] === payload.etag) {
     res.writeHead(304, { etag: payload.etag, "cache-control": cacheControl });
     return res.end();
   }
-  const gz = acceptsGzip(req);
-  const body = gz ? payload.gzip : payload.raw;
+  const accepted = acceptedEncodings(req);
+  const encoding = accepted.has("br") && payload.br ? "br" :
+    accepted.has("gzip") && payload.gzip ? "gzip" : null;
+  const body = encoding ? payload[encoding] : payload.raw;
   res.writeHead(200, {
-    "content-type": contentType,
+    ...headers,
     "content-length": body.length,
     etag: payload.etag,
     "cache-control": cacheControl,
-    ...(gz ? { "content-encoding": "gzip", vary: "accept-encoding" } : {}),
+    ...(payload.gzip ? { vary: "accept-encoding" } : {}),
+    ...(encoding ? { "content-encoding": encoding } : {}),
   });
   return res.end(req?.method === "HEAD" ? undefined : body);
 }
 
+function sendPrebuilt(req, res, payload, contentType, cacheControl = PAGE_CACHE_CONTROL) {
+  return sendPayload(req, res, payload, { "content-type": contentType, "cache-control": cacheControl });
+}
+
+/**
+ * Write a dynamic body, compressed when the client accepts it. Small bodies
+ * compress synchronously (cheaper than a threadpool hop); large ones go
+ * async so a multi-MB reply does not stall every other request. Never
+ * rejects: a compression failure falls back to the raw bytes.
+ */
+const ASYNC_COMPRESS_BYTES = 64 * 1024;
+function sendBody(req, res, code, headers, raw) {
+  const encoding = code === 200 && raw.length >= 1024 ? pickEncoding(req) : null;
+  const write = (out, enc) => {
+    res.writeHead(code, {
+      ...headers,
+      "content-length": out.length,
+      ...(enc ? { "content-encoding": enc, vary: "accept-encoding" } : {}),
+    });
+    res.end(req?.method === "HEAD" ? undefined : out);
+  };
+  if (!encoding) return write(raw, null);
+  if (encoding === "gzip" && raw.length < ASYNC_COMPRESS_BYTES) return write(gzipSync(raw, { level: 6 }), "gzip");
+  return compressAsync(raw, encoding).then((out) => write(out, encoding), () => write(raw, null));
+}
+
 function json(res, code, body) {
-  const raw = Buffer.from(JSON.stringify(body), "utf8");
-  const req = res._req;
-  const gz = code === 200 && acceptsGzip(req) && raw.length >= 1024;
-  const out = gz ? gzipSync(raw, { level: 6 }) : raw;
-  res.writeHead(code, {
-    "content-type": "application/json; charset=utf-8",
-    "content-length": out.length,
-    ...(gz ? { "content-encoding": "gzip", vary: "accept-encoding" } : {}),
-  });
-  res.end(req?.method === "HEAD" ? undefined : out);
+  return sendBody(res._req, res, code, { "content-type": "application/json; charset=utf-8" }, Buffer.from(JSON.stringify(body), "utf8"));
+}
+
+/** A JSON reply built once per key (fixed inputs), with ETag and brotli. */
+async function sendCachedJson(req, res, key, build) {
+  const payload = await cachedPayload(key, () => JSON.stringify(build()));
+  return sendPayload(req, res, payload, { "content-type": "application/json; charset=utf-8" });
+}
+
+/** An HTML page built once per key (fixed inputs). Same headers as sendHtml. */
+async function sendCachedHtml(res, key, build, kind) {
+  const payload = await cachedPayload(key, build, { weak: true });
+  return sendPayload(res._req, res, payload, { ...htmlHeaders(kind) });
 }
 
 /** Live demo frame for a UI kit item, when the frontend build rendered one. */
@@ -744,14 +854,19 @@ function sendHtml(res, body, kind) {
     res.writeHead(304, { etag, "cache-control": headers["cache-control"] });
     return res.end();
   }
-  const gz = acceptsGzip(req) && raw.length >= 1024;
-  const out = gz ? gzipSync(raw, { level: 6 }) : raw;
+  return sendBody(req, res, 200, headers, raw);
+}
+
+/** Stream a zip from disk instead of buffering it (the skill zips are ~4 MB). */
+async function sendZip(req, res, path, filename) {
+  const info = await stat(path);
   res.writeHead(200, {
-    ...headers,
-    "content-length": out.length,
-    ...(gz ? { "content-encoding": "gzip", vary: "accept-encoding" } : {}),
+    "content-type": "application/zip",
+    "content-length": info.size,
+    "content-disposition": `attachment; filename="${filename}"`,
   });
-  return res.end(req?.method === "HEAD" ? undefined : out);
+  if (req.method === "HEAD") return res.end();
+  return streamFile(path, res);
 }
 
 function readJsonBody(req, maxBytes = 16384) {
@@ -839,7 +954,7 @@ const server = createServer(async (req, res) => {
       return json(res, 200, { ok: true, live: true, total: result.picks.length, ...result });
     }
 
-    if (p === "/" || p === "/index.html") return sendHtml(res, await galleryHtml());
+    if (p === "/" || p === "/index.html") return sendCachedHtml(res, "/", galleryHtml);
 
     if (p === "/api/designs-index.json") {
       await getUnifiedDesigns();
@@ -910,17 +1025,12 @@ const server = createServer(async (req, res) => {
       if (theme) list = list.filter((s) => s.colorScheme === theme);
       if (ind) list = list.filter((s) => s.industry === ind);
       if (src) list = list.filter((s) => (s.source || "refero") === src);
-      return json(res, 200, {
-        total: list.length,
-        offset,
-        limit,
-        designs: list.slice(offset, offset + limit),
-        // Alias so older clients keep working.
-        styles: list.slice(offset, offset + limit),
-      });
+      const page = list.slice(offset, offset + limit);
+      // `styles` is an alias so older clients keep working; one slice serves both.
+      return json(res, 200, { total: list.length, offset, limit, designs: page, styles: page });
     }
 
-    if (p === "/api/facets") return json(res, 200, facets());
+    if (p === "/api/facets") return sendCachedJson(req, res, "/api/facets", facets);
 
     // ---------------------------------------------------- offline ui-sdk docs
     if (p === "/docs" || p === "/docs/") {
@@ -1446,39 +1556,40 @@ const server = createServer(async (req, res) => {
       await getComponentsHub();
       return sendPrebuilt(req, res, componentsHubSerialized, "application/json; charset=utf-8");
     }
+    // These pages depend only on the hub and the frontend manifest, both fixed
+    // after startup, so each renders once.
     if (p === "/components" || p === "/components/") {
-      const [compIndex, hub] = await Promise.all([readComponentsIndex(), getComponentsHub()]);
-      return sendHtml(
-        res,
-        unifiedComponentsHtml({
+      return sendCachedHtml(res, "/components", async () => {
+        const [compIndex, hub] = await Promise.all([readComponentsIndex(), getComponentsHub()]);
+        return unifiedComponentsHtml({
           componentsCatalog: compIndex,
           hub,
           thumbnailPath: frontend.thumbnailPath,
           hubUrl: "/api/components-hub.json",
-        }),
-      );
+        });
+      });
     }
     if (p === "/components/compare" || p === "/components/compare/") {
-      return sendHtml(res, compareIndexHtml(await getComponentsHub()));
+      return sendCachedHtml(res, "/components/compare", async () => compareIndexHtml(await getComponentsHub()));
     }
     const mCompare = p.match(/^\/components\/compare\/([a-z0-9-]+)$/);
     if (mCompare) {
       const hub = await getComponentsHub();
       const concept = (hub.concepts || []).find((c) => c.slug === mCompare[1]);
       if (!concept) return json(res, 404, { error: "generic component not found", slug: mCompare[1] });
-      return sendHtml(res, compareConceptHtml(concept, hub));
+      // Keyed by a slug that exists in the hub, so the cache is bounded by the concept count.
+      return sendCachedHtml(res, `/components/compare/${concept.slug}`, () => compareConceptHtml(concept, hub));
     }
-    if (p === "/components/icons" || p === "/components/icons/") {
-      const hub = await getComponentsHub();
-      return sendHtml(res, iconsBrowserHtml({ manifest: frontend.publicManifest, counts: { concepts: hub.concepts.length } }));
-    }
-    if (p === "/components/charts" || p === "/components/charts/") {
-      const hub = await getComponentsHub();
-      return sendHtml(res, chartsBrowserHtml({ manifest: frontend.publicManifest, counts: { concepts: hub.concepts.length } }));
-    }
-    if (p === "/components/fonts" || p === "/components/fonts/") {
-      const hub = await getComponentsHub();
-      return sendHtml(res, fontsBrowserHtml({ manifest: frontend.publicManifest, counts: { concepts: hub.concepts.length } }));
+    const cdnBrowser = {
+      "/components/icons": iconsBrowserHtml,
+      "/components/charts": chartsBrowserHtml,
+      "/components/fonts": fontsBrowserHtml,
+    }[p.replace(/\/$/, "")];
+    if (cdnBrowser) {
+      return sendCachedHtml(res, p.replace(/\/$/, ""), async () => {
+        const hub = await getComponentsHub();
+        return cdnBrowser({ manifest: frontend.publicManifest, counts: { concepts: hub.concepts.length } });
+      });
     }
 
     if (["/tailwind", "/tailwind/", "/tailwind/hyperui", "/tailwind/shadcn"].includes(p)) {
@@ -1779,13 +1890,7 @@ const server = createServer(async (req, res) => {
         join(HERE, "..", "dist", "designer-mcp-marketplace.zip"),
       ]) {
         if (!existsSync(zip)) continue;
-        const buf = await readFile(zip);
-        res.writeHead(200, {
-          "content-type": "application/zip",
-          "content-length": buf.length,
-          "content-disposition": 'attachment; filename="designer-mcp-marketplace.zip"',
-        });
-        return res.end(buf);
+        return sendZip(req, res, zip, "designer-mcp-marketplace.zip");
       }
       return json(res, 404, { error: "marketplace zip not built", hint: "npm run package:skill" });
     }
@@ -1802,13 +1907,7 @@ const server = createServer(async (req, res) => {
       ];
       for (const zip of zipCandidates) {
         if (!existsSync(zip)) continue;
-        const buf = await readFile(zip);
-        res.writeHead(200, {
-          "content-type": "application/zip",
-          "content-length": buf.length,
-          "content-disposition": 'attachment; filename="designer-mcp-skill.zip"',
-        });
-        return res.end(buf);
+        return sendZip(req, res, zip, "designer-mcp-skill.zip");
       }
       // No prebuilt zip — offer the skills root as a tarball.
       const tar = spawnSync(
@@ -1898,4 +1997,14 @@ server.listen(PORT, HOST, () => {
     `design-preview on http://${HOST}:${server.address().port} — ${catalog.length} designs ` +
       `(${Object.entries(bySource).map(([k, v]) => `${k}: ${v}`).join(", ")})`,
   );
+  // Build the two big indexes and their landing pages in the background, so
+  // the first visitor does not pay for them. Failures are left for the
+  // request path to retry and report.
+  setImmediate(() => {
+    // Sequential: "/" is the landing page, so it goes first.
+    cachedPayload("/", galleryHtml, { weak: true })
+      .catch(() => {})
+      .then(() => getComponentsHub())
+      .catch(() => {});
+  });
 });

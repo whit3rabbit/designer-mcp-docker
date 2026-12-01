@@ -21,7 +21,7 @@
 import { existsSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import { join, resolve, sep } from "node:path";
-import { getRemoteUrl, remoteJson, remoteOr, REMOTE_DOWN, DAISYUI_DIR, createBoundedCache } from "./cache.mjs";
+import { getRemoteUrl, remoteJson, remoteOr, REMOTE_DOWN, DAISYUI_DIR, createBoundedCache, parseJsonCached } from "./cache.mjs";
 
 const EMPTY_CATALOG = {
   updatedAt: null,
@@ -68,7 +68,7 @@ export async function readDaisyuiCatalog() {
   const raw = await readTextUnder(DAISYUI_DIR, "catalog.json");
   if (!raw) return EMPTY_CATALOG;
   try {
-    return JSON.parse(raw);
+    return parseJsonCached(raw);
   } catch {
     return EMPTY_CATALOG;
   }
@@ -85,7 +85,7 @@ async function readDaisyuiComponentLocal(clean) {
   const raw = await readTextUnder(DAISYUI_DIR, `components/${clean}.json`);
   if (!raw) return null;
   try {
-    return JSON.parse(raw);
+    return parseJsonCached(raw);
   } catch {
     return null;
   }
@@ -107,7 +107,7 @@ async function readDaisyuiThemesLocal() {
   const raw = await readTextUnder(DAISYUI_DIR, "themes.json");
   if (!raw) return null;
   try {
-    return JSON.parse(raw);
+    return parseJsonCached(raw);
   } catch {
     return null;
   }
@@ -122,7 +122,7 @@ async function readDaisyuiProvenanceLocal() {
   const raw = await readTextUnder(DAISYUI_DIR, "provenance.json");
   if (!raw) return null;
   try {
-    return JSON.parse(raw);
+    return parseJsonCached(raw);
   } catch {
     return null;
   }

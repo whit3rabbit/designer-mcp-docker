@@ -25,7 +25,7 @@
 import { existsSync, statSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
-import { getRemoteUrl, remoteJson, remoteOr, REMOTE_DOWN, UIKITS_DIR, createBoundedCache } from "./cache.mjs";
+import { getRemoteUrl, remoteJson, remoteOr, REMOTE_DOWN, UIKITS_DIR, createBoundedCache, parseJsonCached } from "./cache.mjs";
 
 const EMPTY_INDEX = {
   updatedAt: null,
@@ -81,7 +81,7 @@ export async function readUikitsIndex() {
   const raw = await readTextUnder(UIKITS_DIR, "index.json");
   if (!raw) return EMPTY_INDEX;
   try {
-    return JSON.parse(raw);
+    return parseJsonCached(raw);
   } catch {
     return EMPTY_INDEX;
   }
@@ -99,7 +99,7 @@ export async function readUikitCatalog(kit) {
   const raw = await readTextUnder(join(UIKITS_DIR, slug), "catalog.json");
   if (!raw) return null;
   try {
-    const parsed = JSON.parse(raw);
+    const parsed = parseJsonCached(raw);
     return Array.isArray(parsed?.items) ? parsed : null;
   } catch {
     return null;
@@ -118,7 +118,7 @@ function readUikitFilesLocal(slug) {
     const raw = await readTextUnder(join(UIKITS_DIR, slug), "files.json");
     if (!raw) return null;
     try {
-      return JSON.parse(raw);
+      return parseJsonCached(raw);
     } catch {
       return null;
     }

@@ -2,6 +2,11 @@ pages:
   image: ghcr.io/whit3rabbit/designer-mcp:latest
   script:
     - node /app/scripts/build-static.mjs --out public
+    # GitLab Pages serves <file>.br / <file>.gz when the browser accepts them
+    # and never compresses on the fly. Run from the checkout, not /app, so the
+    # step works before an image that ships the script is released.
+    - node scripts/precompress-static.mjs public
+    - du -sh public
   artifacts:
     paths:
       - public
