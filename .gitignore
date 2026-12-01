@@ -66,3 +66,6 @@ Icon
 Network Trash Folder
 Temporary Items
 .apdisk
+
+# Agent session plan scratch files
+.zcode/plans/
