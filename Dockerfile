@@ -36,6 +36,9 @@ COPY bake/mantine/ ./bake/mantine/
 COPY bake/daisyui/ ./bake/daisyui/
 COPY bake/design-systems/ ./bake/design-systems/
 COPY bake/slopstrap/ ./bake/slopstrap/
+# UI kit live demos (frontend/kit-previews.mjs) bundle the kits' baked
+# upstream demos; without this the build skips every kit silently.
+COPY bake/uikits/ ./bake/uikits/
 RUN --network=none node frontend/build.mjs --out /frontend-cache
 
 # Lightweight export target so CI can extract `/frontend-cache` to the host for

@@ -731,8 +731,8 @@ function json(res, code, body) {
 
 /** Live demo frame for a UI kit item, when the frontend build rendered one. */
 function uikitLive(kit, slug) {
-  const url = kit === "antd" ? frontend.antdPreviewPath(slug) : null;
-  return url ? { url, demos: frontend.antdDemos(slug) } : null;
+  const url = frontend.kitPreviewPath(kit, slug);
+  return url ? { url, demos: frontend.kitDemos(kit, slug) } : null;
 }
 
 function sendHtml(res, body, kind) {
@@ -1189,10 +1189,10 @@ const server = createServer(async (req, res) => {
       res.writeHead(200, { "content-type": "text/css; charset=utf-8" });
       return res.end(content);
     }
-    const mAntdDemo = p.match(/^\/uikits\/antd\/demo\/([a-z0-9-]+)$/);
-    if (mAntdDemo) {
-      const doc = frontend.antdPreviewDocument(mAntdDemo[1]);
-      return doc ? sendHtml(res, doc, "demo") : json(res, 404, { error: "antd preview not built", slug: mAntdDemo[1] });
+    const mKitDemo = p.match(/^\/uikits\/([a-z0-9-]+)\/demo\/([a-z0-9-]+)$/);
+    if (mKitDemo) {
+      const doc = frontend.kitPreviewDocument(mKitDemo[1], mKitDemo[2]);
+      return doc ? sendHtml(res, doc, "demo") : json(res, 404, { error: "uikit live demos not built", kit: mKitDemo[1], slug: mKitDemo[2] });
     }
     const mUikitPreview = p.match(/^\/uikits\/([a-z0-9-]+)\/preview\/([a-z0-9-]+)$/);
     if (mUikitPreview) {

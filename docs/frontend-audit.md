@@ -29,7 +29,7 @@ The mobile Skill tab is a deliberate responsive swap and is not a bug.
 |---|---|---|---|
 | HeroUI components (`/heroui/component/*`) | 73 | **23** | 50 components have docs only. Only 24 have a live CSS preview (AGENTS.md). |
 | HeroUI guides | 16 | 0 | Guides are docs, so this is expected. |
-| UI kits: PrimeReact, Magic UI, Chakra, MUI, Panda, Ark, coss, UnoCSS, StyleX, Motion, Vanilla Extract (`/uikits/*/item/*`) | ~1,600 items | **0** | Docs and file lists only. Open Props has token previews; Ant Design now renders its upstream demos live (see AGENTS.md). |
+| UI kits: Panda, Ark, UnoCSS, StyleX, Vanilla Extract (`/uikits/*/item/*`) | ~380 items | **0** | Docs only: Ark is headless and the rest are styling engines. Ant Design, MUI, PrimeReact, Chakra, Magic UI, coss and Motion Primitives now render their upstream demos live; Open Props has token previews (see AGENTS.md). |
 | Components compare (`/components/compare/:slug`) | 49 | 0 static | Previews are created by client scripts. Needs a browser run to confirm they render. |
 | Base UI docs (`/baseui/doc/*`) | ~79 | 0 | Docs-only by design (AGENTS.md). |
 | Mantine, daisyUI, ReUI, component detail, Tailwind, templates, dashboards, Refero Styles, designs | — | all or nearly all | No gap found. daisyUI: 1 of 68 components has no preview. |

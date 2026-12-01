@@ -73,7 +73,7 @@ Read component source, CSS, or theme variables for `gradientdeck`, `heroui`, `ma
 - `heroui` source also returns `example.html`: the gallery's live preview markup, which renders against `@heroui/styles` alone.
 - `daisyui` with `detail: "full"` adds `previewHtml`, a complete themed page (`theme?` picks one of the 35 baked themes).
 - `hyperui`/`shadcn` without `variant` return full example pages while they fit and name the rest in `moreVariants`.
-- `antd` items list `liveDemos` (`id`, `title`, `path`, `ref`): demos the gallery renders offline. Read one with `path`. Refs take an optional demo: `designer:uikit:antd:<item>:<demo>`.
+- UI kit items with live demos (`antd`, `mui`, `primereact`, `chakra`, `magicui`, `coss`, `motion`) list `liveDemos` (`id`, `title`, `path`, `ref`): demos the gallery renders offline. Read one with `path`. Refs take an optional demo: `designer:uikit:<kit>:<item>:<demo>`.
 
 ---
 

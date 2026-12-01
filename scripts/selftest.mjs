@@ -479,32 +479,60 @@ try {
 
   const frontendManifest = existsSync(join(FRONTEND_DIR_FOR_TESTS, "manifest.json"))
     ? JSON.parse(readFileSync(join(FRONTEND_DIR_FOR_TESTS, "manifest.json"), "utf8")) : null;
-  if (frontendManifest?.antdPreviews) {
-    // Ant Design: every rendered component is a live hub card, its item page
-    // frames the demo document, and that document is served under the demo CSP.
-    const antdBuilt = Object.keys(frontendManifest.antdPreviews.previews || {});
+  const kitLayers = Object.entries(frontendManifest?.kitPreviews || {});
+  if (kitLayers.length) {
+    // UI kit live demos: every rendered item is a live hub card, its item page
+    // frames the demo document under the demo CSP, and every demo names a
+    // baked source file an agent can read over MCP.
     const hubAll = await fetch(`http://127.0.0.1:${PORT}/api/components-hub.json`).then((r) => r.json());
-    const antdLive = hubAll.items.filter((it) => it.lib === "uikit:antd" && it.previewable);
-    antdBuilt.length >= 60 && antdLive.length === antdBuilt.length
-      ? ok(`all ${antdBuilt.length} built Ant Design previews are live hub cards`)
-      : bad(`Ant Design live hub cards ${antdLive.length}, built ${antdBuilt.length}`);
-    const antdItem = await fetch(`http://127.0.0.1:${PORT}/uikits/antd/item/button`).then((r) => r.text());
-    antdItem.includes('src="/uikits/antd/demo/button"') && antdItem.includes('data-mcp-ref="designer:uikit:antd:button"')
-      ? ok("antd item page frames its live demos with a demo-tracking + MCP button")
-      : bad("antd item page lacks the live demo frame");
-    const antdDoc = await fetch(`http://127.0.0.1:${PORT}/uikits/antd/demo/button`);
-    const antdCsp = antdDoc.headers.get("content-security-policy") || "";
-    antdDoc.status === 200 && /connect-src 'none'/.test(antdCsp) && /sandbox allow-scripts/.test(antdCsp)
-      ? ok("antd demo document is served sandboxed with connect-src 'none'")
-      : bad(`antd demo document: ${antdDoc.status}, csp ${antdCsp}`);
-    // Rule 1: the bundles may link out (href) but never load remote images.
-    const remoteImg = /https?:\/\/(?:[a-z]+\.alipayobjects\.com|at\.alicdn\.com|images\.unsplash\.com|api\.dicebear\.com|[a-z0-9]+\.mockapi\.io)/;
-    const antdDir = join(FRONTEND_DIR_FOR_TESTS, "public", "previews", "antd");
-    const leaking = [...readdirSync(antdDir), ...readdirSync(join(antdDir, "chunks")).map((f) => `chunks/${f}`)]
-      .filter((f) => f.endsWith(".mjs") && remoteImg.test(readFileSync(join(antdDir, f), "utf8")));
+    for (const [kit, layer] of kitLayers) {
+      const built = Object.keys(layer.previews || {});
+      const live = hubAll.items.filter((it) => it.lib === `uikit:${kit}` && it.previewable);
+      built.length > 0 && live.length === built.length
+        ? ok(`${kit}: all ${built.length} built live-demo items are live hub cards`)
+        : bad(`${kit}: live hub cards ${live.length}, built ${built.length}`);
+      const missingSource = built.flatMap((slug) => layer.previews[slug].demos
+        .filter((d) => !d.source || !existsSync(join(CACHE_DIR, "uikits", kit, d.source)))
+        .map((d) => `${slug}/${d.id}`));
+      missingSource.length === 0
+        ? ok(`${kit}: every live demo names a baked source file`)
+        : bad(`${kit}: demos without a baked source: ${missingSource.slice(0, 3).join(", ")}`);
+      const slug = built[0];
+      const itemHtml = await fetch(`http://127.0.0.1:${PORT}/uikits/${kit}/item/${slug}`).then((r) => r.text());
+      itemHtml.includes(`src="/uikits/${kit}/demo/${slug}"`) && itemHtml.includes(`data-mcp-ref="designer:uikit:${kit}:${slug}"`)
+        ? ok(`${kit}: item page frames its live demos with a demo-tracking + MCP button`)
+        : bad(`${kit}: item page ${slug} lacks the live demo frame`);
+      const doc = await fetch(`http://127.0.0.1:${PORT}/uikits/${kit}/demo/${slug}`);
+      const csp = doc.headers.get("content-security-policy") || "";
+      doc.status === 200 && /connect-src 'none'/.test(csp) && /sandbox allow-scripts/.test(csp)
+        ? ok(`${kit}: demo document is served sandboxed with connect-src 'none'`)
+        : bad(`${kit}: demo document ${doc.status}, csp ${csp}`);
+    }
+    // Rule 1: the bundles may link out (href) but never load remote images,
+    // scripts or APIs.
+    const remoteHost = /https?:\/\/(?:[a-z]+\.alipayobjects\.com|at\.alicdn\.com|(?:images|plus)\.unsplash\.com|api\.dicebear\.com|[a-z0-9]+\.mockapi\.io|primefaces\.org\/cdn|mui\.com\/static|i\.pravatar\.cc|cdn\.simpleicons\.org|placehold\.co|(?:[a-z0-9-]+\.)*cosmos\.so|avatar\.vercel\.sh|i\.ytimg\.com)/;
+    const kitsDir = join(FRONTEND_DIR_FOR_TESTS, "public", "previews", "kits");
+    const walk = (dir) => readdirSync(dir, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(join(dir, e.name)) : [join(dir, e.name)]);
+    const leaking = walk(kitsDir).filter((f) => /\.(mjs|css)$/.test(f) && remoteHost.test(readFileSync(f, "utf8")));
     leaking.length === 0
-      ? ok("antd preview bundles carry no remote image or API hosts")
-      : bad(`antd bundles reference remote hosts: ${leaking.slice(0, 3).join(", ")}`);
+      ? ok("UI kit demo bundles carry no remote image, script or API hosts")
+      : bad(`UI kit bundles reference remote hosts: ${leaking.slice(0, 3).join(", ")}`);
+  }
+
+  // The image builds the frontend from the bake folders its Dockerfile stage
+  // copies. A folder the build reads but the stage omits is skipped silently
+  // (bake/uikits once was, so the image shipped no UI kit demos).
+  {
+    const dockerfile = readFileSync(join(ROOT, "Dockerfile"), "utf8");
+    const stage = dockerfile.split(/^FROM /m).find((block) => /AS frontend-build/.test(block)) || "";
+    const read = new Set();
+    for (const file of readdirSync(join(ROOT, "frontend")).filter((f) => f.endsWith(".mjs"))) {
+      for (const [, dir] of readFileSync(join(ROOT, "frontend", file), "utf8").matchAll(/join\(cache, "([a-z0-9-]+)"/g)) read.add(dir);
+    }
+    const missing = [...read].filter((dir) => !new RegExp(`COPY bake/${dir}[/ ]`).test(stage));
+    missing.length === 0 && read.size > 0
+      ? ok(`Dockerfile frontend-build stage copies every bake folder the build reads (${[...read].sort().join(", ")})`)
+      : bad(`Dockerfile frontend-build stage does not copy: ${missing.join(", ")}`);
   }
 
   if (frontendManifest) {

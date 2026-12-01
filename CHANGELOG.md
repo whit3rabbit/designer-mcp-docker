@@ -4,9 +4,10 @@
 
 - **More live examples:**
   - HeroUI: all 73 components now have an offline CSS preview (was 24). Overlays render open in place.
-  - Ant Design: item pages frame 794 upstream demos across 72 components, bundled at image build time against `antd` 6.7.2 (pinned in `frontend/package.json`). Remote CDN images become a local placeholder; demos that fetch data or load remote scripts (17) are skipped and logged.
+  - UI kits: item pages frame the upstream demos live for Ant Design (794 demos), MUI (577), PrimeReact 10 (460), Chakra UI (1,024), Magic UI (163), coss ui (340) and Motion Primitives (94), bundled at image build time by `frontend/kit-previews.mjs` against runtime packages pinned in `frontend/package.json`. Remote CDN images become a local placeholder; demos that fetch data, embed remote frames, load remote scripts or need uninstalled packages are skipped and logged. `data/uikits/pins.json` now bakes the example folders Chakra, coss and Motion keep outside their packages, and PrimeReact's showcase data services.
 - **Send to MCP per example:** GradientDeck variants, ReUI examples, Tailwind variants, Ant Design demos, and daisyUI themes each get a specific `designer:*` ref. Slopstrap's hub card now has one too.
 - **MCP returns working code:** `design_resolve` adds `nextCall` (the exact `design_kit_code` call) and `include: "code"`. `design_kit_code` reads one ReUI example (`<category>:<example>`, `variant` radix|base); whole categories overflowed the reply limit for 20 of 87. HeroUI adds the preview markup as `example.html`, daisyUI `detail: "full"` adds a themed `previewHtml`, and antd lists `liveDemos`. HyperUI groups no longer cut to 10 examples silently.
+- **Fixed:** the image's frontend build never saw `bake/uikits/` (the Dockerfile stage did not copy it), so the image would have shipped without any UI kit demos. Caught before release by building the image and sweeping it with `--network none`. The selftest now fails when the stage omits a folder the build reads.
 - **Fixed:** GradientDeck hub and comparator cards showed no live preview (fingerprints were checked against index rows with no code). The HeroUI `textarea` preview keyed a slug the catalog does not have.
 
 ## v2.1.3 (2026-11-30)

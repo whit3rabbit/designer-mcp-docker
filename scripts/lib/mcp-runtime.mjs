@@ -2055,14 +2055,12 @@ async function handleUikitGetDocs(args) {
 }
 
 // Demos the frontend build rendered offline, each with the baked file that
-// holds its code. Only antd has them; other kits return [].
+// holds its code (the build records it). Kits without live demos return [].
 async function uikitLiveDemos(kit, item) {
-  if (kit !== "antd") return [];
   const frontend = await loadFrontendOnce().catch(() => null);
-  return (frontend?.antdDemos?.(item.slug) || []).map((d) => {
-    const path = (item.demo || []).find((f) => f.endsWith(`/demo/${d.id}.tsx`));
-    return path ? { id: d.id, title: d.title, path, ref: `designer:uikit:${kit}:${item.slug}:${d.id}` } : null;
-  }).filter(Boolean);
+  return (frontend?.kitDemos?.(kit, item.slug) || [])
+    .filter((d) => d.source)
+    .map((d) => ({ id: d.id, title: d.title, path: d.source, ref: `designer:uikit:${kit}:${item.slug}:${d.id}` }));
 }
 
 async function handleUikitGetSource(args) {

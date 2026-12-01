@@ -10,6 +10,8 @@ import { sha256, validAssetPath, validSlug, variantFingerprint } from "../script
 import { nativePreviewDocument } from "../scripts/lib/slopstrap.mjs";
 import { copy, listFiles, stageTemplates, write } from "./templates.mjs";
 import { captureThumbnails } from "./thumbnails.mjs";
+import { buildKitPreviews } from "./kit-previews.mjs";
+import { shadcnThemeCss } from "./shadcn-theme.mjs";
 import { stageTailwindGallery } from "./tailwind-gallery.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -270,21 +272,6 @@ mount(Demo);
     jsxImportSource: "react",
   });
 
-  const { cssVars } = await readJson(join(vendor, "theme.json"));
-  const roles = Object.keys(cssVars.light);
-  // The vendored theme predates shadcn's sidebar palette, which the reui
-  // style sheets @apply. Provide the standard values for the reui previews.
-  const sidebarRoles = ["sidebar", "sidebar-foreground", "sidebar-primary", "sidebar-primary-foreground",
-    "sidebar-accent", "sidebar-accent-foreground", "sidebar-border", "sidebar-ring"];
-  const sidebarVars = {
-    light: "hsl(0 0% 98%)|hsl(240 5.3% 26.1%)|hsl(240 5.9% 10%)|hsl(0 0% 98%)|hsl(240 4.8% 95.9%)|hsl(240 5.9% 10%)|hsl(220 13% 91%)|hsl(217.2 91.2% 59.8%)",
-    dark: "hsl(240 5.9% 10%)|hsl(240 4.8% 95.9%)|hsl(224.3 76.3% 48%)|hsl(0 0% 100%)|hsl(240 3.7% 15.9%)|hsl(240 4.8% 95.9%)|hsl(240 3.7% 15.9%)|hsl(217.2 91.2% 59.8%)",
-  };
-  const sidebarByRole = (theme) => sidebarRoles
-    .map((name, i) => `  --${name}: ${sidebarVars[theme].split("|")[i]};`)
-    .join("\n");
-  const values = (theme) => Object.entries(cssVars[theme]).map(([name, value]) => `--${name}: hsl(${value});`).join("\n")
-    + "\n" + sidebarByRole(theme);
   const styleSheet = join(runtimeDir, "styles", "style-nova.css");
   if (!existsSync(styleSheet)) {
     throw new Error(`ReUI style sheet is missing: ${styleSheet}. Re-run \`npm run reui\` so the cn-* component classes are cached.`);
@@ -296,21 +283,7 @@ mount(Demo);
 @import "${styleSheet}";
 @source "./reui-demos";
 @source "${runtimeDir}";
-@custom-variant dark (&:is(.dark *));
-:root { ${values("light")} --radius: .625rem; }
-.dark { ${values("dark")} }
-@theme inline {
-  ${roles.concat(sidebarRoles).map((name) => `--color-${name}: var(--${name});`).join("\n  ")}
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
-}
-@layer base {
-  * { @apply border-border outline-ring/50; }
-  body { @apply bg-background text-foreground; font-family: Inter, system-ui, sans-serif; }
-}
-${await readFile(join(here, "preview.css"), "utf8")}
+${await shadcnThemeCss(vendor)}${await readFile(join(here, "preview.css"), "utf8")}
 `);
   tailwind(css, join(out, "previews", "reui.css"));
   console.log(`Compiled ${Object.keys(entries).length} ReUI component previews`);
@@ -822,146 +795,6 @@ body { margin: 0; }
   };
 }
 
-// ------------------------------------------------------- Ant Design previews
-// The baked antd checkout carries every component's upstream demos. Each
-// component gets one module that mounts its documented, non-debug demos in
-// order (titles from index.en-US.md), against the antd npm package pinned in
-// frontend/package.json. antd v6 styles itself through css-in-js, so the only
-// stylesheet is a small shell. Demos that import docs-site internals (.dumi)
-// or packages that are not installed are dropped one by one and recorded.
-
-const ANTD_DEMO_LINE = /<code src="\.\/demo\/([a-z0-9-]+)(?:\.tsx)?"([^>]*)>([^<]*)<\/code>/g;
-
-// Rule 1: upstream demos point at CDN images (alipayobjects, unsplash,
-// dicebear) and a mock upload API. Images become a local placeholder (the
-// ReUI sanitizer's approach), the upload endpoint goes empty, and a demo that
-// calls fetch() on its own is skipped instead of shipping a broken request.
-// No quote characters, so it drops into ', " and ` strings alike.
-const OFFLINE_IMAGE_SVG =
-  "data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 160 100%27%3E%3Crect width=%27160%27 height=%27100%27 fill=%27%23e5e7eb%27/%3E%3Cpath d=%27M20 82l34-36 24 24 16-14 46 26z%27 fill=%27%23cbd5e1%27/%3E%3Ccircle cx=%27118%27 cy=%2730%27 r=%2710%27 fill=%27%23cbd5e1%27/%3E%3C/svg%3E";
-const ANTD_IMAGE_HOSTS = "(?:gw|zos|os|mdn)\\.alipayobjects\\.com|images\\.unsplash\\.com|api\\.dicebear\\.com|user-images\\.githubusercontent\\.com|xsgames\\.co|randomuser\\.me";
-const ANTD_IMAGE_TEMPLATE = new RegExp(`\`https?://(?:${ANTD_IMAGE_HOSTS})[^\`]*\``, "g");
-const ANTD_IMAGE_URL = new RegExp(`https?://(?:${ANTD_IMAGE_HOSTS})[^"'\\s\`)]*`, "g");
-
-function sanitizeAntdCode(code) {
-  return String(code)
-    .replace(ANTD_IMAGE_TEMPLATE, JSON.stringify(OFFLINE_IMAGE_SVG))
-    .replace(ANTD_IMAGE_URL, OFFLINE_IMAGE_SVG)
-    .replace(/https:\/\/[a-z0-9]+\.mockapi\.io\/[^"'\s`)]*/g, "");
-}
-
-/** Bare specifier -> package name ("@scope/pkg/sub" -> "@scope/pkg"). */
-const packageOf = (spec) => spec.split("/").slice(0, spec.startsWith("@") ? 2 : 1).join("/");
-
-/**
- * A resolve-only pass for one demo: bare imports must name an installed
- * package (they are then left external, so this stays fast), and relative
- * imports must resolve. Returns null when the demo can be bundled.
- */
-async function antdDemoProblem(scratch, file) {
-  try {
-    await build({
-      absWorkingDir: scratch, entryPoints: [file], bundle: true, write: false, format: "esm",
-      platform: "browser", jsx: "automatic", logLevel: "silent", loader: { ".md": "empty" },
-      plugins: [{
-        name: "installed-only",
-        setup(b) {
-          b.onResolve({ filter: /^[^./]/ }, (args) => existsSync(join(modules, packageOf(args.path), "package.json"))
-            ? { path: args.path, external: true }
-            : { errors: [{ text: `package not installed: ${packageOf(args.path)}` }] });
-        },
-      }],
-    });
-    return null;
-  } catch (error) {
-    return String(error.errors?.[0]?.text || error.message).split("\n")[0];
-  }
-}
-
-async function buildAntdPreviews(scratch, out) {
-  const kitDir = join(cache, "uikits", "antd");
-  const catalogPath = join(kitDir, "catalog.json");
-  if (!existsSync(catalogPath)) {
-    console.log("Ant Design layer not found in the cache; skipped");
-    return { antdPreviews: null, packages: new Set() };
-  }
-  if (!existsSync(join(modules, "antd", "package.json"))) {
-    console.log("antd is not installed in frontend/node_modules; Ant Design previews skipped");
-    return { antdPreviews: null, packages: new Set() };
-  }
-  const catalog = await readJson(catalogPath);
-  const entriesDir = join(scratch, "antd-entries");
-  const entries = {};
-  const previews = {};
-  const skipped = [];
-
-  for (const item of catalog.items || []) {
-    if (!validSlug(item.slug)) continue;
-    const doc = (item.docs || []).find((path) => path.endsWith("index.en-US.md"));
-    if (!doc) continue;
-    const componentDir = dirname(join(kitDir, doc));
-    const markdown = await readFile(join(kitDir, doc), "utf8").catch(() => "");
-    // Stage the demo folder sanitized, so sibling imports (./size) still resolve.
-    const stagedDemos = join(scratch, "antd-src", item.slug, "demo");
-    for (const name of await readdir(join(componentDir, "demo")).catch(() => [])) {
-      const from = join(componentDir, "demo", name);
-      if (/\.(tsx?|jsx?)$/.test(name)) await write(join(stagedDemos, name), sanitizeAntdCode(await readFile(from, "utf8")));
-      else if ((await stat(from)).isFile()) await copy(from, join(stagedDemos, name));
-    }
-    const demos = [];
-    for (const [, id, attrs, rawTitle] of markdown.matchAll(ANTD_DEMO_LINE)) {
-      const title = rawTitle.trim();
-      // debug demos and _semantic helpers are docs-site internals, not examples.
-      if (/\bdebug\b/.test(attrs) || id.startsWith("_") || !title) continue;
-      const file = join(stagedDemos, `${id}.tsx`);
-      if (!existsSync(file) || demos.some((d) => d.id === id)) continue;
-      const source = await readFile(file, "utf8");
-      // createFromIconfontCN injects a script from at.alicdn.com at runtime.
-      const problem = /\bfetch\(|XMLHttpRequest|https?:\/\/[^"'`\s]*\/api\/|createFromIconfontCN|alicdn\.com/.test(source)
-        ? "loads remote data or scripts" : await antdDemoProblem(scratch, file);
-      if (problem) {
-        skipped.push(`${item.slug}/${id}: ${problem}`);
-        continue;
-      }
-      demos.push({ id, title, file });
-    }
-    if (!demos.length) continue;
-    const entry = join(entriesDir, `${item.slug}.mjs`);
-    await write(entry, [
-      `import { mount } from ${JSON.stringify(join(here, "antd-preview-root.mjs"))};`,
-      ...demos.map((d, i) => `import Demo${i} from ${JSON.stringify(d.file)};`),
-      `mount([${demos.map((d, i) => `{ id: ${JSON.stringify(d.id)}, title: ${JSON.stringify(d.title)}, Demo: Demo${i} }`).join(", ")}]);`,
-    ].join("\n") + "\n");
-    entries[item.slug] = entry;
-    previews[item.slug] = {
-      module: `previews/antd/${item.slug}.mjs`,
-      demos: demos.map(({ id, title }) => ({ id, title })),
-    };
-  }
-  if (!Object.keys(entries).length) return { antdPreviews: null, packages: new Set() };
-
-  const packages = await bundle(scratch, entries, join(out, "previews", "antd"), {
-    jsxImportSource: "react",
-    loader: { ".md": "empty", ".svg": "dataurl", ".png": "dataurl", ".jpg": "dataurl" },
-  });
-  const css = "previews/antd/antd-preview.css";
-  await write(join(out, css), `html { color-scheme: light; -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: #fff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
-#preview-root { display: flow-root; }
-.antd-demos { display: grid; gap: 14px; padding: 16px; }
-.antd-demo { border: 1px solid #f0f0f0; border-radius: 8px; padding: 14px 16px 18px; }
-.antd-demo h2 { margin: 0 0 12px; font-size: 13px; font-weight: 600; color: rgba(0, 0, 0, .65); }
-.antd-demo-error { margin: 0; font-size: 13px; color: rgba(0, 0, 0, .55); }
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
-}
-`);
-  const demoCount = Object.values(previews).reduce((n, p) => n + p.demos.length, 0);
-  console.log(`Compiled ${Object.keys(previews).length} Ant Design component previews (${demoCount} demos)`);
-  if (skipped.length) console.log(`Ant Design demos without a live preview: ${skipped.length}`);
-  return { antdPreviews: { css, previews, skipped }, packages };
-}
-
 /**
  * daisyUI previews: one self-contained markup document per catalog component
  * (the rendered example plus the readiness handshake), all linking one shared
@@ -1262,11 +1095,12 @@ try {
   ]);
   // ReUI previews share `out/previews/chunks/` with `buildPreviews`, so run after it completes.
   const { reuiPreviews, packages: reuiPackages } = await buildReuiPreviews(scratch, out);
-  // Sequential like ReUI: one esbuild pass at a time keeps memory flat.
-  const { antdPreviews, packages: antdPackages } = await buildAntdPreviews(scratch, out);
+  // UI kit live demos (antd, mui, primereact, ...). Sequential like ReUI:
+  // one esbuild pass at a time keeps memory flat.
+  const { kitPreviews, packages: kitPackages } = await buildKitPreviews({ scratch, out, cache, modules, here, vendor, bundle, write, copy, readJson, tailwind });
   await captureThumbnails(out, previews, tailwindGallery, nativePreviews, mantinePreviews, daisyuiPreviews);
   const browserPackages = packages.filter((name) => !["esbuild", "parse5", "@tailwindcss/cli"].includes(name));
-  const licenses = await stageLicenses(pack, browserPackages, deckPackages, new Set([...starterPackages, ...previewPackages, ...reuiPackages, ...antdPackages]), vendorFiles);
+  const licenses = await stageLicenses(pack, browserPackages, deckPackages, new Set([...starterPackages, ...previewPackages, ...reuiPackages, ...kitPackages]), vendorFiles);
   await writeJson(join(pack, "packages.json"), { packages: licenses, vendorSnapshot: vendorFiles });
   await write(join(pack, "README.txt"), `Offline design starter
 
@@ -1294,7 +1128,7 @@ for self-hosted font faces. Package versions and licenses are in packages.json.
   // this origin can import @mantine/* the same way it imports react. The
   // starter ZIP itself is untouched: its map was written before this.
   if (mantinePreviews) Object.assign(starterImportMap, mantinePreviews.vendor);
-  const manifest = { version, files, previews: { ...previews, ...nativePreviews }, reuiPreviews, antdPreviews, mantinePreviews, daisyuiPreviews, templates, tailwindGallery, slopstrap, packages: licenses, vendorSnapshot: vendorFiles, importMap: starterImportMap };
+  const manifest = { version, files, previews: { ...previews, ...nativePreviews }, reuiPreviews, kitPreviews, mantinePreviews, daisyuiPreviews, templates, tailwindGallery, slopstrap, packages: licenses, vendorSnapshot: vendorFiles, importMap: starterImportMap };
   await writeJson(join(scratch, "output", "manifest.json"), manifest);
 
   // Copy completely before replacing an existing cache, and never replace unrelated files.

@@ -58,6 +58,14 @@
         {
           "from": "packages/react/src",
           "to": "source"
+        },
+        {
+          "from": "apps/compositions/src",
+          "to": "compositions",
+          "keep": [
+            "*.tsx",
+            "*.ts"
+          ]
         }
       ],
       "items": {
@@ -173,6 +181,10 @@
         {
           "from": "components/lib",
           "to": "source"
+        },
+        {
+          "from": "service",
+          "to": "service"
         }
       ],
       "items": {
@@ -207,6 +219,14 @@
         {
           "from": "packages/ui/src",
           "to": "source"
+        },
+        {
+          "from": "apps/ui/registry/default",
+          "to": "examples",
+          "keep": [
+            "*.tsx",
+            "*.ts"
+          ]
         },
         {
           "from": "apps/origin/public/r",
@@ -293,6 +313,26 @@
         {
           "from": "components",
           "to": "source"
+        },
+        {
+          "from": "app/docs",
+          "to": "examples",
+          "keep": [
+            "*.tsx",
+            "*.ts",
+            "*.mdx"
+          ]
+        },
+        {
+          "from": "lib",
+          "to": "support/lib",
+          "keep": [
+            "utils.ts"
+          ]
+        },
+        {
+          "from": "hooks",
+          "to": "support/hooks"
         },
         {
           "from": "public/c",

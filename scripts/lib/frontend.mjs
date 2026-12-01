@@ -388,20 +388,22 @@ export async function loadFrontend(directory) {
       if (!entry || !Object.hasOwn(files, entry.module) || !Object.hasOwn(files, "previews/reui.css")) return null;
       return previewHtml(assetUrl(entry.module), assetUrl("previews/reui.css"), "style-nova");
     },
-    // Ant Design: one module per component mounting all of its documented
-    // demos; ?demo=<id> narrows the document to one of them client side.
-    antdPreviewPath(slug) {
-      const entry = manifest?.antdPreviews?.previews?.[slug];
-      return validSlug(slug) && entry && Object.hasOwn(files, entry.module) && Object.hasOwn(files, manifest.antdPreviews.css)
-        ? `/uikits/antd/demo/${slug}`
+    // UI kit live demos (frontend/kit-previews.mjs): one module per item
+    // mounting all of its rendered demos; ?demo=<id> narrows the document to
+    // one of them client side.
+    kitPreviewPath(kit, slug) {
+      const layer = manifest?.kitPreviews?.[kit];
+      const entry = validSlug(kit) && validSlug(slug) ? layer?.previews?.[slug] : null;
+      return entry && Object.hasOwn(files, entry.module) && Object.hasOwn(files, layer.css)
+        ? `/uikits/${kit}/demo/${slug}`
         : null;
     },
-    antdDemos(slug) {
-      return validSlug(slug) ? manifest?.antdPreviews?.previews?.[slug]?.demos ?? [] : [];
+    kitDemos(kit, slug) {
+      return validSlug(kit) && validSlug(slug) ? manifest?.kitPreviews?.[kit]?.previews?.[slug]?.demos ?? [] : [];
     },
-    antdPreviewDocument(slug) {
-      if (!this.antdPreviewPath(slug)) return null;
-      const layer = manifest.antdPreviews;
+    kitPreviewDocument(kit, slug) {
+      if (!this.kitPreviewPath(kit, slug)) return null;
+      const layer = manifest.kitPreviews[kit];
       return previewHtml(assetUrl(layer.previews[slug].module), assetUrl(layer.css));
     },
     // The Mantine previews: module demos that resolve react and the vendored

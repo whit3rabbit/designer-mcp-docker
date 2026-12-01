@@ -65,7 +65,7 @@ local cache and built frontend with zero outbound network calls:
 | `/heroui`, `/heroui/component/:slug`, `/heroui/guide/:slug`, `/heroui/preview/:slug` | 73 HeroUI v3 components (baked `@heroui/react` docs), 16 guides, oklch theme variables, per-component `@heroui/styles` CSS, plus **73 live offline CSS previews** rendered via `/heroui/css/heroui.min.css` (Light/Dark toggle); `/api/heroui*` serves JSON |
 | `/mantine` and `/mantine/category/:slug`, `/mantine/component/:slug` | 123 ui.mantine.dev ready-made components: full TSX + CSS module source, category illustrations, demo images; `/mantine/preview/:slug` frames the live offline preview rendered from the vendored `@mantine` packages; `/api/mantine*` serves JSON |
 | `/baseui` and `/baseui/doc/:section/:slug` | 37 Base UI (`@base-ui/react`) headless component docs and 42 guides (overview, handbook, utilities), baked from first-party `llms.txt` docs; docs-only, cross-linked to the ReUI gallery's Base UI variants; `/api/baseui*` serves JSON |
-| `/uikits`, `/uikits/:kit`, `/uikits/:kit/item/:slug`, `/uikits/:kit/file/:path`, `/uikits/:kit/preview/:slug`, `/uikits/antd/demo/:slug` | 16 UI kits in one generic layer: Chakra UI, Material UI, Ant Design, PrimeReact 10 (MIT line), coss ui, Magic UI, Motion Primitives, UnoCSS, Panda CSS, vanilla-extract, StyleX, Open Props, Ark UI baked (docs + demo/component source + registry JSONs + css assets); React Bits, Aceternity UI and 21st.dev as licence-restricted `llms.txt` pointer kits; Open Props token sheets render live previews against baked css; Ant Design item pages frame every documented upstream demo live (antd pinned in `frontend/package.json`, bundled by `buildAntdPreviews`; `?demo=<id>` narrows to one, CDN images swapped for a local placeholder, demos that fetch or load remote scripts skipped); `/api/uikits*` serves JSON |
+| `/uikits`, `/uikits/:kit`, `/uikits/:kit/item/:slug`, `/uikits/:kit/file/:path`, `/uikits/:kit/preview/:slug`, `/uikits/:kit/demo/:slug` | 16 UI kits in one generic layer: Chakra UI, Material UI, Ant Design, PrimeReact 10 (MIT line), coss ui, Magic UI, Motion Primitives, UnoCSS, Panda CSS, vanilla-extract, StyleX, Open Props, Ark UI baked (docs + demo/component source + registry JSONs + css assets); React Bits, Aceternity UI and 21st.dev as licence-restricted `llms.txt` pointer kits; Open Props token sheets render live previews against baked css; seven kits frame their documented upstream demos live on item pages: Ant Design, MUI, PrimeReact, Chakra UI, Magic UI, coss ui and Motion Primitives (runtime packages pinned in `frontend/package.json`, one spec per kit in `frontend/kit-previews.mjs`; `?demo=<id>` narrows to one; CDN images swapped for a local placeholder; demos that fetch, embed remote frames, load remote scripts or need uninstalled packages are skipped and logged). Ark is headless and UnoCSS, Panda, vanilla-extract and StyleX are styling engines, so they stay docs-only; `/api/uikits*` serves JSON |
 | `/daisyui` and `/daisyui/component/:slug` | 68 daisyUI 5 components with upstream agent docs, class tables and copyable example HTML; `/daisyui/preview/:slug` (+`?theme=`) frames the native offline preview rendered by the vendored compiled css (all 35 themes); `/api/daisyui*` serves JSON |
 | `/tailwind`, `/tailwind/shadcn`, `/tailwind/:source/:slug` | HyperUI (68 HTML/Tailwind groups, light/dark) and shadcn/ui (9 React/Tailwind groups) rendered live offline from cached bundles |
 | `/starters` | Unified Starters hub combining Offline Dashboard Starters, Design System Starter Kits, and Slopstrap |
@@ -284,7 +284,11 @@ five concrete ways:
   `scripts/build-static.mjs`, and `scripts/lib/*-ui.mjs` are copied into the
   runtime image by `COPY scripts/ ./scripts/`. Only modules imported by
   `frontend/*.mjs` need to be listed on the `frontend-build` stage's explicit
-  `COPY scripts/lib/...` line.
+  `COPY scripts/lib/...` line. The same stage copies only the `bake/`
+  folders the frontend build reads (`COPY bake/<dir>/`); a folder it omits
+  makes that layer's previews vanish from the image with no error.
+  `selftest.mjs` derives the list from `join(cache, "<dir>"` in
+  `frontend/*.mjs` and fails on a gap.
 
 ## Rule 3: MCP and skill integration
 

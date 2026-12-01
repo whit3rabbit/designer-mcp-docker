@@ -229,7 +229,19 @@ try {
   await page.locator('.uik-demos button[data-demo="loading"]').click();
   await expect(page.locator(".uik-demo-mcp")).toHaveAttribute("data-mcp-ref", "designer:uikit:antd:button:loading");
   await expect(antdFrame.locator("#demo-loading")).toBeVisible();
-  await expect(antdFrame.locator(".antd-demo")).toHaveCount(1);
+  await expect(antdFrame.locator(".kit-demo")).toHaveCount(1);
+
+  // Provider kit (Chakra) and Tailwind kit (coss): demos mount, and the
+  // compiled sheet styles them (a primary button is not transparent).
+  for (const kit of ["chakra", "coss"]) {
+    await page.goto(origin + `/uikits/${kit}/item/button`);
+    const kitFrame = page.locator("#uik-frame").contentFrame();
+    await expect(kitFrame.locator("html")).toHaveAttribute("data-preview", "ready");
+    const firstButton = kitFrame.locator(".kit-demo button").first();
+    await expect(firstButton).toBeVisible();
+    const bg = await firstButton.evaluate((el) => getComputedStyle(el).backgroundColor);
+    assert.notEqual(bg, "rgba(0, 0, 0, 0)", `${kit} button should be styled, got ${bg}`);
+  }
 
   // GradientDeck detail: each variant panel sends its own example.
   await page.goto(origin + "/component/agent-card");
