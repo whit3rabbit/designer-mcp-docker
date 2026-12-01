@@ -1,7 +1,8 @@
 # Changelog
 
-## Unreleased
+## v2.2.0 (2026-11-30)
 
+- Image: `ghcr.io/whit3rabbit/designer-mcp:v2.2.0`
 - **More live examples:**
   - HeroUI: all 73 components now have an offline CSS preview (was 24). Overlays render open in place.
   - UI kits: item pages frame the upstream demos live for Ant Design (794 demos), MUI (577), PrimeReact 10 (460), Chakra UI (1,024), Magic UI (163), coss ui (340) and Motion Primitives (94), bundled at image build time by `frontend/kit-previews.mjs` against runtime packages pinned in `frontend/package.json`. Remote CDN images become a local placeholder; demos that fetch data, embed remote frames, load remote scripts or need uninstalled packages are skipped and logged. `data/uikits/pins.json` now bakes the example folders Chakra, coss and Motion keep outside their packages, and PrimeReact's showcase data services.
