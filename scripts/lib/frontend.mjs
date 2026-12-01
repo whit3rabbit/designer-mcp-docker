@@ -225,6 +225,10 @@ export async function loadFrontend(directory) {
         key, { path, url: assetUrl(path), ...files[path] },
       ]),
     ) : null,
+    // Baked icon pack JSON for /components/icons; {} in builds that predate it.
+    iconPacks: Object.fromEntries(
+      Object.entries(manifest.iconPacks || {}).map(([id, pack]) => [id, { ...pack, url: assetUrl(pack.file) }]),
+    ),
     groups: groupCounts(files),
     files: Object.entries(files).filter(([file]) => file.startsWith("starter/"))
       .map(([path, info]) => ({ path: path.slice("starter/".length), url: assetUrl(path), ...info })),

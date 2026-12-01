@@ -11,6 +11,7 @@ import { nativePreviewDocument } from "../scripts/lib/slopstrap.mjs";
 import { copy, listFiles, stageTemplates, write } from "./templates.mjs";
 import { captureThumbnails } from "./thumbnails.mjs";
 import { buildKitPreviews } from "./kit-previews.mjs";
+import { stageIconPacks } from "./icon-packs.mjs";
 import { shadcnThemeCss } from "./shadcn-theme.mjs";
 import { stageTailwindGallery } from "./tailwind-gallery.mjs";
 
@@ -839,7 +840,7 @@ async function stageFonts(out, names) {
     const path = join(modules, name);
     const family = name.split("/").at(-1);
     const styles = family === "google-sans-flex" ? ["full"] : name.startsWith("@fontsource-variable/") ? ["wght", "wght-italic"] :
-      family === "caprasimo" ? ["400"] : ["400", "500", "600", "700"];
+      family === "caprasimo" ? ["400"] : family === "instrument-serif" ? ["400", "400-italic"] : ["400", "500", "600", "700"];
     const sheets = [];
     for (const style of styles) {
       const sheetPath = join(path, `${style}.css`);
@@ -1076,6 +1077,8 @@ try {
   // Templates reference the same font faces and binaries as the downloadable starter.
   const templateFontImport = '@import "../starter/fonts/fonts.css";\n';
   await write(join(out, "fonts", "fonts.css"), templateFontImport);
+  // Icon packs live beside starter/, not in it, so starter.zip stays small.
+  const iconPacks = await stageIconPacks(out, modules, write);
   const [
     templates,
     slopstrap,
@@ -1128,7 +1131,7 @@ for self-hosted font faces. Package versions and licenses are in packages.json.
   // this origin can import @mantine/* the same way it imports react. The
   // starter ZIP itself is untouched: its map was written before this.
   if (mantinePreviews) Object.assign(starterImportMap, mantinePreviews.vendor);
-  const manifest = { version, files, previews: { ...previews, ...nativePreviews }, reuiPreviews, kitPreviews, mantinePreviews, daisyuiPreviews, templates, tailwindGallery, slopstrap, packages: licenses, vendorSnapshot: vendorFiles, importMap: starterImportMap };
+  const manifest = { version, files, previews: { ...previews, ...nativePreviews }, reuiPreviews, kitPreviews, mantinePreviews, daisyuiPreviews, templates, tailwindGallery, slopstrap, iconPacks, packages: licenses, vendorSnapshot: vendorFiles, importMap: starterImportMap };
   await writeJson(join(scratch, "output", "manifest.json"), manifest);
 
   // Copy completely before replacing an existing cache, and never replace unrelated files.

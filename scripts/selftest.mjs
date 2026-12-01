@@ -877,6 +877,32 @@ try {
     ? ok("design_resolve resolves icons, themed daisyUI components, and cross-layer refs")
     : bad("design_resolve failed on icon or themed daisyUI ref");
 
+  // Each icon pack resolves to its own React package, not lucide-react.
+  const packRefs = {
+    "designer:icon:tabler:home-filled": ["IconHomeFilled", "@tabler/icons-react"],
+    "designer:icon:phosphor:house-fill": ["House", "@phosphor-icons/react"],
+    "designer:icon:hugeicons:home01": ["Home01Icon", "@hugeicons/core-free-icons"],
+    "designer:icon:radix:arrow-down": ["ArrowDownIcon", "@radix-ui/react-icons"],
+  };
+  const packMisses = [];
+  for (const [ref, [component, pkg]] of Object.entries(packRefs)) {
+    const r = toolJson(await dcall("tools/call", { name: "design_resolve", arguments: { ref } }));
+    if (r?.found !== true || r?.data?.component !== component || !r?.data?.reactImport?.includes(pkg)) packMisses.push(ref);
+  }
+  if (!/weight="fill"/.test(toolJson(await dcall("tools/call", { name: "design_resolve", arguments: { ref: "designer:icon:phosphor:house-fill" } }))?.data?.jsx || "")) packMisses.push("phosphor fill weight");
+  const unknownSet = toolJson(await dcall("tools/call", { name: "design_resolve", arguments: { ref: "designer:icon:nope:home" } }));
+  if (unknownSet?.found !== false) packMisses.push("unknown set reported as found");
+  packMisses.length === 0
+    ? ok(`design_resolve maps ${Object.keys(packRefs).length} non-Lucide icon packs to their own React imports`)
+    : bad(`design_resolve icon pack mismatch: ${packMisses.join(", ")}`);
+
+  // Font slugs resolve to the exact family the baked CSS declares.
+  const plex = toolJson(await dcall("tools/call", { name: "design_resolve", arguments: { ref: "designer:font:ibm-plex-mono" } }));
+  const fakeFont = toolJson(await dcall("tools/call", { name: "design_resolve", arguments: { ref: "designer:font:not-a-font" } }));
+  plex?.found === true && plex?.data?.family === "IBM Plex Mono" && /monospace;$/.test(plex?.data?.css || "") && fakeFont?.found === false
+    ? ok("design_resolve maps font slugs to baked family names and fallbacks")
+    : bad(`design_resolve font mismatch: ${JSON.stringify(plex?.data)} / ${fakeFont?.found}`);
+
   // Tailwind groups (shadcn, HyperUI) live in the built frontend, not /cache.
   if (existsSync(join(ROOT, "dist", "frontend", "manifest.json"))) {
     const resolvedTw = toolJson(await dcall("tools/call", {

@@ -1,15 +1,18 @@
 /**
  * cdn-ui.mjs — Visual offline browsers powered by the cached CDN assets in /assets/.
  *
- *   - /components/icons   Searchable 1,500+ Lucide icon browser (from local lucide.min.js)
- *                         with live size/stroke/color controls + Copy SVG / React JSX / HTML
+ *   - /components/icons   Searchable icon browser: Lucide (local lucide.min.js) plus baked
+ *                         Tabler, Phosphor, Hugeicons and Radix packs, with size/stroke/color
+ *                         controls + Copy SVG / React JSX
  *   - /components/charts  Live interactive Chart.js, Apache ECharts, ApexCharts, D3.js,
  *                         and Tabulator Data Grid gallery from local vendor bundles
- *   - /components/fonts   Live type specimen tester for all 11 baked @fontsource families
+ *   - /components/fonts   Live type specimen tester for every baked @fontsource family (fonts.mjs)
  */
 
 import { shellHead, shellStyle, nav } from "./ui.mjs";
 import { componentsSubnav } from "./components-ui.mjs";
+import { ICON_PACKS } from "./icon-packs.mjs";
+import { BAKED_FONTS, fontFallback } from "./fonts.mjs";
 import { CHART_LIBRARIES, CHART_CATEGORIES, CHART_EXAMPLES, buildChartSnippet } from "./chart-examples.mjs";
 
 const esc = (s) =>
@@ -67,13 +70,33 @@ const CDN_BASE_CSS = `
 const CDN_STYLE_LINK = shellStyle("cdn", CDN_BASE_CSS);
 
 /**
- * /components/icons — Searchable 1,500+ Lucide Icon Browser powered by local lucide.min.js.
+ * /components/icons: searchable offline icon browser. Lucide renders from
+ * the vendored lucide.min.js; Tabler, Phosphor, Hugeicons and Radix load
+ * their baked JSON (frontend/icon-packs.mjs) only when picked.
  */
 export function iconsBrowserHtml({ manifest, counts = {} }) {
   const lucideJs = assetUrl(manifest, "vendor/lucide.min.js");
   const lucideVer = pkgVersion(manifest, "lucide");
-  const phosphorVer = pkgVersion(manifest, "@phosphor-icons/react");
-  const remixVer = pkgVersion(manifest, "@remixicon/react");
+  const baked = manifest?.iconPacks || {};
+  // Client-side pack config. JSX snippets are rendered once with a
+  // placeholder name and filled in by the page, so the import hints come
+  // from the same ICON_PACKS entry design_resolve uses.
+  const packs = ICON_PACKS.filter((p) => (p.file ? baked[p.id] : lucideJs)).map((p) => ({
+    id: p.id,
+    name: p.name,
+    pkg: p.pkg,
+    license: p.license,
+    viewBox: p.viewBox,
+    stroke: p.stroke,
+    strokeWidth: p.strokeWidth || 0,
+    version: p.file ? baked[p.id].version : lucideVer,
+    count: p.file ? Object.values(baked[p.id].counts || {}).reduce((a, b) => a + b, 0) : 0,
+    url: p.file ? baked[p.id].url : "",
+    variants: p.variants.map((v) => ({ ...v, jsx: p.jsx("zzname" + v.suffix) })),
+  }));
+  const pills = packs.map((p, i) => `<button type="button" class="cdn-pill" data-pack="${esc(p.id)}"${p.url ? ` data-src="${esc(p.url)}"` : ""} aria-pressed="${i === 0}">${esc(p.name)}${p.count ? ` <span class="ic-pill-n">${p.count.toLocaleString("en-US")}</span>` : ""}</button>`).join("");
+  const otherPacks = packs.filter((p) => p.id !== "lucide").map((p) => `<code>${esc(p.pkg)}</code>`).join(", ");
+  const configJson = JSON.stringify(packs).replace(/</g, "\\u003c");
 
   return `<!doctype html>
 <html lang="en">
@@ -81,10 +104,11 @@ export function iconsBrowserHtml({ manifest, counts = {} }) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${shellHead(CDN_STYLE_LINK)}
-<title>Offline Icons Browser — Lucide ${esc(lucideVer)}</title>
+<title>Offline Icons Browser — ${packs.length} icon packs</title>
 <style>
 .icon-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 10px; --ic-size: 24px; --ic-stroke: 2; --ic-color: currentColor; }
-.icon-grid svg { width: var(--ic-size); height: var(--ic-size); stroke-width: var(--ic-stroke); stroke: var(--ic-color); }
+.icon-grid svg { width: var(--ic-size); height: var(--ic-size); color: var(--ic-color); }
+.icon-grid svg[stroke="currentColor"] { stroke-width: var(--ic-stroke); }
 .icon-card {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
   padding: 14px 8px 11px; border: 1px solid var(--line); border-radius: 10px;
@@ -94,8 +118,11 @@ ${shellHead(CDN_STYLE_LINK)}
 }
 .icon-card:hover { border-color: var(--accent); transform: translateY(-1px); }
 .icon-card span { font-size: 11px; color: var(--muted); max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.icon-packs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.ic-pill-n { font-size: 10.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .icon-pager { display: flex; justify-content: center; gap: 10px; margin-top: 22px; }
 .icon-pager[hidden] { display: none; }
+.cdn-ctl[aria-disabled="true"] { opacity: .45; }
 .icon-dlg {
   width: min(560px, calc(100% - 24px)); border: 1px solid var(--line); border-radius: 14px;
   background: var(--panel); color: var(--fg); padding: 18px;
@@ -109,6 +136,7 @@ ${shellHead(CDN_STYLE_LINK)}
 .icon-tile.dark { background: #0d0f12; color: #f3f4f6; }
 .icon-dlg pre { background: var(--code-bg); color: var(--code-fg); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; font-size: 11.5px; overflow-x: auto; margin: 8px 0; font-family: var(--mono); }
 .icon-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; align-items: center; }
+.icon-actions [hidden] { display: none; }
 .icon-status { font-size: 12px; color: var(--ok-fg); }
 </style>
 </head>
@@ -117,13 +145,15 @@ ${nav("icons")}
 ${componentsSubnav("icons", counts)}
 <main class="cdn-wrap">
   <h1>Icons Browser</h1>
-  <p class="cdn-lead">Rendered 100% offline from the cached <code>lucide.min.js</code>${lucideVer ? ` (v${esc(lucideVer)})` : ""} bundle. Click any icon to copy raw SVG, React JSX, or HTML. The offline import map also serves <code>@phosphor-icons/react</code>${phosphorVer ? ` (${esc(phosphorVer)})` : ""} and <code>@remixicon/react</code>${remixVer ? ` (${esc(remixVer)})` : ""}.</p>
+  <p class="cdn-lead">${packs.length} icon packs rendered 100% offline: Lucide from the cached <code>lucide.min.js</code>${lucideVer ? ` (v${esc(lucideVer)})` : ""}${otherPacks ? `, plus ${otherPacks} baked to local SVG data at build time` : ""}. Click any icon to copy raw SVG or the React import.</p>
 
-  ${lucideJs ? `
+  ${packs.length ? `
+  <div class="icon-packs" role="group" aria-label="Icon pack">${pills}</div>
   <div class="cdn-bar">
-    <input id="ic-q" type="search" placeholder="Search 1,500+ Lucide icons (arrow, chart, shield, sparkle, user...)" aria-label="Search icons" autocomplete="off">
+    <input id="ic-q" type="search" placeholder="Search icons (arrow, chart, shield, sparkle, user...)" aria-label="Search icons" autocomplete="off">
+    <label class="cdn-ctl" id="ic-variant-wrap" hidden>Style <select id="ic-variant" aria-label="Icon style"></select></label>
     <label class="cdn-ctl">Size <input id="ic-size" type="range" min="16" max="44" value="24"><span id="ic-size-v">24px</span></label>
-    <label class="cdn-ctl">Stroke <input id="ic-stroke" type="range" min="1" max="3" step="0.25" value="2"><span id="ic-stroke-v">2</span></label>
+    <label class="cdn-ctl" id="ic-stroke-wrap">Stroke <input id="ic-stroke" type="range" min="1" max="3" step="0.25" value="2"><span id="ic-stroke-v">2</span></label>
     <label class="cdn-ctl">Color <input id="ic-color" type="color" value="#7c8cff"><button type="button" id="ic-color-reset" class="cdn-btn" style="padding:3px 7px;font-size:11px">Auto</button></label>
   </div>
   <p id="ic-count" class="cdn-count" role="status">Loading icons…</p>
@@ -151,19 +181,23 @@ ${componentsSubnav("icons", counts)}
   </dialog>
 
   <div class="cdn-note">
-    <strong>Additional offline icon sets in <code>/assets/importmap.json</code>:</strong>
-    Import <code>lucide-react</code> or <code>@phosphor-icons/react</code> directly in any browser ES module using the gallery's offline import map on <a href="/assets">Assets &amp; Docs</a>.
+    <strong>Using these icons in code:</strong>
+    Copy SVG works anywhere with no dependency. The React snippet names the upstream package for each pack; <code>lucide-react</code> and <code>@phosphor-icons/react</code> also load offline through the gallery's import map on <a href="/assets">Assets &amp; Docs</a>.
   </div>
 
-  <script src="${esc(lucideJs)}"></script>
+  ${lucideJs ? `<script src="${esc(lucideJs)}"></script>` : ""}
   <script>
   (function(){
+    var PACKS = ${configJson};
     var grid = document.getElementById('ic-grid');
     var qEl = document.getElementById('ic-q');
     var sizeEl = document.getElementById('ic-size');
     var sizeV = document.getElementById('ic-size-v');
     var strokeEl = document.getElementById('ic-stroke');
     var strokeV = document.getElementById('ic-stroke-v');
+    var strokeWrap = document.getElementById('ic-stroke-wrap');
+    var variantEl = document.getElementById('ic-variant');
+    var variantWrap = document.getElementById('ic-variant-wrap');
     var colorEl = document.getElementById('ic-color');
     var colorReset = document.getElementById('ic-color-reset');
     var countEl = document.getElementById('ic-count');
@@ -175,11 +209,17 @@ ${componentsSubnav("icons", counts)}
     var tileDark = document.getElementById('ic-tile-dark');
     var codeEl = document.getElementById('ic-code');
     var statusEl = document.getElementById('ic-status');
+    var htmlBtn = document.getElementById('ic-copy-html');
+    var pills = Array.prototype.slice.call(document.querySelectorAll('[data-pack]'));
 
     var customColor = '';
     var PAGE = 120;
     var shown = PAGE;
     var rendered = 0;
+    var pack = PACKS[0];
+    var variant = pack.variants[0];
+    var data = {};      // packId -> { variantId: [{ name, inner, search }] }
+    var loading = {};   // packId -> Promise
     var allIcons = [];
     var filtered = [];
     var selected = null;
@@ -187,25 +227,52 @@ ${componentsSubnav("icons", counts)}
     function toKebab(name) {
       return name.replace(/([a-z0-9])([A-Z])/g, '$1-$2').replace(/([A-Z])([A-Z][a-z])/g, '$1-$2').toLowerCase();
     }
-    function buildSvg(def, size, stroke, color) {
-      var attrs = {
-        xmlns: 'http://www.w3.org/2000/svg',
-        width: size,
-        height: size,
-        viewBox: '0 0 24 24',
-        fill: 'none',
-        stroke: color || 'currentColor',
-        'stroke-width': stroke,
-        'stroke-linecap': 'round',
-        'stroke-linejoin': 'round'
-      };
-      var head = Object.keys(attrs).map(function(k){ return k + '="' + attrs[k] + '"'; }).join(' ');
-      var inner = (Array.isArray(def) ? def : []).map(function(node){
-        var tag = node[0], a = node[1] || {};
-        var aStr = Object.keys(a).map(function(k){ return k + '="' + String(a[k]).replace(/"/g,'&quot;') + '"'; }).join(' ');
-        return '<' + tag + (aStr ? ' ' + aStr : '') + '/>';
-      }).join('');
-      return '<svg ' + head + '>' + inner + '</svg>';
+    function toPascal(kebab) {
+      return kebab.split('-').filter(Boolean).map(function(w){ return w.charAt(0).toUpperCase() + w.slice(1); }).join('');
+    }
+    function isStroke() { return pack.stroke && !variant.fill; }
+    // Outer <svg> per pack: stroke packs draw with currentColor strokes,
+    // fill packs (Phosphor, Radix, Tabler filled) with currentColor fills.
+    function buildSvg(inner, size, stroke, color) {
+      var c = color || 'currentColor';
+      var attrs = isStroke()
+        ? 'fill="none" stroke="' + c + '" stroke-width="' + stroke + '" stroke-linecap="round" stroke-linejoin="round"'
+        : 'fill="' + c + '"';
+      return '<svg xmlns="http://www.w3.org/2000/svg" width="' + size + '" height="' + size + '" viewBox="' + pack.viewBox + '" ' + attrs + '>' + inner + '</svg>';
+    }
+    function rows(list) {
+      return list.map(function(r){ return { name: r[0], inner: r[1], search: (r[0] + ' ' + r[0].replace(/-/g, ' ')).toLowerCase() }; });
+    }
+    function lucideRows() {
+      if (!window.lucide || !window.lucide.icons) return null;
+      return Object.keys(window.lucide.icons).sort().map(function(name){
+        var inner = window.lucide.icons[name].map(function(node){
+          var a = node[1] || {};
+          return '<' + node[0] + Object.keys(a).map(function(k){ return ' ' + k + '="' + String(a[k]).replace(/"/g, '&quot;') + '"'; }).join('') + '/>';
+        }).join('');
+        return [toKebab(name), inner];
+      });
+    }
+    function load(p) {
+      if (data[p.id]) return Promise.resolve(data[p.id]);
+      if (loading[p.id]) return loading[p.id];
+      if (p.id === 'lucide') {
+        var lr = lucideRows();
+        if (!lr) return Promise.reject(new Error('Local lucide.min.js did not expose window.lucide.icons.'));
+        data.lucide = { outline: rows(lr) };
+        return Promise.resolve(data.lucide);
+      }
+      var pill = pills.filter(function(b){ return b.dataset.pack === p.id; })[0];
+      loading[p.id] = fetch(pill.getAttribute('data-src')).then(function(r){
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      }).then(function(json){
+        var out = {};
+        Object.keys(json.variants || {}).forEach(function(v){ out[v] = rows(json.variants[v]); });
+        data[p.id] = out;
+        return out;
+      }).finally(function(){ delete loading[p.id]; });
+      return loading[p.id];
     }
 
     function applyIconVars() {
@@ -216,8 +283,11 @@ ${componentsSubnav("icons", counts)}
       grid.style.setProperty('--ic-size', size + 'px');
       grid.style.setProperty('--ic-stroke', String(stroke));
       grid.style.setProperty('--ic-color', customColor || 'currentColor');
+      strokeEl.disabled = !isStroke();
+      strokeWrap.setAttribute('aria-disabled', String(!isStroke()));
     }
 
+    function label() { return pack.name + (pack.variants.length > 1 ? ' ' + variant.label : '') + ' icons'; }
     function render(append) {
       applyIconVars();
       var target = Math.min(filtered.length, shown);
@@ -228,7 +298,9 @@ ${componentsSubnav("icons", counts)}
         var btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'icon-card';
-        btn.innerHTML = buildSvg(ic.def, 24, 2, '') + '<span>' + ic.kebab + '</span>';
+        btn.innerHTML = buildSvg(ic.inner, 24, pack.strokeWidth || 2, '') + '<span></span>';
+        btn.lastChild.textContent = ic.name;
+        btn.title = ic.name;
         btn.dataset.idx = String(i);
         frag.appendChild(btn);
       }
@@ -236,8 +308,8 @@ ${componentsSubnav("icons", counts)}
       else grid.appendChild(frag);
       rendered = target;
       countEl.textContent = filtered.length === allIcons.length
-        ? allIcons.length + ' Lucide icons'
-        : filtered.length + ' of ' + allIcons.length + ' Lucide icons';
+        ? allIcons.length + ' ' + label()
+        : filtered.length + ' of ' + allIcons.length + ' ' + label();
       pagerEl.hidden = filtered.length <= shown;
       if (filtered.length > shown) {
         moreBtn.textContent = 'Show ' + Math.min(PAGE, filtered.length - shown) + ' more (' + (filtered.length - shown) + ' left)';
@@ -253,28 +325,64 @@ ${componentsSubnav("icons", counts)}
       render();
     }
 
+    function syncUrl() {
+      var sp = new URLSearchParams(location.search);
+      if (pack.id === PACKS[0].id) sp.delete('pack'); else sp.set('pack', pack.id);
+      if (variant.id === pack.variants[0].id) sp.delete('style'); else sp.set('style', variant.id);
+      var qs = sp.toString();
+      history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
+    }
+
+    function selectPack(id, variantId) {
+      var next = PACKS.filter(function(p){ return p.id === id; })[0] || PACKS[0];
+      pack = next;
+      variant = pack.variants.filter(function(v){ return v.id === variantId; })[0] || pack.variants[0];
+      pills.forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.pack === pack.id)); });
+      variantEl.replaceChildren.apply(variantEl, pack.variants.map(function(v){
+        var o = document.createElement('option'); o.value = v.id; o.textContent = v.label; o.selected = v.id === variant.id; return o;
+      }));
+      variantWrap.hidden = pack.variants.length < 2;
+      if (pack.strokeWidth) { strokeEl.value = String(pack.strokeWidth); }
+      syncUrl();
+      countEl.textContent = 'Loading ' + pack.name + ' icons…';
+      var want = pack;
+      load(pack).then(function(d){
+        if (want !== pack) return;
+        allIcons = d[variant.id] || [];
+        filter(true);
+      }).catch(function(err){
+        if (want !== pack) return;
+        allIcons = []; filtered = [];
+        grid.replaceChildren();
+        countEl.textContent = 'Could not load ' + pack.name + ': ' + err.message;
+      });
+    }
+
     function openIcon(ic) {
       selected = ic;
       var size = Number(sizeEl.value);
       var stroke = Number(strokeEl.value);
-      dlgTitle.textContent = ic.name + ' (' + ic.kebab + ')';
-      tileLight.innerHTML = buildSvg(ic.def, 40, stroke, customColor);
-      tileDark.innerHTML = buildSvg(ic.def, 40, stroke, customColor);
-      codeEl.textContent = 'import { ' + ic.name + ' } from "lucide-react";\\n<' + ic.name + ' size={' + size + '} strokeWidth={' + stroke + '}' + (customColor ? ' color="' + customColor + '"' : '') + ' />';
+      var refName = ic.name + variant.suffix;
+      dlgTitle.textContent = pack.name + ': ' + refName;
+      tileLight.innerHTML = buildSvg(ic.inner, 40, stroke, customColor);
+      tileDark.innerHTML = buildSvg(ic.inner, 40, stroke, customColor);
+      var comp = toPascal(ic.name);
+      codeEl.textContent = (variant.jsx.import + '\\n' + variant.jsx.tag).replace(/Zzname/g, comp);
+      htmlBtn.hidden = pack.id !== 'lucide';
       var mcpIc = document.getElementById('ic-send-mcp');
       if (mcpIc) {
-        mcpIc.setAttribute('data-mcp-ref', 'designer:icon:lucide:' + ic.kebab);
-        mcpIc.setAttribute('data-mcp-label', 'Lucide Icon: ' + ic.name);
+        mcpIc.setAttribute('data-mcp-ref', 'designer:icon:' + pack.id + ':' + refName);
+        mcpIc.setAttribute('data-mcp-label', pack.name + ' Icon: ' + refName);
         if (window.DesignerMCP) window.DesignerMCP.syncButtons();
       }
       statusEl.textContent = '';
       dlg.showModal();
     }
 
-    async function copyText(text, label) {
+    async function copyText(text, what) {
       try {
         await navigator.clipboard.writeText(text);
-        statusEl.textContent = label + ' copied';
+        statusEl.textContent = what + ' copied';
       } catch (e) {
         statusEl.textContent = 'Clipboard unavailable';
       }
@@ -286,18 +394,20 @@ ${componentsSubnav("icons", counts)}
       var ic = filtered[Number(card.dataset.idx)];
       if (ic) openIcon(ic);
     });
+    pills.forEach(function(b){ b.addEventListener('click', function(){ selectPack(b.dataset.pack); }); });
+    variantEl.addEventListener('change', function(){ selectPack(pack.id, variantEl.value); });
     document.getElementById('ic-close').addEventListener('click', function(){ dlg.close(); });
     document.getElementById('ic-copy-svg').addEventListener('click', function(){
       if (!selected) return;
-      copyText(buildSvg(selected.def, Number(sizeEl.value), Number(strokeEl.value), customColor), 'SVG');
+      copyText(buildSvg(selected.inner, Number(sizeEl.value), Number(strokeEl.value), customColor), 'SVG');
     });
     document.getElementById('ic-copy-jsx').addEventListener('click', function(){
       if (!selected) return;
       copyText(codeEl.textContent, 'React JSX');
     });
-    document.getElementById('ic-copy-html').addEventListener('click', function(){
+    htmlBtn.addEventListener('click', function(){
       if (!selected) return;
-      copyText('<i data-lucide="' + selected.kebab + '"></i>', 'HTML');
+      copyText('<i data-lucide="' + selected.name + '"></i>', 'HTML');
     });
     var icTimer = 0;
     qEl.addEventListener('input', function(){
@@ -310,15 +420,8 @@ ${componentsSubnav("icons", counts)}
     colorReset.addEventListener('click', function(){ customColor = ''; applyIconVars(); });
     moreBtn.addEventListener('click', function(){ shown += PAGE; render(true); });
 
-    if (window.lucide && window.lucide.icons) {
-      allIcons = Object.keys(window.lucide.icons).sort().map(function(name){
-        var kebab = toKebab(name);
-        return { name: name, kebab: kebab, def: window.lucide.icons[name], search: (name + ' ' + kebab.replace(/-/g, ' ')).toLowerCase() };
-      });
-      filter(true);
-    } else {
-      countEl.textContent = 'Local lucide.min.js did not expose window.lucide.icons.';
-    }
+    var initial = new URLSearchParams(location.search);
+    selectPack(initial.get('pack') || PACKS[0].id, initial.get('style'));
   })();
   </script>` : '<p class="cdn-lead">Frontend assets have not been built yet. Run <code>npm run frontend:build</code>.</p>'}
 </main>
@@ -759,19 +862,6 @@ ${componentsSubnav("charts", counts)}
 </html>`;
 }
 
-const BAKED_FONTS = [
-  { family: "Inter", category: "Sans-serif", variable: true, desc: "Clean neo-grotesque UI typeface built for high-legibility screens." },
-  { family: "Archivo", category: "Sans-serif", variable: true, desc: "Grotesque sans-serif built for bold headlines and modernist grids." },
-  { family: "Manrope", category: "Sans-serif", variable: true, desc: "Modern geometric sans-serif with crisp tabular figures." },
-  { family: "Figtree", category: "Sans-serif", variable: true, desc: "Friendly, clean geometric sans for SaaS interfaces." },
-  { family: "Google Sans Flex", category: "Sans-serif", variable: true, desc: "Optical-size variable geometric sans-serif." },
-  { family: "Barlow", category: "Sans-serif", variable: false, desc: "Slightly rounded low-contrast grotesque inspired by California signage." },
-  { family: "Barlow Condensed", category: "Display", variable: false, desc: "Condensed industrial display variant of Barlow." },
-  { family: "Lora", category: "Serif", variable: true, desc: "Well-balanced contemporary editorial serif with calligraphic roots." },
-  { family: "Source Serif 4", category: "Serif", variable: true, desc: "Transitional editorial serif optimized for long-form reading." },
-  { family: "Cormorant Garamond", category: "Serif", variable: true, desc: "High-contrast display serif for luxury and editorial hero titles." },
-  { family: "Caprasimo", category: "Display", variable: false, desc: "Expressive high-contrast soft display serif for posters and heroes." },
-];
 
 /**
  * /components/fonts — Live type specimen tester for all locally baked @fontsource woff2 families.
@@ -779,9 +869,10 @@ const BAKED_FONTS = [
 export function fontsBrowserHtml({ manifest, counts = {} }) {
   const fontsCss = assetUrl(manifest, "fonts/fonts.css");
   const cards = BAKED_FONTS.map((f) => {
-    const fslug = f.family.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+    const fslug = f.slug;
+    const stack = `'${esc(f.family)}', ${fontFallback(f.category)}`;
     return `
-    <article class="font-card" data-cat="${esc(f.category.toLowerCase())}" data-search="${esc(`${f.family} ${f.category} ${f.desc}`.toLowerCase())}">
+    <article class="font-card" data-cat="${esc(f.category.toLowerCase())}" data-fallback="${esc(fontFallback(f.category))}" data-search="${esc(`${f.family} ${f.category} ${f.desc}`.toLowerCase())}">
       <div class="font-head">
         <div>
           <strong>${esc(f.family)}</strong>
@@ -790,12 +881,12 @@ export function fontsBrowserHtml({ manifest, counts = {} }) {
         </div>
         <div style="display:flex;gap:6px;align-items:center">
           <button type="button" class="mcp-send-btn compact" data-mcp-ref="designer:font:${esc(fslug)}" data-mcp-label="Font: ${esc(f.family)}">+ MCP</button>
-          <button type="button" class="cdn-btn font-copy" data-family="${esc(f.family)}">Copy CSS</button>
+          <button type="button" class="cdn-btn font-copy" data-family="${esc(f.family)}" data-fallback="${esc(fontFallback(f.category))}">Copy CSS</button>
         </div>
       </div>
       <p class="font-desc">${esc(f.desc)}</p>
-      <div class="font-sample" style="font-family:'${esc(f.family)}', sans-serif">The quick brown fox jumps over 0123456789</div>
-      <div class="font-charset" style="font-family:'${esc(f.family)}', sans-serif">ABCDEFGHIJKLMNOPQRSTUVWXYZ · abcdefghijklmnopqrstuvwxyz · 0123456789</div>
+      <div class="font-sample" style="font-family:${stack}">The quick brown fox jumps over 0123456789</div>
+      <div class="font-charset" style="font-family:${stack}">ABCDEFGHIJKLMNOPQRSTUVWXYZ · abcdefghijklmnopqrstuvwxyz · 0123456789</div>
     </article>`;
   }).join("");
 
@@ -828,24 +919,30 @@ ${componentsSubnav("fonts", counts)}
   <p class="cdn-lead">${BAKED_FONTS.length} <code>@fontsource</code> webfont families bundled directly as local <code>woff2</code> binaries — zero Google Fonts requests. Include <code>${esc(fontsCss || "/assets/.../starter/fonts/fonts.css")}</code> in any offline prototype.</p>
 
   <div class="cdn-bar">
+    <input id="fn-q" type="search" placeholder="Filter fonts…" aria-label="Filter fonts" autocomplete="off" style="flex:0 1 160px">
     <input id="fn-text" type="text" value="The quick brown fox jumps over 0123456789" placeholder="Type custom specimen text…" aria-label="Specimen text" style="flex:1 1 280px">
     <label class="cdn-ctl">Size <input id="fn-size" type="range" min="16" max="60" value="32"><span id="fn-size-v">32px</span></label>
+    <label class="cdn-ctl"><input id="fn-italic" type="checkbox"> Italic</label>
     <label class="cdn-ctl">Weight
       <select id="fn-weight" aria-label="Font weight">
+        <option value="300">300 Light</option>
         <option value="400" selected>400 Regular</option>
         <option value="500">500 Medium</option>
         <option value="600">600 SemiBold</option>
         <option value="700">700 Bold</option>
+        <option value="800">800 ExtraBold</option>
       </select>
     </label>
     <div style="display:flex;gap:5px" role="group" aria-label="Font category">
       <button type="button" class="cdn-pill" data-fcat="" aria-pressed="true">All</button>
       <button type="button" class="cdn-pill" data-fcat="sans-serif" aria-pressed="false">Sans-serif</button>
       <button type="button" class="cdn-pill" data-fcat="serif" aria-pressed="false">Serif</button>
+      <button type="button" class="cdn-pill" data-fcat="monospace" aria-pressed="false">Monospace</button>
       <button type="button" class="cdn-pill" data-fcat="display" aria-pressed="false">Display</button>
     </div>
   </div>
 
+  <p id="fn-count" class="cdn-count" role="status">${BAKED_FONTS.length} families</p>
   <div class="font-list">${cards}</div>
 </main>
 <script>
@@ -855,6 +952,10 @@ ${componentsSubnav("fonts", counts)}
   var sizeEl = document.getElementById('fn-size');
   var sizeV = document.getElementById('fn-size-v');
   var weightEl = document.getElementById('fn-weight');
+  var italicEl = document.getElementById('fn-italic');
+  var qEl = document.getElementById('fn-q');
+  var countEl = document.getElementById('fn-count');
+  var activeCat = '';
   var samples = [...document.querySelectorAll('.font-sample')];
   var cards = [...document.querySelectorAll('.font-card')];
   var catBtns = [...document.querySelectorAll('[data-fcat]')];
@@ -868,22 +969,35 @@ ${componentsSubnav("fonts", counts)}
       el.textContent = txt;
       el.style.fontSize = sz;
       el.style.fontWeight = wt;
+      el.style.fontStyle = italicEl.checked ? 'italic' : 'normal';
     });
   }
   textEl.addEventListener('input', updateSamples);
   sizeEl.addEventListener('input', updateSamples);
   weightEl.addEventListener('change', updateSamples);
+  italicEl.addEventListener('change', updateSamples);
+  function applyFilter() {
+    var terms = qEl.value.trim().toLowerCase().split(/\\s+/).filter(Boolean);
+    var n = 0;
+    cards.forEach(function(c){
+      var hit = (!activeCat || c.dataset.cat === activeCat) && terms.every(function(t){ return c.dataset.search.indexOf(t) >= 0; });
+      c.hidden = !hit;
+      if (hit) n++;
+    });
+    countEl.textContent = n === cards.length ? cards.length + ' families' : n + ' of ' + cards.length + ' families';
+  }
+  qEl.addEventListener('input', applyFilter);
   catBtns.forEach(function(b){
     b.addEventListener('click', function(){
-      var cat = b.dataset.fcat;
+      activeCat = b.dataset.fcat;
       catBtns.forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
-      cards.forEach(function(c){ c.hidden = Boolean(cat && c.dataset.cat !== cat); });
+      applyFilter();
     });
   });
   document.querySelectorAll('.font-copy').forEach(function(btn){
     btn.addEventListener('click', async function(){
       var fam = btn.dataset.family;
-      var css = '@import "' + FONTS_CSS + '";\\nfont-family: "' + fam + '", sans-serif;';
+      var css = '@import "' + FONTS_CSS + '";\\nfont-family: "' + fam + '", ' + btn.dataset.fallback + ';';
       try {
         await navigator.clipboard.writeText(css);
         var orig = btn.textContent;

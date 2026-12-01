@@ -57,9 +57,9 @@ local cache and built frontend with zero outbound network calls:
 | `/refero-styles` and `/refero-styles/style/:uuid` | 788 Refero Styles: per-site deep design-system profiles with named color tokens, surfaces, component CSS recipes, typography with substitutes, dos/donts, mirrored SVG/WebP assets (`/refero-styles/asset/:file`), Refero-authored `DESIGN.md`, and cross-link back to `/design/:id`; `/api/refero-styles*` serves JSON |
 | `/components` and `/api/components-hub.json` | Unified Components Hub: **2,035 components across 25 libraries** with explicit Library, Stack, and Live/Docs badges, library filter bar (GradientDeck AI, shadcn/ui, ReUI, HeroUI v3, Mantine, daisyUI, HyperUI, Base UI, plus all 16 UI kits), stack filter, and cross-library spotlight; initial SSR renders the 110 GradientDeck AI + Slopstrap cards with thumbnails |
 | `/components/compare` and `/components/compare/:slug` | Cross-Library Component Comparator: **49 canonical generic UI primitives** (Button, Dialog, Tabs, Accordion, Table, Card, Input, Select, Tooltip, Badge, Alert, Drawer, etc.) with an interactive Library Switcher tab bar framing live offline previews and docs side by side |
-| `/components/icons` | Offline Icons Browser: searchable 1,500+ Lucide icons rendered directly from cached `lucide.min.js` with size/stroke/color sliders and one-click Copy SVG, React JSX, and HTML |
+| `/components/icons` | Offline Icons Browser: five packs (Lucide from cached `lucide.min.js`; Tabler, Phosphor, Hugeicons, Radix baked to `/assets/<v>/icons/<pack>.json` by `frontend/icon-packs.mjs`, lazy-loaded per pack, `?pack=` / `?style=` URL sync) with size/stroke/color sliders and one-click Copy SVG and React JSX. Pack metadata lives once in `scripts/lib/icon-packs.mjs`, shared with `design_resolve` |
 | `/components/charts` | Offline Charts & Data Viz showcase: live interactive Chart.js, Apache ECharts, ApexCharts, D3.js, and Tabulator Data Grid examples powered by local `/assets/.../starter/vendor/` bundles with copyable embed snippets |
-| `/components/fonts` | Offline Local Fonts specimen tester: live editable previewer for all 11 baked `@fontsource` woff2 families (`fonts.css`) with size/weight controls and copyable CSS |
+| `/components/fonts` | Offline Local Fonts specimen tester: live editable previewer for every baked `@fontsource` woff2 family (`fonts.css`; list in `scripts/lib/fonts.mjs`, shared with `design_resolve`) with search, category, size/weight/italic controls and copyable CSS |
 | `/component/:slug` | Individual GradientDeck AI (109) or Slopstrap (1) component detail page: live preview iframe + full TSX/HTML source per variant |
 | `/reui` and `/reui/:category` | 1,264 ReUI components in 87 categories: live previews, Radix + Base UI TSX |
 | `/heroui`, `/heroui/component/:slug`, `/heroui/guide/:slug`, `/heroui/preview/:slug` | 73 HeroUI v3 components (baked `@heroui/react` docs), 16 guides, oklch theme variables, per-component `@heroui/styles` CSS, plus **73 live offline CSS previews** rendered via `/heroui/css/heroui.min.css` (Light/Dark toggle); `/api/heroui*` serves JSON |
@@ -161,7 +161,7 @@ network requests**:
 - **Cached CDN Visual Browsers (`scripts/lib/cdn-ui.mjs`, `scripts/lib/heroui-preview.mjs`)**:
   The frontend build already bakes `lucide.min.js` (1,500+ icons),
   `chart.umd.min.js`, `echarts.min.js`, `apexcharts.min.js`, `d3.min.js`,
-  `tabulator.min.js`, 11 `@fontsource` woff2 families (`fonts.css`), and
+  `tabulator.min.js`, the `@fontsource` woff2 families (`fonts.css`), and
   `bake/heroui/styles/heroui.min.css` locally. `/components/icons`,
   `/components/charts`, `/components/fonts`, and `/heroui/preview/:slug` turn
   those already-cached bytes into live offline pickers with zero new build

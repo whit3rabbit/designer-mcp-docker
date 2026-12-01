@@ -263,6 +263,24 @@ try {
   assert.match(await page.evaluate(() => navigator.clipboard.readText()), /<svg /);
   await page.keyboard.press("Escape");
 
+  // Baked icon packs load lazily from /assets/<v>/icons/<pack>.json.
+  await page.locator('[data-pack="tabler"]').click();
+  await expect(page.locator("#ic-count")).toContainText(/of 5\d{3} Tabler Outline icons/);
+  await page.locator("#ic-variant").selectOption("filled");
+  await expect(page.locator("#ic-count")).toContainText(/Tabler Filled icons/);
+  await page.locator('[data-pack="phosphor"]').click();
+  await page.locator("#ic-q").fill("house");
+  await expect(page.locator("#ic-count")).toContainText(/Phosphor Regular icons/);
+  await page.locator("#ic-grid .icon-card").first().click();
+  await expect(page.locator("#ic-code")).toContainText("@phosphor-icons/react");
+  await page.locator("#ic-copy-svg").click();
+  assert.match(await page.evaluate(() => navigator.clipboard.readText()), /viewBox="0 0 256 256" fill=/);
+  await page.keyboard.press("Escape");
+  for (const id of ["hugeicons", "radix"]) {
+    await page.locator(`[data-pack="${id}"]`).click();
+    await expect(page.locator("#ic-grid .icon-card svg").first()).toBeVisible();
+  }
+
   // Offline CDN Charts & Data Viz
   await page.goto(origin + "/components/charts");
   await expect.poll(() => page.locator("#viz-chartjs").evaluate((c) => Boolean(window.Chart?.getChart(c)))).toBe(true);
@@ -305,8 +323,18 @@ try {
 
   // Offline Local Fonts Specimen Tester
   await page.goto(origin + "/components/fonts");
-  await expect(page.locator(".font-card")).toHaveCount(11);
-  await checkFonts(page, ["Inter", "Archivo", "Lora"]);
+  await expect(page.locator(".font-card")).toHaveCount(23);
+  await checkFonts(page, ["Inter", "Archivo", "Lora", "Geist", "Fraunces", "Instrument Serif", "JetBrains Mono", "IBM Plex Mono", "Bricolage Grotesque"]);
+  // checkFonts skips unregistered families; here every card must ship a face.
+  await expect.poll(() => page.evaluate(() => {
+    const names = [...document.querySelectorAll(".font-card .font-copy")].map((b) => b.dataset.family);
+    return names.filter((name) => ![...document.fonts].some((face) => face.family.replace(/^["']|["']$/g, "") === name));
+  }), { message: "Every listed font family registers a local @font-face" }).toEqual([]);
+  await page.locator('[data-fcat="monospace"]').click();
+  await expect(page.locator(".font-card:visible")).toHaveCount(3);
+  await page.locator("#fn-q").fill("plex");
+  await expect(page.locator(".font-card:visible")).toHaveCount(1);
+  await expect(page.locator("#fn-count")).toContainText("1 of 23 families");
 
   // Starters Hub & Refero Styles cross-link fix
   await page.goto(origin + "/starters");

@@ -2645,11 +2645,17 @@ async function resolveOneRef(rawRef) {
       };
     }
     case "icon": {
-      const pascal = parsed.id
-        .split("-")
-        .filter(Boolean)
-        .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
-        .join("");
+      const { iconPack, ICON_PACKS } = await import("./icon-packs.mjs");
+      const pack = iconPack(parsed.set);
+      if (!pack) {
+        return {
+          ref: parsed.ref,
+          kind: parsed.kind,
+          found: false,
+          error: `Unknown icon set "${parsed.set}". Known sets: ${ICON_PACKS.map((p) => p.id).join(", ")}.`,
+        };
+      }
+      const snippet = pack.jsx(parsed.id);
       return {
         ref: parsed.ref,
         kind: parsed.kind,
@@ -2658,29 +2664,37 @@ async function resolveOneRef(rawRef) {
         nextTools: LEGACY_TOOLS_MODE ? ["design_asset_importmap"] : ["design_assets"],
         data: {
           set: parsed.set,
+          pack: pack.name,
+          package: pack.react,
+          license: pack.license,
           kebab: parsed.id,
-          component: pascal,
-          reactImport: `import { ${pascal} } from "lucide-react";`,
-          jsx: `<${pascal} size={20} strokeWidth={2} />`,
-          html: `<i data-lucide="${parsed.id}"></i>`,
+          component: snippet.component,
+          reactImport: snippet.import,
+          jsx: snippet.tag,
+          ...(pack.id === "lucide" ? { html: `<i data-lucide="${parsed.id}"></i>` } : {}),
+          galleryRoute: `/components/icons?pack=${pack.id}`,
         },
       };
     }
     case "font": {
-      const family = parsed.id
+      const { bakedFont, fontFallback } = await import("./fonts.mjs");
+      const baked = bakedFont(parsed.id);
+      // Unknown slugs keep the old title-case guess and say so.
+      const family = baked?.family ?? parsed.id
         .split("-")
         .map((w) => (w === "4" ? "4" : w.charAt(0).toUpperCase() + w.slice(1)))
         .join(" ");
       return {
         ref: parsed.ref,
         kind: parsed.kind,
-        found: true,
+        found: Boolean(baked),
         name: family,
         nextTools: LEGACY_TOOLS_MODE ? ["design_asset_list"] : ["design_assets"],
         data: {
           slug: parsed.id,
           family,
-          css: `font-family: "${family}", sans-serif;`,
+          ...(baked ? { category: baked.category, variable: baked.variable } : { matchedBy: "guess: slug is not a baked font" }),
+          css: `font-family: "${family}", ${fontFallback(baked?.category)};`,
           note: "Bundled offline in /assets/<version>/starter/fonts/fonts.css via @fontsource.",
         },
       };
