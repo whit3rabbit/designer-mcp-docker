@@ -112,7 +112,7 @@ import {
 } from "./lib/ui.mjs";
 import { buildUnifiedDesignsIndex } from "./lib/designs-index.mjs";
 import { unifiedDesignsHtml } from "./lib/designs-ui.mjs";
-import { buildUnifiedComponentsHub } from "./lib/components-index.mjs";
+import { buildUnifiedComponentsHub, loadComponentRecords } from "./lib/components-index.mjs";
 import { unifiedComponentsHtml, compareIndexHtml, compareConceptHtml } from "./lib/components-ui.mjs";
 import { iconsBrowserHtml, chartsBrowserHtml, fontsBrowserHtml } from "./lib/cdn-ui.mjs";
 import { heroUiPreviewDocument, listHeroUiPreviewSlugs } from "./lib/heroui-preview.mjs";
@@ -1297,6 +1297,7 @@ document.getElementById('copy-theme').addEventListener('click', async () => {
   // 12b. Unified Components Hub, Cross-Library Comparator, and Offline CDN Browsers (reusing uikitCatalogMap)
   const componentsHub = buildUnifiedComponentsHub({
     componentsIndex: compIndex,
+    componentRecords: await loadComponentRecords(compIndex, readComponent),
     reuiIndex,
     herouiCatalog: heroUiCatalog,
     mantineCatalog,

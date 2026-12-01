@@ -183,7 +183,7 @@ five concrete ways:
      `designer:component:<slug>[:<variant>]`, `designer:heroui:<slug>`,
      `designer:mantine:<slug>`, `designer:daisyui:<slug>[?theme=<t>]`,
      `designer:baseui:<slug>`, `designer:uikit:<kit>:<slug>`,
-     `designer:tailwind:<shadcn|hyperui>:<group>`,
+     `designer:tailwind:<shadcn|hyperui>:<group>[:<variant>]`,
      `designer:preset:<kind>:<id>`, `designer:reui:<cat>[:<item>]`,
      `designer:dashboard:<slug>`, `designer:compare:<concept>`,
      `designer:icon:<set>:<name>`, `designer:font:<slug>`,

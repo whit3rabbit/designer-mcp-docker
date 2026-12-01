@@ -234,8 +234,18 @@ export function hubItemRef(item) {
   return null;
 }
 
+// Full GradientDeck records keyed by slug. The index rows carry no source
+// code, and frontend.previewPath checks a fingerprint over that code so a
+// stale build never previews changed source: it needs the full variant.
+export async function loadComponentRecords(componentsIndex, readComponent) {
+  const rows = (componentsIndex?.components || []).filter((c) => c.slug !== "slopstrap");
+  const pairs = await Promise.all(rows.map(async (c) => [c.slug, await readComponent(c.slug).catch(() => null)]));
+  return new Map(pairs.filter(([, rec]) => rec));
+}
+
 export function buildUnifiedComponentsHub({
   componentsIndex = null,
+  componentRecords = new Map(),
   reuiIndex = null,
   herouiCatalog = null,
   mantineCatalog = null,
@@ -288,8 +298,9 @@ export function buildUnifiedComponentsHub({
     for (const c of gdList) {
       const name = c.breadcrumb?.split("/").at(-1)?.trim() || c.title || c.name || c.slug;
       const v0 = c.variants?.[0];
+      const full0 = componentRecords.get(c.slug)?.variants?.find((v) => v.id === v0?.id) || v0;
       const thumb = v0 && frontend?.thumbnailPath ? frontend.thumbnailPath(c.slug, v0.id) : null;
-      const previewUrl = v0 && frontend?.previewPath ? frontend.previewPath(c.slug, v0) : null;
+      const previewUrl = v0 && frontend?.previewPath ? frontend.previewPath(c.slug, full0) : null;
       const item = {
         id: `gradientdeck:${c.slug}`,
         lib: "gradientdeck",

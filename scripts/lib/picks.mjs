@@ -39,7 +39,7 @@ export function picksFilePath() {
  *   - designer:daisyui:<slug>[?theme=<theme>]
  *   - designer:baseui:<slug>
  *   - designer:uikit:<kit>:<slug>
- *   - designer:tailwind:<shadcn|hyperui>:<group>
+ *   - designer:tailwind:<shadcn|hyperui>:<group>[:<variant>]
  *   - designer:preset:<presetKind>:<id>
  *   - designer:reui:<category>[:<item>]
  *   - designer:compare:<concept>
@@ -140,9 +140,16 @@ export function parseDesignerRef(raw) {
 
     case "tailwind": {
       // Gallery routes /tailwind/<source>/<group>; only these two sources exist.
-      if (rest.length !== 2 || !["shadcn", "hyperui"].includes(rest[0])) return null;
-      const [source, id] = rest;
-      return { kind, source, id, ref: `designer:tailwind:${source}:${id}` };
+      // An optional third part names one example in the group.
+      if (rest.length < 2 || rest.length > 3 || !["shadcn", "hyperui"].includes(rest[0])) return null;
+      const [source, id, variant] = rest;
+      return {
+        kind,
+        source,
+        id,
+        ...(variant ? { variant } : {}),
+        ref: variant ? `designer:tailwind:${source}:${id}:${variant}` : `designer:tailwind:${source}:${id}`,
+      };
     }
 
     case "preset": {

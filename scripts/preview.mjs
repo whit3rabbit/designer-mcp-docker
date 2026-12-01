@@ -151,7 +151,7 @@ import {
 import { readPicks, addPick, removePick, clearPicks, picksFilePath } from "./lib/picks.mjs";
 import { buildUnifiedDesignsIndex } from "./lib/designs-index.mjs";
 import { unifiedDesignsHtml } from "./lib/designs-ui.mjs";
-import { buildUnifiedComponentsHub } from "./lib/components-index.mjs";
+import { buildUnifiedComponentsHub, loadComponentRecords } from "./lib/components-index.mjs";
 import { unifiedComponentsHtml, compareIndexHtml, compareConceptHtml } from "./lib/components-ui.mjs";
 import { iconsBrowserHtml, chartsBrowserHtml, fontsBrowserHtml } from "./lib/cdn-ui.mjs";
 import { heroUiPreviewDocument } from "./lib/heroui-preview.mjs";
@@ -459,8 +459,10 @@ async function getComponentsHub() {
   for (const [kit, cat] of loadedKits) {
     if (cat) uikitCatalogs.set(kit, cat);
   }
+  const componentRecords = await loadComponentRecords(componentsIndex, readComponent);
   componentsHubCache = buildUnifiedComponentsHub({
     componentsIndex,
+    componentRecords,
     reuiIndex,
     herouiCatalog,
     mantineCatalog,

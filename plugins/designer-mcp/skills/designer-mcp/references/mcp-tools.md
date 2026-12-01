@@ -68,7 +68,11 @@ Read offline component docs, guides, or migration guides for `ui-sdk`, `heroui`,
 
 ### `design_kit_code`
 Read component source, CSS, or theme variables for `gradientdeck`, `heroui`, `mantine`, `daisyui`, `reui`, `hyperui`, `shadcn`, or any `uikit`.
-- `kit` (required), `item` (required), `variant?`, `path?`, `kind?` (`source` | `styles` | `theme`), `detail?`, `offset?`, `maxBytes?`.
+- `kit` (required), `item` (required), `variant?`, `path?`, `kind?` (`source` | `styles` | `theme`), `theme?`, `detail?`, `offset?`, `maxBytes?`.
+- `reui`: `item: "<category>"` lists the category's examples and their refs; `item: "<category>:<example>"` with `variant: "radix"` or `"base"` returns that example's code (pageable). Without `variant` both flavors return, which can exceed the reply limit.
+- `heroui` source also returns `example.html`: the gallery's live preview markup, which renders against `@heroui/styles` alone.
+- `daisyui` with `detail: "full"` adds `previewHtml`, a complete themed page (`theme?` picks one of the 35 baked themes).
+- `hyperui`/`shadcn` without `variant` return full example pages while they fit and name the rest in `moreVariants`.
 
 ---
 
@@ -91,3 +95,5 @@ Read or manage the user's queued gallery picks (`action`: `list` | `add` | `remo
 
 ### `design_resolve`
 Resolve any canonical `designer:<kind>:<id>` URI into a compact structured summary + `nextTools` hints.
+- Code-bearing kinds (`component`, `heroui`, `mantine`, `daisyui`, `uikit`, `tailwind`, `reui`) also return `nextCall`: the exact `design_kit_code` call for that pick, including the variant, example, or theme in the ref.
+- `include: "code"` runs `nextCall` and returns its result as `code`, so a pick sent from the gallery becomes working code in one call. If that reply is too large, drop `include` and run `nextCall` with `maxBytes`/`offset`.

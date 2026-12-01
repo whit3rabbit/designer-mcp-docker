@@ -283,9 +283,10 @@ const CORE_TOOLS = [
       type: "object",
       properties: {
         kit: { type: "string", description: "Kit id (gradientdeck, heroui, mantine, daisyui, reui, hyperui, shadcn, or uikit id)." },
-        item: { type: "string", description: "Component slug (or theme name for heroui theme)." },
+        item: { type: "string", description: "Component slug, '<category>:<example>' for reui, or theme name for heroui theme." },
         variant: { type: "string", description: "Variant id (gradientdeck, hyperui, shadcn) or 'radix'/'base' (reui)." },
         path: { type: "string", description: "Relative file path inside a uikit item." },
+        theme: { type: "string", description: "daisyUI theme for the preview page." },
         kind: { type: "string", enum: ["source", "styles", "theme"], description: 'Code kind (default "source").' },
         detail: DETAIL_PROPERTY,
         ...PAGE_PROPERTIES,
@@ -370,6 +371,7 @@ const CORE_TOOLS = [
       type: "object",
       properties: {
         ref: { type: "string", description: "Canonical reference, e.g. designer:opendesign:arc, designer:heroui:button." },
+        include: { type: "string", enum: ["code"], description: "Also run nextCall and return its code." },
       },
       required: ["ref"],
       additionalProperties: false,

@@ -1734,6 +1734,10 @@ async function handleDaisyuiGetComponent(args) {
     example: detail.example || "",
     docs: detail.docs || "",
     livePreview: frontend?.daisyuiPreviewPath?.(detail.slug) != null,
+    // A complete themed page that renders as is next to daisyui.css.
+    ...(full && frontend?.daisyuiPreviewDocument && {
+      previewHtml: frontend.daisyuiPreviewDocument(detail.slug, args.theme) || null,
+    }),
   };
 }
 
@@ -2343,6 +2347,12 @@ async function galleryPicksRequest(method, suffix = "", body = null) {
   }
 }
 
+// The exact follow-up call that returns runnable code for a ref. Legacy mode
+// has no design_kit_code, so it keeps the bare nextTools names only.
+function kitCodeCall(args) {
+  return LEGACY_TOOLS_MODE ? undefined : { tool: "design_kit_code", args };
+}
+
 async function resolveOneRef(rawRef) {
   const parsed = parseDesignerRef(rawRef);
   if (!parsed) {
@@ -2417,12 +2427,17 @@ async function resolveOneRef(rawRef) {
     case "component": {
       const comp = await readComponent(parsed.id);
       if (!comp) return { ref: parsed.ref, kind: parsed.kind, found: false, error: "Component not found in cache" };
+      const ids = (comp.variants || []).map((v) => v.id);
+      if (parsed.variant && !ids.includes(parsed.variant)) {
+        return { ref: parsed.ref, kind: parsed.kind, found: false, error: `Variant ${parsed.variant} not found. Variants: ${ids.join(", ")}` };
+      }
       return {
         ref: parsed.ref,
         kind: parsed.kind,
         found: true,
         name: comp.title || comp.name || parsed.id,
         nextTools: LEGACY_TOOLS_MODE ? ["design_component_code", "design_component_get"] : ["design_kit_code"],
+        nextCall: kitCodeCall({ kit: "gradientdeck", item: comp.slug, variant: parsed.variant || ids[0] }),
         data: {
           slug: comp.slug,
           category: comp.category || null,
@@ -2445,6 +2460,7 @@ async function resolveOneRef(rawRef) {
         nextTools: LEGACY_TOOLS_MODE
           ? ["design_heroui_get_docs", "design_heroui_get_styles", "design_heroui_get_source"]
           : ["design_kit_docs", "design_kit_code"],
+        nextCall: kitCodeCall({ kit: "heroui", item: hit.slug }),
         data: hit,
       };
     }
@@ -2457,6 +2473,7 @@ async function resolveOneRef(rawRef) {
         found: true,
         name: rec.name || parsed.id,
         nextTools: LEGACY_TOOLS_MODE ? ["design_mantine_get_component"] : ["design_kit_code"],
+        nextCall: kitCodeCall({ kit: "mantine", item: rec.slug }),
         data: {
           slug: rec.slug,
           category: rec.category,
@@ -2474,6 +2491,7 @@ async function resolveOneRef(rawRef) {
         found: true,
         name: rec.name || parsed.id,
         nextTools: LEGACY_TOOLS_MODE ? ["design_daisyui_get_component"] : ["design_kit_code"],
+        nextCall: kitCodeCall({ kit: "daisyui", item: rec.slug, detail: "full", ...(parsed.theme && { theme: parsed.theme }) }),
         data: {
           slug: rec.slug,
           group: rec.group || null,
@@ -2506,6 +2524,7 @@ async function resolveOneRef(rawRef) {
         found: true,
         name: `${cat.name} — ${item.title || item.slug}`,
         nextTools: LEGACY_TOOLS_MODE ? ["design_uikit_get_docs", "design_uikit_get_source"] : ["design_kit_docs", "design_kit_code"],
+        ...((item.source?.length || item.demo?.length) && { nextCall: kitCodeCall({ kit: parsed.kit, item: item.slug }) }),
         data: {
           kit: parsed.kit,
           slug: item.slug,
@@ -2519,6 +2538,10 @@ async function resolveOneRef(rawRef) {
     case "tailwind": {
       const frontend = await loadFrontendOnce().catch(() => null);
       const group = (frontend?.tailwindGroups?.(parsed.source) || []).find((g) => g.slug === parsed.id);
+      const variantIds = (group?.variants || []).map((v) => v.id);
+      if (group && parsed.variant && !variantIds.includes(parsed.variant)) {
+        return { ref: parsed.ref, kind: parsed.kind, found: false, error: `Variant ${parsed.variant} not found. Variants: ${variantIds.join(", ")}` };
+      }
       if (!group) {
         return {
           ref: parsed.ref,
@@ -2535,6 +2558,8 @@ async function resolveOneRef(rawRef) {
         found: true,
         name: `${parsed.source === "shadcn" ? "shadcn/ui" : "HyperUI"} — ${group.name || group.slug}`,
         nextTools: ["design_kit_code"],
+        // One example per call: whole HyperUI groups run past the reply limit.
+        nextCall: kitCodeCall({ kit: parsed.source, item: group.slug, variant: parsed.variant || variantIds[0] }),
         data: {
           kit: parsed.source,
           slug: group.slug,
@@ -2559,18 +2584,27 @@ async function resolveOneRef(rawRef) {
     case "reui": {
       const cat = await readReuiCategory(parsed.category);
       if (!cat) return { ref: parsed.ref, kind: parsed.kind, found: false, error: `ReUI category ${parsed.category} not found` };
+      const example = parsed.item ? (cat.items || []).find((i) => i.name === parsed.item) : null;
+      if (parsed.item && !example) {
+        return { ref: parsed.ref, kind: parsed.kind, found: false, error: `ReUI example ${parsed.item} not found in ${parsed.category}` };
+      }
       return {
         ref: parsed.ref,
         kind: parsed.kind,
         found: true,
-        name: `ReUI — ${cat.label || parsed.category}`,
-        nextTools: [],
+        name: example ? `ReUI — ${cat.label || parsed.category} — ${example.label || example.name}` : `ReUI — ${cat.label || parsed.category}`,
+        nextTools: ["design_kit_code"],
+        nextCall: kitCodeCall(example
+          ? { kit: "reui", item: `${parsed.category}:${example.name}`, variant: "radix" }
+          : { kit: "reui", item: parsed.category }),
         data: {
           category: parsed.category,
           description: cat.description || "",
           count: (cat.items || []).length,
           galleryRoute: `/reui/${parsed.category}`,
-          items: (cat.items || []).slice(0, 15).map((i) => ({ name: i.name, label: i.label || i.title })),
+          ...(example
+            ? { example: { name: example.name, label: example.label, title: example.title } }
+            : { items: (cat.items || []).slice(0, 15).map((i) => ({ name: i.name, label: i.label || i.title })) }),
         },
       };
     }
@@ -2793,7 +2827,14 @@ async function handlePicks(args) {
 
 async function handleResolve(args) {
   const ref = asString(args.ref, "ref");
-  return resolveOneRef(ref);
+  const include = asEnum(args.include, "include", ["code"]);
+  const result = await resolveOneRef(ref);
+  // include: "code" runs nextCall in place, so a pasted pick yields working
+  // code in one call. The reply-size guard still applies to the whole reply.
+  if (include === "code" && result.found && result.nextCall) {
+    result.code = await handleKitCode(result.nextCall.args);
+  }
+  return result;
 }
 
 // ------------------------------------------------ consolidated v2 handlers
@@ -2836,6 +2877,7 @@ async function getUnifiedComponentsHub() {
   const uikitCatalogs = new Map(uikitEntries.filter(([, c]) => c));
   cachedComponentsHub = componentsIndexMod.buildUnifiedComponentsHub({
     componentsIndex: compIdx,
+    componentRecords: await componentsIndexMod.loadComponentRecords(compIdx, readComponent),
     reuiIndex: reuiIdx,
     herouiCatalog: heroCat,
     mantineCatalog: mantineCat,
@@ -2846,6 +2888,8 @@ async function getUnifiedComponentsHub() {
     tailwindShadcn: frontend?.tailwindGroups?.("shadcn") || [],
     tailwindHyperui: frontend?.tailwindGroups?.("hyperui") || [],
     slopstrap: frontend?.publicManifest?.slopstrap || null,
+    // Without it every frontend-backed preview flag reads false over MCP.
+    frontend,
   });
   return cachedComponentsHub;
 }
@@ -3380,6 +3424,51 @@ async function handleKitDocs(args = {}) {
   throw new Error(`No markdown docs endpoint for kit '${kit}'. Try ui-sdk, heroui, baseui, or a uikit id (chakra, mui, antd, etc.), or use design_kit_code for component source.`);
 }
 
+// ReUI code is per example. A whole category ran past the reply limit for 20
+// of 87 categories, so without an example name this lists the examples and
+// their refs, and one example's code is read with item "<category>:<name>".
+async function reuiKitCode(item, args) {
+  const [category, name] = item.split(/[:/]/, 2);
+  const cat = await readReuiCategory(category);
+  if (!cat) throw new Error(`Unknown ReUI category '${category}'. Run design_kit_list with kit:'reui'.`);
+  const variant = asEnum(args.variant, "variant", ["radix", "base"]);
+  if (!name) {
+    return {
+      kit: "reui",
+      slug: cat.slug,
+      label: cat.label,
+      description: cat.description,
+      count: (cat.items || []).length,
+      examples: (cat.items || []).map((it) => ({
+        name: it.name,
+        label: it.label,
+        title: it.title,
+        ref: `designer:reui:${cat.slug}:${it.name}`,
+      })),
+      hint: `Read one example with item: "${cat.slug}:<name>" and variant: "radix" or "base".`,
+    };
+  }
+  const hit = (cat.items || []).find((it) => it.name === name);
+  if (!hit) {
+    throw new Error(`Unknown ReUI example '${name}' in '${cat.slug}'. Examples: ${(cat.items || []).map((it) => it.name).join(", ")}.`);
+  }
+  const head = {
+    kit: "reui",
+    category: cat.slug,
+    name: hit.name,
+    label: hit.label,
+    title: hit.title,
+    description: hit.description,
+    ref: `designer:reui:${cat.slug}:${hit.name}`,
+  };
+  if (!variant) return { ...head, radixCode: hit.radixCode, baseCode: hit.baseCode };
+  const code = (variant === "base" ? hit.baseCode : hit.radixCode) || "";
+  const page = args.offset !== undefined || args.maxBytes !== undefined
+    ? pageText(code, pageArgs(args))
+    : { content: code };
+  return { ...head, variant, ...page };
+}
+
 async function handleKitCode(args = {}) {
   const kit = normalizeKitId(asString(args.kit, "kit"));
   const item = asString(args.item, "item");
@@ -3392,18 +3481,21 @@ async function handleKitCode(args = {}) {
   if (kit === "heroui") {
     if (kind === "styles") return handleHeroUiGetStyles({ component: item });
     if (kind === "theme") return handleHeroUiGetThemeVariables({ theme: item });
-    return handleHeroUiGetSource({ component: item });
+    // The package source is library internals. The gallery's live preview
+    // markup is the usage example that renders against @heroui/styles alone.
+    const source = await handleHeroUiGetSource({ component: item });
+    const { heroUiPreviewExample } = await import("./heroui-preview.mjs");
+    const example = heroUiPreviewExample(String(item).toLowerCase());
+    return example
+      ? { ...source, example: { html: example, css: "@heroui/styles (offline: /heroui/css/heroui.min.css)", preview: `/heroui/preview/${String(item).toLowerCase()}` } }
+      : source;
   }
   if (kit === "mantine") return handleMantineGetComponent({ slug: item });
-  if (kit === "daisyui") return handleDaisyuiGetComponent({ slug: item, detail: args.detail });
+  if (kit === "daisyui") return handleDaisyuiGetComponent({ slug: item, detail: args.detail, theme: args.theme });
   if (UIKIT_IDS.includes(kit)) {
     return handleUikitGetSource({ kit, item, path: args.path, offset: args.offset, maxBytes: args.maxBytes });
   }
-  if (kit === "reui") {
-    const cat = await readReuiCategory(item);
-    if (!cat) throw new Error(`Unknown ReUI category '${item}'. Run design_kit_list with kit:'reui'.`);
-    return cat;
-  }
+  if (kit === "reui") return reuiKitCode(item, args);
   if (kit === "hyperui" || kit === "shadcn") {
     const frontend = await loadFrontendOnce();
     const groups = frontend?.tailwindGroups?.(kit) || [];
@@ -3419,12 +3511,28 @@ async function handleKitCode(args = {}) {
         throw new Error(`Unknown variant '${args.variant}' in ${kit} group '${item}'. Variants: ${(group.variants || []).map((v) => v.id).join(", ")}.`);
       }
     }
+    // Full pages are added while they fit half the reply limit; the rest are
+    // named, never dropped silently, since a short list reads as the whole
+    // group. The first example always goes in so a variant read never empties.
+    const budget = Math.floor(maxResponseBytes() / 2);
     const examples = [];
-    for (const ex of picked.slice(0, 10)) {
+    let used = 0;
+    for (const ex of picked) {
       const code = await frontend.tailwindExample(ex).catch(() => null);
-      examples.push({ id: ex.id, title: ex.title || ex.id, code });
+      const size = Buffer.byteLength(JSON.stringify(code ?? null));
+      if (examples.length && used + size > budget) break;
+      used += size;
+      examples.push({ id: ex.id, title: ex.title || ex.id, ref: `designer:tailwind:${kit}:${group.slug}:${ex.id}`, code });
     }
-    return { kit, slug: group.slug, title: group.name || group.slug, examples };
+    const rest = picked.slice(examples.length).map((v) => v.id);
+    return {
+      kit,
+      slug: group.slug,
+      title: group.name || group.slug,
+      totalVariants: picked.length,
+      examples,
+      ...(rest.length && { moreVariants: rest, hint: "Read the others one at a time with variant: \"<id>\"." }),
+    };
   }
   throw new Error(`No code/source endpoint for kit '${kit}'.`);
 }
@@ -3700,7 +3808,7 @@ const NARROWING_HINT = {
   design_assets: 'Use view: "summary" instead of "packages".',
   design_dashboards: "Pass kind, lower maxBytes, or omit path to list files.",
   design_picks: "Drop resolve: true and inspect individual refs with design_resolve.",
-  design_resolve: "Use the layer-specific tool named in nextTools to page large docs.",
+  design_resolve: 'Drop include: "code" and run nextCall with maxBytes/offset, or use the tool in nextTools.',
 };
 
 function serializeResult(name, result) {

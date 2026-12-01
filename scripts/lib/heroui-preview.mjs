@@ -122,7 +122,7 @@ const EXAMPLES = {
     </div>
   </div>`,
 
-  textarea: `<div class="h-col" style="max-width:420px">
+  "text-area": `<div class="h-col" style="max-width:420px">
     <label class="label" for="hi-ta">Project notes</label>
     <textarea id="hi-ta" class="textarea input input--primary input--full-width" rows="3" placeholder="Describe your design tokens..."></textarea>
   </div>`,
@@ -267,6 +267,11 @@ const EXAMPLES = {
 
 export function hasHeroUiPreview(slug) {
   return Object.prototype.hasOwnProperty.call(EXAMPLES, slug);
+}
+
+/** The bare example markup, for agents that paste it into their own page. */
+export function heroUiPreviewExample(slug) {
+  return hasHeroUiPreview(slug) ? EXAMPLES[slug] : null;
 }
 
 export function listHeroUiPreviewSlugs() {

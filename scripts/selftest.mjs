@@ -48,6 +48,8 @@ const CACHE_DIR =
       (existsSync(join(bakedCache, "catalog.json")) ? bakedCache : join(ROOT, "cache"));
 
 let failures = 0;
+// Same default the gallery uses (scripts/preview.mjs).
+const FRONTEND_DIR_FOR_TESTS = process.env.DESIGN_FRONTEND_DIR || join(ROOT, "dist", "frontend");
 const ok = (msg) => console.log(`  \x1b[32m✓\x1b[0m ${msg}`);
 const bad = (msg) => {
   failures++;
@@ -344,6 +346,16 @@ try {
     badRefs.length === 0 && hub.items.length > 0
       ? ok(`all ${hub.items.length} hub items carry a parseable designer:* ref`)
       : bad(`${badRefs.length} hub items lack a valid ref, e.g. ${badRefs.slice(0, 3).map((i) => i.id).join(", ")}`);
+    // GradientDeck previews exist for every variant once the frontend is built.
+    // The hub once checked fingerprints against index rows (no code), so every
+    // GradientDeck card read as docs-only.
+    if (existsSync(join(FRONTEND_DIR_FOR_TESTS, "manifest.json"))) {
+      const gd = hub.items.filter((it) => it.lib === "gradientdeck");
+      const gdLive = gd.filter((it) => it.previewable && it.previewUrl);
+      gd.length > 0 && gdLive.length === gd.length
+        ? ok(`all ${gd.length} GradientDeck hub cards carry a live preview`)
+        : bad(`GradientDeck hub cards live: ${gdLive.length}/${gd.length}`);
+    }
     compHtml.includes('class="browse-card-foot"><button type="button" class="mcp-send-btn compact" data-mcp-ref="designer:component:')
       ? ok("SSR component cards carry + MCP buttons outside the card link")
       : bad("SSR component cards are missing + MCP buttons");
@@ -1369,6 +1381,19 @@ if (!existsSync(heroCatPath)) {
   heroCat.version?.react
     ? ok(`heroui catalog pins @heroui/react ${heroCat.version.react}`)
     : bad("heroui catalog carries no version.react — re-run: npm run heroui");
+
+  // Every authored preview must key a real catalog slug. A `textarea` key once
+  // sat beside the catalog's `text-area` and was never shown.
+  const { listHeroUiPreviewSlugs, heroUiPreviewDocument } = await import("./lib/heroui-preview.mjs");
+  const heroSlugs = new Set(heroCat.components.map((c) => c.slug));
+  const orphanPreviews = listHeroUiPreviewSlugs().filter((s) => !heroSlugs.has(s));
+  orphanPreviews.length === 0
+    ? ok(`all ${listHeroUiPreviewSlugs().length} HeroUI previews key a catalog component`)
+    : bad(`HeroUI previews with no catalog component: ${orphanPreviews.join(", ")}`);
+  const emptyPreviews = listHeroUiPreviewSlugs().filter((s) => !/<body[^>]*>[\s\S]*<\/body>/.test(heroUiPreviewDocument(s) || ""));
+  emptyPreviews.length === 0
+    ? ok("every HeroUI preview renders a full document")
+    : bad(`HeroUI previews without a document: ${emptyPreviews.join(", ")}`);
 
   // Provenance must record sha256 checksums for every fetched file.
   const provPath = join(heroDir, "provenance.json");
@@ -3850,6 +3875,54 @@ section("15. Consolidated v2 MCP surface (default 17 tools)");
     Array.isArray(resPick.nextTools) && resPick.nextTools.includes("design_kit_docs")
       ? ok(`design_resolve recommends consolidated nextTools (${resPick.nextTools.join(", ")})`)
       : bad("design_resolve did not recommend consolidated nextTools");
+
+    // ReUI code is read per example. Sweep every category and every example in
+    // both flavors: whole categories once ran past the reply limit for 20 of 87.
+    const reuiIdx = JSON.parse(readFileSync(join(CACHE_DIR, "reui", "index.json"), "utf8"));
+    const reuiFailures = [];
+    let reuiExamples = 0;
+    for (const cat of reuiIdx.categories || []) {
+      const list = await v2Call("tools/call", { name: "design_kit_code", arguments: { kit: "reui", item: cat.slug } });
+      if (toolFailed(list)) { reuiFailures.push(`${cat.slug} (list)`); continue; }
+      for (const ex of toolJson(list).examples || []) {
+        for (const variant of ["radix", "base"]) {
+          const one = await v2Call("tools/call", { name: "design_kit_code", arguments: { kit: "reui", item: `${cat.slug}:${ex.name}`, variant } });
+          const body = !toolFailed(one) && toolJson(one);
+          if (!body || body.name !== ex.name || typeof body.content !== "string") reuiFailures.push(`${cat.slug}:${ex.name}:${variant}`);
+        }
+        reuiExamples++;
+      }
+    }
+    reuiFailures.length === 0 && reuiExamples >= 1000
+      ? ok(`design_kit_code reads all ${reuiExamples} ReUI examples (radix + base) within the reply limit`)
+      : bad(`ReUI kit_code failures (${reuiFailures.length}, ${reuiExamples} examples): ${reuiFailures.slice(0, 5).join(", ")}`);
+
+    // A pasted pick yields working code in one call (include: "code").
+    const codeRefs = [
+      ["designer:component:agent-card", (c) => typeof c.code === "string" && c.code.length > 100],
+      ["designer:reui:accordion:c-accordion-1", (c) => /export|function/.test(c.content || "")],
+      ["designer:daisyui:button?theme=dracula", (c) => /data-theme="dracula"/.test(c.previewHtml || "")],
+      ["designer:heroui:button", (c) => /class="button/.test(c.example?.html || "")],
+      ["designer:mantine:hero-bullets", (c) => JSON.stringify(c).includes("import")],
+      ["designer:tailwind:hyperui:marketing-banners", (c) => (c.examples?.length === 1) && typeof c.examples[0].code?.code === "string"],
+    ];
+    for (const [ref, check] of codeRefs) {
+      const res = await v2Call("tools/call", { name: "design_resolve", arguments: { ref, include: "code" } });
+      const body = !toolFailed(res) && toolJson(res);
+      body?.nextCall?.tool === "design_kit_code" && body.code && check(body.code)
+        ? ok(`design_resolve include: "code" returns runnable code for ${ref}`)
+        : bad(`design_resolve include: "code" failed for ${ref}`);
+    }
+    const badVariant = toolJson(await v2Call("tools/call", { name: "design_resolve", arguments: { ref: "designer:component:agent-card:nope" } }));
+    badVariant.found === false
+      ? ok("design_resolve reports an unknown component variant as not found")
+      : bad("design_resolve accepted an unknown component variant");
+
+    // HyperUI groups never drop examples silently: what does not fit is named.
+    const tw = toolJson(await v2Call("tools/call", { name: "design_kit_code", arguments: { kit: "hyperui", item: "marketing-banners" } }));
+    tw.totalVariants === tw.examples.length + (tw.moreVariants?.length || 0)
+      ? ok(`design_kit_code hyperui accounts for every variant (${tw.examples.length} inline, ${tw.moreVariants?.length || 0} named)`)
+      : bad("design_kit_code hyperui drops variants without naming them");
   } finally {
     v2Mcp.kill();
   }
