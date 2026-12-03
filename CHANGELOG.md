@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.5.0 (2026-12-02)
+
+- Image: `ghcr.io/whit3rabbit/designer-mcp:v2.5.0`
+- **New layer & gallery pillar: `Mobile` (`/catalogue`, `Danil0v3s/ui-catalogue`).** Offline directory of **192 real mobile & web apps** (`127` mobile, `65` web) and **66,846 searchable screen captions**, with compressed `400px` (`q62`, `effort=6`) WebP previews for the top 20 screens per app (`3,840` screen WebPs, `54.4 MB` baked) and optional `--with-all-screens` for full local caches (`npm run ui-catalogue`).
+- **Gallery & static site parity:** `/catalogue` (and `/catalogue/apps` alias) renders filterable app cards with 4-screen preview strips; `/catalogue/app/:slug` serves each app's visual screen grid, keyboard-navigable lightbox, caption filter, and `+ Send to MCP` buttons. Emitted into static Pages builds under `catalogue/` and `api/catalogue/`.
+- **MCP (`18` tools):** added `design_catalogue` (`apps`, `screens`, `app`, and `facets` modes) and extended `design_resolve` + `picks.mjs` for `designer:catalogue:app:<slug>` and `designer:catalogue:app:<slug>:<position>` references.
+
 ## v2.4.0 (2026-12-01)
 
 - Image: `ghcr.io/whit3rabbit/designer-mcp:v2.4.0`

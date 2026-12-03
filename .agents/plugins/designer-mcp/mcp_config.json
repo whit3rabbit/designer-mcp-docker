@@ -8,7 +8,7 @@
         "-i",
         "--network",
         "none",
-        "ghcr.io/whit3rabbit/designer-mcp:v2.4.0",
+        "ghcr.io/whit3rabbit/designer-mcp:v2.5.0",
         "node",
         "scripts/mcp-server.mjs"
       ]
