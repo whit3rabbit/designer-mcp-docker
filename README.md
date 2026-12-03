@@ -96,7 +96,7 @@ docker run -d --name designer-mcp-gallery \
 Skills load on their own when a request matches; you do not need to name them.
 
 - **`design-system`**: Design UI from real references: capture a page or document as `DESIGN.md`, research and lock a direction, build it with craft rules (bundled `frontend-design`), and verify the render. Also authors new design-system templates.
-- **`designer-mcp`**: Use the offline catalog through the 17-tool MCP server: gallery picks and `designer:*` refs, design-system lookup, component docs and code (HeroUI, Mantine, daisyUI, Base UI, shadcn, UI kits, with bundled HeroUI v3 and `@ui-sdk/*` guides), presets, icons, and fonts. Also installs and fixes the MCP server for 24 agent harnesses.
+- **`designer-mcp`**: Use the offline catalog through the 18-tool MCP server: gallery picks and `designer:*` refs, design-system lookup, Mobile & App Screens (192 apps / 66k screen captions), component docs and code (HeroUI, Mantine, daisyUI, Base UI, shadcn, UI kits, with bundled HeroUI v3 and `@ui-sdk/*` guides), presets, icons, and fonts. Also installs and fixes the MCP server for 24 agent harnesses.
 - **`designer-dashboards`**: Scaffold, style, and audit multi-framework admin dashboards, SaaS consoles, and internal tools (`init`, `design`, `ui`, `login`, `pages`, `audit`).
 - **`designer-documents`**: Create, edit, validate, and convert Word, PowerPoint, Excel, and PDF deliverables.
 

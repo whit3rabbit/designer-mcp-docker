@@ -244,6 +244,7 @@ async function main() {
     () => copyDir("baseui"),
     () => copyDir("uikits"),
     () => copyDir("refero-styles"),
+    () => copyDir("ui-catalogue"),
     () => syncFile("presets.json"),
     () => copyDir("presets"),
   );

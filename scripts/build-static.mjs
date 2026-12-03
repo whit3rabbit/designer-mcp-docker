@@ -84,6 +84,17 @@ import {
   readReferoStylesProvenance,
 } from "./lib/refero-styles-docs.mjs";
 import { referoStyleHtml, referoStylesCatalogHtml } from "./lib/refero-styles-ui.mjs";
+import {
+  readUiCatalogueApp,
+  readUiCatalogueApps,
+  readUiCatalogueFacets,
+  readUiCatalogueProvenance,
+  readUiCatalogueScreensIndex,
+} from "./lib/ui-catalogue-docs.mjs";
+import {
+  uiCatalogueAppDetailHtml,
+  uiCatalogueAppsHtml,
+} from "./lib/ui-catalogue-ui.mjs";
 import { loadFrontend, previewHtml } from "./lib/frontend.mjs";
 import {
   KIT_STYLE_LINK,
@@ -227,6 +238,8 @@ const STATIC_EXACT_ROUTES = new Map([
   ["/baseui", "baseui/index.html"],
   ["/uikits", "uikits/index.html"],
   ["/refero-styles", "refero-styles/index.html"],
+  ["/catalogue", "catalogue/index.html"],
+  ["/catalogue/apps", "catalogue/apps/index.html"],
   ["/slopstrap", "slopstrap/index.html"],
   ["/docs", "docs/index.html"],
   ["/assets", "assets/index.html"],
@@ -372,6 +385,15 @@ function relativizeHtml(html, depth, { assetBase, thumbMap, templateThumbMap } =
         }
         if ((m = raw.match(/^\/refero-styles\/asset\/([\w.-]+)$/))) {
           return `${attr}="${p}refero-styles/asset/${m[1]}"`;
+        }
+      }
+      if (raw.startsWith("/catalogue/")) {
+        let m;
+        if ((m = raw.match(/^\/catalogue\/app\/([a-z0-9][a-z0-9._-]*)$/))) {
+          return `${attr}="${p}catalogue/app/${m[1]}/index.html"`;
+        }
+        if ((m = raw.match(/^\/catalogue\/media\/(apps\/[a-z0-9][a-z0-9._-]*\/[a-zA-Z0-9._-]+)$/))) {
+          return `${attr}="${p}catalogue/media/${m[1]}"`;
         }
       }
       if (thumbMap && raw.startsWith("/thumb/")) {
@@ -1154,6 +1176,72 @@ document.getElementById('copy-theme').addEventListener('click', async () => {
     });
   }
 
+  // 7j. UI Catalogue (Mobile & App Screens: 192 apps + offline WebP screen previews)
+  const [catApps, catFacets, catProv, catScreensIdx] = await Promise.all([
+    readUiCatalogueApps(),
+    readUiCatalogueFacets(),
+    readUiCatalogueProvenance(),
+    readUiCatalogueScreensIndex(),
+  ]);
+  if (catApps.apps?.length) {
+    await writeJson("api/catalogue/apps.json", catApps);
+    await writeJson("api/catalogue/facets.json", catFacets);
+    if (catProv) await writeJson("api/catalogue/provenance.json", catProv);
+    if (Array.isArray(catScreensIdx) && catScreensIdx.length) {
+      await writeJson("api/catalogue/screens-index.json", catScreensIdx);
+    }
+
+    const totalScreens = catApps.totalScreens || catFacets.totals?.screens || 66846;
+    await writeOut(
+      "catalogue/index.html",
+      relativizeHtml(
+        uiCatalogueAppsHtml({
+          apps: catApps.apps || [],
+          totalScreens,
+          mediaBase: "./media",
+        }),
+        1,
+        { assetBase },
+      ),
+    );
+    await writeOut(
+      "catalogue/apps/index.html",
+      relativizeHtml(
+        uiCatalogueAppsHtml({
+          apps: catApps.apps || [],
+          totalScreens,
+          mediaBase: "../media",
+        }),
+        2,
+        { assetBase },
+      ),
+    );
+
+    await mapLimit(catApps.apps || [], 24, async (summary) => {
+      const app = await readUiCatalogueApp(summary.slug);
+      if (!app) return;
+      await writeJson(`api/catalogue/apps/${app.slug}.json`, app);
+      await writeOut(
+        `catalogue/app/${app.slug}/index.html`,
+        relativizeHtml(
+          uiCatalogueAppDetailHtml({
+            app,
+            mediaBase: "../../media",
+          }),
+          3,
+          { assetBase },
+        ),
+      );
+      const appMediaDir = join(CACHE_DIR, "ui-catalogue", "media", "apps", app.slug);
+      if (existsSync(appMediaDir)) {
+        const files = (await readdir(appMediaDir)).filter((f) => f.endsWith(".webp"));
+        await mapLimit(files, 24, async (file) => {
+          await copyOut(join(appMediaDir, file), `catalogue/media/apps/${app.slug}/${file}`);
+        });
+      }
+    });
+  }
+
   // 8. Tailwind (HyperUI & shadcn/ui)
   await writeOut("tailwind/index.html", relativizeHtml(tailwindCatalogHtml("hyperui", frontend.tailwindGroups("hyperui")), 1, { assetBase }));
   await writeOut("tailwind/shadcn/index.html", relativizeHtml(tailwindCatalogHtml("shadcn", frontend.tailwindGroups("shadcn")), 2, { assetBase }));
@@ -1250,6 +1338,7 @@ document.getElementById('copy-theme').addEventListener('click', async () => {
     if (raw.startsWith("/assets/")) return `${p}${raw.slice(1)}`;
     if (raw.startsWith("/reui/screenshot/")) return `${p}${raw.slice(1)}`;
     if (raw.startsWith("/refero-styles/asset/")) return `${p}${raw.slice(1)}`;
+    if (raw.startsWith("/catalogue/media/")) return `${p}${raw.slice(1)}`;
     if (/^\/reui\/preview\/([a-z0-9-]+)\/([a-z0-9-]+)$/.test(raw)) return `${p}${raw.slice(1)}.html`;
     if (/^\/mantine\/preview\/([a-z0-9-]+)$/.test(raw)) return `${p}${raw.slice(1)}.html`;
     if (/^\/daisyui\/preview\/([a-z0-9-]+)$/.test(raw)) return `${p}${raw.slice(1)}.html`;

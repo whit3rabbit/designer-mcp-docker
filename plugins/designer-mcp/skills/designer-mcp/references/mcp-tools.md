@@ -1,6 +1,6 @@
 # Designer MCP Tools Reference
 
-`scripts/mcp-server.mjs` exposes **17 `design_*` tools** over the offline local cache (or a hosted static site via `DESIGN_REMOTE_URL` / `--url`).
+`scripts/mcp-server.mjs` exposes **18 `design_*` tools** over the offline local cache (or a hosted static site via `DESIGN_REMOTE_URL` / `--url`).
 
 For the upstream `refero_*` server (`scripts/mcp-entry.mjs`), see [refero-legacy.md](refero-legacy.md).
 
@@ -11,8 +11,9 @@ For the upstream `refero_*` server (`scripts/mcp-entry.mjs`), see [refero-legacy
   - `kits` (`design_kit_list`, `design_kit_search`, `design_kit_docs`, `design_kit_code`)
   - `extras` (`design_preset`, `design_library`, `design_assets`)
   - `dashboards` (`design_dashboards`)
+  - `catalogue` (`design_catalogue`)
   - `picks` (`design_picks`, `design_resolve`)
-- **Legacy compatibility (`--legacy-tools` / `DESIGN_LEGACY_TOOLS=1`):** Re-exposes the 50 pre-v2 granular `design_*` tool names alongside the 17 consolidated tools.
+- **Legacy compatibility (`--legacy-tools` / `DESIGN_LEGACY_TOOLS=1`):** Re-exposes the 50 pre-v2 granular `design_*` tool names alongside the 18 consolidated tools.
 - **Heading-based doc navigation (`outline` & `section`):** On `design_get` (`include: "markdown"`) and `design_kit_docs`, pass `outline: true` to list headings with byte offsets, then `section: "<heading>"` to read a single section instead of paging a 100–380 KB doc.
 - **Reply size limit:** Default 120,000 bytes (`DESIGN_MCP_MAX_RESPONSE_BYTES`). Large text/file replies page via `offset` and `maxBytes` (default 40,000, max 100,000).
 
@@ -77,7 +78,7 @@ Read component source, CSS, or theme variables for `gradientdeck`, `heroui`, `ma
 
 ---
 
-## Presets, Libraries, Assets, Dashboards & Picks (6 tools)
+## Presets, Libraries, Assets, Dashboards, UI Catalogue & Picks (7 tools)
 
 ### `design_preset`
 Search background patterns, gradients, and liquid-glass presets (`query?`, `kind?`, `limit?`), or fetch their CSS by `kind` + `ids`.
@@ -90,6 +91,13 @@ Inspect built offline frontend CDN assets: `view: "summary"` (default, omits 200
 
 ### `design_dashboards`
 List/search offline `designer-dashboards` artifacts (`kind`: `all` | `stacks` | `starters` | `presets` | `verticals` | `frameworks` | `references` | `subskills`, `query?`, `limit?`) or read one (`kind` + `id` + optional `path`, `offset?`, `maxBytes?`).
+
+### `design_catalogue`
+Search or inspect 192 real mobile & web apps (66,846 searchable screen captions and top-20 offline WebP screen previews per app).
+- `mode?` (`apps` | `screens` | `app` | `facets`, default `apps`).
+- `apps` / `screens` filters: `query?`, `app?`, `platform?` (`mobile` | `web`), `topic?`, `offset?`, `limit?`.
+- `mode: "app"` with `app` (and optional `query`, `offset`, `limit` for screens). Returns `localMediaPath` when the screen WebP is baked on disk.
+- Canonical refs: `designer:catalogue:app:<slug>` and `designer:catalogue:app:<slug>:<position>`.
 
 ### `design_picks`
 Read or manage the user's queued gallery picks (`action`: `list` | `add` | `remove` | `clear`, `ref?`, `label?`, `note?`, `resolve?`). Reads from `DESIGN_GALLERY_URL/api/picks` or `DESIGN_PICKS_FILE`. Also exposed as MCP resource `designer://picks`.

@@ -33,7 +33,7 @@ const SUPPORTED_PROTOCOL_VERSIONS = [
 ];
 
 const SERVER_INSTRUCTIONS =
-  "design-mcp provides 100% offline access to local design systems, components, presets, templates, UI kit docs, and styles. " +
+  "design-mcp provides 100% offline access to local design systems, mobile & web app screens, components, presets, templates, UI kit docs, and styles. " +
   "Rules: (1) Do not guess names or slugs; use the appropriate *_list or *_search tools to discover exact identifiers. " +
   "(2) Large documents and source files are paged via offset and nextOffset; use outline: true on doc tools to view sections before reading. " +
   "(3) All operations execute offline against cached assets; no outbound network calls are made. " +
@@ -378,6 +378,23 @@ const CORE_TOOLS = [
       additionalProperties: false,
     },
   },
+  {
+    name: "design_catalogue",
+    description: "Search or inspect 192 real mobile & web apps (66,846 searchable screen captions and offline screen previews).",
+    inputSchema: {
+      type: "object",
+      properties: {
+        mode: { type: "string", enum: ["apps", "screens", "app", "facets"], description: "Query mode (default apps)." },
+        query: { type: "string", description: "Keyword filter." },
+        app: { type: "string", description: "App slug or name (mode: app or screens)." },
+        platform: { type: "string", enum: ["mobile", "web"], description: "App platform filter." },
+        topic: { type: "string", description: "App flow topic filter." },
+        offset: { type: "integer", minimum: 0, description: "Row offset (default 0)." },
+        limit: { type: "integer", minimum: 1, maximum: 100, description: "Max rows (default 20)." },
+      },
+      additionalProperties: false,
+    },
+  },
 ];
 
 const CORE_TOOL_NAMES = new Set(CORE_TOOLS.map((t) => t.name));
@@ -412,6 +429,7 @@ const TOOL_SETS = {
   baseui: ["design_baseui_list_components", "design_baseui_search", "design_baseui_get_docs", "design_baseui_get_guide"],
   uikits: ["design_uikit_list", "design_uikit_search", "design_uikit_get_docs", "design_uikit_get_source"],
   dashboards: ["design_dashboards", "design_dashboards_list", "design_dashboards_get"],
+  catalogue: ["design_catalogue"],
   picks: ["design_picks", "design_resolve"],
 };
 

@@ -3197,9 +3197,9 @@ section("11. Docs and skills stay in sync with the server");
   const skillsDir = join(ROOT, "plugins", "designer-mcp", "skills");
   const toolsDoc = join(skillsDir, "designer-mcp", "references", "mcp-tools.md");
 
-  toolNames.length === 17
+  toolNames.length === 18
     ? ok(`found ${toolNames.length} registered default design_* tools in mcp-server.mjs`)
-    : bad(`expected 17 default tools in CORE_TOOLS, found ${toolNames.length}`);
+    : bad(`expected 18 default tools in CORE_TOOLS, found ${toolNames.length}`);
 
   // 1. Every registered tool is documented in the full reference.
   const reference = existsSync(toolsDoc) ? readFileSync(toolsDoc, "utf8") : "";
@@ -3876,9 +3876,9 @@ section("15. Consolidated v2 MCP surface (default 17 tools)");
     const listResp = await v2Call("tools/list", {});
     const v2Tools = listResp.result?.tools || [];
     const v2Bytes = Buffer.byteLength(JSON.stringify(v2Tools));
-    v2Tools.length === 17 && v2Bytes <= 18_000
-      ? ok(`default tools/list exposes 17 consolidated tools (${v2Bytes} bytes, budget 18000)`)
-      : bad(`expected 17 default tools <= 18000 bytes, got ${v2Tools.length} tools (${v2Bytes} bytes)`);
+    v2Tools.length === 18 && v2Bytes <= 18_000
+      ? ok(`default tools/list exposes 18 consolidated tools (${v2Bytes} bytes, budget 18000)`)
+      : bad(`expected 18 default tools <= 18000 bytes, got ${v2Tools.length} tools (${v2Bytes} bytes)`);
 
     const facets = toolJson(await v2Call("tools/call", { name: "design_facets", arguments: {} }));
     Array.isArray(facets.hues) && Array.isArray(facets.grounds)
@@ -4049,8 +4049,120 @@ section("15. Consolidated v2 MCP surface (default 17 tools)");
     tw.totalVariants === tw.examples.length + (tw.moreVariants?.length || 0)
       ? ok(`design_kit_code hyperui accounts for every variant (${tw.examples.length} inline, ${tw.moreVariants?.length || 0} named)`)
       : bad("design_kit_code hyperui drops variants without naming them");
+
+    // UI Catalogue (Mobile & App Screens: apps, screens, resolve).
+    const catAppsPath = join(CACHE_DIR, "ui-catalogue", "apps.json");
+    if (existsSync(catAppsPath)) {
+      const catFacets = toolJson(await v2Call("tools/call", { name: "design_catalogue", arguments: { mode: "facets" } }));
+      catFacets.available === true && catFacets.totals?.apps >= 190 && catFacets.totals?.screens >= 60000
+        ? ok(`design_catalogue facets reports ${catFacets.totals.apps} apps and ${catFacets.totals.screens} screens`)
+        : bad("design_catalogue facets missing expected totals");
+
+      const catApps = toolJson(await v2Call("tools/call", { name: "design_catalogue", arguments: { mode: "apps", platform: "mobile", limit: 5 } }));
+      const firstApp = catApps.apps?.[0];
+      firstApp?.slug
+        ? ok(`design_catalogue apps search returned ${catApps.total} mobile apps`)
+        : bad("design_catalogue apps search returned no match");
+
+      if (firstApp) {
+        const oneApp = toolJson(await v2Call("tools/call", { name: "design_catalogue", arguments: { mode: "app", app: firstApp.slug, limit: 5 } }));
+        oneApp.slug === firstApp.slug && oneApp.screens?.length > 0 && oneApp.screens[0].localMediaPath
+          ? ok(`design_catalogue app detail returns screens with localMediaPath for ${firstApp.slug}`)
+          : bad(`design_catalogue app detail failed for ${firstApp.slug}`);
+
+        const resApp = toolJson(await v2Call("tools/call", { name: "design_resolve", arguments: { ref: `designer:catalogue:app:${firstApp.slug}:1` } }));
+        resApp.found === true && resApp.data?.localMediaPath
+          ? ok(`design_resolve resolves designer:catalogue:app:${firstApp.slug}:1`)
+          : bad(`design_resolve failed for app screen ref`);
+      }
+
+      const catScreens = toolJson(await v2Call("tools/call", { name: "design_catalogue", arguments: { mode: "screens", query: "checkout", limit: 5 } }));
+      (catScreens.screens?.length || 0) > 0
+        ? ok(`design_catalogue screens search returned ${catScreens.total} matches for 'checkout'`)
+        : bad("design_catalogue screens search returned 0 matches for 'checkout'");
+    } else {
+      ok("design_catalogue live checks skipped (ui-catalogue not in cache)");
+    }
   } finally {
     v2Mcp.kill();
+  }
+}
+
+// -------------------------------------------- 18. UI Catalogue Mobile & Apps sweep
+section("18. UI Catalogue Mobile & Apps sweep");
+{
+  const ucDir = join(CACHE_DIR, "ui-catalogue");
+  const ucAppsPath = join(ucDir, "apps.json");
+  if (!existsSync(ucAppsPath)) {
+    bad(`no ui-catalogue apps index at ${ucAppsPath} — run: npm run ui-catalogue && npm run bake`);
+  } else {
+    const ucApps = JSON.parse(readFileSync(ucAppsPath, "utf8"));
+    const apps = ucApps.apps || [];
+    apps.length >= 190
+      ? ok(`ui-catalogue apps directory carries ${apps.length} apps`)
+      : bad(`ui-catalogue apps directory carries ${apps.length} apps, expected 190+`);
+
+    let appProblems = 0;
+    let checkedBakedScreens = 0;
+    for (const summary of apps) {
+      const recPath = join(ucDir, "apps", `${summary.slug}.json`);
+      if (!existsSync(recPath)) { appProblems++; continue; }
+      const rec = JSON.parse(readFileSync(recPath, "utf8"));
+      for (const s of rec.screens || []) {
+        if (s.file) {
+          checkedBakedScreens++;
+          if (!existsSync(join(ucDir, "media", "apps", summary.slug, s.file))) appProblems++;
+        }
+      }
+    }
+    appProblems === 0 && checkedBakedScreens >= 3000
+      ? ok(`all ${apps.length} app records and ${checkedBakedScreens} baked screen WebPs verified on disk`)
+      : bad(`ui-catalogue app sweep found ${appProblems} problem(s) across ${checkedBakedScreens} baked screens`);
+
+    const UC_PORT = 18975;
+    let ucPreviewErr = "";
+    const ucPreview = spawn("node", [join(HERE, "preview.mjs")], {
+      env: { ...process.env, PORT: String(UC_PORT), HOST: "127.0.0.1", DESIGN_CACHE_DIR: CACHE_DIR },
+      stdio: ["ignore", "pipe", "pipe"],
+    });
+    ucPreview.stderr.on("data", (d) => (ucPreviewErr += d.toString()));
+    try {
+      for (let i = 0; i < 80; i++) {
+        if (await fetch(`http://127.0.0.1:${UC_PORT}/healthz`).then((r) => r.ok, () => false)) break;
+        await new Promise((r) => setTimeout(r, 100));
+      }
+      const [listHtml, appsAliasHtml] = await Promise.all([
+        fetch(`http://127.0.0.1:${UC_PORT}/catalogue`).then((r) => r.text()),
+        fetch(`http://127.0.0.1:${UC_PORT}/catalogue/apps`).then((r) => r.text()),
+      ]);
+      listHtml.includes("Mobile &amp; App Screens") && listHtml.includes("/catalogue/app/")
+        ? ok("/catalogue Mobile & App Screens page renders")
+        : bad("/catalogue page missing expected content");
+      appsAliasHtml.includes("Mobile &amp; App Screens")
+        ? ok("/catalogue/apps alias renders Mobile & App Screens")
+        : bad("/catalogue/apps alias failed");
+
+      const sampleApp = apps[0];
+      const [appPage, appImg, screenSearch] = await Promise.all([
+        fetch(`http://127.0.0.1:${UC_PORT}/catalogue/app/${sampleApp.slug}`).then((r) => r.text()),
+        fetch(`http://127.0.0.1:${UC_PORT}/catalogue/media/apps/${sampleApp.slug}/${sampleApp.cover}`),
+        fetch(`http://127.0.0.1:${UC_PORT}/api/catalogue/screens?q=login&limit=5`).then((r) => r.json()),
+      ]);
+      appPage.includes("/catalogue/media/apps/") && appPage.includes("designer:catalogue:app:") &&
+        !/(?:src|href)="https?:\/\/[^"]*\.(?:webp|mp4|webm|png|jpg|css|js)/i.test(appPage)
+        ? ok("/catalogue/app/:slug renders offline screen previews and + MCP refs")
+        : bad("/catalogue/app/:slug missing local screen previews or refs");
+      appImg.ok
+        ? ok("ui-catalogue app screen media endpoint serves WebP bytes")
+        : bad(`ui-catalogue app screen media endpoint failed (${appImg.status})`);
+      (screenSearch.results?.length || 0) > 0
+        ? ok(`/api/catalogue/screens?q=login finds ${screenSearch.total} matches`)
+        : bad("/api/catalogue/screens?q=login returned 0 matches");
+    } catch (e) {
+      bad(`ui-catalogue preview failed: ${e.message}${ucPreviewErr ? ` | ${ucPreviewErr.slice(0, 200)}` : ""}`);
+    } finally {
+      ucPreview.kill();
+    }
   }
 }
 

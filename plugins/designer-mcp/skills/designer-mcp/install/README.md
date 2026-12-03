@@ -2,7 +2,7 @@
 
 Ready-made MCP registration for the designer-mcp servers. Pick your harness in
 the table, open its file, and paste the snippet. Every snippet registers the
-generic `design_*` server: 17 tools across both sources and the component,
+generic `design_*` server: 18 tools across both sources and the component,
 preset, template, and UI library layers, fully offline.
 
 The upstream `refero_*` server (`scripts/mcp-entry.mjs`) is an optional

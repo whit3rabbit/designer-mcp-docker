@@ -94,6 +94,14 @@ import {
   readReferoStylesProvenance,
   searchReferoStyles,
 } from "./refero-styles-docs.mjs";
+import {
+  readUiCatalogueApp,
+  readUiCatalogueApps,
+  readUiCatalogueFacets,
+  resolveUiCatalogueMediaDiskPath,
+  searchUiCatalogueApps,
+  searchUiCatalogueScreens,
+} from "./ui-catalogue-docs.mjs";
 
 // scripts/ directory (one level up from scripts/lib/)
 const HERE = dirname(dirname(fileURLToPath(import.meta.url)));
@@ -2801,6 +2809,59 @@ async function resolveOneRef(rawRef) {
         },
       };
     }
+    case "catalogue": {
+      if (parsed.subkind !== "app") {
+        return { ref: parsed.ref, kind: parsed.kind, found: false, error: `Unsupported catalogue ref kind "${parsed.subkind}"` };
+      }
+      const app = await readUiCatalogueApp(parsed.id);
+      if (!app) {
+        return { ref: parsed.ref, kind: parsed.kind, found: false, error: `UI Catalogue app ${parsed.id} not found in cache` };
+      }
+      if (parsed.position !== undefined) {
+        const screen = (app.screens || []).find((s) => Number(s.position) === Number(parsed.position));
+        if (!screen) {
+          return { ref: parsed.ref, kind: parsed.kind, found: false, error: `Screen #${parsed.position} not found in ${app.slug}` };
+        }
+        const mediaPath = screen.file ? resolveUiCatalogueMediaDiskPath("app", app.slug, screen.file) : null;
+        return {
+          ref: parsed.ref,
+          kind: parsed.kind,
+          found: true,
+          name: `${app.name} — Screen #${screen.position}`,
+          nextTools: ["design_catalogue"],
+          data: {
+            app: app.name,
+            slug: app.slug,
+            platform: app.platform,
+            position: screen.position,
+            caption: screen.caption,
+            hasImage: Boolean(screen.file),
+            galleryRoute: `/catalogue/app/${app.slug}`,
+            ...(mediaPath ? { localMediaPath: mediaPath } : {}),
+          },
+        };
+      }
+      return {
+        ref: parsed.ref,
+        kind: parsed.kind,
+        found: true,
+        name: app.name,
+        nextTools: ["design_catalogue"],
+        data: {
+          slug: app.slug,
+          platform: app.platform,
+          screenCount: app.screenCount,
+          bakedScreens: app.bakedScreens,
+          topics: app.topics,
+          galleryRoute: `/catalogue/app/${app.slug}`,
+          screensPreview: (app.screens || []).slice(0, 10).map((s) => ({
+            position: s.position,
+            caption: s.caption,
+            hasImage: Boolean(s.file),
+          })),
+        },
+      };
+    }
     default:
       return { ref: parsed.ref, kind: parsed.kind, found: false, error: "Unsupported reference kind" };
   }
@@ -3609,6 +3670,118 @@ async function handleDashboards(args = {}) {
   return handleDashboardsList({ kind: args.kind, query: args.query, limit: args.limit });
 }
 
+const CATALOGUE_UNAVAILABLE = {
+  available: false,
+  note: "UI Catalogue is not baked; run: npm run ui-catalogue && npm run bake.",
+};
+
+async function handleCatalogue(args = {}) {
+  const mode = asEnum(args.mode, "mode", ["apps", "screens", "app", "facets"]) ||
+    (args.app && !args.query ? "app" : "apps");
+  const query = optionalString(args.query, "query") || "";
+  const offset = asLimit(args.offset, 0, 100_000_000, 0, "offset");
+  const limit = asLimit(args.limit, 20, 100, 1, "limit");
+
+  if (mode === "facets") {
+    const facets = await readUiCatalogueFacets();
+    if (!facets?.totals?.apps) return CATALOGUE_UNAVAILABLE;
+    return { available: true, ...facets };
+  }
+
+  if (mode === "app") {
+    const appKey = asString(args.app || query, "app");
+    const appsList = await readUiCatalogueApps();
+    if (!appsList?.apps?.length) return CATALOGUE_UNAVAILABLE;
+    const needle = appKey.toLowerCase();
+    const matched = appsList.apps.find((a) => a.slug === needle || a.id.toLowerCase() === needle || a.name.toLowerCase() === needle) ||
+      appsList.apps.find((a) => a.name.toLowerCase().includes(needle));
+    if (!matched) throw new Error(`UI Catalogue app "${appKey}" not found`);
+    const rec = await readUiCatalogueApp(matched.slug);
+    if (!rec) throw new Error(`UI Catalogue app "${matched.slug}" record missing`);
+    const terms = query && query.toLowerCase() !== needle ? query.toLowerCase().split(/\s+/).filter(Boolean) : [];
+    const screensAll = (rec.screens || []).filter((s) => {
+      if (!terms.length) return true;
+      const cap = String(s.caption || "").toLowerCase();
+      return terms.every((t) => cap.includes(t));
+    });
+    const slice = screensAll.slice(offset, offset + limit).map((s) => {
+      const localMediaPath = s.file ? resolveUiCatalogueMediaDiskPath("app", rec.slug, s.file) : null;
+      return {
+        position: s.position,
+        caption: s.caption,
+        hasImage: Boolean(s.file),
+        ref: `designer:catalogue:app:${rec.slug}:${s.position}`,
+        ...(localMediaPath ? { localMediaPath } : {}),
+      };
+    });
+    return {
+      available: true,
+      ref: `designer:catalogue:app:${rec.slug}`,
+      galleryRoute: `/catalogue/app/${rec.slug}`,
+      id: rec.id,
+      slug: rec.slug,
+      name: rec.name,
+      platform: rec.platform,
+      screenCount: rec.screenCount,
+      bakedScreens: rec.bakedScreens,
+      topics: rec.topics,
+      totalMatchedScreens: screensAll.length,
+      offset,
+      limit,
+      screens: slice,
+    };
+  }
+
+  if (mode === "screens") {
+    const appsList = await readUiCatalogueApps();
+    if (!appsList?.apps?.length) return CATALOGUE_UNAVAILABLE;
+    const platform = asEnum(args.platform, "platform", ["mobile", "web"]);
+    const app = optionalString(args.app, "app") || "";
+    const out = await searchUiCatalogueScreens({ query, app, platform, offset, limit });
+    return {
+      available: true,
+      total: out.total,
+      offset: out.offset,
+      limit: out.limit,
+      screens: out.results.map((s) => {
+        const localMediaPath = s.file ? resolveUiCatalogueMediaDiskPath("app", s.slug, s.file) : null;
+        return {
+          ref: `designer:catalogue:app:${s.slug}:${s.position}`,
+          app: s.app,
+          slug: s.slug,
+          platform: s.platform,
+          position: s.position,
+          caption: s.caption,
+          hasImage: s.hasImage,
+          ...(localMediaPath ? { localMediaPath } : {}),
+        };
+      }),
+    };
+  }
+
+  const appsList = await readUiCatalogueApps();
+  if (!appsList?.apps?.length) return CATALOGUE_UNAVAILABLE;
+  const platform = asEnum(args.platform, "platform", ["mobile", "web"]);
+  const topic = optionalString(args.topic, "topic") || "";
+  const out = await searchUiCatalogueApps({ query, platform, topic, offset, limit });
+  return {
+    available: true,
+    total: out.total,
+    offset: out.offset,
+    limit: out.limit,
+    apps: out.results.map((a) => ({
+      ref: `designer:catalogue:app:${a.slug}`,
+      slug: a.slug,
+      name: a.name,
+      platform: a.platform,
+      screenCount: a.screenCount,
+      bakedScreens: a.bakedScreens,
+      topics: a.topics.slice(0, 8),
+      galleryRoute: `/catalogue/app/${a.slug}`,
+    })),
+  };
+}
+
 async function dispatch(name, args) {
   if (CATALOG_TOOLS.has(name) && !(CONTENT_INPUT_TOOLS.has(name) && args.identifier === undefined) && !(name === "design_get" && (args.source === "style" || String(args.identifier || "").startsWith("designer:style:"))) && !(name === "design_file" && args.kind === "template")) {
     await ensureCatalog();
@@ -3642,6 +3815,8 @@ async function dispatch(name, args) {
       return handleAssets(args);
     case "design_dashboards":
       return handleDashboards(args);
+    case "design_catalogue":
+      return handleCatalogue(args);
     case "design_package_file":
       return handlePackageFile(args);
     case "design_claude_package":
@@ -3854,6 +4029,7 @@ const NARROWING_HINT = {
   design_preset: "Lower limit or pass fewer ids.",
   design_assets: 'Use view: "summary" instead of "packages".',
   design_dashboards: "Pass kind, lower maxBytes, or omit path to list files.",
+  design_catalogue: "Lower limit (default 20), filter by app/platform/topic, or page with offset.",
   design_picks: "Drop resolve: true and inspect individual refs with design_resolve.",
   design_resolve: 'Drop include: "code" and run nextCall with maxBytes/offset, or use the tool in nextTools.',
 };

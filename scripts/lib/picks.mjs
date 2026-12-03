@@ -48,6 +48,7 @@ export function picksFilePath() {
  *   - designer:font:<familySlug>
  *   - designer:chart:<library>[:<example>]
  *   - designer:library:<id>
+ *   - designer:catalogue:app:<slug>[:<position>]
  */
 export function parseDesignerRef(raw) {
   if (typeof raw !== "string") return null;
@@ -169,6 +170,23 @@ export function parseDesignerRef(raw) {
       if (rest.length !== 2) return null;
       const [set, id] = rest;
       return { kind, set, id, ref: `designer:icon:${set}:${id}` };
+    }
+
+    case "catalogue": {
+      const subkind = rest[0];
+      if (subkind === "app" && (rest.length === 2 || rest.length === 3)) {
+        const slug = rest[1];
+        const position = rest[2];
+        if (position !== undefined && !/^\d+$/.test(position)) return null;
+        return {
+          kind,
+          subkind,
+          id: slug,
+          ...(position !== undefined ? { position: Number(position) } : {}),
+          ref: position !== undefined ? `designer:catalogue:app:${slug}:${position}` : `designer:catalogue:app:${slug}`,
+        };
+      }
+      return null;
     }
 
     default:

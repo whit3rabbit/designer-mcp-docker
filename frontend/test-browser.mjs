@@ -483,6 +483,15 @@ try {
     return gsap.version;
   });
   assert.equal(gsap, manifest.packages.find(({ name }) => name === "gsap").version);
+
+  // Verify Mobile & App Screens (/catalogue and /catalogue/app/:slug) renders offline with zero off-origin requests.
+  await page.goto(origin + "/catalogue");
+  await expect(page.locator("#apps-grid .app-card").first()).toBeVisible();
+  await expect.poll(() => page.locator("#apps-grid .app-card img").first().evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);
+  await page.locator("#apps-grid .app-card .app-link").first().click();
+  await expect(page.locator("#app-screen-grid .screen-card").first()).toBeVisible();
+  await expect.poll(() => page.locator("#app-screen-grid .screen-card img").first().evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);
+
   assert.deepEqual([...errors], []);
   console.log("Variant switching, source copy, canvas animation, reduced motion, and the extracted starter passed with zero off-origin requests");
 } finally {

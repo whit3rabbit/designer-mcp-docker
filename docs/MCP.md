@@ -6,7 +6,7 @@
 
 | Server | Entrypoint | Tools | Network |
 |---|---|---|---|
-| **Generic (recommended)** | `scripts/mcp-server.mjs` | 17 `design_*` tools (`--legacy-tools` for 50+ granular aliases) | 100% offline (`--network none`), or optional remote static site |
+| **Generic (recommended)** | `scripts/mcp-server.mjs` | 18 `design_*` tools (`--legacy-tools` for 50+ granular aliases) | 100% offline (`--network none`), or optional remote static site |
 | **Upstream** | `scripts/mcp-entry.mjs` | 7 `refero_*` tools | Offline except `refero_similar` and `refero_refresh` |
 
 See [mcp-tools.md](../plugins/designer-mcp/skills/designer-mcp/references/mcp-tools.md) for the full list of `design_*` tools, arguments, and response shapes.
@@ -103,7 +103,7 @@ Merge into `~/.zcode/cli/config.json` under `mcp.servers`:
 
 ## Runtime Flags & Context-Saving Options
 
-- **`--toolsets <list>` / `DESIGN_TOOLSETS=<list>`**: Enable only specific toolsets (`core`, `kits`, `extras`, `dashboards`, `picks`, or `all`).
+- **`--toolsets <list>` / `DESIGN_TOOLSETS=<list>`**: Enable only specific toolsets (`core`, `kits`, `extras`, `dashboards`, `catalogue`, `picks`, or `all`).
 - **`--legacy-tools` / `DESIGN_LEGACY_TOOLS=1`**: Also expose the 50 pre-v2 granular `design_*` tool names in `tools/list` for backwards compatibility.
 - **Heading-based doc navigation (`outline: true` & `section`)**: On `design_kit_docs` and `design_get` (`include: "markdown"`), pass `outline: true` to list headings with byte offsets, then `section: "<heading>"` to read just one section.
 

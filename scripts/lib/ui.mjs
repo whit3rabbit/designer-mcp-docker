@@ -114,6 +114,8 @@ const PILLAR_FOR = {
   designs: "designs",
   "refero-styles": "designs",
   templates: "designs",
+  catalogue: "catalogue",
+  "catalogue-apps": "catalogue",
   components: "components",
   reui: "components",
   baseui: "components",
@@ -161,6 +163,7 @@ export function nav(active) {
     <a class="brand" href="/"><svg class="brand-mark" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="1.5" y="1.5" width="13" height="13" rx="3" stroke="currentColor" stroke-width="1.5"/><rect x="4.5" y="4.5" width="7" height="7" rx="1.2" fill="currentColor"/></svg><span>Designer</span></a>
     <div class="nav-links" id="nav-links">
       ${tab("/", "Design Systems", "designs")}
+      ${tab("/catalogue", "Mobile", "catalogue")}
       ${tab("/components", "Components", "components")}
       ${tab("/starters", "Starters", "starters")}
       ${tab("/presets", "Effects &amp; Presets", "presets")}
@@ -642,6 +645,7 @@ const SHELL_NAV_JS = `(function(){
 
   var QUICK_PAGES = [
     { name: 'Design Systems', sub: 'Unified gallery of 1,747 DESIGN.md systems', kind: 'page', route: '/', tags: 'refero opendesign templates palette color theme' },
+    { name: 'Mobile & App Screens', sub: '192 real mobile & web apps with 66,846 searchable screens', kind: 'page', route: '/catalogue', tags: 'mobile apps screens ios android web flows onboarding checkout' },
     { name: 'Components Hub', sub: '2,035 components across 25 offline UI libraries', kind: 'page', route: '/components', tags: 'ui react html shadcn heroui mantine daisyui' },
     { name: 'Compare Across Libraries', sub: '49 generic UI primitives side by side', kind: 'page', route: '/components/compare', tags: 'button dialog tabs accordion table compare' },
     { name: 'Icons Browser', sub: 'Lucide, Tabler, Phosphor, Hugeicons & Radix offline icons with SVG/JSX copy', kind: 'page', route: '/components/icons', tags: 'svg lucide tabler phosphor hugeicons radix icon' },

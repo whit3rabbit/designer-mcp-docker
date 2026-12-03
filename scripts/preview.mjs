@@ -136,6 +136,19 @@ import {
 } from "./lib/refero-styles-docs.mjs";
 import { referoStyleHtml, referoStylesCatalogHtml } from "./lib/refero-styles-ui.mjs";
 import {
+  readUiCatalogueApp,
+  readUiCatalogueAppMedia,
+  readUiCatalogueApps,
+  readUiCatalogueFacets,
+  readUiCatalogueProvenance,
+  searchUiCatalogueApps,
+  searchUiCatalogueScreens,
+} from "./lib/ui-catalogue-docs.mjs";
+import {
+  uiCatalogueAppDetailHtml,
+  uiCatalogueAppsHtml,
+} from "./lib/ui-catalogue-ui.mjs";
+import {
   assetsHtml,
   componentsHtml,
   componentDetailHtml,
@@ -1500,6 +1513,78 @@ const server = createServer(async (req, res) => {
       const [catalogRs, detail] = await Promise.all([readReferoStylesCatalog(), readReferoStyle(mRsStyle[1])]);
       if (!detail) return json(res, 404, { error: "refero style not in cache", uuid: mRsStyle[1] });
       return sendHtml(res, referoStyleHtml(catalogRs, detail, referoStylesHelpers()));
+    }
+
+    // ---------------------------------------------------- UI Catalogue (Mobile & App Screens)
+    if (p === "/catalogue" || p === "/catalogue/" || p === "/catalogue/apps" || p === "/catalogue/apps/") {
+      const [appsIdx, facets] = await Promise.all([readUiCatalogueApps(), readUiCatalogueFacets()]);
+      return sendHtml(
+        res,
+        uiCatalogueAppsHtml({
+          apps: appsIdx.apps || [],
+          totalScreens: appsIdx.totalScreens || facets.totals?.screens || 66846,
+        }),
+      );
+    }
+    const mCatAppPage = p.match(/^\/catalogue\/app\/([a-z0-9][a-z0-9._-]*)$/);
+    if (mCatAppPage) {
+      const app = await readUiCatalogueApp(mCatAppPage[1]);
+      if (!app) return json(res, 404, { error: "ui-catalogue app not in cache", slug: mCatAppPage[1] });
+      return sendHtml(res, uiCatalogueAppDetailHtml({ app }));
+    }
+    const mCatAppMedia = p.match(/^\/catalogue\/media\/apps\/([a-z0-9][a-z0-9._-]*)\/([a-zA-Z0-9._-]+)$/);
+    if (mCatAppMedia) {
+      const buf = await readUiCatalogueAppMedia(mCatAppMedia[1], mCatAppMedia[2]);
+      if (!buf) return json(res, 404, { error: "ui-catalogue app media not in cache", slug: mCatAppMedia[1], file: mCatAppMedia[2] });
+      res.writeHead(200, {
+        "content-type": contentTypeFor(mCatAppMedia[2]),
+        "content-length": buf.length,
+        "cache-control": "public, max-age=31536000, immutable",
+      });
+      return res.end(buf);
+    }
+    if (p === "/api/catalogue/apps.json") {
+      return json(res, 200, await readUiCatalogueApps());
+    }
+    if (p === "/api/catalogue/apps") {
+      return json(
+        res,
+        200,
+        await searchUiCatalogueApps({
+          query: url.searchParams.get("q") || "",
+          platform: url.searchParams.get("platform") || "",
+          topic: url.searchParams.get("topic") || "",
+          offset: url.searchParams.get("offset") || 0,
+          limit: url.searchParams.get("limit") || 30,
+        }),
+      );
+    }
+    const mCatAppApi = p.match(/^\/api\/catalogue\/apps\/([a-z0-9][a-z0-9._-]*)\.json$/);
+    if (mCatAppApi) {
+      const app = await readUiCatalogueApp(mCatAppApi[1]);
+      if (!app) return json(res, 404, { error: "ui-catalogue app not in cache", slug: mCatAppApi[1] });
+      return json(res, 200, app);
+    }
+    if (p === "/api/catalogue/facets.json") {
+      return json(res, 200, await readUiCatalogueFacets());
+    }
+    if (p === "/api/catalogue/provenance.json") {
+      const prov = await readUiCatalogueProvenance();
+      if (!prov) return json(res, 404, { error: "ui-catalogue provenance not in cache" });
+      return json(res, 200, prov);
+    }
+    if (p === "/api/catalogue/screens") {
+      return json(
+        res,
+        200,
+        await searchUiCatalogueScreens({
+          query: url.searchParams.get("q") || "",
+          app: url.searchParams.get("app") || "",
+          platform: url.searchParams.get("platform") || "",
+          offset: url.searchParams.get("offset") || 0,
+          limit: url.searchParams.get("limit") || 30,
+        }),
+      );
     }
 
     // ---------------------------------------------------- Dashboards

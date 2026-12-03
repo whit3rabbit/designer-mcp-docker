@@ -255,6 +255,7 @@ export const DAISYUI_DIR = join(CACHE_DIR, "daisyui");
 export const BASEUI_DIR = join(CACHE_DIR, "baseui");
 export const UIKITS_DIR = join(CACHE_DIR, "uikits");
 export const REFERO_STYLES_DIR = join(CACHE_DIR, "refero-styles");
+export const UI_CATALOGUE_DIR = join(CACHE_DIR, "ui-catalogue");
 
 /**
  * The Claude Design layer, one directory per system.

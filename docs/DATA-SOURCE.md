@@ -95,6 +95,9 @@ surface and stays never-requested.
   (MIT). No pages are scraped for either.
 - **79 Base UI doc pages** (37 components, 42 guides), from the first-party
   `base-ui.com/llms.txt` index and the markdown pages it links (see below).
+- **192 real mobile & web apps (66,846 screen captions)**, from
+  `Danil0v3s/ui-catalogue` (GPL-3.0 repo, sparse-cloned into `ui-catalogue/`
+  with compressed 400px WebP previews for the top 20 screens per app).
 
 Completeness was verified by comparing the sitemap against every id found on
 all 52 collection pages: **0 style ids appear in collections that are missing

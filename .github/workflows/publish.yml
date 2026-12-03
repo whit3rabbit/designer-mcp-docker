@@ -70,6 +70,14 @@ jobs:
           restore-keys: |
             catalog-refero-styles-${{ runner.os }}-
 
+      - name: Restore UI Catalogue cache
+        uses: actions/cache@v6
+        with:
+          path: ~/.design-cache/ui-catalogue
+          key: catalog-ui-catalogue-${{ runner.os }}-${{ hashFiles('scripts/fetch-ui-catalogue.mjs', 'data/ui-catalogue/pin.json') }}
+          restore-keys: |
+            catalog-ui-catalogue-${{ runner.os }}-
+
       - name: Restore UI kits cache
         uses: actions/cache@v6
         with:
@@ -114,6 +122,7 @@ jobs:
           # Group 2 (independent): pinned frameworks & components (pin-matched layers skip in <10ms)
           (
             node scripts/fetch-refero-styles.mjs || echo "refero-styles fetch incomplete"
+            node scripts/fetch-ui-catalogue.mjs --if-missing || echo "ui-catalogue fetch incomplete"
             node scripts/fetch-gradientdeck.mjs || echo "component fetch incomplete"
             node scripts/fetch-reui.mjs --if-missing || echo "reui fetch incomplete"
             node scripts/fetch-dashboards.mjs --if-missing || echo "dashboards fetch incomplete"
