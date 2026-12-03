@@ -1515,22 +1515,40 @@ const server = createServer(async (req, res) => {
       return sendHtml(res, referoStyleHtml(catalogRs, detail, referoStylesHelpers()));
     }
 
-    // ---------------------------------------------------- UI Catalogue (Mobile & App Screens)
-    if (p === "/catalogue" || p === "/catalogue/" || p === "/catalogue/apps" || p === "/catalogue/apps/") {
+    // ---------------------------------------------------- UI Catalogue (Inspiration: All, Mobile & Web App Screens)
+    const catalogueCounts = (appsList = []) => ({
+      all: appsList.length,
+      mobile: appsList.filter((a) => a.platform === "mobile").length,
+      web: appsList.filter((a) => a.platform === "web").length,
+    });
+    if (
+      p === "/catalogue" ||
+      p === "/catalogue/" ||
+      p === "/catalogue/apps" ||
+      p === "/catalogue/apps/" ||
+      p === "/catalogue/mobile" ||
+      p === "/catalogue/mobile/" ||
+      p === "/catalogue/web" ||
+      p === "/catalogue/web/"
+    ) {
       const [appsIdx, facets] = await Promise.all([readUiCatalogueApps(), readUiCatalogueFacets()]);
+      const apps = appsIdx.apps || [];
+      const platform = p.startsWith("/catalogue/mobile") ? "mobile" : p.startsWith("/catalogue/web") ? "web" : "all";
       return sendHtml(
         res,
         uiCatalogueAppsHtml({
-          apps: appsIdx.apps || [],
+          apps,
           totalScreens: appsIdx.totalScreens || facets.totals?.screens || 66846,
+          platform,
+          counts: catalogueCounts(apps),
         }),
       );
     }
     const mCatAppPage = p.match(/^\/catalogue\/app\/([a-z0-9][a-z0-9._-]*)$/);
     if (mCatAppPage) {
-      const app = await readUiCatalogueApp(mCatAppPage[1]);
+      const [app, appsIdx] = await Promise.all([readUiCatalogueApp(mCatAppPage[1]), readUiCatalogueApps()]);
       if (!app) return json(res, 404, { error: "ui-catalogue app not in cache", slug: mCatAppPage[1] });
-      return sendHtml(res, uiCatalogueAppDetailHtml({ app }));
+      return sendHtml(res, uiCatalogueAppDetailHtml({ app, counts: catalogueCounts(appsIdx.apps || []) }));
     }
     const mCatAppMedia = p.match(/^\/catalogue\/media\/apps\/([a-z0-9][a-z0-9._-]*)\/([a-zA-Z0-9._-]+)$/);
     if (mCatAppMedia) {

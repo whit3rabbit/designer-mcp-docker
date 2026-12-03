@@ -93,10 +93,10 @@ Inspect built offline frontend CDN assets: `view: "summary"` (default, omits 200
 List/search offline `designer-dashboards` artifacts (`kind`: `all` | `stacks` | `starters` | `presets` | `verticals` | `frameworks` | `references` | `subskills`, `query?`, `limit?`) or read one (`kind` + `id` + optional `path`, `offset?`, `maxBytes?`).
 
 ### `design_catalogue`
-Search or inspect 192 real mobile & web apps (66,846 searchable screen captions and top-20 offline WebP screen previews per app).
+Search or inspect 192 real mobile & web apps (127 mobile, 65 web; 66,846 searchable screen captions and top-20 offline WebP screen previews per app). Gallery routes: `/catalogue`, `/catalogue/mobile`, `/catalogue/web`, `/catalogue/app/<slug>`.
 - `mode?` (`apps` | `screens` | `app` | `facets`, default `apps`).
-- `apps` / `screens` filters: `query?`, `app?`, `platform?` (`mobile` | `web`), `topic?`, `offset?`, `limit?`.
-- `mode: "app"` with `app` (and optional `query`, `offset`, `limit` for screens). Returns `localMediaPath` when the screen WebP is baked on disk.
+- `apps` / `screens` filters: `query?`, `app?`, `platform?` (`mobile` | `web`), `topic?`, `hasImage?` (only screens with baked WebP previews), `offset?`, `limit?`.
+- `mode: "app"` with `app` (and optional `query`, `hasImage`, `offset`, `limit` for screens). Returns `platformRoute` and `localMediaPath` when the screen WebP is baked on disk.
 - Canonical refs: `designer:catalogue:app:<slug>` and `designer:catalogue:app:<slug>:<position>`.
 
 ### `design_picks`

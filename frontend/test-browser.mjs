@@ -484,9 +484,16 @@ try {
   });
   assert.equal(gsap, manifest.packages.find(({ name }) => name === "gsap").version);
 
-  // Verify Mobile & App Screens (/catalogue and /catalogue/app/:slug) renders offline with zero off-origin requests.
+  // Verify Inspiration (/catalogue, /catalogue/mobile, /catalogue/web, and /catalogue/app/:slug) renders offline with zero off-origin requests.
   await page.goto(origin + "/catalogue");
   await expect(page.locator("#apps-grid .app-card").first()).toBeVisible();
+  await expect.poll(() => page.locator("#apps-grid .app-card img").first().evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);
+  await page.goto(origin + "/catalogue/mobile");
+  await expect(page.locator('#apps-grid .app-card[data-platform="mobile"]').first()).toBeVisible();
+  await expect(page.locator('#apps-grid .app-card[data-platform="web"]')).toHaveCount(0);
+  await page.goto(origin + "/catalogue/web");
+  await expect(page.locator('#apps-grid .app-card[data-platform="web"]').first()).toBeVisible();
+  await expect(page.locator('#apps-grid .app-card[data-platform="mobile"]')).toHaveCount(0);
   await expect.poll(() => page.locator("#apps-grid .app-card img").first().evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);
   await page.locator("#apps-grid .app-card .app-link").first().click();
   await expect(page.locator("#app-screen-grid .screen-card").first()).toBeVisible();

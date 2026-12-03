@@ -4054,15 +4054,20 @@ section("15. Consolidated v2 MCP surface (default 17 tools)");
     const catAppsPath = join(CACHE_DIR, "ui-catalogue", "apps.json");
     if (existsSync(catAppsPath)) {
       const catFacets = toolJson(await v2Call("tools/call", { name: "design_catalogue", arguments: { mode: "facets" } }));
-      catFacets.available === true && catFacets.totals?.apps >= 190 && catFacets.totals?.screens >= 60000
-        ? ok(`design_catalogue facets reports ${catFacets.totals.apps} apps and ${catFacets.totals.screens} screens`)
-        : bad("design_catalogue facets missing expected totals");
+      catFacets.available === true && catFacets.totals?.apps >= 190 && catFacets.totals?.screens >= 60000 && catFacets.routes?.mobile === "/catalogue/mobile" && catFacets.routes?.web === "/catalogue/web"
+        ? ok(`design_catalogue facets reports ${catFacets.totals.apps} apps, ${catFacets.totals.screens} screens, and Mobile/Web routes`)
+        : bad("design_catalogue facets missing expected totals or routes");
 
       const catApps = toolJson(await v2Call("tools/call", { name: "design_catalogue", arguments: { mode: "apps", platform: "mobile", limit: 5 } }));
       const firstApp = catApps.apps?.[0];
-      firstApp?.slug
+      firstApp?.slug && firstApp.platformRoute === "/catalogue/mobile"
         ? ok(`design_catalogue apps search returned ${catApps.total} mobile apps`)
         : bad("design_catalogue apps search returned no match");
+
+      const catWebApps = toolJson(await v2Call("tools/call", { name: "design_catalogue", arguments: { mode: "apps", platform: "web", limit: 5 } }));
+      catWebApps.total >= 60 && catWebApps.apps?.[0]?.platformRoute === "/catalogue/web"
+        ? ok(`design_catalogue apps search returned ${catWebApps.total} web apps with platformRoute`)
+        : bad("design_catalogue web apps search failed");
 
       if (firstApp) {
         const oneApp = toolJson(await v2Call("tools/call", { name: "design_catalogue", arguments: { mode: "app", app: firstApp.slug, limit: 5 } }));
@@ -4070,16 +4075,21 @@ section("15. Consolidated v2 MCP surface (default 17 tools)");
           ? ok(`design_catalogue app detail returns screens with localMediaPath for ${firstApp.slug}`)
           : bad(`design_catalogue app detail failed for ${firstApp.slug}`);
 
+        const resAppSummary = toolJson(await v2Call("tools/call", { name: "design_resolve", arguments: { ref: `designer:catalogue:app:${firstApp.slug}` } }));
+        resAppSummary.found === true && resAppSummary.nextCall?.tool === "design_catalogue" && resAppSummary.data?.platformRoute === "/catalogue/mobile"
+          ? ok(`design_resolve resolves designer:catalogue:app:${firstApp.slug} with nextCall`)
+          : bad("design_resolve failed for app-level ref");
+
         const resApp = toolJson(await v2Call("tools/call", { name: "design_resolve", arguments: { ref: `designer:catalogue:app:${firstApp.slug}:1` } }));
         resApp.found === true && resApp.data?.localMediaPath
           ? ok(`design_resolve resolves designer:catalogue:app:${firstApp.slug}:1`)
           : bad(`design_resolve failed for app screen ref`);
       }
 
-      const catScreens = toolJson(await v2Call("tools/call", { name: "design_catalogue", arguments: { mode: "screens", query: "checkout", limit: 5 } }));
-      (catScreens.screens?.length || 0) > 0
-        ? ok(`design_catalogue screens search returned ${catScreens.total} matches for 'checkout'`)
-        : bad("design_catalogue screens search returned 0 matches for 'checkout'");
+      const catScreens = toolJson(await v2Call("tools/call", { name: "design_catalogue", arguments: { mode: "screens", query: "checkout", hasImage: true, limit: 5 } }));
+      (catScreens.screens?.length || 0) > 0 && catScreens.screens.every((s) => s.hasImage && s.localMediaPath && existsSync(s.localMediaPath))
+        ? ok(`design_catalogue screens search (hasImage: true) returned ${catScreens.total} matches with local WebPs`)
+        : bad("design_catalogue screens search (hasImage: true) failed");
     } else {
       ok("design_catalogue live checks skipped (ui-catalogue not in cache)");
     }
@@ -4131,15 +4141,23 @@ section("18. UI Catalogue Mobile & Apps sweep");
         if (await fetch(`http://127.0.0.1:${UC_PORT}/healthz`).then((r) => r.ok, () => false)) break;
         await new Promise((r) => setTimeout(r, 100));
       }
-      const [listHtml, appsAliasHtml] = await Promise.all([
+      const [listHtml, mobileHtml, webHtml, appsAliasHtml] = await Promise.all([
         fetch(`http://127.0.0.1:${UC_PORT}/catalogue`).then((r) => r.text()),
+        fetch(`http://127.0.0.1:${UC_PORT}/catalogue/mobile`).then((r) => r.text()),
+        fetch(`http://127.0.0.1:${UC_PORT}/catalogue/web`).then((r) => r.text()),
         fetch(`http://127.0.0.1:${UC_PORT}/catalogue/apps`).then((r) => r.text()),
       ]);
-      listHtml.includes("Mobile &amp; App Screens") && listHtml.includes("/catalogue/app/")
-        ? ok("/catalogue Mobile & App Screens page renders")
-        : bad("/catalogue page missing expected content");
-      appsAliasHtml.includes("Mobile &amp; App Screens")
-        ? ok("/catalogue/apps alias renders Mobile & App Screens")
+      listHtml.includes("Inspiration — App Screens") && listHtml.includes("/catalogue/mobile") && listHtml.includes("/catalogue/web")
+        ? ok("/catalogue Inspiration — App Screens page renders with Mobile & Web subnav")
+        : bad("/catalogue page missing expected content or subnav");
+      mobileHtml.includes("Mobile Apps") && mobileHtml.includes('data-platform="mobile"') && !mobileHtml.includes('data-platform="web"')
+        ? ok("/catalogue/mobile renders Mobile apps only")
+        : bad("/catalogue/mobile failed platform split check");
+      webHtml.includes("Web Apps") && webHtml.includes('data-platform="web"') && !webHtml.includes('data-platform="mobile"')
+        ? ok("/catalogue/web renders Web apps only")
+        : bad("/catalogue/web failed platform split check");
+      appsAliasHtml.includes("Inspiration — App Screens")
+        ? ok("/catalogue/apps alias renders Inspiration — App Screens")
         : bad("/catalogue/apps alias failed");
 
       const sampleApp = apps[0];

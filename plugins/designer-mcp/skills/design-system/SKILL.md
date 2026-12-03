@@ -17,7 +17,7 @@ Ground every visual decision in real product evidence before implementation—ne
 | **Build** the locked direction as web UI | Apply the craft rules, plan, build, critique against the lock | [frontend-design/SKILL.md](frontend-design/SKILL.md) |
 | **Visual QA / Verify a build** | Render target, resample applied roles, check coverage & visual fidelity | [references/visual-workflow.md](references/visual-workflow.md) |
 
-> **Scope note:** This offline deployment covers `DESIGN.md` systems from four sources (Refero, Refero Styles deep profiles, OpenDesign, System Templates), plus UI kits, presets, and library manifests. The [designer-mcp](../designer-mcp/SKILL.md) skill says which `design_*` tool to call for each. Paid Refero **Screens** and **Flows** are not included: for screen or journey questions, use the craft references below and the user's material, and say so plainly rather than inventing precedent.
+> **Scope note:** This offline deployment covers `DESIGN.md` systems from four sources (Refero, Refero Styles deep profiles, OpenDesign, System Templates), offline **Mobile (127) & Web (65) App Screens** (`design_catalogue`, 66,846 captions + top-20 WebP previews/app), plus UI kits, presets, and library manifests. The [designer-mcp](../designer-mcp/SKILL.md) skill says which `design_*` tool to call for each. Paid Refero **Screens** and **Flows** (`refero_*`) are not included; use `design_catalogue` for real app screens/flows alongside the craft references below.
 
 ## Non-Negotiables
 

@@ -162,6 +162,7 @@ export async function searchUiCatalogueScreens({
   query = "",
   app = "",
   platform = "",
+  hasImage = false,
   offset = 0,
   limit = 30,
 } = {}) {
@@ -174,6 +175,7 @@ export async function searchUiCatalogueScreens({
   const matches = [];
   for (const row of rows) {
     const [slug, name, rowPlat, position, caption, file] = row;
+    if (hasImage && !file) continue;
     if (plat && String(rowPlat || "").toLowerCase() !== plat) continue;
     if (appNeedle && slug.toLowerCase() !== appNeedle && !name.toLowerCase().includes(appNeedle)) continue;
     if (terms.length) {

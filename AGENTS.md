@@ -55,7 +55,7 @@ local cache and built frontend with zero outbound network calls:
 | `/` and `/api/designs-index.json` | Unified Design Systems gallery: **1,747 unique `DESIGN.md` systems** merging Classic Refero (1,342 — 588 joined by domain with Refero Styles deep profiles), standalone Refero Styles (200), OpenDesign (198), and vendored System Templates (7), with multi-facet client-side filtering (theme, 10 hue swatches, custom brand hex distance matcher, ground tone, palette feel, typography, industry, mood, surface, deliverables, URL query sync) |
 | `/design/:id` | Classic Refero or OpenDesign detail page: screenshot or live OpenDesign / Claude Design preview, tokens, type scale, `DESIGN.md`, copyable `designer:<source>:<id>` theme reference, and a direct Deep Style Profile banner when a matching Refero Styles record exists |
 | `/refero-styles` and `/refero-styles/style/:uuid` | 788 Refero Styles: per-site deep design-system profiles with named color tokens, surfaces, component CSS recipes, typography with substitutes, dos/donts, mirrored SVG/WebP assets (`/refero-styles/asset/:file`), Refero-authored `DESIGN.md`, and cross-link back to `/design/:id`; `/api/refero-styles*` serves JSON |
-| `/catalogue`, `/catalogue/apps`, `/catalogue/app/:slug` | Mobile & App Screens (`Danil0v3s/ui-catalogue`): **192 real mobile & web apps & 66,846 searchable screen captions** with compressed top-20 offline screen WebP previews per app (`/catalogue/app/:slug`); `/api/catalogue/*` serves JSON |
+| `/catalogue`, `/catalogue/mobile`, `/catalogue/web`, `/catalogue/app/:slug` | Inspiration — App Screens (`Danil0v3s/ui-catalogue`): **192 real apps (127 mobile, 65 web) & 66,846 searchable screen captions** with compressed top-20 offline screen WebP previews per app (`/catalogue/app/:slug`); `/api/catalogue/*` serves JSON |
 | `/components` and `/api/components-hub.json` | Unified Components Hub: **2,035 components across 25 libraries** with explicit Library, Stack, and Live/Docs badges, library filter bar (GradientDeck AI, shadcn/ui, ReUI, HeroUI v3, Mantine, daisyUI, HyperUI, Base UI, plus all 16 UI kits), stack filter, and cross-library spotlight; initial SSR renders the 110 GradientDeck AI + Slopstrap cards with thumbnails |
 | `/components/compare` and `/components/compare/:slug` | Cross-Library Component Comparator: **49 canonical generic UI primitives** (Button, Dialog, Tabs, Accordion, Table, Card, Input, Select, Tooltip, Badge, Alert, Drawer, etc.) with an interactive Library Switcher tab bar framing live offline previews and docs side by side |
 | `/components/icons` | Offline Icons Browser: five packs (Lucide from cached `lucide.min.js`; Tabler, Phosphor, Hugeicons, Radix baked to `/assets/<v>/icons/<pack>.json` by `frontend/icon-packs.mjs`, lazy-loaded per pack, `?pack=` / `?style=` URL sync) with size/stroke/color sliders and one-click Copy SVG and React JSX. Pack metadata lives once in `scripts/lib/icon-packs.mjs`, shared with `design_resolve` |
@@ -122,7 +122,7 @@ network requests**:
   `scripts/lib/kit-ui.mjs` delegates `kitNav()` and `KIT_CSS` to `ui.mjs` so
   `/` and `/design/:id` match every other page.
 - **6-pillar top navigation**: The nav is organized into **6 task-oriented
-  pillars**: `Design Systems`, `Mobile`, `Components`, `Starters`,
+  pillars**: `Design Systems`, `Inspiration`, `Components`, `Starters`,
   `Effects & Presets`, and `Assets & Docs`, plus a Light/Dark toggle and `Skill`
   link. Section sub-pages use `subnav()` strips below the main bar, and **every
   legacy library URL** (`/refero-styles`, `/templates`, `/reui`, `/heroui`,
@@ -451,8 +451,10 @@ five concrete ways:
   harness docs (`docs/agents/` there, not in this repo). Keep paths in
   sync when those docs change.
 - Keep the skills' tool names (`design_*`, `refero_*`) in sync with the
-  actual servers and their scope honest: no screens/flows layer exists. Route
-  those asks to the craft references. Never invent precedent.
+  actual servers and their scope honest: paid Refero screens/flows are not
+  included, while offline Mobile & Web App Screens (`ui-catalogue`) are served
+  by `design_catalogue`. Route general UX flow questions to `design_catalogue`
+  plus the craft references. Never invent precedent.
 - The designer-mcp skill carries the plugin's skill directory
   (`skills/designer-mcp/references/skill-directory.md`): the four skills,
   their bundled sub-skills, trigger phrases, an installed-check, and the

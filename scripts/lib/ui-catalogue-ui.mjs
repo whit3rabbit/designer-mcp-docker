@@ -1,14 +1,16 @@
 /**
- * ui-catalogue-ui.mjs — HTML views for the Mobile & App Screens pillar (`/catalogue`).
+ * ui-catalogue-ui.mjs — HTML views for the Inspiration (App Screens) pillar.
  *
  * Covers:
- *   - `/catalogue` (and `/catalogue/apps` alias)  192 real mobile & web apps with multi-screen preview strips.
+ *   - `/catalogue` (and `/catalogue/apps` alias)  All 192 apps with platform filter.
+ *   - `/catalogue/mobile`                         127 mobile apps & screen flows.
+ *   - `/catalogue/web`                            65 web apps & landscape desktop flows.
  *   - `/catalogue/app/:slug`                      Full app screen flow + 66k searchable screen captions.
  *
  * Zero outbound network requests: all screen WebP previews resolve locally via `mediaBase`.
  */
 
-import { shellHead, shellStyle, nav, mcpButton } from "./ui.mjs";
+import { shellHead, shellStyle, nav, catalogueSubnav, mcpButton } from "./ui.mjs";
 
 const esc = (s) =>
   String(s ?? "")
@@ -85,20 +87,24 @@ const CATALOGUE_CSS = `
     display:grid; grid-template-columns:repeat(4, 1fr); gap:4px; padding:8px;
     background:var(--panel2); border-bottom:1px solid var(--line); aspect-ratio:16/9;
   }
-  .app-strip img { width:100%; height:100%; object-fit:cover; border-radius:5px; border:1px solid var(--line); background:var(--panel); }
+  .app-strip.web { grid-template-columns:repeat(2, 1fr); aspect-ratio:16/9; }
+  .app-strip img { width:100%; height:100%; object-fit:cover; object-position:top; border-radius:5px; border:1px solid var(--line); background:var(--panel); }
   .app-meta { padding:10px 12px 6px; display:grid; gap:4px; }
   .app-meta strong { font-size:14.5px; color:var(--strong); }
   .app-meta small { color:var(--muted); font-size:12px; }
   .app-foot { padding:4px 12px 10px; display:flex; align-items:center; justify-content:space-between; gap:8px; }
 
   .screen-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap:12px; }
+  .screen-grid.web { grid-template-columns:repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
   .screen-card {
     display:flex; flex-direction:column; border:1px solid var(--line); border-radius:10px;
     background:var(--panel); overflow:clip;
     content-visibility:auto; contain-intrinsic-size:auto 360px;
   }
+  .screen-grid.web .screen-card { contain-intrinsic-size:auto 280px; }
   .screen-card:hover { border-color:var(--accent); }
   .screen-shot { aspect-ratio:9/16; background:var(--panel2); border-bottom:1px solid var(--line); overflow:hidden; cursor:pointer; padding:0; border-left:0; border-right:0; border-top:0; width:100%; }
+  .screen-shot.web { aspect-ratio:16/10; }
   .screen-shot img { width:100%; height:100%; object-fit:cover; object-position:top; display:block; }
   .screen-cap { padding:8px 10px; font-size:11.5px; line-height:1.45; color:var(--muted); flex:1 1 auto; }
   .screen-foot { padding:0 10px 9px; display:flex; align-items:center; justify-content:space-between; font-size:11px; color:var(--muted); }
@@ -117,7 +123,7 @@ const CATALOGUE_CSS = `
 
 const CATALOGUE_STYLE_LINK = shellStyle("ui-catalogue", CATALOGUE_CSS);
 
-function page({ active = "catalogue", title, body }) {
+function page({ active = "catalogue", title, body, counts = {} }) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -128,6 +134,7 @@ ${shellHead(CATALOGUE_STYLE_LINK)}
 </head>
 <body>
 ${nav(active)}
+${catalogueSubnav(active, counts)}
 <main id="main-content">
 ${body}
 </main>
@@ -136,21 +143,48 @@ ${body}
 }
 
 /**
- * `/catalogue` (and `/catalogue/apps`) — 192 real mobile & web apps with multi-screen preview strips.
+ * `/catalogue`, `/catalogue/mobile`, `/catalogue/web` — real mobile & web apps
+ * with multi-screen preview strips.
  */
 export function uiCatalogueAppsHtml({
   apps = [],
   totalScreens = 66846,
   mediaBase = "/catalogue/media",
+  platform = "all",
+  counts,
 } = {}) {
   const mobileCount = apps.filter((a) => a.platform === "mobile").length;
   const webCount = apps.filter((a) => a.platform === "web").length;
+  const navCounts = counts || { all: apps.length, mobile: mobileCount, web: webCount };
 
-  const cards = apps
+  const visibleApps =
+    platform === "mobile" || platform === "web"
+      ? apps.filter((a) => a.platform === platform)
+      : apps;
+  const visibleScreens = visibleApps.reduce((sum, a) => sum + (Number(a.screenCount) || 0), 0);
+
+  const active =
+    platform === "mobile" ? "catalogue-mobile" : platform === "web" ? "catalogue-web" : "catalogue";
+  const heading =
+    platform === "mobile"
+      ? "Mobile Apps"
+      : platform === "web"
+        ? "Web Apps"
+        : "Inspiration — App Screens";
+  const lead =
+    platform === "mobile"
+      ? `${visibleApps.length} production iOS & Android apps with ${visibleScreens.toLocaleString()} searchable screen captions and offline preview strips.`
+      : platform === "web"
+        ? `${visibleApps.length} production desktop & web SaaS apps with ${visibleScreens.toLocaleString()} searchable screen captions and offline preview strips.`
+        : `${apps.length} production mobile & web apps with ${totalScreens.toLocaleString()} searchable screen captions and offline preview strips.`;
+
+  const cards = visibleApps
     .map((app) => {
       const ref = `designer:catalogue:app:${app.slug}`;
+      const isWeb = app.platform === "web";
+      const stripLimit = isWeb ? 2 : 4;
       const strip = (app.previewScreens || [])
-        .slice(0, 4)
+        .slice(0, stripLimit)
         .map(
           (f, i) =>
             `<img loading="lazy" src="${esc(`${mediaBase}/apps/${app.slug}/${f}`)}" alt="${esc(`${app.name} screen ${i + 1}`)}">`,
@@ -159,7 +193,7 @@ export function uiCatalogueAppsHtml({
       const hay = `${app.name} ${app.slug} ${app.platform} ${(app.topics || []).join(" ")}`.toLowerCase();
       return `<article class="app-card" data-platform="${esc(app.platform)}" data-hay="${esc(hay)}">
         <a class="app-link" href="/catalogue/app/${esc(app.slug)}">
-          <div class="app-strip">${strip || "<span>No previews</span>"}</div>
+          <div class="app-strip${isWeb ? " web" : ""}">${strip || "<span>No previews</span>"}</div>
           <div class="app-meta">
             <strong>${esc(app.name)}</strong>
             <small>${esc(app.platform)} · ${esc(app.screenCount)} screens (${esc(app.bakedScreens)} previews)</small>
@@ -173,27 +207,32 @@ export function uiCatalogueAppsHtml({
     })
     .join("");
 
+  const platformPills =
+    platform === "all"
+      ? `<div class="pills" id="apps-plat" role="group" aria-label="Platform filter">
+        <button type="button" class="pill on" data-plat="">All <span class="cnt">${esc(apps.length)}</span></button>
+        <button type="button" class="pill" data-plat="mobile">Mobile <span class="cnt">${esc(mobileCount)}</span></button>
+        <button type="button" class="pill" data-plat="web">Web <span class="cnt">${esc(webCount)}</span></button>
+      </div>`
+      : "";
+
   const body = `
 <div class="wrap">
   <div class="hero">
     <div>
-      <h1>Mobile &amp; App Screens</h1>
-      <p class="lead">${esc(apps.length)} production mobile &amp; web apps with ${esc(totalScreens.toLocaleString())} searchable screen captions and offline preview strips.</p>
+      <h1>${esc(heading)}</h1>
+      <p class="lead">${esc(lead)}</p>
     </div>
   </div>
 
   <div class="toolbar">
     <div class="search-row">
       <input id="apps-q" type="search" placeholder="Search app name or flow topic (checkout, onboarding, pricing)…" aria-label="Search apps">
-      <div class="pills" id="apps-plat" role="group" aria-label="Platform filter">
-        <button type="button" class="pill on" data-plat="">All <span class="cnt">${esc(apps.length)}</span></button>
-        <button type="button" class="pill" data-plat="mobile">Mobile <span class="cnt">${esc(mobileCount)}</span></button>
-        <button type="button" class="pill" data-plat="web">Web <span class="cnt">${esc(webCount)}</span></button>
-      </div>
+      ${platformPills}
     </div>
   </div>
 
-  <div class="status-bar"><span id="apps-status">Showing ${esc(apps.length)} of ${esc(apps.length)} apps</span></div>
+  <div class="status-bar"><span id="apps-status">Showing ${esc(visibleApps.length)} of ${esc(visibleApps.length)} apps</span></div>
   <div class="app-grid" id="apps-grid">${cards}</div>
 </div>
 <script>
@@ -220,20 +259,23 @@ export function uiCatalogueAppsHtml({
     statusEl.textContent = 'Showing ' + shown + ' of ' + cards.length + ' apps';
   }
   qEl.addEventListener('input', apply);
-  platWrap.addEventListener('click', function(e){
-    var b = e.target.closest('.pill[data-plat]');
-    if (!b) return;
-    plat = b.getAttribute('data-plat');
-    platWrap.querySelectorAll('.pill').forEach(function(x){ x.classList.toggle('on', x === b); });
-    apply();
-  });
+  if (platWrap) {
+    platWrap.addEventListener('click', function(e){
+      var b = e.target.closest('.pill[data-plat]');
+      if (!b) return;
+      plat = b.getAttribute('data-plat');
+      platWrap.querySelectorAll('.pill').forEach(function(x){ x.classList.toggle('on', x === b); });
+      apply();
+    });
+  }
 })();
 </script>`;
 
   return page({
-    active: "catalogue",
-    title: "Mobile & App Screens — Designer",
+    active,
+    title: `${heading} — Designer`,
     body,
+    counts: navCounts,
   });
 }
 
@@ -243,8 +285,14 @@ export function uiCatalogueAppsHtml({
 export function uiCatalogueAppDetailHtml({
   app,
   mediaBase = "/catalogue/media",
+  counts = {},
 } = {}) {
   const ref = `designer:catalogue:app:${app.slug}`;
+  const isWeb = app.platform === "web";
+  const active = isWeb ? "catalogue-web" : "catalogue-mobile";
+  const backHref = isWeb ? "/catalogue/web" : "/catalogue/mobile";
+  const backLabel = isWeb ? "← All Web Apps" : "← All Mobile Apps";
+
   const screens = app.screens || [];
   const withImg = screens.filter((s) => s.file);
   const withoutImg = screens.filter((s) => !s.file);
@@ -254,7 +302,7 @@ export function uiCatalogueAppDetailHtml({
       const sRef = `designer:catalogue:app:${app.slug}:${s.position}`;
       const src = `${mediaBase}/apps/${app.slug}/${s.file}`;
       return `<article class="screen-card" data-hay="${esc(String(s.caption || "").toLowerCase())}">
-        <button type="button" class="screen-shot" data-idx="${idx}" data-src="${esc(src)}" data-pos="${esc(s.position)}" data-cap="${esc(s.caption)}" data-ref="${esc(sRef)}">
+        <button type="button" class="screen-shot${isWeb ? " web" : ""}" data-idx="${idx}" data-src="${esc(src)}" data-pos="${esc(s.position)}" data-cap="${esc(s.caption)}" data-ref="${esc(sRef)}">
           <img loading="lazy" src="${esc(src)}" alt="${esc(`${app.name} screen ${s.position}`)}">
         </button>
         <div class="screen-cap">${esc(s.caption || `Screen #${s.position}`)}</div>
@@ -284,7 +332,7 @@ export function uiCatalogueAppDetailHtml({
 
   const body = `
 <div class="wrap">
-  <a class="back" href="/catalogue">← All Mobile &amp; App Screens</a>
+  <a class="back" href="${esc(backHref)}">${esc(backLabel)}</a>
   <div class="hero">
     <div>
       <h1>${esc(app.name)}</h1>
@@ -303,7 +351,7 @@ export function uiCatalogueAppDetailHtml({
   </div>
   <div class="status-bar"><span id="app-screen-status">Showing ${esc(withImg.length)} previewed screens${withoutImg.length ? ` + ${esc(withoutImg.length)} indexed captions` : ""}</span></div>
 
-  <div class="screen-grid" id="app-screen-grid">${screenCards}</div>
+  <div class="screen-grid${isWeb ? " web" : ""}" id="app-screen-grid">${screenCards}</div>
 
   ${
     withoutImg.length
@@ -398,8 +446,9 @@ export function uiCatalogueAppDetailHtml({
 </script>`;
 
   return page({
-    active: "catalogue",
-    title: `${app.name} (${app.screenCount} screens) — Mobile & App Screens`,
+    active,
+    title: `${app.name} (${app.screenCount} screens) — Inspiration`,
     body,
+    counts,
   });
 }

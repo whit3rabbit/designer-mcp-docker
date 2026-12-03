@@ -41,9 +41,9 @@ script paths elsewhere in the plugin.
 | pages | designer-dashboards | Unified Nav IR, derived breadcrumbs/titles, 16 industry verticals, 11 app shells, print invoices | [../../designer-dashboards/pages/SKILL.md](../../designer-dashboards/pages/SKILL.md) |
 | audit | designer-dashboards | Token parity, WCAG 2.1 AA 18-point gate, RTL logical properties, dep & secret hygiene | [../../designer-dashboards/audit/SKILL.md](../../designer-dashboards/audit/SKILL.md) |
 
-The Mantine, daisyUI, Base UI, Refero Styles, and UI Kits catalog layers have MCP
+The Mantine, daisyUI, Base UI, Refero Styles, Mobile & Web App Screens, and UI Kits catalog layers have MCP
 tools (`design_kit_* (kit: "mantine")`, `design_kit_* (kit: "daisyui")`, `design_kit_* (kit: "baseui")`,
-`design_search / design_get`, `design_kit_*`) but no sub-skill. Route those asks to
+`design_search / design_get`, `design_catalogue`, `design_kit_*`) but no sub-skill. Route those asks to
 this skill's [SKILL.md](../SKILL.md), which names the tools to start with.
 
 ## How to tell what is installed
@@ -139,5 +139,7 @@ Rules:
   skill's `design_picks` and `design_resolve`.
 - "Imitate this product's design language" → the `design_search / design_get` tools for
   the Refero Styles profile of that site.
+- "Show me mobile onboarding or web SaaS checkout flows" → this skill's
+  `design_catalogue` (`platform: "mobile" | "web"`, `mode: "apps" | "screens" | "app"`).
 - "What skills do I have for documents?" → walk the directory above and
   report the four skills and their sub-skills with install status.

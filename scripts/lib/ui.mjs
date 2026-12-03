@@ -116,6 +116,8 @@ const PILLAR_FOR = {
   templates: "designs",
   catalogue: "catalogue",
   "catalogue-apps": "catalogue",
+  "catalogue-mobile": "catalogue",
+  "catalogue-web": "catalogue",
   components: "components",
   reui: "components",
   baseui: "components",
@@ -163,7 +165,7 @@ export function nav(active) {
     <a class="brand" href="/"><svg class="brand-mark" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="1.5" y="1.5" width="13" height="13" rx="3" stroke="currentColor" stroke-width="1.5"/><rect x="4.5" y="4.5" width="7" height="7" rx="1.2" fill="currentColor"/></svg><span>Designer</span></a>
     <div class="nav-links" id="nav-links">
       ${tab("/", "Design Systems", "designs")}
-      ${tab("/catalogue", "Mobile", "catalogue")}
+      ${tab("/catalogue", "Inspiration", "catalogue")}
       ${tab("/components", "Components", "components")}
       ${tab("/starters", "Starters", "starters")}
       ${tab("/presets", "Effects &amp; Presets", "presets")}
@@ -645,7 +647,9 @@ const SHELL_NAV_JS = `(function(){
 
   var QUICK_PAGES = [
     { name: 'Design Systems', sub: 'Unified gallery of 1,747 DESIGN.md systems', kind: 'page', route: '/', tags: 'refero opendesign templates palette color theme' },
-    { name: 'Mobile & App Screens', sub: '192 real mobile & web apps with 66,846 searchable screens', kind: 'page', route: '/catalogue', tags: 'mobile apps screens ios android web flows onboarding checkout' },
+    { name: 'Inspiration — App Screens', sub: '192 real mobile & web apps with 66,846 searchable screens', kind: 'page', route: '/catalogue', tags: 'inspiration apps screens mobile web flows onboarding checkout' },
+    { name: 'Mobile Apps (127)', sub: '127 iOS & Android app flows and offline screen previews', kind: 'page', route: '/catalogue/mobile', tags: 'mobile ios android app screens flows' },
+    { name: 'Web Apps (65)', sub: '65 desktop & web SaaS app flows and offline screen previews', kind: 'page', route: '/catalogue/web', tags: 'web saas desktop app screens flows' },
     { name: 'Components Hub', sub: '2,035 components across 25 offline UI libraries', kind: 'page', route: '/components', tags: 'ui react html shadcn heroui mantine daisyui' },
     { name: 'Compare Across Libraries', sub: '49 generic UI primitives side by side', kind: 'page', route: '/components/compare', tags: 'button dialog tabs accordion table compare' },
     { name: 'Icons Browser', sub: 'Lucide, Tabler, Phosphor, Hugeicons & Radix offline icons with SVG/JSX copy', kind: 'page', route: '/components/icons', tags: 'svg lucide tabler phosphor hugeicons radix icon' },
@@ -945,6 +949,18 @@ export function designsSubnav(active) {
       { href: "/", label: "All Design Systems", key: "designs" },
       { href: "/refero-styles", label: "Refero Deep Styles", key: "refero-styles" },
       { href: "/templates", label: "System Templates", key: "templates" },
+    ],
+    active,
+  );
+}
+
+/** Inspiration (UI Catalogue) pillar strip: All Apps, Mobile, and Web. */
+export function catalogueSubnav(active, counts = {}) {
+  return subnav(
+    [
+      { href: "/catalogue", label: "All Apps", key: "catalogue", count: counts.all },
+      { href: "/catalogue/mobile", label: "Mobile", key: "catalogue-mobile", count: counts.mobile },
+      { href: "/catalogue/web", label: "Web", key: "catalogue-web", count: counts.web },
     ],
     active,
   );

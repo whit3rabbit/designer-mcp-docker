@@ -4,8 +4,10 @@ Depth, synthesis, and reporting detail for the design-system skill. Read this
 when the task needs more than a quick style lookup.
 
 The searches below run through the catalog tools: `design_facets` for the valid
-filter values, `design_search` for each query, and `design_get`
-(`include: "style"` or `"markdown"`) for the styles worth reading in full.
+filter values, `design_search` for each query, `design_get`
+(`include: "style"` or `"markdown"`) for the styles worth reading in full, and
+`design_catalogue` (`platform: "mobile" | "web"`, `mode: "apps" | "screens" | "app"`)
+for real mobile and web app screens and flows.
 
 ## Contents
 
@@ -74,6 +76,7 @@ For a new landing page, brand direction, or major redesign:
 For a product workflow:
 
 - styles for visual language
+- `design_catalogue` (`platform: "mobile" | "web"`, `mode: "screens" | "app"`) for real app screen flows
 - craft references for key states/components
 - interaction reasoning for sequencing
 

@@ -2837,6 +2837,7 @@ async function resolveOneRef(rawRef) {
             caption: screen.caption,
             hasImage: Boolean(screen.file),
             galleryRoute: `/catalogue/app/${app.slug}`,
+            platformRoute: app.platform === "web" ? "/catalogue/web" : "/catalogue/mobile",
             ...(mediaPath ? { localMediaPath: mediaPath } : {}),
           },
         };
@@ -2847,6 +2848,7 @@ async function resolveOneRef(rawRef) {
         found: true,
         name: app.name,
         nextTools: ["design_catalogue"],
+        nextCall: { tool: "design_catalogue", arguments: { mode: "app", app: app.slug } },
         data: {
           slug: app.slug,
           platform: app.platform,
@@ -2854,6 +2856,7 @@ async function resolveOneRef(rawRef) {
           bakedScreens: app.bakedScreens,
           topics: app.topics,
           galleryRoute: `/catalogue/app/${app.slug}`,
+          platformRoute: app.platform === "web" ? "/catalogue/web" : "/catalogue/mobile",
           screensPreview: (app.screens || []).slice(0, 10).map((s) => ({
             position: s.position,
             caption: s.caption,
@@ -3679,13 +3682,18 @@ async function handleCatalogue(args = {}) {
   const mode = asEnum(args.mode, "mode", ["apps", "screens", "app", "facets"]) ||
     (args.app && !args.query ? "app" : "apps");
   const query = optionalString(args.query, "query") || "";
+  const hasImage = asBoolean(args.hasImage, false, "hasImage");
   const offset = asLimit(args.offset, 0, 100_000_000, 0, "offset");
   const limit = asLimit(args.limit, 20, 100, 1, "limit");
 
   if (mode === "facets") {
     const facets = await readUiCatalogueFacets();
     if (!facets?.totals?.apps) return CATALOGUE_UNAVAILABLE;
-    return { available: true, ...facets };
+    return {
+      available: true,
+      routes: { all: "/catalogue", mobile: "/catalogue/mobile", web: "/catalogue/web" },
+      ...facets,
+    };
   }
 
   if (mode === "app") {
@@ -3700,6 +3708,7 @@ async function handleCatalogue(args = {}) {
     if (!rec) throw new Error(`UI Catalogue app "${matched.slug}" record missing`);
     const terms = query && query.toLowerCase() !== needle ? query.toLowerCase().split(/\s+/).filter(Boolean) : [];
     const screensAll = (rec.screens || []).filter((s) => {
+      if (hasImage && !s.file) return false;
       if (!terms.length) return true;
       const cap = String(s.caption || "").toLowerCase();
       return terms.every((t) => cap.includes(t));
@@ -3718,6 +3727,7 @@ async function handleCatalogue(args = {}) {
       available: true,
       ref: `designer:catalogue:app:${rec.slug}`,
       galleryRoute: `/catalogue/app/${rec.slug}`,
+      platformRoute: rec.platform === "web" ? "/catalogue/web" : "/catalogue/mobile",
       id: rec.id,
       slug: rec.slug,
       name: rec.name,
@@ -3737,7 +3747,7 @@ async function handleCatalogue(args = {}) {
     if (!appsList?.apps?.length) return CATALOGUE_UNAVAILABLE;
     const platform = asEnum(args.platform, "platform", ["mobile", "web"]);
     const app = optionalString(args.app, "app") || "";
-    const out = await searchUiCatalogueScreens({ query, app, platform, offset, limit });
+    const out = await searchUiCatalogueScreens({ query, app, platform, hasImage, offset, limit });
     return {
       available: true,
       total: out.total,
@@ -3778,6 +3788,7 @@ async function handleCatalogue(args = {}) {
       bakedScreens: a.bakedScreens,
       topics: a.topics.slice(0, 8),
       galleryRoute: `/catalogue/app/${a.slug}`,
+      platformRoute: a.platform === "web" ? "/catalogue/web" : "/catalogue/mobile",
     })),
   };
 }

@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.5.1 (2026-12-03)
+
+- Image: `ghcr.io/whit3rabbit/designer-mcp:v2.5.1`
+- **Inspiration split into Mobile & Web (`/catalogue/mobile`, `/catalogue/web`):** renamed the top-level pillar back to `Inspiration` (`/catalogue`, 192 apps) with dedicated `Mobile` (127 apps) and `Web` (65 apps, landscape `16/10` screen cards and 2-up wide preview strips) subnav pages across both `preview.mjs` and `build-static.mjs`.
+- **MCP & Skills:** added `hasImage` filtering and `platformRoute` / `routes` metadata to `design_catalogue`, added `nextCall` to app-level `design_resolve` replies, and updated `designer-mcp` and `design-system` skills (`SKILL.md`, `mcp-tools.md`, `skill-directory.md`, `research-playbook.md`) to route app screen and flow requests through `design_catalogue`.
+
 ## v2.5.0 (2026-12-02)
 
 - Image: `ghcr.io/whit3rabbit/designer-mcp:v2.5.0`

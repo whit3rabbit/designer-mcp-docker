@@ -240,6 +240,8 @@ const STATIC_EXACT_ROUTES = new Map([
   ["/refero-styles", "refero-styles/index.html"],
   ["/catalogue", "catalogue/index.html"],
   ["/catalogue/apps", "catalogue/apps/index.html"],
+  ["/catalogue/mobile", "catalogue/mobile/index.html"],
+  ["/catalogue/web", "catalogue/web/index.html"],
   ["/slopstrap", "slopstrap/index.html"],
   ["/docs", "docs/index.html"],
   ["/assets", "assets/index.html"],
@@ -1192,15 +1194,51 @@ document.getElementById('copy-theme').addEventListener('click', async () => {
     }
 
     const totalScreens = catApps.totalScreens || catFacets.totals?.screens || 66846;
+    const catAppsList = catApps.apps || [];
+    const catCounts = {
+      all: catAppsList.length,
+      mobile: catAppsList.filter((a) => a.platform === "mobile").length,
+      web: catAppsList.filter((a) => a.platform === "web").length,
+    };
     await writeOut(
       "catalogue/index.html",
       relativizeHtml(
         uiCatalogueAppsHtml({
-          apps: catApps.apps || [],
+          apps: catAppsList,
           totalScreens,
           mediaBase: "./media",
+          platform: "all",
+          counts: catCounts,
         }),
         1,
+        { assetBase },
+      ),
+    );
+    await writeOut(
+      "catalogue/mobile/index.html",
+      relativizeHtml(
+        uiCatalogueAppsHtml({
+          apps: catAppsList,
+          totalScreens,
+          mediaBase: "../media",
+          platform: "mobile",
+          counts: catCounts,
+        }),
+        2,
+        { assetBase },
+      ),
+    );
+    await writeOut(
+      "catalogue/web/index.html",
+      relativizeHtml(
+        uiCatalogueAppsHtml({
+          apps: catAppsList,
+          totalScreens,
+          mediaBase: "../media",
+          platform: "web",
+          counts: catCounts,
+        }),
+        2,
         { assetBase },
       ),
     );
@@ -1208,16 +1246,18 @@ document.getElementById('copy-theme').addEventListener('click', async () => {
       "catalogue/apps/index.html",
       relativizeHtml(
         uiCatalogueAppsHtml({
-          apps: catApps.apps || [],
+          apps: catAppsList,
           totalScreens,
           mediaBase: "../media",
+          platform: "all",
+          counts: catCounts,
         }),
         2,
         { assetBase },
       ),
     );
 
-    await mapLimit(catApps.apps || [], 24, async (summary) => {
+    await mapLimit(catAppsList, 24, async (summary) => {
       const app = await readUiCatalogueApp(summary.slug);
       if (!app) return;
       await writeJson(`api/catalogue/apps/${app.slug}.json`, app);
@@ -1227,6 +1267,7 @@ document.getElementById('copy-theme').addEventListener('click', async () => {
           uiCatalogueAppDetailHtml({
             app,
             mediaBase: "../../media",
+            counts: catCounts,
           }),
           3,
           { assetBase },

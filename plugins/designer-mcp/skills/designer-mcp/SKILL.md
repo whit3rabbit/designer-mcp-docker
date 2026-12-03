@@ -1,6 +1,6 @@
 ---
 name: designer-mcp
-description: "Use the offline Designer catalog: gallery picks and designer:* refs, design-system lookup, component docs and code (HeroUI, Mantine, daisyUI, Base UI, shadcn, UI kits), presets, icons, fonts. Also installs and fixes the MCP server."
+description: "Use the offline Designer catalog: gallery picks and designer:* refs, design-system lookup, mobile & web app screens, component docs and code (HeroUI, Mantine, daisyUI, Base UI, shadcn, UI kits), presets, icons, fonts. Also installs and fixes the MCP server."
 ---
 
 # Designer MCP: Use the Catalog
@@ -14,6 +14,7 @@ The `designer` MCP server serves the whole catalog offline through `design_*` to
 | Says "use what I sent from Designer" or "use my picks" | `design_picks` (`action: "list"`, `resolve: true`). For each pick that carries code, `design_resolve` (`ref`, `include: "code"`). Honor each pick's `note`. |
 | Pastes a `designer:<kind>:<id>` ref | `design_resolve` (`ref`). Run the `nextCall` it returns, or choose from `nextTools`. |
 | Wants a look, a theme, or "make it like Linear" | `design_facets` when you need valid filter values, then `design_search`, then `design_get` (`include: "style"` for the deep profile, `"markdown"` for `DESIGN.md`). Building from the result is the [design-system](../design-system/SKILL.md) skill's job. |
+| Wants mobile or web app screen inspiration or real user flows (e.g. "onboarding flow", "checkout screens", "web SaaS screens") | `design_catalogue` (`mode: "facets"` for platform/topic counts, `mode: "apps"` with `platform: "mobile" \| "web"`, `mode: "screens"` with `query` and optional `hasImage: true`, or `mode: "app"` with `app`). |
 | Wants a component from a library | `design_kit_search` (`query`, `kit`), then `design_kit_docs` for usage and `design_kit_code` for source. See the kit table below. |
 | Says "install shadcn", "set up Tailwind", "add fonts" | `design_library` (`query`, then `id`), and `design_assets` for the offline CDN. Follow [references/library-setup.md](references/library-setup.md). |
 | Wants a background, gradient, or glass effect | `design_preset` (`query`, `kind`), then `design_preset` with `kind` + `ids` for the CSS. |

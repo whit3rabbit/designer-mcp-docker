@@ -389,6 +389,7 @@ const CORE_TOOLS = [
         app: { type: "string", description: "App slug or name (mode: app or screens)." },
         platform: { type: "string", enum: ["mobile", "web"], description: "App platform filter." },
         topic: { type: "string", description: "App flow topic filter." },
+        hasImage: { type: "boolean", description: "Only return screens with baked offline WebP previews." },
         offset: { type: "integer", minimum: 0, description: "Row offset (default 0)." },
         limit: { type: "integer", minimum: 1, maximum: 100, description: "Max rows (default 20)." },
       },
