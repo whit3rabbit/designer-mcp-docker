@@ -1,0 +1,36 @@
+{
+ "id": "chart-loss-cascade-stair-ghost-blocks",
+ "title": "Chart · loss cascade · stacked time slabs on one scale as a stair · lost time cut away as dashed ghost blocks · derived stage rates and overall share",
+ "description": "Three to four front-on oblique slabs stack into a stair on one shared scale: the base slab is the supplied starting total, and each slab above keeps exactly what the slab below kept minus that stage's supplied losses. The cut-away losses stand on the slab below as pale dashed ghost blocks of exactly their length, one per loss in supplied order and one color per stage, each tagged with its name and amount by a leader. Each slab's front face carries its level name and derived amount; a column beside the stair gives each stage's derived kept share and, at the top, the overall share of the starting total.",
+ "usageNote": "For a whole that is reduced stage by stage by named losses, all in one unit, where each stage's kept share and the overall share matter: overall equipment effectiveness (planned time, run time, net run time, fully productive time), paid hours down to billable hours, generated energy down to delivered energy, gross bookings down to collected revenue. Every length is to scale. Not for gains, for more than four levels or four losses per stage, for losses too small to see beside the whole, or for parts that do not subtract from one whole.",
+ "categories": [
+  "chart"
+ ],
+ "width": 840,
+ "height": 513,
+ "bytes": 114939,
+ "sha256": "64ea0fcb10a73f3b9f4103dccab83077589d6b752d62b9ecdbc8fd2fce178ada",
+ "thumbWidth": 1200,
+ "thumbHeight": 733,
+ "upstream": {
+  "sha256": "289c4874fbe88dc341499503af3592f95dec31fb60113e93cafdd38411a76f04",
+  "bytes": 86893,
+  "renderedAt": "2026-12-13T00:45:11.013Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:37:28.229Z",
+  "summary": "Reworded subtitle to lead with Example, moved neutral greys onto the zinc ramp, and widened the embedded font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 265838,
+   "docxBytes": 200440,
+   "at": "2026-12-13T21:36:28.985Z"
+  }
+ }
+}

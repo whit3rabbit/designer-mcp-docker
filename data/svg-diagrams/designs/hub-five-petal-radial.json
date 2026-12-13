@@ -1,0 +1,37 @@
+{
+ "id": "hub-five-petal-radial",
+ "title": "Hub & spoke · five-petal radial blossom · sculpted accent calyx cuffs · color-keyed orbital hub ring · in-petal icon badges and copy",
+ "description": "Five rotationally symmetric curved radial petals fanning evenly around a central circular hub in a five-fold blossom separated by uniform parallel channels. Each petal pairs a soft-tinted rounded annular sector with a sculpted directional-shaded accent calyx cuff hugging its inner arc and lower flanks, and carries its own centered circular icon badge, title, and description measured to clear the curved boundaries. A five-segment color-keyed orbital ring links each petal cuff to the central hub holding the shared theme.",
+ "usageNote": "Use for five peer dimensions, readiness pillars, capability areas, or strategic facets that radiate around one central theme or goal: product launch readiness, customer experience pillars, data governance domains, or leadership competencies. Petal areas are schematic and carry no numeric weight, sequence, or hierarchy. Not for quantitative shares, ordered step sequences, hierarchies, or models with more or fewer than five parts.",
+ "categories": [
+  "hub-and-spoke",
+  "framework"
+ ],
+ "width": 676,
+ "height": 781,
+ "bytes": 80059,
+ "sha256": "57f1c6c630934d10c2ce590d2fe1923b53f3d70eeb673dba04b42773db2d2441",
+ "thumbWidth": 1200,
+ "thumbHeight": 1386,
+ "upstream": {
+  "sha256": "d36fb01d2ec233f175318aafd97f260bef97dfb0b96e4d593171c9d3fb89fc09",
+  "bytes": 45492,
+  "renderedAt": "2026-12-13T00:56:33.406Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:38:02.335Z",
+  "summary": "Rewrapped three petal descriptions to eliminate orphan lines, shifted neutral greys onto zinc, and darkened low-contrast petal text to pass contrast.",
+  "changes": {
+   "textLines": 8,
+   "colors": 15
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 499621,
+   "docxBytes": 437335,
+   "at": "2026-12-13T21:36:18.712Z"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "chart-lorenz-steps-gini-lens",
+ "title": "Chart · Lorenz curve of solid columns, width population share, sloped tops at cumulative amount share · raised inequality lens under the equality line · derived Gini and top-group share",
+ "description": "Four to ten groups, sorted from lowest to highest amount per member, stand as front-view solid columns on a square percent plot: each column is as wide as its share of the population and its lit sloped top climbs from the previous cumulative amount share to its own, so the tops trace the Lorenz curve. The lens between that curve and the crisp equality diagonal stands on the columns as its own raised solid. A headline in the empty triangle gives the derived Gini coefficient and the top group's population and amount shares; a numbered ruler under the axis ties each column to a key of exact rounded shares.",
+ "usageNote": "Use for how unevenly one amount is spread over a population in groups: revenue across customer tiers, income or wealth across deciles, usage across user segments, sales across stores. Groups are sorted by amount per member and the Gini coefficient is computed from the grouped data, so it understates inequality within groups. Not for amounts that can be negative, for comparing several populations, or for time series.",
+ "categories": [
+  "chart"
+ ],
+ "width": 842,
+ "height": 683,
+ "bytes": 78632,
+ "sha256": "fa3770da751b238613d8defc20491a0a7081b8f3beb77565573cd2e03d3de146",
+ "thumbWidth": 1200,
+ "thumbHeight": 974,
+ "upstream": {
+  "sha256": "79b0fd7ed8fc622329b0e277f33b3756a3697810e5d152f7b02cfa26d505ff6d",
+  "bytes": 48774,
+  "renderedAt": "2026-12-13T00:45:09.796Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:37:22.298Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, moved greys to the zinc ramp, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 323056,
+   "docxBytes": 248379,
+   "at": "2026-12-13T21:36:14.802Z"
+  }
+ }
+}

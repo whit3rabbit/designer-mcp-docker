@@ -1,0 +1,36 @@
+{
+ "id": "process-threaded-ring-links",
+ "title": "Process · threaded interlocking rings · icon badges · step captions",
+ "description": "A horizontal chain of 3–6 thick dimensional rings where each ring extends into a smooth tangent-filleted neck that threads over the next ring's left arc and tucks behind its inner right wall, with circular icon badges above and numbered step captions below.",
+ "usageNote": "Suits sequential processes of 3–6 tightly coupled stages where each phase hands off directly into the next, such as customer onboarding, product development lifecycles, supply-chain handoffs, hiring pipelines, or incident response flows. Not for branching workflows, parallel lanes, or quantitative metrics.",
+ "categories": [
+  "process"
+ ],
+ "width": 872,
+ "height": 459,
+ "bytes": 66142,
+ "sha256": "a5c20b6bbd99a67dad0bb52868271f13ffc5304774beb3df18c9694e050da7ca",
+ "thumbWidth": 1200,
+ "thumbHeight": 632,
+ "upstream": {
+  "sha256": "b312e3da468812b2447853c84b898eeea21e7ecda8f2fb0ee54b916904efc719",
+  "bytes": 37418,
+  "renderedAt": "2026-12-13T01:08:21.813Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:37:18.344Z",
+  "summary": "Dropped the parenthetical hedge from the heading, marked the subtitle as an example, rebalanced the Expand caption wrap, and lifted the Expand title to a readable zinc grey; greys moved to the zinc ramp",
+  "changes": {
+   "textLines": 5,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 304876,
+   "docxBytes": 250635,
+   "at": "2026-12-13T21:36:16.271Z"
+  }
+ }
+}

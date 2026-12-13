@@ -30,13 +30,13 @@
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 43
+   "baked": 44
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 139
+   "baked": 144
   },
   {
    "id": "funnel",
@@ -114,19 +114,19 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 43
+   "baked": 46
   },
   {
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 29
+   "baked": 30
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 125
+   "baked": 129
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 129
+   "baked": 132
   }
  ],
  "total": 1073,
- "baked": 679,
+ "baked": 690,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -3059,7 +3059,16 @@
     "stats"
    ],
    "description": "Two to four pieces of laboratory glassware (a conical flask, a round-bottom flask, a beaker and a measuring cylinder in turn) drawn with glass rims and highlights, each filled with a two-tone liquid whose share of the vessel's area is exactly its percentage. Ticks mark a quarter, half and three quarters of each vessel's area; the value sits in or above the liquid and the metric's title and description beneath.",
-   "usageNote": "Use for two to four percentages of one theme: test or pilot results, completion or adoption rates, capacity used, survey agreement. Fill is exact by area, so vessels of different shapes compare fairly by the share they hold, not by liquid height. Not for amounts that are not percentages, more than four metrics, or trends over time."
+   "usageNote": "Use for two to four percentages of one theme: test or pilot results, completion or adoption rates, capacity used, survey agreement. Fill is exact by area, so vessels of different shapes compare fairly by the share they hold, not by liquid height. Not for amounts that are not percentages, more than four metrics, or trends over time.",
+   "width": 780,
+   "height": 451,
+   "bytes": 53855,
+   "sha256": "8f1a589f7e5ae0a3e88ea17db7e35603884eee0a99a4ca8bfbc8e596968fbb54",
+   "thumbWidth": 1200,
+   "thumbHeight": 694,
+   "svg": "svg/chart-lab-flask-fill-levels.svg",
+   "thumb": "thumbs/chart-lab-flask-fill-levels.webp",
+   "reviewed": true
   },
   {
    "id": "chart-leaky-bucket-inflow-leak-streams-kept-level",
@@ -3087,7 +3096,16 @@
     "chart"
    ],
    "description": "Compare 1–4 complete series over 3–10 supplied equally spaced ordered categories with points and straight line segments. Each series has a distinct name up to 28 characters and exactly one finite value per category. Category labels up to 24 characters are distinct. Negative and zero values are valid. Do not imply observation at missing periods or invent dates or values.",
-   "usageNote": "Compare 1–4 complete series over 3–10 supplied equally spaced ordered categories with points and straight line segments. Each series has a distinct name up to 28 characters and exactly one finite value per category. Category labels up to 24 characters are distinct. Negative and zero values are valid. Do not imply observation at missing periods or invent dates or values."
+   "usageNote": "Compare 1–4 complete series over 3–10 supplied equally spaced ordered categories with points and straight line segments. Each series has a distinct name up to 28 characters and exactly one finite value per category. Category labels up to 24 characters are distinct. Negative and zero values are valid. Do not imply observation at missing periods or invent dates or values.",
+   "width": 660,
+   "height": 442,
+   "bytes": 50696,
+   "sha256": "c62c5a65267408e6a6dcd4ae7b5255f4faa8c696d6a3152f8f606f7fe73a5f1c",
+   "thumbWidth": 1200,
+   "thumbHeight": 804,
+   "svg": "svg/chart-line-points-common-axis.svg",
+   "thumb": "thumbs/chart-line-points-common-axis.webp",
+   "reviewed": true
   },
   {
    "id": "chart-lollipop-shared-axis-end-values",
@@ -3106,7 +3124,16 @@
     "chart"
    ],
    "description": "Four to ten groups, sorted from lowest to highest amount per member, stand as front-view solid columns on a square percent plot: each column is as wide as its share of the population and its lit sloped top climbs from the previous cumulative amount share to its own, so the tops trace the Lorenz curve. The lens between that curve and the crisp equality diagonal stands on the columns as its own raised solid. A headline in the empty triangle gives the derived Gini coefficient and the top group's population and amount shares; a numbered ruler under the axis ties each column to a key of exact rounded shares.",
-   "usageNote": "Use for how unevenly one amount is spread over a population in groups: revenue across customer tiers, income or wealth across deciles, usage across user segments, sales across stores. Groups are sorted by amount per member and the Gini coefficient is computed from the grouped data, so it understates inequality within groups. Not for amounts that can be negative, for comparing several populations, or for time series."
+   "usageNote": "Use for how unevenly one amount is spread over a population in groups: revenue across customer tiers, income or wealth across deciles, usage across user segments, sales across stores. Groups are sorted by amount per member and the Gini coefficient is computed from the grouped data, so it understates inequality within groups. Not for amounts that can be negative, for comparing several populations, or for time series.",
+   "width": 842,
+   "height": 683,
+   "bytes": 78632,
+   "sha256": "fa3770da751b238613d8defc20491a0a7081b8f3beb77565573cd2e03d3de146",
+   "thumbWidth": 1200,
+   "thumbHeight": 974,
+   "svg": "svg/chart-lorenz-steps-gini-lens.svg",
+   "thumb": "thumbs/chart-lorenz-steps-gini-lens.webp",
+   "reviewed": true
   },
   {
    "id": "chart-loss-cascade-stair-ghost-blocks",
@@ -3115,7 +3142,16 @@
     "chart"
    ],
    "description": "Three to four front-on oblique slabs stack into a stair on one shared scale: the base slab is the supplied starting total, and each slab above keeps exactly what the slab below kept minus that stage's supplied losses. The cut-away losses stand on the slab below as pale dashed ghost blocks of exactly their length, one per loss in supplied order and one color per stage, each tagged with its name and amount by a leader. Each slab's front face carries its level name and derived amount; a column beside the stair gives each stage's derived kept share and, at the top, the overall share of the starting total.",
-   "usageNote": "For a whole that is reduced stage by stage by named losses, all in one unit, where each stage's kept share and the overall share matter: overall equipment effectiveness (planned time, run time, net run time, fully productive time), paid hours down to billable hours, generated energy down to delivered energy, gross bookings down to collected revenue. Every length is to scale. Not for gains, for more than four levels or four losses per stage, for losses too small to see beside the whole, or for parts that do not subtract from one whole."
+   "usageNote": "For a whole that is reduced stage by stage by named losses, all in one unit, where each stage's kept share and the overall share matter: overall equipment effectiveness (planned time, run time, net run time, fully productive time), paid hours down to billable hours, generated energy down to delivered energy, gross bookings down to collected revenue. Every length is to scale. Not for gains, for more than four levels or four losses per stage, for losses too small to see beside the whole, or for parts that do not subtract from one whole.",
+   "width": 840,
+   "height": 513,
+   "bytes": 114939,
+   "sha256": "64ea0fcb10a73f3b9f4103dccab83077589d6b752d62b9ecdbc8fd2fce178ada",
+   "thumbWidth": 1200,
+   "thumbHeight": 733,
+   "svg": "svg/chart-loss-cascade-stair-ghost-blocks.svg",
+   "thumb": "thumbs/chart-loss-cascade-stair-ghost-blocks.webp",
+   "reviewed": true
   },
   {
    "id": "chart-loss-coverage-layer-cut",
@@ -9408,7 +9444,16 @@
     "framework"
    ],
    "description": "Five rotationally symmetric curved radial petals fanning evenly around a central circular hub in a five-fold blossom separated by uniform parallel channels. Each petal pairs a soft-tinted rounded annular sector with a sculpted directional-shaded accent calyx cuff hugging its inner arc and lower flanks, and carries its own centered circular icon badge, title, and description measured to clear the curved boundaries. A five-segment color-keyed orbital ring links each petal cuff to the central hub holding the shared theme.",
-   "usageNote": "Use for five peer dimensions, readiness pillars, capability areas, or strategic facets that radiate around one central theme or goal: product launch readiness, customer experience pillars, data governance domains, or leadership competencies. Petal areas are schematic and carry no numeric weight, sequence, or hierarchy. Not for quantitative shares, ordered step sequences, hierarchies, or models with more or fewer than five parts."
+   "usageNote": "Use for five peer dimensions, readiness pillars, capability areas, or strategic facets that radiate around one central theme or goal: product launch readiness, customer experience pillars, data governance domains, or leadership competencies. Petal areas are schematic and carry no numeric weight, sequence, or hierarchy. Not for quantitative shares, ordered step sequences, hierarchies, or models with more or fewer than five parts.",
+   "width": 676,
+   "height": 781,
+   "bytes": 80059,
+   "sha256": "57f1c6c630934d10c2ce590d2fe1923b53f3d70eeb673dba04b42773db2d2441",
+   "thumbWidth": 1200,
+   "thumbHeight": 1386,
+   "svg": "svg/hub-five-petal-radial.svg",
+   "thumb": "thumbs/hub-five-petal-radial.webp",
+   "reviewed": true
   },
   {
    "id": "hub-four-way-converging-arrows",
@@ -9419,7 +9464,16 @@
     "process"
    ],
    "description": "Four pill-backed diagonal mitered banners with folded teardrop icon ears converge symmetrically across uniform seam channels onto a central hexagonal hub.",
-   "usageNote": "Showing four equal inputs, drivers, pillars, or perspectives that converge on one shared central goal, outcome, or core concept (such as four retention levers, four research streams, or four strategic pillars). Schematic equal weighting; not for sequential steps, quantitative shares, or variable counts."
+   "usageNote": "Showing four equal inputs, drivers, pillars, or perspectives that converge on one shared central goal, outcome, or core concept (such as four retention levers, four research streams, or four strategic pillars). Schematic equal weighting; not for sequential steps, quantitative shares, or variable counts.",
+   "width": 840,
+   "height": 443,
+   "bytes": 52992,
+   "sha256": "5eb25cbc9af4a0af0f09948015727f3b91dfc83a0dad1338cfa4cc2997b44d49",
+   "thumbWidth": 1200,
+   "thumbHeight": 633,
+   "svg": "svg/hub-four-way-converging-arrows.svg",
+   "thumb": "thumbs/hub-four-way-converging-arrows.webp",
+   "reviewed": true
   },
   {
    "id": "hub-geodesic-mesh-nodes",
@@ -9581,7 +9635,16 @@
     "framework"
    ],
    "description": "Four symmetrically tilted elliptical orbits (0°, 45°, 90°, 135°) woven with over-and-under surface cutout crossings around a layered central hub medallion, carrying 4–6 dimensional shaded satellite spheres with centered icons. Balanced left and right detail cards link to each orbital satellite via clean orthogonal elbow leaders.",
-   "usageNote": "Suits hub-and-spoke architectures, ecosystems, or core-and-capability models with one unifying center and 4–6 interdependent surrounding domains: cloud platform cores, zero-trust security models, revenue operations hubs, product ecosystems, or core competency frameworks. Not for linear sequences, hierarchies, or quantitative comparisons."
+   "usageNote": "Suits hub-and-spoke architectures, ecosystems, or core-and-capability models with one unifying center and 4–6 interdependent surrounding domains: cloud platform cores, zero-trust security models, revenue operations hubs, product ecosystems, or core competency frameworks. Not for linear sequences, hierarchies, or quantitative comparisons.",
+   "width": 984,
+   "height": 471,
+   "bytes": 63806,
+   "sha256": "85ffaae37fe87e5bdad5ab7208e52ee8ee4a8f4d8f7ca7819d18da1083fd5bab",
+   "thumbWidth": 1200,
+   "thumbHeight": 574,
+   "svg": "svg/hub-orbital-electron-rings.svg",
+   "thumb": "thumbs/hub-orbital-electron-rings.webp",
+   "reviewed": true
   },
   {
    "id": "hub-paired-orbits-shared-member-bridge",
@@ -13768,7 +13831,16 @@
     "roadmap"
    ],
    "description": "A broad rising sweep integrates ordered stage bands and directly attached action notes, with one shared forward destination.",
-   "usageNote": "Campaign development; Service launch; Proposal preparation. Schematic sequence, not measured growth, effort or a dated schedule."
+   "usageNote": "Campaign development; Service launch; Proposal preparation. Schematic sequence, not measured growth, effort or a dated schedule.",
+   "width": 674,
+   "height": 364,
+   "bytes": 55622,
+   "sha256": "064127735f677c3b7ced5916543340a9d59cb5beabc555da849542ffe60920bf",
+   "thumbWidth": 1200,
+   "thumbHeight": 648,
+   "svg": "svg/process-sweeping-arrow-owned-stage-bands.svg",
+   "thumb": "thumbs/process-sweeping-arrow-owned-stage-bands.webp",
+   "reviewed": true
   },
   {
    "id": "process-swept-ribbon-integrated-stage-fields",
@@ -13777,7 +13849,16 @@
     "process"
    ],
    "description": "Three broad curved fields meet along swept seams in one rising ribbon. Each field owns a large ordinal, phase title and short activity; a single terminal tip closes the progression.",
-   "usageNote": "A campaign from research to release, a learning sequence from practice to application, or a service setup from discovery to delivery. The ribbon expresses supplied sequence only; rise and width do not encode improvement, duration or quantity."
+   "usageNote": "A campaign from research to release, a learning sequence from practice to application, or a service setup from discovery to delivery. The ribbon expresses supplied sequence only; rise and width do not encode improvement, duration or quantity.",
+   "width": 664,
+   "height": 399,
+   "bytes": 48494,
+   "sha256": "194db9aa4e1c07a002eb3b410eeb535adbe6fee1488e20a6d30e99da6e190d08",
+   "thumbWidth": 1200,
+   "thumbHeight": 721,
+   "svg": "svg/process-swept-ribbon-integrated-stage-fields.svg",
+   "thumb": "thumbs/process-swept-ribbon-integrated-stage-fields.webp",
+   "reviewed": true
   },
   {
    "id": "process-tapered-helix-upright-stage-bands",
@@ -13786,7 +13867,16 @@
     "process"
    ],
    "description": "One open ribbon winds upward through three widening turns. Short captions sit directly on the broad front bands, while quiet return faces connect each turn to the next.",
-   "usageNote": "A learning progression, a product launch or a volunteer onboarding sequence. Read numbered phases from bottom to top. Widening and height are schematic, not quantities, improving results or repeated cycles."
+   "usageNote": "A learning progression, a product launch or a volunteer onboarding sequence. Read numbered phases from bottom to top. Widening and height are schematic, not quantities, improving results or repeated cycles.",
+   "width": 436,
+   "height": 545,
+   "bytes": 48444,
+   "sha256": "12f156e86817b9a47569e80c5a7b5b95413be7dc8f0839bb00f8517aac37ebd6",
+   "thumbWidth": 1163,
+   "thumbHeight": 1453,
+   "svg": "svg/process-tapered-helix-upright-stage-bands.svg",
+   "thumb": "thumbs/process-tapered-helix-upright-stage-bands.webp",
+   "reviewed": true
   },
   {
    "id": "process-threaded-ring-links",
@@ -13795,7 +13885,16 @@
     "process"
    ],
    "description": "A horizontal chain of 3–6 thick dimensional rings where each ring extends into a smooth tangent-filleted neck that threads over the next ring's left arc and tucks behind its inner right wall, with circular icon badges above and numbered step captions below.",
-   "usageNote": "Suits sequential processes of 3–6 tightly coupled stages where each phase hands off directly into the next, such as customer onboarding, product development lifecycles, supply-chain handoffs, hiring pipelines, or incident response flows. Not for branching workflows, parallel lanes, or quantitative metrics."
+   "usageNote": "Suits sequential processes of 3–6 tightly coupled stages where each phase hands off directly into the next, such as customer onboarding, product development lifecycles, supply-chain handoffs, hiring pipelines, or incident response flows. Not for branching workflows, parallel lanes, or quantitative metrics.",
+   "width": 872,
+   "height": 459,
+   "bytes": 66142,
+   "sha256": "a5c20b6bbd99a67dad0bb52868271f13ffc5304774beb3df18c9694e050da7ca",
+   "thumbWidth": 1200,
+   "thumbHeight": 632,
+   "svg": "svg/process-threaded-ring-links.svg",
+   "thumb": "thumbs/process-threaded-ring-links.webp",
+   "reviewed": true
   },
   {
    "id": "process-tilted-ring-sequence",
