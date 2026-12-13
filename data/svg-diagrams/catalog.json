@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 43
+   "baked": 46
   },
   {
    "id": "table",
@@ -24,19 +24,19 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 27
+   "baked": 28
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 19
+   "baked": 20
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 25
+   "baked": 28
   },
   {
    "id": "funnel",
@@ -48,7 +48,7 @@
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 55
+   "baked": 58
   },
   {
    "id": "flowchart",
@@ -90,7 +90,7 @@
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 27
+   "baked": 28
   },
   {
    "id": "matrix",
@@ -108,7 +108,7 @@
    "id": "venn",
    "title": "Venn",
    "total": 9,
-   "baked": 4
+   "baked": 5
   },
   {
    "id": "hub-and-spoke",
@@ -126,19 +126,19 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 28
+   "baked": 30
   },
   {
    "id": "map",
    "title": "Map",
    "total": 24,
-   "baked": 10
+   "baked": 11
   },
   {
    "id": "list",
    "title": "List",
    "total": 32,
-   "baked": 16
+   "baked": 17
   },
   {
    "id": "cards",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 29
+   "baked": 30
   }
  ],
  "total": 1073,
- "baked": 323,
+ "baked": 333,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1219,7 +1219,16 @@
     "comparison"
    ],
    "description": "Three to six named lanes run left to right across three to six periods as thick ribbons on one race panel. Each lane's height at a period is its rank derived from the supplied values (rank 1 on top); between periods the ribbons braid, and where two swap the climbing lane passes in front with a panel-colored gap edge and a soft shadow on the lane beneath. Every period carries a rank marker with the supplied value beside it; names sit at the start line behind subtle chevrons, a checkered finish line closes the race, and each lane ends in its final rank and the places it gained or lost since the first period.",
-   "usageNote": "Use for how the order of three to six named competitors changes over three to six periods when one value per period decides the rank: sales regions by bookings, products by downloads, brands by market share, teams by points, funds by return, candidates by poll share. Ranks are derived from the values and the direction stated as better, so ties are rejected rather than broken. Lane height shows order only, not the size of the gaps between values. Not for exact value trends on a scale, more than six competitors or periods, or data with tied or missing values."
+   "usageNote": "Use for how the order of three to six named competitors changes over three to six periods when one value per period decides the rank: sales regions by bookings, products by downloads, brands by market share, teams by points, funds by return, candidates by poll share. Ranks are derived from the values and the direction stated as better, so ties are rejected rather than broken. Lane height shows order only, not the size of the gaps between values. Not for exact value trends on a scale, more than six competitors or periods, or data with tied or missing values.",
+   "width": 1282,
+   "height": 479,
+   "bytes": 160002,
+   "sha256": "08e2883aee13e185c7fa328c873d380fa4ae23eba284685e3019cce39066b757",
+   "thumbWidth": 1200,
+   "thumbHeight": 448,
+   "svg": "svg/chart-bump-race-braided-lanes.svg",
+   "thumb": "thumbs/chart-bump-race-braided-lanes.webp",
+   "reviewed": true
   },
   {
    "id": "chart-bus-factor-cut-columns",
@@ -1247,7 +1256,16 @@
     "chart"
    ],
    "description": "A projected candle lies on two holders over a ruler plinth; its original length is the starting capacity on the ruler's scale. Each end has burned back by what its demand has used, with drips and a melted pool spanning exactly that length beneath, and a flame at each end names the demand and its rate per period. Rings on the remaining body mark one period of burn from each end at that end's rate, and a highlighted ring where the flames meet carries the derived periods left and, with a start date, the run-out date. Brackets under the ruler give each end's used amount, the remaining amount and the capacity.",
-   "usageNote": "Suits one finite capacity drawn down by exactly two demands at steady rates: a team's hours split between two fronts, cash consumed by two programmes, server capacity drawn by two workloads, a budget split between run and change work. Needs the capacity, each demand's amount used so far and its rate per day, week or month, in one unit. Not for more than two demands, for capacity that is replenished, or for comparing several separate budgets: use a burn-down line, a stacked bar or an hourglass row."
+   "usageNote": "Suits one finite capacity drawn down by exactly two demands at steady rates: a team's hours split between two fronts, cash consumed by two programmes, server capacity drawn by two workloads, a budget split between run and change work. Needs the capacity, each demand's amount used so far and its rate per day, week or month, in one unit. Not for more than two demands, for capacity that is replenished, or for comparing several separate budgets: use a burn-down line, a stacked bar or an hourglass row.",
+   "width": 766,
+   "height": 461,
+   "bytes": 119426,
+   "sha256": "469f7f85ac000f3b7f807981792acd50960be172a52bebeb708face684a912e3",
+   "thumbWidth": 1200,
+   "thumbHeight": 722,
+   "svg": "svg/chart-candle-two-flames-depletion.svg",
+   "thumb": "thumbs/chart-candle-two-flames-depletion.webp",
+   "reviewed": true
   },
   {
    "id": "chart-candlestick-opening-gap-volume",
@@ -4815,7 +4833,16 @@
     "process"
    ],
    "description": "A swirling pinwheel vortex of 5–8 curved comma-shaped teardrop blades spiraling cleanly around an open central core, each blade widening into a rounded outer lobe holding an upright icon and tapering into a pointed inner tail carrying its step index, flanked by balanced left/right numbered detail cards.",
-   "usageNote": "Suits 5–8 recurring motions, flywheel phases, or continuous operational disciplines that spin together in a self-reinforcing cycle: customer growth flywheels, security operations loops, product lifecycle motions, annual planning cadences, and continuous improvement programs. Not for linear timelines, hierarchies, or quantitative comparisons."
+   "usageNote": "Suits 5–8 recurring motions, flywheel phases, or continuous operational disciplines that spin together in a self-reinforcing cycle: customer growth flywheels, security operations loops, product lifecycle motions, annual planning cadences, and continuous improvement programs. Not for linear timelines, hierarchies, or quantitative comparisons.",
+   "width": 970,
+   "height": 549,
+   "bytes": 68933,
+   "sha256": "bfeaf235fe768ceef63cc41b0271d63951641bac2ee1ea426c0fbbe4ad01eb33",
+   "thumbWidth": 1200,
+   "thumbHeight": 679,
+   "svg": "svg/cycle-swirling-blade-vortex.svg",
+   "thumb": "thumbs/cycle-swirling-blade-vortex.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-synchronized-rings-shared-phase-seams",
@@ -4900,7 +4927,16 @@
     "process"
    ],
    "description": "Six to nine rotationally symmetric S-curved twisted petal blades forming a circular aperture ring around a labeled center medallion, paired with an icon- and number-keyed grid of stage descriptions.",
-   "usageNote": "Use for a six-to-nine stage continuous cycle, operating model, or recurring workflow where a visual overview ring anchors a compact multi-column breakdown of each stage. Not for linear timelines with dates, branching flows, or quantitative charts."
+   "usageNote": "Use for a six-to-nine stage continuous cycle, operating model, or recurring workflow where a visual overview ring anchors a compact multi-column breakdown of each stage. Not for linear timelines with dates, branching flows, or quantitative charts.",
+   "width": 1006,
+   "height": 447,
+   "bytes": 73624,
+   "sha256": "fe93934b05a29f30788229068af987443d4385a4ceaa6db44320ba0590743ed0",
+   "thumbWidth": 1200,
+   "thumbHeight": 533,
+   "svg": "svg/cycle-twisted-petal-flow.svg",
+   "thumb": "thumbs/cycle-twisted-petal-flow.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-woven-hexagon-ribbons",
@@ -4909,7 +4945,16 @@
     "cycle"
    ],
    "description": "Six three-band tonal ribbon groups weave in exact 60-degree rotational symmetry around an open hexagonal core holding the central label. Each side splits into outer light tint, middle base accent and inner deep shade strips separated by uniform gaps, curving around the outer hexagon vertices and tucking cleanly behind the next stage's band. Flanking left and right columns align three color-matched numbered callout blocks per side directly opposite their hexagonal ribbon groups.",
-   "usageNote": "Use for a six-stage recurring cycle anchored around one shared core: a continuous product delivery loop, a strategic planning rhythm, a customer lifecycle, a quality management loop or an annual operating cadence. Equal ribbon bands show cyclic sequence and continuity only, never duration, weight or volume. Not for fewer or more than six stages, one-way linear timelines, branching workflows or quantitative comparisons."
+   "usageNote": "Use for a six-stage recurring cycle anchored around one shared core: a continuous product delivery loop, a strategic planning rhythm, a customer lifecycle, a quality management loop or an annual operating cadence. Equal ribbon bands show cyclic sequence and continuity only, never duration, weight or volume. Not for fewer or more than six stages, one-way linear timelines, branching workflows or quantitative comparisons.",
+   "width": 886,
+   "height": 485,
+   "bytes": 57077,
+   "sha256": "c84e647d56515992798be8a52367f8c385d7888b54eaa60d7b0aed7769be6182",
+   "thumbWidth": 1200,
+   "thumbHeight": 657,
+   "svg": "svg/cycle-woven-hexagon-ribbons.svg",
+   "thumb": "thumbs/cycle-woven-hexagon-ribbons.webp",
+   "reviewed": true
   },
   {
    "id": "decision-forking-road-branches",
@@ -4938,7 +4983,16 @@
     "process"
    ],
    "description": "A metal post planted in an earth mound carries three to six arrow-shaped boards stacked top to bottom, each a solid with a lit top edge, a shaded end edge, a notched tail, two bolts into the post and a shadow on the post below it. Each board carries its title and points left or right; its number and description sit beside its tip.",
-   "usageNote": "Use for three to six ordered options or directions: the options of a decision, next steps, destinations of a strategy, career paths, market-entry routes. Order runs top to bottom; left and right show only the way a board points, never favourability or rank. Not for quantities, timelines with dates, hierarchies or comparisons scored on criteria."
+   "usageNote": "Use for three to six ordered options or directions: the options of a decision, next steps, destinations of a strategy, career paths, market-entry routes. Order runs top to bottom; left and right show only the way a board points, never favourability or rank. Not for quantities, timelines with dates, hierarchies or comparisons scored on criteria.",
+   "width": 708,
+   "height": 569,
+   "bytes": 80588,
+   "sha256": "88804a111e6fa86b630d49a76cce79b245d0889939b623d6047f904576e0c129",
+   "thumbWidth": 1200,
+   "thumbHeight": 964,
+   "svg": "svg/decision-signpost-arrow-boards.svg",
+   "thumb": "thumbs/decision-signpost-arrow-boards.webp",
+   "reviewed": true
   },
   {
    "id": "decision-tree-top-down-answer-pills-outcome-cards",
@@ -5669,7 +5723,16 @@
     "comparison"
    ],
    "description": "Each projected stack contains exactly one minimally sufficient approval combination. A shared threshold shows which combinations clear the stated requirement.",
-   "usageNote": "Use for a steering committee, partnership decision, or authorized approval panel with positive whole voting weights and one inclusive threshold."
+   "usageNote": "Use for a steering committee, partnership decision, or authorized approval panel with positive whole voting weights and one inclusive threshold.",
+   "width": 538,
+   "height": 495,
+   "bytes": 78048,
+   "sha256": "c09f154ece8066e1f75d9f18b5b89d666f6770749c98a5d572dad705e26e1dd6",
+   "thumbWidth": 1200,
+   "thumbHeight": 1104,
+   "svg": "svg/framework-approval-quorum-stacks.svg",
+   "thumb": "thumbs/framework-approval-quorum-stacks.webp",
+   "reviewed": true
   },
   {
    "id": "framework-barbell-plates-safe-risky-ends",
@@ -8660,7 +8723,16 @@
     "comparison"
    ],
    "description": "Fixed real Canada, United States and Mexico outlines form one shallow solid geographic assembly. Every country piece supplied by the generalized basemap remains in place, with a direct country-owned caption retaining one short business fact.",
-   "usageNote": "A North American market-coverage overview for sales partnerships, recruiting coverage or distribution presence. Supports exactly the grounded Natural Earth identifiers CAN, USA and MEX, each once with a supplied short business fact. All 41 country polygons in the licensed 110m source remain, including the supplied Alaska, Hawaii and Canadian island pieces; no insets, island inflation or mainland crop. Fixed north-up Albers geography is gently viewed obliquely, with uniform nonquantitative thickness. Country area and color do not encode business magnitude; no locations, routes, quantitative shading or unspecified facts are inferred."
+   "usageNote": "A North American market-coverage overview for sales partnerships, recruiting coverage or distribution presence. Supports exactly the grounded Natural Earth identifiers CAN, USA and MEX, each once with a supplied short business fact. All 41 country polygons in the licensed 110m source remain, including the supplied Alaska, Hawaii and Canadian island pieces; no insets, island inflation or mainland crop. Fixed north-up Albers geography is gently viewed obliquely, with uniform nonquantitative thickness. Country area and color do not encode business magnitude; no locations, routes, quantitative shading or unspecified facts are inferred.",
+   "width": 992,
+   "height": 519,
+   "bytes": 213498,
+   "sha256": "dd3389e42618cfa3405d38aea679f873b645d94e21042cb91786e7e337c30331",
+   "thumbWidth": 1200,
+   "thumbHeight": 628,
+   "svg": "svg/map-isometric-north-america-territories-direct-callouts.svg",
+   "thumb": "thumbs/map-isometric-north-america-territories-direct-callouts.webp",
+   "reviewed": true
   },
   {
    "id": "map-itinerary-atlas",
@@ -13106,7 +13178,16 @@
     "roadmap"
    ],
    "description": "Parallel track rails across equal-width schematic period columns, showing discrete milestone events with point markers, concise captions, and vertical stacks for coincident milestones.",
-   "usageNote": "Use for two to four parallel tracks (teams, products, or historical streams) across three to six shared periods with two to twelve total milestone events. Shows discrete point-in-time milestones aligned to periods, with empty positions preserved and coincident events stacked vertically. Does not show continuous duration bars (use roadmap-swimlanes-period-columns-bars) or single linear timelines."
+   "usageNote": "Use for two to four parallel tracks (teams, products, or historical streams) across three to six shared periods with two to twelve total milestone events. Shows discrete point-in-time milestones aligned to periods, with empty positions preserved and coincident events stacked vertically. Does not show continuous duration bars (use roadmap-swimlanes-period-columns-bars) or single linear timelines.",
+   "width": 1248,
+   "height": 624,
+   "bytes": 64040,
+   "sha256": "c2a4871e178fc2885a9aaa30a4a7b216654a8dd5a24590c38684ed2157d77108",
+   "thumbWidth": 1200,
+   "thumbHeight": 600,
+   "svg": "svg/timeline-parallel-rails-period-aligned-milestones.svg",
+   "thumb": "thumbs/timeline-parallel-rails-period-aligned-milestones.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-pennant-faces-date-owned-notes",
@@ -13385,7 +13466,16 @@
     "layers"
    ],
    "description": "One shallow parent capsule encloses two disjoint child ellipses. Owned captions remain inside each child, while two parent-only members occupy the true remaining region below them.",
-   "usageNote": "Covered people split into staff and learner subgroups, a course audience with two distinct tracks, or eligibility classes within one service. All four members belong to the parent; the children are disjoint and non-exhaustive. Areas are schematic."
+   "usageNote": "Covered people split into staff and learner subgroups, a course audience with two distinct tracks, or eligibility classes within one service. All four members belong to the parent; the children are disjoint and non-exhaustive. Areas are schematic.",
+   "width": 724,
+   "height": 459,
+   "bytes": 132090,
+   "sha256": "839e01f1b235907bda1e58a422c08de455ec57ac67d891e56feaf3e491c9fefd",
+   "thumbWidth": 1200,
+   "thumbHeight": 761,
+   "svg": "svg/venn-solid-parent-capsule-disjoint-child-membership-fields.svg",
+   "thumb": "thumbs/venn-solid-parent-capsule-disjoint-child-membership-fields.webp",
+   "reviewed": true
   },
   {
    "id": "venn-three-circles-pairwise-labels",

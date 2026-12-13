@@ -1,0 +1,37 @@
+{
+ "id": "cycle-twisted-petal-flow",
+ "title": "Cycle · twisted S-curve petal ring · center core · icon-keyed detail grid",
+ "description": "Six to nine rotationally symmetric S-curved twisted petal blades forming a circular aperture ring around a labeled center medallion, paired with an icon- and number-keyed grid of stage descriptions.",
+ "usageNote": "Use for a six-to-nine stage continuous cycle, operating model, or recurring workflow where a visual overview ring anchors a compact multi-column breakdown of each stage. Not for linear timelines with dates, branching flows, or quantitative charts.",
+ "categories": [
+  "cycle",
+  "process"
+ ],
+ "width": 1006,
+ "height": 447,
+ "bytes": 73624,
+ "sha256": "fe93934b05a29f30788229068af987443d4385a4ceaa6db44320ba0590743ed0",
+ "thumbWidth": 1200,
+ "thumbHeight": 533,
+ "upstream": {
+  "sha256": "fe3e7fcfde0906c4ffaa8cf4a6635928110d4a9f78d3e7f3fac303a4dab67d52",
+  "bytes": 46425,
+  "renderedAt": "2026-12-13T00:50:25.019Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:05:40.140Z",
+  "summary": "Subtitle now leads with Example, the center medallion states One rotation instead of repeating the heading, and one stage description gained its missing article; greys moved to zinc.",
+  "changes": {
+   "textLines": 4,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 427875,
+   "docxBytes": 370154,
+   "at": "2026-12-13T15:01:19.900Z"
+  }
+ }
+}

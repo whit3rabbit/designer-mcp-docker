@@ -1,0 +1,36 @@
+{
+ "id": "cycle-woven-hexagon-ribbons",
+ "title": "Cycle · woven three-band hexagon ribbons · central core label and flanking stage callouts",
+ "description": "Six three-band tonal ribbon groups weave in exact 60-degree rotational symmetry around an open hexagonal core holding the central label. Each side splits into outer light tint, middle base accent and inner deep shade strips separated by uniform gaps, curving around the outer hexagon vertices and tucking cleanly behind the next stage's band. Flanking left and right columns align three color-matched numbered callout blocks per side directly opposite their hexagonal ribbon groups.",
+ "usageNote": "Use for a six-stage recurring cycle anchored around one shared core: a continuous product delivery loop, a strategic planning rhythm, a customer lifecycle, a quality management loop or an annual operating cadence. Equal ribbon bands show cyclic sequence and continuity only, never duration, weight or volume. Not for fewer or more than six stages, one-way linear timelines, branching workflows or quantitative comparisons.",
+ "categories": [
+  "cycle"
+ ],
+ "width": 886,
+ "height": 485,
+ "bytes": 57077,
+ "sha256": "c84e647d56515992798be8a52367f8c385d7888b54eaa60d7b0aed7769be6182",
+ "thumbWidth": 1200,
+ "thumbHeight": 657,
+ "upstream": {
+  "sha256": "e409f0e74599fb742971acc6cc7bccf5208cb7b5fb1e9a33f9f924fcbee0c52b",
+  "bytes": 26611,
+  "renderedAt": "2026-12-13T00:50:26.140Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:05:21.006Z",
+  "summary": "Fixed the two low-contrast stage headings, rebalanced four body wraps that ended in orphaned words, and gave the core label new wording instead of repeating the heading; greys moved to the zinc ramp automatically.",
+  "changes": {
+   "textLines": 11,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 349108,
+   "docxBytes": 291962,
+   "at": "2026-12-13T15:02:59.607Z"
+  }
+ }
+}

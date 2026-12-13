@@ -1,0 +1,37 @@
+{
+ "id": "venn-solid-parent-capsule-disjoint-child-membership-fields",
+ "title": "Venn · solid parent capsule · disjoint child membership fields",
+ "description": "One shallow parent capsule encloses two disjoint child ellipses. Owned captions remain inside each child, while two parent-only members occupy the true remaining region below them.",
+ "usageNote": "Covered people split into staff and learner subgroups, a course audience with two distinct tracks, or eligibility classes within one service. All four members belong to the parent; the children are disjoint and non-exhaustive. Areas are schematic.",
+ "categories": [
+  "venn",
+  "layers"
+ ],
+ "width": 724,
+ "height": 459,
+ "bytes": 132090,
+ "sha256": "839e01f1b235907bda1e58a422c08de455ec57ac67d891e56feaf3e491c9fefd",
+ "thumbWidth": 1200,
+ "thumbHeight": 761,
+ "upstream": {
+  "sha256": "b63fc578486a8374a26bbcb9178049014b7cc424d62584e96ce5be7dcf200457",
+  "bytes": 96012,
+  "renderedAt": "2026-12-13T01:14:23.670Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:02:47.565Z",
+  "summary": "Subtitle now leads with Example and states the disjoint subgroups plainly; greys moved onto the zinc ramp, all other colours and wording kept",
+  "changes": {
+   "textLines": 1,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 209200,
+   "docxBytes": 155862,
+   "at": "2026-12-13T14:55:23.322Z"
+  }
+ }
+}

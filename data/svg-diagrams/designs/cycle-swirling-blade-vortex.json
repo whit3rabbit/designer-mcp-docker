@@ -1,0 +1,37 @@
+{
+ "id": "cycle-swirling-blade-vortex",
+ "title": "Cycle · swirling comma-blade pinwheel vortex · lobe icons · split numbered cards",
+ "description": "A swirling pinwheel vortex of 5–8 curved comma-shaped teardrop blades spiraling cleanly around an open central core, each blade widening into a rounded outer lobe holding an upright icon and tapering into a pointed inner tail carrying its step index, flanked by balanced left/right numbered detail cards.",
+ "usageNote": "Suits 5–8 recurring motions, flywheel phases, or continuous operational disciplines that spin together in a self-reinforcing cycle: customer growth flywheels, security operations loops, product lifecycle motions, annual planning cadences, and continuous improvement programs. Not for linear timelines, hierarchies, or quantitative comparisons.",
+ "categories": [
+  "cycle",
+  "process"
+ ],
+ "width": 970,
+ "height": 549,
+ "bytes": 68933,
+ "sha256": "bfeaf235fe768ceef63cc41b0271d63951641bac2ee1ea426c0fbbe4ad01eb33",
+ "thumbWidth": 1200,
+ "thumbHeight": 679,
+ "upstream": {
+  "sha256": "efc2114164607db918943bc735e90a6efad5245cfd6ebdf56d65365fcb9a1228",
+  "bytes": 41721,
+  "renderedAt": "2026-12-13T00:50:18.431Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:59:01.646Z",
+  "summary": "Dropped the illustrative hedge from the heading, marked the example in the subtitle, rebalanced the Goal Alignment wrap, and lifted the Renewal Cadence title to zinc 500 for contrast",
+  "changes": {
+   "textLines": 5,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 475714,
+   "docxBytes": 413946,
+   "at": "2026-12-13T14:57:40.738Z"
+  }
+ }
+}

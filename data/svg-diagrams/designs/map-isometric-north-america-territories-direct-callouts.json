@@ -1,0 +1,37 @@
+{
+ "id": "map-isometric-north-america-territories-direct-callouts",
+ "title": "Map · isometric North America territories · direct callouts",
+ "description": "Fixed real Canada, United States and Mexico outlines form one shallow solid geographic assembly. Every country piece supplied by the generalized basemap remains in place, with a direct country-owned caption retaining one short business fact.",
+ "usageNote": "A North American market-coverage overview for sales partnerships, recruiting coverage or distribution presence. Supports exactly the grounded Natural Earth identifiers CAN, USA and MEX, each once with a supplied short business fact. All 41 country polygons in the licensed 110m source remain, including the supplied Alaska, Hawaii and Canadian island pieces; no insets, island inflation or mainland crop. Fixed north-up Albers geography is gently viewed obliquely, with uniform nonquantitative thickness. Country area and color do not encode business magnitude; no locations, routes, quantitative shading or unspecified facts are inferred.",
+ "categories": [
+  "map",
+  "comparison"
+ ],
+ "width": 992,
+ "height": 519,
+ "bytes": 213498,
+ "sha256": "dd3389e42618cfa3405d38aea679f873b645d94e21042cb91786e7e337c30331",
+ "thumbWidth": 1200,
+ "thumbHeight": 628,
+ "upstream": {
+  "sha256": "4b89cefcdb308711ff2e1b8e5159866293b1c12c200b8f79099a14cc819bfd97",
+  "bytes": 179699,
+  "renderedAt": "2026-12-13T00:59:17.601Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:05:27.374Z",
+  "summary": "Subtitle now states the unit as example data and country callouts read in parallel; greys moved onto the zinc ramp, map territory hues untouched.",
+  "changes": {
+   "textLines": 2,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 231058,
+   "docxBytes": 175665,
+   "at": "2026-12-13T15:03:09.389Z"
+  }
+ }
+}

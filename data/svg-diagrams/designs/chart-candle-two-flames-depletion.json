@@ -1,0 +1,36 @@
+{
+ "id": "chart-candle-two-flames-depletion",
+ "title": "Chart · candle burning at both ends · original length to scale on a ruler · burned ends with pooled wax · period rings converging to the meeting point",
+ "description": "A projected candle lies on two holders over a ruler plinth; its original length is the starting capacity on the ruler's scale. Each end has burned back by what its demand has used, with drips and a melted pool spanning exactly that length beneath, and a flame at each end names the demand and its rate per period. Rings on the remaining body mark one period of burn from each end at that end's rate, and a highlighted ring where the flames meet carries the derived periods left and, with a start date, the run-out date. Brackets under the ruler give each end's used amount, the remaining amount and the capacity.",
+ "usageNote": "Suits one finite capacity drawn down by exactly two demands at steady rates: a team's hours split between two fronts, cash consumed by two programmes, server capacity drawn by two workloads, a budget split between run and change work. Needs the capacity, each demand's amount used so far and its rate per day, week or month, in one unit. Not for more than two demands, for capacity that is replenished, or for comparing several separate budgets: use a burn-down line, a stacked bar or an hourglass row.",
+ "categories": [
+  "chart"
+ ],
+ "width": 766,
+ "height": 461,
+ "bytes": 119426,
+ "sha256": "469f7f85ac000f3b7f807981792acd50960be172a52bebeb708face684a912e3",
+ "thumbWidth": 1200,
+ "thumbHeight": 722,
+ "upstream": {
+  "sha256": "f365833e66f5db21c43d2d78b81d699b262ba95738af030a9c29374fe7c2a2d4",
+  "bytes": 91230,
+  "renderedAt": "2026-12-13T00:42:23.405Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:05:29.026Z",
+  "summary": "Marked the subtitle as example data, set the run-out label to sentence case, and moved the six ruler labels onto a darker grey so they meet contrast; greys moved to the zinc ramp automatically.",
+  "changes": {
+   "textLines": 2,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 216066,
+   "docxBytes": 160679,
+   "at": "2026-12-13T15:01:11.701Z"
+  }
+ }
+}
