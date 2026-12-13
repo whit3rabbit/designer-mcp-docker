@@ -1,0 +1,37 @@
+{
+ "id": "layers-shield-horizontal-bands",
+ "title": "Layers · heater shield with a beveled metal rim · field cut into horizontal bands · icon in each band · alternating side labels with leaders",
+ "description": "A front-on heater shield with a raised, beveled metal rim around a domed field. The field is cut into three to six horizontal plates that follow the shield's taper down to its point, each in its own palette color with shading across the dome and an icon at its center. Each band is labelled beside the shield, alternately left and right, with a leader from the rim to its title and description.",
+ "usageNote": "Use for layered protection: defense in depth in IT security, risk controls in finance or operations, safeguards around a brand, product quality gates, or the cover a policy gives. Layers run from the top of the shield to its point. Band sizes and the outline are schematic and carry no value. Not for quantities, sequences in time, cycles or rankings by score.",
+ "categories": [
+  "layers",
+  "framework"
+ ],
+ "width": 894,
+ "height": 513,
+ "bytes": 66302,
+ "sha256": "e9edebd08c6c2df6a7207908c0b544bae94330276cae44324bc5c4f63166dadf",
+ "thumbWidth": 1200,
+ "thumbHeight": 689,
+ "upstream": {
+  "sha256": "34a507aa990d37ab98cd8c07df48e84e7c4dcf77ceda01c8d1d8b0fdc2b3e0e4",
+  "bytes": 32495,
+  "renderedAt": "2026-12-13T00:58:17.989Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:55:11.058Z",
+  "summary": "Rewrote the four layer descriptions as parallel present-tense sentences with balanced wraps removing the Encryption orphan, moved greys onto zinc, and shifted the Perimeter heading from #184099 to #1e40af.",
+  "changes": {
+   "textLines": 9,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 452663,
+   "docxBytes": 379092,
+   "at": "2026-12-13T21:54:02.519Z"
+  }
+ }
+}

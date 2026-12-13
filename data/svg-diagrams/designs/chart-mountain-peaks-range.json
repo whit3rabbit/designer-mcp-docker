@@ -1,0 +1,37 @@
+{
+ "id": "chart-mountain-peaks-range",
+ "title": "Column chart · overlapping faceted mountain peaks on a shared elevation scale · apex markers and values · labels and optional descriptions beneath",
+ "description": "Three to six overlapping faceted alpine mountain peaks rising from a shared zero baseline against a quiet left elevation scale with horizontal reference lines. Each peak's exact apex vertex sits at its scaled numeric value with a summit marker and formatted value perched above, and its label and optional description centered beneath the baseline.",
+ "usageNote": "Use to compare 3 to 6 positive numeric values on a shared zero-anchored scale with dramatic visual presence: annual revenue milestones, quarterly pipeline expansion, user growth across launches, regional output, or capacity targets. Not for negative or zero values, parts of a whole, or datasets requiring dense multi-series comparison.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 816,
+ "height": 479,
+ "bytes": 60905,
+ "sha256": "72227b6044f9c905a8257359d9006df5061448b152d2afeef7a2452c03d22d1d",
+ "thumbWidth": 1200,
+ "thumbHeight": 704,
+ "upstream": {
+  "sha256": "fa93b2b4728798cd2464e79261b4e1e0976ff550a0a7e4af804bb93ad36098ec",
+  "bytes": 31337,
+  "renderedAt": "2026-12-13T00:45:25.222Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:54:54.126Z",
+  "summary": "Tightened heading and subtitle wording, balanced the FY24 description lines, and moved the FY22 apex value to the dark accent blue for stronger contrast",
+  "changes": {
+   "textLines": 4,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 258877,
+   "docxBytes": 203219,
+   "at": "2026-12-13T21:54:29.112Z"
+  }
+ }
+}

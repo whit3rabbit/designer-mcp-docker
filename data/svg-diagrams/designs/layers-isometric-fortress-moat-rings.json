@@ -1,0 +1,37 @@
+{
+ "id": "layers-isometric-fortress-moat-rings",
+ "title": "Layers · isometric fortress · keep on an island ringed by nested square walls and water moats · ring titles beside the fortress on leaders",
+ "description": "A protected core drawn as a solid keep with turrets on a square island, surrounded by three to five nested square rings that alternate between raised hollow walls and sunken water moats, with an outer bank. The core's title and description stand above the keep, and each ring's title and description stand beside the fortress, joined by a leader to a visible point on that ring.",
+ "usageNote": "Use for a protected core and the layers that defend it, from the innermost out: a competitive moat (network effects, switching costs, scale), security defense in depth, customer retention layers, or the safeguards around a critical asset. Walls and moats alternate for the picture only and equal rings show order only, never strength or size. Not for quantities, sequences in time, or more than five layers.",
+ "categories": [
+  "layers",
+  "framework"
+ ],
+ "width": 1010,
+ "height": 551,
+ "bytes": 268622,
+ "sha256": "70843e4f3702d8d3afced10e441434d4cfb15ade2c20fe397c7e77d5f9aad98f",
+ "thumbWidth": 1200,
+ "thumbHeight": 655,
+ "upstream": {
+  "sha256": "7753ae00e40512e095fa17a91192ed3c7ca39a66bfda1130297cd1887a69d6e9",
+  "bytes": 236790,
+  "renderedAt": "2026-12-13T00:58:08.131Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:54:40.688Z",
+  "summary": "Balanced all ring descriptions into parallel two-line statements (eliminating the orphaned third line on Switching costs), moved greys to the zinc ramp, and shifted the core heading from #184099 to #1e40af.",
+  "changes": {
+   "textLines": 12,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 444357,
+   "docxBytes": 380435,
+   "at": "2026-12-13T21:53:56.462Z"
+  }
+ }
+}

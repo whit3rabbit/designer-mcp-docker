@@ -1,0 +1,36 @@
+{
+ "id": "steps-chevron-ribbon-numbered-captions",
+ "title": "Steps · horizontal chevron ribbon · numbered segments · captions below",
+ "description": "A horizontal ribbon of numbered chevrons with measured captions below, contained on a neutral panel. Every segment uses the same pitch, and the points clearly separate consecutive stages.",
+ "usageNote": "Use for three to six sequential steps or phases that read left to right, such as a sales process, a delivery method, or an onboarding plan. Not for steps that branch, repeat as a cycle, run in parallel tracks, or have no order.",
+ "categories": [
+  "process"
+ ],
+ "width": 1036,
+ "height": 262,
+ "bytes": 51480,
+ "sha256": "9ab299de740c5e15011b63aac64d04f7e76422a3ade22055b218f1016591d56c",
+ "thumbWidth": 1200,
+ "thumbHeight": 303,
+ "upstream": {
+  "sha256": "fa0d6b73ce647eb1aeef39c3512b5b6ee32c18e6307b18441a1420b0b2f3a779",
+  "bytes": 17960,
+  "renderedAt": "2026-12-13T01:11:30.895Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:54:26.982Z",
+  "summary": "Rebalanced wrapped caption lines in Prospect and Negotiate to remove an orphaned word, and snapped the badge blue and tint onto the palette ramp with zinc neutrals.",
+  "changes": {
+   "textLines": 5,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 183781,
+   "docxBytes": 133529,
+   "at": "2026-12-13T21:52:35.700Z"
+  }
+ }
+}

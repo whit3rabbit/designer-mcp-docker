@@ -1,0 +1,36 @@
+{
+ "id": "steps-center-spine-two-tracks",
+ "title": "Steps · numbered center spine · two tracks · tinted icon tiles",
+ "description": "Numbered steps along a center spine within one shared panel; paired actions in two named tracks use mirrored text and icon badges, with neutral connectors joining each row.",
+ "usageNote": "Use for an ordered process of two to six steps where two things happen at each step, such as what the customer does and what the team does. Not for comparisons of two options, single-track lists, or hierarchies.",
+ "categories": [
+  "process"
+ ],
+ "width": 688,
+ "height": 424,
+ "bytes": 58583,
+ "sha256": "1bb083058048078fa8e7d9b0af6bb579f5134542e8579d5f833671cbc09111df",
+ "thumbWidth": 1200,
+ "thumbHeight": 739,
+ "upstream": {
+  "sha256": "3b3c294aae017d3a8c40705412a609ab81cb7e365c57caf36611d608b3653ea8",
+  "bytes": 26139,
+  "renderedAt": "2026-12-13T01:11:29.958Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:53:53.306Z",
+  "summary": "Rewrapped six two-line step descriptions to eliminate orphaned words and stranded articles, kept Google Workspace intact on one line, and moved track header blue #184099 to #1e40af.",
+  "changes": {
+   "textLines": 12,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 261068,
+   "docxBytes": 208169,
+   "at": "2026-12-13T21:52:35.511Z"
+  }
+ }
+}

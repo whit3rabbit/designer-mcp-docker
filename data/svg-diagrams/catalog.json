@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 141
+   "baked": 143
   },
   {
    "id": "table",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 161
+   "baked": 164
   },
   {
    "id": "funnel",
@@ -60,7 +60,7 @@
    "id": "architecture",
    "title": "Architecture",
    "total": 40,
-   "baked": 35
+   "baked": 36
   },
   {
    "id": "org-chart",
@@ -84,13 +84,13 @@
    "id": "pyramid",
    "title": "Pyramid",
    "total": 36,
-   "baked": 22
+   "baked": 23
   },
   {
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 40
+   "baked": 42
   },
   {
    "id": "matrix",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 148
+   "baked": 150
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 147
+   "baked": 150
   }
  ],
  "total": 1073,
- "baked": 741,
+ "baked": 749,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -3413,7 +3413,16 @@
     "comparison"
    ],
    "description": "Three to six overlapping faceted alpine mountain peaks rising from a shared zero baseline against a quiet left elevation scale with horizontal reference lines. Each peak's exact apex vertex sits at its scaled numeric value with a summit marker and formatted value perched above, and its label and optional description centered beneath the baseline.",
-   "usageNote": "Use to compare 3 to 6 positive numeric values on a shared zero-anchored scale with dramatic visual presence: annual revenue milestones, quarterly pipeline expansion, user growth across launches, regional output, or capacity targets. Not for negative or zero values, parts of a whole, or datasets requiring dense multi-series comparison."
+   "usageNote": "Use to compare 3 to 6 positive numeric values on a shared zero-anchored scale with dramatic visual presence: annual revenue milestones, quarterly pipeline expansion, user growth across launches, regional output, or capacity targets. Not for negative or zero values, parts of a whole, or datasets requiring dense multi-series comparison.",
+   "width": 816,
+   "height": 479,
+   "bytes": 60905,
+   "sha256": "72227b6044f9c905a8257359d9006df5061448b152d2afeef7a2452c03d22d1d",
+   "thumbWidth": 1200,
+   "thumbHeight": 704,
+   "svg": "svg/chart-mountain-peaks-range.svg",
+   "thumb": "thumbs/chart-mountain-peaks-range.webp",
+   "reviewed": true
   },
   {
    "id": "chart-nested-progress-arcs-independent-role-key",
@@ -3479,7 +3488,16 @@
     "comparison"
    ],
    "description": "Each matched record plots its pair average and signed change inside a shared before/after domain. A second strip packs the same differences beside it on the same scale.",
-   "usageNote": "Use for matched store results, before/after service times, or paired workshop scores in the same unit. The sketch describes the supplied pairs and makes no attribution claim."
+   "usageNote": "Use for matched store results, before/after service times, or paired workshop scores in the same unit. The sketch describes the supplied pairs and makes no attribution claim.",
+   "width": 1064,
+   "height": 435,
+   "bytes": 63852,
+   "sha256": "9c46d4eb649de222a0b4e408e12a4ab6edf8c73316f24c44cc7a6cdb9b267a61",
+   "thumbWidth": 1200,
+   "thumbHeight": 491,
+   "svg": "svg/chart-paired-change-diamond.svg",
+   "thumb": "thumbs/chart-paired-change-diamond.webp",
+   "reviewed": true
   },
   {
    "id": "chart-paired-donut-rings-shared-category-ledger",
@@ -10527,7 +10545,16 @@
     "framework"
    ],
    "description": "A protected core drawn as a solid keep with turrets on a square island, surrounded by three to five nested square rings that alternate between raised hollow walls and sunken water moats, with an outer bank. The core's title and description stand above the keep, and each ring's title and description stand beside the fortress, joined by a leader to a visible point on that ring.",
-   "usageNote": "Use for a protected core and the layers that defend it, from the innermost out: a competitive moat (network effects, switching costs, scale), security defense in depth, customer retention layers, or the safeguards around a critical asset. Walls and moats alternate for the picture only and equal rings show order only, never strength or size. Not for quantities, sequences in time, or more than five layers."
+   "usageNote": "Use for a protected core and the layers that defend it, from the innermost out: a competitive moat (network effects, switching costs, scale), security defense in depth, customer retention layers, or the safeguards around a critical asset. Walls and moats alternate for the picture only and equal rings show order only, never strength or size. Not for quantities, sequences in time, or more than five layers.",
+   "width": 1010,
+   "height": 551,
+   "bytes": 268622,
+   "sha256": "70843e4f3702d8d3afced10e441434d4cfb15ade2c20fe397c7e77d5f9aad98f",
+   "thumbWidth": 1200,
+   "thumbHeight": 655,
+   "svg": "svg/layers-isometric-fortress-moat-rings.svg",
+   "thumb": "thumbs/layers-isometric-fortress-moat-rings.webp",
+   "reviewed": true
   },
   {
    "id": "layers-isometric-nested-hexagonal-terraces-direct-labels",
@@ -10670,7 +10697,16 @@
     "framework"
    ],
    "description": "A front-on heater shield with a raised, beveled metal rim around a domed field. The field is cut into three to six horizontal plates that follow the shield's taper down to its point, each in its own palette color with shading across the dome and an icon at its center. Each band is labelled beside the shield, alternately left and right, with a leader from the rim to its title and description.",
-   "usageNote": "Use for layered protection: defense in depth in IT security, risk controls in finance or operations, safeguards around a brand, product quality gates, or the cover a policy gives. Layers run from the top of the shield to its point. Band sizes and the outline are schematic and carry no value. Not for quantities, sequences in time, cycles or rankings by score."
+   "usageNote": "Use for layered protection: defense in depth in IT security, risk controls in finance or operations, safeguards around a brand, product quality gates, or the cover a policy gives. Layers run from the top of the shield to its point. Band sizes and the outline are schematic and carry no value. Not for quantities, sequences in time, cycles or rankings by score.",
+   "width": 894,
+   "height": 513,
+   "bytes": 66302,
+   "sha256": "e9edebd08c6c2df6a7207908c0b544bae94330276cae44324bc5c4f63166dadf",
+   "thumbWidth": 1200,
+   "thumbHeight": 689,
+   "svg": "svg/layers-shield-horizontal-bands.svg",
+   "thumb": "thumbs/layers-shield-horizontal-bands.webp",
+   "reviewed": true
   },
   {
    "id": "layers-sliced-dome",
@@ -10935,7 +10971,16 @@
     "framework"
    ],
    "description": "Read the port rotation against a transverse container stack. Mark boxes that obstruct an earlier discharge below and reconcile the exposure by destination.",
-   "usageNote": "Supply one bay of identical dry containers, numbered stacks left-to-right and tiers bottom-up. Containers can only lift vertically. A flagged box obstructs at least one earlier port below; counts are obstructing boxes, not crane moves."
+   "usageNote": "Supply one bay of identical dry containers, numbered stacks left-to-right and tiers bottom-up. Containers can only lift vertically. A flagged box obstructs at least one earlier port below; counts are obstructing boxes, not crane moves.",
+   "width": 556,
+   "height": 333,
+   "bytes": 67428,
+   "sha256": "340ba8e76ed428e07c3eba57abb0d13777235ce488d9e918e68bf2e2140b637c",
+   "thumbWidth": 1200,
+   "thumbHeight": 719,
+   "svg": "svg/logistics-container-discharge-bay.svg",
+   "thumb": "thumbs/logistics-container-discharge-bay.webp",
+   "reviewed": true
   },
   {
    "id": "logistics-freight-responsibility",
@@ -14867,7 +14912,16 @@
     "process"
    ],
    "description": "An upright cone of revolution cut into three to five tiers by tilted joint planes whose tilt turns a little further around the axis at every joint, so the bands wind upward like a twisted spiral to a sharp pointed apex. Each tier is a solid with a round lit side and a lit ledge where the narrower tier above stands on it, and carries its number on its front face. Labels with a title and description sit upright on alternating sides, each joined by a leader from its tier's flank.",
-   "usageNote": "Use for three to five levels that narrow from a broad base to one point, read bottom to top: strategy cascading from mission to quarterly priorities, a focus funnel from all ideas to the one bet, priority levels, a skills progression to mastery. Supply the base first. Tier sizes and the twist are schematic, never amounts, effort or importance. Not for quantities, cycles, unordered categories or more than five levels."
+   "usageNote": "Use for three to five levels that narrow from a broad base to one point, read bottom to top: strategy cascading from mission to quarterly priorities, a focus funnel from all ideas to the one bet, priority levels, a skills progression to mastery. Supply the base first. Tier sizes and the twist are schematic, never amounts, effort or importance. Not for quantities, cycles, unordered categories or more than five levels.",
+   "width": 788,
+   "height": 509,
+   "bytes": 157500,
+   "sha256": "51e0521d44488038c190a842cf43978ac46b2d7e6a4ad6bbc3829f3fb9e76b91",
+   "thumbWidth": 1200,
+   "thumbHeight": 775,
+   "svg": "svg/pyramid-spiral-cone-tiers.svg",
+   "thumb": "thumbs/pyramid-spiral-cone-tiers.webp",
+   "reviewed": true
   },
   {
    "id": "pyramid-split-faces-aligned-level-notes",
@@ -15840,7 +15894,16 @@
     "process"
    ],
    "description": "Numbered steps along a center spine within one shared panel; paired actions in two named tracks use mirrored text and icon badges, with neutral connectors joining each row.",
-   "usageNote": "Use for an ordered process of two to six steps where two things happen at each step, such as what the customer does and what the team does. Not for comparisons of two options, single-track lists, or hierarchies."
+   "usageNote": "Use for an ordered process of two to six steps where two things happen at each step, such as what the customer does and what the team does. Not for comparisons of two options, single-track lists, or hierarchies.",
+   "width": 688,
+   "height": 424,
+   "bytes": 58583,
+   "sha256": "1bb083058048078fa8e7d9b0af6bb579f5134542e8579d5f833671cbc09111df",
+   "thumbWidth": 1200,
+   "thumbHeight": 739,
+   "svg": "svg/steps-center-spine-two-tracks.svg",
+   "thumb": "thumbs/steps-center-spine-two-tracks.webp",
+   "reviewed": true
   },
   {
    "id": "steps-chevron-ribbon-numbered-captions",
@@ -15849,7 +15912,16 @@
     "process"
    ],
    "description": "A horizontal ribbon of numbered chevrons with measured captions below, contained on a neutral panel. Every segment uses the same pitch, and the points clearly separate consecutive stages.",
-   "usageNote": "Use for three to six sequential steps or phases that read left to right, such as a sales process, a delivery method, or an onboarding plan. Not for steps that branch, repeat as a cycle, run in parallel tracks, or have no order."
+   "usageNote": "Use for three to six sequential steps or phases that read left to right, such as a sales process, a delivery method, or an onboarding plan. Not for steps that branch, repeat as a cycle, run in parallel tracks, or have no order.",
+   "width": 1036,
+   "height": 262,
+   "bytes": 51480,
+   "sha256": "9ab299de740c5e15011b63aac64d04f7e76422a3ade22055b218f1016591d56c",
+   "thumbWidth": 1200,
+   "thumbHeight": 303,
+   "svg": "svg/steps-chevron-ribbon-numbered-captions.svg",
+   "thumb": "thumbs/steps-chevron-ribbon-numbered-captions.webp",
+   "reviewed": true
   },
   {
    "id": "steps-floating-ice-floes",
