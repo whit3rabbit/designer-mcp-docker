@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 152
+   "baked": 155
   },
   {
    "id": "table",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 205
+   "baked": 206
   },
   {
    "id": "funnel",
@@ -114,7 +114,7 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 57
+   "baked": 58
   },
   {
    "id": "stats",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 181
+   "baked": 189
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 184
+   "baked": 186
   }
  ],
  "total": 1073,
- "baked": 843,
+ "baked": 852,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -3947,7 +3947,16 @@
     "framework"
    ],
    "description": "A row of projected towers standing corner-on along one plinth, one per risk. Each tower stacks three tiers, each inset from the one below, whose lit tops stand exactly at the risk's appetite, tolerance and capacity on one shared scale from the plinth. A thin accent collar clamps round the tower with its top at the current exposure, carried on a post when it exceeds capacity. A column beside each tower stacks the three limit values and the exposure pill, each led to its level; the plinth's front band names each risk over its derived status (within appetite, within tolerance, beyond tolerance, over capacity), and a key under the plinth names the measure and the zones.",
-   "usageNote": "Use for the risk appetite framework: three to six risks with appetite, tolerance and capacity limits and a current exposure in one common measure, such as enterprise risk categories against board limits, trading desks against market risk limits, operational and cyber loss limits, or liquidity and treasury limits. Tier footprints are schematic; only heights carry values. Not for risks measured in different units, likelihood and impact scoring (use a risk matrix), or trends over time."
+   "usageNote": "Use for the risk appetite framework: three to six risks with appetite, tolerance and capacity limits and a current exposure in one common measure, such as enterprise risk categories against board limits, trading desks against market risk limits, operational and cyber loss limits, or liquidity and treasury limits. Tier footprints are schematic; only heights carry values. Not for risks measured in different units, likelihood and impact scoring (use a risk matrix), or trends over time.",
+   "width": 842,
+   "height": 487,
+   "bytes": 155092,
+   "sha256": "cca72a9baecfe4f04e1f4e09c4c95641d31a43f6bc34fcc24ebda1212282e276",
+   "thumbWidth": 1200,
+   "thumbHeight": 694,
+   "svg": "svg/chart-risk-appetite-tiered-towers.svg",
+   "thumb": "thumbs/chart-risk-appetite-tiered-towers.webp",
+   "reviewed": true
   },
   {
    "id": "chart-rose-equal-angle-sectors-area-values-rim-labels",
@@ -4012,7 +4021,16 @@
     "comparison"
    ],
    "description": "A whole cut down in two to five successive cuts, drawn as a sausage log lying on a cutting board. Each cut is a slice standing beside the knife, its thickness to scale with the amount cut; the log that is left is as long as the derived remainder on the same scale, so log and slices together are the original length. Each slice carries its period, amount and share of the original, the log its remainder and share, a bracket over the slices the derived total cut, and the board's front edge names the original whole.",
-   "usageNote": "Use for a whole worn down in successive small cuts in one unit: a budget trimmed quarter by quarter, scope cut release by release, headcount reduced in rounds, a margin or discount eroded step by step, a reserve drawn down month by month. Slice thickness and log length share one scale; equal gaps between slices show order only. Not for growth, additions, cuts under 2.5% of the whole, more than five cuts or parts of a whole with no order."
+   "usageNote": "Use for a whole worn down in successive small cuts in one unit: a budget trimmed quarter by quarter, scope cut release by release, headcount reduced in rounds, a margin or discount eroded step by step, a reserve drawn down month by month. Slice thickness and log length share one scale; equal gaps between slices show order only. Not for growth, additions, cuts under 2.5% of the whole, more than five cuts or parts of a whole with no order.",
+   "width": 1080,
+   "height": 499,
+   "bytes": 129449,
+   "sha256": "844bd3fb7e88d6f7d7083f3cbd8d4280ff2776dc2fb408e3da6e82415c422b9f",
+   "thumbWidth": 1200,
+   "thumbHeight": 554,
+   "svg": "svg/chart-salami-slices-incremental-cuts.svg",
+   "thumb": "thumbs/chart-salami-slices-incremental-cuts.webp",
+   "reviewed": true
   },
   {
    "id": "chart-scatter-marginal-distributions-shared-scales",
@@ -4051,7 +4069,16 @@
     "comparison"
    ],
    "description": "Mirrored sample mosaics give each segment its actual population share and mark its observed success rate. A matched rate ledger reveals when the pooled comparison reverses the within-segment result.",
-   "usageNote": "Use for two observed variants across the same three audience, quality or service strata. Each variant has a positive sample, and every success is counted within its own stratum."
+   "usageNote": "Use for two observed variants across the same three audience, quality or service strata. Each variant has a positive sample, and every success is counted within its own stratum.",
+   "width": 662,
+   "height": 723,
+   "bytes": 57363,
+   "sha256": "7d4aacfbb09298cd54440bd5b311f6d86bda26fabd39ec4c58af1f80a7e137a7",
+   "thumbWidth": 1200,
+   "thumbHeight": 1311,
+   "svg": "svg/chart-segment-mix-reversal.svg",
+   "thumb": "thumbs/chart-segment-mix-reversal.webp",
+   "reviewed": true
   },
   {
    "id": "chart-seismograph-drum-shock-trace",
@@ -4080,7 +4107,16 @@
     "comparison"
    ],
    "description": "Three to five realistic steel-wire shopping carts standing along one horizontal floor, each holding an exact zero-based vertical column that rises from the basket deck to its supplied value on a shared elevation scale. Quiet left ticks and horizontal guidelines mark the scale, the front wire mesh overlaps the lower bar with cast wire shadows, an icon badge and formatted value mark each column, and aligned labels and optional descriptions sit beneath each cart.",
-   "usageNote": "Use to compare three to five nonnegative quantities on one shared scale where purchasing, baskets, storefronts, checkout, inventory, or customer spend is a fitting theme: average order value by channel, monthly spend by category, cart volume by region, fulfillment units by warehouse, or marketplace revenue by segment. Not for negative values, percentages of a whole that need a pie or stacked share chart, more than five items, or time-series trends."
+   "usageNote": "Use to compare three to five nonnegative quantities on one shared scale where purchasing, baskets, storefronts, checkout, inventory, or customer spend is a fitting theme: average order value by channel, monthly spend by category, cart volume by region, fulfillment units by warehouse, or marketplace revenue by segment. Not for negative values, percentages of a whole that need a pie or stacked share chart, more than five items, or time-series trends.",
+   "width": 848,
+   "height": 523,
+   "bytes": 69277,
+   "sha256": "a125fc9c979efcfd4922d1da6ee729b0a2b8eca3d1b283e42d3d4580d2630480",
+   "thumbWidth": 1200,
+   "thumbHeight": 740,
+   "svg": "svg/chart-shopping-cart-bars.svg",
+   "thumb": "thumbs/chart-shopping-cart-bars.webp",
+   "reviewed": true
   },
   {
    "id": "chart-silo-cylinders-fill-bridged-links",
@@ -4145,7 +4181,16 @@
     "chart"
    ],
    "description": "Three to six periods of a growing amount as one snowball seen at each period on its way down a snowy slope. Each ball's area is proportional to its supplied value, so growth is seen as the ball swelling from a small start at the top to a large one at the bottom. Balls rest on the slope along the track they rolled, with the value above each and its period on the slope below it.",
-   "usageNote": "Suits an amount that keeps growing period after period, where the build-up is the story: compounding savings or debt, recurring revenue, a user base, a backlog or a habit that adds up. Needs three to six periods in order with a positive value each that never falls and is large enough relative to the largest to remain visible. Not for values that go down, exact comparison of close values, or many periods: use a line or column chart."
+   "usageNote": "Suits an amount that keeps growing period after period, where the build-up is the story: compounding savings or debt, recurring revenue, a user base, a backlog or a habit that adds up. Needs three to six periods in order with a positive value each that never falls and is large enough relative to the largest to remain visible. Not for values that go down, exact comparison of close values, or many periods: use a line or column chart.",
+   "width": 706,
+   "height": 437,
+   "bytes": 51328,
+   "sha256": "e4a5bda7221f278df61fa381d01da701a9a68888d5b814f8f68a7de65adc75cc",
+   "thumbWidth": 1200,
+   "thumbHeight": 743,
+   "svg": "svg/chart-snowball-slope-growing-area-values.svg",
+   "thumb": "thumbs/chart-snowball-slope-growing-area-values.webp",
+   "reviewed": true
   },
   {
    "id": "chart-speedometer-dial-bank",
@@ -4174,7 +4219,16 @@
     "hub-and-spoke"
    ],
    "description": "Five to eight curved teardrop petals radiating in a clockwise Nautilus-style spiral around a ringed central hub icon, where every petal is uniformly scaled by sqrt(value / maxValue) so petal area encodes exact numeric magnitude. Each petal carries a directional gradient, specular edge highlight, and contrast-checked icon inside its outer lobe, paired with balanced left and right detail cards carrying value pills and non-crossing leaders.",
-   "usageNote": "Suits ranked breakdowns, budget allocations, spend mixes, or share comparisons of 5–8 quantitative categories where readers want to see relative magnitude at a glance in an expressive radial spiral: cloud spend by service, revenue mix by segment, budget allocation, or channel volume. Petal areas are strictly proportional to supplied values. Not for negative values, time-series trends, or unordered qualitative lists."
+   "usageNote": "Suits ranked breakdowns, budget allocations, spend mixes, or share comparisons of 5–8 quantitative categories where readers want to see relative magnitude at a glance in an expressive radial spiral: cloud spend by service, revenue mix by segment, budget allocation, or channel volume. Petal areas are strictly proportional to supplied values. Not for negative values, time-series trends, or unordered qualitative lists.",
+   "width": 894,
+   "height": 455,
+   "bytes": 61899,
+   "sha256": "e132f4b3f56d841109746b4dae7ad32fb62724b414f65013bc123d3d22066250",
+   "thumbWidth": 1200,
+   "thumbHeight": 611,
+   "svg": "svg/chart-spiral-fan-petals.svg",
+   "thumb": "thumbs/chart-spiral-fan-petals.webp",
+   "reviewed": true
   },
   {
    "id": "chart-sprint-capacity-crate",
@@ -4202,7 +4256,16 @@
     "chart"
    ],
    "description": "Compare 2–4 additive nonnegative series over 2–6 distinct supplied categories as horizontal stacked bars. Each series has a distinct name up to 28 characters, each category up to 24, with exactly one finite nonnegative value per category. Segments must share a unit and form a meaningful sum. Preserve zero segments and category and series order.",
-   "usageNote": "Compare 2–4 additive nonnegative series over 2–6 distinct supplied categories as horizontal stacked bars. Each series has a distinct name up to 28 characters, each category up to 24, with exactly one finite nonnegative value per category. Segments must share a unit and form a meaningful sum. Preserve zero segments and category and series order."
+   "usageNote": "Compare 2–4 additive nonnegative series over 2–6 distinct supplied categories as horizontal stacked bars. Each series has a distinct name up to 28 characters, each category up to 24, with exactly one finite nonnegative value per category. Segments must share a unit and form a meaningful sum. Preserve zero segments and category and series order.",
+   "width": 660,
+   "height": 428,
+   "bytes": 51345,
+   "sha256": "18003444ee934ee64b9d369e087e9dd007ddcf6af9ca7156ddeb1b170deeb7e2",
+   "thumbWidth": 1200,
+   "thumbHeight": 778,
+   "svg": "svg/chart-stacked-bars-horizontal.svg",
+   "thumb": "thumbs/chart-stacked-bars-horizontal.webp",
+   "reviewed": true
   },
   {
    "id": "chart-stacked-columns-totals-growth-rate-bracket",
@@ -4259,7 +4322,16 @@
     "chart"
    ],
    "description": "Two to seven series drawn as smooth bands stacked around a centered midline over four to twelve ordered periods, so the silhouette swells and narrows with the total. Each band's thickness is its amount, exact at every period; a band is named inside itself where it is thickest, or beside its last amount when it is too thin, with every first and last amount at the two ends and each period's total under its label.",
-   "usageNote": "Suits how the parts of a changing total rise, fade and replace each other over time: traffic by channel per year, revenue by product line per quarter, support tickets by topic per month, energy by source per decade, listening by format. Needs one nonnegative amount per series and period in one additive unit. It shows the overall movement and each part's swell, not precise mid-period values: use stacked columns or a table when every amount must be read, a 100% area for shares, and a line chart for unrelated rates."
+   "usageNote": "Suits how the parts of a changing total rise, fade and replace each other over time: traffic by channel per year, revenue by product line per quarter, support tickets by topic per month, energy by source per decade, listening by format. Needs one nonnegative amount per series and period in one additive unit. It shows the overall movement and each part's swell, not precise mid-period values: use stacked columns or a table when every amount must be read, a 100% area for shares, and a line chart for unrelated rates.",
+   "width": 817,
+   "height": 524,
+   "bytes": 65116,
+   "sha256": "0b01028bb4f68243b6cb0fcb0542374db7097c8a853b04276bdec55ca3234e56",
+   "thumbWidth": 1200,
+   "thumbHeight": 770,
+   "svg": "svg/chart-stream-graph-centered-bands-in-band-names-end-amounts.svg",
+   "thumb": "thumbs/chart-stream-graph-centered-bands-in-band-names-end-amounts.webp",
+   "reviewed": true
   },
   {
    "id": "chart-sunburst-isometric-stepped-rings-group-tier-part-labels",
@@ -13770,7 +13842,16 @@
     "framework"
    ],
    "description": "Three to five thick, rounded 3D extruded arrows fanning radially from the left and converging toward a shared vertical spine, each with a lit top face carrying an icon, a seamless vertical extruded thickness wall, and an aligned detail card linked across the spine.",
-   "usageNote": "Suits 3–5 parallel inputs, drivers, levers, or criteria that converge toward a single focal outcome or decision: retention drivers, revenue inputs, risk factors, evaluation criteria, and multi-channel acquisition streams. Not for sequential step-by-step timelines, hierarchies, or quantitative proportions."
+   "usageNote": "Suits 3–5 parallel inputs, drivers, levers, or criteria that converge toward a single focal outcome or decision: retention drivers, revenue inputs, risk factors, evaluation criteria, and multi-channel acquisition streams. Not for sequential step-by-step timelines, hierarchies, or quantitative proportions.",
+   "width": 622,
+   "height": 513,
+   "bytes": 70259,
+   "sha256": "f7d858feae55a8cee4e1da14c9568b38de89308f8aad8cc95d3d6a67a7c9c514",
+   "thumbWidth": 1200,
+   "thumbHeight": 990,
+   "svg": "svg/process-extruded-converging-arrows.svg",
+   "thumb": "thumbs/process-extruded-converging-arrows.webp",
+   "reviewed": true
   },
   {
    "id": "process-extruded-perspective-chevrons",

@@ -1,0 +1,37 @@
+{
+ "id": "chart-risk-appetite-tiered-towers",
+ "title": "Chart · risk appetite, tolerance and capacity · projected towers of three inset tiers on one exact scale · collar clamped at the current exposure · stacked limit labels · derived zone status on a shared plinth",
+ "description": "A row of projected towers standing corner-on along one plinth, one per risk. Each tower stacks three tiers, each inset from the one below, whose lit tops stand exactly at the risk's appetite, tolerance and capacity on one shared scale from the plinth. A thin accent collar clamps round the tower with its top at the current exposure, carried on a post when it exceeds capacity. A column beside each tower stacks the three limit values and the exposure pill, each led to its level; the plinth's front band names each risk over its derived status (within appetite, within tolerance, beyond tolerance, over capacity), and a key under the plinth names the measure and the zones.",
+ "usageNote": "Use for the risk appetite framework: three to six risks with appetite, tolerance and capacity limits and a current exposure in one common measure, such as enterprise risk categories against board limits, trading desks against market risk limits, operational and cyber loss limits, or liquidity and treasury limits. Tier footprints are schematic; only heights carry values. Not for risks measured in different units, likelihood and impact scoring (use a risk matrix), or trends over time.",
+ "categories": [
+  "chart",
+  "framework"
+ ],
+ "width": 842,
+ "height": 487,
+ "bytes": 155092,
+ "sha256": "cca72a9baecfe4f04e1f4e09c4c95641d31a43f6bc34fcc24ebda1212282e276",
+ "thumbWidth": 1200,
+ "thumbHeight": 694,
+ "upstream": {
+  "sha256": "4ace1d894871cf9cb759d7ea847a36bd5b89814da9628a9765e4a1c72f4813a8",
+  "bytes": 125846,
+  "renderedAt": "2026-12-13T00:46:11.033Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:21:13.914Z",
+  "summary": "Reworded the subtitle to open with Example, aligned the exposure collar shadow blue to #1d4ed8, and kept the plinth faces distinct on the zinc ramp.",
+  "changes": {
+   "textLines": 1,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 314107,
+   "docxBytes": 254516,
+   "at": "2026-12-13T22:20:46.029Z"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "chart-salami-slices-incremental-cuts",
+ "title": "Chart · salami log on a cutting board · slices as thick as each cut, set out in order · log as long as what is left · knife at the cut end",
+ "description": "A whole cut down in two to five successive cuts, drawn as a sausage log lying on a cutting board. Each cut is a slice standing beside the knife, its thickness to scale with the amount cut; the log that is left is as long as the derived remainder on the same scale, so log and slices together are the original length. Each slice carries its period, amount and share of the original, the log its remainder and share, a bracket over the slices the derived total cut, and the board's front edge names the original whole.",
+ "usageNote": "Use for a whole worn down in successive small cuts in one unit: a budget trimmed quarter by quarter, scope cut release by release, headcount reduced in rounds, a margin or discount eroded step by step, a reserve drawn down month by month. Slice thickness and log length share one scale; equal gaps between slices show order only. Not for growth, additions, cuts under 2.5% of the whole, more than five cuts or parts of a whole with no order.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 1080,
+ "height": 499,
+ "bytes": 129449,
+ "sha256": "844bd3fb7e88d6f7d7083f3cbd8d4280ff2776dc2fb408e3da6e82415c422b9f",
+ "thumbWidth": 1200,
+ "thumbHeight": 554,
+ "upstream": {
+  "sha256": "4b42d99389a3c3193263c4f31d9a67074e9fb6ff9715fa3e6b8c65b25290bda5",
+  "bytes": 100094,
+  "renderedAt": "2026-12-13T00:46:13.307Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:19:50.094Z",
+  "summary": "Tightened the bracket label from 'Cut so far' to 'Total cut' to match the completed four-quarter FY25 narrative, harmonised slate greys onto the zinc ramp while keeping the cutting board front bevel distinct at #e4e4e7, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 306250,
+   "docxBytes": 246911,
+   "at": "2026-12-13T22:18:44.708Z"
+  }
+ }
+}
