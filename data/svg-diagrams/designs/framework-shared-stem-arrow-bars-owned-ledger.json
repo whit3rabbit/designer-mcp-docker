@@ -1,0 +1,36 @@
+{
+ "id": "framework-shared-stem-arrow-bars-owned-ledger",
+ "title": "Framework · shared stem arrow bars · aligned contribution ledger",
+ "description": "A single named stem opens into narrow arrow bars, each owning its aligned explanatory field.",
+ "usageNote": "Use for a shared platform with delivery routes, a campaign with distinct outputs or one programme with several contributions. Bars express ownership and common origin, not measured quantities, ranking or chronology.",
+ "categories": [
+  "framework"
+ ],
+ "width": 688,
+ "height": 278,
+ "bytes": 48663,
+ "sha256": "55541b0167d159a7b82d7cbb895f41adb29dc925fb607714eb2f8214ffdc95ca",
+ "thumbWidth": 1200,
+ "thumbHeight": 485,
+ "upstream": {
+  "sha256": "333a82f441f74e4f66f4eb2f12bb1ca6dcc63424d8ec2576372caa578386ca0e",
+  "bytes": 13394,
+  "renderedAt": "2026-12-13T00:54:28.357Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:21:24.122Z",
+  "summary": "Tightened the heading and advisory copy, balanced the wrapped ledger lines to remove orphans, and aligned the blue tint and label onto the gallery accent palette.",
+  "changes": {
+   "textLines": 7,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 148430,
+   "docxBytes": 103805,
+   "at": "2026-12-13T21:19:57.468Z"
+  }
+ }
+}

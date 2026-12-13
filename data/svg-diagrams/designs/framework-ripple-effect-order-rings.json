@@ -1,0 +1,37 @@
+{
+ "id": "framework-ripple-effect-order-rings",
+ "title": "Ripple effect · drop at the centre · named ripples on tilted water · effects marked on the ripple they belong to",
+ "description": "A drop lands on water seen at an angle and sends out one ripple per supplied order of effect, each ripple a wider, fainter crest named at its near edge. The cause sits at the centre under the drop, and every effect is a marker floating exactly on its ripple with its label beside it, so how far an effect lies from the centre is how far removed it is from the cause.",
+ "usageNote": "Use for one cause and two to ten effects sorted into one to three orders, where the point is how far consequences travel: first-, second- and third-order effects of a decision, the impact of an outage over hours, days and weeks, a policy change by who feels it first, or a launch's reach from team to market. Not for a cycle that returns to its start, effects with amounts (use a chart), a dated timeline, or causes of a problem (use a fishbone).",
+ "categories": [
+  "framework",
+  "hub-and-spoke"
+ ],
+ "width": 1250,
+ "height": 687,
+ "bytes": 54323,
+ "sha256": "b4205c66a5578899b525c41cf1f21ea40e68ce7568a8778a0227ccfd81b60328",
+ "thumbWidth": 1200,
+ "thumbHeight": 660,
+ "upstream": {
+  "sha256": "a6c443c02d6d0998a51b24fdf2bed3b75c2cc88828a6209507f7081c151be781",
+  "bytes": 17802,
+  "renderedAt": "2026-12-13T00:54:18.507Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:20:40.389Z",
+  "summary": "Reworded the subtitle to mark the data as an example, balanced every two-line effect card, renamed the first-order pill to Right away and centred it, and moved the scale text blue from #184099 to the accent-family #1e40af",
+  "changes": {
+   "textLines": 12,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 366962,
+   "docxBytes": 306292,
+   "at": "2026-12-13T21:19:31.945Z"
+  }
+ }
+}

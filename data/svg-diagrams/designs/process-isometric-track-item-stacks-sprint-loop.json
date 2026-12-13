@@ -1,0 +1,37 @@
+{
+ "id": "process-isometric-track-item-stacks-sprint-loop",
+ "title": "Process · isometric arrow track through stages · stacks of counted item slabs · glass pane with a solid loop arrow over the repeating stage",
+ "description": "A solid arrow-tipped track runs left to right through three to five stages. Each stage holds a stack of flat slabs, one slab per fixed number of items and a thinner slab for the remainder. Over the stage that repeats stands an upright glass pane in a solid frame with a solid looping arrow in front of it, labeled with how the stage repeats. Each stage's title, count and description sit below the track.",
+ "usageNote": "Use for a delivery or intake flow with real item counts at each stage and one stage that runs in repeated cycles: scrum backlogs through a sprint to released work, a sales pipeline with weekly deal reviews, a hiring pipeline with interview rounds, a content queue with editing passes. Slab counts are to scale; the loop and pane are schematic and the even spacing shows order only. Not for conversion rates, durations, branching flows or more than one repeating stage.",
+ "categories": [
+  "process",
+  "cycle"
+ ],
+ "width": 932,
+ "height": 581,
+ "bytes": 219359,
+ "sha256": "721419025d40815d5dc9027d8d1882d1f4b9dc90a82c9483bc862349d53f43d5",
+ "thumbWidth": 1200,
+ "thumbHeight": 748,
+ "upstream": {
+  "sha256": "b4376822d7fc492dd25f15c678a34019f3603527bd63368160efccfc50c7adc3",
+  "bytes": 188846,
+  "renderedAt": "2026-12-13T01:06:17.708Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:20:34.381Z",
+  "summary": "Rebalanced four three-line stage descriptions to remove orphaned words, snapped near-miss blues (#245cd6 and #184099) to #1d4ed8 and #1e40af on the accent ramp, and nudged the Two-week sprints label clear of the glass pane frame.",
+  "changes": {
+   "textLines": 10,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 421484,
+   "docxBytes": 354631,
+   "at": "2026-12-13T21:18:07.721Z"
+  }
+ }
+}

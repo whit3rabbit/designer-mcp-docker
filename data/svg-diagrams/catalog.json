@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 118
+   "baked": 119
   },
   {
    "id": "table",
@@ -18,7 +18,7 @@
    "id": "pricing",
    "title": "Pricing",
    "total": 9,
-   "baked": 6
+   "baked": 7
   },
   {
    "id": "timeline",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 114
+   "baked": 116
   },
   {
    "id": "funnel",
@@ -48,7 +48,7 @@
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 64
+   "baked": 65
   },
   {
    "id": "flowchart",
@@ -114,7 +114,7 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 37
+   "baked": 40
   },
   {
    "id": "stats",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 101
+   "baked": 103
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 102
+   "baked": 106
   }
  ],
  "total": 1073,
- "baked": 607,
+ "baked": 615,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -2672,7 +2672,16 @@
     "pricing"
    ],
    "description": "One upright common-origin price-by-quantity body contains the original rectangle, an added-quantity strip, an added-price strip and their joint corner. Every front area represents its exact monetary contribution, and the outer rectangle represents the new total.",
-   "usageNote": "Use to explain the exact monetary change when both a positive unit price and a positive whole-unit quantity increase: ticket revenue, room revenue or purchasing cost. The four areas separate the original amount, extra units at the original price, the price increase on original units, and both increases together. Not for decreases, fractional units, mixed currencies, inferred effects or causal claims beyond this arithmetic identity. Both axes start at zero; shallow extrusion carries no data. Narrow regions retain their true proportions or fail the fit check."
+   "usageNote": "Use to explain the exact monetary change when both a positive unit price and a positive whole-unit quantity increase: ticket revenue, room revenue or purchasing cost. The four areas separate the original amount, extra units at the original price, the price increase on original units, and both increases together. Not for decreases, fractional units, mixed currencies, inferred effects or causal claims beyond this arithmetic identity. Both axes start at zero; shallow extrusion carries no data. Narrow regions retain their true proportions or fail the fit check.",
+   "width": 540,
+   "height": 521,
+   "bytes": 66865,
+   "sha256": "709ff62ed0f9e3eafd0d3000f03e9e8eab81fb48eeb6e6e1e2f8797bad49547d",
+   "thumbWidth": 1200,
+   "thumbHeight": 1158,
+   "svg": "svg/chart-isometric-price-quantity-revenue-change-areas.svg",
+   "thumb": "thumbs/chart-isometric-price-quantity-revenue-change-areas.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-prism-columns-exact-heights",
@@ -2681,7 +2690,16 @@
     "chart"
    ],
    "description": "Three to twelve projected square prisms of equal footprint stand corner to corner in one row, each height exactly proportional to its amount from a shared zero floor, with the exact value above its lit top, its category label on the plinth face below and, when grouped, one plinth and name per group.",
-   "usageNote": "Use for one nonnegative measure across categories, optionally clustered into two to four groups, such as revenue by region and quarter, units sold by store and month, survey responses by segment or headcount by team, when a solid presentation look suits the slide. Not for negative amounts, several measures, shares of one whole, long category names or precise reading against gridlines."
+   "usageNote": "Use for one nonnegative measure across categories, optionally clustered into two to four groups, such as revenue by region and quarter, units sold by store and month, survey responses by segment or headcount by team, when a solid presentation look suits the slide. Not for negative amounts, several measures, shares of one whole, long category names or precise reading against gridlines.",
+   "width": 930,
+   "height": 447,
+   "bytes": 103438,
+   "sha256": "37f5405bceeb3733f7a7921e45ba860cb1958ca587d700f72084f890c7c3f2a7",
+   "thumbWidth": 1200,
+   "thumbHeight": 577,
+   "svg": "svg/chart-isometric-prism-columns-exact-heights.svg",
+   "thumb": "thumbs/chart-isometric-prism-columns-exact-heights.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-prism-grid-receding-rows-exact-heights",
@@ -7807,7 +7825,16 @@
     "hub-and-spoke"
    ],
    "description": "Equal schematic sectors surround one shared core. The explicitly selected sector alone carries a measured statement callout; the source order of the options remains clockwise.",
-   "usageNote": "For one supplied choice among three or four considered options with a single statement about the selected one: a target audience and its positioning, a pilot region and why it goes first, a shortlisted vendor and the deciding reason, or a chosen scenario and its premise. Selection must be explicit. Sector size does not establish population, priority, share or score; unselected options are considered, not rejected as ineligible. Not for ranking, weighted scoring or a separate statement per option."
+   "usageNote": "For one supplied choice among three or four considered options with a single statement about the selected one: a target audience and its positioning, a pilot region and why it goes first, a shortlisted vendor and the deciding reason, or a chosen scenario and its premise. Selection must be explicit. Sector size does not establish population, priority, share or score; unselected options are considered, not rejected as ineligible. Not for ranking, weighted scoring or a separate statement per option.",
+   "width": 622,
+   "height": 435,
+   "bytes": 49239,
+   "sha256": "e286dbf09aedea223411481b8cce2aa48b701ee46e4cae4b73216f6cfa4a8c0f",
+   "thumbWidth": 1200,
+   "thumbHeight": 839,
+   "svg": "svg/framework-ring-sectors-selected-statement-callout.svg",
+   "thumb": "thumbs/framework-ring-sectors-selected-statement-callout.webp",
+   "reviewed": true
   },
   {
    "id": "framework-ripple-effect-order-rings",
@@ -7817,7 +7844,16 @@
     "hub-and-spoke"
    ],
    "description": "A drop lands on water seen at an angle and sends out one ripple per supplied order of effect, each ripple a wider, fainter crest named at its near edge. The cause sits at the centre under the drop, and every effect is a marker floating exactly on its ripple with its label beside it, so how far an effect lies from the centre is how far removed it is from the cause.",
-   "usageNote": "Use for one cause and two to ten effects sorted into one to three orders, where the point is how far consequences travel: first-, second- and third-order effects of a decision, the impact of an outage over hours, days and weeks, a policy change by who feels it first, or a launch's reach from team to market. Not for a cycle that returns to its start, effects with amounts (use a chart), a dated timeline, or causes of a problem (use a fishbone)."
+   "usageNote": "Use for one cause and two to ten effects sorted into one to three orders, where the point is how far consequences travel: first-, second- and third-order effects of a decision, the impact of an outage over hours, days and weeks, a policy change by who feels it first, or a launch's reach from team to market. Not for a cycle that returns to its start, effects with amounts (use a chart), a dated timeline, or causes of a problem (use a fishbone).",
+   "width": 1250,
+   "height": 687,
+   "bytes": 54323,
+   "sha256": "b4205c66a5578899b525c41cf1f21ea40e68ce7568a8778a0227ccfd81b60328",
+   "thumbWidth": 1200,
+   "thumbHeight": 660,
+   "svg": "svg/framework-ripple-effect-order-rings.svg",
+   "thumb": "thumbs/framework-ripple-effect-order-rings.webp",
+   "reviewed": true
   },
   {
    "id": "framework-risk-bow-tie-path-owned-barriers",
@@ -7923,7 +7959,16 @@
     "framework"
    ],
    "description": "A single named stem opens into narrow arrow bars, each owning its aligned explanatory field.",
-   "usageNote": "Use for a shared platform with delivery routes, a campaign with distinct outputs or one programme with several contributions. Bars express ownership and common origin, not measured quantities, ranking or chronology."
+   "usageNote": "Use for a shared platform with delivery routes, a campaign with distinct outputs or one programme with several contributions. Bars express ownership and common origin, not measured quantities, ranking or chronology.",
+   "width": 688,
+   "height": 278,
+   "bytes": 48663,
+   "sha256": "55541b0167d159a7b82d7cbb895f41adb29dc925fb607714eb2f8214ffdc95ca",
+   "thumbWidth": 1200,
+   "thumbHeight": 485,
+   "svg": "svg/framework-shared-stem-arrow-bars-owned-ledger.svg",
+   "thumb": "thumbs/framework-shared-stem-arrow-bars-owned-ledger.webp",
+   "reviewed": true
   },
   {
    "id": "framework-source-fan-tagged-branch-fields",
@@ -7933,7 +7978,16 @@
     "hub-and-spoke"
    ],
    "description": "One shared source opens into three or four widening fan fields. Each continuous branch owns its name, a tag capsule and its own tailored title and detail; upright reading fields preserve exact correspondence.",
-   "usageNote": "For one shared basis adapted per branch: an offer tailored to audiences with their channels, a platform packaged into tiers with their prices, a policy applied per region with its owner, or a curriculum adapted per cohort with its format. Every branch keeps its name, tag and tailored detail together. Branch order, field size and tag position express ownership rather than sequence, size, priority or expected return. Not for unrelated subjects without a shared basis, observed results, forecasts or flat lists without branch-specific detail."
+   "usageNote": "For one shared basis adapted per branch: an offer tailored to audiences with their channels, a platform packaged into tiers with their prices, a policy applied per region with its owner, or a curriculum adapted per cohort with its format. Every branch keeps its name, tag and tailored detail together. Branch order, field size and tag position express ownership rather than sequence, size, priority or expected return. Not for unrelated subjects without a shared basis, observed results, forecasts or flat lists without branch-specific detail.",
+   "width": 826,
+   "height": 405,
+   "bytes": 54137,
+   "sha256": "f7b0d25ab683e65382ec7422bbf4688185fe2b19bd60db233ef1576f4be31d95",
+   "thumbWidth": 1200,
+   "thumbHeight": 588,
+   "svg": "svg/framework-source-fan-tagged-branch-fields.svg",
+   "thumb": "thumbs/framework-source-fan-tagged-branch-fields.webp",
+   "reviewed": true
   },
   {
    "id": "framework-spinning-plates-tilt-attention",
@@ -12687,7 +12741,16 @@
     "cycle"
    ],
    "description": "A solid arrow-tipped track runs left to right through three to five stages. Each stage holds a stack of flat slabs, one slab per fixed number of items and a thinner slab for the remainder. Over the stage that repeats stands an upright glass pane in a solid frame with a solid looping arrow in front of it, labeled with how the stage repeats. Each stage's title, count and description sit below the track.",
-   "usageNote": "Use for a delivery or intake flow with real item counts at each stage and one stage that runs in repeated cycles: scrum backlogs through a sprint to released work, a sales pipeline with weekly deal reviews, a hiring pipeline with interview rounds, a content queue with editing passes. Slab counts are to scale; the loop and pane are schematic and the even spacing shows order only. Not for conversion rates, durations, branching flows or more than one repeating stage."
+   "usageNote": "Use for a delivery or intake flow with real item counts at each stage and one stage that runs in repeated cycles: scrum backlogs through a sprint to released work, a sales pipeline with weekly deal reviews, a hiring pipeline with interview rounds, a content queue with editing passes. Slab counts are to scale; the loop and pane are schematic and the even spacing shows order only. Not for conversion rates, durations, branching flows or more than one repeating stage.",
+   "width": 932,
+   "height": 581,
+   "bytes": 219359,
+   "sha256": "721419025d40815d5dc9027d8d1882d1f4b9dc90a82c9483bc862349d53f43d5",
+   "thumbWidth": 1200,
+   "thumbHeight": 748,
+   "svg": "svg/process-isometric-track-item-stacks-sprint-loop.svg",
+   "thumb": "thumbs/process-isometric-track-item-stacks-sprint-loop.webp",
+   "reviewed": true
   },
   {
    "id": "process-isometric-unit-backlog-bottleneck",
@@ -12916,7 +12979,16 @@
     "process"
    ],
    "description": "Three to six stages drawn as valves set into one continuous lit pipe, read left to right from an open inlet. Each valve has a round bolted body with the stage icon in its face, flanged joints with bolts on both sides, and a bonnet, stem and spoked handwheel on top; a flow arrow runs inside the pipe between valves. After the last valve the pipe turns down through a constant-width elbow into a nozzle whose drops fall into a pool carrying the outcome. Number, label and description sit upright under each valve on one shared baseline, with the outcome's label on the same line under the pool.",
-   "usageNote": "Suits a fixed sequence of checks or controls that everything passes through before it is delivered: a data pipeline, a software release pipeline, an approval workflow, quality gates on a production line, a content review process, a hiring screen. Valves are equal in size and evenly spaced, so they say nothing about volume, duration or pass rates. Not for branching flows, loops back to an earlier stage, or stage values: use a funnel or capacity pipe for quantities and a flowchart for branches."
+   "usageNote": "Suits a fixed sequence of checks or controls that everything passes through before it is delivered: a data pipeline, a software release pipeline, an approval workflow, quality gates on a production line, a content review process, a hiring screen. Valves are equal in size and evenly spaced, so they say nothing about volume, duration or pass rates. Not for branching flows, loops back to an earlier stage, or stage values: use a funnel or capacity pipe for quantities and a flowchart for branches.",
+   "width": 962,
+   "height": 413,
+   "bytes": 70327,
+   "sha256": "888fc3067400fc44443a08e6abfa09bf3eb186fa178b3c9b27bf58a10aaa7e2f",
+   "thumbWidth": 1200,
+   "thumbHeight": 515,
+   "svg": "svg/process-pipeline-valve-checkpoints.svg",
+   "thumb": "thumbs/process-pipeline-valve-checkpoints.webp",
+   "reviewed": true
   },
   {
    "id": "process-prism-input-output-rays",
