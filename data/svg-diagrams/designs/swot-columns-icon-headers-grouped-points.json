@@ -1,0 +1,36 @@
+{
+ "id": "swot-columns-icon-headers-grouped-points",
+ "title": "SWOT · four columns · icon headers · internal/external brackets · bullet points",
+ "description": "Four equal-height SWOT columns with icon headers and neutral point lists, grouped by measured internal and external brackets. Shared header and point alignment make the structural grouping explicit.",
+ "usageNote": "Use for a SWOT analysis of one company, product, team or plan when the internal/external split matters and a wide layout fits. Other four-category frameworks belong in a general matrix.",
+ "categories": [
+  "swot"
+ ],
+ "width": 968,
+ "height": 341,
+ "bytes": 54547,
+ "sha256": "acfb096c71b7c023bee83b541cc207bf7c6efa2811954d2f41e6d003322ead76",
+ "thumbWidth": 1200,
+ "thumbHeight": 423,
+ "upstream": {
+  "sha256": "838118e97d3b39cbe4961a3294dfeaef2a9a0cabe268b67ed9434dea9089ac96",
+  "bytes": 18655,
+  "renderedAt": "2026-12-12T22:22:25.270Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:09:19.305Z",
+  "summary": "Kept the already-parallel wording as is and applied only the automatic zinc grey migration and font widening; all contrast, canvas and overlap checks already passed.",
+  "changes": {
+   "textLines": 0,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 202991,
+   "docxBytes": 148396,
+   "at": "2026-12-13T13:07:58.974Z"
+  }
+ }
+}

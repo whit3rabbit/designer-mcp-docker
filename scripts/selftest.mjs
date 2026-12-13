@@ -4159,6 +4159,25 @@ section("15. Consolidated v2 MCP surface (default 17 tools)");
         brokenDiagrams.length === 0
           ? ok(`all ${diagramPublished.length} published diagrams are valid, hashed, reviewed and carry an import proof`)
           : bad(`published diagrams failing checks (${brokenDiagrams.length}): ${brokenDiagrams.slice(0, 6).join(", ")}`);
+
+        // The pages a visitor sees. One static page serves every category, so
+        // the list must start on the category in its address bar, and a
+        // diagram page must offer its reference as text, not only as a button.
+        const { svgDiagramsHtml, svgDiagramDetailHtml } = await import("./lib/svg-diagrams-ui.mjs");
+        const { svgDiagramFacets } = await import("./lib/svg-diagrams.mjs");
+        const diagramCatalog = JSON.parse(readFileSync(diagramCatalogPath, "utf8"));
+        const diagramListHtml = svgDiagramsHtml(diagramCatalog, svgDiagramFacets(diagramCatalog));
+        const diagramPageHtml = svgDiagramDetailHtml(first, null, { catalog: diagramCatalog });
+        const diagramRef = `designer:diagram:${first.id}`;
+        const diagramPageProblems = [];
+        if (!diagramListHtml.includes(`<title>SVG Diagrams · ${diagramRows.length} diagrams</title>`)) diagramPageProblems.push("the list page has no title");
+        if (!diagramListHtml.includes("URLSearchParams(window.location.search)")) diagramPageProblems.push("the list page ignores the category in its address bar");
+        if (!diagramPageHtml.includes("<title>")) diagramPageProblems.push("the diagram page has no title");
+        if (!diagramPageHtml.includes(`<code>${diagramRef}</code>`) || !diagramPageHtml.includes(`data-copy-ref="${diagramRef}"`)) diagramPageProblems.push("the diagram page shows no copyable reference");
+        if (diagramPageHtml.includes("schema below")) diagramPageProblems.push("the diagram page names a schema it does not show");
+        diagramPageProblems.length === 0
+          ? ok("diagram pages have titles, start on the address-bar category, and show a copyable designer:diagram reference")
+          : bad(`diagram pages failing checks: ${diagramPageProblems.join(", ")}`);
       } else {
         ok("design_diagram get and resolve skipped (no reviewed diagram baked)");
       }

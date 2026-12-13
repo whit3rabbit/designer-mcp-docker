@@ -1,0 +1,36 @@
+{
+ "id": "cards-grid-top-icon-features",
+ "title": "Cards · grid · centered top icon badge · title and description",
+ "description": "A grid of two to four columns of white cards, each with a centered icon badge at the top over a centered title and one-sentence description; a shorter last row is centered.",
+ "usageNote": "Use for three to nine parallel features, benefits, capabilities, or values of one product, service, or team. Not for steps in order, timelines, comparisons of options, hierarchies, pricing tiers, or tables of numbers.",
+ "categories": [
+  "cards"
+ ],
+ "width": 802,
+ "height": 397,
+ "bytes": 53786,
+ "sha256": "d00ccdcd6e0cb12f41bac657d1b6a1c25f5d262a1edcc1b88859185f7ae4b38a",
+ "thumbWidth": 1200,
+ "thumbHeight": 594,
+ "upstream": {
+  "sha256": "347ef6eb48e69b9545edbcaada2d30bff1bf3c2849de8610aae0013b413639a5",
+  "bytes": 19758,
+  "renderedAt": "2026-12-12T22:22:45.108Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:09:06.452Z",
+  "summary": "Rewrapped two card descriptions so lines break at phrase boundaries (encryption at rest, to a single project) and balance the rag; greys moved to the zinc ramp; no colour or layout defects found.",
+  "changes": {
+   "textLines": 4,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 223082,
+   "docxBytes": 170226,
+   "at": "2026-12-13T13:07:49.991Z"
+  }
+ }
+}

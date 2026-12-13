@@ -1,0 +1,36 @@
+{
+ "id": "mind-map-tapered-branches-words-on-lines-twig-subitems",
+ "title": "Mind map · tapered branch strokes · words riding on their lines · thinner twigs to sub-items",
+ "description": "A central topic grows three to six smooth tapered branch strokes, thick at the topic and thinning outward, split between both sides. Each branch's icon and label ride on the straight end of its own stroke, and each branch splits into thinner, paler twigs whose sub-items ride on their own short lines.",
+ "usageNote": "Use for one topic broken into three to six themes with up to four short sub-items each, such as brainstorming a product launch, study notes on a subject, planning an event, or the areas of a strategy. Not for ordered processes, timelines, reporting hierarchies, quantities or yes/no decisions.",
+ "categories": [
+  "mind-map"
+ ],
+ "width": 1046,
+ "height": 463,
+ "bytes": 73782,
+ "sha256": "88ff9349d2715247f8761c31c9a1435aed58057baf2d78265a22c5fce1d93851",
+ "thumbWidth": 1200,
+ "thumbHeight": 531,
+ "upstream": {
+  "sha256": "164f6929053b9a17d6036599b5a7b3045267953c9dd2b09dc80f5e196233e489",
+  "bytes": 37482,
+  "renderedAt": "2026-12-13T01:02:10.264Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:21:19.720Z",
+  "summary": "No wording or colour changes needed: audit was already clean, labels sit at their exact line widths and read in parallel, and the blue tapered-branch ramp encodes the twig hierarchy; kept the automatic zinc grey move and widened embedded font.",
+  "changes": {
+   "textLines": 0,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 291544,
+   "docxBytes": 237473,
+   "at": "2026-12-13T13:15:01.401Z"
+  }
+ }
+}

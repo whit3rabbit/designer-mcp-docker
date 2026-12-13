@@ -1,0 +1,36 @@
+{
+ "id": "anatomy-document-section-bands-anchored-callouts",
+ "title": "Anatomy · document section bands · anchored purpose callouts",
+ "description": "An ordered document silhouette contains measured section bands and optional supplied example content, with leaders anchored to each section and adjacent explanations of its purpose.",
+ "usageNote": "Use to explain a brief, proposal, policy or report with 3–5 ordered sections. Each section has its own purpose and may independently include supplied examples. Shows actual section membership; sizes are schematic. Not physical anatomy, arbitrary objects, quantitative page lengths or a process sequence.",
+ "categories": [
+  "anatomy"
+ ],
+ "width": 698,
+ "height": 666,
+ "bytes": 54409,
+ "sha256": "66859b55db9b10cd679fa96a9e621c679c574b512d10438dda6900918e9b0737",
+ "thumbWidth": 1200,
+ "thumbHeight": 1145,
+ "upstream": {
+  "sha256": "32f66137b56f316eaa11ad4c2bf2722cf2ceaa21a03b161f5db43358dd3ccf23",
+  "bytes": 20871,
+  "renderedAt": "2026-12-12T22:22:52.857Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:20:42.742Z",
+  "summary": "Subtitle now leads with Example; rewrapped the Decision needed and Evidence callouts so no line ends in a single orphaned word; greys moved to the zinc ramp automatically.",
+  "changes": {
+   "textLines": 7,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 349012,
+   "docxBytes": 274824,
+   "at": "2026-12-13T13:19:37.454Z"
+  }
+ }
+}

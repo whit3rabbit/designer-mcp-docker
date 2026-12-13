@@ -1,11 +1,12 @@
 /**
- * svg-diagrams-ui.mjs — HTML views for the SVG Diagrams pillar.
+ * svg-diagrams-ui.mjs: HTML views for the SVG Diagrams pillar.
  *
  * Covers:
  *   - `/svg-diagrams`           Browse every published design, grouped by
  *                               category, with the rendered subset previewed.
- *   - `/svg-diagrams/:id`       One design: the rendered SVG, its schema,
- *                               its options and how to use it.
+ *   - `/svg-diagrams/:id`       One design: the rendered SVG, a copyable
+ *                               reference for placing it in a document, and
+ *                               the upstream route for drawing new content.
  *
  * Zero outbound network requests: every preview and SVG resolves locally
  * from the baked cache.
@@ -84,6 +85,12 @@ const SVG_DIAGRAMS_CSS = `
   }
   .tag.solid { background:var(--accent-bg); border-color:var(--accent-line); color:var(--accent); }
   .card-foot .mcp-send-btn { margin-left:auto; }
+  .ref-row { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-top:10px; }
+  .ref-row code {
+    flex:1 1 220px; min-width:0; padding:7px 10px; border-radius:8px; border:1px solid var(--line);
+    background:var(--code-bg); color:var(--code-fg); font-family:var(--mono); font-size:12px; word-break:break-all;
+  }
+  .copy-status { min-height:1.2em; margin-top:6px; font-size:12px; color:var(--ok-fg); }
 
   .detail { display:grid; grid-template-columns:minmax(0,1.55fr) minmax(0,1fr); gap:20px; align-items:start; }
   @media (max-width:900px) { .detail { grid-template-columns:1fr; } }
@@ -119,9 +126,19 @@ const SVG_DIAGRAMS_CSS = `
 
 const SVG_DIAGRAMS_JS = `
   (function () {
-    // The script is emitted in <head>, so it runs before the gallery markup
-    // exists. Wait for the DOM, or the filters never bind.
+    // The script is emitted in the document head, so it runs before the gallery
+    // markup exists. Wait for the DOM, or the filters never bind.
     function boot() {
+    // "Copy reference" puts a designer:diagram:<id> URI on the clipboard. The
+    // detail page has no gallery root, so this binds before that check.
+    Array.prototype.forEach.call(document.querySelectorAll("[data-copy-ref]"), function (button) {
+      button.addEventListener("click", async function () {
+        var status = document.querySelector("[data-copy-status]");
+        var copied = false;
+        try { await navigator.clipboard.writeText(button.getAttribute("data-copy-ref")); copied = true; } catch (error) {}
+        if (status) status.textContent = copied ? "Copied" : "Select the reference and copy it with your keyboard.";
+      });
+    });
     var root = document.getElementById("svg-diagrams-root");
     if (!root) return;
     var input = document.getElementById("svg-diagrams-q");
@@ -154,20 +171,32 @@ const SVG_DIAGRAMS_JS = `
       if (empty) empty.hidden = shown !== 0;
     }
 
+    // One page serves every category. A category in the address bar, as in
+    // /svg-diagrams?category=chart, starts the page on that chip, and a click
+    // writes the category back, so a filtered view can be linked and reloaded.
+    function select(chip, sync) {
+      chips.forEach(function (c) { c.classList.remove("on"); c.setAttribute("aria-pressed", "false"); });
+      chip.classList.add("on");
+      chip.setAttribute("aria-pressed", "true");
+      var cat = chip.getAttribute("data-filter-cat") || "";
+      root.setAttribute("data-active-category", cat);
+      if (sync && window.history && window.history.replaceState) {
+        window.history.replaceState(null, "", cat ? "?category=" + encodeURIComponent(cat) : window.location.pathname);
+      }
+      apply();
+    }
+
     if (input) {
       input.addEventListener("input", apply);
       input.addEventListener("search", apply);
     }
     chips.forEach(function (chip) {
-      chip.addEventListener("click", function () {
-        chips.forEach(function (c) { c.classList.remove("on"); c.setAttribute("aria-pressed", "false"); });
-        chip.classList.add("on");
-        chip.setAttribute("aria-pressed", "true");
-        root.setAttribute("data-active-category", chip.getAttribute("data-filter-cat") || "");
-        apply();
-      });
+      chip.addEventListener("click", function () { select(chip, true); });
     });
-    apply();
+    var wanted = new URLSearchParams(window.location.search).get("category");
+    var start = chips.filter(function (chip) { return chip.getAttribute("data-filter-cat") === wanted; })[0];
+    if (start) select(start, false);
+    else apply();
     }
     if (document.readyState === "loading") {
       document.addEventListener("DOMContentLoaded", boot);
@@ -226,7 +255,7 @@ export function svgDiagramsHtml(catalog, facets) {
   const js = `<script>${SVG_DIAGRAMS_JS}</script>`;
 
   if (!designs.length) {
-    return `<!DOCTYPE html><html lang="en">${shellHead(css + js)}
+    return `<!DOCTYPE html><html lang="en">${shellHead(`<title>SVG Diagrams · Designer</title>\n${css + js}`)}
 ${nav("svg-diagrams")}
 <main id="main-content" class="wrap">
   <div class="hero"><h1>SVG Diagrams</h1></div>
@@ -271,7 +300,7 @@ ${nav("svg-diagrams")}
     })
     .join("");
 
-  return `<!DOCTYPE html><html lang="en">${shellHead(css + js)}
+  return `<!DOCTYPE html><html lang="en">${shellHead(`<title>SVG Diagrams · ${designs.length} diagrams</title>\n${css + js}`)}
 ${nav("svg-diagrams")}
 ${svgDiagramsSubnav("svg-diagrams", { total: facets.total })}
 <main id="main-content" class="wrap">
@@ -303,8 +332,8 @@ ${svgDiagramsSubnav("svg-diagrams", { total: facets.total })}
 }
 
 /**
- * The detail page for one design: the rendered SVG, its schema, its options
- * and the recipe for using it.
+ * The detail page for one design: the rendered SVG, how to place it in a
+ * document, and how svgdiagram.ai draws new content into the layout.
  */
 export function svgDiagramDetailHtml(design, detail, { catalog = null } = {}) {
   const css = shellStyle("svg-diagrams", SVG_DIAGRAMS_CSS);
@@ -319,11 +348,11 @@ export function svgDiagramDetailHtml(design, detail, { catalog = null } = {}) {
     .map(([name, spec]) => {
       const label = spec?.label ? `${spec.label}` : name;
       const choices = spec?.choices
-        ? `${spec.choices.join(" · ")} <b>(default: ${esc(spec.default ?? "—")})</b>`
+        ? `${spec.choices.join(" · ")} <b>(default: ${esc(spec.default ?? "none")})</b>`
         : spec?.type === "boolean"
           ? `boolean <b>(default: ${spec.default === false ? "false" : "true"})</b>`
           : esc(spec?.type || "value");
-      return `<div class="opt"><span class="name">${esc(name)}</span><span class="choices">${esc(label)} — ${choices}</span></div>`;
+      return `<div class="opt"><span class="name">${esc(name)}</span><span class="choices">${esc(label)}: ${choices}</span></div>`;
     })
     .join("");
 
@@ -338,7 +367,7 @@ export function svgDiagramDetailHtml(design, detail, { catalog = null } = {}) {
     .filter((d) => d.id !== design.id && d.svg && (d.categories || []).some((c) => (design.categories || []).includes(c)))
     .slice(0, 6);
 
-  return `<!DOCTYPE html><html lang="en">${shellHead(css + js)}
+  return `<!DOCTYPE html><html lang="en">${shellHead(`<title>${esc(design.title)} · SVG Diagrams</title>\n${css + js}`)}
 ${nav("svg-diagrams")}
 ${svgDiagramsSubnav("svg-diagrams")}
 <main id="main-content" class="wrap">
@@ -366,9 +395,17 @@ ${svgDiagramsSubnav("svg-diagrams")}
         </div>
       </div>
 
+      ${design.svg ? `<div class="panel">
+        <h2>Use it in a document</h2>
+        <p class="note">This is a finished vector file, checked in a real slide and a real page. Its labels are an example. To use your own words, edit the <code>&lt;text&gt;</code> elements.</p>
+        <div class="ref-row"><code>designer:diagram:${esc(design.id)}</code><button type="button" class="btn" data-copy-ref="designer:diagram:${esc(design.id)}">Copy reference</button></div>
+        <p class="copy-status" data-copy-status role="status"></p>
+        <p class="note">Give the reference to an agent that runs the designer MCP server. It answers with the file and the steps for a deck, a page, or a PDF.</p>
+      </div>` : ""}
+
       <div class="panel">
-        <h2>How to use it</h2>
-        <p class="note">This design is a layout, not a picture. Give it your content and the renderer draws it. Either call the svgdiagram.ai MCP server (<code>list_diagram_designs</code>, <code>get_diagram_design</code>, <code>render_diagram</code>), or fill the schema below and post it to <code>POST /rest/v1/designs/${esc(design.id)}/render</code>.</p>
+        <h2>Draw new content into this layout</h2>
+        <p class="note">This layout belongs to svgdiagram.ai, which draws new content into it over the network. Call its MCP server (<code>list_diagram_designs</code>, <code>get_diagram_design</code>, <code>render_diagram</code>), or post ${schema ? "the schema below" : "its schema"} to <code>POST /rest/v1/designs/${esc(design.id)}/render</code>. Nothing in this gallery does that for you.</p>
         ${detail?.guidance ? `<p class="note" style="margin-top:8px">${esc(detail.guidance)}</p>` : ""}
       </div>
 

@@ -1,0 +1,37 @@
+{
+ "id": "coverage-clock-team-rings-handoff-bridges",
+ "title": "Coverage clock · 24-hour dial · one ring per team · handoff bridges between rings · uncovered wedges",
+ "description": "A 24-hour dial in one reference time zone with a concentric ring per team: each ring carries that team's working-hours arc at its exact start and end, cut into hour cells, over a track shaded for the team's local night. Where two teams are on together, a bridge joins their rings across the exact shared window; hours no team covers are a dashed wedge through every ring. Upright labels around the dial name each team with its reference and local hours, each handoff with its derived length, and each uncovered stretch.",
+ "usageNote": "Suits who is on at any hour of a repeating day: follow-the-sun support sites, on-call rotations, factory or hospital shifts, broadcast or control-room rosters. Needs each team's start and end in one reference zone and its offset from that zone. Not for a one-off agenda of consecutive sessions (use the scheduled-arcs clock face), multi-day schedules (use a Gantt or calendar), or more than two teams on at once.",
+ "categories": [
+  "timeline",
+  "cycle"
+ ],
+ "width": 650,
+ "height": 677,
+ "bytes": 67958,
+ "sha256": "1297193f6638bd7fda37c8e620afd6bfd61403a2b529f25ebf60f83b6b07e59a",
+ "thumbWidth": 1200,
+ "thumbHeight": 1250,
+ "upstream": {
+  "sha256": "8d3565ffd05c0721eb55a8fd7a08a71e8e273227c7ab384373193a331ca8d1ee",
+  "bytes": 38764,
+  "renderedAt": "2026-12-13T00:48:35.575Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:09:30.145Z",
+  "summary": "Subtitle now opens with Example to mark the data as illustrative; greys moved onto the zinc ramp; no other text or colour needed changing as the audit was already clean.",
+  "changes": {
+   "textLines": 1,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 299323,
+   "docxBytes": 246352,
+   "at": "2026-12-13T13:07:47.357Z"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "bar-chart-horizontal-left-labels-end-values",
+ "title": "Bar chart · horizontal bars · labels in a left column · values at the bar ends",
+ "description": "Three to ten horizontal bars growing from one quiet baseline, with their labels in a left column and each value, with an optional currency sign and unit, just past the end of its bar.",
+ "usageNote": "Use to compare three to ten amounts of the same kind, such as sales by region, survey answers, or time per task. Not for amounts on different scales, negative values, shares of one whole shown as parts, trends over time, or requests that give no numbers.",
+ "categories": [
+  "chart"
+ ],
+ "width": 650,
+ "height": 307,
+ "bytes": 48640,
+ "sha256": "689e02421ddf1ed071ce9be5ca852e5a2727e07685c60644b3d710c70c0b366c",
+ "thumbWidth": 1200,
+ "thumbHeight": 567,
+ "upstream": {
+  "sha256": "25cc9953d94cfc5ce2c1dc7fc2f37439ba2c7c082054c90b612790e3a7ddef33",
+  "bytes": 17328,
+  "renderedAt": "2026-12-13T00:41:25.391Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:08:06.358Z",
+  "summary": "Data-only diagram kept word-for-word; applied the grey-to-zinc normalisation and the widened embedded font, colours already met contrast, so no text or accent edits.",
+  "changes": {
+   "textLines": 0,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 118437,
+   "docxBytes": 70438,
+   "at": "2026-12-13T13:06:42.595Z"
+  }
+ }
+}

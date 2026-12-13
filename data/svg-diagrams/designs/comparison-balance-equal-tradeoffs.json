@@ -1,0 +1,36 @@
+{
+ "id": "comparison-balance-equal-tradeoffs",
+ "title": "Balance · two-sided trade-off scale",
+ "description": "Show exactly two competing considerations on a level balance scale. Left and right each have a distinct label up to 28 characters and an independently optional specific description up to 80. The balance is an illustrative trade-off; it does not imply measured equality, weights, or an objectively preferred side.",
+ "usageNote": "Show exactly two competing considerations on a level balance scale. Left and right each have a distinct label up to 28 characters and an independently optional specific description up to 80. The balance is an illustrative trade-off; it does not imply measured equality, weights, or an objectively preferred side.",
+ "categories": [
+  "comparison"
+ ],
+ "width": 720,
+ "height": 444,
+ "bytes": 50573,
+ "sha256": "8f0719ba6363ce18a4cfb9e2578548459aa9fdefa4a90c699f0b46ca3ead66d5",
+ "thumbWidth": 1200,
+ "thumbHeight": 740,
+ "upstream": {
+  "sha256": "e68e3a18e0352b9131f3ff9ae6a505930b57c2fa025fbcfc3e603f0abb9a670b",
+  "bytes": 14568,
+  "renderedAt": "2026-12-13T00:47:39.600Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:20:15.714Z",
+  "summary": "Subtitle now leads with Example and the bottom caption states Drawn level instead of repeating the subtitle; greys moved to the zinc ramp, no colour edits needed.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 139656,
+   "docxBytes": 91076,
+   "at": "2026-12-13T13:18:43.730Z"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "concept-map-generality-rings",
+ "title": "Concept map · central concept · tinted generality rings · labeled spokes · dashed cross-link curves",
+ "description": "The most general concept sits in the core and the others stand on concentric tinted rings, one ring per step away from it, so distance from the centre is how specific a concept is. Straight arrows carry each concept's linking phrase along the shortest way out, and every other relationship is a dashed accent curve between the rings, bowed clear of the concepts it passes.",
+ "usageNote": "Use for four to ten concepts that unfold from one most-general concept over up to three rings, with a few relationships cutting across: a subject overview for teaching (an ecosystem, a legal system), the parts of a strategy, or how a product's capabilities depend on each other. Not for several equally general starting concepts (use the tiered concept map), a mind map without linking words, quantities, or ordered steps.",
+ "categories": [
+  "mind-map",
+  "hub-and-spoke"
+ ],
+ "width": 620,
+ "height": 696,
+ "bytes": 60150,
+ "sha256": "ba417316220e9454e7d9463586a0af1d88fe197bdfc64ac6753ac77f2e4304ef",
+ "thumbWidth": 1200,
+ "thumbHeight": 1347,
+ "upstream": {
+  "sha256": "689dee2b4b2706e84b24afe8427076ade84720086249d447892cb0206c91091d",
+  "bytes": 24934,
+  "renderedAt": "2026-12-12T22:22:13.349Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:28:26.453Z",
+  "summary": "No wording or colour changes were needed: greys moved onto the zinc ramp automatically and the audit stays clean at zero low-contrast, off-canvas and overlapping findings.",
+  "changes": {
+   "textLines": 0,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 252314,
+   "docxBytes": 197776,
+   "at": "2026-12-13T13:25:59.918Z"
+  }
+ }
+}

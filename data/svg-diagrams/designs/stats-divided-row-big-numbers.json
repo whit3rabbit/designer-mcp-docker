@@ -1,0 +1,36 @@
+{
+ "id": "stats-divided-row-big-numbers",
+ "title": "Divided row of supplied figures",
+ "description": "Two to four supplied numeric display strings with measured titles and optional context, separated by structural vertical rules.",
+ "usageNote": "Use for individual supplied figures, preserving their currency, units, ranking and qualifiers exactly. No values are calculated or inferred.",
+ "categories": [
+  "stats"
+ ],
+ "width": 721,
+ "height": 216,
+ "bytes": 47968,
+ "sha256": "ffdfb27c9874eac64f738d4a9da443c9611dae5c537ff6d1c04317a06cecd362",
+ "thumbWidth": 1200,
+ "thumbHeight": 359,
+ "upstream": {
+  "sha256": "a78132f4befd263a8516ea27b8bfcd98e13f7f9b25d9f9c9264b1e796c7ea381",
+  "bytes": 17179,
+  "renderedAt": "2026-12-13T01:11:13.505Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:28:50.309Z",
+  "summary": "Rebalanced the 4.2M caption wrap to remove the orphaned word, rewrote the Countries caption to lead with its 38 figure, and let apply move the greys onto the zinc ramp; no colour or contrast fixes were needed.",
+  "changes": {
+   "textLines": 3,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 126444,
+   "docxBytes": 82659,
+   "at": "2026-12-13T13:27:41.382Z"
+  }
+ }
+}

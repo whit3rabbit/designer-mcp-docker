@@ -1,0 +1,36 @@
+{
+ "id": "anatomy-center-subject-side-callouts-markers",
+ "title": "Anatomy · center subject · side callouts · part markers",
+ "description": "A measured central subject icon and caption with three to eight explanatory callouts on a shared annotation panel. Curved leaders reach distinct conceptual part markers beside the symbol.",
+ "usageNote": "Use to explain three to eight parts or features of one product, device, document, organism or concept. The central icon is symbolic and the part positions are schematic. Choose an illustrated anatomy for exact physical locations, and another design for ordered steps, comparisons or multi-level hierarchies.",
+ "categories": [
+  "anatomy"
+ ],
+ "width": 908,
+ "height": 383,
+ "bytes": 53407,
+ "sha256": "0fd4551f9a059525e8f04f1d08a7443830202b54296e820830783604518719f9",
+ "thumbWidth": 1200,
+ "thumbHeight": 506,
+ "upstream": {
+  "sha256": "ba490f1237e8b3bcce491c94396b96eb1ce822e1f9eb9f55ac03eb7ecf7f4623",
+  "bytes": 18682,
+  "renderedAt": "2026-12-12T22:22:51.762Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:09:52.365Z",
+  "summary": "Reflowed the motion sensors description to activity tracking and gestures, and moved all greys onto the zinc ramp",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 242054,
+   "docxBytes": 188266,
+   "at": "2026-12-13T13:09:04.631Z"
+  }
+ }
+}

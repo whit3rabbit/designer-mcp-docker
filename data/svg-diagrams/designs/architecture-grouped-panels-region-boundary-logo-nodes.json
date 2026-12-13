@@ -1,0 +1,36 @@
+{
+ "id": "architecture-grouped-panels-region-boundary-logo-nodes",
+ "title": "Architecture · grouped panels left to right · tinted region boundary · outside groups · logo node cards",
+ "description": "Measured component cards grouped into hosting locations, with an optional explicit containing boundary and independent directed links between components.",
+ "usageNote": "Use for two to fourteen components placed in two to five networks, clusters, subnets, or accounts, such as an AWS VPC with public and private subnets or a Kubernetes cluster with namespaces, optionally inside one region with users or third-party services outside. Not for data pipelines from sources to dashboards, plain layer stacks, process flows, org charts, or comparisons.",
+ "categories": [
+  "architecture"
+ ],
+ "width": 1116,
+ "height": 452,
+ "bytes": 66188,
+ "sha256": "2a051abe5a37b00dd5e007b528447f0007a15841ce2ac8a935932eb56953a6af",
+ "thumbWidth": 1200,
+ "thumbHeight": 486,
+ "upstream": {
+  "sha256": "1e300f98fdf9e6c4fb4c3a903954ee2d808dbbf0ba56fb63248d3c362cfdb452",
+  "bytes": 36210,
+  "renderedAt": "2026-12-13T00:41:12.372Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:28:49.944Z",
+  "summary": "No wording or colour edits were needed: the AWS names, CIDRs and logo artwork already read cleanly, so the apply pass only moved the greys onto the zinc ramp and widened the embedded font; audit stayed at zero.",
+  "changes": {
+   "textLines": 0,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 223752,
+   "docxBytes": 164606,
+   "at": "2026-12-13T13:26:34.650Z"
+  }
+ }
+}

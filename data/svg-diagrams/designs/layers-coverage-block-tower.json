@@ -1,0 +1,37 @@
+{
+ "id": "layers-coverage-block-tower",
+ "title": "Coverage tower · crossed block layers · one block per holder · sole-holder layers marked",
+ "description": "A tower of crossed layers, one per capability, with one block for each holder who covers it. A layer resting on a single block is marked, and each holder's name sits on the end of their block.",
+ "usageNote": "Use to show how many people, suppliers or systems can cover each of three to six capabilities, parts or duties, and where only one can. Each layer takes one to three holders. It does not rank the layers or show how much each holder contributes.",
+ "categories": [
+  "layers",
+  "matrix"
+ ],
+ "width": 832,
+ "height": 625,
+ "bytes": 99263,
+ "sha256": "b638667473b17222c8d2101b3c4d4ebb21150bf00ee23971d708c12c9f1cd40f",
+ "thumbWidth": 1200,
+ "thumbHeight": 901,
+ "upstream": {
+  "sha256": "438851643a5605ead4c02f3ae0d467b7686b39cf65f61a3bbc8263608e47fbe7",
+  "bytes": 68465,
+  "renderedAt": "2026-12-13T00:57:38.481Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:20:11.630Z",
+  "summary": "Subtitle now opens with Example instead of Illustrative; greys moved onto the zinc ramp; the sole-holder blue scale and all other colours were already clean, so they stand.",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 330576,
+   "docxBytes": 266395,
+   "at": "2026-12-13T13:19:08.359Z"
+  }
+ }
+}

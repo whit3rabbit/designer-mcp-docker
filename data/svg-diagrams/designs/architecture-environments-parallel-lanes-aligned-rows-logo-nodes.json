@@ -1,0 +1,36 @@
+{
+ "id": "architecture-environments-parallel-lanes-aligned-rows-logo-nodes",
+ "title": "Architecture · environments · parallel lanes · aligned rows · logo node cards",
+ "description": "The same components repeated in parallel lanes and aligned in rows across them, with links between neighboring lanes of a row and between neighboring rows of a lane.",
+ "usageNote": "Use for one system shown as two to four copies that are compared side by side: dev, staging, and production environments with promotion between them, region A, region B, and disaster recovery with replication, or blue and green stacks. Components of a row correspond across lanes, and a lane's rows read as its flow from top to bottom. Not for one-off networks of different components (the grouped panels design) or free-form dependencies between components.",
+ "categories": [
+  "architecture"
+ ],
+ "width": 954,
+ "height": 467,
+ "bytes": 78194,
+ "sha256": "96715deb2f3d612991e697ce269b89e391342400a9f1f32eb633cf2bfff48d8d",
+ "thumbWidth": 1200,
+ "thumbHeight": 587,
+ "upstream": {
+  "sha256": "b7aeae87ed7c308b47c458360362e31bfa00a0dc0ce1a24cd1f71a39ab1378da",
+  "bytes": 43256,
+  "renderedAt": "2026-12-13T00:41:10.117Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:20:30.873Z",
+  "summary": "Made the per-row card sublabels read as parallel noun phrases (Served from the CDN to CDN delivery, Mirrors production to Production mirror); greys moved onto the zinc ramp automatically, no colour edits needed as all text already met contrast.",
+  "changes": {
+   "textLines": 2,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 218026,
+   "docxBytes": 157613,
+   "at": "2026-12-13T13:19:19.972Z"
+  }
+ }
+}

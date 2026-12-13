@@ -328,6 +328,10 @@ function relativizeHtml(html, depth, { assetBase, thumbMap, templateThumbMap } =
         const kind = raw.slice("/presets/".length);
         if (kind && !/[/?#]/.test(kind)) return `${attr}="${p}presets/${kind}/index.html"`;
       }
+      if (raw === "/api/svg-diagrams") return `${attr}="${p}api/svg-diagrams.json"`;
+      // The list page filters by the category in its query, so one page serves all of them.
+      const diagramFilter = raw.match(/^\/svg-diagrams\?category=([a-z0-9-]+)$/);
+      if (diagramFilter) return `${attr}="${p}svg-diagrams/index.html?category=${diagramFilter[1]}"`;
       if (raw.startsWith("/svg-diagrams/")) {
         let m;
         // The rendered SVG and its thumbnail live beside the design page.
@@ -1207,23 +1211,25 @@ document.getElementById('copy-theme').addEventListener('click', async () => {
       categories: svgFacets.categories,
       designs: svgCatalog.designs,
     });
-    await writeOut(
-      "svg-diagrams/index.html",
-      relativizeHtml(svgDiagramsHtml(svgCatalog, svgFacets), 1, { assetBase }),
-    );
+    const diagramPages = [["svg-diagrams/index.html", relativizeHtml(svgDiagramsHtml(svgCatalog, svgFacets), 1, { assetBase })]];
+    await writeOut(diagramPages[0][0], diagramPages[0][1]);
     // Only the designs with a baked render get a page and its assets.
     const rendered = svgCatalog.designs.filter((d) => d.svg);
     await mapLimit(rendered, 24, async (design) => {
       const detail = await readSvgDiagram(design.id);
-      await writeOut(
-        `svg-diagrams/${design.id}/index.html`,
-        relativizeHtml(svgDiagramDetailHtml(design, detail, { catalog: svgCatalog }), 2, { assetBase }),
-      );
+      const file = `svg-diagrams/${design.id}/index.html`;
+      const html = relativizeHtml(svgDiagramDetailHtml(design, detail, { catalog: svgCatalog }), 2, { assetBase });
+      diagramPages.push([file, html]);
+      await writeOut(file, html);
     });
     for (const design of rendered) {
       await copyOut(join(SVG_DIAGRAMS_DIR, "svg", `${design.id}.svg`), `svg-diagrams/media/${design.id}.svg`);
       await copyOut(join(SVG_DIAGRAMS_DIR, "thumbs", `${design.id}.webp`), `svg-diagrams/media/${design.id}.webp`);
     }
+    // Parity guard. A Pages site lives under a subpath, so a link to the site
+    // root is a link to nothing. Teach relativizeHtml the route, not this check.
+    const rooted = diagramPages.flatMap(([file, html]) => [...html.matchAll(/\b(href|src|action)="(\/[^"]*)"/g)].map((m) => `${file}: ${m[2]}`));
+    if (rooted.length) throw new Error(`root-absolute URLs left in the SVG Diagrams pages:\n  ${rooted.slice(0, 10).join("\n  ")}`);
   }
 
   // 7k. UI Catalogue (Mobile & App Screens: 192 apps + offline WebP screen previews)
@@ -1614,19 +1620,50 @@ async function listHtml(dir, out = []) {
   return out;
 }
 
+/**
+ * The CSP meta goes first in the document head. A "<head>" inside an inline
+ * script is text, not the tag, so only a tag that opens before the first
+ * script counts. The shell emits no head tag at all, and then the meta goes
+ * straight after <html>, where the parser files it under head.
+ */
+function withStaticCsp(html) {
+  const firstScript = html.search(/<script\b/i);
+  const tag = /<head(\s[^>]*)?>/gi;
+  for (let match = tag.exec(html); match; match = tag.exec(html)) {
+    if (firstScript !== -1 && match.index > firstScript) break;
+    return html.slice(0, match.index) + match[0] + `\n${STATIC_CSP_META}` + html.slice(match.index + match[0].length);
+  }
+  const root = html.match(/<html(\s[^>]*)?>/i);
+  if (!root) return html;
+  const at = root.index + root[0].length;
+  return html.slice(0, at) + `\n${STATIC_CSP_META}` + html.slice(at);
+}
+
+/** True when the CSP meta sits inside an open <script>, where it is no policy and breaks the script. */
+const cspInsideScript = (html) => {
+  const at = html.indexOf(STATIC_CSP_META);
+  if (at < 0) return false;
+  const before = html.slice(0, at);
+  return (before.match(/<script\b/gi) || []).length > (before.match(/<\/script>/gi) || []).length;
+};
+
 async function injectStaticCsp(root) {
   const files = await listHtml(root);
   let patched = 0;
   const skipped = [];
+  const misplaced = [];
   await mapLimit(files, 32, async (file) => {
     const html = await readFile(file, "utf8");
     if (html.includes('http-equiv="Content-Security-Policy"')) return;
-    // A meta CSP governs only what comes after it, so it goes first in <head>.
-    const next = html.replace(/<head(\s[^>]*)?>/i, (tag) => `${tag}\n${STATIC_CSP_META}`);
+    const next = withStaticCsp(html);
     if (next === html) { skipped.push(file.slice(root.length + 1)); return; }
+    if (cspInsideScript(next)) { misplaced.push(file.slice(root.length + 1)); return; }
     await writeFile(file, next);
     patched += 1;
   });
+  if (misplaced.length) {
+    throw new Error(`the CSP meta landed inside a script in ${misplaced.length} pages, so fix withStaticCsp:\n  ${misplaced.slice(0, 10).join("\n  ")}`);
+  }
   return { patched, skipped };
 }
 

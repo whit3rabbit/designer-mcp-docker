@@ -1,0 +1,36 @@
+{
+ "id": "pyramid-inverted-labeled-levels-left-callouts",
+ "title": "Pyramid · inverted levels with left explanations",
+ "description": "Three to six supplied hierarchy levels narrow from top to bottom, with measured titles inside tapered bands and edge-cleared leaders to explanations on the left. A visible schematic note states that the taper is illustrative.",
+ "usageNote": "Use for a supplied top-to-bottom hierarchy such as news-writing structure or broad-to-specific scope. Treat levels as ranked only when rank is explicit. Not for quantities, conversion funnels, time sequences or unranked lists.",
+ "categories": [
+  "pyramid"
+ ],
+ "width": 693,
+ "height": 437,
+ "bytes": 52201,
+ "sha256": "25e36fb48e4544ff1e85a1fd2d452156f8f16fa0322493f3c42ba788722a3356",
+ "thumbWidth": 1200,
+ "thumbHeight": 757,
+ "upstream": {
+  "sha256": "3d85bcfb68e2804634567dd43106a19cb7a32b90415b89832090bc0dca5d531c",
+  "bytes": 16701,
+  "renderedAt": "2026-12-13T01:09:20.316Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:28:01.652Z",
+  "summary": "Rebalanced the four left callouts into even two-line wraps so no line ends in an orphaned word; greys moved to the zinc ramp automatically.",
+  "changes": {
+   "textLines": 8,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 196523,
+   "docxBytes": 144498,
+   "at": "2026-12-13T13:26:32.111Z"
+  }
+ }
+}

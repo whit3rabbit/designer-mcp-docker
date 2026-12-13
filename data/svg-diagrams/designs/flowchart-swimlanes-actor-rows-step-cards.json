@@ -1,0 +1,36 @@
+{
+ "id": "flowchart-swimlanes-actor-rows-step-cards",
+ "title": "Flowchart · swimlanes · actor rows with icon headers · step cards and diamonds",
+ "description": "Two to four named actor lanes with icon headers, measured process cards, decision diamonds and terminal shapes. Directed connectors show forward handoffs and alternatives, with separate incoming ports and clear gaps around answer labels.",
+ "usageNote": "Use for a forward process handed between two to four people, teams or systems, with three to ten steps and up to two decisions. Each step belongs to its performing actor. Not for retry loops, timelines, hierarchies, comparisons or a single actor.",
+ "categories": [
+  "flowchart"
+ ],
+ "width": 1816,
+ "height": 592,
+ "bytes": 55616,
+ "sha256": "92e18ab86948082e7605a1446be762a06626597b5e9212b401a3e269bd4d7c75",
+ "thumbWidth": 1200,
+ "thumbHeight": 391,
+ "upstream": {
+  "sha256": "5e7c06d77baf74b3c7b048fd62ffe300f2e915a2f06f38770a58ca212d699cef",
+  "bytes": 18956,
+  "renderedAt": "2026-12-13T00:51:28.381Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:21:43.832Z",
+  "summary": "Normalised the off-ramp accent blue #184099 to #1e40af across terminals, decision text, answer chips and icons; labels were already parallel and specific so wording is unchanged, and the audit stays clean.",
+  "changes": {
+   "textLines": 0,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 140224,
+   "docxBytes": 90894,
+   "at": "2026-12-13T13:21:22.700Z"
+  }
+ }
+}

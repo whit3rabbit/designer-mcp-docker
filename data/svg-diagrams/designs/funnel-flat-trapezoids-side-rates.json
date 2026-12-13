@@ -1,0 +1,36 @@
+{
+ "id": "funnel-flat-trapezoids-side-rates",
+ "title": "Funnel · flat trapezoid bands · stage labels · side values and rates",
+ "description": "Three to six narrowing trapezoid bands hold stage labels, with optional supplied values and previous-stage rates aligned on the right. A visible note identifies the schematic shape.",
+ "usageNote": "Use for a sales, conversion, hiring, or filtering funnel with three to six stages. Values and rates are optional supplied labels; widths are schematic and do not encode quantities. Not for accurate quantitative width comparison, parallel tracks, cycles, or hierarchies.",
+ "categories": [
+  "funnel"
+ ],
+ "width": 717,
+ "height": 467,
+ "bytes": 54080,
+ "sha256": "ab820339a77b24c01ae3f1fe903e80af80445e7753725c504e32d80a1ea1fdcd",
+ "thumbWidth": 1200,
+ "thumbHeight": 782,
+ "upstream": {
+  "sha256": "008320b9dd24ed772c739aaa852b68d39fd51bbf04d3c4f41b995e16d2f0903f",
+  "bytes": 22528,
+  "renderedAt": "2026-12-13T00:55:12.593Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:19:30.480Z",
+  "summary": "Marked the pipeline data as an example in the subtitle and moved the value and rate badges onto the accent blue family (tint dbeafe, text 1e40af) beside the automatic zinc grey shift; audit stays clean and slide and page imports render correctly.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 162778,
+   "docxBytes": 111094,
+   "at": "2026-12-13T13:18:11.256Z"
+  }
+ }
+}

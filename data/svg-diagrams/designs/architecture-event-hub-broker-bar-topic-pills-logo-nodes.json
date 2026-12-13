@@ -1,0 +1,37 @@
+{
+ "id": "architecture-event-hub-broker-bar-topic-pills-logo-nodes",
+ "title": "Architecture · event hub · producers and consumers · topic pills · logo node cards",
+ "description": "Producer cards on the left publish through straight arrows into a tall central broker bar, and consumer cards on the right read from it, each link optionally carrying a topic pill.",
+ "usageNote": "Use for event flows through one broker, bus, or topic hub with one to five producers and one to five consumers, such as Kafka topics, Google Pub/Sub, SNS fanning out to SQS queues, EventBridge rules, or a webhook gateway delivering to several handlers; built for fan-in and fan-out. Not for staged data pipelines (use the pipeline design), services calling each other, hosting groups, or flows through several brokers.",
+ "categories": [
+  "architecture",
+  "hub-and-spoke"
+ ],
+ "width": 966,
+ "height": 438,
+ "bytes": 65693,
+ "sha256": "ad3ef13eed59fb6dd3fdcb251b9cb9dd4586fb886182d132affc0612c5c290d3",
+ "thumbWidth": 1200,
+ "thumbHeight": 544,
+ "upstream": {
+  "sha256": "e69187c93d0f3bccec55a7fa8cb95fa05e76c82ff5bc4f6d23c3537da56a1286",
+  "bytes": 30475,
+  "renderedAt": "2026-12-13T00:41:11.241Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:10:03.053Z",
+  "summary": "Darkened the Kafka cluster caption to meet contrast on the tinted broker bar; greys moved to zinc, no wording change needed.",
+  "changes": {
+   "textLines": 0,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 268867,
+   "docxBytes": 207937,
+   "at": "2026-12-13T13:09:24.199Z"
+  }
+ }
+}

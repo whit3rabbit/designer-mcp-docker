@@ -1,0 +1,37 @@
+{
+ "id": "architecture-request-path-numbered-hops-labeled-links-logo-nodes",
+ "title": "Architecture · request path · numbered hops · snake rows · labeled links · logo node cards",
+ "description": "The hops one request makes through a system in order, each a numbered logo card in rows that snake, with a pill on each link saying how the request got there.",
+ "usageNote": "Use for three to eight hops of one request in order, such as a request through CDN, gateway, services, and database, an auth or checkout request trace, or a webhook delivery path, optionally with the protocol or measured time of each link. Not for components grouped in networks, many-to-many dependencies, or staged data pipelines.",
+ "categories": [
+  "architecture",
+  "process"
+ ],
+ "width": 924,
+ "height": 347,
+ "bytes": 66341,
+ "sha256": "48db6d8641fef8e73d7c8ccd3863c8cbe349d48f8d557e459b07dc6f2eb0ccc4",
+ "thumbWidth": 1200,
+ "thumbHeight": 451,
+ "upstream": {
+  "sha256": "4e9b12d0a27c51bd8e22cee15669cb534124dbf97e507ea02e8af0967ac238ee",
+  "bytes": 34887,
+  "renderedAt": "2026-12-13T00:41:22.249Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:09:23.131Z",
+  "summary": "No wording or colour changes were needed; applied the automatic zinc-grey move and widened embedded font, audit stays clean at 0 low contrast, 0 past canvas, 0 overlapping.",
+  "changes": {
+   "textLines": 0,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 198652,
+   "docxBytes": 148851,
+   "at": "2026-12-13T13:08:04.185Z"
+  }
+ }
+}

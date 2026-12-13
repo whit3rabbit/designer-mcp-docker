@@ -1,0 +1,37 @@
+{
+ "id": "architecture-isometric-studded-layer-stack-components",
+ "title": "Architecture · isometric studded slab stack · one stud per component · numbered side labels with component lists",
+ "description": "Three to six equally thick isometric slabs stack touching from the foundation up, each set back to leave a lit front ledge on the slab below. Every ledge carries one short solid stud per named component of that layer, on one shared pitch so counts compare at a glance, and a leader runs from each slab's front face to a numbered label beside the stack that names the layer and lists its components.",
+ "usageNote": "Use for a layered system where each level holds a handful of named parts and the reader should see how many each layer has: a technology stack from infrastructure to experience, an operating model from foundations to outcomes, a data platform from sources to insight. Slab size and spacing are schematic and show order only; the studs count components, never importance, effort or links between parts. Not for dependencies between individual components, more than eight components in a layer or long descriptions.",
+ "categories": [
+  "architecture",
+  "layers"
+ ],
+ "width": 834,
+ "height": 581,
+ "bytes": 138755,
+ "sha256": "96aed731ea8114f3ff42626f9e93613de978d223302a164a707c6b441b30d61e",
+ "thumbWidth": 1200,
+ "thumbHeight": 836,
+ "upstream": {
+  "sha256": "357bd3f521c484fa8880b1d84c7268fec2d3869af6ede6ac25d93c74d5f1ab3d",
+  "bytes": 107320,
+  "renderedAt": "2026-12-13T00:41:14.631Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:21:24.049Z",
+  "summary": "Rewrapped the Data component list to the trailing-separator line style its sibling labels use, and lifted the Channels title onto the zinc ramp so every text meets contrast.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 394915,
+   "docxBytes": 334662,
+   "at": "2026-12-13T13:20:23.964Z"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "marketing-page-click-density",
+ "title": "Conversion review · click density and page regions",
+ "description": "Map weighted click observations onto a declared page layout. The concentration contours reveal local clusters while exact regional totals retain clicks outside defined elements.",
+ "usageNote": "Supply disjoint named page regions and click positions in 0–100 viewport coordinates, measured from the upper left of a 3:2 viewport. Counts are observed clicks, not users or eye tracking.",
+ "categories": [
+  "map",
+  "stats"
+ ],
+ "width": 620,
+ "height": 423,
+ "bytes": 59563,
+ "sha256": "6cb3d38e463ec74cfa6ff2ba65300bca1b2567fae147a1b5cedc22baae23f13f",
+ "thumbWidth": 1200,
+ "thumbHeight": 819,
+ "upstream": {
+  "sha256": "56d04bde26eb508765b2684775b7c5159ceb6831150a21bc6690f672f5a0a24b",
+  "bytes": 29025,
+  "renderedAt": "2026-12-13T01:00:20.617Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:08:13.446Z",
+  "summary": "Subtitle now leads with Example instead of Illustrative and the Recorded clicks eyebrow matches the sentence case of its sibling labels; greys moved onto the zinc ramp and the blue density scale left untouched.",
+  "changes": {
+   "textLines": 2,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 211675,
+   "docxBytes": 159118,
+   "at": "2026-12-13T13:06:45.410Z"
+  }
+ }
+}
