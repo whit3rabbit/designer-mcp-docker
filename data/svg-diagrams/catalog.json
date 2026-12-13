@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 185
+   "baked": 187
   },
   {
    "id": "table",
@@ -90,7 +90,7 @@
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 51
+   "baked": 53
   },
   {
    "id": "matrix",
@@ -120,13 +120,13 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 45
+   "baked": 46
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 284
+   "baked": 293
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 237
+   "baked": 240
   }
  ],
  "total": 1073,
- "baked": 982,
+ "baked": 991,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -8751,7 +8751,16 @@
     "chart"
    ],
    "description": "Crossed implementation and satisfaction axes carry the three fixed Kano curves: must-be, performance and attractive. 4–12 labeled features sit on the curve of their supplied class in supplied order, with indifferent features on the neutral line, and a key names each class. Numbered keys join each feature mark to its complete name in the adjacent class list.",
-   "usageNote": "Suits classifying product features, service attributes, onboarding steps, store amenities or benefits by how their presence affects satisfaction, for product, service and customer-experience reviews. Not for measured satisfaction scores or survey results plotted as data: positions along each curve are qualitative and the curves are schematic."
+   "usageNote": "Suits classifying product features, service attributes, onboarding steps, store amenities or benefits by how their presence affects satisfaction, for product, service and customer-experience reviews. Not for measured satisfaction scores or survey results plotted as data: positions along each curve are qualitative and the curves are schematic.",
+   "width": 982,
+   "height": 659,
+   "bytes": 66352,
+   "sha256": "5b5df1182265b33028aa0f305001e558e5abef0051bc91813486f03cb3457f55",
+   "thumbWidth": 1200,
+   "thumbHeight": 805,
+   "svg": "svg/framework-kano-three-curves-classified-features.svg",
+   "thumb": "thumbs/framework-kano-three-curves-classified-features.webp",
+   "reviewed": true
   },
   {
    "id": "framework-keyring-system-access-holders",
@@ -9350,7 +9359,16 @@
     "chart"
    ],
    "description": "A sagging net stretched between four solid posts over a floor, seen from above at an angle. Four to eight named gaps are torn in the net in the supplied order, each hole's area to scale of its supplied exposure. One ball per counted unit: the units the net caught rest in its sag, and the units that got through each gap lie on the floor directly beneath that hole, under a dashed fall line. Each gap's name, exposure and count stand on the floor's front edge under its hole; a key gives the caught and missed totals and the derived catch rate.",
-   "usageNote": "Use for one control, policy or safety system and the known gaps in its coverage, with a supplied exposure per gap and whole counts of what it caught and what slipped through each gap: fraud rules and the fraud they missed, QA checks and escaped defects, security controls and incidents, insurance cover and uninsured claims, onboarding checks and churned accounts. One ball stands for a supplied number of units that divides every count. Not for gaps without an exposure, counts that are not whole units, more than eight gaps, or ranked or time-ordered data."
+   "usageNote": "Use for one control, policy or safety system and the known gaps in its coverage, with a supplied exposure per gap and whole counts of what it caught and what slipped through each gap: fraud rules and the fraud they missed, QA checks and escaped defects, security controls and incidents, insurance cover and uninsured claims, onboarding checks and churned accounts. One ball stands for a supplied number of units that divides every count. Not for gaps without an exposure, counts that are not whole units, more than eight gaps, or ranked or time-ordered data.",
+   "width": 980,
+   "height": 569,
+   "bytes": 119563,
+   "sha256": "376e149cfbd676a8efeefe44c5464babc9da8ccd98ec97b3f43732066c1356c0",
+   "thumbWidth": 1200,
+   "thumbHeight": 697,
+   "svg": "svg/framework-safety-net-holes-caught-missed.svg",
+   "thumb": "thumbs/framework-safety-net-holes-caught-missed.webp",
+   "reviewed": true
   },
   {
    "id": "framework-sailboat-sail-panels",
@@ -9529,7 +9547,16 @@
     "chart"
    ],
    "description": "A projected three-legged stool: a round seat with real thickness naming the goal, carried by three tapered splayed legs joined by a level ring of stretchers. Each leg is one pillar, as tall as its score on a stated scale, and the seat rests on the three leg tops, so it tilts toward the weakest pillar against a dashed level ring. Each leg leads to its pillar's title, score and description.",
-   "usageNote": "Use for exactly three supports of one goal, each with a score on a shared scale: the people, process and technology behind a transformation, the three income sources of a retirement plan, the economic, social and environmental pillars of a sustainability goal, the skills balance of a small team. Leg heights and the tilt are drawn to scale from zero, so the weakest pillar must score at least two fifths of the strongest. Not for unscored pillars, more or fewer than three supports, sequences or rankings."
+   "usageNote": "Use for exactly three supports of one goal, each with a score on a shared scale: the people, process and technology behind a transformation, the three income sources of a retirement plan, the economic, social and environmental pillars of a sustainability goal, the skills balance of a small team. Leg heights and the tilt are drawn to scale from zero, so the weakest pillar must score at least two fifths of the strongest. Not for unscored pillars, more or fewer than three supports, sequences or rankings.",
+   "width": 852,
+   "height": 667,
+   "bytes": 91500,
+   "sha256": "71310387e21648a5ecaad6443840d53782c2010fb1186903d5d6ee3cc497c968",
+   "thumbWidth": 1200,
+   "thumbHeight": 939,
+   "svg": "svg/framework-stool-pillar-legs-tilted-seat.svg",
+   "thumb": "thumbs/framework-stool-pillar-legs-tilted-seat.webp",
+   "reviewed": true
   },
   {
    "id": "framework-strategy-map-perspective-owned-objective-links",
@@ -10617,7 +10644,16 @@
     "stats"
    ],
    "description": "Each battery fills to its reported charge. A shared reserve threshold is marked independently on every casing.",
-   "usageNote": "Use for two to five devices or storage banks with supplied percentages and one shared minimum charge."
+   "usageNote": "Use for two to five devices or storage banks with supplied percentages and one shared minimum charge.",
+   "width": 504,
+   "height": 421,
+   "bytes": 51549,
+   "sha256": "ecd1f30198f7bc6c1effc80036921f1a887285159b41d58a92eec919520fa3b5",
+   "thumbWidth": 1200,
+   "thumbHeight": 1002,
+   "svg": "svg/gauge-battery-bank.svg",
+   "thumb": "thumbs/gauge-battery-bank.webp",
+   "reviewed": true
   },
   {
    "id": "gauge-isometric-runway-months-remaining",
@@ -10682,7 +10718,16 @@
     "chart"
    ],
    "description": "A grid of up to ten rows and twelve columns of tiles, shaded by their supplied numeric values and labeled with them. The legend carries common units and the value range; constant observations use a single-value key, and missing crossings are marked separately from zero.",
-   "usageNote": "Use to show how one measure varies across two lists, such as retention by signup week, activity by weekday and hour, or defects by team and month, with a number for each crossing. Not for text in the cells, categories without numbers, values with different units, good-or-bad ratings, or comparing named options."
+   "usageNote": "Use to show how one measure varies across two lists, such as retention by signup week, activity by weekday and hour, or defects by team and month, with a number for each crossing. Not for text in the cells, categories without numbers, values with different units, good-or-bad ratings, or comparing named options.",
+   "width": 388,
+   "height": 393,
+   "bytes": 55436,
+   "sha256": "2afee42ddb14cb66d0388098498180007e65c78094b7511d67060a387a75795d",
+   "thumbWidth": 1035,
+   "thumbHeight": 1048,
+   "svg": "svg/heatmap-grid-intensity-cells.svg",
+   "thumb": "thumbs/heatmap-grid-intensity-cells.webp",
+   "reviewed": true
   },
   {
    "id": "heatmap-isometric-skyline",
@@ -10719,7 +10764,16 @@
     "chart"
    ],
    "description": "Allocate every room-night between expected transient stays and a proposed group. The inventory marks separate group rooms taken from spare capacity from rooms displacing transient business.",
-   "usageNote": "Supply a common sellable inventory of up to 80 rooms, forecast transient demand and group block size by night. Room contribution per night is price net of variable cost. Assume no ancillary income or stay-through effects."
+   "usageNote": "Supply a common sellable inventory of up to 80 rooms, forecast transient demand and group block size by night. Room contribution per night is price net of variable cost. Assume no ancillary income or stay-through effects.",
+   "width": 540,
+   "height": 399,
+   "bytes": 65304,
+   "sha256": "db81a27f887b6ce6ca6879203e14b284274ec893c91efd8dbcb9b8940a1d3095",
+   "thumbWidth": 1200,
+   "thumbHeight": 887,
+   "svg": "svg/hospitality-group-displacement.svg",
+   "thumb": "thumbs/hospitality-group-displacement.webp",
+   "reviewed": true
   },
   {
    "id": "hub-center-disc-radial-icon-cards",
@@ -11646,7 +11700,16 @@
     "chart"
    ],
    "description": "One upright cylinder built from three to six nested layers, the first a solid core and each later layer a wall around it, drawn as a true projected solid with a wedge cut out of its front so every layer shows in section on both cut faces. Each layer's wall is exactly as thick as its value's share of the total, so the cylinder's radius is the whole, bracketed along the cut face with its derived total. A leader runs from a marker in each layer's section to its name, value, share and description.",
-   "usageNote": "Use for three to six positive parts in one unit that nest around a core, read from the inside out: a security budget across the layers of defense in depth, the effort spent on each ring of a product from core to augmented offer, the headcount in each circle of an organization from founders outward. Only wall thickness carries data; the wedge, height and angles are fixed. Not for unordered parts, comparisons of several wholes, trends, negative or zero amounts, or layers below 7% of the total."
+   "usageNote": "Use for three to six positive parts in one unit that nest around a core, read from the inside out: a security budget across the layers of defense in depth, the effort spent on each ring of a product from core to augmented offer, the headcount in each circle of an organization from founders outward. Only wall thickness carries data; the wedge, height and angles are fixed. Not for unordered parts, comparisons of several wholes, trends, negative or zero amounts, or layers below 7% of the total.",
+   "width": 778,
+   "height": 619,
+   "bytes": 109271,
+   "sha256": "4e33fdd1337d2b87a1f858d3f1d28db2ef0882b3414ec16fa4c229f059d3288c",
+   "thumbWidth": 1200,
+   "thumbHeight": 955,
+   "svg": "svg/layers-cylinder-wedge-cutaway-valued-walls.svg",
+   "thumb": "thumbs/layers-cylinder-wedge-cutaway-valued-walls.webp",
+   "reviewed": true
   },
   {
    "id": "layers-faceted-mountain-strata",
@@ -11826,7 +11889,16 @@
     "chart"
    ],
    "description": "Three to eight layers of one composite drawn as solid sheets with real thickness, stacked in a three-quarter view from the base up. Each sheet is exactly as thick as its value's share of the stack. The lower sheets lie flat and bonded; the upper half peel up from the far end on smooth curls that start earlier and turn further toward the top, so every sheet shows its own surface and edge. A leader runs from a marker on each sheet's front edge to its name, value, share and description, and a bracket beside the bonded end carries the derived total.",
-   "usageNote": "Use for three to eight positive parts in one unit that build one whole from a base upward: product layers from the interface over services down to data, a security stack from the user edge down to the infrastructure, a cost build-up from materials to margin, a brand architecture from campaign down to the master brand. Only sheet thickness carries data; the curls, their order and angles are schematic. Not for unordered parts, several wholes, trends, negative or zero amounts, or layers below 7% of the total."
+   "usageNote": "Use for three to eight positive parts in one unit that build one whole from a base upward: product layers from the interface over services down to data, a security stack from the user edge down to the infrastructure, a cost build-up from materials to margin, a brand architecture from campaign down to the master brand. Only sheet thickness carries data; the curls, their order and angles are schematic. Not for unordered parts, several wholes, trends, negative or zero amounts, or layers below 7% of the total.",
+   "width": 790,
+   "height": 587,
+   "bytes": 112728,
+   "sha256": "30c9cdcf0a5e765e76bba5623fe7457b2b123ce403c1ce20eb2f248a1aa61342",
+   "thumbWidth": 1200,
+   "thumbHeight": 892,
+   "svg": "svg/layers-laminate-peeling-sheets-valued-thickness.svg",
+   "thumb": "thumbs/layers-laminate-peeling-sheets-valued-thickness.webp",
+   "reviewed": true
   },
   {
    "id": "layers-latte-glass-strata",
@@ -12233,7 +12305,16 @@
     "chart"
    ],
    "description": "True relative carton dimensions sit beside aligned actual and dimensional readings. The interval between readings makes each higher billing basis visible.",
-   "usageNote": "Use for shipment planning when dimensions, measured mass and the carrier's dimensional divisor are explicitly supplied."
+   "usageNote": "Use for shipment planning when dimensions, measured mass and the carrier's dimensional divisor are explicitly supplied.",
+   "width": 780,
+   "height": 697,
+   "bytes": 65115,
+   "sha256": "e71681e77de930b12aca3c3a3cd5c4a6b1b9959cdd0974fff619f8af88b3ca67",
+   "thumbWidth": 1200,
+   "thumbHeight": 1072,
+   "svg": "svg/logistics-parcel-billed-mass.svg",
+   "thumb": "thumbs/logistics-parcel-billed-mass.webp",
+   "reviewed": true
   },
   {
    "id": "manufacturing-costed-bom",

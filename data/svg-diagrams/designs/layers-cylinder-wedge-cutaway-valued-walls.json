@@ -1,0 +1,37 @@
+{
+ "id": "layers-cylinder-wedge-cutaway-valued-walls",
+ "title": "Layers · one projected cylinder of nested walls · wedge cut away to show every wall in section · wall thickness as each layer's value · leader labels from the cut face · radius bracket for the total",
+ "description": "One upright cylinder built from three to six nested layers, the first a solid core and each later layer a wall around it, drawn as a true projected solid with a wedge cut out of its front so every layer shows in section on both cut faces. Each layer's wall is exactly as thick as its value's share of the total, so the cylinder's radius is the whole, bracketed along the cut face with its derived total. A leader runs from a marker in each layer's section to its name, value, share and description.",
+ "usageNote": "Use for three to six positive parts in one unit that nest around a core, read from the inside out: a security budget across the layers of defense in depth, the effort spent on each ring of a product from core to augmented offer, the headcount in each circle of an organization from founders outward. Only wall thickness carries data; the wedge, height and angles are fixed. Not for unordered parts, comparisons of several wholes, trends, negative or zero amounts, or layers below 7% of the total.",
+ "categories": [
+  "layers",
+  "chart"
+ ],
+ "width": 778,
+ "height": 619,
+ "bytes": 109271,
+ "sha256": "4e33fdd1337d2b87a1f858d3f1d28db2ef0882b3414ec16fa4c229f059d3288c",
+ "thumbWidth": 1200,
+ "thumbHeight": 955,
+ "upstream": {
+  "sha256": "0fe7dbb9748cb538d59be81b63a3520c61126d693c862eb42d4e2b5fdcc6b3da",
+  "bytes": 81124,
+  "renderedAt": "2026-12-13T00:57:40.683Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:51:23.489Z",
+  "summary": "Rebalanced heading and callout line wraps, updated subtitle to Example, clarified total bracket label, normalized plural firewall wording, and moved greys onto zinc.",
+  "changes": {
+   "textLines": 20,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 378993,
+   "docxBytes": 312954,
+   "at": "2026-12-13T22:49:59.965Z"
+  }
+ }
+}

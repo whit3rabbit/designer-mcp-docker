@@ -1,0 +1,37 @@
+{
+ "id": "framework-kano-three-curves-classified-features",
+ "title": "Kano model · three schematic satisfaction curves on crossed axes · classified features on their curve · class key",
+ "description": "Crossed implementation and satisfaction axes carry the three fixed Kano curves: must-be, performance and attractive. 4–12 labeled features sit on the curve of their supplied class in supplied order, with indifferent features on the neutral line, and a key names each class. Numbered keys join each feature mark to its complete name in the adjacent class list.",
+ "usageNote": "Suits classifying product features, service attributes, onboarding steps, store amenities or benefits by how their presence affects satisfaction, for product, service and customer-experience reviews. Not for measured satisfaction scores or survey results plotted as data: positions along each curve are qualitative and the curves are schematic.",
+ "categories": [
+  "framework",
+  "chart"
+ ],
+ "width": 982,
+ "height": 659,
+ "bytes": 66352,
+ "sha256": "5b5df1182265b33028aa0f305001e558e5abef0051bc91813486f03cb3457f55",
+ "thumbWidth": 1200,
+ "thumbHeight": 805,
+ "upstream": {
+  "sha256": "301bb2094dfc465f675b7001f785d792fc9a3a6883b294804a0dbcbbb062b7d2",
+  "bytes": 38718,
+  "renderedAt": "2026-12-13T00:53:14.571Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:52:04.060Z",
+  "summary": "Reworded the subtitle from Illustrative to Example, moved neutral greys onto the zinc ramp, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 293747,
+   "docxBytes": 225487,
+   "at": "2026-12-13T22:50:15.220Z"
+  }
+ }
+}

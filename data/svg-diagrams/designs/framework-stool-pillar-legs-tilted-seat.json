@@ -1,0 +1,37 @@
+{
+ "id": "framework-stool-pillar-legs-tilted-seat",
+ "title": "Framework · solid three-legged stool · one leg per pillar as tall as its score · seat tilting toward the weakest pillar · leader labels with scores",
+ "description": "A projected three-legged stool: a round seat with real thickness naming the goal, carried by three tapered splayed legs joined by a level ring of stretchers. Each leg is one pillar, as tall as its score on a stated scale, and the seat rests on the three leg tops, so it tilts toward the weakest pillar against a dashed level ring. Each leg leads to its pillar's title, score and description.",
+ "usageNote": "Use for exactly three supports of one goal, each with a score on a shared scale: the people, process and technology behind a transformation, the three income sources of a retirement plan, the economic, social and environmental pillars of a sustainability goal, the skills balance of a small team. Leg heights and the tilt are drawn to scale from zero, so the weakest pillar must score at least two fifths of the strongest. Not for unscored pillars, more or fewer than three supports, sequences or rankings.",
+ "categories": [
+  "framework",
+  "chart"
+ ],
+ "width": 852,
+ "height": 667,
+ "bytes": 91500,
+ "sha256": "71310387e21648a5ecaad6443840d53782c2010fb1186903d5d6ee3cc497c968",
+ "thumbWidth": 1200,
+ "thumbHeight": 939,
+ "upstream": {
+  "sha256": "8cbfa27cff6c588771a4c712c0bcd777194b42c6ad0553764885b7b814c83fcf",
+  "bytes": 61766,
+  "renderedAt": "2026-12-13T00:54:32.973Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:50:40.987Z",
+  "summary": "Made pillar descriptions parallel complete sentences, fixed above-the-top-tier wording and line wraps, lowercased strength in the footnote, and moved near-miss blues onto the accent blue ramp.",
+  "changes": {
+   "textLines": 7,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 269168,
+   "docxBytes": 213494,
+   "at": "2026-12-13T22:49:43.844Z"
+  }
+ }
+}

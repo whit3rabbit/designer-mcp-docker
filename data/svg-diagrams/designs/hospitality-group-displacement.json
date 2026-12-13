@@ -1,0 +1,37 @@
+{
+ "id": "hospitality-group-displacement",
+ "title": "Hotel revenue · group displacement by night",
+ "description": "Allocate every room-night between expected transient stays and a proposed group. The inventory marks separate group rooms taken from spare capacity from rooms displacing transient business.",
+ "usageNote": "Supply a common sellable inventory of up to 80 rooms, forecast transient demand and group block size by night. Room contribution per night is price net of variable cost. Assume no ancillary income or stay-through effects.",
+ "categories": [
+  "comparison",
+  "chart"
+ ],
+ "width": 540,
+ "height": 399,
+ "bytes": 65304,
+ "sha256": "db81a27f887b6ce6ca6879203e14b284274ec893c91efd8dbcb9b8940a1d3095",
+ "thumbWidth": 1200,
+ "thumbHeight": 887,
+ "upstream": {
+  "sha256": "219f60dac0441f2c786bfe823f20a6d2456e84f4ab4b246553b5bb528579b397",
+  "bytes": 35620,
+  "renderedAt": "2026-12-13T00:56:28.921Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:52:08.732Z",
+  "summary": "Balanced the two-line heading, reworded the subtitle to start with Example without repeating the footnote, tightened the footnote wording, and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 4,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 202416,
+   "docxBytes": 150337,
+   "at": "2026-12-13T22:50:00.061Z"
+  }
+ }
+}
