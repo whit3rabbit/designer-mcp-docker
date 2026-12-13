@@ -1,0 +1,38 @@
+{
+ "id": "pyramid-interlocking-hexagon-puzzle",
+ "title": "Pyramid · 1-2-3 interlocking hexagon puzzle · uniform jigsaw gutters · numbered flanking callouts",
+ "description": "Six rounded pointy-top hexagons arranged in a 1-2-3 triangular pyramid where every shared horizontal and diagonal seam interlocks through concentric circular-bulb jigsaw tabs and sockets separated by a uniform gutter, with centered icons and numerals inside each tile and six leader-linked flanking callout blocks.",
+ "usageNote": "Suits six-part hierarchical systems where every layer interlocks with its neighbors—one apex outcome supported by two mid-tier enablers and three foundational pillars—such as AI readiness, product strategy stacks, operational excellence, or security architectures. Not for variable-count lists, linear timelines, or proportional charts.",
+ "categories": [
+  "pyramid",
+  "framework",
+  "layers"
+ ],
+ "width": 950,
+ "height": 543,
+ "bytes": 71826,
+ "sha256": "13e6841591e0dbe4da2d93839b4e8dc5a7abc8d881092ab7cd3032dacb86697c",
+ "thumbWidth": 1200,
+ "thumbHeight": 686,
+ "upstream": {
+  "sha256": "c94fef34cf8818e81652d5fa2db84bf1fd51845e3d2a14e9d7ae710ae83eada7",
+  "bytes": 43045,
+  "renderedAt": "2026-12-13T01:09:18.253Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:26:06.845Z",
+  "summary": "Removed parenthetical hedge from heading, marked subtitle as an example, rewrapped callout lines to remove an orphan word, and raised tile numeral fill-opacity to fix four low-contrast labels.",
+  "changes": {
+   "textLines": 12,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 455853,
+   "docxBytes": 394467,
+   "at": "2026-12-13T22:25:29.100Z"
+  }
+ }
+}

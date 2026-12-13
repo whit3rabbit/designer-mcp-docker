@@ -1,0 +1,37 @@
+{
+ "id": "story-arc-decision-fold",
+ "title": "Story arc · scene turns on a central decision fold",
+ "description": "The before and after scenes face each other across the central decision that makes the change irreversible.",
+ "usageNote": "Supply exactly three stages in order: the situation, the decision and the consequence.",
+ "categories": [
+  "framework",
+  "process"
+ ],
+ "width": 538,
+ "height": 283,
+ "bytes": 48583,
+ "sha256": "308a3d7a59b08a0ce92148424189050353c628ecc2437745528b5c0bf5506142",
+ "thumbWidth": 1200,
+ "thumbHeight": 631,
+ "upstream": {
+  "sha256": "12f7488c4bb345ba919200d83aaf075254c8b663f9e5f540f74d3b700dc7afe7",
+  "bytes": 12467,
+  "renderedAt": "2026-12-13T01:12:29.685Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:26:39.947Z",
+  "summary": "Rewrapped the Decision and After body text to remove single-word orphans and moved neutrals onto the zinc ramp with the widened embedded font.",
+  "changes": {
+   "textLines": 4,
+   "colors": 2
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 158011,
+   "docxBytes": 107653,
+   "at": "2026-12-13T22:26:20.849Z"
+  }
+ }
+}

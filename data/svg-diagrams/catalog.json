@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 156
+   "baked": 158
   },
   {
    "id": "table",
@@ -24,19 +24,19 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 72
+   "baked": 74
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 53
+   "baked": 54
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 206
+   "baked": 210
   },
   {
    "id": "funnel",
@@ -48,7 +48,7 @@
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 69
+   "baked": 70
   },
   {
    "id": "flowchart",
@@ -84,19 +84,19 @@
    "id": "pyramid",
    "title": "Pyramid",
    "total": 36,
-   "baked": 31
+   "baked": 32
   },
   {
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 48
+   "baked": 49
   },
   {
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 47
+   "baked": 48
   },
   {
    "id": "swot",
@@ -120,13 +120,13 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 38
+   "baked": 41
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 191
+   "baked": 197
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 192
+   "baked": 201
   }
  ],
  "total": 1073,
- "baked": 860,
+ "baked": 875,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -4059,7 +4059,16 @@
     "comparison"
    ],
    "description": "Three to five identical seedling trays stand side by side, each a projected solid with a recessed cell grid sized from the largest group. Every cell holds one unit of that group: a sprouted seedling for each unit with the positive outcome, a bare seed on soil for each without, and an empty well where the tray has more cells than the group has units. Cells fill from the back row forward, positives first, so the green reads as a count. A clip-on tag under each tray carries the group's name, its derived rate rounded to 0.1% and the counts behind it; the groups with the highest exact rate take a tinted tag, and a key names both outcomes and the unit.",
-   "usageNote": "Suits comparing a binary outcome across a few small groups where each unit can be shown: onboarding activation per pilot cohort, trial-to-paid conversion per sales team, adoption per beta group, pass rate per training class. Needs whole counts of 6 to 30 units per group, with the number that reached the outcome. Not for large samples, which need a bar or dot chart of rates, for more than two outcomes, or for change over time."
+   "usageNote": "Suits comparing a binary outcome across a few small groups where each unit can be shown: onboarding activation per pilot cohort, trial-to-paid conversion per sales team, adoption per beta group, pass rate per training class. Needs whole counts of 6 to 30 units per group, with the number that reached the outcome. Not for large samples, which need a bar or dot chart of rates, for more than two outcomes, or for change over time.",
+   "width": 864,
+   "height": 363,
+   "bytes": 133342,
+   "sha256": "3b3c4a57c4d1850c856f994c38b1f13ab7241b0742425ca33c212621fd647f2e",
+   "thumbWidth": 1200,
+   "thumbHeight": 504,
+   "svg": "svg/chart-seedling-tray-germination-cells.svg",
+   "thumb": "thumbs/chart-seedling-tray-germination-cells.webp",
+   "reviewed": true
   },
   {
    "id": "chart-segment-mix-reversal",
@@ -4292,7 +4301,16 @@
     "chart"
    ],
    "description": "Compare 2–4 additive nonnegative series over 2–6 distinct supplied categories as vertical stacked columns. Each series has a distinct name up to 28 characters, each category up to 24, with exactly one finite nonnegative value per category. Segments must share a unit and form a meaningful sum. Preserve zero segments and category and series order.",
-   "usageNote": "Compare 2–4 additive nonnegative series over 2–6 distinct supplied categories as vertical stacked columns. Each series has a distinct name up to 28 characters, each category up to 24, with exactly one finite nonnegative value per category. Segments must share a unit and form a meaningful sum. Preserve zero segments and category and series order."
+   "usageNote": "Compare 2–4 additive nonnegative series over 2–6 distinct supplied categories as vertical stacked columns. Each series has a distinct name up to 28 characters, each category up to 24, with exactly one finite nonnegative value per category. Segments must share a unit and form a meaningful sum. Preserve zero segments and category and series order.",
+   "width": 660,
+   "height": 461,
+   "bytes": 51654,
+   "sha256": "6e01481dfcd03ada644ea4541ec8a8f4673923e1d2e65b7332634713e528976a",
+   "thumbWidth": 1200,
+   "thumbHeight": 838,
+   "svg": "svg/chart-stacked-columns-vertical.svg",
+   "thumb": "thumbs/chart-stacked-columns-vertical.webp",
+   "reviewed": true
   },
   {
    "id": "chart-stacked-shares-hundred-percent-area-end-labels",
@@ -4320,7 +4338,16 @@
     "cycle"
    ],
    "description": "Aligned stage panels over one continuous monotone area curve on a shared vertical scale and bottom time axis. Each stage panel has a notched accent header with an icon and title, a short description, aligned attribute rows, and its own colored slice of the continuous curve with an exact marker, dashed drop line, and value pill.",
-   "usageNote": "Suits multi-stage progressions where each phase has qualitative operating attributes and one quantitative metric plotted on a shared curve over time: product life cycles, SaaS growth stages, campaign lifecycles, customer adoption phases, and R&D or funding stages. Needs 3–5 ordered stages, 2–4 shared attributes with one short value per stage, one finite curve value per stage in one unit, and a time span label per stage. Not for multiple competing series on one chart, proportional-width timelines, or unordered categories."
+   "usageNote": "Suits multi-stage progressions where each phase has qualitative operating attributes and one quantitative metric plotted on a shared curve over time: product life cycles, SaaS growth stages, campaign lifecycles, customer adoption phases, and R&D or funding stages. Needs 3–5 ordered stages, 2–4 shared attributes with one short value per stage, one finite curve value per stage in one unit, and a time span label per stage. Not for multiple competing series on one chart, proportional-width timelines, or unordered categories.",
+   "width": 940,
+   "height": 601,
+   "bytes": 70633,
+   "sha256": "ed7db90c00be495ce75a8221ea7352a86a52722a53417640da177828b573cea6",
+   "thumbWidth": 1200,
+   "thumbHeight": 767,
+   "svg": "svg/chart-stage-panels-continuous-curve.svg",
+   "thumb": "thumbs/chart-stage-panels-continuous-curve.webp",
+   "reviewed": true
   },
   {
    "id": "chart-stopwatch-lap-sectors-cycle-time",
@@ -4331,7 +4358,16 @@
     "stats"
    ],
    "description": "A solid stopwatch with a crown, pusher and numbered bezel whose dial is the time scale up to a supplied full-dial time. Three to eight laps run clockwise from zero as raised ring sectors, each sector's angle to scale with its duration; where a lap runs past the supplied target, the overrun is set off in the negative tone at a target tick. The hand stops at the derived total, and each lap's leader runs to its label, duration and overrun beside the watch.",
-   "usageNote": "Use for consecutive durations measured against one per-lap target and a fixed time budget: sprint lengths within a quarter, cycle time per stage of a release, monthly close days within a half-year, race or shift lap times. Not for durations that overlap or run in parallel, totals above the full-dial time, or comparisons without a common target."
+   "usageNote": "Use for consecutive durations measured against one per-lap target and a fixed time budget: sprint lengths within a quarter, cycle time per stage of a release, monthly close days within a half-year, race or shift lap times. Not for durations that overlap or run in parallel, totals above the full-dial time, or comparisons without a common target.",
+   "width": 764,
+   "height": 719,
+   "bytes": 254886,
+   "sha256": "ffc0823a7e9668f81f51f0258f1ee243edc952fd7bbcf3bce708d1cd4ed1ff31",
+   "thumbWidth": 1200,
+   "thumbHeight": 1130,
+   "svg": "svg/chart-stopwatch-lap-sectors-cycle-time.svg",
+   "thumb": "thumbs/chart-stopwatch-lap-sectors-cycle-time.webp",
+   "reviewed": true
   },
   {
    "id": "chart-stream-graph-centered-bands-in-band-names-end-amounts",
@@ -4387,7 +4423,16 @@
     "stats"
    ],
    "description": "A projected sushi counter with an oval conveyor belt seen from the front and above. The belt is divided by crescent seams into exactly as many plate slots as the supplied WIP limit; each item in progress rides one slot as a plate with two rolls, shaded from pale to full accent by its days in progress up to the stale threshold, and rose past it, while open slots stay visible as empty recesses. Items finished today stand as stacks of empty plates at the right end of the counter, one plate each. The counter front carries the derived slots filled, stale count, average age and finished count, and a key below gives the age scale.",
-   "usageNote": "Use for work in progress against one WIP limit where ageing matters: tickets on a support team's board, pull requests awaiting review, claims with an adjuster, orders in a workshop, candidates in an interview loop. Needs a whole-number WIP limit from 4 to 20, a stale threshold in days, each item's whole days in progress and the count finished today. Not for WIP above its limit, several stages or teams at once, durations in hours, or trends over time: use a stage conveyor, a cumulative flow chart or an ageing scatter."
+   "usageNote": "Use for work in progress against one WIP limit where ageing matters: tickets on a support team's board, pull requests awaiting review, claims with an adjuster, orders in a workshop, candidates in an interview loop. Needs a whole-number WIP limit from 4 to 20, a stale threshold in days, each item's whole days in progress and the count finished today. Not for WIP above its limit, several stages or teams at once, durations in hours, or trends over time: use a stage conveyor, a cumulative flow chart or an ageing scatter.",
+   "width": 686,
+   "height": 331,
+   "bytes": 145383,
+   "sha256": "8f9a2d9bbd785dd920b5b6d4b991897c4a4b653bc9540430c3def6b19f8ec361",
+   "thumbWidth": 1200,
+   "thumbHeight": 579,
+   "svg": "svg/chart-sushi-belt-wip-plates.svg",
+   "thumb": "thumbs/chart-sushi-belt-wip-plates.webp",
+   "reviewed": true
   },
   {
    "id": "chart-tent-long-pole-slack",
@@ -4417,7 +4462,16 @@
     "stats"
    ],
    "description": "One auditorium in projected view from behind the stage: a stage lip in the foreground, then stalls rows rising on stepped risers away from it and a balcony lifted behind them on a fascia with a parapet, its stepped profile showing down the right side. Every row is drawn from its supplied side and center blocks with one solid theater seat (backrest, cushion and two side standards) per seat across two aisles. Each row's sold seats are tinted by the row's price class on one accent ramp, deepest for the highest price, filling from the center outward; unsold seats stay neutral. A readout beside each section's edge gives its sell-through, seats sold over seats and derived revenue, and a final readout the whole house's totals with the price key.",
-   "usageNote": "Use for a fixed seat inventory sold row by row in priced classes: ticket sales by section for a theater, concert hall or lecture venue, conference keynote seating, cinema screens, stadium stands or classroom tiers. Seat and sold counts are exact per row; seat positions within a row are schematic. Not for more than three sections, more than 14 rows, more than 24 seats in a row, unpriced capacity, or trends over time."
+   "usageNote": "Use for a fixed seat inventory sold row by row in priced classes: ticket sales by section for a theater, concert hall or lecture venue, conference keynote seating, cinema screens, stadium stands or classroom tiers. Seat and sold counts are exact per row; seat positions within a row are schematic. Not for more than three sections, more than 14 rows, more than 24 seats in a row, unpriced capacity, or trends over time.",
+   "width": 742,
+   "height": 555,
+   "bytes": 174318,
+   "sha256": "7ffecbbb0d393b13fc29e8935ef62dde272cd7df3b05a8bac3a00e08901e0dff",
+   "thumbWidth": 1200,
+   "thumbHeight": 897,
+   "svg": "svg/chart-theater-raked-seat-sales.svg",
+   "thumb": "thumbs/chart-theater-raked-seat-sales.webp",
+   "reviewed": true
   },
   {
    "id": "chart-thread-spools-remaining-budget",
@@ -13746,7 +13800,16 @@
     "framework"
    ],
    "description": "Three open-arc circular stage rings arranged along a shared optical axis, bridged by two pairs of opposing biconvex lenses (exact circular-arc intersections with directional optical shading, tapered crescent rims, and icons) framing transition gates between stages and aligned detail cards below.",
-   "usageNote": "Suits three-phase processes or strategic pipelines where the handoff criteria between phases matter as much as the phases themselves, such as discovery-build-scale pipelines, input-transform-output architectures, pre-sale/onboarding/expansion journeys, or research-design-launch gates. Fixed at three stages and two convergence gates; not for variable-length timelines or quantitative charts."
+   "usageNote": "Suits three-phase processes or strategic pipelines where the handoff criteria between phases matter as much as the phases themselves, such as discovery-build-scale pipelines, input-transform-output architectures, pre-sale/onboarding/expansion journeys, or research-design-launch gates. Fixed at three stages and two convergence gates; not for variable-length timelines or quantitative charts.",
+   "width": 1028,
+   "height": 441,
+   "bytes": 58475,
+   "sha256": "30e2d4944b69906ecac40719217529153aa88675e8a140968dafee7279404c4e",
+   "thumbWidth": 1200,
+   "thumbHeight": 515,
+   "svg": "svg/process-converging-lens-rings.svg",
+   "thumb": "thumbs/process-converging-lens-rings.webp",
+   "reviewed": true
   },
   {
    "id": "process-converging-pencil-shafts",
@@ -14408,7 +14471,16 @@
     "framework"
    ],
    "description": "Aligned descending and return bands surround exact paired evidence links; one implementation band connects both wings.",
-   "usageNote": "Event brief and acceptance, training needs and evaluation, or product requirements and verification. Paired stages are supplied correspondences; not a claim that tests passed."
+   "usageNote": "Event brief and acceptance, training needs and evaluation, or product requirements and verification. Paired stages are supplied correspondences; not a claim that tests passed.",
+   "width": 750,
+   "height": 525,
+   "bytes": 55654,
+   "sha256": "dd4ae35c6eaf8e415747d591e432c35d9720da6958f88954f502e4b816b58790",
+   "thumbWidth": 1200,
+   "thumbHeight": 840,
+   "svg": "svg/process-paired-v-descending-return-bands.svg",
+   "thumb": "thumbs/process-paired-v-descending-return-bands.webp",
+   "reviewed": true
   },
   {
    "id": "process-paired-work-helix-shared-phase-fields",
@@ -14746,7 +14818,16 @@
     "framework"
    ],
    "description": "Output-colored ribbons pass through one segmented serial trunk, then fan into directly attached output fields. Measured stage labels sit above and below the common preparation path.",
-   "usageNote": "Common content preparation into channels, data preparation into reports or shared induction into role-specific materials. The serial trunk explains what every output has in common before divergence. Adds preparation stages to a one-source fan; unlike a Sankey, ribbon widths are schematic. Not independent branching workflows, quantitative allocation or branching before preparation finishes."
+   "usageNote": "Common content preparation into channels, data preparation into reports or shared induction into role-specific materials. The serial trunk explains what every output has in common before divergence. Adds preparation stages to a one-source fan; unlike a Sankey, ribbon widths are schematic. Not independent branching workflows, quantitative allocation or branching before preparation finishes.",
+   "width": 820,
+   "height": 457,
+   "bytes": 78430,
+   "sha256": "0e74a6b32d0d79d7b3d787e43ee13deaba75a8d80f3989dc54d5657dffcd3205",
+   "thumbWidth": 1200,
+   "thumbHeight": 669,
+   "svg": "svg/process-shared-stage-trunk-split-output-ribbons.svg",
+   "thumb": "thumbs/process-shared-stage-trunk-split-output-ribbons.webp",
+   "reviewed": true
   },
   {
    "id": "process-stage-band-scoped-return-rails",
@@ -15148,7 +15229,16 @@
     "matrix"
    ],
    "description": "Partition all possible three-criterion weightings into regions where each bid earns the highest weighted score. The review marker locates the supplied weighting, and the scorecard reconciles the result.",
-   "usageNote": "Supply exactly three criteria whose integer weights sum to 100, two to five competing bids and a complete 0–100 score panel. Higher is better on all criteria. Regions share a boundary at ties; equal scores at the review point remain visible."
+   "usageNote": "Supply exactly three criteria whose integer weights sum to 100, two to five competing bids and a complete 0–100 score panel. Higher is better on all criteria. Regions share a boundary at ties; equal scores at the review point remain visible.",
+   "width": 533,
+   "height": 423,
+   "bytes": 53401,
+   "sha256": "f7696706a2169268e1cb07ffc8392669837658b9cc2e63242149a898f9748842",
+   "thumbWidth": 1200,
+   "thumbHeight": 953,
+   "svg": "svg/procurement-tender-weight-regions.svg",
+   "thumb": "thumbs/procurement-tender-weight-regions.webp",
+   "reviewed": true
   },
   {
    "id": "progress-cantilever-bridge-meeting-gap",
@@ -15377,7 +15467,16 @@
     "layers"
    ],
    "description": "Six rounded pointy-top hexagons arranged in a 1-2-3 triangular pyramid where every shared horizontal and diagonal seam interlocks through concentric circular-bulb jigsaw tabs and sockets separated by a uniform gutter, with centered icons and numerals inside each tile and six leader-linked flanking callout blocks.",
-   "usageNote": "Suits six-part hierarchical systems where every layer interlocks with its neighbors—one apex outcome supported by two mid-tier enablers and three foundational pillars—such as AI readiness, product strategy stacks, operational excellence, or security architectures. Not for variable-count lists, linear timelines, or proportional charts."
+   "usageNote": "Suits six-part hierarchical systems where every layer interlocks with its neighbors—one apex outcome supported by two mid-tier enablers and three foundational pillars—such as AI readiness, product strategy stacks, operational excellence, or security architectures. Not for variable-count lists, linear timelines, or proportional charts.",
+   "width": 950,
+   "height": 543,
+   "bytes": 71826,
+   "sha256": "13e6841591e0dbe4da2d93839b4e8dc5a7abc8d881092ab7cd3032dacb86697c",
+   "thumbWidth": 1200,
+   "thumbHeight": 686,
+   "svg": "svg/pyramid-interlocking-hexagon-puzzle.svg",
+   "thumb": "thumbs/pyramid-interlocking-hexagon-puzzle.webp",
+   "reviewed": true
   },
   {
    "id": "pyramid-inverted-curved-solid-tiers-owned-captions",
@@ -15829,7 +15928,16 @@
     "comparison"
    ],
    "description": "Place a row of pack silhouettes at their real facing widths on each shelf. Shelf tags identify each product run and the register reconciles its linear space.",
-   "usageNote": "Use a front shelf elevation with equal shelf widths. Supply shelf labels and product runs in left-to-right order per shelf. Use bottle, carton, or can; widths and shelf capacity use centimeters. Pack heights are schematic."
+   "usageNote": "Use a front shelf elevation with equal shelf widths. Supply shelf labels and product runs in left-to-right order per shelf. Use bottle, carton, or can; widths and shelf capacity use centimeters. Pack heights are schematic.",
+   "width": 578,
+   "height": 398,
+   "bytes": 62024,
+   "sha256": "352a0154393753d78d13945430e75a6b7d125d9314efc6cfad47397bf3cff433",
+   "thumbWidth": 1200,
+   "thumbHeight": 826,
+   "svg": "svg/retail-shelf-planogram.svg",
+   "thumb": "thumbs/retail-shelf-planogram.webp",
+   "reviewed": true
   },
   {
    "id": "roadmap-bridge-spans-duration-lengths-pier-marks",
@@ -16018,7 +16126,16 @@
     "framework"
    ],
    "description": "Each ordered gate is completed from three workstream plates. A missing or blocked check leaves a precise gap, and the continuous release rail ends at the first uncleared gate.",
-   "usageNote": "Use for staged handover, readiness reviews, or phased rollout where exactly three workstreams independently report on every ordered gate."
+   "usageNote": "Use for staged handover, readiness reviews, or phased rollout where exactly three workstreams independently report on every ordered gate.",
+   "width": 792,
+   "height": 587,
+   "bytes": 93917,
+   "sha256": "a28c8d2c43001e71843c42b1b6a774d4bea93c2c1ecace738dbcace3d7c4314b",
+   "thumbWidth": 1200,
+   "thumbHeight": 889,
+   "svg": "svg/roadmap-release-readiness-decks.svg",
+   "thumb": "thumbs/roadmap-release-readiness-decks.webp",
+   "reviewed": true
   },
   {
    "id": "roadmap-rolling-ribbon-curl-crests",
@@ -17116,7 +17233,16 @@
     "timeline"
    ],
    "description": "A continuous editing path moves between two named strands as the story changes viewpoint. Each station is one scene in telling order.",
-   "usageNote": "Use four to six ordered beats with two explicitly named viewpoints. Put the viewpoint in group."
+   "usageNote": "Use four to six ordered beats with two explicitly named viewpoints. Put the viewpoint in group.",
+   "width": 532,
+   "height": 477,
+   "bytes": 50798,
+   "sha256": "525023e2efe687a2f71d570d7ae3954f99e41c85fccdd8f6afccc86a2523da8f",
+   "thumbWidth": 1200,
+   "thumbHeight": 1076,
+   "svg": "svg/story-arc-crosscut.svg",
+   "thumb": "thumbs/story-arc-crosscut.webp",
+   "reviewed": true
   },
   {
    "id": "story-arc-decision-fold",
@@ -17126,7 +17252,16 @@
     "process"
    ],
    "description": "The before and after scenes face each other across the central decision that makes the change irreversible.",
-   "usageNote": "Supply exactly three stages in order: the situation, the decision and the consequence."
+   "usageNote": "Supply exactly three stages in order: the situation, the decision and the consequence.",
+   "width": 538,
+   "height": 283,
+   "bytes": 48583,
+   "sha256": "308a3d7a59b08a0ce92148424189050353c628ecc2437745528b5c0bf5506142",
+   "thumbWidth": 1200,
+   "thumbHeight": 631,
+   "svg": "svg/story-arc-decision-fold.svg",
+   "thumb": "thumbs/story-arc-decision-fold.webp",
+   "reviewed": true
   },
   {
    "id": "story-arc-freytag-isometric-ridge",

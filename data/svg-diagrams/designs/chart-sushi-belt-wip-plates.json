@@ -1,0 +1,37 @@
+{
+ "id": "chart-sushi-belt-wip-plates",
+ "title": "Chart · projected conveyor-belt sushi counter · oval belt with one plate slot per unit of the WIP limit · one plate per item in progress shaded by age · stale plates over a threshold · stack of empty plates for items finished today · derived readouts on the counter front",
+ "description": "A projected sushi counter with an oval conveyor belt seen from the front and above. The belt is divided by crescent seams into exactly as many plate slots as the supplied WIP limit; each item in progress rides one slot as a plate with two rolls, shaded from pale to full accent by its days in progress up to the stale threshold, and rose past it, while open slots stay visible as empty recesses. Items finished today stand as stacks of empty plates at the right end of the counter, one plate each. The counter front carries the derived slots filled, stale count, average age and finished count, and a key below gives the age scale.",
+ "usageNote": "Use for work in progress against one WIP limit where ageing matters: tickets on a support team's board, pull requests awaiting review, claims with an adjuster, orders in a workshop, candidates in an interview loop. Needs a whole-number WIP limit from 4 to 20, a stale threshold in days, each item's whole days in progress and the count finished today. Not for WIP above its limit, several stages or teams at once, durations in hours, or trends over time: use a stage conveyor, a cumulative flow chart or an ageing scatter.",
+ "categories": [
+  "chart",
+  "stats"
+ ],
+ "width": 686,
+ "height": 331,
+ "bytes": 145383,
+ "sha256": "8f9a2d9bbd785dd920b5b6d4b991897c4a4b653bc9540430c3def6b19f8ec361",
+ "thumbWidth": 1200,
+ "thumbHeight": 579,
+ "upstream": {
+  "sha256": "7f565195df830157b2f699405c2e20680202ae2f8aee8986095bedeb0272a696",
+  "bytes": 111645,
+  "renderedAt": "2026-12-13T00:46:38.536Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:26:10.005Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, mapped greys to the zinc ramp, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 234851,
+   "docxBytes": 183658,
+   "at": "2026-12-13T22:25:41.663Z"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "chart-stacked-columns-vertical",
+ "title": "Stacked columns · vertical segments",
+ "description": "Compare 2–4 additive nonnegative series over 2–6 distinct supplied categories as vertical stacked columns. Each series has a distinct name up to 28 characters, each category up to 24, with exactly one finite nonnegative value per category. Segments must share a unit and form a meaningful sum. Preserve zero segments and category and series order.",
+ "usageNote": "Compare 2–4 additive nonnegative series over 2–6 distinct supplied categories as vertical stacked columns. Each series has a distinct name up to 28 characters, each category up to 24, with exactly one finite nonnegative value per category. Segments must share a unit and form a meaningful sum. Preserve zero segments and category and series order.",
+ "categories": [
+  "chart"
+ ],
+ "width": 660,
+ "height": 461,
+ "bytes": 51654,
+ "sha256": "6e01481dfcd03ada644ea4541ec8a8f4673923e1d2e65b7332634713e528976a",
+ "thumbWidth": 1200,
+ "thumbHeight": 838,
+ "upstream": {
+  "sha256": "8d43d836c31fc634994b592b760bc144c816da60b8c5e15d25b306e2242434fe",
+  "bytes": 20875,
+  "renderedAt": "2026-12-13T00:46:29.682Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:25:48.541Z",
+  "summary": "Clarified the subtitle, formatted column totals as $70k-$122k, nudged the Q2 total label clear of the 100 gridline, and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 5,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 141463,
+   "docxBytes": 80494,
+   "at": "2026-12-13T22:24:55.718Z"
+  }
+ }
+}

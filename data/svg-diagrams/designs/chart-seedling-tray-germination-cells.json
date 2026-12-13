@@ -1,0 +1,37 @@
+{
+ "id": "chart-seedling-tray-germination-cells",
+ "title": "Chart · projected seedling trays side by side · one recessed soil cell per unit · sprouted seedling or unsprouted seed in each cell · clip-on tray tags with derived rate · highest rate tinted",
+ "description": "Three to five identical seedling trays stand side by side, each a projected solid with a recessed cell grid sized from the largest group. Every cell holds one unit of that group: a sprouted seedling for each unit with the positive outcome, a bare seed on soil for each without, and an empty well where the tray has more cells than the group has units. Cells fill from the back row forward, positives first, so the green reads as a count. A clip-on tag under each tray carries the group's name, its derived rate rounded to 0.1% and the counts behind it; the groups with the highest exact rate take a tinted tag, and a key names both outcomes and the unit.",
+ "usageNote": "Suits comparing a binary outcome across a few small groups where each unit can be shown: onboarding activation per pilot cohort, trial-to-paid conversion per sales team, adoption per beta group, pass rate per training class. Needs whole counts of 6 to 30 units per group, with the number that reached the outcome. Not for large samples, which need a bar or dot chart of rates, for more than two outcomes, or for change over time.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 864,
+ "height": 363,
+ "bytes": 133342,
+ "sha256": "3b3c4a57c4d1850c856f994c38b1f13ab7241b0742425ca33c212621fd647f2e",
+ "thumbWidth": 1200,
+ "thumbHeight": 504,
+ "upstream": {
+  "sha256": "249ea321eada81806e56c8c81c4fca7cf92d90c0ec207cbbe388c3f81fde6824",
+  "bytes": 104569,
+  "renderedAt": "2026-12-13T00:46:15.447Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:25:41.670Z",
+  "summary": "Use plain Example wording and consistent pilot account terminology, fix contrast on the tinted card count, move greys to zinc, and align Video tour rate spacing.",
+  "changes": {
+   "textLines": 2,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 250627,
+   "docxBytes": 197203,
+   "at": "2026-12-13T22:25:19.005Z"
+  }
+ }
+}
