@@ -1,0 +1,36 @@
+{
+ "id": "framework-interlocked-rings-owned-role-captions",
+ "title": "Framework · interlocked rings · owned role captions",
+ "description": "Three equally sized broad rings with shallow depth weave through their immediate neighbours. Each opening owns one role and a short contribution; alternating overlaps make the two associations visible.",
+ "usageNote": "Community service coordination, learning partnerships or distribution relationships. Adjacent roles are associated without direction; the two end roles have no direct link. Ring area and overlap encode no quantities.",
+ "categories": [
+  "framework"
+ ],
+ "width": 892,
+ "height": 474,
+ "bytes": 49166,
+ "sha256": "2d521e210a10281e846cd597f76d0da9d5b2ee896fc27c183bf926556070880f",
+ "thumbWidth": 1200,
+ "thumbHeight": 638,
+ "upstream": {
+  "sha256": "521d2ac97378efde62f945c51dec9c46bbbe7e45638c298540975795d883a987",
+  "bytes": 11033,
+  "renderedAt": "2026-12-13T00:52:45.593Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:58:06.949Z",
+  "summary": "Rebalanced the Public services caption to Deliver specialist / support services so no line holds an orphaned word; text greys moved onto the zinc ramp automatically.",
+  "changes": {
+   "textLines": 1,
+   "colors": 3
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 257780,
+   "docxBytes": 207210,
+   "at": "2026-12-13T15:56:23.274Z"
+  }
+ }
+}

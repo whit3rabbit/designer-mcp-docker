@@ -1,0 +1,37 @@
+{
+ "id": "framework-futures-cone-nested-scenarios",
+ "title": "Framework · futures cone · solid cone from now to a horizon · nested scenario rings at the mouth · optional offset preferred ring · time axis",
+ "description": "A solid cone lying on its side opens from a now point to a horizon date. Three to five scenario classes are nested cones inside it, seen through its shell as deepening bands and at its mouth as nested rings from the narrowest to the widest; an optional preferred scenario is an offset, highlighted cone and ring inside them. A time axis under the cone marks now and the horizon, and each ring leads to its numbered name and description.",
+ "usageNote": "Use for futures and foresight framing: strategy scenarios, market or demand forecasts, technology outlooks, workforce or capacity planning, policy foresight. Ring widths are schematic and show nesting order only, never probability, likelihood or size. Not for dated milestones, quantitative forecast ranges or more than five classes.",
+ "categories": [
+  "framework",
+  "timeline"
+ ],
+ "width": 916,
+ "height": 487,
+ "bytes": 161414,
+ "sha256": "e9866892b3644613303c90ae44e96b01a865590b86e042dffae6e04cd16ae2cf",
+ "thumbWidth": 1200,
+ "thumbHeight": 638,
+ "upstream": {
+  "sha256": "80ff867fbf860216fc80917907fc2a1c065023b990d2d262ba781b814361da68",
+  "bytes": 129358,
+  "renderedAt": "2026-12-13T00:52:37.024Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:54:18.333Z",
+  "summary": "Marked the invented 2035 grocery scenarios as example data in the subtitle and rewrote the awkward Preferred description as two balanced lines; colours were left to the automatic zinc grey move since every text colour already passed contrast and the blue scale and green preferred cone are data.",
+  "changes": {
+   "textLines": 3,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 345215,
+   "docxBytes": 288711,
+   "at": "2026-12-13T15:52:25.747Z"
+  }
+ }
+}

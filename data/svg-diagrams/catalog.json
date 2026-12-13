@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 90
+   "baked": 92
   },
   {
    "id": "table",
@@ -24,19 +24,19 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 47
+   "baked": 49
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 30
+   "baked": 31
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 62
+   "baked": 64
   },
   {
    "id": "funnel",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 59
+   "baked": 60
   },
   {
    "id": "map",
@@ -138,7 +138,7 @@
    "id": "list",
    "title": "List",
    "total": 32,
-   "baked": 21
+   "baked": 23
   },
   {
    "id": "cards",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 59
+   "baked": 62
   }
  ],
  "total": 1073,
- "baked": 467,
+ "baked": 475,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1846,7 +1846,16 @@
     "chart"
    ],
    "description": "A mixing-desk fader bank drawn in oblique projection: one console faceplate on a plinth holds three to seven recessed slot tracks sharing one zero-based tick scale with major and minor ticks. A lit, ridged fader cap stands off the faceplate in each slot with its crest exactly at the supplied value, the slot floor lit from zero to that level, the value above and the label below each track. Optional previous values add a pointer beside each track, an arrow to the new level and the signed change.",
-   "usageNote": "Use for three to seven independent nonnegative levels on one common scale that are being dialed up or down: budget per channel, investment per product theme, staffing per team, capacity per region, or priority settings against last period. Not for part-to-whole shares, negative values, time series, or categories measured in different units."
+   "usageNote": "Use for three to seven independent nonnegative levels on one common scale that are being dialed up or down: budget per channel, investment per product theme, staffing per team, capacity per region, or priority settings against last period. Not for part-to-whole shares, negative values, time series, or categories measured in different units.",
+   "width": 780,
+   "height": 559,
+   "bytes": 88425,
+   "sha256": "fdbd4026fce075cf6c2687cdc4866186af85bc1fb9cd38247e0c97547cbc51e6",
+   "thumbWidth": 1200,
+   "thumbHeight": 860,
+   "svg": "svg/chart-equalizer-fader-levels.svg",
+   "thumb": "thumbs/chart-equalizer-fader-levels.webp",
+   "reviewed": true
   },
   {
    "id": "chart-error-budget-cube-slices",
@@ -6563,7 +6572,16 @@
     "timeline"
    ],
    "description": "A solid cone lying on its side opens from a now point to a horizon date. Three to five scenario classes are nested cones inside it, seen through its shell as deepening bands and at its mouth as nested rings from the narrowest to the widest; an optional preferred scenario is an offset, highlighted cone and ring inside them. A time axis under the cone marks now and the horizon, and each ring leads to its numbered name and description.",
-   "usageNote": "Use for futures and foresight framing: strategy scenarios, market or demand forecasts, technology outlooks, workforce or capacity planning, policy foresight. Ring widths are schematic and show nesting order only, never probability, likelihood or size. Not for dated milestones, quantitative forecast ranges or more than five classes."
+   "usageNote": "Use for futures and foresight framing: strategy scenarios, market or demand forecasts, technology outlooks, workforce or capacity planning, policy foresight. Ring widths are schematic and show nesting order only, never probability, likelihood or size. Not for dated milestones, quantitative forecast ranges or more than five classes.",
+   "width": 916,
+   "height": 487,
+   "bytes": 161414,
+   "sha256": "e9866892b3644613303c90ae44e96b01a865590b86e042dffae6e04cd16ae2cf",
+   "thumbWidth": 1200,
+   "thumbHeight": 638,
+   "svg": "svg/framework-futures-cone-nested-scenarios.svg",
+   "thumb": "thumbs/framework-futures-cone-nested-scenarios.webp",
+   "reviewed": true
   },
   {
    "id": "framework-gemstone-crown-facets",
@@ -6638,7 +6656,16 @@
     "framework"
    ],
    "description": "Rivalry remains inside one named industry boundary. Four integrated external fields meet its distinct sides: supplier and buyer bargaining laterally, entrant and substitute threats above and below. Each role keeps its exact supplied factors or explicit unknown content.",
-   "usageNote": "For a compact qualitative Five Forces industry discussion using explicitly classified source factors. Rivalry belongs within the industry; the other four roles attach to its boundaries. Empty roles remain unspecified. Not for inferred classification, scored force strength, profitability, causal proof, competitor rankings or a predicted winner."
+   "usageNote": "For a compact qualitative Five Forces industry discussion using explicitly classified source factors. Rivalry belongs within the industry; the other four roles attach to its boundaries. Empty roles remain unspecified. Not for inferred classification, scored force strength, profitability, causal proof, competitor rankings or a predicted winner.",
+   "width": 744,
+   "height": 487,
+   "bytes": 55072,
+   "sha256": "7cb66b7273c3d661ba8bdc830e74e994c75607dd965c0831b270317ac547ec82",
+   "thumbWidth": 1200,
+   "thumbHeight": 785,
+   "svg": "svg/framework-industry-five-forces-boundary-fields.svg",
+   "thumb": "thumbs/framework-industry-five-forces-boundary-fields.webp",
+   "reviewed": true
   },
   {
    "id": "framework-inset-center-four-perspective-fields",
@@ -6675,7 +6702,16 @@
     "framework"
    ],
    "description": "Three equally sized broad rings with shallow depth weave through their immediate neighbours. Each opening owns one role and a short contribution; alternating overlaps make the two associations visible.",
-   "usageNote": "Community service coordination, learning partnerships or distribution relationships. Adjacent roles are associated without direction; the two end roles have no direct link. Ring area and overlap encode no quantities."
+   "usageNote": "Community service coordination, learning partnerships or distribution relationships. Adjacent roles are associated without direction; the two end roles have no direct link. Ring area and overlap encode no quantities.",
+   "width": 892,
+   "height": 474,
+   "bytes": 49166,
+   "sha256": "2d521e210a10281e846cd597f76d0da9d5b2ee896fc27c183bf926556070880f",
+   "thumbWidth": 1200,
+   "thumbHeight": 638,
+   "svg": "svg/framework-interlocked-rings-owned-role-captions.svg",
+   "thumb": "thumbs/framework-interlocked-rings-owned-role-captions.webp",
+   "reviewed": true
   },
   {
    "id": "framework-interlocking-isometric-sections-owned-fields",
@@ -9275,7 +9311,16 @@
     "process"
    ],
    "description": "A large horizontal key with a visible edge thickness: a round metal bow pierced by a keyring hole holds the goal, a shouldered neck leads into a blade cut into equal colored segments, each segment carrying an icon badge and its number and ending in a tooth, and a chamfered metal tip closes the blade. Each segment's title and description sit on a leader, alternating above and below the blade.",
-   "usageNote": "Use for three to six ordered factors behind one goal: keys to success, critical success factors for a launch or a hire, the conditions that unlock a funding round, the essentials of a safety or onboarding programme. Read from the bow to the tip; equal segments imply no weight, size or duration. Not for quantities, rankings by value, long titles, hierarchies or cycles."
+   "usageNote": "Use for three to six ordered factors behind one goal: keys to success, critical success factors for a launch or a hire, the conditions that unlock a funding round, the essentials of a safety or onboarding programme. Read from the bow to the tip; equal segments imply no weight, size or duration. Not for quantities, rankings by value, long titles, hierarchies or cycles.",
+   "width": 986,
+   "height": 399,
+   "bytes": 58662,
+   "sha256": "8b5b0c98621def71cf22c9e9ecd5435eb7ab5b7a78d42bcbb57619f980bbfbd9",
+   "thumbWidth": 1200,
+   "thumbHeight": 486,
+   "svg": "svg/list-key-shaft-segments.svg",
+   "thumb": "thumbs/list-key-shaft-segments.webp",
+   "reviewed": true
   },
   {
    "id": "list-lightbulb-band-rows",
@@ -9323,7 +9368,16 @@
     "process"
    ],
    "description": "A sharpened pencil whose body is a bundle of colored facets: each facet runs up the body and bends through a concentric turn into a horizontal bar holding one point's title, with a numbered disc and the point's description at the bar's end. The facets end in scallops above a wooden cone and graphite tip.",
-   "usageNote": "Use for three to six short ordered points about creating or planning something: writing guidelines, a brief's key messages, content or design steps, training stages. Order is top to bottom; equal bars imply no size or duration. Not for quantities, long titles, hierarchies or cycles."
+   "usageNote": "Use for three to six short ordered points about creating or planning something: writing guidelines, a brief's key messages, content or design steps, training stages. Order is top to bottom; equal bars imply no size or duration. Not for quantities, long titles, hierarchies or cycles.",
+   "width": 828,
+   "height": 709,
+   "bytes": 58632,
+   "sha256": "fc7aa82c195ea235d4e95f0ad84da1113c38513032e6c8c8f89e7246b2cbd7ea",
+   "thumbWidth": 1200,
+   "thumbHeight": 1028,
+   "svg": "svg/list-segmented-pencil.svg",
+   "thumb": "thumbs/list-segmented-pencil.webp",
+   "reviewed": true
   },
   {
    "id": "logistics-container-discharge-bay",
@@ -12717,7 +12771,16 @@
     "comparison"
    ],
    "description": "An earliest run folds into its latest feasible position for each task. A common clock separates the supplied deadline buffer from dependency-driven flexibility.",
-   "usageNote": "Use for a small acyclic project with one start, one finish, and activities carried on dependency edges."
+   "usageNote": "Use for a small acyclic project with one start, one finish, and activities carried on dependency edges.",
+   "width": 858,
+   "height": 763,
+   "bytes": 57925,
+   "sha256": "55e010b727d18d57f607e9cdc958d144391bad8444e7fce85c66c582e2e6315f",
+   "thumbWidth": 1200,
+   "thumbHeight": 1067,
+   "svg": "svg/roadmap-deadline-float-folds.svg",
+   "thumb": "thumbs/roadmap-deadline-float-folds.webp",
+   "reviewed": true
   },
   {
    "id": "roadmap-forecast-window-tightening",
@@ -14266,7 +14329,16 @@
     "comparison"
    ],
    "description": "Two period-aligned history rails keep independent milestones on their own sides. A fitted spanning bridge joins the rails only for one event explicitly shared by both histories.",
-   "usageNote": "Product and company histories, two organizations around a partnership, or research and delivery histories with both independent and shared milestones. Shared ownership is a supplied fact rather than inferred simultaneity. Unlike ordinary parallel timelines, a shared event is drawn once and visibly belongs to both tracks. Schematic periods, not exact elapsed dates or causal dependencies."
+   "usageNote": "Product and company histories, two organizations around a partnership, or research and delivery histories with both independent and shared milestones. Shared ownership is a supplied fact rather than inferred simultaneity. Unlike ordinary parallel timelines, a shared event is drawn once and visibly belongs to both tracks. Schematic periods, not exact elapsed dates or causal dependencies.",
+   "width": 800,
+   "height": 400,
+   "bytes": 56367,
+   "sha256": "a7aadda2642a6682ab1c05c5265ddab9fc5f96020f0b690d5f81716e525879a4",
+   "thumbWidth": 1200,
+   "thumbHeight": 600,
+   "svg": "svg/timeline-paired-rails-shared-milestone-bridges.svg",
+   "thumb": "thumbs/timeline-paired-rails-shared-milestone-bridges.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-parallel-rails-period-aligned-milestones",

@@ -1,0 +1,37 @@
+{
+ "id": "roadmap-deadline-float-folds",
+ "title": "Deadline float · paired task runs · measured start shifts",
+ "description": "An earliest run folds into its latest feasible position for each task. A common clock separates the supplied deadline buffer from dependency-driven flexibility.",
+ "usageNote": "Use for a small acyclic project with one start, one finish, and activities carried on dependency edges.",
+ "categories": [
+  "roadmap",
+  "comparison"
+ ],
+ "width": 858,
+ "height": 763,
+ "bytes": 57925,
+ "sha256": "55e010b727d18d57f607e9cdc958d144391bad8444e7fce85c66c582e2e6315f",
+ "thumbWidth": 1200,
+ "thumbHeight": 1067,
+ "upstream": {
+  "sha256": "a6663aeed3360248a2c03e46c7e47e99b4b33bb185d4cf02c525bd345c1015b1",
+  "bytes": 30555,
+  "renderedAt": "2026-12-13T01:10:16.692Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:57:56.560Z",
+  "summary": "Subtitle now begins with Example, run labels tightened to parallel N-day form, buffer line de-padded, and the navy earliest-run strokes normalized to the accent-dark blue #1e40af",
+  "changes": {
+   "textLines": 7,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 307324,
+   "docxBytes": 233049,
+   "at": "2026-12-13T15:56:11.010Z"
+  }
+ }
+}
