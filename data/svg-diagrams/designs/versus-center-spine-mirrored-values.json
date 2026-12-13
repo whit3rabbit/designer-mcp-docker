@@ -1,0 +1,36 @@
+{
+ "id": "versus-center-spine-mirrored-values",
+ "title": "Versus · center attribute spine · mirrored values · inline icon headers",
+ "description": "Two options face each other across a centered spine of attribute chips. Icon headers identify the sides, with short values mirrored toward the spine in aligned card rows.",
+ "usageNote": "Use to contrast exactly two options attribute by attribute, with three to seven attributes that each have a short value on both sides, such as price, speed, or support. Not for three or more options, yes-or-no feature lists, pros and cons, processes, or timelines.",
+ "categories": [
+  "comparison"
+ ],
+ "width": 634,
+ "height": 475,
+ "bytes": 54516,
+ "sha256": "034526df91257d7446a4268daf0cc7a65c97e155dde8251251e1210d4d8f07f5",
+ "thumbWidth": 1200,
+ "thumbHeight": 899,
+ "upstream": {
+  "sha256": "f682f5f45218495d170259b8859b07c0484ec67bb9ec3608040a19495db3811b",
+  "bytes": 20546,
+  "renderedAt": "2026-12-13T01:14:27.950Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:02:50.453Z",
+  "summary": "Tightened the subtitle wording and moved the near-miss accent blue of the VS badge to #1e40af; greys moved to zinc",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 197135,
+   "docxBytes": 143141,
+   "at": "2026-12-13T16:01:03.637Z"
+  }
+ }
+}

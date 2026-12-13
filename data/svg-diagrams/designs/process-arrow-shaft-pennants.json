@@ -1,0 +1,37 @@
+{
+ "id": "process-arrow-shaft-pennants",
+ "title": "Process · arrow flying into a small target · swallow-tail pennants hung from the shaft · numbered waving flags · step labels alternating above and below · goal at the target",
+ "description": "A fletched arrow with a round shaded shaft and a broadhead flies left to right into a small drum target, the goal named beside it. Three to six swallow-tailed pennants hang from sleeves wrapped round the shaft, each a waving cloth with a lit and shaded ripple, a fold shadow under its sleeve and its step number; leaders run from the sleeve up, or from the tail notch down, to the step's title and description, alternately above and below.",
+ "usageNote": "Use for three to six ordered steps toward one goal: milestones toward a target, marketing campaign or launch steps, sales or onboarding plans, change programmes, fundraising stages. Equal pennant spacing shows order only, never duration, effort or progress. Not for cycles, branching processes, dated timelines that need a time scale, quantities or comparisons.",
+ "categories": [
+  "process",
+  "roadmap"
+ ],
+ "width": 886,
+ "height": 439,
+ "bytes": 63705,
+ "sha256": "457643f5f0e98eee7d7ec4e8f1f2c6a5990e35bfcb0730f81af4dfdd2732c609",
+ "thumbWidth": 1200,
+ "thumbHeight": 594,
+ "upstream": {
+  "sha256": "44ae9b1af82087722b71243238b3314a250c84d3f2619386b37b462de7b45510",
+  "bytes": 31972,
+  "renderedAt": "2026-12-13T01:04:26.482Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:03:03.085Z",
+  "summary": "Rebalanced the wraps of steps 01 and 04 so no phrase dangles mid-line, and lifted the Conversion push title to the zinc grey the audit suggests, clearing the one low-contrast flag.",
+  "changes": {
+   "textLines": 4,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 368601,
+   "docxBytes": 308655,
+   "at": "2026-12-13T16:02:06.394Z"
+  }
+ }
+}

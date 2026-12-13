@@ -1,0 +1,36 @@
+{
+ "id": "process-arch-segments-owned-captions",
+ "title": "Process · open arch segments · tangent stage labels",
+ "description": "An open segmented arch carries an ordered progression with measured outward stage captions and one directional inner rail.",
+ "usageNote": "Use for preparation-to-launch activities, an onboarding sequence or a review process. The arch is a schematic one-way sequence, not a measured performance or emotion curve.",
+ "categories": [
+  "process"
+ ],
+ "width": 584,
+ "height": 355,
+ "bytes": 48924,
+ "sha256": "cb7ee07ab11cac3073efcf1f8701eb68e60e2ecd7147bbad37aabeaaf8ff778e",
+ "thumbWidth": 1200,
+ "thumbHeight": 730,
+ "upstream": {
+  "sha256": "ed0459ecec951964c38826b060dab7d2a388b73572879fb7b41693cf17718bd6",
+  "bytes": 12188,
+  "renderedAt": "2026-12-13T01:04:23.167Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:03:28.756Z",
+  "summary": "Tightened the heading to Prepare the service for launch and rebalanced the three outer captions so no line ends in an orphaned word; greys moved to the zinc ramp, no contrast or layout defects remained.",
+  "changes": {
+   "textLines": 7,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 138711,
+   "docxBytes": 94198,
+   "at": "2026-12-13T16:02:11.040Z"
+  }
+ }
+}

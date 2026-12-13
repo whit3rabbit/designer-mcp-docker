@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 95
+   "baked": 101
   },
   {
    "id": "table",
@@ -24,19 +24,19 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 51
+   "baked": 52
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 31
+   "baked": 32
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 68
+   "baked": 70
   },
   {
    "id": "funnel",
@@ -108,7 +108,7 @@
    "id": "venn",
    "title": "Venn",
    "total": 9,
-   "baked": 5
+   "baked": 6
   },
   {
    "id": "hub-and-spoke",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 63
+   "baked": 65
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 64
+   "baked": 65
   }
  ],
  "total": 1073,
- "baked": 484,
+ "baked": 493,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1911,7 +1911,16 @@
     "comparison"
    ],
    "description": "A steel filing cabinet with one drawer per category, top first. Each drawer holds one hanging folder per unit of its supplied count and opens exactly as far as its folders reach, so fuller drawers stick out further; empty drawers stay shut.",
-   "usageNote": "Use for backlogs or piles of open work by category: unanswered requests by team, open audit findings by area, pending documents by type, unfiled claims by status. Needs three to five categories with a supplied whole count each, and how many units one folder stands for. Not for values that are not counts, or for trends over time."
+   "usageNote": "Use for backlogs or piles of open work by category: unanswered requests by team, open audit findings by area, pending documents by type, unfiled claims by status. Needs three to five categories with a supplied whole count each, and how many units one folder stands for. Not for values that are not counts, or for trends over time.",
+   "width": 612,
+   "height": 525,
+   "bytes": 145956,
+   "sha256": "8dcd895cec01469be86eb1b8af19de44d9b3587e86ab82f9345ccccb5837ce25",
+   "thumbWidth": 1200,
+   "thumbHeight": 1029,
+   "svg": "svg/chart-filing-cabinet-drawers-folders.svg",
+   "thumb": "thumbs/chart-filing-cabinet-drawers-folders.webp",
+   "reviewed": true
   },
   {
    "id": "chart-firehose-vessel-capacity-overflow",
@@ -1921,7 +1930,16 @@
     "comparison"
    ],
    "description": "One to four periods side by side, each on its own projected tile. A mounted nozzle, sized to its stream, arcs a stream as wide as the period's supplied inflow into a clear projected glass whose height is the period's supplied capacity on one shared scale. The glass fills to the lesser of inflow and capacity; whatever exceeds the capacity spills over the rim as a sheet as wide as the excess, on the stream's scale, into a floor pool whose area is the excess. Each tile front names the period with its inflow, capacity and derived overflow, and a key states the three scales.",
-   "usageNote": "Use when more arrives per period than can be absorbed, and the gap shrinks or grows over time: material delivered against what a new hire absorbs per onboarding week, tickets received against agent capacity, data ingested against processing throughput, leads against sales follow-up, requests against review bandwidth. Inflow and capacity share one unit per period. Not for a single amount split into parts, for strictly ordered priority tiers (use a cascading overflow), or for losses that leak out of a kept amount (use a leaky bucket)."
+   "usageNote": "Use when more arrives per period than can be absorbed, and the gap shrinks or grows over time: material delivered against what a new hire absorbs per onboarding week, tickets received against agent capacity, data ingested against processing throughput, leads against sales follow-up, requests against review bandwidth. Inflow and capacity share one unit per period. Not for a single amount split into parts, for strictly ordered priority tiers (use a cascading overflow), or for losses that leak out of a kept amount (use a leaky bucket).",
+   "width": 1188,
+   "height": 529,
+   "bytes": 235557,
+   "sha256": "bd17d1add61a791c7c7773113c31c01de29396257877d0fcca3eaac88e3ad2b6",
+   "thumbWidth": 1200,
+   "thumbHeight": 534,
+   "svg": "svg/chart-firehose-vessel-capacity-overflow.svg",
+   "thumb": "thumbs/chart-firehose-vessel-capacity-overflow.webp",
+   "reviewed": true
   },
   {
    "id": "chart-folded-mountain-growth-arrow",
@@ -6783,7 +6801,16 @@
     "framework"
    ],
    "description": "Four three-segment tonal L-shaped ribbons weave in exact 90-degree rotational symmetry around an open central cross space. Each interlocking ribbon pairs a light-tinted rounded outer arm cap carrying its numeral, a mid-tone inner curved L-bend carrying an upright icon, and a deep-shaded outer arm tail curving smoothly into the next arm's cap across crisp uniform seams. Four aligned callout blocks sit cleanly in the outer quadrants of the cross, right-aligned on the left and left-aligned on the right.",
-   "usageNote": "Use for exactly four interlocking pillars, disciplines or stages that reinforce one shared framework: a product-led growth operating model, an enterprise security posture, an operational excellence system or a four-part customer lifecycle. Equal ribbon geometry shows balanced mutual reinforcement and clockwise reading order only, never duration, weight or quantitative share. Not for fewer or more than four parts, linear timelines, hierarchies or scored comparisons."
+   "usageNote": "Use for exactly four interlocking pillars, disciplines or stages that reinforce one shared framework: a product-led growth operating model, an enterprise security posture, an operational excellence system or a four-part customer lifecycle. Equal ribbon geometry shows balanced mutual reinforcement and clockwise reading order only, never duration, weight or quantitative share. Not for fewer or more than four parts, linear timelines, hierarchies or scored comparisons.",
+   "width": 680,
+   "height": 491,
+   "bytes": 53241,
+   "sha256": "5f9ad8c821a59a58083a7594d270f9c94881055abcfbb48658306d77f3087816",
+   "thumbWidth": 1200,
+   "thumbHeight": 867,
+   "svg": "svg/framework-interwoven-cross-ribbons.svg",
+   "thumb": "thumbs/framework-interwoven-cross-ribbons.webp",
+   "reviewed": true
   },
   {
    "id": "framework-interwoven-lattice-bars",
@@ -11249,7 +11276,16 @@
     "process"
    ],
    "description": "An open segmented arch carries an ordered progression with measured outward stage captions and one directional inner rail.",
-   "usageNote": "Use for preparation-to-launch activities, an onboarding sequence or a review process. The arch is a schematic one-way sequence, not a measured performance or emotion curve."
+   "usageNote": "Use for preparation-to-launch activities, an onboarding sequence or a review process. The arch is a schematic one-way sequence, not a measured performance or emotion curve.",
+   "width": 584,
+   "height": 355,
+   "bytes": 48924,
+   "sha256": "cb7ee07ab11cac3073efcf1f8701eb68e60e2ecd7147bbad37aabeaaf8ff778e",
+   "thumbWidth": 1200,
+   "thumbHeight": 730,
+   "svg": "svg/process-arch-segments-owned-captions.svg",
+   "thumb": "thumbs/process-arch-segments-owned-captions.webp",
+   "reviewed": true
   },
   {
    "id": "process-arrow-plinth-step-slabs",
@@ -11279,7 +11315,16 @@
     "roadmap"
    ],
    "description": "A fletched arrow with a round shaded shaft and a broadhead flies left to right into a small drum target, the goal named beside it. Three to six swallow-tailed pennants hang from sleeves wrapped round the shaft, each a waving cloth with a lit and shaded ripple, a fold shadow under its sleeve and its step number; leaders run from the sleeve up, or from the tail notch down, to the step's title and description, alternately above and below.",
-   "usageNote": "Use for three to six ordered steps toward one goal: milestones toward a target, marketing campaign or launch steps, sales or onboarding plans, change programmes, fundraising stages. Equal pennant spacing shows order only, never duration, effort or progress. Not for cycles, branching processes, dated timelines that need a time scale, quantities or comparisons."
+   "usageNote": "Use for three to six ordered steps toward one goal: milestones toward a target, marketing campaign or launch steps, sales or onboarding plans, change programmes, fundraising stages. Equal pennant spacing shows order only, never duration, effort or progress. Not for cycles, branching processes, dated timelines that need a time scale, quantities or comparisons.",
+   "width": 886,
+   "height": 439,
+   "bytes": 63705,
+   "sha256": "457643f5f0e98eee7d7ec4e8f1f2c6a5990e35bfcb0730f81af4dfdd2732c609",
+   "thumbWidth": 1200,
+   "thumbHeight": 594,
+   "svg": "svg/process-arrow-shaft-pennants.svg",
+   "thumb": "thumbs/process-arrow-shaft-pennants.webp",
+   "reviewed": true
   },
   {
    "id": "process-band-wrapped-stage-rings-split-outputs",
@@ -14644,7 +14689,16 @@
     "comparison"
    ],
    "description": "One receipt starts two service calendars on the same week grid. Numbered tracks count eligible working dates and skip explicitly closed dates.",
-   "usageNote": "Use for a short operational service promise under a supplied Monday-through-Sunday calendar. All weekdays and date exceptions are explicit."
+   "usageNote": "Use for a short operational service promise under a supplied Monday-through-Sunday calendar. All weekdays and date exceptions are explicit.",
+   "width": 724,
+   "height": 619,
+   "bytes": 127900,
+   "sha256": "14d414ca8bd20caad00a83eec4d5cab0db21893296714e374fdb7c14953bdeaf",
+   "thumbWidth": 1200,
+   "thumbHeight": 1026,
+   "svg": "svg/timeline-working-day-countdown-calendar.svg",
+   "thumb": "thumbs/timeline-working-day-countdown-calendar.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-year-half-rings-month-owned-events",
@@ -14709,7 +14763,16 @@
     "comparison"
    ],
    "description": "A starting-state panel on the left and an accent resulting-state panel on the right, each with an icon, a title, and one to four neutral bullet points, joined by an arrow badge.",
-   "usageNote": "Use for one observed or proposed change from one state to another, such as before and after, current and proposed, or old and new, with one to four independent points per side. Preserve proposed status and tradeoffs; the arrow shows change, not confirmed success. Not for contrasting competing options (use a versus design), paired attribute rows, steps in order, or more than two states."
+   "usageNote": "Use for one observed or proposed change from one state to another, such as before and after, current and proposed, or old and new, with one to four independent points per side. Preserve proposed status and tradeoffs; the arrow shows change, not confirmed success. Not for contrasting competing options (use a versus design), paired attribute rows, steps in order, or more than two states.",
+   "width": 728,
+   "height": 319,
+   "bytes": 51204,
+   "sha256": "0adf2da45d788b05038bd3f853d5b3ac4dad9929694445993e37f3cdbf41e1bc",
+   "thumbWidth": 1200,
+   "thumbHeight": 526,
+   "svg": "svg/transformation-two-panels-arrow.svg",
+   "thumb": "thumbs/transformation-two-panels-arrow.webp",
+   "reviewed": true
   },
   {
    "id": "tree-branch-ribbons-icon-groups-leaf-cards",
@@ -14805,7 +14868,16 @@
     "comparison"
    ],
    "description": "Two symmetrically tilted illustrated glass lightbulbs with stepped metallic Edison screw bases, glass stem mounts, and coiled tungsten filaments leaning toward each other to form a central intersection lens crowned by radial light-burst ticks. Each bulb holds its side title inside its upper-outer glass lobe and anchors via a shoulder marker and leader to one to three supporting points in its flanking column, while the highlighted intersection lens carries the shared outcome title with a centered callout below for its description.",
-   "usageNote": "Use to synthesize two complementary forces, ideas, capabilities, or perspectives into one shared outcome—such as customer discovery and technical leverage producing a defensible product moat, editorial craft and distribution building durable audience reach, or clinical evidence and workflow fit driving adoption. Areas are schematic and do not encode quantities. Not for proportional set counts, three-set overlaps, timelines, rankings, or sequential processes."
+   "usageNote": "Use to synthesize two complementary forces, ideas, capabilities, or perspectives into one shared outcome—such as customer discovery and technical leverage producing a defensible product moat, editorial craft and distribution building durable audience reach, or clinical evidence and workflow fit driving adoption. Areas are schematic and do not encode quantities. Not for proportional set counts, three-set overlaps, timelines, rankings, or sequential processes.",
+   "width": 958,
+   "height": 583,
+   "bytes": 64673,
+   "sha256": "81d3d7ef8960960b39830e05918cdcdbba4bd4ec3ae4218736446354845dd462",
+   "thumbWidth": 1200,
+   "thumbHeight": 730,
+   "svg": "svg/venn-intersecting-lightbulbs.svg",
+   "thumb": "thumbs/venn-intersecting-lightbulbs.webp",
+   "reviewed": true
   },
   {
    "id": "venn-paired-coverage-reconciliation",
@@ -14889,7 +14961,16 @@
     "comparison"
    ],
    "description": "Two options face each other across a centered spine of attribute chips. Icon headers identify the sides, with short values mirrored toward the spine in aligned card rows.",
-   "usageNote": "Use to contrast exactly two options attribute by attribute, with three to seven attributes that each have a short value on both sides, such as price, speed, or support. Not for three or more options, yes-or-no feature lists, pros and cons, processes, or timelines."
+   "usageNote": "Use to contrast exactly two options attribute by attribute, with three to seven attributes that each have a short value on both sides, such as price, speed, or support. Not for three or more options, yes-or-no feature lists, pros and cons, processes, or timelines.",
+   "width": 634,
+   "height": 475,
+   "bytes": 54516,
+   "sha256": "034526df91257d7446a4268daf0cc7a65c97e155dde8251251e1210d4d8f07f5",
+   "thumbWidth": 1200,
+   "thumbHeight": 899,
+   "svg": "svg/versus-center-spine-mirrored-values.svg",
+   "thumb": "thumbs/versus-center-spine-mirrored-values.webp",
+   "reviewed": true
   },
   {
    "id": "versus-top-icon-tinted-checklist",

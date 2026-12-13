@@ -1,0 +1,36 @@
+{
+ "id": "transformation-two-panels-arrow",
+ "title": "Transformation · two panels joined by an arrow · state summaries",
+ "description": "A starting-state panel on the left and an accent resulting-state panel on the right, each with an icon, a title, and one to four neutral bullet points, joined by an arrow badge.",
+ "usageNote": "Use for one observed or proposed change from one state to another, such as before and after, current and proposed, or old and new, with one to four independent points per side. Preserve proposed status and tradeoffs; the arrow shows change, not confirmed success. Not for contrasting competing options (use a versus design), paired attribute rows, steps in order, or more than two states.",
+ "categories": [
+  "comparison"
+ ],
+ "width": 728,
+ "height": 319,
+ "bytes": 51204,
+ "sha256": "0adf2da45d788b05038bd3f853d5b3ac4dad9929694445993e37f3cdbf41e1bc",
+ "thumbWidth": 1200,
+ "thumbHeight": 526,
+ "upstream": {
+  "sha256": "fe2777a91cda05ec209d71cf2d130f5eccd5483b36349537a829e451c1e9543e",
+  "bytes": 14631,
+  "renderedAt": "2026-12-13T01:14:14.726Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:03:19.705Z",
+  "summary": "Subtitle now opens with Example instead of Illustrative, and the two passive bullets became active voice so each panel reads in parallel; colours were left to the automatic zinc move since contrast already passed.",
+  "changes": {
+   "textLines": 3,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 184810,
+   "docxBytes": 133055,
+   "at": "2026-12-13T16:02:11.779Z"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "chart-firehose-vessel-capacity-overflow",
+ "title": "Capacity overflow chart · projected nozzle per period · stream as wide as the inflow · glass as tall as the capacity, filled to what it absorbs · overflow pool sized by the excess",
+ "description": "One to four periods side by side, each on its own projected tile. A mounted nozzle, sized to its stream, arcs a stream as wide as the period's supplied inflow into a clear projected glass whose height is the period's supplied capacity on one shared scale. The glass fills to the lesser of inflow and capacity; whatever exceeds the capacity spills over the rim as a sheet as wide as the excess, on the stream's scale, into a floor pool whose area is the excess. Each tile front names the period with its inflow, capacity and derived overflow, and a key states the three scales.",
+ "usageNote": "Use when more arrives per period than can be absorbed, and the gap shrinks or grows over time: material delivered against what a new hire absorbs per onboarding week, tickets received against agent capacity, data ingested against processing throughput, leads against sales follow-up, requests against review bandwidth. Inflow and capacity share one unit per period. Not for a single amount split into parts, for strictly ordered priority tiers (use a cascading overflow), or for losses that leak out of a kept amount (use a leaky bucket).",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 1188,
+ "height": 529,
+ "bytes": 235557,
+ "sha256": "bd17d1add61a791c7c7773113c31c01de29396257877d0fcca3eaac88e3ad2b6",
+ "thumbWidth": 1200,
+ "thumbHeight": 534,
+ "upstream": {
+  "sha256": "ecd70ace57a7671d011d4356f45ad0643bc48de12c8797b528942750ab67b6e1",
+  "bytes": 203516,
+  "renderedAt": "2026-12-13T00:43:16.011Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:03:22.424Z",
+  "summary": "Subtitle now starts with Example, heading names the material, and the twelve tile row labels moved from #64748b to #52525b so all text meets 4.5:1 on the panel greys",
+  "changes": {
+   "textLines": 2,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 371706,
+   "docxBytes": 302932,
+   "at": "2026-12-13T16:01:55.728Z"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "timeline-working-day-countdown-calendar",
+ "title": "Working-day deadline · synchronized week plates · calendar comparison",
+ "description": "One receipt starts two service calendars on the same week grid. Numbered tracks count eligible working dates and skip explicitly closed dates.",
+ "usageNote": "Use for a short operational service promise under a supplied Monday-through-Sunday calendar. All weekdays and date exceptions are explicit.",
+ "categories": [
+  "timeline",
+  "comparison"
+ ],
+ "width": 724,
+ "height": 619,
+ "bytes": 127900,
+ "sha256": "14d414ca8bd20caad00a83eec4d5cab0db21893296714e374fdb7c14953bdeaf",
+ "thumbWidth": 1200,
+ "thumbHeight": 1026,
+ "upstream": {
+  "sha256": "a2695ba11f7aa815bae406a139c0868e05571b6626b84da75b27473c55c3310b",
+  "bytes": 100862,
+  "renderedAt": "2026-12-13T01:14:09.414Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:03:19.844Z",
+  "summary": "Subtitle now opens with Example, and the eight dimmed plate numbers moved from slate grey to #52525b so every line clears 4.5:1 after the zinc recolour; audit is clean and slide and page imports render cleanly.",
+  "changes": {
+   "textLines": 1,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 271545,
+   "docxBytes": 209859,
+   "at": "2026-12-13T16:01:43.390Z"
+  }
+ }
+}
