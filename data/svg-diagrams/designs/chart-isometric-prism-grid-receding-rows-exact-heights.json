@@ -1,0 +1,36 @@
+{
+ "id": "chart-isometric-prism-grid-receding-rows-exact-heights",
+ "title": "Chart · isometric prism grid · rows receding in depth · one lane per column · exact heights and values",
+ "description": "Two to four rows by three to six columns (at most twenty crossings) of equal-footprint projected square prisms on one shared plinth: each row stands one step further back in its own color, each column's prisms climb back along a lane named on the plinth's front face, every height is exactly proportional to its value from a common zero, every exact value sits above its prism in a band of its own, row names sit beside the row ends, and a missing crossing is a dashed empty footprint keyed apart from a flat zero tile.",
+ "usageNote": "Use for one nonnegative measure broken down by two short lists, when a solid presentation look suits the slide, such as revenue by region and quarter, cloud spend by team and month, tickets by channel and weekday, orders by store and product line or headcount by office and function. Not for negative amounts, more than four rows, six columns or twenty crossings, several measures per crossing, shares of one whole or precise reading against gridlines; use a heatmap for larger grids.",
+ "categories": [
+  "chart"
+ ],
+ "width": 784,
+ "height": 417,
+ "bytes": 105657,
+ "sha256": "2d1f55a6b1b8c30e30be0312251bd5758bcadf24c47263df4a84a7cdafd170b6",
+ "thumbWidth": 1200,
+ "thumbHeight": 638,
+ "upstream": {
+  "sha256": "85687666208d9ce68ce65237c8a0710f367fe118b49fdedcc10e2b7f321bec42",
+  "bytes": 73641,
+  "renderedAt": "2026-12-13T00:44:16.354Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:35:36.006Z",
+  "summary": "Harmonised neutral greys onto zinc, keeping the plinth top (#f4f4f5), front/left (#e4e4e7), and right (#d4d4d8) faces distinct, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 0,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 180715,
+   "docxBytes": 128930,
+   "at": "2026-12-13T21:34:29.088Z"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "process-tilted-ring-sequence",
+ "title": "Process · row of tilted hollow rings · overlapping projected cylinders · numbered faces · text alternating below and above",
+ "description": "Three to six equal thick hollow rings in a row, each a projected cylinder turned toward the right of the viewer and turning less as the row goes on: its outer wall shaded round its curve, its face carrying the step number, and its bore seen through the opening, with the lens straight through both openings left open so the next ring shows behind. Each ring stands wholly in front of the next, so its face covers the next ring's outer wall. Each step's title and description sit alternately below and above its ring on a short leader.",
+ "usageNote": "Use for three to six steps that follow one another in order: onboarding journeys, implementation phases, sales or hiring processes, product launch plans, service delivery. Equal rings show order only, never duration, size or effort. Not for cycles, branching flows, dated timelines or quantities.",
+ "categories": [
+  "process"
+ ],
+ "width": 666,
+ "height": 549,
+ "bytes": 258161,
+ "sha256": "60d7ae3b3ae8eeb0698e75633183f292af9804e1521d81b114efcfad8e9d5a4d",
+ "thumbWidth": 1200,
+ "thumbHeight": 989,
+ "upstream": {
+  "sha256": "9d6292b72389dde43d131805ace45d25578f8c60b00836490764598a5091d12d",
+  "bytes": 227021,
+  "renderedAt": "2026-12-13T01:08:23.178Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:36:53.407Z",
+  "summary": "Moved neutral greys onto the zinc ramp and widened the embedded font; kept the existing copy and blue ring scale.",
+  "changes": {
+   "textLines": 0,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 340865,
+   "docxBytes": 285418,
+   "at": "2026-12-13T21:35:58.396Z"
+  }
+ }
+}

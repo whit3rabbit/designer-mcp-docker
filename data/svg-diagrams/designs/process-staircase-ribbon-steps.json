@@ -1,0 +1,36 @@
+{
+ "id": "process-staircase-ribbon-steps",
+ "title": "Process · ascending rounded staircase ribbon · numbered bends · curved turn arrows",
+ "description": "Three to six stacked horizontal ribbon bars linked by alternating semicircular switchback bends with shaded inner fold pockets, bold step numbers, curved directional turn arrows, and concise stage titles and descriptions.",
+ "usageNote": "Use for an ascending three-to-six step progression, maturity climb, rollout roadmap, or phased workflow where each stage builds on the previous one. Not for branching flows, parallel tracks, or quantitative charts.",
+ "categories": [
+  "process"
+ ],
+ "width": 638,
+ "height": 607,
+ "bytes": 53689,
+ "sha256": "c66f08b78aa10450e7f46009c1180e68273e77ef8e85c21b4053fbba0c2dd5f8",
+ "thumbWidth": 1200,
+ "thumbHeight": 1142,
+ "upstream": {
+  "sha256": "e7c1e6adf71039ae7532818f24da5f7fe7139387205c07f4af2afba4ccc43d90",
+  "bytes": 21741,
+  "renderedAt": "2026-12-13T01:07:24.033Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:36:33.897Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, balanced the wrapped step 02 and 04 descriptions to remove orphaned words, and darkened low-contrast labels on steps 02, 03, and 05.",
+  "changes": {
+   "textLines": 5,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 271839,
+   "docxBytes": 213983,
+   "at": "2026-12-13T21:34:54.034Z"
+  }
+ }
+}

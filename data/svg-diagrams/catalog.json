@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 127
+   "baked": 129
   },
   {
    "id": "table",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 136
+   "baked": 139
   },
   {
    "id": "funnel",
@@ -48,7 +48,7 @@
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 66
+   "baked": 67
   },
   {
    "id": "flowchart",
@@ -96,7 +96,7 @@
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 30
+   "baked": 31
   },
   {
    "id": "swot",
@@ -114,7 +114,7 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 42
+   "baked": 43
   },
   {
    "id": "stats",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 121
+   "baked": 125
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 128
+   "baked": 129
   }
  ],
  "total": 1073,
- "baked": 671,
+ "baked": 679,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -2715,7 +2715,16 @@
     "matrix"
    ],
    "description": "A square slab with real thickness, seen from the front and above, carries a light grid for two named axes, its x axis written along the slab's front edge and its y axis beside its left edge. Three to eight named weights stand on it as solid discs at their supplied positions, each disc's area to scale with its amount and labelled with its name and amount. The derived weighted centre is a ring on the plate with a pole rising to a bold marker, on the same vertical as the pin beneath the plate it balances on; an optional earlier centre shows as a dashed ring with an arrow to today's.",
-   "usageNote": "Use to show where a mix's centre of gravity sits on two dimensions and how it moved: revenue across price tier and customer type, headcount across regions placed by direction, a customer base across company size and industry, a portfolio across maturity and margin. Positions are supplied on a 0 to 100 scale per axis. Not for time series, negative amounts, more than eight weights, or weights so close that their discs cannot stand apart."
+   "usageNote": "Use to show where a mix's centre of gravity sits on two dimensions and how it moved: revenue across price tier and customer type, headcount across regions placed by direction, a customer base across company size and industry, a portfolio across maturity and margin. Positions are supplied on a 0 to 100 scale per axis. Not for time series, negative amounts, more than eight weights, or weights so close that their discs cannot stand apart.",
+   "width": 848,
+   "height": 625,
+   "bytes": 207554,
+   "sha256": "2fd3108ffffdc9ea2980ce1384f1ada2e92619555ffb473c16aa0af1240de24e",
+   "thumbWidth": 1200,
+   "thumbHeight": 885,
+   "svg": "svg/chart-isometric-plate-weights-centroid-drift.svg",
+   "thumb": "thumbs/chart-isometric-plate-weights-centroid-drift.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-price-quantity-revenue-change-areas",
@@ -2762,7 +2771,16 @@
     "chart"
    ],
    "description": "Two to four rows by three to six columns (at most twenty crossings) of equal-footprint projected square prisms on one shared plinth: each row stands one step further back in its own color, each column's prisms climb back along a lane named on the plinth's front face, every height is exactly proportional to its value from a common zero, every exact value sits above its prism in a band of its own, row names sit beside the row ends, and a missing crossing is a dashed empty footprint keyed apart from a flat zero tile.",
-   "usageNote": "Use for one nonnegative measure broken down by two short lists, when a solid presentation look suits the slide, such as revenue by region and quarter, cloud spend by team and month, tickets by channel and weekday, orders by store and product line or headcount by office and function. Not for negative amounts, more than four rows, six columns or twenty crossings, several measures per crossing, shares of one whole or precise reading against gridlines; use a heatmap for larger grids."
+   "usageNote": "Use for one nonnegative measure broken down by two short lists, when a solid presentation look suits the slide, such as revenue by region and quarter, cloud spend by team and month, tickets by channel and weekday, orders by store and product line or headcount by office and function. Not for negative amounts, more than four rows, six columns or twenty crossings, several measures per crossing, shares of one whole or precise reading against gridlines; use a heatmap for larger grids.",
+   "width": 784,
+   "height": 417,
+   "bytes": 105657,
+   "sha256": "2d1f55a6b1b8c30e30be0312251bd5758bcadf24c47263df4a84a7cdafd170b6",
+   "thumbWidth": 1200,
+   "thumbHeight": 638,
+   "svg": "svg/chart-isometric-prism-grid-receding-rows-exact-heights.svg",
+   "thumb": "thumbs/chart-isometric-prism-grid-receding-rows-exact-heights.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-proportional-area-discs-exact-values",
@@ -2772,7 +2790,16 @@
     "comparison"
    ],
    "description": "Three to seven projected low discs of one uniform height stand side by side in one row on a shared plinth, their front edges on one line; each disc's top area is exactly proportional to its amount, the exact value sits upright above its top, its name on the plinth's front face below, and a note under the plinth names the measure and states that areas are to scale and height carries no data.",
-   "usageNote": "Use for one positive measure across independent peers whose amounts span a wide range, where columns would flatten the small ones: market size by segment, revenue by country, users by platform, spend by department, deal value by account. Not for nested subsets of one total, shares that must add up to a whole, zero or negative amounts, time series, more than seven items or reading precise differences between close values."
+   "usageNote": "Use for one positive measure across independent peers whose amounts span a wide range, where columns would flatten the small ones: market size by segment, revenue by country, users by platform, spend by department, deal value by account. Not for nested subsets of one total, shares that must add up to a whole, zero or negative amounts, time series, more than seven items or reading precise differences between close values.",
+   "width": 808,
+   "height": 355,
+   "bytes": 154085,
+   "sha256": "dbe01e8708f8a0839cb8402f6e098740818bed9a2597428d23c6ec6d61c5a138",
+   "thumbWidth": 1200,
+   "thumbHeight": 527,
+   "svg": "svg/chart-isometric-proportional-area-discs-exact-values.svg",
+   "thumb": "thumbs/chart-isometric-proportional-area-discs-exact-values.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-raised-prisms-sunken-wells-zero-plinth",
@@ -2910,7 +2937,16 @@
     "comparison"
    ],
    "description": "Two separate shallow rings compare the same two to six categories. Exact totals occupy the openings and an aligned ledger preserves every count and within-ring share.",
-   "usageNote": "Acquisition mix, service demand or a budget composition across two supplied groups or periods. Equal ring size compares composition, not absolute totals; counts remain explicit. Not a nesting or overlap model."
+   "usageNote": "Acquisition mix, service demand or a budget composition across two supplied groups or periods. Equal ring size compares composition, not absolute totals; counts remain explicit. Not a nesting or overlap model.",
+   "width": 928,
+   "height": 555,
+   "bytes": 127208,
+   "sha256": "6fd815d13c71f801f88f4983d34c2a105b90c73d217902b942b33c273a34acff",
+   "thumbWidth": 1200,
+   "thumbHeight": 718,
+   "svg": "svg/chart-isometric-twin-donuts-aligned-category-ledger.svg",
+   "thumb": "thumbs/chart-isometric-twin-donuts-aligned-category-ledger.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-unit-cube-stacks-exact-counts",
@@ -9422,7 +9458,16 @@
     "framework"
    ],
    "description": "A hot air balloon whose round envelope is divided into three to six curved vertical gores, lit from the upper left and narrowing to the mouth, over a skirt, ropes, a burner and a woven basket. Each gore holds one item's icon badge, and a leader runs from it past the envelope to the item's title and description, half the items on each side. An optional short goal sits on a plate on the basket.",
-   "usageNote": "Use for three to six peer drivers that together lift one goal or outcome: growth levers, success factors, team strengths, funding sources, campaign pillars. Order runs down the left side, then the right; which gore holds an item implies no rank or size. Not for processes, quantities, hierarchies or comparisons."
+   "usageNote": "Use for three to six peer drivers that together lift one goal or outcome: growth levers, success factors, team strengths, funding sources, campaign pillars. Order runs down the left side, then the right; which gore holds an item implies no rank or size. Not for processes, quantities, hierarchies or comparisons.",
+   "width": 894,
+   "height": 691,
+   "bytes": 87889,
+   "sha256": "cc5c431c555647a87162992004e6872de4cd96dd08c9e74d7bbbbcb0c741bf63",
+   "thumbWidth": 1200,
+   "thumbHeight": 928,
+   "svg": "svg/hub-hot-air-balloon-gores.svg",
+   "thumb": "thumbs/hub-hot-air-balloon-gores.webp",
+   "reviewed": true
   },
   {
    "id": "hub-interlocking-puzzle-star",
@@ -13657,7 +13702,16 @@
     "process"
    ],
    "description": "Three to six stacked horizontal ribbon bars linked by alternating semicircular switchback bends with shaded inner fold pockets, bold step numbers, curved directional turn arrows, and concise stage titles and descriptions.",
-   "usageNote": "Use for an ascending three-to-six step progression, maturity climb, rollout roadmap, or phased workflow where each stage builds on the previous one. Not for branching flows, parallel tracks, or quantitative charts."
+   "usageNote": "Use for an ascending three-to-six step progression, maturity climb, rollout roadmap, or phased workflow where each stage builds on the previous one. Not for branching flows, parallel tracks, or quantitative charts.",
+   "width": 638,
+   "height": 607,
+   "bytes": 53689,
+   "sha256": "c66f08b78aa10450e7f46009c1180e68273e77ef8e85c21b4053fbba0c2dd5f8",
+   "thumbWidth": 1200,
+   "thumbHeight": 1142,
+   "svg": "svg/process-staircase-ribbon-steps.svg",
+   "thumb": "thumbs/process-staircase-ribbon-steps.webp",
+   "reviewed": true
   },
   {
    "id": "process-standing-arch-row",
@@ -13695,7 +13749,16 @@
     "cycle"
    ],
    "description": "A diagonal rising chain of three to five double-looped clover ribbon units with orthogonal over-and-under cross-arms, upper-left icon medallions, lower-right step indices, and flanking callout cards linked by non-crossing horizontal leaders.",
-   "usageNote": "Use for three to five linked operating stages, quarterly cadences, or ascending iterative workflows where each phase connects tightly to the next along a rising diagonal spine. Works across OKR operating cadences, agile release cycles, consulting engagements, and onboarding progressions. Not for branching decisions, hierarchical trees, or quantitative comparisons."
+   "usageNote": "Use for three to five linked operating stages, quarterly cadences, or ascending iterative workflows where each phase connects tightly to the next along a rising diagonal spine. Works across OKR operating cadences, agile release cycles, consulting engagements, and onboarding progressions. Not for branching decisions, hierarchical trees, or quantitative comparisons.",
+   "width": 995,
+   "height": 509,
+   "bytes": 60623,
+   "sha256": "ed0cb755e2dbfd90fe08546ff6926e4464a18d012922a2ae273f8a5ecb77beee",
+   "thumbWidth": 1200,
+   "thumbHeight": 614,
+   "svg": "svg/process-stepped-clover-loops.svg",
+   "thumb": "thumbs/process-stepped-clover-loops.webp",
+   "reviewed": true
   },
   {
    "id": "process-sweeping-arrow-owned-stage-bands",
@@ -13741,7 +13804,16 @@
     "process"
    ],
    "description": "Three to six equal thick hollow rings in a row, each a projected cylinder turned toward the right of the viewer and turning less as the row goes on: its outer wall shaded round its curve, its face carrying the step number, and its bore seen through the opening, with the lens straight through both openings left open so the next ring shows behind. Each ring stands wholly in front of the next, so its face covers the next ring's outer wall. Each step's title and description sit alternately below and above its ring on a short leader.",
-   "usageNote": "Use for three to six steps that follow one another in order: onboarding journeys, implementation phases, sales or hiring processes, product launch plans, service delivery. Equal rings show order only, never duration, size or effort. Not for cycles, branching flows, dated timelines or quantities."
+   "usageNote": "Use for three to six steps that follow one another in order: onboarding journeys, implementation phases, sales or hiring processes, product launch plans, service delivery. Equal rings show order only, never duration, size or effort. Not for cycles, branching flows, dated timelines or quantities.",
+   "width": 666,
+   "height": 549,
+   "bytes": 258161,
+   "sha256": "60d7ae3b3ae8eeb0698e75633183f292af9804e1521d81b114efcfad8e9d5a4d",
+   "thumbWidth": 1200,
+   "thumbHeight": 989,
+   "svg": "svg/process-tilted-ring-sequence.svg",
+   "thumb": "thumbs/process-tilted-ring-sequence.webp",
+   "reviewed": true
   },
   {
    "id": "process-triangular-prism-steps",

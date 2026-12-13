@@ -1,0 +1,37 @@
+{
+ "id": "chart-isometric-plate-weights-centroid-drift",
+ "title": "Chart · projected square plate on a two-axis grid · solid discs at supplied positions, area to scale · derived weighted centre on a pole over the pin the plate balances on · optional drift from an earlier centre",
+ "description": "A square slab with real thickness, seen from the front and above, carries a light grid for two named axes, its x axis written along the slab's front edge and its y axis beside its left edge. Three to eight named weights stand on it as solid discs at their supplied positions, each disc's area to scale with its amount and labelled with its name and amount. The derived weighted centre is a ring on the plate with a pole rising to a bold marker, on the same vertical as the pin beneath the plate it balances on; an optional earlier centre shows as a dashed ring with an arrow to today's.",
+ "usageNote": "Use to show where a mix's centre of gravity sits on two dimensions and how it moved: revenue across price tier and customer type, headcount across regions placed by direction, a customer base across company size and industry, a portfolio across maturity and margin. Positions are supplied on a 0 to 100 scale per axis. Not for time series, negative amounts, more than eight weights, or weights so close that their discs cannot stand apart.",
+ "categories": [
+  "chart",
+  "matrix"
+ ],
+ "width": 848,
+ "height": 625,
+ "bytes": 207554,
+ "sha256": "2fd3108ffffdc9ea2980ce1384f1ada2e92619555ffb473c16aa0af1240de24e",
+ "thumbWidth": 1200,
+ "thumbHeight": 885,
+ "upstream": {
+  "sha256": "bb20f63bc91b21b6b1099a526cd6158354b2639ec23ced13b1c1ca0c04d373e4",
+  "bytes": 178370,
+  "renderedAt": "2026-12-13T00:44:14.298Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:35:27.117Z",
+  "summary": "Harmonised greys onto zinc while keeping the front slab bevel distinct at #e4e4e7, moved disc sides from #326cec to #2563eb, nudged the 2022 centre label down 6px to clear Small business, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 0,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 334867,
+   "docxBytes": 270178,
+   "at": "2026-12-13T21:34:31.884Z"
+  }
+ }
+}
