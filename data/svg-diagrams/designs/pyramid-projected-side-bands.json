@@ -1,0 +1,36 @@
+{
+ "id": "pyramid-projected-side-bands",
+ "title": "Pyramid · projected side fan · slanted crease ridge · stepped rounded ribbon banners · numbered tiers · right icons",
+ "description": "A 3D projected side-view pyramid whose three to six stacked layers fan out from a shared bottom-left vanishing apex along a single slanted crease ridge, then fold horizontally rightward into stepped ribbon banners with semicircular right end-caps. Each bright lit fan wedge carries a bold two-digit tier numeral aligned along the crease, while its darker shaded horizontal banner holds the tier title, optional concise description, and a right-end icon.",
+ "usageNote": "Use for three to six ordered tiers, layers, or progressive stages read top to bottom: defense-in-depth security layers, a strategic planning cascade, a customer value ladder, or a product capability stack. Fan wedge areas and horizontal steps are schematic, never quantities or proportions. Not for numeric data, cycles, branching trees, or more than six layers.",
+ "categories": [
+  "pyramid"
+ ],
+ "width": 880,
+ "height": 659,
+ "bytes": 56962,
+ "sha256": "8597ab077b62c963741e00d7f527fdeed7427ee62038ef042b5dd183b8688294",
+ "thumbWidth": 1200,
+ "thumbHeight": 899,
+ "upstream": {
+  "sha256": "4aac00e4fd1af8e1bb7f8a729e8bb3cdeb85750c8f5a52a98f13954ba94d9500",
+  "bytes": 27446,
+  "renderedAt": "2026-12-13T01:09:30.356Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:47:16.646Z",
+  "summary": "Rewrapped four tier descriptions so line breaks fall on phrase boundaries with balanced lines; greys moved to zinc automatically and the blue scale is untouched.",
+  "changes": {
+   "textLines": 8,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 420144,
+   "docxBytes": 346298,
+   "at": "2026-12-13T13:44:12.764Z"
+  }
+ }
+}

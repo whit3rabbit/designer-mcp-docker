@@ -1,0 +1,37 @@
+{
+ "id": "cycle-entry-rail-phase-ring",
+ "title": "Cycle · one-time entry rail · recurring phase ring",
+ "description": "A one-time entry rail flows into a separate recurring ring, preserving the distinction between setup and repeated work.",
+ "usageNote": "For service setup and delivery, customer activation and use, or community onboarding and participation. Entry steps occur once; only the ring repeats. Geometry does not encode time or completion.",
+ "categories": [
+  "cycle",
+  "process"
+ ],
+ "width": 823,
+ "height": 538,
+ "bytes": 52357,
+ "sha256": "a9645d1318770ae18a16c003a780ac566080284951254d48e3481f6b3cd2ead2",
+ "thumbWidth": 1200,
+ "thumbHeight": 784,
+ "upstream": {
+  "sha256": "2894c8022f60f36098a6c0f3cffa8014c0bbbb59855735ba10ddfa0def324f2a",
+  "bytes": 16302,
+  "renderedAt": "2026-12-13T00:49:18.035Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:04:09.129Z",
+  "summary": "Rebalanced the Deliver and Learn captions to end on two-word lines instead of single-word orphans; greys moved to the zinc ramp automatically, no colour edits needed",
+  "changes": {
+   "textLines": 3,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 257698,
+   "docxBytes": 202405,
+   "at": "2026-12-13T14:01:46.406Z"
+  }
+ }
+}

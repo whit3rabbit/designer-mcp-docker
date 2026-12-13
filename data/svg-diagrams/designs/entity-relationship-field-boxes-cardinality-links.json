@@ -1,0 +1,36 @@
+{
+ "id": "entity-relationship-field-boxes-cardinality-links",
+ "title": "Entity relationship · field boxes · key tags · crow's-foot cardinality links",
+ "description": "Two to eight entity boxes listing their fields with optional data types and primary or foreign key tags, arranged downward and joined by routed relationship links that end in crow's-foot symbols for how many records relate, each link optionally labeled.",
+ "usageNote": "Use for a data model, such as the tables of a shop, a booking system, or a school database, where each entity lists its fields and each relationship states how many relate to how many. Not for services calling each other (use the dependency graph), a hierarchy, processes, or comparisons, and not for an entity related to itself.",
+ "categories": [
+  "architecture"
+ ],
+ "width": 500,
+ "height": 724,
+ "bytes": 56937,
+ "sha256": "c045c9352834fa9e64e25a03722f02415d96f0cba1c5da398a9a707144c5ed02",
+ "thumbWidth": 1200,
+ "thumbHeight": 1738,
+ "upstream": {
+  "sha256": "e25d6d6382f8af1f776b42ead06c008e0593c6c838326af33559850df5735771",
+  "bytes": 19137,
+  "renderedAt": "2026-12-13T00:50:32.574Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:00:57.266Z",
+  "summary": "Snapped the PK and FK badge pair onto the accent ramp (#234fad text to #1e40af, #e5ecfd tint to #dbeafe) alongside the automatic zinc grey move; wording already consistent, so no text changed and the audit stays clean.",
+  "changes": {
+   "textLines": 0,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 202463,
+   "docxBytes": 135580,
+   "at": "2026-12-13T13:57:28.069Z"
+  }
+ }
+}

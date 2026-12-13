@@ -1,0 +1,37 @@
+{
+ "id": "status-split-flap-departure-board",
+ "title": "Status board · split-flap departure board in a solid housing · one character per hinged flap · status flaps tinted by tone · optional as-of clock",
+ "description": "Four to ten entries on a split-flap departure board: a projected solid housing whose front holds one row per entry, its planned date, name and owner each spelled one character per hinged flap tile and its status on a whole-word flap tinted by status (on time, boarding, departed, delayed by a supplied amount, cancelled). An optional clock on a stem above the housing shows the supplied as-of time with exact hands.",
+ "usageNote": "Use for a status snapshot of dated items people track like departures: a release train, project launches, product drops, migration cutovers, campaign go-lives or event schedules, each with a short owner code. Rows keep the supplied order and show order only, never duration. Not for long names or descriptions, progress percentages, dependencies or more than ten items.",
+ "categories": [
+  "table",
+  "roadmap"
+ ],
+ "width": 904,
+ "height": 537,
+ "bytes": 119791,
+ "sha256": "e3205a5dab912097c0aef6e96ed1b09b1c7f2243f166c3d64a66f99ffa459026",
+ "thumbWidth": 1200,
+ "thumbHeight": 713,
+ "upstream": {
+  "sha256": "c69326b1b0bfdc27bbc93587a622fc8aeb63b81dac987f0d29b221a8b8a3f757",
+  "bytes": 90353,
+  "renderedAt": "2026-12-13T01:11:23.378Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:05:48.705Z",
+  "summary": "Marked the fictional board in the subtitle, turned the On time badge text white, and lightened the delayed badge hinge seam to the caution family darker step so every status label meets contrast",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 261670,
+   "docxBytes": 186066,
+   "at": "2026-12-13T13:56:12.327Z"
+  }
+ }
+}

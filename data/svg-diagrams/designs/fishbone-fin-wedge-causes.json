@@ -1,0 +1,36 @@
+{
+ "id": "fishbone-fin-wedge-causes",
+ "title": "Fishbone · sculpted spine and head · rounded fin-wedge categories · diagonal dot-anchored causes",
+ "description": "A cause-and-effect fishbone with a continuous filleted dark spine, vertical tail fin, and rounded triangular head holding the effect; two to six bold rounded right-triangle category fin wedges sit above and below the spine with oversized numerals and category names, and zero to three dot-anchored cause callouts stagger cleanly along each fin's diagonal hypotenuse.",
+ "usageNote": "Use to organize supplied or explicitly brainstormed causes of one outcome across two to six categories, such as onboarding delays, checkout drop-off, recurring defects, or release bottlenecks, when each cause benefits from both a short heading and a brief explanation. Empty categories remain open; supplied causes may appear in multiple categories. Fin sizes are schematic and imply no ranking or root cause. Not for counted quantitative attribution, timelines, or branching workflows.",
+ "categories": [
+  "tree"
+ ],
+ "width": 1086,
+ "height": 543,
+ "bytes": 62752,
+ "sha256": "60be8bfcac10383d9484777122615a8771d9dfeabf3d9b2d9e5b634da3fd0d07",
+ "thumbWidth": 1200,
+ "thumbHeight": 600,
+ "upstream": {
+  "sha256": "27eb4d3bc183a18af18011f88ad0baa6b2170d4584771d14fd74aecd684236ad",
+  "bytes": 33920,
+  "renderedAt": "2026-12-13T00:51:16.994Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:06:37.310Z",
+  "summary": "Dropped the heading hedge, marked the data as an example in the subtitle, rebalanced eight wrapped labels to remove orphaned last-line words, and unified Bespoke to Custom; greys moved to zinc automatically.",
+  "changes": {
+   "textLines": 20,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 437633,
+   "docxBytes": 373183,
+   "at": "2026-12-13T14:03:51.669Z"
+  }
+ }
+}

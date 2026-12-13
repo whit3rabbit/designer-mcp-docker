@@ -1,0 +1,38 @@
+{
+ "id": "comparison-perspective-hexagon-carousel",
+ "title": "Comparison · 3D perspective hexagon carousel · hero focal card · flanking peers · receding depth ring",
+ "description": "A 3D perspective circular carousel of rounded flat-top hexagonal plates: one large bright hero hexagon centered in the foreground, flanked by two mid-depth peer hexagons carrying icons, titles, and descriptions, with six progressively smaller, darker-shaded background hexagons curving smoothly behind on both sides to complete the carousel ring with crisp border strokes and clipped overlap cast shadows.",
+ "usageNote": "Suits focal-point showcases, three-pillar frameworks, featured-option comparisons, or product capability spotlights where one primary hero concept takes center stage flanked by two complementary peers: core platform pillars, featured plan spotlight, strategic centerpiece with supporting enablers, or key initiative overview. Not for quantitative charts, timelines, or lists of more than three foreground items.",
+ "categories": [
+  "comparison",
+  "cards",
+  "framework"
+ ],
+ "width": 802,
+ "height": 483,
+ "bytes": 64100,
+ "sha256": "6b844f5770cde4d2f7cca021c3443df153b666092142f4be89e012e575252ad0",
+ "thumbWidth": 1200,
+ "thumbHeight": 723,
+ "upstream": {
+  "sha256": "036adb170a4826d4ebfe326e1b9bd0463348a0d96f9c93b674273b142f4b4e46",
+  "bytes": 31354,
+  "renderedAt": "2026-12-13T00:48:16.773Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:06:50.823Z",
+  "summary": "Removed the parenthetical hedge from the heading, marked the subtitle as example data and aligned its terms, made the hero description parallel with its siblings, and nudged the hero title and description down inside the plate so the title clears 4.5:1 on the gradient.",
+  "changes": {
+   "textLines": 6,
+   "colors": 3
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 323269,
+   "docxBytes": 273258,
+   "at": "2026-12-13T14:05:11.869Z"
+  }
+ }
+}

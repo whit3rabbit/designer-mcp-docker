@@ -1,0 +1,37 @@
+{
+ "id": "dependency-matrix-same-order-rows-columns",
+ "title": "Dependency matrix · same-order rows and columns · directed marks",
+ "description": "A square matrix of supplied directed dependencies with an explicit row-depends-on-column key.",
+ "usageNote": "Use for dense binary dependencies including cycles and reciprocal edges. Unlike the published dependency graph, every crossing has a stable cell. Does not infer transitive closure, independence or dependency weights.",
+ "categories": [
+  "table",
+  "architecture"
+ ],
+ "width": 500,
+ "height": 366,
+ "bytes": 51742,
+ "sha256": "ac97f985faed3ac8a3b200282513300209a261dfb364f51fa40d0295a5c5846c",
+ "thumbWidth": 1200,
+ "thumbHeight": 879,
+ "upstream": {
+  "sha256": "4e76581d21ee92c3d9f23c7e8ae86066ab019331b81ad5305f60e6fa87bce272",
+  "bytes": 16241,
+  "renderedAt": "2026-12-12T22:21:41.302Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:03:39.178Z",
+  "summary": "Renamed the heading to Example service dependencies and rewrapped the legend so it breaks at sentence boundaries; greys moved to zinc automatically, audit stayed clean.",
+  "changes": {
+   "textLines": 3,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 160418,
+   "docxBytes": 108879,
+   "at": "2026-12-13T13:56:20.493Z"
+  }
+ }
+}

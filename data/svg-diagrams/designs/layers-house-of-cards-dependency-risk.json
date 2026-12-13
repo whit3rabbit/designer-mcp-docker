@@ -1,0 +1,37 @@
+{
+ "id": "layers-house-of-cards-dependency-risk",
+ "title": "Layers · house of cards of leaning card pairs · flat cards bridging each level · fragile card and everything resting on it marked at risk · numbered side labels",
+ "description": "Three to ten components drawn as a projected house of cards: each component is a leaning pair of thin cards with real thickness, the base pairs standing on the floor and every pair above standing on a flat card that bridges the two neighbouring pairs it rests on. One fragile pair is drawn in the negative tone and every pair resting on it, directly or through others, in the warning tone, with a key. Each pair carries a number in its opening, matched to a name and description in columns beside the house.",
+ "usageNote": "Use to show what stacks on what and what falls if one piece fails: services on shared infrastructure, a plan on its assumptions, revenue on a few customers, a team on key people, leverage on borrowed money. Each component rests on exactly two neighbours below, at most four levels. Not for quantities, many-to-many dependency graphs, sequences or org charts.",
+ "categories": [
+  "layers",
+  "architecture"
+ ],
+ "width": 1096,
+ "height": 567,
+ "bytes": 110432,
+ "sha256": "74b5b90a7ed3d4f24c29f7b3216e85a9d56098d09c7374b8e25fe0eca0da45ad",
+ "thumbWidth": 1200,
+ "thumbHeight": 621,
+ "upstream": {
+  "sha256": "c7832616ef4823815853b7c476d5fd178cf32e72ad5bf3a2b7d0bdf761e23ff0",
+  "bytes": 80948,
+  "renderedAt": "2026-12-13T00:57:41.774Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:02:43.808Z",
+  "summary": "Rewrapped six side descriptions so no line ends in an orphaned word and both lines balance; greys moved onto the zinc ramp automatically, with no colour or contrast changes needed.",
+  "changes": {
+   "textLines": 12,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 415012,
+   "docxBytes": 358126,
+   "at": "2026-12-13T13:58:05.173Z"
+  }
+ }
+}

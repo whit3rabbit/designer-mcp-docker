@@ -1,0 +1,36 @@
+{
+ "id": "family-tree-hourglass-focus-couple",
+ "title": "Family tree · hourglass around one couple · ancestors converging above · descendants fanning below",
+ "description": "A family centred on one couple in a highlighted middle band: each partner's parents and grandparents sit above on that partner's side, their lines converging on the couple, and the couple's children and grandchildren fan out below beside their partners. Couples are tinted capsules of round initials avatars that shrink with distance from the centre. Supplied living or deceased status is shown independently of any unknown year.",
+ "usageNote": "Use when one couple joins two family lines: a wedding or anniversary tree, a family history centred on one generation, a genealogy summary for two sides of a family. Not for one person's ancestry alone, wide families with aunts, uncles and cousins, remarriages, or organisations.",
+ "categories": [
+  "tree"
+ ],
+ "width": 868,
+ "height": 872,
+ "bytes": 68402,
+ "sha256": "fd49cfe01bf8efbf362e570e56ca4ddd8474eeaec688c1e083fe96cf96e221ff",
+ "thumbWidth": 1200,
+ "thumbHeight": 1205,
+ "upstream": {
+  "sha256": "784fe43c617672546b143ff1e29d9e5dbde072cd1a5c608d7b92b1b83b770415",
+  "bytes": 38732,
+  "renderedAt": "2026-12-13T00:50:41.510Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:03:32.930Z",
+  "summary": "Subtitle now begins with Example instead of Illustrative, and the initials avatars moved from the near-miss blue 184099 to the accent-family 1e40af alongside the automatic zinc recolour; the diagram itself needed no wording or layout fixes.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 304032,
+   "docxBytes": 242703,
+   "at": "2026-12-13T13:56:06.430Z"
+  }
+ }
+}

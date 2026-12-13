@@ -1,0 +1,36 @@
+{
+ "id": "fishbone-skeleton-curved-ribs",
+ "title": "Fishbone · fish skeleton · effect in the head · categories on curved tapering ribs · causes on barbs",
+ "description": "A fish skeleton whose head holds the effect: a spine of vertebrae tapering from the head to a rayed tail fin, with two to six categories named at the tips of curved, tapering ribs that sweep back above and below it, and zero to four causes listed beside each rib, each joined to it by a fine barb.",
+ "usageNote": "Use to organize supplied or explicitly brainstormed possible causes of one problem or outcome, such as late releases, a recurring defect or customer churn, with two to six categories and zero to four causes per category. Empty categories remain open; supplied causes may belong to multiple categories. Rib length and position are schematic: no cause is ranked or proven by them. Not for multi-level chains of subcauses, hierarchies, taxonomies, processes, timelines, or comparisons.",
+ "categories": [
+  "tree"
+ ],
+ "width": 1016,
+ "height": 513,
+ "bytes": 67077,
+ "sha256": "41bb52e713d38b1c99601a188842ad2fa465c6789c17d8a4c279c15f4661e98e",
+ "thumbWidth": 1200,
+ "thumbHeight": 606,
+ "upstream": {
+  "sha256": "c8c426faadcfa95fc815d2bd5a388c28b5c49e8b4d19ff03f0b57a86038fc322",
+  "bytes": 32801,
+  "renderedAt": "2026-12-13T00:51:18.049Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:05:17.741Z",
+  "summary": "Subtitle now begins with Example, head caption rewrapped to two balanced lines and recoloured for contrast, greys moved to the zinc ramp; audit is clean.",
+  "changes": {
+   "textLines": 3,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 309595,
+   "docxBytes": 250301,
+   "at": "2026-12-13T14:03:28.342Z"
+  }
+ }
+}

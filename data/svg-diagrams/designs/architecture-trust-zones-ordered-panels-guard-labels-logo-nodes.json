@@ -1,0 +1,36 @@
+{
+ "id": "architecture-trust-zones-ordered-panels-guard-labels-logo-nodes",
+ "title": "Architecture · trust zones ordered left to right · guard labels on crossings · logo node cards",
+ "description": "Component cards in zones ordered from least to most trusted, the panels deepening in tint along that order, with directed links between components and each crossing from one zone to the next labeled with the control that guards it.",
+ "usageNote": "Use for security reviews, threat-model data-flow diagrams at the zone level, and network segmentation: two to five zones from least to most trusted (such as internet, DMZ, internal network, restricted data) with two to fourteen components and the control on each crossing (WAF, mTLS, API key, VPN, firewall rule). Not for cloud account or VPC containment (use the grouped panels or nested containers designs), data pipelines, process flows, org charts, or comparisons.",
+ "categories": [
+  "architecture"
+ ],
+ "width": 1426,
+ "height": 367,
+ "bytes": 67966,
+ "sha256": "02d758cfca865cb4450bced68d0f251e178e76b1f2f65de7e83649410757b535",
+ "thumbWidth": 1200,
+ "thumbHeight": 309,
+ "upstream": {
+  "sha256": "eeae029a51b613751fcdc772dc14f59e896008a5386c853f0c8a27b20a9e3fe1",
+  "bytes": 32935,
+  "renderedAt": "2026-12-13T00:41:24.700Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:48:30.264Z",
+  "summary": "Made the eight card subtitles read as one noun-phrase family (TLS termination, Key validation) and pinned the lightest zone tint so the four trust-zone panels keep deepening in blue left to right while greys moved to zinc.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 219251,
+   "docxBytes": 161796,
+   "at": "2026-12-13T13:46:14.913Z"
+  }
+ }
+}

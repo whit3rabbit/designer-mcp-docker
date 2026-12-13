@@ -1,0 +1,37 @@
+{
+ "id": "cycle-folded-aperture-square",
+ "title": "Cycle · origami folded aperture square · bevel-linked corner cards",
+ "description": "Four origami-folded trapezoidal bands pinwheeling clockwise around a central square aperture with 45-degree mitered outer bevels, tucked inner fold-shadow wedges, centered face icons, and four bevel-linked corner detail cards.",
+ "usageNote": "Suits four-stage continuous cycles and iterative loops where each phase folds seamlessly into the next, such as quarterly planning cycles, PDCA improvement loops, product discovery-delivery cadences, incident review loops, or brand-growth flywheels. Fixed at four stages; not for linear processes with variable step counts or quantitative charts.",
+ "categories": [
+  "cycle",
+  "process"
+ ],
+ "width": 812,
+ "height": 427,
+ "bytes": 55101,
+ "sha256": "48f876c92a7cd0da395dac4adbd8d4a7bd2791cf2751416829c860f01e721f3b",
+ "thumbWidth": 1200,
+ "thumbHeight": 631,
+ "upstream": {
+  "sha256": "3cc2a12c2fb9c46a1e093ddf7ab3b3eafb62b1269432d0ebd6d381aa69187db4",
+  "bytes": 24422,
+  "renderedAt": "2026-12-13T00:49:22.768Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:09:50.442Z",
+  "summary": "Dropped the parenthetical hedge from the heading so it reads Quarterly product planning cycle; greys moved onto the zinc ramp automatically, all phase hues and the blue scale kept, audit stayed clean",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 250954,
+   "docxBytes": 194628,
+   "at": "2026-12-13T14:09:14.861Z"
+  }
+ }
+}

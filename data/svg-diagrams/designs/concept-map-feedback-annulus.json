@@ -1,0 +1,37 @@
+{
+ "id": "concept-map-feedback-annulus",
+ "title": "Concept map · closed proposition loop",
+ "description": "Each concept occupies a sector in a directed loop. The phrase at each exit connects it to the next sector.",
+ "usageNote": "Use for a single closed chain of four concepts, with one incoming and one outgoing link per concept.",
+ "categories": [
+  "mind-map",
+  "framework"
+ ],
+ "width": 534,
+ "height": 605,
+ "bytes": 49536,
+ "sha256": "a473db7455fbbf9237ec01e696605da3fe1a1efb207a5bd6edbe6c191b2ae0d2",
+ "thumbWidth": 1200,
+ "thumbHeight": 1360,
+ "upstream": {
+  "sha256": "b510692cce470cb84c46d06d1fe7dabadb36601b70da3277db8ea9ce58004ea6",
+  "bytes": 12420,
+  "renderedAt": "2026-12-12T22:22:12.106Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:02:44.889Z",
+  "summary": "Moved the arc and arrowhead blue #184099 to the accent-blue step #1e40af and let apply move the greys to the zinc ramp; wording was already sound so no text changed.",
+  "changes": {
+   "textLines": 0,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 227279,
+   "docxBytes": 170334,
+   "at": "2026-12-13T13:58:06.758Z"
+  }
+ }
+}

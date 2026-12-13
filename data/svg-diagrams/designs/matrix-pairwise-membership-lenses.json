@@ -1,0 +1,37 @@
+{
+ "id": "matrix-pairwise-membership-lenses",
+ "title": "Pairwise membership · triangular matrix · scaled overlap lenses",
+ "description": "Each crossing redraws two sets on the same area scale. Intersections come from shared member IDs, so a small lens, an empty gap and complete containment have distinct meanings.",
+ "usageNote": "Use for four named lists on one identity basis, such as pilot audiences, service entitlements or event participation. Each circle's size stays constant across the matrix.",
+ "categories": [
+  "matrix",
+  "venn"
+ ],
+ "width": 646,
+ "height": 657,
+ "bytes": 55806,
+ "sha256": "562704dc448e1e0e5537d4e93983f36afbec556e1784e53d4fa943c4ac223247",
+ "thumbWidth": 1200,
+ "thumbHeight": 1220,
+ "upstream": {
+  "sha256": "906a3ed107af6c2528759763805301a294f45bab0498746e043e7adbe24f1c7e",
+  "bytes": 25318,
+  "renderedAt": "2026-12-12T22:22:29.744Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:01:22.720Z",
+  "summary": "Heading now names the two workshops (Build lab and Review lab) with a balanced wrap, the subtitle leads with Example instead of Illustrative, and greys moved to the zinc ramp; no contrast, canvas or overlap issues remained.",
+  "changes": {
+   "textLines": 3,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 253033,
+   "docxBytes": 197786,
+   "at": "2026-12-13T13:57:30.048Z"
+  }
+ }
+}

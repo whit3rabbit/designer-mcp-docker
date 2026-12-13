@@ -1,0 +1,36 @@
+{
+ "id": "sequence-lifelines-ordered-labeled-messages",
+ "title": "Sequence diagram · icon participant cards · dashed lifelines · ordered labeled messages",
+ "description": "Two to six icon participant cards with a dashed lifeline under each, and labeled messages running down between lifelines in the order they happen, calls as solid arrows and replies as dashed ones.",
+ "usageNote": "Use to show who talks to whom and in what order, such as an API call, a login or payment flow, or a handoff between teams, with up to fourteen messages between two to six participants. Not for components that only depend on each other without an order (use the dependency graph), a request's path through hops, decisions, or states, and not for a participant messaging itself.",
+ "categories": [
+  "architecture"
+ ],
+ "width": 896,
+ "height": 414,
+ "bytes": 55150,
+ "sha256": "9598684cd0a7db5bda21f61513cf5f81dcb6066f9cc1cb067a6d013d487dfbb8",
+ "thumbWidth": 1200,
+ "thumbHeight": 555,
+ "upstream": {
+  "sha256": "b339e5d8d24f8bd763b4be8284f776863505dd27d54a1a0afa74f80730431eb4",
+  "bytes": 18743,
+  "renderedAt": "2026-12-13T01:11:03.423Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:11:20.472Z",
+  "summary": "Aligned the four participant subtitles to one grammatical form (Runs checkout, Creates orders, Charges cards, Authorizes funds); no colour edits were needed",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 154288,
+   "docxBytes": 100749,
+   "at": "2026-12-13T14:10:45.662Z"
+  }
+ }
+}

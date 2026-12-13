@@ -1,0 +1,37 @@
+{
+ "id": "comparison-isometric-opposed-pyramid-tiers-paired-values",
+ "title": "Comparison · isometric opposed pyramid tiers · paired level values",
+ "description": "Two solid tiered hierarchies taper in opposite directions around one shared level spine. Corresponding colors and aligned tier centers join each level to its two short front-face descriptions.",
+ "usageNote": "Use to compare central and local responsibilities, paired service-tier roles or two learning perspectives at the same ordered levels. Widths and heights are schematic, without numeric contribution, population, importance or a preferred side.",
+ "categories": [
+  "comparison",
+  "pyramid"
+ ],
+ "width": 954,
+ "height": 517,
+ "bytes": 76742,
+ "sha256": "5b24defcfcde15cabbbd813cee8120e82e2fd2830abb182ef5b527fb9b19d35e",
+ "thumbWidth": 1200,
+ "thumbHeight": 650,
+ "upstream": {
+  "sha256": "0765d8270150a4f6df495b885b1e8200e060727d1b993c844cd7eb71b8cd5d53",
+  "bytes": 39255,
+  "renderedAt": "2026-12-13T00:48:05.690Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:03:22.860Z",
+  "summary": "Sharpened the heading to name the paired comparison and began the subtitle with Example; greys moved to zinc, no colour edits needed as all text already met contrast.",
+  "changes": {
+   "textLines": 2,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 281245,
+   "docxBytes": 221823,
+   "at": "2026-12-13T14:00:18.600Z"
+  }
+ }
+}

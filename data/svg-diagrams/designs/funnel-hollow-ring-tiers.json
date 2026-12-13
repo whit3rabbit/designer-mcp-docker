@@ -1,0 +1,36 @@
+{
+ "id": "funnel-hollow-ring-tiers",
+ "title": "Funnel · stacked hollow frustum rings · front step badges · right-side horizontal callouts",
+ "description": "Three to six hollow 3D frustum rings stack vertically along a shared tapering cone, seen from slightly above. Each tier shows a lit elliptical top rim, a deep concave inner bowl, a shaded tapered outer wall with a centered circular step badge, and a soft contact shadow beneath it. Horizontal leaders run from each ring's right flank to an aligned column of ringed markers and title-and-description blocks.",
+ "usageNote": "Use for three to six ordered stages of a qualitative funnel read from top to bottom: a B2B sales or demand funnel, a recruiting pipeline, an idea-to-launch innovation funnel, or a customer onboarding sequence. Ring taper is schematic and carries no quantitative scale. Not for measured conversion counts, proportional volumes, cycles, or unordered lists.",
+ "categories": [
+  "funnel"
+ ],
+ "width": 752,
+ "height": 579,
+ "bytes": 194868,
+ "sha256": "3ee7a19f659805c44aad6ee7ec2592ba35a052a266e839bcf3186758e5ba8440",
+ "thumbWidth": 1200,
+ "thumbHeight": 924,
+ "upstream": {
+  "sha256": "6a6284dc4ad753d81ad3471269f2db8791e196d34b6296564568756fbe6e59db",
+  "bytes": 163968,
+  "renderedAt": "2026-12-13T00:55:19.291Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:49:12.096Z",
+  "summary": "Rebalanced the two three-line stage descriptions so no line ends in a single orphaned word; greys moved to the zinc ramp and the blue scale untouched.",
+  "changes": {
+   "textLines": 4,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 399617,
+   "docxBytes": 340294,
+   "at": "2026-12-13T13:46:55.059Z"
+  }
+ }
+}

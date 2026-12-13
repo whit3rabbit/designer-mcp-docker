@@ -1,0 +1,36 @@
+{
+ "id": "comparison-paired-fan-leaves-shared-criterion-brackets",
+ "title": "Comparison · paired fan leaves · shared criterion brackets",
+ "description": "Paired shallow solid leaves with upright captions form one open fan. Each adjacent pair belongs to an outer criterion bracket; two consistent colours identify the alternatives across two to five pairs.",
+ "usageNote": "Compare service formats, travel arrangements or membership offers on two to five qualitative criteria. Adjacent leaves are counterparts, not sequential steps. Equal leaf areas and radii carry no numeric meaning.",
+ "categories": [
+  "comparison"
+ ],
+ "width": 740,
+ "height": 522,
+ "bytes": 147379,
+ "sha256": "e5c9ad3de68b259c970b767ca5cbd814274c4e418f17f8e224ac76ef4be491ef",
+ "thumbWidth": 1200,
+ "thumbHeight": 847,
+ "upstream": {
+  "sha256": "469268f6859486ef16c9696b796813c02766ec339410dd58f0172585723a067a",
+  "bytes": 111895,
+  "renderedAt": "2026-12-13T00:48:13.447Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:10:55.655Z",
+  "summary": "Wording and the Guided and Self-led leaf colours already met contrast and read in parallel, so only the automatic zinc-ramp grey moves were applied; the thin criterion bracket arcs remain near-invisible on white, which the layout cannot fix without touching greys.",
+  "changes": {
+   "textLines": 0,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 227983,
+   "docxBytes": 176814,
+   "at": "2026-12-13T14:09:19.038Z"
+  }
+ }
+}

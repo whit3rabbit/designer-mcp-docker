@@ -1,0 +1,36 @@
+{
+ "id": "chart-arc-diagram-baseline-total-bars-width-scaled-links",
+ "title": "Chart · arc diagram · baseline nodes with total bars · arcs with width-scaled bands · amount labels",
+ "description": "Four to eight nodes sit on one baseline in supplied order, each with an icon badge, label and a bar as wide as the exact total of its links. Three to twelve undirected links rise above the line as semicircular bands whose width is exactly proportional to their amount on one shared scale; each band leaves its own slot on both bars, longer arcs enclose shorter ones, and every amount sits on its arc.",
+ "usageNote": "Use to show how much pairs of participants share, and who is most connected, when order along a line helps: joint projects between teams, referrals between channels, cross-sell between products, trade between regions, co-authorship between groups. Amounts share one positive measure; direction carries no meaning. Not for directed flows between stages (use a Sankey), dense networks where most pairs are linked (use a matrix), hierarchies, or more than eight participants.",
+ "categories": [
+  "chart"
+ ],
+ "width": 792,
+ "height": 547,
+ "bytes": 60915,
+ "sha256": "106a3f45f0244c5f376c5f98c1654f1b7c41a3f040160fc0936764fc3047ce22",
+ "thumbWidth": 1200,
+ "thumbHeight": 829,
+ "upstream": {
+  "sha256": "d402623a1a1c92b8dc9b57d3b5805c3fc6ffc9a0585bae224db9e28f1457a89b",
+  "bytes": 29055,
+  "renderedAt": "2026-12-13T00:41:31.075Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:05:44.740Z",
+  "summary": "Retitled the footer note from Joint projects, which repeated the subtitle, to How to read it above the band-and-bar caption; no colour edits were needed as the blue value scale, accent tint, and all text contrast already pass.",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 232850,
+   "docxBytes": 179501,
+   "at": "2026-12-13T14:03:01.099Z"
+  }
+ }
+}

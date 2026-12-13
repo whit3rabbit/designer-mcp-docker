@@ -1,0 +1,36 @@
+{
+ "id": "key-points-two-columns-tinted-icons",
+ "title": "Key points · two balanced columns · tinted icon tiles · title and optional description",
+ "description": "Equal-weight points flow independently in two measured columns, with identifying icon tiles, titles and independently optional descriptions.",
+ "usageNote": "Use for 4–12 equal-weight points. Preserve source order down the left column, then the right; the left takes the extra point for odd counts. No paired rows, rankings or process order are implied.",
+ "categories": [
+  "list"
+ ],
+ "width": 706,
+ "height": 348,
+ "bytes": 52926,
+ "sha256": "fc73b4a530736dc0d8d27f9c83fca2c4c93c6a06e709c6baadfbbb99afc0065a",
+ "thumbWidth": 1200,
+ "thumbHeight": 591,
+ "upstream": {
+  "sha256": "43ae221a60fcc6f935f8aaf385a6dcb75ec5c1aaeb2869aeaddd5fe13be9165c",
+  "bytes": 16818,
+  "renderedAt": "2026-12-13T00:57:29.457Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:47:23.620Z",
+  "summary": "Trimmed the vague supplied wording from the heading and the weekly-overview note, and rewrapped five descriptions so no line ends in an orphaned word; colours already met contrast, so only the automatic zinc grey move applied.",
+  "changes": {
+   "textLines": 11,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 205700,
+   "docxBytes": 156464,
+   "at": "2026-12-13T13:44:09.830Z"
+  }
+ }
+}

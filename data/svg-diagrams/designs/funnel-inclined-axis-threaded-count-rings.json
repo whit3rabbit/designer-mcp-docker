@@ -1,0 +1,36 @@
+{
+ "id": "funnel-inclined-axis-threaded-count-rings",
+ "title": "Funnel · inclined tapering axis · thick solid rings threaded on it · ring diameter proportional to count · leadered stage labels with conversion",
+ "description": "A slim cone lies tilted across the canvas, its wide mouth at the upper left and its tip at the lower right, with one thick hollow ring threaded around it per stage. Each ring's outer diameter is exactly proportional to its stage's count, the rings sit at equal steps along the axis in stage order, and a leader runs from each ring to its stage name, count and the conversion from the previous stage.",
+ "usageNote": "Use for three to six funnel stages with supplied, non-increasing whole counts where the last keeps at least a fifth of the first: a sales pipeline, a hiring funnel, grant or application review, sign-up to purchase. Ring diameter carries the count; the cone's taper and the equal spacing show order only, never time or effort. Not for stages without counts, counts that grow, branching paths or steep funnels whose last stage is under a fifth of the first.",
+ "categories": [
+  "funnel"
+ ],
+ "width": 578,
+ "height": 515,
+ "bytes": 246945,
+ "sha256": "b04a6abc68b9996fce8b10e524161935380b293fd98cf135b60ef19c9b7454a9",
+ "thumbWidth": 1200,
+ "thumbHeight": 1069,
+ "upstream": {
+  "sha256": "04e34a17ce5209bc2735c6c68d5a2316682b5eb7dd66b51a7ddad83e19fc1162",
+  "bytes": 215685,
+  "renderedAt": "2026-12-13T00:55:23.893Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:09:55.791Z",
+  "summary": "Rebalanced the footnote wrap into two even lines and let apply move the greys onto the zinc ramp; scale colours and all data labels unchanged.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 277951,
+   "docxBytes": 228727,
+   "at": "2026-12-13T14:09:17.438Z"
+  }
+ }
+}

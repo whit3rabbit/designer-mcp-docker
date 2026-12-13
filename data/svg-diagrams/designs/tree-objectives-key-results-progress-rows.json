@@ -1,0 +1,37 @@
+{
+ "id": "tree-objectives-key-results-progress-rows",
+ "title": "OKR tree · optional goal rail · objective cards with average progress · aligned key-result rows with start-to-target bars",
+ "description": "An optional goal card drops a rail to two to four objective cards; each objective branches by elbow links into two to four aligned key-result rows. Every row shows its measure, current value, a progress bar derived from start to target with both ends labeled, and an optional status pill. Objective cards show the average of their key results' progress.",
+ "usageNote": "Use for OKRs and other goal trees whose measures have a baseline, current value and target: a team's quarterly OKRs, a department's annual goals and KPIs, a program's outcomes and the metrics that track them, a sales plan's objectives and quotas. Progress is derived from the supplied numbers. Not for qualitative goals without measurements, for a single metric against target, for project task status, or for org charts.",
+ "categories": [
+  "tree",
+  "stats"
+ ],
+ "width": 956,
+ "height": 741,
+ "bytes": 66386,
+ "sha256": "f60089edabbb98d4ec8ebf62b4f105e9055fb21d5cdaf90811f22a1449eda686",
+ "thumbWidth": 1200,
+ "thumbHeight": 930,
+ "upstream": {
+  "sha256": "a518ff514c3d56be528a18a86c3d2b5b95831f8b1cd0895af2cdad350762f664",
+  "bytes": 39856,
+  "renderedAt": "2026-12-13T01:14:20.395Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:02:42.800Z",
+  "summary": "Subtitle now opens with Example, the O2 objective title rewrapped to drop its orphaned word, and badge text moved from off-ramp blue 234fad to the accent-ramp 1e40af alongside the automatic zinc grey move",
+  "changes": {
+   "textLines": 3,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 392764,
+   "docxBytes": 315905,
+   "at": "2026-12-13T13:58:04.865Z"
+  }
+ }
+}

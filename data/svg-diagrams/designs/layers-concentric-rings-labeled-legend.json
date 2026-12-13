@@ -1,0 +1,36 @@
+{
+ "id": "layers-concentric-rings-labeled-legend",
+ "title": "Layers · concentric rings around a core · label pills on the rings · legend with descriptions",
+ "description": "Three to five schematic concentric layers, with a central title, measured ring label pills and an explanatory legend on a neutral panel.",
+ "usageNote": "Use for named enclosing levels ordered from the core outward, with a description for each level. Circle sizes are schematic and do not establish quantitative areas, cumulative set membership or dependency direction. Use another design for sequences, cycles, comparisons or overlapping sets.",
+ "categories": [
+  "layers"
+ ],
+ "width": 816,
+ "height": 551,
+ "bytes": 51045,
+ "sha256": "09ae874ea69a7fce14b8980716d624aa788258fb0ab6371e8bae689250d2e675",
+ "thumbWidth": 1200,
+ "thumbHeight": 810,
+ "upstream": {
+  "sha256": "2ac31b85182615c4507fad4eeb377676f5fc37d2955efa1f3ba75618eba49464",
+  "bytes": 15833,
+  "renderedAt": "2026-12-13T00:57:37.198Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:49:59.955Z",
+  "summary": "Rewrapped the two short legend descriptions for even lines and moved the pill label blue #184099 to the canonical accent dark blue #1e40af.",
+  "changes": {
+   "textLines": 4,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 297511,
+   "docxBytes": 245773,
+   "at": "2026-12-13T13:49:12.767Z"
+  }
+ }
+}

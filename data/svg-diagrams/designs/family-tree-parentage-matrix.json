@@ -1,0 +1,36 @@
+{
+ "id": "family-tree-parentage-matrix",
+ "title": "Family tree · parent and child matrix",
+ "description": "A row for each child intersects one column per recorded parent. Linked marks in a row identify co-parents.",
+ "usageNote": "Use to look up direct parentage across one extended family, with up to six parents and eight children. Each union needs a child.",
+ "categories": [
+  "tree"
+ ],
+ "width": 697,
+ "height": 522,
+ "bytes": 56489,
+ "sha256": "d6b9c032a75c9f7dbbf96557c758625138fbceb1c9a1c9fc53ac7400412fcb39",
+ "thumbWidth": 1200,
+ "thumbHeight": 899,
+ "upstream": {
+  "sha256": "4f784b0be763e4a86135fd9d179830e23cefeb2b88e823d5ecbb914f519a63ab",
+  "bytes": 26707,
+  "renderedAt": "2026-12-13T00:50:43.714Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:00:49.574Z",
+  "summary": "Subtitle now marks the data as an example and drops the apostrophe, and the blue union accent moved from near-miss #184099 to the standard #1e40af; audit stays clean.",
+  "changes": {
+   "textLines": 1,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 229076,
+   "docxBytes": 151621,
+   "at": "2026-12-13T13:56:58.377Z"
+  }
+ }
+}

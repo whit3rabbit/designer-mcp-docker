@@ -1,0 +1,37 @@
+{
+ "id": "roadmap-isometric-period-grid-raised-duration-bars",
+ "title": "Roadmap · isometric period grid · raised duration bars",
+ "description": "Low solid duration bars cross shared equal-width period columns on a receding schedule floor. Upright row labels retain each task and its exact inclusive period span.",
+ "usageNote": "For a compact release plan, event preparation schedule or office move: two to five tasks across three to seven named periods. Each task owns one row and can overlap other tasks. Columns show supplied period membership, not precise elapsed-day duration. No dependencies, completion or resource capacity are represented.",
+ "categories": [
+  "roadmap",
+  "timeline"
+ ],
+ "width": 842,
+ "height": 339,
+ "bytes": 65879,
+ "sha256": "06843b1813a0585c2a655860bf10ff1db786963835a3cf6f25cefe155705f6f9",
+ "thumbWidth": 1200,
+ "thumbHeight": 483,
+ "upstream": {
+  "sha256": "5e724bd64261d9e9ac0111a77e9177cb2b37ff9728f20ac69e953fe5383c5504",
+  "bytes": 33149,
+  "renderedAt": "2026-12-13T01:10:19.948Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:12:02.936Z",
+  "summary": "Marked the subtitle as example data and moved the three periwinkle bar-face blues onto the gallery accent ramp (tint top, 2563eb front, 1d4ed8 cap), keeping the 3D shading order; greys moved to zinc automatically and the audit stays clean.",
+  "changes": {
+   "textLines": 1,
+   "colors": 14
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 167197,
+   "docxBytes": 114641,
+   "at": "2026-12-13T14:11:08.976Z"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "pyramid-split-faces-aligned-level-notes",
+ "title": "Pyramid · split faces · aligned perspective notes per level",
+ "description": "Each tapering level aligns two named perspectives beneath a shared level heading.",
+ "usageNote": "Use for strategy and delivery at each level, customer promise and operational evidence, or learning goals and practical activities. Taper is ordinal and never an amount scale.",
+ "categories": [
+  "pyramid"
+ ],
+ "width": 680,
+ "height": 392,
+ "bytes": 48886,
+ "sha256": "98cd13229074d229fdd54850bb3bf7e8f61bb88a603a764409a45fe66922bacd",
+ "thumbWidth": 1200,
+ "thumbHeight": 692,
+ "upstream": {
+  "sha256": "9ceb8bf32a70f77307e322d4bd064626be5e3949c9e6e4396dabe9bc96180b69",
+  "bytes": 11650,
+  "renderedAt": "2026-12-13T01:09:33.501Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:00:38.807Z",
+  "summary": "Moved the near-miss accent blue #184099 to the accent-family step #1e40af on all labels; wording was already parallel and clean, so text is unchanged.",
+  "changes": {
+   "textLines": 0,
+   "colors": 3
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 141491,
+   "docxBytes": 89553,
+   "at": "2026-12-13T13:56:23.586Z"
+  }
+ }
+}

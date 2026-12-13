@@ -1,0 +1,36 @@
+{
+ "id": "hub-orbit-rings-icon-satellites",
+ "title": "Hub orbit · labeled rings · icon satellites",
+ "description": "Three to ten named icon or logo satellites on one or two explicitly supplied group rings, with measured names and arcs segmented around badges and ring labels.",
+ "usageNote": "Use for one center and three to ten named ecosystem members, grouped into one or two supplied rings. Ring distance is schematic and does not encode closeness, strength or rank. Not for ordered steps, timelines, cycles, comparisons or multi-level hierarchies.",
+ "categories": [
+  "hub-and-spoke"
+ ],
+ "width": 439,
+ "height": 377,
+ "bytes": 70053,
+ "sha256": "7a0276fecd296d97d54f6ceb384aa6552f4e26f21128487eeb8abecf537e0a9b",
+ "thumbWidth": 1171,
+ "thumbHeight": 1005,
+ "upstream": {
+  "sha256": "b1c4505412f4f55e3c3e4ccb7c19dae8b77a1009b9b1fcee937f85c462d7a7d7",
+  "bytes": 33823,
+  "renderedAt": "2026-12-13T00:57:01.088Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:04:02.319Z",
+  "summary": "Named the hub in the heading, retitled the ring label from the repeated word Integrations to Your stack, and moved the near-miss blue 184099 to the accent step 1e40af.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 219420,
+   "docxBytes": 173167,
+   "at": "2026-12-13T14:01:34.666Z"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "comparison-principle-preferred-avoided-example-fields",
+ "title": "Comparison · principle seams · preferred and avoided literal example fields",
+ "description": "One subject crowns two continuous example fields. Measured inward seams attach each supplied principle to its exact preferred and avoided example pair, preserving literal sample text rather than generating replacements.",
+ "usageNote": "For two to four supplied principles, each owning one exact preferred example and one exact example to avoid: brand voice guides, product interface copy, support reply standards, documentation style, naming conventions, inclusive language or meeting etiquette. Paired examples remain source text with at most two declared LF lines; field widths follow actual literal text. Not for invented testimonials, inferred assessments, automatic rewrites, long passages or independent Do/Avoid lists.",
+ "categories": [
+  "comparison",
+  "framework"
+ ],
+ "width": 864,
+ "height": 391,
+ "bytes": 51625,
+ "sha256": "023a7d0cf06cfdaf9c82d13a7b50bd194de0203fe1bb95a9115c7825185f0642",
+ "thumbWidth": 1200,
+ "thumbHeight": 543,
+ "upstream": {
+  "sha256": "36ff3641c0896c955deb2ca7f252c284e18dd369125e1fc68e46b13fb948980e",
+  "bytes": 16747,
+  "renderedAt": "2026-12-13T00:48:18.836Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:48:47.509Z",
+  "summary": "Rewrote the subtitle to plain words beginning with Example, and let apply move the greys onto the zinc ramp; audit was and stays clean",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 176030,
+   "docxBytes": 116936,
+   "at": "2026-12-13T13:43:51.731Z"
+  }
+ }
+}

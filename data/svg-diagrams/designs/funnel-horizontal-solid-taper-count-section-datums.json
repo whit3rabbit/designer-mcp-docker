@@ -1,0 +1,36 @@
+{
+ "id": "funnel-horizontal-solid-taper-count-section-datums",
+ "title": "Funnel · horizontal solid taper · exact count sections",
+ "description": "A continuous extruded taper joins successive cohort section heights on one common count scale. Stage captions and exact counts attach to the visible section datums above the solid.",
+ "usageNote": "A checkout, recruitment or activation cohort with supplied non-increasing counts. Full front-section height encodes count; horizontal spacing, depth and volume do not. Zero sections stay at zero.",
+ "categories": [
+  "funnel"
+ ],
+ "width": 728,
+ "height": 501,
+ "bytes": 56967,
+ "sha256": "7a3412bc86e3026097e6bc16987a6a0597c0c3a6bf99bd9afb8ad6be4b38b3f3",
+ "thumbWidth": 1200,
+ "thumbHeight": 826,
+ "upstream": {
+  "sha256": "804fd5f3b524e497bcb77aa8d78d56417b6974c092abab13513c27908df8d90b",
+  "bytes": 23129,
+  "renderedAt": "2026-12-13T00:55:20.349Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:05:28.387Z",
+  "summary": "Subtitle now opens with Example in plain words instead of Illustrative; greys moved onto the zinc ramp with no other colour or wording changes needed.",
+  "changes": {
+   "textLines": 1,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 171796,
+   "docxBytes": 115664,
+   "at": "2026-12-13T13:57:58.040Z"
+  }
+ }
+}

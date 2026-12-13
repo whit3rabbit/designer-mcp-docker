@@ -1,0 +1,36 @@
+{
+ "id": "cycle-folded-ribbon-square",
+ "title": "Cycle · folded square ribbon arrows · flanking stage cards",
+ "description": "Four folded diagonal ribbon arrows wrap clockwise around a central square plate with shaded underside curls, arrowhead icons, and symmetrical flanking stage cards.",
+ "usageNote": "Four-stage recurring cycles such as continuous improvement (PDCA), incident response loops, or iterative product discovery. An ordered four-stage closed cycle, not an open linear process, a variable-count list, or a quantitative chart.",
+ "categories": [
+  "cycle"
+ ],
+ "width": 988,
+ "height": 487,
+ "bytes": 60389,
+ "sha256": "773fbab8d015d6967b088e91ed2a1c4c1da57d8ead69de47dbae22a58de7328e",
+ "thumbWidth": 1200,
+ "thumbHeight": 591,
+ "upstream": {
+  "sha256": "89d909e75cefa470632053f8388f0b6abfeabb9b310cb8f0950fb2b03c9f534e",
+  "bytes": 26997,
+  "renderedAt": "2026-12-13T00:49:23.711Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:47:00.326Z",
+  "summary": "Moved the near-miss text blue #184099 to the accent family dark step #1e40af across the eight card numbers and stage titles and let the automatic zinc grey moves land; wording already read well so it stayed, and the audit stays clean at zero findings.",
+  "changes": {
+   "textLines": 0,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 290212,
+   "docxBytes": 227725,
+   "at": "2026-12-13T13:44:02.511Z"
+  }
+ }
+}

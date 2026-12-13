@@ -1,0 +1,37 @@
+{
+ "id": "stats-sparkline-table-row-scaled-trends-derived-change",
+ "title": "Stats · sparkline table · one row per metric · trend scaled to its own low and high · derived current value and change · optional target",
+ "description": "One aligned table panel with a header row and three to eight metric rows sharing one sequence of four to twelve periods. Each row shows an optional icon with the metric's name and description, an inline trend line scaled to that row's own lowest and highest values with both marked and labeled at its right end, the final period's value, a change pill against the previous period, and, when supplied, a target pill marked met or not met.",
+ "usageNote": "Use for a compact dashboard of several metrics with a short shared history: monthly KPI reviews, product health or support operations metrics, regional or channel sales summaries, board pack scorecards. Change and target colors appear only when a favorable direction is supplied. Each trend has its own scale, so rows show shape and range rather than comparing magnitudes. Not for one headline number, comparing series on one shared axis, metrics measured over different periods, or long histories.",
+ "categories": [
+  "stats",
+  "table"
+ ],
+ "width": 794,
+ "height": 539,
+ "bytes": 63643,
+ "sha256": "529b8e154f6b84b798cf63a6ffb8393cad1fa3c8f873a493373fef63ebaf3156",
+ "thumbWidth": 1200,
+ "thumbHeight": 815,
+ "upstream": {
+  "sha256": "c6f8aa36efea13c8f757974f64b225d0b2f24a429f670fb62f4536742271698d",
+  "bytes": 36425,
+  "renderedAt": "2026-12-13T01:11:20.072Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:47:27.558Z",
+  "summary": "Subtitle now opens with Example instead of Illustrative, and the greys moved onto the zinc ramp; wording, accent, green and red colours already met contrast and stay as they were.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 270804,
+   "docxBytes": 214811,
+   "at": "2026-12-13T13:44:27.739Z"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "ranked-list-number-badges-value-bars",
+ "title": "Ranked list · round rank badges · optional icons · value bars",
+ "description": "Supplied rank badges preserve ties and gaps; optional icons identify entries and comparable value bars share zero with exact endpoint labels.",
+ "usageNote": "Use for 3–10 supplied ranked entries, with ranks 1–999 preserved in order. Optional values must be comparable nonnegative amounts in common units. Values need not determine rank; no sorting or renumbering is inferred.",
+ "categories": [
+  "list"
+ ],
+ "width": 680,
+ "height": 415,
+ "bytes": 52471,
+ "sha256": "e5c3bdb13617b409ae63bfeba4d2e9c287444803a87168271abfcfc680277c00",
+ "thumbWidth": 1200,
+ "thumbHeight": 732,
+ "upstream": {
+  "sha256": "35a6787f9bd944afaac4e0c5088cad9d65054f7720d7279b2e48714b3fd8fe33",
+  "bytes": 20099,
+  "renderedAt": "2026-12-13T01:10:13.206Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:04:59.449Z",
+  "summary": "Reworded the subtitle to read naturally and moved rank-badge numerals from the near-miss navy #184099 to the accent-family #1e40af; greys moved onto the zinc ramp automatically.",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 179893,
+   "docxBytes": 127606,
+   "at": "2026-12-13T14:02:55.176Z"
+  }
+ }
+}

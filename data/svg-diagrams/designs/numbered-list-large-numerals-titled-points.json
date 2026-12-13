@@ -1,0 +1,36 @@
+{
+ "id": "numbered-list-large-numerals-titled-points",
+ "title": "Numbered list · large numerals · titled points",
+ "description": "Three to eight source-ordered titled points with large readable ordinals, independently optional explanations and measured divided rows.",
+ "usageNote": "Use for an ordered set of reasons, principles, tips or takeaways. Ordinals identify reading position; they do not express rank or process dependencies. Use a process or ranked-list design when those relationships are supplied.",
+ "categories": [
+  "list"
+ ],
+ "width": 486,
+ "height": 378,
+ "bytes": 48782,
+ "sha256": "3aff6d19a7e72ae0cfac56563c58cc2844010319b2d9f20e4a1b86d0927fd815",
+ "thumbWidth": 1200,
+ "thumbHeight": 933,
+ "upstream": {
+  "sha256": "a8e7074108f8f3273bdc10c618ca702f0196f96f3e364faf51937b6c8d2139d8",
+  "bytes": 15012,
+  "renderedAt": "2026-12-13T01:02:13.454Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:01:11.406Z",
+  "summary": "Retitled the heading to Reasons to keep the supplied context to match the Keep verb of the point titles, and moved the numeral blue from near-miss 184099 to the accent-family 1e40af",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 206469,
+   "docxBytes": 154133,
+   "at": "2026-12-13T13:57:33.274Z"
+  }
+ }
+}

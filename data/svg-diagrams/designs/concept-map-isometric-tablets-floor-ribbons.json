@@ -1,0 +1,37 @@
+{
+ "id": "concept-map-isometric-tablets-floor-ribbons",
+ "title": "Concept map · isometric floor · solid concept tablets in rows by level · flat ribbon links · upright phrase pills",
+ "description": "Concepts stand as solid tablets on one projected floor, in rows from the most general at the back to the most specific at the front, each row a shade paler. Every link is a flat ribbon lying on the floor from one tablet to another, ending in an arrowhead and carrying its linking phrase on an upright pill; a ribbon that does not step forward exactly one row is drawn in the accent as a cross-link.",
+ "usageNote": "Use for four to ten concepts joined by labeled relationships over at most four levels of at most four concepts, when the map should carry a slide on its own: a supply chain's actors, how a platform's parts depend on each other, a policy's logic, or a study topic. Not for a single central topic with branches, more than a dozen links, quantities, or ordered process steps.",
+ "categories": [
+  "mind-map",
+  "framework"
+ ],
+ "width": 1112,
+ "height": 756,
+ "bytes": 79029,
+ "sha256": "961e4b27cf4fc57603d0d5f4ff8755f3783afa9ec23feca5629494b229cd46e7",
+ "thumbWidth": 1200,
+ "thumbHeight": 816,
+ "upstream": {
+  "sha256": "9bfe901b61f9adfb5cc2f2353b2a5fe204662fdcabe7a245cde9674bcab7a0a9",
+  "bytes": 42481,
+  "renderedAt": "2026-12-12T22:22:14.454Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:05:01.181Z",
+  "summary": "No wording or accent changes needed: kept the 13-step blue level scale and all passing text, applied only the automatic zinc grey ramp and font widening; audit stays clean",
+  "changes": {
+   "textLines": 0,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 356212,
+   "docxBytes": 280225,
+   "at": "2026-12-13T14:02:05.226Z"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "hub-paired-orbits-shared-member-bridge",
+ "title": "Hub · paired orbits · shared member bridge",
+ "description": "Two named hubs each own three broad, labeled orbit segments. An integrated undirected band between the hub centers owns the single member shared by both.",
+ "usageNote": "Two departments sharing a capability, partner ecosystems sharing a provider, or two regional networks sharing a facility. Private members belong to exactly one hub and the single bridge belongs to both. Not measured affinity, reporting lines or a directed process.",
+ "categories": [
+  "hub-and-spoke"
+ ],
+ "width": 818,
+ "height": 547,
+ "bytes": 143899,
+ "sha256": "3379abf62b7e43b104126527ad148411aee45b35c0356c6b5bd3d8797c29cb4a",
+ "thumbWidth": 1200,
+ "thumbHeight": 803,
+ "upstream": {
+  "sha256": "34ee17c1f6453de17c93eab03baeb9ea6802b5ea800220fb0529ec1d4a72f414",
+  "bytes": 107341,
+  "renderedAt": "2026-12-13T00:57:03.220Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:09:52.857Z",
+  "summary": "Subtitle rewritten to lead with Example, greys moved onto the zinc ramp, blue tint panels and bridge left in place; audit stayed clean.",
+  "changes": {
+   "textLines": 1,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 246265,
+   "docxBytes": 192258,
+   "at": "2026-12-13T14:09:12.259Z"
+  }
+ }
+}

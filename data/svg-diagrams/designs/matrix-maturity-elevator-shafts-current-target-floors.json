@@ -1,0 +1,36 @@
+{
+ "id": "matrix-maturity-elevator-shafts-current-target-floors",
+ "title": "Maturity · building cutaway · one floor per level · one elevator shaft per row · car at the current level · dashed car at the target · travel arrows",
+ "description": "A maturity assessment drawn as the cutaway of a building. Each ordered level is a floor, lowest at the ground, named on the left wall. Each assessed row owns one elevator shaft with its cable and guide rails: its car stands at the floor of its current level, and an optional dashed car outline marks its target floor, joined by an arrow for the distance still to travel. Row names sit under their shafts, with a key for the current and target marks.",
+ "usageNote": "Suits rating a few capabilities, teams or products against one ordered scale of levels and showing how far each still has to climb: digital, data, security or process maturity, skills levels, readiness reviews, customer tiers. Needs three to five ordered levels and three to six rows, each at one level with an optional target at or above it. Not for numeric scores, levels with long descriptions, or many rows: use a radar chart or the maturity grid.",
+ "categories": [
+  "matrix"
+ ],
+ "width": 800,
+ "height": 609,
+ "bytes": 59706,
+ "sha256": "b6cc05b1f0b1531250fd8c42ebb43e078f0105a33b39a0c1dce27794cca0ab3e",
+ "thumbWidth": 1200,
+ "thumbHeight": 914,
+ "upstream": {
+  "sha256": "9b18d398aa4d697f502354b371a78d02caf57791a4238a791d3e10d252486d2a",
+  "bytes": 27048,
+  "renderedAt": "2026-12-13T01:01:09.668Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:48:53.661Z",
+  "summary": "Subtitle now opens with Example instead of Illustrative, and the elevator car roof band blue snapped from #2353ba to the canonical darker accent #1e40af.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 219198,
+   "docxBytes": 133026,
+   "at": "2026-12-13T13:47:08.882Z"
+  }
+ }
+}

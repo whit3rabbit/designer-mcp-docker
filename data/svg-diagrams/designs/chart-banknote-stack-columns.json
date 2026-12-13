@@ -1,0 +1,37 @@
+{
+ "id": "chart-banknote-stack-columns",
+ "title": "Column chart · isometric stacks of banknote bundles · one bundle per unit with a key · amount pill on top · label and description beneath",
+ "description": "Three to six columns standing on one floor, each a stack of strapped banknote bundles drawn as true solids: one full bundle per whole unit of its amount and a thinner bundle for any fraction, so stack height is the amount to scale. A key bundle gives the value of one bundle, a pill on each stack gives its amount, and its label and description sit beneath it.",
+ "usageNote": "Use to compare a few money amounts in one currency and magnitude: revenue by region, budget by department, funding by round, savings by initiative, spend by channel. Each amount is up to 30 of the stated magnitude, such as 30 million. Not for negative amounts, mixed currencies, shares of a whole, or amounts spanning several magnitudes.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 922,
+ "height": 621,
+ "bytes": 86419,
+ "sha256": "b2e440f79d7d08f53fad6322737daf241bb3a3d013b0816e6098cb131a601970",
+ "thumbWidth": 1200,
+ "thumbHeight": 808,
+ "upstream": {
+  "sha256": "cfa6728619b6cc9e1acf8ca757af132de1654c0b5978498328528824cdb01577",
+  "bytes": 56653,
+  "renderedAt": "2026-12-13T00:41:34.427Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:11:42.958Z",
+  "summary": "Marks the subtitle as example data and moves the 14M pill text from near-miss navy 184099 to accent-family 1e40af, with greys moved to the zinc ramp.",
+  "changes": {
+   "textLines": 1,
+   "colors": 17
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 949439,
+   "docxBytes": 886542,
+   "at": "2026-12-13T14:11:12.596Z"
+  }
+ }
+}

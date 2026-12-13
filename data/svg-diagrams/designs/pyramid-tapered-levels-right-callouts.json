@@ -1,0 +1,36 @@
+{
+ "id": "pyramid-tapered-levels-right-callouts",
+ "title": "Pyramid · tapered hierarchy levels · labels on the bands · right explanation cards",
+ "description": "Three to six schematic levels ordered from the foundation to the apex, with measured band labels and edge-cleared leaders to side explanation cards.",
+ "usageNote": "Use for a supplied base-to-apex level hierarchy with a specific explanation for each level. Preserve the supplied order. Taper and areas are schematic and do not imply quantities, importance or maturity. Not for unordered lists, chronological steps or conversion funnels.",
+ "categories": [
+  "pyramid"
+ ],
+ "width": 702,
+ "height": 533,
+ "bytes": 54301,
+ "sha256": "6d95c67dd5e306752ba35659f537883e13ac700f00495ab9349206628c0ba9e1",
+ "thumbWidth": 1200,
+ "thumbHeight": 911,
+ "upstream": {
+  "sha256": "5dc3394a29aa86284573f5501c7462e2eeb5ba71119f8018404d842997d68c7e",
+  "bytes": 19633,
+  "renderedAt": "2026-12-13T01:09:36.853Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:59:36.903Z",
+  "summary": "Rewrapped the two-line subtitle at its clause boundary to remove the orphaned word apex; no colour changes beyond the automatic grey-to-zinc moves.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 253242,
+   "docxBytes": 194596,
+   "at": "2026-12-13T13:55:31.260Z"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "procurement-renewal-calendar",
+ "title": "Vendor renewals · notice deadlines and contract dates",
+ "description": "Put each notice deadline and renewal on one annual clock. A register preserves the exact dates while concentric tracks reveal overlapping notice periods.",
+ "usageNote": "Supply one calendar year and contracts with notice deadlines (start) before renewal dates (end). Dates use YYYY-MM-DD and both endpoints are in the indicated year.",
+ "categories": [
+  "timeline",
+  "cycle"
+ ],
+ "width": 571,
+ "height": 434,
+ "bytes": 55591,
+ "sha256": "a7644279eddb7176e978bca36ba0f674f07127443ee7fe3707d59507668519a9",
+ "thumbWidth": 1200,
+ "thumbHeight": 912,
+ "upstream": {
+  "sha256": "d11d61e7c2db76f090a8e6b080bf680504b3f6504a593b43335dda348372bcb0",
+  "bytes": 23360,
+  "renderedAt": "2026-12-13T01:08:33.078Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:02:37.986Z",
+  "summary": "Balanced the heading and subtitle wraps, marked the subtitle as example data, made Sept read as Sep like the other month labels; greys moved to the zinc ramp, audit already clean.",
+  "changes": {
+   "textLines": 5,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 241987,
+   "docxBytes": 191117,
+   "at": "2026-12-13T13:58:00.941Z"
+  }
+ }
+}

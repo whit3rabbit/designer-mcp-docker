@@ -6,97 +6,97 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 9
+   "baked": 20
   },
   {
    "id": "table",
    "title": "Table",
    "total": 16,
-   "baked": 5
+   "baked": 8
   },
   {
    "id": "pricing",
    "title": "Pricing",
    "total": 9,
-   "baked": 1
+   "baked": 2
   },
   {
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 6
+   "baked": 11
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 4
+   "baked": 8
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 5
+   "baked": 11
   },
   {
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 5
+   "baked": 11
   },
   {
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 9
+   "baked": 20
   },
   {
    "id": "flowchart",
    "title": "Flowchart",
    "total": 11,
-   "baked": 4
+   "baked": 5
   },
   {
    "id": "architecture",
    "title": "Architecture",
    "total": 40,
-   "baked": 18
+   "baked": 26
   },
   {
    "id": "org-chart",
    "title": "Org chart",
    "total": 9,
-   "baked": 3
+   "baked": 4
   },
   {
    "id": "tree",
    "title": "Tree",
    "total": 34,
-   "baked": 8
+   "baked": 14
   },
   {
    "id": "mind-map",
    "title": "Mind map",
    "total": 16,
-   "baked": 3
+   "baked": 7
   },
   {
    "id": "pyramid",
    "title": "Pyramid",
    "total": 36,
-   "baked": 5
+   "baked": 11
   },
   {
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 6
+   "baked": 12
   },
   {
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 5
+   "baked": 10
   },
   {
    "id": "swot",
@@ -108,43 +108,43 @@
    "id": "venn",
    "title": "Venn",
    "total": 9,
-   "baked": 2
+   "baked": 3
   },
   {
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 6
+   "baked": 14
   },
   {
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 7
+   "baked": 9
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 9
+   "baked": 13
   },
   {
    "id": "map",
    "title": "Map",
    "total": 24,
-   "baked": 6
+   "baked": 8
   },
   {
    "id": "list",
    "title": "List",
    "total": 32,
-   "baked": 6
+   "baked": 11
   },
   {
    "id": "cards",
    "title": "Cards",
    "total": 11,
-   "baked": 7
+   "baked": 8
   },
   {
    "id": "journey",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 7
+   "baked": 13
   }
  ],
  "total": 1073,
- "baked": 114,
+ "baked": 193,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -528,7 +528,16 @@
     "architecture"
    ],
    "description": "Two to five numbered stage columns hold measured logo cards with tool names and optional details. Separate labeled runs and curved arrows connect distinct ports in adjacent stages, preserving individual data flows.",
-   "usageNote": "Use for data moving through two to five stages of tools, such as an analytics stack, an ETL or ELT pipeline, event streaming, or an ML feature pipeline, with two to fifteen tools and labeled flows between neighboring stages. Not for layered web stacks, components grouped into cloud networks, process flows with decisions, timelines, or comparisons."
+   "usageNote": "Use for data moving through two to five stages of tools, such as an analytics stack, an ETL or ELT pipeline, event streaming, or an ML feature pipeline, with two to fifteen tools and labeled flows between neighboring stages. Not for layered web stacks, components grouped into cloud networks, process flows with decisions, timelines, or comparisons.",
+   "width": 1688,
+   "height": 510,
+   "bytes": 70862,
+   "sha256": "fb27f91a8e82222ff71816137e95988cb6316af69ad78117c055a02c9ad8a4f0",
+   "thumbWidth": 1200,
+   "thumbHeight": 363,
+   "svg": "svg/architecture-pipeline-stage-columns-labeled-links.svg",
+   "thumb": "thumbs/architecture-pipeline-stage-columns-labeled-links.webp",
+   "reviewed": true
   },
   {
    "id": "architecture-request-path-numbered-hops-labeled-links-logo-nodes",
@@ -594,7 +603,16 @@
     "architecture"
    ],
    "description": "Component cards in zones ordered from least to most trusted, the panels deepening in tint along that order, with directed links between components and each crossing from one zone to the next labeled with the control that guards it.",
-   "usageNote": "Use for security reviews, threat-model data-flow diagrams at the zone level, and network segmentation: two to five zones from least to most trusted (such as internet, DMZ, internal network, restricted data) with two to fourteen components and the control on each crossing (WAF, mTLS, API key, VPN, firewall rule). Not for cloud account or VPC containment (use the grouped panels or nested containers designs), data pipelines, process flows, org charts, or comparisons."
+   "usageNote": "Use for security reviews, threat-model data-flow diagrams at the zone level, and network segmentation: two to five zones from least to most trusted (such as internet, DMZ, internal network, restricted data) with two to fourteen components and the control on each crossing (WAF, mTLS, API key, VPN, firewall rule). Not for cloud account or VPC containment (use the grouped panels or nested containers designs), data pipelines, process flows, org charts, or comparisons.",
+   "width": 1426,
+   "height": 367,
+   "bytes": 67966,
+   "sha256": "02d758cfca865cb4450bced68d0f251e178e76b1f2f65de7e83649410757b535",
+   "thumbWidth": 1200,
+   "thumbHeight": 309,
+   "svg": "svg/architecture-trust-zones-ordered-panels-guard-labels-logo-nodes.svg",
+   "thumb": "thumbs/architecture-trust-zones-ordered-panels-guard-labels-logo-nodes.webp",
+   "reviewed": true
   },
   {
    "id": "attribute-bars-grouped-rows-legend",
@@ -863,7 +881,16 @@
     "chart"
    ],
    "description": "Four to eight nodes sit on one baseline in supplied order, each with an icon badge, label and a bar as wide as the exact total of its links. Three to twelve undirected links rise above the line as semicircular bands whose width is exactly proportional to their amount on one shared scale; each band leaves its own slot on both bars, longer arcs enclose shorter ones, and every amount sits on its arc.",
-   "usageNote": "Use to show how much pairs of participants share, and who is most connected, when order along a line helps: joint projects between teams, referrals between channels, cross-sell between products, trade between regions, co-authorship between groups. Amounts share one positive measure; direction carries no meaning. Not for directed flows between stages (use a Sankey), dense networks where most pairs are linked (use a matrix), hierarchies, or more than eight participants."
+   "usageNote": "Use to show how much pairs of participants share, and who is most connected, when order along a line helps: joint projects between teams, referrals between channels, cross-sell between products, trade between regions, co-authorship between groups. Amounts share one positive measure; direction carries no meaning. Not for directed flows between stages (use a Sankey), dense networks where most pairs are linked (use a matrix), hierarchies, or more than eight participants.",
+   "width": 792,
+   "height": 547,
+   "bytes": 60915,
+   "sha256": "106a3f45f0244c5f376c5f98c1654f1b7c41a3f040160fc0936764fc3047ce22",
+   "thumbWidth": 1200,
+   "thumbHeight": 829,
+   "svg": "svg/chart-arc-diagram-baseline-total-bars-width-scaled-links.svg",
+   "thumb": "thumbs/chart-arc-diagram-baseline-total-bars-width-scaled-links.webp",
+   "reviewed": true
   },
   {
    "id": "chart-area-zero-baseline",
@@ -872,7 +899,16 @@
     "chart"
    ],
    "description": "Compare 1–4 complete nonnegative series over 3–10 supplied equally spaced ordered categories as overlapping filled areas from zero, with point and line boundaries. Areas overlap; they are not stacked totals. Each distinct series name is up to 28 characters, every category up to 24, with exactly one finite nonnegative value per category.",
-   "usageNote": "Compare 1–4 complete nonnegative series over 3–10 supplied equally spaced ordered categories as overlapping filled areas from zero, with point and line boundaries. Areas overlap; they are not stacked totals. Each distinct series name is up to 28 characters, every category up to 24, with exactly one finite nonnegative value per category."
+   "usageNote": "Compare 1–4 complete nonnegative series over 3–10 supplied equally spaced ordered categories as overlapping filled areas from zero, with point and line boundaries. Areas overlap; they are not stacked totals. Each distinct series name is up to 28 characters, every category up to 24, with exactly one finite nonnegative value per category.",
+   "width": 660,
+   "height": 442,
+   "bytes": 51122,
+   "sha256": "c529540cb8ecf12713e5fb861a3242dde34bf50251c763f34db1f1e724ec3434",
+   "thumbWidth": 1200,
+   "thumbHeight": 804,
+   "svg": "svg/chart-area-zero-baseline.svg",
+   "thumb": "thumbs/chart-area-zero-baseline.webp",
+   "reviewed": true
   },
   {
    "id": "chart-ascending-folded-ribbon",
@@ -882,7 +918,16 @@
     "process"
    ],
    "description": "A continuous accordion-folded paper ribbon climbing left-to-right across 4–6 supplied milestone peaks. Each peak's height from the baseline is strictly proportional to its supplied numeric value, drawn with a lit front-rising leg, a deeply shaded back-falling leg, clipped apex crease shadows, and specular fold highlights. Circular icon badges and value pills float above each crest, aligned labels sit along the baseline, and an executive summary card anchors the upper-left negative space.",
-   "usageNote": "Suits multi-period growth trajectories, milestone expansion charts, or ascending KPI progressions of 4–6 numeric checkpoints: annual revenue growth, customer adoption waves, capacity expansion, or multi-year ARR milestones. Peak heights from the baseline are strictly proportional to supplied values. Not for declining trends, negative values, or unordered categories."
+   "usageNote": "Suits multi-period growth trajectories, milestone expansion charts, or ascending KPI progressions of 4–6 numeric checkpoints: annual revenue growth, customer adoption waves, capacity expansion, or multi-year ARR milestones. Peak heights from the baseline are strictly proportional to supplied values. Not for declining trends, negative values, or unordered categories.",
+   "width": 696,
+   "height": 469,
+   "bytes": 57983,
+   "sha256": "6e0dfa51b9190d75bd07557d4e833bed7605a07a8518340f628550e6cb3270a1",
+   "thumbWidth": 1200,
+   "thumbHeight": 809,
+   "svg": "svg/chart-ascending-folded-ribbon.svg",
+   "thumb": "thumbs/chart-ascending-folded-ribbon.webp",
+   "reviewed": true
   },
   {
    "id": "chart-banknote-stack-columns",
@@ -892,7 +937,16 @@
     "comparison"
    ],
    "description": "Three to six columns standing on one floor, each a stack of strapped banknote bundles drawn as true solids: one full bundle per whole unit of its amount and a thinner bundle for any fraction, so stack height is the amount to scale. A key bundle gives the value of one bundle, a pill on each stack gives its amount, and its label and description sit beneath it.",
-   "usageNote": "Use to compare a few money amounts in one currency and magnitude: revenue by region, budget by department, funding by round, savings by initiative, spend by channel. Each amount is up to 30 of the stated magnitude, such as 30 million. Not for negative amounts, mixed currencies, shares of a whole, or amounts spanning several magnitudes."
+   "usageNote": "Use to compare a few money amounts in one currency and magnitude: revenue by region, budget by department, funding by round, savings by initiative, spend by channel. Each amount is up to 30 of the stated magnitude, such as 30 million. Not for negative amounts, mixed currencies, shares of a whole, or amounts spanning several magnitudes.",
+   "width": 922,
+   "height": 621,
+   "bytes": 86419,
+   "sha256": "b2e440f79d7d08f53fad6322737daf241bb3a3d013b0816e6098cb131a601970",
+   "thumbWidth": 1200,
+   "thumbHeight": 808,
+   "svg": "svg/chart-banknote-stack-columns.svg",
+   "thumb": "thumbs/chart-banknote-stack-columns.webp",
+   "reviewed": true
   },
   {
    "id": "chart-barrel-staves-minimum-water-level",
@@ -3107,7 +3161,16 @@
     "cycle"
    ],
    "description": "Two thick 3D-extruded curved arrows interlocked in 180-degree rotational symmetry, each with continuous shaded vertical sidewalls, a lit curved front face carrying a circular icon badge, and an aligned side narrative card with description and optional supporting bullet points.",
-   "usageNote": "Use for two opposing, counterbalancing, or mutually reinforcing forces, trade-offs, push-pull dynamics, or two-way feedback loops where each side carries a short explanation and optional supporting points. Works across speed vs. reliability trade-offs, centralization vs. autonomy, growth vs. margin discipline, and supply-demand loops. Not for three or more options, quantitative comparisons, or linear multi-step workflows."
+   "usageNote": "Use for two opposing, counterbalancing, or mutually reinforcing forces, trade-offs, push-pull dynamics, or two-way feedback loops where each side carries a short explanation and optional supporting points. Works across speed vs. reliability trade-offs, centralization vs. autonomy, growth vs. margin discipline, and supply-demand loops. Not for three or more options, quantitative comparisons, or linear multi-step workflows.",
+   "width": 740,
+   "height": 475,
+   "bytes": 61007,
+   "sha256": "1a2c895f8939ef1b8e5046f816f85864336aefdb0d17a4e2c3fb2e8508cd7425",
+   "thumbWidth": 1200,
+   "thumbHeight": 770,
+   "svg": "svg/comparison-extruded-opposing-arrows.svg",
+   "thumb": "thumbs/comparison-extruded-opposing-arrows.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-harbor-tide-boats-market-growth",
@@ -3126,7 +3189,16 @@
     "comparison"
    ],
    "description": "A solid isometric balance: a plinth and pillar carry a beam whose two ends hold level platforms on posts; each platform stacks one block per trait, its height exactly proportional to its whole-number weight, with the trait label on the block's front face and its weight on the end face, the side name and exact total on the platform, and the difference on the plinth. The heavier side drops 2° per point of difference, capped at 12°; equal totals keep the beam level.",
-   "usageNote": "For weighing two options or positions by scored reasons, such as pros against cons, build against buy, benefits against risks, or two vendors, hires or locations, when each reason carries a 1-5 importance weight. Weights are judged importance, not measured amounts. Not for more than two sides, more than four reasons per side, unweighted lists or measured quantities with units."
+   "usageNote": "For weighing two options or positions by scored reasons, such as pros against cons, build against buy, benefits against risks, or two vendors, hires or locations, when each reason carries a 1-5 importance weight. Weights are judged importance, not measured amounts. Not for more than two sides, more than four reasons per side, unweighted lists or measured quantities with units.",
+   "width": 562,
+   "height": 761,
+   "bytes": 100393,
+   "sha256": "803718f0bce506a2720f58bea08f9cd396ddc0a211f7443c929dc438ed5e7edd",
+   "thumbWidth": 1200,
+   "thumbHeight": 1625,
+   "svg": "svg/comparison-isometric-balance-beam-weighted-blocks.svg",
+   "thumb": "thumbs/comparison-isometric-balance-beam-weighted-blocks.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-isometric-opposed-pyramid-tiers-paired-values",
@@ -3136,7 +3208,16 @@
     "pyramid"
    ],
    "description": "Two solid tiered hierarchies taper in opposite directions around one shared level spine. Corresponding colors and aligned tier centers join each level to its two short front-face descriptions.",
-   "usageNote": "Use to compare central and local responsibilities, paired service-tier roles or two learning perspectives at the same ordered levels. Widths and heights are schematic, without numeric contribution, population, importance or a preferred side."
+   "usageNote": "Use to compare central and local responsibilities, paired service-tier roles or two learning perspectives at the same ordered levels. Widths and heights are schematic, without numeric contribution, population, importance or a preferred side.",
+   "width": 954,
+   "height": 517,
+   "bytes": 76742,
+   "sha256": "5b24defcfcde15cabbbd813cee8120e82e2fd2830abb182ef5b527fb9b19d35e",
+   "thumbWidth": 1200,
+   "thumbHeight": 650,
+   "svg": "svg/comparison-isometric-opposed-pyramid-tiers-paired-values.svg",
+   "thumb": "thumbs/comparison-isometric-opposed-pyramid-tiers-paired-values.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-isometric-unit-pools-overlapping-state-brackets",
@@ -3184,7 +3265,16 @@
     "comparison"
    ],
    "description": "Mirrored ribbon flags carry exact corresponding descriptions toward a common central criterion spine.",
-   "usageNote": "For comparing service offers, policies or working methods by the same criteria. Flag widths are schematic; the design does not infer ratings, ranking or a winner."
+   "usageNote": "For comparing service offers, policies or working methods by the same criteria. Flag widths are schematic; the design does not infer ratings, ranking or a winner.",
+   "width": 706,
+   "height": 456,
+   "bytes": 51895,
+   "sha256": "9c9e8c03fc805703afed50ec7c05d4d078ab4651cd58c56e8828d7ea2e13bf29",
+   "thumbWidth": 1200,
+   "thumbHeight": 775,
+   "svg": "svg/comparison-mirrored-criteria-ribbon-flags.svg",
+   "thumb": "thumbs/comparison-mirrored-criteria-ribbon-flags.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-ocean-basin-pot-scope-capacity",
@@ -3204,7 +3294,16 @@
     "pyramid"
    ],
    "description": "Two opposing tapered stacks preserve exact descriptions at shared ordered levels around a central correspondence rail.",
-   "usageNote": "For paired support and ownership roles, training perspectives or current and future responsibilities. Ordered levels correspond exactly; taper is schematic and does not establish numeric contributions or assessed progress."
+   "usageNote": "For paired support and ownership roles, training perspectives or current and future responsibilities. Ordered levels correspond exactly; taper is schematic and does not establish numeric contributions or assessed progress.",
+   "width": 776,
+   "height": 435,
+   "bytes": 50397,
+   "sha256": "c7672e3b72ba557b2b5b7a1a0bb8d788f9571da12e5a09c036bda9b004437788",
+   "thumbWidth": 1200,
+   "thumbHeight": 673,
+   "svg": "svg/comparison-opposed-tier-wedges-paired-levels.svg",
+   "thumb": "thumbs/comparison-opposed-tier-wedges-paired-levels.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-paired-fan-leaves-shared-criterion-brackets",
@@ -3213,7 +3312,16 @@
     "comparison"
    ],
    "description": "Paired shallow solid leaves with upright captions form one open fan. Each adjacent pair belongs to an outer criterion bracket; two consistent colours identify the alternatives across two to five pairs.",
-   "usageNote": "Compare service formats, travel arrangements or membership offers on two to five qualitative criteria. Adjacent leaves are counterparts, not sequential steps. Equal leaf areas and radii carry no numeric meaning."
+   "usageNote": "Compare service formats, travel arrangements or membership offers on two to five qualitative criteria. Adjacent leaves are counterparts, not sequential steps. Equal leaf areas and radii carry no numeric meaning.",
+   "width": 740,
+   "height": 522,
+   "bytes": 147379,
+   "sha256": "e5c9ad3de68b259c970b767ca5cbd814274c4e418f17f8e224ac76ef4be491ef",
+   "thumbWidth": 1200,
+   "thumbHeight": 847,
+   "svg": "svg/comparison-paired-fan-leaves-shared-criterion-brackets.svg",
+   "thumb": "thumbs/comparison-paired-fan-leaves-shared-criterion-brackets.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-paired-states-intervention-seams",
@@ -3252,7 +3360,16 @@
     "framework"
    ],
    "description": "A 3D perspective circular carousel of rounded flat-top hexagonal plates: one large bright hero hexagon centered in the foreground, flanked by two mid-depth peer hexagons carrying icons, titles, and descriptions, with six progressively smaller, darker-shaded background hexagons curving smoothly behind on both sides to complete the carousel ring with crisp border strokes and clipped overlap cast shadows.",
-   "usageNote": "Suits focal-point showcases, three-pillar frameworks, featured-option comparisons, or product capability spotlights where one primary hero concept takes center stage flanked by two complementary peers: core platform pillars, featured plan spotlight, strategic centerpiece with supporting enablers, or key initiative overview. Not for quantitative charts, timelines, or lists of more than three foreground items."
+   "usageNote": "Suits focal-point showcases, three-pillar frameworks, featured-option comparisons, or product capability spotlights where one primary hero concept takes center stage flanked by two complementary peers: core platform pillars, featured plan spotlight, strategic centerpiece with supporting enablers, or key initiative overview. Not for quantitative charts, timelines, or lists of more than three foreground items.",
+   "width": 802,
+   "height": 483,
+   "bytes": 64100,
+   "sha256": "6b844f5770cde4d2f7cca021c3443df153b666092142f4be89e012e575252ad0",
+   "thumbWidth": 1200,
+   "thumbHeight": 723,
+   "svg": "svg/comparison-perspective-hexagon-carousel.svg",
+   "thumb": "thumbs/comparison-perspective-hexagon-carousel.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-podium-ranked-blocks-value-heights",
@@ -3272,7 +3389,16 @@
     "framework"
    ],
    "description": "One subject crowns two continuous example fields. Measured inward seams attach each supplied principle to its exact preferred and avoided example pair, preserving literal sample text rather than generating replacements.",
-   "usageNote": "For two to four supplied principles, each owning one exact preferred example and one exact example to avoid: brand voice guides, product interface copy, support reply standards, documentation style, naming conventions, inclusive language or meeting etiquette. Paired examples remain source text with at most two declared LF lines; field widths follow actual literal text. Not for invented testimonials, inferred assessments, automatic rewrites, long passages or independent Do/Avoid lists."
+   "usageNote": "For two to four supplied principles, each owning one exact preferred example and one exact example to avoid: brand voice guides, product interface copy, support reply standards, documentation style, naming conventions, inclusive language or meeting etiquette. Paired examples remain source text with at most two declared LF lines; field widths follow actual literal text. Not for invented testimonials, inferred assessments, automatic rewrites, long passages or independent Do/Avoid lists.",
+   "width": 864,
+   "height": 391,
+   "bytes": 51625,
+   "sha256": "023a7d0cf06cfdaf9c82d13a7b50bd194de0203fe1bb95a9115c7825185f0642",
+   "thumbWidth": 1200,
+   "thumbHeight": 543,
+   "svg": "svg/comparison-principle-preferred-avoided-example-fields.svg",
+   "thumb": "thumbs/comparison-principle-preferred-avoided-example-fields.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-road-loops-rework-detours",
@@ -3282,7 +3408,16 @@
     "process"
    ],
    "description": "Two to five solid asphalt roads with real width and thickness run side by side across a floor seen from above, from one shared start line to a checkered end line. The direct route runs straight; every other road ties itself into one loop per supplied repeat, each loop crossing itself on a raised deck that casts its shadow on the road below. Beside each road its name, loop count, value and reason; past the end line its value as a multiple of the direct route's.",
-   "usageNote": "Use to compare routes through the same work by how often each goes back over the same ground: process variants with rework rounds, approval chains with resubmissions, customer journeys with repeat contacts, delivery paths with re-handoffs. Exactly one route is direct; up to four loops per road. Loop size and road length are schematic. Not for sequential steps, branching flows, timelines or routes with no shared start and end."
+   "usageNote": "Use to compare routes through the same work by how often each goes back over the same ground: process variants with rework rounds, approval chains with resubmissions, customer journeys with repeat contacts, delivery paths with re-handoffs. Exactly one route is direct; up to four loops per road. Loop size and road length are schematic. Not for sequential steps, branching flows, timelines or routes with no shared start and end.",
+   "width": 886,
+   "height": 635,
+   "bytes": 122748,
+   "sha256": "3d8058c6d68f4b1e0c2dc43aa5c1f43d276eaaf77c334197a2cc3ee1a632e010",
+   "thumbWidth": 1200,
+   "thumbHeight": 860,
+   "svg": "svg/comparison-road-loops-rework-detours.svg",
+   "thumb": "thumbs/comparison-road-loops-rework-detours.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-seesaw-weighted-blocks",
@@ -3329,7 +3464,16 @@
     "framework"
    ],
    "description": "Two opposing stacks of 3–4 horizontal tonal-ramp bands that sweep inward along smooth cubic Bezier curves and twist over-and-under through a central scissor nexus, with shoulder-mounted icons, cast crossover shadows, side header pills, and measured titles and descriptions inside each band.",
-   "usageNote": "Suits before-and-after transformations, old-vs-new operating models, competing strategic approaches, or two opposing sets of 3–4 parallel factors meeting at a central inflection point: legacy vs modern architecture, product-led vs sales-led motion, reactive vs proactive operations, and current vs target state. Not for quantitative charts, hierarchies, or multi-step sequential timelines."
+   "usageNote": "Suits before-and-after transformations, old-vs-new operating models, competing strategic approaches, or two opposing sets of 3–4 parallel factors meeting at a central inflection point: legacy vs modern architecture, product-led vs sales-led motion, reactive vs proactive operations, and current vs target state. Not for quantitative charts, hierarchies, or multi-step sequential timelines.",
+   "width": 920,
+   "height": 475,
+   "bytes": 59462,
+   "sha256": "537ca7ab7217ee359bbed2414e838c68fc0875ea2060e57ab60e432d299f86e5",
+   "thumbWidth": 1200,
+   "thumbHeight": 620,
+   "svg": "svg/comparison-twisted-crossover-bands.svg",
+   "thumb": "thumbs/comparison-twisted-crossover-bands.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-winners-podium",
@@ -3358,7 +3502,16 @@
     "framework"
    ],
    "description": "Each concept occupies a sector in a directed loop. The phrase at each exit connects it to the next sector.",
-   "usageNote": "Use for a single closed chain of four concepts, with one incoming and one outgoing link per concept."
+   "usageNote": "Use for a single closed chain of four concepts, with one incoming and one outgoing link per concept.",
+   "width": 534,
+   "height": 605,
+   "bytes": 49536,
+   "sha256": "a473db7455fbbf9237ec01e696605da3fe1a1efb207a5bd6edbe6c191b2ae0d2",
+   "thumbWidth": 1200,
+   "thumbHeight": 1360,
+   "svg": "svg/concept-map-feedback-annulus.svg",
+   "thumb": "thumbs/concept-map-feedback-annulus.webp",
+   "reviewed": true
   },
   {
    "id": "concept-map-generality-rings",
@@ -3387,7 +3540,16 @@
     "framework"
    ],
    "description": "Concepts stand as solid tablets on one projected floor, in rows from the most general at the back to the most specific at the front, each row a shade paler. Every link is a flat ribbon lying on the floor from one tablet to another, ending in an arrowhead and carrying its linking phrase on an upright pill; a ribbon that does not step forward exactly one row is drawn in the accent as a cross-link.",
-   "usageNote": "Use for four to ten concepts joined by labeled relationships over at most four levels of at most four concepts, when the map should carry a slide on its own: a supply chain's actors, how a platform's parts depend on each other, a policy's logic, or a study topic. Not for a single central topic with branches, more than a dozen links, quantities, or ordered process steps."
+   "usageNote": "Use for four to ten concepts joined by labeled relationships over at most four levels of at most four concepts, when the map should carry a slide on its own: a supply chain's actors, how a platform's parts depend on each other, a policy's logic, or a study topic. Not for a single central topic with branches, more than a dozen links, quantities, or ordered process steps.",
+   "width": 1112,
+   "height": 756,
+   "bytes": 79029,
+   "sha256": "961e4b27cf4fc57603d0d5f4ff8755f3783afa9ec23feca5629494b229cd46e7",
+   "thumbWidth": 1200,
+   "thumbHeight": 816,
+   "svg": "svg/concept-map-isometric-tablets-floor-ribbons.svg",
+   "thumb": "thumbs/concept-map-isometric-tablets-floor-ribbons.webp",
+   "reviewed": true
   },
   {
    "id": "concept-map-paired-perspectives",
@@ -3397,7 +3559,16 @@
     "framework"
    ],
    "description": "Two subjects face one another across a shared set of concepts. Read each side inward.",
-   "usageNote": "Use when two source concepts each relate to all of the same two to four targets. Use one linking phrase per edge."
+   "usageNote": "Use when two source concepts each relate to all of the same two to four targets. Use one linking phrase per edge.",
+   "width": 488,
+   "height": 400,
+   "bytes": 51143,
+   "sha256": "6dda9aeefc322225d92504dc06cf15c212b5e6147e3673021d0230b0afcaae26",
+   "thumbWidth": 1200,
+   "thumbHeight": 984,
+   "svg": "svg/concept-map-paired-perspectives.svg",
+   "thumb": "thumbs/concept-map-paired-perspectives.webp",
+   "reviewed": true
   },
   {
    "id": "concept-map-parallel-passages",
@@ -3476,7 +3647,16 @@
     "process"
    ],
    "description": "Four to six sculpted beveled boomerang blades point inward around a central hub medallion with a quiet clockwise orbital flow ring. Each boomerang cradles a circular icon badge in its outer V-pocket, linked by clean horizontal leaders to symmetrical flanking stage columns with numbered headings and concise descriptions.",
-   "usageNote": "Use for a four-to-six-stage repeating cycle or closed-loop process where every stage converges on and sustains a shared core outcome: product growth lifecycles, continuous quality improvement, customer retention flywheels, or security operations loops. Stage arcs are equal and schematic; not for measured durations, proportional volumes, linear timelines, or branching decision workflows."
+   "usageNote": "Use for a four-to-six-stage repeating cycle or closed-loop process where every stage converges on and sustains a shared core outcome: product growth lifecycles, continuous quality improvement, customer retention flywheels, or security operations loops. Stage arcs are equal and schematic; not for measured durations, proportional volumes, linear timelines, or branching decision workflows.",
+   "width": 864,
+   "height": 481,
+   "bytes": 93732,
+   "sha256": "8a8fcb1ad31934ce7ac8c38edb4caf9dc67b47c7a10505e1318d5eb9ee99d96b",
+   "thumbWidth": 1200,
+   "thumbHeight": 668,
+   "svg": "svg/cycle-boomerang-ring.svg",
+   "thumb": "thumbs/cycle-boomerang-ring.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-boomerang-star-ring",
@@ -3589,7 +3769,16 @@
     "process"
    ],
    "description": "Twin tangent circular donut rings forming a continuous S-serpentine wave: the upper 180-degree arc of the left ring divides into four shaded icon segments (01–04) flowing flush through the center tangency into the lower 180-degree arc of the right ring (05–08), paired with recessed neutral complementary tracks, inner numbered mini-pie dials, and eight badged flanking callouts.",
-   "usageNote": "Suits eight-stage continuous lifecycles split into two coupled four-stage halves (such as discovery-to-delivery, acquisition-to-retention, planning-to-execution, or build-to-operate cycles). Not for variable-count lists, branching flowcharts, or proportional pie charts."
+   "usageNote": "Suits eight-stage continuous lifecycles split into two coupled four-stage halves (such as discovery-to-delivery, acquisition-to-retention, planning-to-execution, or build-to-operate cycles). Not for variable-count lists, branching flowcharts, or proportional pie charts.",
+   "width": 1008,
+   "height": 451,
+   "bytes": 67904,
+   "sha256": "82ce454ce78fb07e621be63725860e8901c6616a74129e78c1dd66483db09b7e",
+   "thumbWidth": 1200,
+   "thumbHeight": 537,
+   "svg": "svg/cycle-dual-ring-serpentine-eight.svg",
+   "thumb": "thumbs/cycle-dual-ring-serpentine-eight.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-entry-rail-phase-ring",
@@ -3599,7 +3788,16 @@
     "process"
    ],
    "description": "A one-time entry rail flows into a separate recurring ring, preserving the distinction between setup and repeated work.",
-   "usageNote": "For service setup and delivery, customer activation and use, or community onboarding and participation. Entry steps occur once; only the ring repeats. Geometry does not encode time or completion."
+   "usageNote": "For service setup and delivery, customer activation and use, or community onboarding and participation. Entry steps occur once; only the ring repeats. Geometry does not encode time or completion.",
+   "width": 823,
+   "height": 538,
+   "bytes": 52357,
+   "sha256": "a9645d1318770ae18a16c003a780ac566080284951254d48e3481f6b3cd2ead2",
+   "thumbWidth": 1200,
+   "thumbHeight": 784,
+   "svg": "svg/cycle-entry-rail-phase-ring.svg",
+   "thumb": "thumbs/cycle-entry-rail-phase-ring.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-ferris-wheel-rotation-schedule",
@@ -3664,7 +3862,16 @@
     "process"
    ],
    "description": "Four origami-folded trapezoidal bands pinwheeling clockwise around a central square aperture with 45-degree mitered outer bevels, tucked inner fold-shadow wedges, centered face icons, and four bevel-linked corner detail cards.",
-   "usageNote": "Suits four-stage continuous cycles and iterative loops where each phase folds seamlessly into the next, such as quarterly planning cycles, PDCA improvement loops, product discovery-delivery cadences, incident review loops, or brand-growth flywheels. Fixed at four stages; not for linear processes with variable step counts or quantitative charts."
+   "usageNote": "Suits four-stage continuous cycles and iterative loops where each phase folds seamlessly into the next, such as quarterly planning cycles, PDCA improvement loops, product discovery-delivery cadences, incident review loops, or brand-growth flywheels. Fixed at four stages; not for linear processes with variable step counts or quantitative charts.",
+   "width": 812,
+   "height": 427,
+   "bytes": 55101,
+   "sha256": "48f876c92a7cd0da395dac4adbd8d4a7bd2791cf2751416829c860f01e721f3b",
+   "thumbWidth": 1200,
+   "thumbHeight": 631,
+   "svg": "svg/cycle-folded-aperture-square.svg",
+   "thumb": "thumbs/cycle-folded-aperture-square.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-folded-ribbon-square",
@@ -3673,7 +3880,16 @@
     "cycle"
    ],
    "description": "Four folded diagonal ribbon arrows wrap clockwise around a central square plate with shaded underside curls, arrowhead icons, and symmetrical flanking stage cards.",
-   "usageNote": "Four-stage recurring cycles such as continuous improvement (PDCA), incident response loops, or iterative product discovery. An ordered four-stage closed cycle, not an open linear process, a variable-count list, or a quantitative chart."
+   "usageNote": "Four-stage recurring cycles such as continuous improvement (PDCA), incident response loops, or iterative product discovery. An ordered four-stage closed cycle, not an open linear process, a variable-count list, or a quantitative chart.",
+   "width": 988,
+   "height": 487,
+   "bytes": 60389,
+   "sha256": "773fbab8d015d6967b088e91ed2a1c4c1da57d8ead69de47dbae22a58de7328e",
+   "thumbWidth": 1200,
+   "thumbHeight": 591,
+   "svg": "svg/cycle-folded-ribbon-square.svg",
+   "thumb": "thumbs/cycle-folded-ribbon-square.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-folded-triad-arrows",
@@ -3693,7 +3909,16 @@
     "hub-and-spoke"
    ],
    "description": "Five to eight curved folded-paper turbine blades wrapping cyclically around a machined circular hub, each blade sweeping outward to a sharp tip and tucking a darkened triangular fold pocket behind the neighboring blade, with contrast-checked blade icons and balanced left/right linked callout cards.",
-   "usageNote": "Use for a five-to-eight stage recurring cycle, operating flywheel, or holistic capability wheel centered on one unifying core theme. Not for linear timelines, branching workflows, or quantitative charts."
+   "usageNote": "Use for a five-to-eight stage recurring cycle, operating flywheel, or holistic capability wheel centered on one unifying core theme. Not for linear timelines, branching workflows, or quantitative charts.",
+   "width": 924,
+   "height": 495,
+   "bytes": 65236,
+   "sha256": "c04e6b263a627b58c7cd132f8d8f2d319c8d03793e1d8fb5bd02c6e7c3080cba",
+   "thumbWidth": 1200,
+   "thumbHeight": 643,
+   "svg": "svg/cycle-folded-windmill-blades.svg",
+   "thumb": "thumbs/cycle-folded-windmill-blades.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-four-link-clover-loop",
@@ -3723,7 +3948,16 @@
     "hub-and-spoke"
    ],
    "description": "A human head in side view, facing left. Its skull is an open ring of four to eight segments that runs clockwise from the throat, up the face and over the crown, to the nape; each segment is cut from the silhouette itself, so the first steps take the chin, lips, nose and brow, and segments meet at chevron joints that point the way the cycle turns. Each segment carries its step number and icon. A disc inside the ring holds the cycle's focus under a bulb, and each step's title and description sit beside the head with a leader from the segment's edge, the first half on the left and the rest on the right.",
-   "usageNote": "Use for four to eight steps of a repeating mental or learning process: a decision cycle, problem solving, design thinking, learning stages, a reflection or coaching loop, a research method. Steps run in order from the throat over the head; segments are equal, so their size carries no value. Not for quantities, hierarchies, comparisons, or processes with no thinking or learning subject."
+   "usageNote": "Use for four to eight steps of a repeating mental or learning process: a decision cycle, problem solving, design thinking, learning stages, a reflection or coaching loop, a research method. Steps run in order from the throat over the head; segments are equal, so their size carries no value. Not for quantities, hierarchies, comparisons, or processes with no thinking or learning subject.",
+   "width": 900,
+   "height": 519,
+   "bytes": 64850,
+   "sha256": "ed2e4fcdd0503ed13044e7d21ab38da36ba3b9f7e807467fab37387ec406f2f8",
+   "thumbWidth": 1200,
+   "thumbHeight": 692,
+   "svg": "svg/cycle-head-profile-ring.svg",
+   "thumb": "thumbs/cycle-head-profile-ring.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-hexagonal-arrow-bands-owned-corner-captions",
@@ -3732,7 +3966,16 @@
     "cycle"
    ],
    "description": "Six arrow turns form a closed hexagonal band around a shared purpose. Upright captions sit inside each corner and fitted tip-and-notch joins show clockwise recurrence.",
-   "usageNote": "Six-phase campaign planning, product improvement or recurring operations. An ordered recurring cycle, not an open process, proportional timeline or six unrelated categories."
+   "usageNote": "Six-phase campaign planning, product improvement or recurring operations. An ordered recurring cycle, not an open process, proportional timeline or six unrelated categories.",
+   "width": 596,
+   "height": 732,
+   "bytes": 86588,
+   "sha256": "6067167ef1cadfa4be56194be6a955629686fca1e681911e742a39ec5f7dc031",
+   "thumbWidth": 1200,
+   "thumbHeight": 1474,
+   "svg": "svg/cycle-hexagonal-arrow-bands-owned-corner-captions.svg",
+   "thumb": "thumbs/cycle-hexagonal-arrow-bands-owned-corner-captions.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-infinity-two-loops-icon-stages",
@@ -3741,7 +3984,16 @@
     "cycle"
    ],
    "description": "One directed figure-eight path passes through two named phases, each with two to four icon stages and external caption cards. A gap at the crossing marks an overpass, not a branch.",
-   "usageNote": "Use for two phases that feed each other forever, each with two to four stages, such as DevOps (dev and ops), build and learn, design and deliver, or train and deploy. Not for a single loop, one-way processes, timelines, comparisons, hierarchies, or funnels."
+   "usageNote": "Use for two phases that feed each other forever, each with two to four stages, such as DevOps (dev and ops), build and learn, design and deliver, or train and deploy. Not for a single loop, one-way processes, timelines, comparisons, hierarchies, or funnels.",
+   "width": 1088,
+   "height": 659,
+   "bytes": 60207,
+   "sha256": "ca968140bd5f26c1d30ea3f8c734377f4c26049bf06fd66cde53f2acf9486ecf",
+   "thumbWidth": 1200,
+   "thumbHeight": 727,
+   "svg": "svg/cycle-infinity-two-loops-icon-stages.svg",
+   "thumb": "thumbs/cycle-infinity-two-loops-icon-stages.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-interlaced-s-arcs",
@@ -4175,7 +4427,16 @@
     "architecture"
    ],
    "description": "A square matrix of supplied directed dependencies with an explicit row-depends-on-column key.",
-   "usageNote": "Use for dense binary dependencies including cycles and reciprocal edges. Unlike the published dependency graph, every crossing has a stable cell. Does not infer transitive closure, independence or dependency weights."
+   "usageNote": "Use for dense binary dependencies including cycles and reciprocal edges. Unlike the published dependency graph, every crossing has a stable cell. Does not infer transitive closure, independence or dependency weights.",
+   "width": 500,
+   "height": 366,
+   "bytes": 51742,
+   "sha256": "ac97f985faed3ac8a3b200282513300209a261dfb364f51fa40d0295a5c5846c",
+   "thumbWidth": 1200,
+   "thumbHeight": 879,
+   "svg": "svg/dependency-matrix-same-order-rows-columns.svg",
+   "thumb": "thumbs/dependency-matrix-same-order-rows-columns.webp",
+   "reviewed": true
   },
   {
    "id": "do-dont-side-cards-check-cross-points",
@@ -4212,7 +4473,16 @@
     "architecture"
    ],
    "description": "Two to eight entity boxes listing their fields with optional data types and primary or foreign key tags, arranged downward and joined by routed relationship links that end in crow's-foot symbols for how many records relate, each link optionally labeled.",
-   "usageNote": "Use for a data model, such as the tables of a shop, a booking system, or a school database, where each entity lists its fields and each relationship states how many relate to how many. Not for services calling each other (use the dependency graph), a hierarchy, processes, or comparisons, and not for an entity related to itself."
+   "usageNote": "Use for a data model, such as the tables of a shop, a booking system, or a school database, where each entity lists its fields and each relationship states how many relate to how many. Not for services calling each other (use the dependency graph), a hierarchy, processes, or comparisons, and not for an entity related to itself.",
+   "width": 500,
+   "height": 724,
+   "bytes": 56937,
+   "sha256": "c045c9352834fa9e64e25a03722f02415d96f0cba1c5da398a9a707144c5ed02",
+   "thumbWidth": 1200,
+   "thumbHeight": 1738,
+   "svg": "svg/entity-relationship-field-boxes-cardinality-links.svg",
+   "thumb": "thumbs/entity-relationship-field-boxes-cardinality-links.webp",
+   "reviewed": true
   },
   {
    "id": "equation-terms-operators-result",
@@ -4321,7 +4591,16 @@
     "tree"
    ],
    "description": "One continuous stair descends from an ancestor to their latest listed descendant, one tread per person.",
-   "usageNote": "Use for a single direct line of three to six people. Each union names one parent and one child on that line."
+   "usageNote": "Use for a single direct line of three to six people. Each union names one parent and one child on that line.",
+   "width": 464,
+   "height": 673,
+   "bytes": 50920,
+   "sha256": "6882bcb182f93050d71912dfcf1d83205a419726de3111259e7b9d3198cf3ba1",
+   "thumbWidth": 1200,
+   "thumbHeight": 1741,
+   "svg": "svg/family-tree-direct-line-stair.svg",
+   "thumb": "thumbs/family-tree-direct-line-stair.webp",
+   "reviewed": true
   },
   {
    "id": "family-tree-hourglass-focus-couple",
@@ -4330,7 +4609,16 @@
     "tree"
    ],
    "description": "A family centred on one couple in a highlighted middle band: each partner's parents and grandparents sit above on that partner's side, their lines converging on the couple, and the couple's children and grandchildren fan out below beside their partners. Couples are tinted capsules of round initials avatars that shrink with distance from the centre. Supplied living or deceased status is shown independently of any unknown year.",
-   "usageNote": "Use when one couple joins two family lines: a wedding or anniversary tree, a family history centred on one generation, a genealogy summary for two sides of a family. Not for one person's ancestry alone, wide families with aunts, uncles and cousins, remarriages, or organisations."
+   "usageNote": "Use when one couple joins two family lines: a wedding or anniversary tree, a family history centred on one generation, a genealogy summary for two sides of a family. Not for one person's ancestry alone, wide families with aunts, uncles and cousins, remarriages, or organisations.",
+   "width": 868,
+   "height": 872,
+   "bytes": 68402,
+   "sha256": "fd49cfe01bf8efbf362e570e56ca4ddd8474eeaec688c1e083fe96cf96e221ff",
+   "thumbWidth": 1200,
+   "thumbHeight": 1205,
+   "svg": "svg/family-tree-hourglass-focus-couple.svg",
+   "thumb": "thumbs/family-tree-hourglass-focus-couple.webp",
+   "reviewed": true
   },
   {
    "id": "family-tree-lifespan-timeline",
@@ -4358,7 +4646,16 @@
     "tree"
    ],
    "description": "A row for each child intersects one column per recorded parent. Linked marks in a row identify co-parents.",
-   "usageNote": "Use to look up direct parentage across one extended family, with up to six parents and eight children. Each union needs a child."
+   "usageNote": "Use to look up direct parentage across one extended family, with up to six parents and eight children. Each union needs a child.",
+   "width": 697,
+   "height": 522,
+   "bytes": 56489,
+   "sha256": "d6b9c032a75c9f7dbbf96557c758625138fbceb1c9a1c9fc53ac7400412fcb39",
+   "thumbWidth": 1200,
+   "thumbHeight": 899,
+   "svg": "svg/family-tree-parentage-matrix.svg",
+   "thumb": "thumbs/family-tree-parentage-matrix.webp",
+   "reviewed": true
   },
   {
    "id": "feature-table-raised-column-marks",
@@ -4528,7 +4825,16 @@
     "tree"
    ],
    "description": "A cause-and-effect fishbone with a continuous filleted dark spine, vertical tail fin, and rounded triangular head holding the effect; two to six bold rounded right-triangle category fin wedges sit above and below the spine with oversized numerals and category names, and zero to three dot-anchored cause callouts stagger cleanly along each fin's diagonal hypotenuse.",
-   "usageNote": "Use to organize supplied or explicitly brainstormed causes of one outcome across two to six categories, such as onboarding delays, checkout drop-off, recurring defects, or release bottlenecks, when each cause benefits from both a short heading and a brief explanation. Empty categories remain open; supplied causes may appear in multiple categories. Fin sizes are schematic and imply no ranking or root cause. Not for counted quantitative attribution, timelines, or branching workflows."
+   "usageNote": "Use to organize supplied or explicitly brainstormed causes of one outcome across two to six categories, such as onboarding delays, checkout drop-off, recurring defects, or release bottlenecks, when each cause benefits from both a short heading and a brief explanation. Empty categories remain open; supplied causes may appear in multiple categories. Fin sizes are schematic and imply no ranking or root cause. Not for counted quantitative attribution, timelines, or branching workflows.",
+   "width": 1086,
+   "height": 543,
+   "bytes": 62752,
+   "sha256": "60be8bfcac10383d9484777122615a8771d9dfeabf3d9b2d9e5b634da3fd0d07",
+   "thumbWidth": 1200,
+   "thumbHeight": 600,
+   "svg": "svg/fishbone-fin-wedge-causes.svg",
+   "thumb": "thumbs/fishbone-fin-wedge-causes.webp",
+   "reviewed": true
   },
   {
    "id": "fishbone-skeleton-curved-ribs",
@@ -4537,7 +4843,16 @@
     "tree"
    ],
    "description": "A fish skeleton whose head holds the effect: a spine of vertebrae tapering from the head to a rayed tail fin, with two to six categories named at the tips of curved, tapering ribs that sweep back above and below it, and zero to four causes listed beside each rib, each joined to it by a fine barb.",
-   "usageNote": "Use to organize supplied or explicitly brainstormed possible causes of one problem or outcome, such as late releases, a recurring defect or customer churn, with two to six categories and zero to four causes per category. Empty categories remain open; supplied causes may belong to multiple categories. Rib length and position are schematic: no cause is ranked or proven by them. Not for multi-level chains of subcauses, hierarchies, taxonomies, processes, timelines, or comparisons."
+   "usageNote": "Use to organize supplied or explicitly brainstormed possible causes of one problem or outcome, such as late releases, a recurring defect or customer churn, with two to six categories and zero to four causes per category. Empty categories remain open; supplied causes may belong to multiple categories. Rib length and position are schematic: no cause is ranked or proven by them. Not for multi-level chains of subcauses, hierarchies, taxonomies, processes, timelines, or comparisons.",
+   "width": 1016,
+   "height": 513,
+   "bytes": 67077,
+   "sha256": "41bb52e713d38b1c99601a188842ad2fa465c6789c17d8a4c279c15f4661e98e",
+   "thumbWidth": 1200,
+   "thumbHeight": 606,
+   "svg": "svg/fishbone-skeleton-curved-ribs.svg",
+   "thumb": "thumbs/fishbone-skeleton-curved-ribs.webp",
+   "reviewed": true
   },
   {
    "id": "fishbone-spine-category-bones-cause-ribs",
@@ -5944,7 +6259,16 @@
     "funnel"
    ],
    "description": "One continuous ribbon coils down a vertical axis, one turn per stage. Each turn's front band is as wide as its stage's count on one shared scale and carries that count; the turn's back half shows its darker inner face behind and between the fronts as it narrows into the next stage. Callouts with each stage's title and its conversion from the previous stage alternate left and right, joined to their band's flank by short leaders.",
-   "usageNote": "Use for four to seven ordered, non-increasing counts of one cohort: a sales pipeline, a sign-up or checkout journey, a hiring pipeline, a campaign from reach to purchase. Front band widths are to scale; the coil's turns and depth are schematic. Not for qualitative stages without counts, growing values, or counts whose last stage is under a fifth of the first."
+   "usageNote": "Use for four to seven ordered, non-increasing counts of one cohort: a sales pipeline, a sign-up or checkout journey, a hiring pipeline, a campaign from reach to purchase. Front band widths are to scale; the coil's turns and depth are schematic. Not for qualitative stages without counts, growing values, or counts whose last stage is under a fifth of the first.",
+   "width": 818,
+   "height": 561,
+   "bytes": 182070,
+   "sha256": "0fd1e89e61b7b056255bc4f23658d040c91d1b175932694a38d1ce2107b83b6c",
+   "thumbWidth": 1200,
+   "thumbHeight": 823,
+   "svg": "svg/funnel-helical-ribbon-coil.svg",
+   "thumb": "thumbs/funnel-helical-ribbon-coil.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-hollow-ring-tiers",
@@ -5953,7 +6277,16 @@
     "funnel"
    ],
    "description": "Three to six hollow 3D frustum rings stack vertically along a shared tapering cone, seen from slightly above. Each tier shows a lit elliptical top rim, a deep concave inner bowl, a shaded tapered outer wall with a centered circular step badge, and a soft contact shadow beneath it. Horizontal leaders run from each ring's right flank to an aligned column of ringed markers and title-and-description blocks.",
-   "usageNote": "Use for three to six ordered stages of a qualitative funnel read from top to bottom: a B2B sales or demand funnel, a recruiting pipeline, an idea-to-launch innovation funnel, or a customer onboarding sequence. Ring taper is schematic and carries no quantitative scale. Not for measured conversion counts, proportional volumes, cycles, or unordered lists."
+   "usageNote": "Use for three to six ordered stages of a qualitative funnel read from top to bottom: a B2B sales or demand funnel, a recruiting pipeline, an idea-to-launch innovation funnel, or a customer onboarding sequence. Ring taper is schematic and carries no quantitative scale. Not for measured conversion counts, proportional volumes, cycles, or unordered lists.",
+   "width": 752,
+   "height": 579,
+   "bytes": 194868,
+   "sha256": "3ee7a19f659805c44aad6ee7ec2592ba35a052a266e839bcf3186758e5ba8440",
+   "thumbWidth": 1200,
+   "thumbHeight": 924,
+   "svg": "svg/funnel-hollow-ring-tiers.svg",
+   "thumb": "thumbs/funnel-hollow-ring-tiers.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-horizontal-cone-discs",
@@ -5972,7 +6305,16 @@
     "funnel"
    ],
    "description": "A continuous extruded taper joins successive cohort section heights on one common count scale. Stage captions and exact counts attach to the visible section datums above the solid.",
-   "usageNote": "A checkout, recruitment or activation cohort with supplied non-increasing counts. Full front-section height encodes count; horizontal spacing, depth and volume do not. Zero sections stay at zero."
+   "usageNote": "A checkout, recruitment or activation cohort with supplied non-increasing counts. Full front-section height encodes count; horizontal spacing, depth and volume do not. Zero sections stay at zero.",
+   "width": 728,
+   "height": 501,
+   "bytes": 56967,
+   "sha256": "7a3412bc86e3026097e6bc16987a6a0597c0c3a6bf99bd9afb8ad6be4b38b3f3",
+   "thumbWidth": 1200,
+   "thumbHeight": 826,
+   "svg": "svg/funnel-horizontal-solid-taper-count-section-datums.svg",
+   "thumb": "thumbs/funnel-horizontal-solid-taper-count-section-datums.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-horizontal-tapered-segments-rate-chips",
@@ -5981,7 +6323,16 @@
     "funnel"
    ],
    "description": "A schematic left-to-right taper with measured stage label cards above, optional supplied values inside, and previous-stage rate chips below each seam.",
-   "usageNote": "Use for three to six narrowing stages in sales, checkout, hiring, or filtering. Optional values and conversion percentages must be supplied. Taper is schematic, not proportional to quantities. Not for measured population comparisons or non-narrowing processes."
+   "usageNote": "Use for three to six narrowing stages in sales, checkout, hiring, or filtering. Optional values and conversion percentages must be supplied. Taper is schematic, not proportional to quantities. Not for measured population comparisons or non-narrowing processes.",
+   "width": 660,
+   "height": 365,
+   "bytes": 53292,
+   "sha256": "7215cf51a499b885cdc645d3af289e20ea9262c12932ccae3d62c2f028000c18",
+   "thumbWidth": 1200,
+   "thumbHeight": 664,
+   "svg": "svg/funnel-horizontal-tapered-segments-rate-chips.svg",
+   "thumb": "thumbs/funnel-horizontal-tapered-segments-rate-chips.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-hourglass-tube-core",
@@ -6000,7 +6351,16 @@
     "funnel"
    ],
    "description": "An illustrated screening hopper holds three narrowing stage trays; the fourth stage is the collected outcome below the outlet.",
-   "usageNote": "Four qualitative stages for workshop enrolment, recruitment or sales. Geometry shows order, not quantities."
+   "usageNote": "Four qualitative stages for workshop enrolment, recruitment or sales. Geometry shows order, not quantities.",
+   "width": 538,
+   "height": 587,
+   "bytes": 54202,
+   "sha256": "39f4de892d760bead208174bb79a66f71f4b4d33e6ee0040afb01a8235a20f41",
+   "thumbWidth": 1200,
+   "thumbHeight": 1309,
+   "svg": "svg/funnel-illustrated-hopper-screen-trays.svg",
+   "thumb": "thumbs/funnel-illustrated-hopper-screen-trays.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-inclined-axis-threaded-count-rings",
@@ -6009,7 +6369,16 @@
     "funnel"
    ],
    "description": "A slim cone lies tilted across the canvas, its wide mouth at the upper left and its tip at the lower right, with one thick hollow ring threaded around it per stage. Each ring's outer diameter is exactly proportional to its stage's count, the rings sit at equal steps along the axis in stage order, and a leader runs from each ring to its stage name, count and the conversion from the previous stage.",
-   "usageNote": "Use for three to six funnel stages with supplied, non-increasing whole counts where the last keeps at least a fifth of the first: a sales pipeline, a hiring funnel, grant or application review, sign-up to purchase. Ring diameter carries the count; the cone's taper and the equal spacing show order only, never time or effort. Not for stages without counts, counts that grow, branching paths or steep funnels whose last stage is under a fifth of the first."
+   "usageNote": "Use for three to six funnel stages with supplied, non-increasing whole counts where the last keeps at least a fifth of the first: a sales pipeline, a hiring funnel, grant or application review, sign-up to purchase. Ring diameter carries the count; the cone's taper and the equal spacing show order only, never time or effort. Not for stages without counts, counts that grow, branching paths or steep funnels whose last stage is under a fifth of the first.",
+   "width": 578,
+   "height": 515,
+   "bytes": 246945,
+   "sha256": "b04a6abc68b9996fce8b10e524161935380b293fd98cf135b60ef19c9b7454a9",
+   "thumbWidth": 1200,
+   "thumbHeight": 1069,
+   "svg": "svg/funnel-inclined-axis-threaded-count-rings.svg",
+   "thumb": "thumbs/funnel-inclined-axis-threaded-count-rings.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-inset-question-requirement-checkpoints",
@@ -6223,7 +6592,16 @@
     "timeline"
    ],
    "description": "Tasks grouped under two to four phases on equal-width period columns: each phase has a slim summary bar with end caps spanning its tasks, each task a bar from its start to its end period filled to its supplied percent complete with the percent beside it, and one optional highlighted period column carries a labeled pill.",
-   "usageNote": "For a phased plan whose status matters: a product launch by workstream, an office move, a clinical study setup, an event build-up, a system migration. Needs each task's phase, start and end period and percent complete. Not for exact dates, dependencies or critical paths, per-period effort, or plans without progress."
+   "usageNote": "For a phased plan whose status matters: a product launch by workstream, an office move, a clinical study setup, an event build-up, a system migration. Needs each task's phase, start and end period and percent complete. Not for exact dates, dependencies or critical paths, per-period effort, or plans without progress.",
+   "width": 882,
+   "height": 603,
+   "bytes": 56302,
+   "sha256": "e29ff5aa299dc4569795b69389f6250a9c984026be8d11572e821c35d64d370f",
+   "thumbWidth": 1200,
+   "thumbHeight": 820,
+   "svg": "svg/gantt-phase-summary-bars-task-progress-fills-current-period.svg",
+   "thumb": "thumbs/gantt-phase-summary-bars-task-progress-fills-current-period.webp",
+   "reviewed": true
   },
   {
    "id": "gantt-season-wheel",
@@ -6387,7 +6765,16 @@
     "architecture"
    ],
    "description": "A central ringed hub medallion embedded inside a deterministic multi-tier triangulated geodesic wireframe sphere with subtle directional low-poly facet shading and precision lattice vertex dots. Four to seven double-rimmed numbered outer nodes anchor to the mesh perimeter with accent-tinted structural chords and pair 1-to-1 with balanced left and right detail cards via non-crossing orthogonal leaders.",
-   "usageNote": "Suits networked ecosystems, distribution meshes, multi-stakeholder hubs, or interconnected architecture models with one central coordinator and 4–7 peer outer nodes: partner distribution networks, microservice meshes, supply-chain hubs, knowledge graphs, or stakeholder ecosystems. Not for linear timelines, hierarchies, or quantitative comparisons."
+   "usageNote": "Suits networked ecosystems, distribution meshes, multi-stakeholder hubs, or interconnected architecture models with one central coordinator and 4–7 peer outer nodes: partner distribution networks, microservice meshes, supply-chain hubs, knowledge graphs, or stakeholder ecosystems. Not for linear timelines, hierarchies, or quantitative comparisons.",
+   "width": 992,
+   "height": 479,
+   "bytes": 73941,
+   "sha256": "2b397346f240bfb6b5e30ddccad8419d306f0b7a524466d571e75193a47aa043",
+   "thumbWidth": 1200,
+   "thumbHeight": 580,
+   "svg": "svg/hub-geodesic-mesh-nodes.svg",
+   "thumb": "thumbs/hub-geodesic-mesh-nodes.webp",
+   "reviewed": true
   },
   {
    "id": "hub-honeycomb-ring",
@@ -6436,7 +6823,16 @@
     "hub-and-spoke"
    ],
    "description": "One plinth seen corner-on carries a central drum with the hub's title and description on its round front and an optional icon on its roof; four to eight low tablets stand in two columns either side, each joined to the drum by its own channel cut into the plinth and carrying its title, optional icon and one-line role on its front face.",
-   "usageNote": "For a core platform, team or offer and the four to eight parts that each depend on it directly, such as the services on a shared data platform, the departments around a customer team, the channels fed by one campaign, or the partners around a core product. Each satellite states its own role toward the hub. Tablet positions and channel lengths are schematic: they show direct association, not sequence, rank or quantity. Not for links between satellites, more than eight parts or long descriptions."
+   "usageNote": "For a core platform, team or offer and the four to eight parts that each depend on it directly, such as the services on a shared data platform, the departments around a customer team, the channels fed by one campaign, or the partners around a core product. Each satellite states its own role toward the hub. Tablet positions and channel lengths are schematic: they show direct association, not sequence, rank or quantity. Not for links between satellites, more than eight parts or long descriptions.",
+   "width": 816,
+   "height": 458,
+   "bytes": 120465,
+   "sha256": "31955a21da7a3e8d0b3b7986c717d3a488477bd77a41ca1bb203f8d95ee9f528",
+   "thumbWidth": 1200,
+   "thumbHeight": 674,
+   "svg": "svg/hub-isometric-drum-channel-spokes-labeled-tablets.svg",
+   "thumb": "thumbs/hub-isometric-drum-channel-spokes-labeled-tablets.webp",
+   "reviewed": true
   },
   {
    "id": "hub-lightbulb-ideas",
@@ -6446,7 +6842,16 @@
     "mind-map"
    ],
    "description": "A large lightbulb with a glass highlight, a looped filament, a banded screw base and a dark cap. Four to six ideas branch from it: each curved link leaves a ring on the glass and ends at a solid icon disc, with the idea's title and description beyond it, half the ideas on each side.",
-   "usageNote": "Use for four to six peer ideas that come from one insight or brainstorm: workshop outcomes, innovation themes, product ideas, creative principles. Order runs down the left side, then the right; position implies no rank. Not for processes, hierarchies, quantities or comparisons."
+   "usageNote": "Use for four to six peer ideas that come from one insight or brainstorm: workshop outcomes, innovation themes, product ideas, creative principles. Order runs down the left side, then the right; position implies no rank. Not for processes, hierarchies, quantities or comparisons.",
+   "width": 1064,
+   "height": 459,
+   "bytes": 56866,
+   "sha256": "e0a18b4bc6697aa12fcb08c5f795593a75144422ddd7ff8dcf6f2e27a98b6487",
+   "thumbWidth": 1200,
+   "thumbHeight": 518,
+   "svg": "svg/hub-lightbulb-ideas.svg",
+   "thumb": "thumbs/hub-lightbulb-ideas.webp",
+   "reviewed": true
   },
   {
    "id": "hub-nautilus-shell-wedges",
@@ -6466,7 +6871,16 @@
     "hub-and-spoke"
    ],
    "description": "A named icon core with one to three larger enclosing circles, separated by an inset at the bottom. Each upper crescent contains a level name and measured detail pills. Circle sizes and positions are schematic.",
-   "usageNote": "Use for successive enclosing contexts around one core, such as core, actual and augmented product benefits or named application layers. Each detail belongs to its own named level. Nesting does not imply cumulative set membership, dependency direction or measured areas. Not for quantitative markets, intersecting sets, branching hierarchies or ordered steps."
+   "usageNote": "Use for successive enclosing contexts around one core, such as core, actual and augmented product benefits or named application layers. Each detail belongs to its own named level. Nesting does not imply cumulative set membership, dependency direction or measured areas. Not for quantitative markets, intersecting sets, branching hierarchies or ordered steps.",
+   "width": 488,
+   "height": 559,
+   "bytes": 50511,
+   "sha256": "2c2bb55fd657ea4285fb8c6257fc0c8977020364a5091f8ff73a1ee26a14696c",
+   "thumbWidth": 1200,
+   "thumbHeight": 1375,
+   "svg": "svg/hub-nested-circles-crescent-pills.svg",
+   "thumb": "thumbs/hub-nested-circles-crescent-pills.webp",
+   "reviewed": true
   },
   {
    "id": "hub-orbit-rings-icon-satellites",
@@ -6475,7 +6889,16 @@
     "hub-and-spoke"
    ],
    "description": "Three to ten named icon or logo satellites on one or two explicitly supplied group rings, with measured names and arcs segmented around badges and ring labels.",
-   "usageNote": "Use for one center and three to ten named ecosystem members, grouped into one or two supplied rings. Ring distance is schematic and does not encode closeness, strength or rank. Not for ordered steps, timelines, cycles, comparisons or multi-level hierarchies."
+   "usageNote": "Use for one center and three to ten named ecosystem members, grouped into one or two supplied rings. Ring distance is schematic and does not encode closeness, strength or rank. Not for ordered steps, timelines, cycles, comparisons or multi-level hierarchies.",
+   "width": 439,
+   "height": 377,
+   "bytes": 70053,
+   "sha256": "7a0276fecd296d97d54f6ceb384aa6552f4e26f21128487eeb8abecf537e0a9b",
+   "thumbWidth": 1171,
+   "thumbHeight": 1005,
+   "svg": "svg/hub-orbit-rings-icon-satellites.svg",
+   "thumb": "thumbs/hub-orbit-rings-icon-satellites.webp",
+   "reviewed": true
   },
   {
    "id": "hub-orbital-electron-rings",
@@ -6494,7 +6917,16 @@
     "hub-and-spoke"
    ],
    "description": "Two named hubs each own three broad, labeled orbit segments. An integrated undirected band between the hub centers owns the single member shared by both.",
-   "usageNote": "Two departments sharing a capability, partner ecosystems sharing a provider, or two regional networks sharing a facility. Private members belong to exactly one hub and the single bridge belongs to both. Not measured affinity, reporting lines or a directed process."
+   "usageNote": "Two departments sharing a capability, partner ecosystems sharing a provider, or two regional networks sharing a facility. Private members belong to exactly one hub and the single bridge belongs to both. Not measured affinity, reporting lines or a directed process.",
+   "width": 818,
+   "height": 547,
+   "bytes": 143899,
+   "sha256": "3379abf62b7e43b104126527ad148411aee45b35c0356c6b5bd3d8797c29cb4a",
+   "thumbWidth": 1200,
+   "thumbHeight": 803,
+   "svg": "svg/hub-paired-orbits-shared-member-bridge.svg",
+   "thumb": "thumbs/hub-paired-orbits-shared-member-bridge.webp",
+   "reviewed": true
   },
   {
    "id": "hub-perspective-beam-panels",
@@ -6750,7 +7182,16 @@
     "list"
    ],
    "description": "Equal-weight points flow independently in two measured columns, with identifying icon tiles, titles and independently optional descriptions.",
-   "usageNote": "Use for 4–12 equal-weight points. Preserve source order down the left column, then the right; the left takes the extra point for odd counts. No paired rows, rankings or process order are implied."
+   "usageNote": "Use for 4–12 equal-weight points. Preserve source order down the left column, then the right; the left takes the extra point for odd counts. No paired rows, rankings or process order are implied.",
+   "width": 706,
+   "height": 348,
+   "bytes": 52926,
+   "sha256": "fc73b4a530736dc0d8d27f9c83fca2c4c93c6a06e709c6baadfbbb99afc0065a",
+   "thumbWidth": 1200,
+   "thumbHeight": 591,
+   "svg": "svg/key-points-two-columns-tinted-icons.svg",
+   "thumb": "thumbs/key-points-two-columns-tinted-icons.webp",
+   "reviewed": true
   },
   {
    "id": "layers-atrium-escalator-promotions",
@@ -6809,7 +7250,16 @@
     "layers"
    ],
    "description": "Three to six architectural 3D slabs stack vertically in an upward-looking isometric chevron projection: each slab joins a mid-lit left front face and a brighter right front face at a crisp central vertical spine over a deep shaded diamond underside visible between tiers. Each slab carries its two-digit index and slanted face label (with optional right-face value) matched to the exact face skew angle, flanked by alternating left (odd layers) and right (even layers) callout columns linked by horizontal leaders.",
-   "usageNote": "Use for three- to six-layer stacked architectures, operating models, security defense-in-depth stacks, capability maturity tiers, or product technology stacks where each layer needs a concise on-slab label and a fuller side explanation. Slab thickness and spacing are schematic and carry no quantitative scale. Not for measured bar or area charts, branching trees, cycles, or stacks with fewer than three or more than six layers."
+   "usageNote": "Use for three- to six-layer stacked architectures, operating models, security defense-in-depth stacks, capability maturity tiers, or product technology stacks where each layer needs a concise on-slab label and a fuller side explanation. Slab thickness and spacing are schematic and carry no quantitative scale. Not for measured bar or area charts, branching trees, cycles, or stacks with fewer than three or more than six layers.",
+   "width": 1012,
+   "height": 589,
+   "bytes": 63296,
+   "sha256": "19bf7c1658b00c8d33d96e894a5db78dc44e445d5b69cba5596a132427f613b4",
+   "thumbWidth": 1200,
+   "thumbHeight": 698,
+   "svg": "svg/layers-chevron-slab-stack.svg",
+   "thumb": "thumbs/layers-chevron-slab-stack.webp",
+   "reviewed": true
   },
   {
    "id": "layers-concentric-rainbow-arc",
@@ -6828,7 +7278,16 @@
     "layers"
    ],
    "description": "Three to five schematic concentric layers, with a central title, measured ring label pills and an explanatory legend on a neutral panel.",
-   "usageNote": "Use for named enclosing levels ordered from the core outward, with a description for each level. Circle sizes are schematic and do not establish quantitative areas, cumulative set membership or dependency direction. Use another design for sequences, cycles, comparisons or overlapping sets."
+   "usageNote": "Use for named enclosing levels ordered from the core outward, with a description for each level. Circle sizes are schematic and do not establish quantitative areas, cumulative set membership or dependency direction. Use another design for sequences, cycles, comparisons or overlapping sets.",
+   "width": 816,
+   "height": 551,
+   "bytes": 51045,
+   "sha256": "09ae874ea69a7fce14b8980716d624aa788258fb0ab6371e8bae689250d2e675",
+   "thumbWidth": 1200,
+   "thumbHeight": 810,
+   "svg": "svg/layers-concentric-rings-labeled-legend.svg",
+   "thumb": "thumbs/layers-concentric-rings-labeled-legend.webp",
+   "reviewed": true
   },
   {
    "id": "layers-coverage-block-tower",
@@ -6857,7 +7316,16 @@
     "list"
    ],
    "description": "A shaded solid sphere with one octant removed, so its three flat cut faces show three to six concentric shell bands from the outer skin to the core, over a flat contact shadow. Each band carries a marker whose curved leader runs to a numbered entry with its title and description beside the sphere.",
-   "usageNote": "Use for three to six layers that wrap one another around a center: core values out to outer offerings, a platform from its foundation to its customer-facing layer, the onion model of culture, rings of protection or influence. Shell thicknesses are equal and schematic and carry no value. Not for quantities, rankings, sequential processes or cycles."
+   "usageNote": "Use for three to six layers that wrap one another around a center: core values out to outer offerings, a platform from its foundation to its customer-facing layer, the onion model of culture, rings of protection or influence. Shell thicknesses are equal and schematic and carry no value. Not for quantities, rankings, sequential processes or cycles.",
+   "width": 840,
+   "height": 557,
+   "bytes": 154110,
+   "sha256": "dc119bf132b5f2c5ace0988b2af58601befaa12dd5d52dd24f681dd7c3672846",
+   "thumbWidth": 1200,
+   "thumbHeight": 796,
+   "svg": "svg/layers-cutaway-sphere-core.svg",
+   "thumb": "thumbs/layers-cutaway-sphere-core.webp",
+   "reviewed": true
   },
   {
    "id": "layers-cylinder-wedge-cutaway-valued-walls",
@@ -6887,7 +7355,16 @@
     "architecture"
    ],
    "description": "Three to ten components drawn as a projected house of cards: each component is a leaning pair of thin cards with real thickness, the base pairs standing on the floor and every pair above standing on a flat card that bridges the two neighbouring pairs it rests on. One fragile pair is drawn in the negative tone and every pair resting on it, directly or through others, in the warning tone, with a key. Each pair carries a number in its opening, matched to a name and description in columns beside the house.",
-   "usageNote": "Use to show what stacks on what and what falls if one piece fails: services on shared infrastructure, a plan on its assumptions, revenue on a few customers, a team on key people, leverage on borrowed money. Each component rests on exactly two neighbours below, at most four levels. Not for quantities, many-to-many dependency graphs, sequences or org charts."
+   "usageNote": "Use to show what stacks on what and what falls if one piece fails: services on shared infrastructure, a plan on its assumptions, revenue on a few customers, a team on key people, leverage on borrowed money. Each component rests on exactly two neighbours below, at most four levels. Not for quantities, many-to-many dependency graphs, sequences or org charts.",
+   "width": 1096,
+   "height": 567,
+   "bytes": 110432,
+   "sha256": "74b5b90a7ed3d4f24c29f7b3216e85a9d56098d09c7374b8e25fe0eca0da45ad",
+   "thumbWidth": 1200,
+   "thumbHeight": 621,
+   "svg": "svg/layers-house-of-cards-dependency-risk.svg",
+   "thumb": "thumbs/layers-house-of-cards-dependency-risk.webp",
+   "reviewed": true
   },
   {
    "id": "layers-iceberg-surface-subsurface",
@@ -6936,7 +7413,16 @@
     "layers"
    ],
    "description": "Three to four touching hexagonal solids form one nested terraced mass. Each outer terrace surrounds the inner layers, and every upright front face owns a directly readable title and description.",
-   "usageNote": "Protection layers, a product core with its surrounding platform, or organizational spheres of involvement. A dimensional containment alternative to concentric rings, distinct from a supporting slab stack or floating dependency plates. Schematic sizes, without quantitative shares or implied dependency direction."
+   "usageNote": "Protection layers, a product core with its surrounding platform, or organizational spheres of involvement. A dimensional containment alternative to concentric rings, distinct from a supporting slab stack or floating dependency plates. Schematic sizes, without quantitative shares or implied dependency direction.",
+   "width": 576,
+   "height": 561,
+   "bytes": 61135,
+   "sha256": "039f5fa524e15a2bd50773b50baa167251437836d9d20f69c8c8f9cfabc2085d",
+   "thumbWidth": 1200,
+   "thumbHeight": 1169,
+   "svg": "svg/layers-isometric-nested-hexagonal-terraces-direct-labels.svg",
+   "thumb": "thumbs/layers-isometric-nested-hexagonal-terraces-direct-labels.webp",
+   "reviewed": true
   },
   {
    "id": "layers-jenga-tower-pulled-blocks",
@@ -7035,7 +7521,16 @@
     "layers"
    ],
    "description": "Four to seven nested levels drawn as concentric bands of real thickness, the core innermost. Each band is one continuous strip: three quarters of a circle around the core, joined tangentially to a straight lane that runs right and carries the level's title and optional description, ending in a numbered tab folded up off the floor. Icon badges sit where every band crosses one shared diagonal spoke, and the bands deepen in tone toward the core.",
-   "usageNote": "Use for levels that each contain or build on the one inside them: rollout rings from the core team to general availability, circles of stakeholders from owners to the public, nested data-access or security scopes, a maturity model where each level extends the last. Not for unrelated categories, a process with a start and an end, or sized quantities: equal band widths and lane lengths show order and nesting, not size."
+   "usageNote": "Use for levels that each contain or build on the one inside them: rollout rings from the core team to general availability, circles of stakeholders from owners to the public, nested data-access or security scopes, a maturity model where each level extends the last. Not for unrelated categories, a process with a start and an end, or sized quantities: equal band widths and lane lengths show order and nesting, not size.",
+   "width": 760,
+   "height": 591,
+   "bytes": 182120,
+   "sha256": "9d12d5ce052fde86060a1a42ed20f8bbd54c6464113ee3ed30ae813cf8b7de38",
+   "thumbWidth": 1200,
+   "thumbHeight": 933,
+   "svg": "svg/layers-snail-unrolled-bands.svg",
+   "thumb": "thumbs/layers-snail-unrolled-bands.webp",
+   "reviewed": true
   },
   {
    "id": "layers-solid-slab-stack-owned-top-faces",
@@ -7364,7 +7859,16 @@
     "map"
    ],
    "description": "Align a register of supplied observations with the mapped latitude of each site.",
-   "usageNote": "Use for comparing sites from north to south. Keep the actual coordinates and reported amounts."
+   "usageNote": "Use for comparing sites from north to south. Keep the actual coordinates and reported amounts.",
+   "width": 676,
+   "height": 377,
+   "bytes": 261951,
+   "sha256": "12881d0a2aca0938893095bc3ee45be53b3bf71b11858c59bbfba565e2197152",
+   "thumbWidth": 1200,
+   "thumbHeight": 669,
+   "svg": "svg/map-latitude-register.svg",
+   "thumb": "thumbs/map-latitude-register.webp",
+   "reviewed": true
   },
   {
    "id": "map-point-proportional-circles",
@@ -7424,7 +7928,16 @@
     "timeline"
    ],
    "description": "Located team markers share their keys with translated working hours. Exact UTC intersections show when every site is staffed.",
-   "usageNote": "Use for distributed teams, support offices, or coordination hubs with one supplied local working window and one UTC offset per site. Offsets are for the declared example, with date and daylight changes handled before input."
+   "usageNote": "Use for distributed teams, support offices, or coordination hubs with one supplied local working window and one UTC offset per site. Offsets are for the declared example, with date and daylight changes handled before input.",
+   "width": 1086,
+   "height": 489,
+   "bytes": 264544,
+   "sha256": "d26f83cee9fa4ed1196ae12059162e712ed6a6aa9a83a99bd5162e4b111342b7",
+   "thumbWidth": 1200,
+   "thumbHeight": 540,
+   "svg": "svg/map-team-hours-utc-overlap.svg",
+   "thumb": "thumbs/map-team-hours-utc-overlap.webp",
+   "reviewed": true
   },
   {
    "id": "map-us-states-shaded-values-ranked-ledger",
@@ -7667,7 +8180,16 @@
     "matrix"
    ],
    "description": "A maturity assessment drawn as the cutaway of a building. Each ordered level is a floor, lowest at the ground, named on the left wall. Each assessed row owns one elevator shaft with its cable and guide rails: its car stands at the floor of its current level, and an optional dashed car outline marks its target floor, joined by an arrow for the distance still to travel. Row names sit under their shafts, with a key for the current and target marks.",
-   "usageNote": "Suits rating a few capabilities, teams or products against one ordered scale of levels and showing how far each still has to climb: digital, data, security or process maturity, skills levels, readiness reviews, customer tiers. Needs three to five ordered levels and three to six rows, each at one level with an optional target at or above it. Not for numeric scores, levels with long descriptions, or many rows: use a radar chart or the maturity grid."
+   "usageNote": "Suits rating a few capabilities, teams or products against one ordered scale of levels and showing how far each still has to climb: digital, data, security or process maturity, skills levels, readiness reviews, customer tiers. Needs three to five ordered levels and three to six rows, each at one level with an optional target at or above it. Not for numeric scores, levels with long descriptions, or many rows: use a radar chart or the maturity grid.",
+   "width": 800,
+   "height": 609,
+   "bytes": 59706,
+   "sha256": "b6cc05b1f0b1531250fd8c42ebb43e078f0105a33b39a0c1dce27794cca0ab3e",
+   "thumbWidth": 1200,
+   "thumbHeight": 914,
+   "svg": "svg/matrix-maturity-elevator-shafts-current-target-floors.svg",
+   "thumb": "thumbs/matrix-maturity-elevator-shafts-current-target-floors.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-maturity-levels-capability-rows-current-target",
@@ -7686,7 +8208,16 @@
     "matrix"
    ],
    "description": "Three to ten entries on two numeric axes split by supplied thresholds into four named quadrants, each a hollow marker at its current position with an optional arrow to a solid marker at its destination, labeled at the destination, with a key and a ledger of each entry's quadrant move. Numbered plotted keys match the complete entry names in the adjacent movement ledger.",
-   "usageNote": "Plans and observed shifts where entries move between positions: a portfolio repositioning plan by customer value and profitability, a capability shift by maturity and importance, accounts migrating by spend and engagement, markets moving by attractiveness and strength. Not for a single snapshot without movement (use a numeric quadrant matrix or scatter), for sized entries (use a bubble matrix) or for categorical positions."
+   "usageNote": "Plans and observed shifts where entries move between positions: a portfolio repositioning plan by customer value and profitability, a capability shift by maturity and importance, accounts migrating by spend and engagement, markets moving by attractiveness and strength. Not for a single snapshot without movement (use a numeric quadrant matrix or scatter), for sized entries (use a bubble matrix) or for categorical positions.",
+   "width": 884,
+   "height": 597,
+   "bytes": 61178,
+   "sha256": "40b59073ec36146db07778b0717baf743eda06fb87c6313795416f6726366a7d",
+   "thumbWidth": 1200,
+   "thumbHeight": 811,
+   "svg": "svg/matrix-movement-arrows-current-target-positions.svg",
+   "thumb": "thumbs/matrix-movement-arrows-current-target-positions.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-needs-response-correlations-roof",
@@ -7705,7 +8236,16 @@
     "matrix"
    ],
    "description": "A three-by-three grid of cells formed by two axes of three ordered levels, shaded in one accent that deepens as both levels rise. Each cell has an optional name and a count pill, and lists its entries as initials avatars with names and optional descriptions. Axis arrows, level labels and captions frame the grid.",
-   "usageNote": "Use to place named people, businesses, accounts, suppliers or products into the cell of two supplied three-level assessments: talent reviews (performance against potential), GE-McKinsey style portfolios (attractiveness against strength), account or supplier segmentation. Levels are categories, not scores. Not for numeric positions (use a scatter or quadrant plot), for two-by-two classifications or for more than four entries per cell."
+   "usageNote": "Use to place named people, businesses, accounts, suppliers or products into the cell of two supplied three-level assessments: talent reviews (performance against potential), GE-McKinsey style portfolios (attractiveness against strength), account or supplier segmentation. Levels are categories, not scores. Not for numeric positions (use a scatter or quadrant plot), for two-by-two classifications or for more than four entries per cell.",
+   "width": 830,
+   "height": 673,
+   "bytes": 66331,
+   "sha256": "b0e4aab42d63508aae902f2fd35079e99384a536e220f8c08ccce3abacb0f855",
+   "thumbWidth": 1200,
+   "thumbHeight": 973,
+   "svg": "svg/matrix-nine-box-graded-cells-placed-entries.svg",
+   "thumb": "thumbs/matrix-nine-box-graded-cells-placed-entries.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-numeric-quadrants-split-axes-keyed-points",
@@ -7735,7 +8275,16 @@
     "venn"
    ],
    "description": "Each crossing redraws two sets on the same area scale. Intersections come from shared member IDs, so a small lens, an empty gap and complete containment have distinct meanings.",
-   "usageNote": "Use for four named lists on one identity basis, such as pilot audiences, service entitlements or event participation. Each circle's size stays constant across the matrix."
+   "usageNote": "Use for four named lists on one identity basis, such as pilot audiences, service entitlements or event participation. Each circle's size stays constant across the matrix.",
+   "width": 646,
+   "height": 657,
+   "bytes": 55806,
+   "sha256": "562704dc448e1e0e5537d4e93983f36afbec556e1784e53d4fa943c4ac223247",
+   "thumbWidth": 1200,
+   "thumbHeight": 1220,
+   "svg": "svg/matrix-pairwise-membership-lenses.svg",
+   "thumb": "thumbs/matrix-pairwise-membership-lenses.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-peeled-corner-quadrants",
@@ -7774,7 +8323,16 @@
     "matrix"
    ],
    "description": "Four measured task groups under supplied binary criteria, with icon headers, derived counts and flowing task pills.",
-   "usageNote": "Use for tasks with supplied priority classifications under two binary criteria. Empty groups remain empty. Not for continuous coordinates, SWOT narratives or inferred urgency judgments."
+   "usageNote": "Use for tasks with supplied priority classifications under two binary criteria. Empty groups remain empty. Not for continuous coordinates, SWOT narratives or inferred urgency judgments.",
+   "width": 759,
+   "height": 439,
+   "bytes": 54674,
+   "sha256": "e06f6aec061a46c1f03d1f9a644eef8c361d888407e72f67006ad7124ddd1edd",
+   "thumbWidth": 1200,
+   "thumbHeight": 694,
+   "svg": "svg/matrix-priority-quadrants-task-pills.svg",
+   "thumb": "thumbs/matrix-priority-quadrants-task-pills.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-puzzle-quadrants",
@@ -7995,7 +8553,16 @@
     "list"
    ],
    "description": "Three to eight source-ordered titled points with large readable ordinals, independently optional explanations and measured divided rows.",
-   "usageNote": "Use for an ordered set of reasons, principles, tips or takeaways. Ordinals identify reading position; they do not express rank or process dependencies. Use a process or ranked-list design when those relationships are supplied."
+   "usageNote": "Use for an ordered set of reasons, principles, tips or takeaways. Ordinals identify reading position; they do not express rank or process dependencies. Use a process or ranked-list design when those relationships are supplied.",
+   "width": 486,
+   "height": 378,
+   "bytes": 48782,
+   "sha256": "3aff6d19a7e72ae0cfac56563c58cc2844010319b2d9f20e4a1b86d0927fd815",
+   "thumbWidth": 1200,
+   "thumbHeight": 933,
+   "svg": "svg/numbered-list-large-numerals-titled-points.svg",
+   "thumb": "thumbs/numbered-list-large-numerals-titled-points.webp",
+   "reviewed": true
   },
   {
    "id": "operating-model-customer-lifecycle",
@@ -8159,7 +8726,16 @@
     "org-chart"
    ],
    "description": "The leader sits in a central disc with an initials avatar, name and role. Around it, a ring of department bands sweeps an arc exactly proportional to each department's member count, with the department name set across its band. An outer band carries every member as an initials avatar inside their department's arc, with measured name and role labels placed radially outside the ring. Constant seams separate departments in both bands.",
-   "usageNote": "Use for one leader over two to six teams with one to six people each and three to sixteen people in total, when the relative size of each team matters as much as who belongs to it: company departments under a CEO, hospital teams under a ward lead, club committees under a chair, project workstreams under a lead. Names may be supplied independently; unnamed people use role icons. Not for reporting chains deeper than one level, for larger organisations, or for teams without people listed."
+   "usageNote": "Use for one leader over two to six teams with one to six people each and three to sixteen people in total, when the relative size of each team matters as much as who belongs to it: company departments under a CEO, hospital teams under a ward lead, club committees under a chair, project workstreams under a lead. Names may be supplied independently; unnamed people use role icons. Not for reporting chains deeper than one level, for larger organisations, or for teams without people listed.",
+   "width": 738,
+   "height": 729,
+   "bytes": 62739,
+   "sha256": "895017c1ec330b07f0ad30305fd8e89866ba823fec4f429f2c993fcd5ef50790",
+   "thumbWidth": 1200,
+   "thumbHeight": 1185,
+   "svg": "svg/org-chart-radial-department-arcs-member-ring.svg",
+   "thumb": "thumbs/org-chart-radial-department-arcs-member-ring.webp",
+   "reviewed": true
   },
   {
    "id": "org-chart-reporting-tree-lateral-advisory-roles",
@@ -8340,7 +8916,16 @@
     "architecture"
    ],
    "description": "Three adjoining rectangular spaces form one cutaway venue. Real shared partitions contain exact supplied openings; a labeled outer entrance belongs to its supplied room.",
-   "usageNote": "A simple venue wayfinding infographic for an office visit, event venue or pop-up store. Supplied rectangles tile one footprint: a full-depth left space and two stacked right spaces. One outer entrance opens into the left space, and two supplied openings connect it to the right spaces. Relative extents and opening positions remain exact. Uniform low wall height and thickness are schematic cutaway material, not ceiling or construction dimensions. No furniture, occupancy, circulation direction or building-code claim is inferred."
+   "usageNote": "A simple venue wayfinding infographic for an office visit, event venue or pop-up store. Supplied rectangles tile one footprint: a full-depth left space and two stacked right spaces. One outer entrance opens into the left space, and two supplied openings connect it to the right spaces. Relative extents and opening positions remain exact. Uniform low wall height and thickness are schematic cutaway material, not ceiling or construction dimensions. No furniture, occupancy, circulation direction or building-code claim is inferred.",
+   "width": 708,
+   "height": 539,
+   "bytes": 91916,
+   "sha256": "40cbe1c458cadc309d1fc29ca6f23a86f43ccdfeb1770f862c396cd0389c8111",
+   "thumbWidth": 1200,
+   "thumbHeight": 914,
+   "svg": "svg/plan-isometric-cutaway-rooms-shared-wall-door-openings.svg",
+   "thumb": "thumbs/plan-isometric-cutaway-rooms-shared-wall-door-openings.webp",
+   "reviewed": true
   },
   {
    "id": "plan-partitioned-meeting-room-pair",
@@ -8409,7 +8994,16 @@
     "list"
    ],
    "description": "Two to five plan rows with side icon badges, a name and optional audience, feature pills in a shared middle column, optional prices aligned on the right, and an explicitly supplied plan label.",
-   "usageNote": "Use for two to five plans, memberships, or packages with a price (or none), who each is for, and a few short key features, and optionally one recommended plan. Not for feature-by-feature tables, usage rates by volume, processes, or a single product's details."
+   "usageNote": "Use for two to five plans, memberships, or packages with a price (or none), who each is for, and a few short key features, and optionally one recommended plan. Not for feature-by-feature tables, usage rates by volume, processes, or a single product's details.",
+   "width": 670,
+   "height": 547,
+   "bytes": 55094,
+   "sha256": "dc11394c253d29facc30b05da07ef5c9403fc0b5c2d5d72c62dcf1da345b917f",
+   "thumbWidth": 1200,
+   "thumbHeight": 980,
+   "svg": "svg/pricing-rows-right-price-feature-pills.svg",
+   "thumb": "thumbs/pricing-rows-right-price-feature-pills.webp",
+   "reviewed": true
   },
   {
    "id": "pricing-stepped-inclusion-bands-aligned-tier-headings",
@@ -9467,7 +10061,16 @@
     "cycle"
    ],
    "description": "Put each notice deadline and renewal on one annual clock. A register preserves the exact dates while concentric tracks reveal overlapping notice periods.",
-   "usageNote": "Supply one calendar year and contracts with notice deadlines (start) before renewal dates (end). Dates use YYYY-MM-DD and both endpoints are in the indicated year."
+   "usageNote": "Supply one calendar year and contracts with notice deadlines (start) before renewal dates (end). Dates use YYYY-MM-DD and both endpoints are in the indicated year.",
+   "width": 571,
+   "height": 434,
+   "bytes": 55591,
+   "sha256": "a7644279eddb7176e978bca36ba0f674f07127443ee7fe3707d59507668519a9",
+   "thumbWidth": 1200,
+   "thumbHeight": 912,
+   "svg": "svg/procurement-renewal-calendar.svg",
+   "thumb": "thumbs/procurement-renewal-calendar.webp",
+   "reviewed": true
   },
   {
    "id": "procurement-supplier-concentration",
@@ -9768,7 +10371,16 @@
     "pyramid"
    ],
    "description": "Consistently projected three-face blocks form a triangular assembly; each keyed block retains its exact tier and component label.",
-   "usageNote": "Use for a capability foundation, a service operating model or levels of a learning programme. The complete assembly has one component at the top, two below and so on; individual blocks mean components, not measured volume or importance."
+   "usageNote": "Use for a capability foundation, a service operating model or levels of a learning programme. The complete assembly has one component at the top, two below and so on; individual blocks mean components, not measured volume or importance.",
+   "width": 461,
+   "height": 446,
+   "bytes": 69920,
+   "sha256": "b8255aa5855596dbd48f1da1c5312ce49cccf22745f9ee9227bf6dee8bdb72c5",
+   "thumbWidth": 1200,
+   "thumbHeight": 1161,
+   "svg": "svg/pyramid-projected-cube-tier-components.svg",
+   "thumb": "thumbs/pyramid-projected-cube-tier-components.webp",
+   "reviewed": true
   },
   {
    "id": "pyramid-projected-side-bands",
@@ -9777,7 +10389,16 @@
     "pyramid"
    ],
    "description": "A 3D projected side-view pyramid whose three to six stacked layers fan out from a shared bottom-left vanishing apex along a single slanted crease ridge, then fold horizontally rightward into stepped ribbon banners with semicircular right end-caps. Each bright lit fan wedge carries a bold two-digit tier numeral aligned along the crease, while its darker shaded horizontal banner holds the tier title, optional concise description, and a right-end icon.",
-   "usageNote": "Use for three to six ordered tiers, layers, or progressive stages read top to bottom: defense-in-depth security layers, a strategic planning cascade, a customer value ladder, or a product capability stack. Fan wedge areas and horizontal steps are schematic, never quantities or proportions. Not for numeric data, cycles, branching trees, or more than six layers."
+   "usageNote": "Use for three to six ordered tiers, layers, or progressive stages read top to bottom: defense-in-depth security layers, a strategic planning cascade, a customer value ladder, or a product capability stack. Fan wedge areas and horizontal steps are schematic, never quantities or proportions. Not for numeric data, cycles, branching trees, or more than six layers.",
+   "width": 880,
+   "height": 659,
+   "bytes": 56962,
+   "sha256": "8597ab077b62c963741e00d7f527fdeed7427ee62038ef042b5dd183b8688294",
+   "thumbWidth": 1200,
+   "thumbHeight": 899,
+   "svg": "svg/pyramid-projected-side-bands.svg",
+   "thumb": "thumbs/pyramid-projected-side-bands.webp",
+   "reviewed": true
   },
   {
    "id": "pyramid-semicircular-step-tiers-owned-front-captions",
@@ -9827,7 +10448,16 @@
     "pyramid"
    ],
    "description": "Each tapering level aligns two named perspectives beneath a shared level heading.",
-   "usageNote": "Use for strategy and delivery at each level, customer promise and operational evidence, or learning goals and practical activities. Taper is ordinal and never an amount scale."
+   "usageNote": "Use for strategy and delivery at each level, customer promise and operational evidence, or learning goals and practical activities. Taper is ordinal and never an amount scale.",
+   "width": 680,
+   "height": 392,
+   "bytes": 48886,
+   "sha256": "98cd13229074d229fdd54850bb3bf7e8f61bb88a603a764409a45fe66922bacd",
+   "thumbWidth": 1200,
+   "thumbHeight": 692,
+   "svg": "svg/pyramid-split-faces-aligned-level-notes.svg",
+   "thumb": "thumbs/pyramid-split-faces-aligned-level-notes.webp",
+   "reviewed": true
   },
   {
    "id": "pyramid-stacked-prism-castle",
@@ -9856,7 +10486,16 @@
     "pyramid"
    ],
    "description": "Three to six schematic levels ordered from the foundation to the apex, with measured band labels and edge-cleared leaders to side explanation cards.",
-   "usageNote": "Use for a supplied base-to-apex level hierarchy with a specific explanation for each level. Preserve the supplied order. Taper and areas are schematic and do not imply quantities, importance or maturity. Not for unordered lists, chronological steps or conversion funnels."
+   "usageNote": "Use for a supplied base-to-apex level hierarchy with a specific explanation for each level. Preserve the supplied order. Taper and areas are schematic and do not imply quantities, importance or maturity. Not for unordered lists, chronological steps or conversion funnels.",
+   "width": 702,
+   "height": 533,
+   "bytes": 54301,
+   "sha256": "6d95c67dd5e306752ba35659f537883e13ac700f00495ab9349206628c0ba9e1",
+   "thumbWidth": 1200,
+   "thumbHeight": 911,
+   "svg": "svg/pyramid-tapered-levels-right-callouts.svg",
+   "thumb": "thumbs/pyramid-tapered-levels-right-callouts.webp",
+   "reviewed": true
   },
   {
    "id": "pyramid-tier-owned-brick-mosaic",
@@ -9915,7 +10554,16 @@
     "list"
    ],
    "description": "Supplied rank badges preserve ties and gaps; optional icons identify entries and comparable value bars share zero with exact endpoint labels.",
-   "usageNote": "Use for 3–10 supplied ranked entries, with ranks 1–999 preserved in order. Optional values must be comparable nonnegative amounts in common units. Values need not determine rank; no sorting or renumbering is inferred."
+   "usageNote": "Use for 3–10 supplied ranked entries, with ranks 1–999 preserved in order. Optional values must be comparable nonnegative amounts in common units. Values need not determine rank; no sorting or renumbering is inferred.",
+   "width": 680,
+   "height": 415,
+   "bytes": 52471,
+   "sha256": "e5c3bdb13617b409ae63bfeba4d2e9c287444803a87168271abfcfc680277c00",
+   "thumbWidth": 1200,
+   "thumbHeight": 732,
+   "svg": "svg/ranked-list-number-badges-value-bars.svg",
+   "thumb": "thumbs/ranked-list-number-badges-value-bars.webp",
+   "reviewed": true
   },
   {
    "id": "retail-shelf-planogram",
@@ -9935,7 +10583,16 @@
     "timeline"
    ],
    "description": "Three to six phases in order as the arched spans of one bridge seen from the side. Each span is as long as its phase's supplied duration on one scale, measured between pier centers, so a long phase is a wide arch and a short one a narrow arch. Each phase is named over its span with its duration, and the derived elapsed time is marked under every pier from the first bank to the last.",
-   "usageNote": "Suits a plan of consecutive phases whose relative lengths matter and that leads from one state to another: a migration, a product build, a construction or onboarding program, a fundraising or hiring plan. Needs three to six phases with a positive duration each in one unit, none far shorter than the rest. Not for overlapping or parallel work, calendar dates, or many milestones: use a Gantt chart, a dated timeline or a roadmap with lanes."
+   "usageNote": "Suits a plan of consecutive phases whose relative lengths matter and that leads from one state to another: a migration, a product build, a construction or onboarding program, a fundraising or hiring plan. Needs three to six phases with a positive duration each in one unit, none far shorter than the rest. Not for overlapping or parallel work, calendar dates, or many milestones: use a Gantt chart, a dated timeline or a roadmap with lanes.",
+   "width": 956,
+   "height": 443,
+   "bytes": 56703,
+   "sha256": "619cb06e60d7e649c359359f3a3b961799898484140c968f012072a517aac054",
+   "thumbWidth": 1200,
+   "thumbHeight": 556,
+   "svg": "svg/roadmap-bridge-spans-duration-lengths-pier-marks.svg",
+   "thumb": "thumbs/roadmap-bridge-spans-duration-lengths-pier-marks.webp",
+   "reviewed": true
   },
   {
    "id": "roadmap-deadline-float-folds",
@@ -9975,7 +10632,16 @@
     "timeline"
    ],
    "description": "Low solid duration bars cross shared equal-width period columns on a receding schedule floor. Upright row labels retain each task and its exact inclusive period span.",
-   "usageNote": "For a compact release plan, event preparation schedule or office move: two to five tasks across three to seven named periods. Each task owns one row and can overlap other tasks. Columns show supplied period membership, not precise elapsed-day duration. No dependencies, completion or resource capacity are represented."
+   "usageNote": "For a compact release plan, event preparation schedule or office move: two to five tasks across three to seven named periods. Each task owns one row and can overlap other tasks. Columns show supplied period membership, not precise elapsed-day duration. No dependencies, completion or resource capacity are represented.",
+   "width": 842,
+   "height": 339,
+   "bytes": 65879,
+   "sha256": "06843b1813a0585c2a655860bf10ff1db786963835a3cf6f25cefe155705f6f9",
+   "thumbWidth": 1200,
+   "thumbHeight": 483,
+   "svg": "svg/roadmap-isometric-period-grid-raised-duration-bars.svg",
+   "thumb": "thumbs/roadmap-isometric-period-grid-raised-duration-bars.webp",
+   "reviewed": true
   },
   {
    "id": "roadmap-isometric-period-tiles-stacked-stream-blocks",
@@ -10256,7 +10922,16 @@
     "architecture"
    ],
    "description": "Two to six icon participant cards with a dashed lifeline under each, and labeled messages running down between lifelines in the order they happen, calls as solid arrows and replies as dashed ones.",
-   "usageNote": "Use to show who talks to whom and in what order, such as an API call, a login or payment flow, or a handoff between teams, with up to fourteen messages between two to six participants. Not for components that only depend on each other without an order (use the dependency graph), a request's path through hops, decisions, or states, and not for a participant messaging itself."
+   "usageNote": "Use to show who talks to whom and in what order, such as an API call, a login or payment flow, or a handoff between teams, with up to fourteen messages between two to six participants. Not for components that only depend on each other without an order (use the dependency graph), a request's path through hops, decisions, or states, and not for a participant messaging itself.",
+   "width": 896,
+   "height": 414,
+   "bytes": 55150,
+   "sha256": "9598684cd0a7db5bda21f61513cf5f81dcb6066f9cc1cb067a6d013d487dfbb8",
+   "thumbWidth": 1200,
+   "thumbHeight": 555,
+   "svg": "svg/sequence-lifelines-ordered-labeled-messages.svg",
+   "thumb": "thumbs/sequence-lifelines-ordered-labeled-messages.webp",
+   "reviewed": true
   },
   {
    "id": "slope-two-periods-direct-value-labels",
@@ -10303,7 +10978,16 @@
     "flowchart"
    ],
    "description": "Three to ten rounded state cards, with an optional start marker and end markers, arranged downward and joined by routed transitions that may return to earlier states, each optionally labeled with the event that causes it.",
-   "usageNote": "Use for the states a thing moves through and the events that move it, such as an order lifecycle, a ticket status, a subscription, or a device mode, including transitions back to an earlier state. Not for steps with decisions (use a flowchart), software components calling each other, a request's path, or a hierarchy."
+   "usageNote": "Use for the states a thing moves through and the events that move it, such as an order lifecycle, a ticket status, a subscription, or a device mode, including transitions back to an earlier state. Not for steps with decisions (use a flowchart), software components calling each other, a request's path, or a hierarchy.",
+   "width": 463,
+   "height": 852,
+   "bytes": 52646,
+   "sha256": "dc86762faf1e3a45a07128072824cee87c7578212332a251726803578ef014cc",
+   "thumbWidth": 1200,
+   "thumbHeight": 2208,
+   "svg": "svg/state-machine-rounded-states-labeled-transitions.svg",
+   "thumb": "thumbs/state-machine-rounded-states-labeled-transitions.webp",
+   "reviewed": true
   },
   {
    "id": "stats-breaker-panel-tripped-circuits",
@@ -10453,7 +11137,16 @@
     "table"
    ],
    "description": "One aligned table panel with a header row and three to eight metric rows sharing one sequence of four to twelve periods. Each row shows an optional icon with the metric's name and description, an inline trend line scaled to that row's own lowest and highest values with both marked and labeled at its right end, the final period's value, a change pill against the previous period, and, when supplied, a target pill marked met or not met.",
-   "usageNote": "Use for a compact dashboard of several metrics with a short shared history: monthly KPI reviews, product health or support operations metrics, regional or channel sales summaries, board pack scorecards. Change and target colors appear only when a favorable direction is supplied. Each trend has its own scale, so rows show shape and range rather than comparing magnitudes. Not for one headline number, comparing series on one shared axis, metrics measured over different periods, or long histories."
+   "usageNote": "Use for a compact dashboard of several metrics with a short shared history: monthly KPI reviews, product health or support operations metrics, regional or channel sales summaries, board pack scorecards. Change and target colors appear only when a favorable direction is supplied. Each trend has its own scale, so rows show shape and range rather than comparing magnitudes. Not for one headline number, comparing series on one shared axis, metrics measured over different periods, or long histories.",
+   "width": 794,
+   "height": 539,
+   "bytes": 63643,
+   "sha256": "529b8e154f6b84b798cf63a6ffb8393cad1fa3c8f873a493373fef63ebaf3156",
+   "thumbWidth": 1200,
+   "thumbHeight": 815,
+   "svg": "svg/stats-sparkline-table-row-scaled-trends-derived-change.svg",
+   "thumb": "thumbs/stats-sparkline-table-row-scaled-trends-derived-change.webp",
+   "reviewed": true
   },
   {
    "id": "stats-test-tube-rack-experiments",
@@ -10483,7 +11176,16 @@
     "roadmap"
    ],
    "description": "Four to ten entries on a split-flap departure board: a projected solid housing whose front holds one row per entry, its planned date, name and owner each spelled one character per hinged flap tile and its status on a whole-word flap tinted by status (on time, boarding, departed, delayed by a supplied amount, cancelled). An optional clock on a stem above the housing shows the supplied as-of time with exact hands.",
-   "usageNote": "Use for a status snapshot of dated items people track like departures: a release train, project launches, product drops, migration cutovers, campaign go-lives or event schedules, each with a short owner code. Rows keep the supplied order and show order only, never duration. Not for long names or descriptions, progress percentages, dependencies or more than ten items."
+   "usageNote": "Use for a status snapshot of dated items people track like departures: a release train, project launches, product drops, migration cutovers, campaign go-lives or event schedules, each with a short owner code. Rows keep the supplied order and show order only, never duration. Not for long names or descriptions, progress percentages, dependencies or more than ten items.",
+   "width": 904,
+   "height": 537,
+   "bytes": 119791,
+   "sha256": "e3205a5dab912097c0aef6e96ed1b09b1c7f2243f166c3d64a66f99ffa459026",
+   "thumbWidth": 1200,
+   "thumbHeight": 713,
+   "svg": "svg/status-split-flap-departure-board.svg",
+   "thumb": "thumbs/status-split-flap-departure-board.webp",
+   "reviewed": true
   },
   {
    "id": "status-table-icon-rows-pills",
@@ -11464,7 +12166,16 @@
     "stats"
    ],
    "description": "An optional goal card drops a rail to two to four objective cards; each objective branches by elbow links into two to four aligned key-result rows. Every row shows its measure, current value, a progress bar derived from start to target with both ends labeled, and an optional status pill. Objective cards show the average of their key results' progress.",
-   "usageNote": "Use for OKRs and other goal trees whose measures have a baseline, current value and target: a team's quarterly OKRs, a department's annual goals and KPIs, a program's outcomes and the metrics that track them, a sales plan's objectives and quotas. Progress is derived from the supplied numbers. Not for qualitative goals without measurements, for a single metric against target, for project task status, or for org charts."
+   "usageNote": "Use for OKRs and other goal trees whose measures have a baseline, current value and target: a team's quarterly OKRs, a department's annual goals and KPIs, a program's outcomes and the metrics that track them, a sales plan's objectives and quotas. Progress is derived from the supplied numbers. Not for qualitative goals without measurements, for a single metric against target, for project task status, or for org charts.",
+   "width": 956,
+   "height": 741,
+   "bytes": 66386,
+   "sha256": "f60089edabbb98d4ec8ebf62b4f105e9055fb21d5cdaf90811f22a1449eda686",
+   "thumbWidth": 1200,
+   "thumbHeight": 930,
+   "svg": "svg/tree-objectives-key-results-progress-rows.svg",
+   "thumb": "thumbs/tree-objectives-key-results-progress-rows.webp",
+   "reviewed": true
   },
   {
    "id": "venn-four-circle-rosette",
