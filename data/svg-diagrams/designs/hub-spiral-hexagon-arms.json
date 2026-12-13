@@ -1,0 +1,37 @@
+{
+ "id": "hub-spiral-hexagon-arms",
+ "title": "Hub & spoke · six spiral hexagon arms · dark hex core · split detail cards",
+ "description": "A dark central rounded-hexagon hub surrounded by six pinwheeling spiral arms of progressively shrinking, tint-fading rounded hexagons—each arm anchored by a primary icon hexagon and linked by non-crossing leaders to three left and three right detail cards.",
+ "usageNote": "Suits six peer channels, capabilities, modalities, or ecosystem spokes radiating outward with compounding reach from one central hub: logistics and fulfillment networks, omnichannel distribution, platform integrations, capability ecosystems, and multi-channel acquisition hubs. Not for sequential timelines, hierarchies, or quantitative charts.",
+ "categories": [
+  "hub-and-spoke",
+  "framework"
+ ],
+ "width": 1106,
+ "height": 603,
+ "bytes": 72414,
+ "sha256": "4ac0d5bb2c1c3f5698bc9877ba03f17e44ebef74b8c846187210e93b89426420",
+ "thumbWidth": 1200,
+ "thumbHeight": 654,
+ "upstream": {
+  "sha256": "a55ebdcf7d0b62fedb5b91bdbaa55639485b14dab851105a55c090c6443ef789",
+  "bytes": 39440,
+  "renderedAt": "2026-12-13T00:57:09.829Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:41:54.642Z",
+  "summary": "Retitled to drop the illustrative hedge, marked the subtitle as an example, rebalanced the Regional Fleet body to two lines, tightened three captions, and lifted the Regional Fleet, Intermodal Rail and Last-Mile Courier heading colours for contrast.",
+  "changes": {
+   "textLines": 7,
+   "colors": 11
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 343161,
+   "docxBytes": 287971,
+   "at": "2026-12-13T21:41:15.643Z"
+  }
+ }
+}

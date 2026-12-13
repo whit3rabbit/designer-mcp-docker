@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 133
+   "baked": 135
   },
   {
    "id": "table",
@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 59
+   "baked": 60
   },
   {
    "id": "roadmap",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 147
+   "baked": 149
   },
   {
    "id": "funnel",
@@ -114,7 +114,7 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 48
+   "baked": 52
   },
   {
    "id": "stats",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 134
+   "baked": 136
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 134
+   "baked": 138
   }
  ],
  "total": 1073,
- "baked": 700,
+ "baked": 708,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -3199,7 +3199,16 @@
     "timeline"
    ],
    "description": "Four to six stations stand as projected rail slabs down the page, each at its exact supplied distance along the route, with a station head holding its name and distance; clock time runs across on a ten-minute style grid. Each of three to seven runs is a thin extruded wire with a lit top: it lies flat along a station's rail for exactly the time it stands there and slopes between stations, so its steepness is its speed. Where one wire crosses another, the later run overtook the earlier one. A pill above the first rail names each run and its departure time, a pill below the last rail gives its arrival time and derived end-to-end minutes, and dwells at least half as long as their label carry their derived minutes.",
-   "usageNote": "Use for vehicles or items that pass the same ordered stations on one clock, when where they wait and where they overtake matters: train or bus timetables, linehaul trucks through hubs, ships through locks or ports, parcels through sort centres, batches through production stations at known positions. Stations need real distances along one route. Not for items that skip, reverse or loop, for runs that cross midnight, or for workflow stages with no physical distance between them."
+   "usageNote": "Use for vehicles or items that pass the same ordered stations on one clock, when where they wait and where they overtake matters: train or bus timetables, linehaul trucks through hubs, ships through locks or ports, parcels through sort centres, batches through production stations at known positions. Stations need real distances along one route. Not for items that skip, reverse or loop, for runs that cross midnight, or for workflow stages with no physical distance between them.",
+   "width": 992,
+   "height": 635,
+   "bytes": 105186,
+   "sha256": "f1f9150ae78db9eac4aa5587703df8ceb0408414a0eed9ab482e4f83151e2e63",
+   "thumbWidth": 1200,
+   "thumbHeight": 768,
+   "svg": "svg/chart-marey-timetable-rails.svg",
+   "thumb": "thumbs/chart-marey-timetable-rails.webp",
+   "reviewed": true
   },
   {
    "id": "chart-marimekko-variable-width-columns-stacked-shares",
@@ -3208,7 +3217,16 @@
     "chart"
    ],
    "description": "Two to six columns whose widths are their share of one grand total, each stacked with two to five series at their share of that column, with in-cell percentages where they fit, a 0–100% share axis, a series legend and a ledger of column names, totals and width shares.",
-   "usageNote": "Suits a two-way breakdown of one additive total: market share by segment and competitor, revenue by region and product line, headcount by department and level, budget by program and cost type. Needs an amount for every column and series pair in one common unit. Not for trends over time, unrelated rates or percentages that do not add to a whole; use stacked or grouped columns for those."
+   "usageNote": "Suits a two-way breakdown of one additive total: market share by segment and competitor, revenue by region and product line, headcount by department and level, budget by program and cost type. Needs an amount for every column and series pair in one common unit. Not for trends over time, unrelated rates or percentages that do not add to a whole; use stacked or grouped columns for those.",
+   "width": 923,
+   "height": 565,
+   "bytes": 63843,
+   "sha256": "6c7804a691a4b2ec884f056dff6959dcf732b1c0ee579464a747952223eef014",
+   "thumbWidth": 1200,
+   "thumbHeight": 735,
+   "svg": "svg/chart-marimekko-variable-width-columns-stacked-shares.svg",
+   "thumb": "thumbs/chart-marimekko-variable-width-columns-stacked-shares.webp",
+   "reviewed": true
   },
   {
    "id": "chart-market-sizing-isometric-stacked-tiers-area-callouts",
@@ -9547,7 +9565,16 @@
     "framework"
    ],
    "description": "Six machined beveled hexagonal cells lock around one solid central hub in a 2-3-2 honeycomb cluster, each linked by a horizontal leader to a numbered callout on the left or right.",
-   "usageNote": "Use for one central product, platform, strategy or operating core surrounded by six peer pillars, capabilities, workstreams or components that each need a short explanation. Cells are peers around the hub; position and callout numbers are visual indices only and do not imply rank, sequence, weight or dependency between outer cells. Not for fewer or more than six surrounding items, ordered processes, timelines or multi-level hierarchies."
+   "usageNote": "Use for one central product, platform, strategy or operating core surrounded by six peer pillars, capabilities, workstreams or components that each need a short explanation. Cells are peers around the hub; position and callout numbers are visual indices only and do not imply rank, sequence, weight or dependency between outer cells. Not for fewer or more than six surrounding items, ordered processes, timelines or multi-level hierarchies.",
+   "width": 1012,
+   "height": 472,
+   "bytes": 75231,
+   "sha256": "e405ecb321ae45df79643142ea683118275aa1a42c17f2558368249bfda42bb1",
+   "thumbWidth": 1200,
+   "thumbHeight": 560,
+   "svg": "svg/hub-honeycomb-ring.svg",
+   "thumb": "thumbs/hub-honeycomb-ring.webp",
+   "reviewed": true
   },
   {
    "id": "hub-hot-air-balloon-gores",
@@ -9726,7 +9753,16 @@
     "framework"
    ],
    "description": "A central dark octagonal hub projecting six or eight shaded 3D perspective trapezoid beams outward to left and right columns, folding seamlessly into stacked horizontal text panels anchored by white-shelled hexagonal icon badges along the outer edges.",
-   "usageNote": "Use for six or eight balanced capabilities, functional domains, or architectural pillars radiating symmetrically (3+3 or 4+4) from one unifying platform, strategy, or central team. Works across platform governance models, enterprise ecosystems, product capability maps, and operating frameworks. Not for odd item counts, linear sequential timelines, or quantitative comparisons."
+   "usageNote": "Use for six or eight balanced capabilities, functional domains, or architectural pillars radiating symmetrically (3+3 or 4+4) from one unifying platform, strategy, or central team. Works across platform governance models, enterprise ecosystems, product capability maps, and operating frameworks. Not for odd item counts, linear sequential timelines, or quantitative comparisons.",
+   "width": 944,
+   "height": 456,
+   "bytes": 65099,
+   "sha256": "7cbf6e53d61d7fabd14472b568088fd4982ff55b7c36fad3b38eb56bc6122a6e",
+   "thumbWidth": 1200,
+   "thumbHeight": 580,
+   "svg": "svg/hub-perspective-beam-panels.svg",
+   "thumb": "thumbs/hub-perspective-beam-panels.webp",
+   "reviewed": true
   },
   {
    "id": "hub-radial-chevron-star",
@@ -9755,7 +9791,16 @@
     "framework"
    ],
    "description": "A central circular hub with recessed elliptical sockets and 4–8 projected 3D tapered cylinders radiating outward at even angles, each with a specular-shaded barrel, bevel-rimmed front cap carrying an upright icon, and a linked detail card in split left and right columns.",
-   "usageNote": "Suits a central core, standard, or platform surrounded by 4–8 equal-weight capabilities, pillars, workstreams, or ecosystem components: platform engineering pillars, security control domains, customer touchpoints, operational capabilities, and product suite hubs. Not for sequential processes, hierarchies, or quantitative comparisons."
+   "usageNote": "Suits a central core, standard, or platform surrounded by 4–8 equal-weight capabilities, pillars, workstreams, or ecosystem components: platform engineering pillars, security control domains, customer touchpoints, operational capabilities, and product suite hubs. Not for sequential processes, hierarchies, or quantitative comparisons.",
+   "width": 1018,
+   "height": 531,
+   "bytes": 72840,
+   "sha256": "2ef07b5725bb58f115199498705b15b509f3e74ab1ffa8e6edbe1ef44808a162",
+   "thumbWidth": 1200,
+   "thumbHeight": 626,
+   "svg": "svg/hub-radial-cylinder-spokes.svg",
+   "thumb": "thumbs/hub-radial-cylinder-spokes.webp",
+   "reviewed": true
   },
   {
    "id": "hub-semicircle-arc-segments",
@@ -9793,7 +9838,16 @@
     "framework"
    ],
    "description": "A dark central rounded-hexagon hub surrounded by six pinwheeling spiral arms of progressively shrinking, tint-fading rounded hexagons—each arm anchored by a primary icon hexagon and linked by non-crossing leaders to three left and three right detail cards.",
-   "usageNote": "Suits six peer channels, capabilities, modalities, or ecosystem spokes radiating outward with compounding reach from one central hub: logistics and fulfillment networks, omnichannel distribution, platform integrations, capability ecosystems, and multi-channel acquisition hubs. Not for sequential timelines, hierarchies, or quantitative charts."
+   "usageNote": "Suits six peer channels, capabilities, modalities, or ecosystem spokes radiating outward with compounding reach from one central hub: logistics and fulfillment networks, omnichannel distribution, platform integrations, capability ecosystems, and multi-channel acquisition hubs. Not for sequential timelines, hierarchies, or quantitative charts.",
+   "width": 1106,
+   "height": 603,
+   "bytes": 72414,
+   "sha256": "4ac0d5bb2c1c3f5698bc9877ba03f17e44ebef74b8c846187210e93b89426420",
+   "thumbWidth": 1200,
+   "thumbHeight": 654,
+   "svg": "svg/hub-spiral-hexagon-arms.svg",
+   "thumb": "thumbs/hub-spiral-hexagon-arms.webp",
+   "reviewed": true
   },
   {
    "id": "hub-starburst-cones",
@@ -14101,7 +14155,16 @@
     "process"
    ],
    "description": "A counted cutaway opens each item's final purchased case and separates its needed and surplus units. Full cases are reconciled separately.",
-   "usageNote": "Use for a purchase, stocking plan, or kit order where one item can be bought only in complete cases of a supplied arrangement."
+   "usageNote": "Use for a purchase, stocking plan, or kit order where one item can be bought only in complete cases of a supplied arrangement.",
+   "width": 604,
+   "height": 435,
+   "bytes": 125663,
+   "sha256": "4c1d614d32c4e6367004acd6ff3b7b2d1f965a1b4fa88a325147bc54c03a3c8d",
+   "thumbWidth": 1200,
+   "thumbHeight": 864,
+   "svg": "svg/procurement-case-pack-overhang.svg",
+   "thumb": "thumbs/procurement-case-pack-overhang.webp",
+   "reviewed": true
   },
   {
    "id": "procurement-renewal-calendar",
@@ -14150,7 +14213,16 @@
     "comparison"
    ],
    "description": "A bridge deck cantilevered out from both sides of a gorge. Each team's milestones run from its bank toward the middle: finished ones are cast deck segments with railings, planned ones dashed outlines, so the gap between the two built ends is the work left before the sides meet.",
-   "usageNote": "Use for two teams or organizations working toward each other: frontend and backend meeting at an integration, two merging companies converging on one system, a vendor and a client building to a handover. Needs a name for each side and two to five ordered milestones per side, each done or planned. Each side spans half the gap and its milestones split it evenly, so segment lengths show order only, not effort."
+   "usageNote": "Use for two teams or organizations working toward each other: frontend and backend meeting at an integration, two merging companies converging on one system, a vendor and a client building to a handover. Needs a name for each side and two to five ordered milestones per side, each done or planned. Each side spans half the gap and its milestones split it evenly, so segment lengths show order only, not effort.",
+   "width": 772,
+   "height": 477,
+   "bytes": 128140,
+   "sha256": "8cb934ae9bc2942e648dd6da2f06d679ec191da013c00d8c52d66850fdcab374",
+   "thumbWidth": 1200,
+   "thumbHeight": 741,
+   "svg": "svg/progress-cantilever-bridge-meeting-gap.svg",
+   "thumb": "thumbs/progress-cantilever-bridge-meeting-gap.webp",
+   "reviewed": true
   },
   {
    "id": "progress-isometric-towers-built-floors-scaffold",

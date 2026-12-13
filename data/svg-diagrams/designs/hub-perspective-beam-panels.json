@@ -1,0 +1,37 @@
+{
+ "id": "hub-perspective-beam-panels",
+ "title": "Hub & spoke · central octagonal hub · 3D perspective trapezoid beams · hexagonal badge panels",
+ "description": "A central dark octagonal hub projecting six or eight shaded 3D perspective trapezoid beams outward to left and right columns, folding seamlessly into stacked horizontal text panels anchored by white-shelled hexagonal icon badges along the outer edges.",
+ "usageNote": "Use for six or eight balanced capabilities, functional domains, or architectural pillars radiating symmetrically (3+3 or 4+4) from one unifying platform, strategy, or central team. Works across platform governance models, enterprise ecosystems, product capability maps, and operating frameworks. Not for odd item counts, linear sequential timelines, or quantitative comparisons.",
+ "categories": [
+  "hub-and-spoke",
+  "framework"
+ ],
+ "width": 944,
+ "height": 456,
+ "bytes": 65099,
+ "sha256": "7cbf6e53d61d7fabd14472b568088fd4982ff55b7c36fad3b38eb56bc6122a6e",
+ "thumbWidth": 1200,
+ "thumbHeight": 580,
+ "upstream": {
+  "sha256": "883974c5a1b27faeda692b61f5da8560322ba533ba67c0a8203bd065e979156b",
+  "bytes": 32149,
+  "renderedAt": "2026-12-13T00:57:04.365Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:42:12.490Z",
+  "summary": "Darkened all eight panel body descriptions to zinc #52525b for WCAG contrast, aligned the subtitle with the Core Platform hub, and tightened line breaks and parallel phrasing in Observability, Cost Governance, and Data Mesh.",
+  "changes": {
+   "textLines": 7,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 426386,
+   "docxBytes": 360068,
+   "at": "2026-12-13T21:41:32.575Z"
+  }
+ }
+}

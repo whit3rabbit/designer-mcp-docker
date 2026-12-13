@@ -1,0 +1,37 @@
+{
+ "id": "progress-cantilever-bridge-meeting-gap",
+ "title": "Progress · bridge built from both banks · done milestones as cast deck segments · planned ones as outlines · the gap still to close",
+ "description": "A bridge deck cantilevered out from both sides of a gorge. Each team's milestones run from its bank toward the middle: finished ones are cast deck segments with railings, planned ones dashed outlines, so the gap between the two built ends is the work left before the sides meet.",
+ "usageNote": "Use for two teams or organizations working toward each other: frontend and backend meeting at an integration, two merging companies converging on one system, a vendor and a client building to a handover. Needs a name for each side and two to five ordered milestones per side, each done or planned. Each side spans half the gap and its milestones split it evenly, so segment lengths show order only, not effort.",
+ "categories": [
+  "process",
+  "comparison"
+ ],
+ "width": 772,
+ "height": 477,
+ "bytes": 128140,
+ "sha256": "8cb934ae9bc2942e648dd6da2f06d679ec191da013c00d8c52d66850fdcab374",
+ "thumbWidth": 1200,
+ "thumbHeight": 741,
+ "upstream": {
+  "sha256": "e733fd1f950583425f382de5427110f48e22c0ccce566e866512ccbb66aef7e9",
+  "bytes": 94202,
+  "renderedAt": "2026-12-13T01:08:36.501Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:43:02.016Z",
+  "summary": "Clarified the subtitle to cover both done (solid) and planned (dashed) milestones, moved neutral greys onto the zinc ramp, and widened the embedded font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 245378,
+   "docxBytes": 186365,
+   "at": "2026-12-13T21:41:41.291Z"
+  }
+ }
+}

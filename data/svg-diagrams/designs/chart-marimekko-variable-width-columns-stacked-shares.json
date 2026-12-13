@@ -1,0 +1,36 @@
+{
+ "id": "chart-marimekko-variable-width-columns-stacked-shares",
+ "title": "Marimekko · variable-width columns · stacked shares · column ledger",
+ "description": "Two to six columns whose widths are their share of one grand total, each stacked with two to five series at their share of that column, with in-cell percentages where they fit, a 0–100% share axis, a series legend and a ledger of column names, totals and width shares.",
+ "usageNote": "Suits a two-way breakdown of one additive total: market share by segment and competitor, revenue by region and product line, headcount by department and level, budget by program and cost type. Needs an amount for every column and series pair in one common unit. Not for trends over time, unrelated rates or percentages that do not add to a whole; use stacked or grouped columns for those.",
+ "categories": [
+  "chart"
+ ],
+ "width": 923,
+ "height": 565,
+ "bytes": 63843,
+ "sha256": "6c7804a691a4b2ec884f056dff6959dcf732b1c0ee579464a747952223eef014",
+ "thumbWidth": 1200,
+ "thumbHeight": 735,
+ "upstream": {
+  "sha256": "df35eb3a989e6086e28fcaa3b3810db2f15145ad7b3c8958f46de70c7a49e0fb",
+  "bytes": 37313,
+  "renderedAt": "2026-12-13T00:45:15.358Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:41:20.847Z",
+  "summary": "Rewrote subtitle to plain example wording, aligned near-miss accent blue stroke #245cd6 to #1d4ed8, and mapped greys to zinc with widened embedded Inter font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 318604,
+   "docxBytes": 234633,
+   "at": "2026-12-13T21:40:15.692Z"
+  }
+ }
+}
