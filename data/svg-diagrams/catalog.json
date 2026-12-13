@@ -24,13 +24,13 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 86
+   "baked": 87
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 59
+   "baked": 60
   },
   {
    "id": "process",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 374
+   "baked": 375
   },
   {
    "id": "map",
@@ -166,7 +166,7 @@
   }
  ],
  "total": 1073,
- "baked": 1072,
+ "baked": 1073,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -19429,7 +19429,16 @@
     "roadmap"
    ],
    "description": "A thick solid road runs left to right through four to seven evenly spaced landings joined by ramps. Each landing stands at the height of its supplied value on one quiet value scale, so the road dips and climbs exactly as the measure does, with the value printed on the landing's front wall. A stem rises from each landing to its date, title and description in a row above.",
-   "usageNote": "Use for four to seven ordered milestones that each carry one value of the same measure, when the story is the shape of the path: a cash J-curve through an investment, a turnaround plan, a satisfaction score recovering after a migration, headcount through a restructuring. Even spacing shows order only, never elapsed time. Not for undated or unvalued steps, mixed units, many periods (use a line chart) or comparing several series."
+   "usageNote": "Use for four to seven ordered milestones that each carry one value of the same measure, when the story is the shape of the path: a cash J-curve through an investment, a turnaround plan, a satisfaction score recovering after a migration, headcount through a restructuring. Even spacing shows order only, never elapsed time. Not for undated or unvalued steps, mixed units, many periods (use a line chart) or comparing several series.",
+   "width": 962,
+   "height": 509,
+   "bytes": 68839,
+   "sha256": "68401ae99b31d066e390349b2f37e5e5d9fceca3a623b431b8a22327fd82decc",
+   "thumbWidth": 1200,
+   "thumbHeight": 635,
+   "svg": "svg/timeline-extruded-road-valued-landings.svg",
+   "thumb": "thumbs/timeline-extruded-road-valued-landings.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-ground-spiral-band-milestone-poles",

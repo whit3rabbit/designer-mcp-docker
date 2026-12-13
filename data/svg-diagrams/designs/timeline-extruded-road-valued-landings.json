@@ -1,0 +1,38 @@
+{
+ "id": "timeline-extruded-road-valued-landings",
+ "title": "Timeline · solid extruded road dipping and climbing between landings · landing height on a value scale · value on each landing's wall · dated titles above",
+ "description": "A thick solid road runs left to right through four to seven evenly spaced landings joined by ramps. Each landing stands at the height of its supplied value on one quiet value scale, so the road dips and climbs exactly as the measure does, with the value printed on the landing's front wall. A stem rises from each landing to its date, title and description in a row above.",
+ "usageNote": "Use for four to seven ordered milestones that each carry one value of the same measure, when the story is the shape of the path: a cash J-curve through an investment, a turnaround plan, a satisfaction score recovering after a migration, headcount through a restructuring. Even spacing shows order only, never elapsed time. Not for undated or unvalued steps, mixed units, many periods (use a line chart) or comparing several series.",
+ "categories": [
+  "timeline",
+  "chart",
+  "roadmap"
+ ],
+ "width": 962,
+ "height": 509,
+ "bytes": 68839,
+ "sha256": "68401ae99b31d066e390349b2f37e5e5d9fceca3a623b431b8a22327fd82decc",
+ "thumbWidth": 1200,
+ "thumbHeight": 635,
+ "upstream": {
+  "sha256": "b56c2c48a58e7578b34bc2533988c27395a1fd504373e75bb49b43272a45d6c2",
+  "bytes": 41265,
+  "renderedAt": "2026-12-13T01:13:16.600Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:11:07.068Z",
+  "summary": "Darkened the road front wall to fix value label contrast, aligned near-miss blues to the accent blue ramp, and tightened FY2024 copy into three balanced lines aligned with its siblings.",
+  "changes": {
+   "textLines": 3,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 287421,
+   "docxBytes": 225930,
+   "at": "2026-12-13T23:10:19.382Z"
+  }
+ }
+}
