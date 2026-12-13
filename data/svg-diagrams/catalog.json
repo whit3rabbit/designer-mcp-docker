@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 235
+   "baked": 236
   },
   {
    "id": "funnel",
@@ -60,7 +60,7 @@
    "id": "architecture",
    "title": "Architecture",
    "total": 40,
-   "baked": 39
+   "baked": 40
   },
   {
    "id": "org-chart",
@@ -120,13 +120,13 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 52
+   "baked": 54
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 361
+   "baked": 366
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 243
+   "baked": 244
   }
  ],
  "total": 1073,
- "baked": 1059,
+ "baked": 1064,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -15570,7 +15570,16 @@
     "chart"
    ],
    "description": "Three to six equal-footprint stage blocks stand corner-on in process order in one row on a shared plinth; each block's height is exactly its stage's work time on one scale, and the floor gap between neighbouring blocks, spanned corner to corner by a low lying slab of exactly that length, is exactly the waiting time before the later stage on a second scale. Each stage's name and work time stand upright above its block, each wait's value stands on the floor in front of its slab, the plinth's front face states the derived lead time as work plus waiting, and a key under the plinth names both encodings.",
-   "usageNote": "For showing how much of a process's lead time is work and how much is waiting, in three to six ordered stages with a supplied work time per stage and a supplied wait between consecutive stages, all in one time unit: order fulfilment, hiring pipelines, loan or claim approval, feature delivery, support tickets, procurement. Heights and gaps use separate scales, so compare heights with heights and gaps with gaps; the totals carry the work against waiting comparison. Not for branching or parallel flows, stages without known durations, costs or other non-time quantities, more than six stages or long stage names."
+   "usageNote": "For showing how much of a process's lead time is work and how much is waiting, in three to six ordered stages with a supplied work time per stage and a supplied wait between consecutive stages, all in one time unit: order fulfilment, hiring pipelines, loan or claim approval, feature delivery, support tickets, procurement. Heights and gaps use separate scales, so compare heights with heights and gaps with gaps; the totals carry the work against waiting comparison. Not for branching or parallel flows, stages without known durations, costs or other non-time quantities, more than six stages or long stage names.",
+   "width": 860,
+   "height": 471,
+   "bytes": 91718,
+   "sha256": "919feacc28d68977a9bbe667b4c5b9c63d7438c6278d5e510e75d0100b9cb9da",
+   "thumbWidth": 1200,
+   "thumbHeight": 657,
+   "svg": "svg/process-isometric-work-blocks-wait-slabs-exact-durations.svg",
+   "thumb": "thumbs/process-isometric-work-blocks-wait-slabs-exact-durations.webp",
+   "reviewed": true
   },
   {
    "id": "process-leaf-blade-segments",
@@ -17750,7 +17759,16 @@
     "architecture"
    ],
    "description": "Positive measured flows join two ordered columns with quantity-scaled bands, derived node totals and a side key of exact edge values.",
-   "usageNote": "Use for supplied flows of one common quantity from named sources to named destinations, such as traffic routing or expenditure allocation. Unlike a two-column mapping, band thickness encodes value and totals derive from edges. Not a multi-stage conservation model, arbitrary dependencies, inferred missing flows or mixed units."
+   "usageNote": "Use for supplied flows of one common quantity from named sources to named destinations, such as traffic routing or expenditure allocation. Unlike a two-column mapping, band thickness encodes value and totals derive from edges. Not a multi-stage conservation model, arbitrary dependencies, inferred missing flows or mixed units.",
+   "width": 796,
+   "height": 550,
+   "bytes": 51453,
+   "sha256": "bb73c76ac8cb5d4955bf268a5840437f0cb2d3b98c0ce22c87ee7212ce29d68e",
+   "thumbWidth": 1200,
+   "thumbHeight": 829,
+   "svg": "svg/sankey-two-columns-proportional-flow-bands.svg",
+   "thumb": "thumbs/sankey-two-columns-proportional-flow-bands.webp",
+   "reviewed": true
   },
   {
    "id": "scatter-shared-axes-keyed-points",
@@ -18084,7 +18102,16 @@
     "chart"
    ],
    "description": "Rows of tilted solar panels on posts and rails seen in projection, one row per resource, set back one behind another. Each row holds one panel per unitValue of its supplied capacity, left-aligned so row length is capacity on one shared scale; panels counted from the left are online in dark glass with their cell grid, the rest grayed with a cross. A tag at each row's end gives the derived share online and the supplied online and installed amounts; a key names both states, one panel's amount and the share's heading.",
-   "usageNote": "Use to show how much installed capacity is actually running: generating sites online against nameplate, production lines running, servers in service against racked, vans on the road against the fleet, staffed seats against those available. Needs three to six rows, each with a supplied capacity and amount online in one unit, both whole multiples of one panel's amount and at most sixteen panels. Not for demand above capacity, trends over time, or which specific units are down."
+   "usageNote": "Use to show how much installed capacity is actually running: generating sites online against nameplate, production lines running, servers in service against racked, vans on the road against the fleet, staffed seats against those available. Needs three to six rows, each with a supplied capacity and amount online in one unit, both whole multiples of one panel's amount and at most sixteen panels. Not for demand above capacity, trends over time, or which specific units are down.",
+   "width": 872,
+   "height": 549,
+   "bytes": 136708,
+   "sha256": "f4a2631fbfa7326f00f023feddd8bddbe1befe9a42afefc049794346be9c195d",
+   "thumbWidth": 1200,
+   "thumbHeight": 756,
+   "svg": "svg/stats-solar-array-rows-capacity.svg",
+   "thumb": "thumbs/stats-solar-array-rows-capacity.webp",
+   "reviewed": true
   },
   {
    "id": "stats-sparkline-table-row-scaled-trends-derived-change",
@@ -18113,7 +18140,16 @@
     "chart"
    ],
    "description": "Four to ten round-bottomed glass test tubes stand through the holed shelf of a projected wooden rack, one per trial. Each tube's liquid holds exactly the collected share of the volume up to its top graduation mark, solved through the round bottom, with quarter ticks on the glass and a meniscus at the level. The liquid takes the supplied result tone (positive, neutral, negative or warning) or the accent when there is no read yet, and a rubber stopper closes each concluded tube. A paper tag hangs under each tube with its name, result so far and collected over target; the base board's front carries the key.",
-   "usageNote": "Suits several trials or programmes each filling toward its own planned amount, with a result so far: A/B tests toward their sample size, pilots enrolling toward a sign-up goal, study sites recruiting toward quota, surveys gathering responses. Every tube fills to its own target, so levels compare progress shares, not sizes; the colour shows only a supplied polarity. Not for amounts past target, for comparing absolute totals, or for trends over time: use a bullet chart, a bar chart or a line chart."
+   "usageNote": "Suits several trials or programmes each filling toward its own planned amount, with a result so far: A/B tests toward their sample size, pilots enrolling toward a sign-up goal, study sites recruiting toward quota, surveys gathering responses. Every tube fills to its own target, so levels compare progress shares, not sizes; the colour shows only a supplied polarity. Not for amounts past target, for comparing absolute totals, or for trends over time: use a bullet chart, a bar chart or a line chart.",
+   "width": 838,
+   "height": 523,
+   "bytes": 183798,
+   "sha256": "b10b58ffea221e49350b3a6cce12e6bc8f75852e943a918c06988108bd62ffb6",
+   "thumbWidth": 1200,
+   "thumbHeight": 749,
+   "svg": "svg/stats-test-tube-rack-experiments.svg",
+   "thumb": "thumbs/stats-test-tube-rack-experiments.webp",
+   "reviewed": true
   },
   {
    "id": "stats-trend-cards-sparkline-current-value",
@@ -19113,7 +19149,16 @@
     "framework"
    ],
    "description": "Three-component percentage observations at exact barycentric positions inside an equilateral triangle, with a numbered side key.",
-   "usageNote": "Use for supplied three-part percentages totaling 100, including pure components and coincident compositions. Framework triangle cards show three concepts without quantities; this is a quantitative triangle variation. Donuts compare parts of one composition; this compares several compositions. Not for incomplete shares, raw unconstrained amounts, a hierarchy or inferred trade-offs."
+   "usageNote": "Use for supplied three-part percentages totaling 100, including pure components and coincident compositions. Framework triangle cards show three concepts without quantities; this is a quantitative triangle variation. Donuts compare parts of one composition; this compares several compositions. Not for incomplete shares, raw unconstrained amounts, a hierarchy or inferred trade-offs.",
+   "width": 740,
+   "height": 590,
+   "bytes": 52487,
+   "sha256": "d78b27098d105e357cc49a8daa1549150167eb9c3dee95c430fa3860b210a4ea",
+   "thumbWidth": 1200,
+   "thumbHeight": 957,
+   "svg": "svg/ternary-triangle-proportional-points-side-key.svg",
+   "thumb": "thumbs/ternary-triangle-proportional-points-side-key.webp",
+   "reviewed": true
   },
   {
    "id": "this-or-that-angled-halves-icon-tags",

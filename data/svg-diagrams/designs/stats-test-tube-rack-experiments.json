@@ -1,0 +1,37 @@
+{
+ "id": "stats-test-tube-rack-experiments",
+ "title": "Stats · glass test tubes in a wooden rack · liquid filled by volume to each share of target · liquid coloured by result so far · stoppers on concluded tubes · hanging paper tags",
+ "description": "Four to ten round-bottomed glass test tubes stand through the holed shelf of a projected wooden rack, one per trial. Each tube's liquid holds exactly the collected share of the volume up to its top graduation mark, solved through the round bottom, with quarter ticks on the glass and a meniscus at the level. The liquid takes the supplied result tone (positive, neutral, negative or warning) or the accent when there is no read yet, and a rubber stopper closes each concluded tube. A paper tag hangs under each tube with its name, result so far and collected over target; the base board's front carries the key.",
+ "usageNote": "Suits several trials or programmes each filling toward its own planned amount, with a result so far: A/B tests toward their sample size, pilots enrolling toward a sign-up goal, study sites recruiting toward quota, surveys gathering responses. Every tube fills to its own target, so levels compare progress shares, not sizes; the colour shows only a supplied polarity. Not for amounts past target, for comparing absolute totals, or for trends over time: use a bullet chart, a bar chart or a line chart.",
+ "categories": [
+  "stats",
+  "chart"
+ ],
+ "width": 838,
+ "height": 523,
+ "bytes": 183798,
+ "sha256": "b10b58ffea221e49350b3a6cce12e6bc8f75852e943a918c06988108bd62ffb6",
+ "thumbWidth": 1200,
+ "thumbHeight": 749,
+ "upstream": {
+  "sha256": "712e572e6c14506184104e5b4cfae67bb874fca27cabb3bc05507b490985f106",
+  "bytes": 156923,
+  "renderedAt": "2026-12-13T01:11:21.207Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:05:59.026Z",
+  "summary": "Aligned the heading with the stopper key, replaced Illustrative with Example in the subtitle, lowercased legend labels after colons, and moved greys onto zinc.",
+  "changes": {
+   "textLines": 3,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 274484,
+   "docxBytes": 194523,
+   "at": "2026-12-13T23:05:00.165Z"
+  }
+ }
+}

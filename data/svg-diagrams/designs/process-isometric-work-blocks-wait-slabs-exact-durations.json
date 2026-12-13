@@ -1,0 +1,37 @@
+{
+ "id": "process-isometric-work-blocks-wait-slabs-exact-durations",
+ "title": "Process · isometric corner-on row of stage blocks on a plinth · block heights exactly work time · floor gaps with lying slabs exactly waiting time · derived lead time on the plinth",
+ "description": "Three to six equal-footprint stage blocks stand corner-on in process order in one row on a shared plinth; each block's height is exactly its stage's work time on one scale, and the floor gap between neighbouring blocks, spanned corner to corner by a low lying slab of exactly that length, is exactly the waiting time before the later stage on a second scale. Each stage's name and work time stand upright above its block, each wait's value stands on the floor in front of its slab, the plinth's front face states the derived lead time as work plus waiting, and a key under the plinth names both encodings.",
+ "usageNote": "For showing how much of a process's lead time is work and how much is waiting, in three to six ordered stages with a supplied work time per stage and a supplied wait between consecutive stages, all in one time unit: order fulfilment, hiring pipelines, loan or claim approval, feature delivery, support tickets, procurement. Heights and gaps use separate scales, so compare heights with heights and gaps with gaps; the totals carry the work against waiting comparison. Not for branching or parallel flows, stages without known durations, costs or other non-time quantities, more than six stages or long stage names.",
+ "categories": [
+  "process",
+  "chart"
+ ],
+ "width": 860,
+ "height": 471,
+ "bytes": 91718,
+ "sha256": "919feacc28d68977a9bbe667b4c5b9c63d7438c6278d5e510e75d0100b9cb9da",
+ "thumbWidth": 1200,
+ "thumbHeight": 657,
+ "upstream": {
+  "sha256": "a90b3f8654731ea9b8914ae6cac39650d2945e7b02b225b010ca87d3e88ef6a5",
+  "bytes": 61598,
+  "renderedAt": "2026-12-13T01:06:20.962Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:06:15.059Z",
+  "summary": "Made the fifth stage name parallel as Loan offer, preserved distinct zinc steps across the three plinth faces, and cleared two label backing rectangles cutting into the plinth.",
+  "changes": {
+   "textLines": 1,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 253304,
+   "docxBytes": 192666,
+   "at": "2026-12-13T23:05:02.741Z"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "stats-solar-array-rows-capacity",
+ "title": "Stats · rows of tilted solar panels on stands · one panel per unit of installed capacity · offline panels grayed and crossed · derived share online at each row's end",
+ "description": "Rows of tilted solar panels on posts and rails seen in projection, one row per resource, set back one behind another. Each row holds one panel per unitValue of its supplied capacity, left-aligned so row length is capacity on one shared scale; panels counted from the left are online in dark glass with their cell grid, the rest grayed with a cross. A tag at each row's end gives the derived share online and the supplied online and installed amounts; a key names both states, one panel's amount and the share's heading.",
+ "usageNote": "Use to show how much installed capacity is actually running: generating sites online against nameplate, production lines running, servers in service against racked, vans on the road against the fleet, staffed seats against those available. Needs three to six rows, each with a supplied capacity and amount online in one unit, both whole multiples of one panel's amount and at most sixteen panels. Not for demand above capacity, trends over time, or which specific units are down.",
+ "categories": [
+  "stats",
+  "chart"
+ ],
+ "width": 872,
+ "height": 549,
+ "bytes": 136708,
+ "sha256": "f4a2631fbfa7326f00f023feddd8bddbe1befe9a42afefc049794346be9c195d",
+ "thumbWidth": 1200,
+ "thumbHeight": 756,
+ "upstream": {
+  "sha256": "a81288286b6bcaef0d215bfbdda282a14d9039ea620399ea7fa646d4e268f437",
+  "bytes": 108477,
+  "renderedAt": "2026-12-13T01:11:19.078Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:06:36.184Z",
+  "summary": "Tighten subtitle wording, align legend terminology from Running to Online, and move neutral greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 516830,
+   "docxBytes": 448971,
+   "at": "2026-12-13T23:05:15.715Z"
+  }
+ }
+}
