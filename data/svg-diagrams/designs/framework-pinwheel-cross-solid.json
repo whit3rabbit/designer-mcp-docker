@@ -1,0 +1,37 @@
+{
+ "id": "framework-pinwheel-cross-solid",
+ "title": "Framework · solid plus-shaped cross split into four interlocking L pieces like a pinwheel · center post at the full score · optional piece heights to an exact score · number laid in each top · leadered icon labels two per side",
+ "description": "A plus-shaped cross drawn as a true isometric solid, divided by four offset seams into four congruent L-shaped pieces that interlock like a pinwheel around a square center post. Each piece has a wide and a narrow leg, real thickness and three lit faces, with its number laid flat in its top. With scores, each piece stands exactly as tall as its score on one shared scale and the center post stands at the maximum; without them every piece shares one schematic height. A leader runs from each arm tip to an icon label with its title, optional score pill and description, two labels on each side.",
+ "usageNote": "Use for exactly four parts that together make one framework around a shared core, optionally each with a supplied score on a common scale: the four pillars of a strategy with maturity scores, the dimensions of a readiness assessment, the focus areas of an operating model, the commitments of a sustainability program. Pieces read clockwise from top left; position implies no rank or sequence. Piece footprints are schematic and only height carries a score. Not for more or fewer than four parts, sequences, cycles, or scores on different scales.",
+ "categories": [
+  "framework",
+  "list"
+ ],
+ "width": 1156,
+ "height": 531,
+ "bytes": 81992,
+ "sha256": "faf2ab177eab4817323a1216c0115fee213c4de4afd349fb4d7fa3f48ae7f2ee",
+ "thumbWidth": 1200,
+ "thumbHeight": 551,
+ "upstream": {
+  "sha256": "0fc0a77404840cae1058eb336db141e5d19159415654e4470a905355515186ec",
+  "bytes": 52657,
+  "renderedAt": "2026-12-13T00:53:39.799Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:12:25.896Z",
+  "summary": "Tightened the subtitle, made all four pillar descriptions grammatical and parallel with clean semicolon breaks, fixed sentence case in the footer, aligned near-miss accent blues to #1d4ed8 and #1e40af, and applied the zinc neutral ramp.",
+  "changes": {
+   "textLines": 7,
+   "colors": 12
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 315273,
+   "docxBytes": 254874,
+   "at": "2026-12-13T21:11:31.996Z"
+  }
+ }
+}

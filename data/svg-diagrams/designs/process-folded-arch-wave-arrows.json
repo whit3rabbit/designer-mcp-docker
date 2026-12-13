@@ -1,0 +1,37 @@
+{
+ "id": "process-folded-arch-wave-arrows",
+ "title": "Process · folded 3D sine-wave ribbon arrows · crest labels · endpoint cards",
+ "description": "Four to five 3D-folded arched ribbon arrows alternating up and down in a continuous sine wave—each arch rises as a lit front curved strip carrying its step index, folds over its rounded crest into a shaded receding back-strip ending in a pointed arrowhead with an icon that hands off into the next inverted arch, paired with crest/trough titles and left/right endpoint cards.",
+ "usageNote": "Suits 4–5 stage iterative workflows, alternating feedback processes, or rhythmic end-to-end pipelines framed by a starting input and final outcome, such as experimentation loops, design-build-test cycles, customer journeys, or supply-chain handoffs. Not for branching workflows or quantitative charts.",
+ "categories": [
+  "process",
+  "timeline"
+ ],
+ "width": 1016,
+ "height": 443,
+ "bytes": 58466,
+ "sha256": "591d8f518706cb54b865b9e9269e234592711648c6d4c7fd328fb02f8873383d",
+ "thumbWidth": 1200,
+ "thumbHeight": 523,
+ "upstream": {
+  "sha256": "5880b17819a659169e93e61fe51bf8f2f183427faa1080557595d383879159ad",
+  "bytes": 29329,
+  "renderedAt": "2026-12-13T01:05:29.225Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:11:38.259Z",
+  "summary": "Raised contrast on step 02 (#ffffff) and Ship Winner / Validated Rollout labels (#52525b); step 02 sits on a mid-tone gradient stop at ~4.5:1.",
+  "changes": {
+   "textLines": 2,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 279814,
+   "docxBytes": 223846,
+   "at": "2026-12-13T21:10:31.833Z"
+  }
+ }
+}

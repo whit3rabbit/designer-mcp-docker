@@ -1,0 +1,37 @@
+{
+ "id": "process-isometric-spiral-wall-rising-segments",
+ "title": "Process · isometric spiral wall winding out from a curled core · segment length is each stage's duration · wall height steps up to each stage's value · numbered titles with value and duration beside the spiral",
+ "description": "Three to six stages as consecutive segments of one thin standing wall that winds outward along an Archimedean spiral from a curled core, seen from above in projection. Each segment's length along the spiral is its share of the summed durations, and its wall height is its value on one scale from zero. A leader runs from each segment's visible face to its numbered title, value, duration and description, and a key states both scales.",
+ "usageNote": "Use for three to six consecutive stages that each last a known time and reach a measured level: maturity growth, compounding programs, expanding market reach, capability building, adoption waves. Not for stages without durations and values, cycles, branching paths, or comparisons between independent items.",
+ "categories": [
+  "process",
+  "roadmap"
+ ],
+ "width": 910,
+ "height": 439,
+ "bytes": 211295,
+ "sha256": "8b04674c1ed2f13b5dd6fcec0a7c75bd35222c72214bb322b5876ac2417dd561",
+ "thumbWidth": 1200,
+ "thumbHeight": 579,
+ "upstream": {
+  "sha256": "7990683b7c4cec43c7ebfcb12fb506fca1751e8eb784f286f933ff0828785148",
+  "bytes": 183540,
+  "renderedAt": "2026-12-13T01:06:16.762Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:12:46.878Z",
+  "summary": "Recoloured T12 to #71717a to pass contrast and applied automatic zinc neutral mapping and font widening.",
+  "changes": {
+   "textLines": 0,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 337078,
+   "docxBytes": 281307,
+   "at": "2026-12-13T21:11:29.896Z"
+  }
+ }
+}

@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 112
+   "baked": 114
   },
   {
    "id": "table",
@@ -24,31 +24,31 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 55
+   "baked": 57
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 37
+   "baked": 39
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 102
+   "baked": 107
   },
   {
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 32
+   "baked": 33
   },
   {
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 63
+   "baked": 64
   },
   {
    "id": "flowchart",
@@ -120,13 +120,13 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 23
+   "baked": 24
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 91
+   "baked": 94
   },
   {
    "id": "map",
@@ -138,7 +138,7 @@
    "id": "list",
    "title": "List",
    "total": 32,
-   "baked": 27
+   "baked": 28
   },
   {
    "id": "cards",
@@ -150,7 +150,7 @@
    "id": "journey",
    "title": "Journey",
    "total": 16,
-   "baked": 9
+   "baked": 10
   },
   {
    "id": "anatomy",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 94
+   "baked": 99
   }
  ],
  "total": 1073,
- "baked": 578,
+ "baked": 590,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -2332,7 +2332,16 @@
     "comparison"
    ],
    "description": "One continuous projected sheet of ice over dark water, cut open at the front so its thickness reads against a ruler. Three to seven segments each have ice exactly as thick as their margin and carry a solid load block exactly as tall as their exposure on the same scale. Where the exposure exceeds the margin, the segment breaks into two plates tilted into the water, cracks radiate from the load and run down the cut face, and the load settles into the break. Labels above each segment give the name, both values and the derived status, holding with spare headroom or cracking by the excess.",
-   "usageNote": "Use to show buffers against the pressure on them, \"skating on thin ice\": debt covenant headroom against a downside case, capacity headroom against peak demand, compliance buffers against expected findings, budget contingency against known risks. Margin and exposure share one unit and scale. Not for values on different units, parts of a total, trends over time or scores without a margin."
+   "usageNote": "Use to show buffers against the pressure on them, \"skating on thin ice\": debt covenant headroom against a downside case, capacity headroom against peak demand, compliance buffers against expected findings, budget contingency against known risks. Margin and exposure share one unit and scale. Not for values on different units, parts of a total, trends over time or scores without a margin.",
+   "width": 862,
+   "height": 567,
+   "bytes": 102091,
+   "sha256": "0bcb66acc4cc3803c31402bebd298979e8e9bb2d30b88c0fa38794e27ee9c478",
+   "thumbWidth": 1200,
+   "thumbHeight": 789,
+   "svg": "svg/chart-ice-sheet-margin-load-cracks.svg",
+   "thumb": "thumbs/chart-ice-sheet-margin-load-cracks.webp",
+   "reviewed": true
   },
   {
    "id": "chart-icicle-stepped-partition",
@@ -2475,7 +2484,16 @@
     "stats"
    ],
    "description": "Two or three concentric solid tracks share one zero and 270-degree full sweep. Accent lengths show independent supplied percentages beside neutral remainders; upright callouts attach directly to each track's start.",
-   "usageNote": "Use for independent launch workstreams, fundraising targets, training completion or sustainability commitments. Each track is out of its own 100%; the percentages are not components of one total and do not establish aggregate readiness, priority or success. Radius, width and uniform shallow height carry no amount. Zero and complete tracks remain exact."
+   "usageNote": "Use for independent launch workstreams, fundraising targets, training completion or sustainability commitments. Each track is out of its own 100%; the percentages are not components of one total and do not establish aggregate readiness, priority or success. Radius, width and uniform shallow height carry no amount. Zero and complete tracks remain exact.",
+   "width": 612,
+   "height": 409,
+   "bytes": 129686,
+   "sha256": "d12677879af46d382d77993140c25c8ce821a5eea915f5f606c5cbe5300ae1f7",
+   "thumbWidth": 1200,
+   "thumbHeight": 802,
+   "svg": "svg/chart-isometric-concentric-progress-arcs-owned-callouts.svg",
+   "thumb": "thumbs/chart-isometric-concentric-progress-arcs-owned-callouts.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-dumbbell-rails-paired-marker-blocks",
@@ -2485,7 +2503,16 @@
     "comparison"
    ],
    "description": "Two or three front-facing solid span assemblies align their exact paired endpoint centers on one horizontal numeric scale. Broad connecting rails join substantial value-labeled endpoints; equal values share one coincident two-color block.",
-   "usageNote": "Use for two observations of one comparable nonnegative quantity across a few categories: handling times, customer counts or planned and actual units. The beam shows a gap without implying favorability or intermediate observations. Not for mixed units, negative values, rankings or more than two observations per item."
+   "usageNote": "Use for two observations of one comparable nonnegative quantity across a few categories: handling times, customer counts or planned and actual units. The beam shows a gap without implying favorability or intermediate observations. Not for mixed units, negative values, rankings or more than two observations per item.",
+   "width": 748,
+   "height": 467,
+   "bytes": 81721,
+   "sha256": "40b010e39e00d3c33cb863c7341acc73cd271a682d3267b9af29434f94b93e69",
+   "thumbWidth": 1200,
+   "thumbHeight": 749,
+   "svg": "svg/chart-isometric-dumbbell-rails-paired-marker-blocks.svg",
+   "thumb": "thumbs/chart-isometric-dumbbell-rails-paired-marker-blocks.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-exploded-stack-ordered-share-segments",
@@ -7457,7 +7484,16 @@
     "process"
    ],
    "description": "Two to five successive Plan-Do-Check-Act cycles drawn as thick extruded wheels of four arrowed quarters, each standing on a solid ramp whose surface rises from cycle to cycle to the supplied level on a stated scale, held from rolling back by a solid wedge. The ramp's plinth names each cycle's period, level and the standard that locked the gain in, and a gauge post at the end shows the scale.",
-   "usageNote": "Use for continuous improvement measured over successive PDCA or Deming cycles: a Lean line's first-pass yield, a support team's resolution rate, a product's maturity score or a capability level, where each gain was held by a named standard, rule or practice. Levels must be non-decreasing on one stated scale; wheel spacing shows order only, not elapsed time. Not for cycles without a measured level, falling values, or more than five cycles."
+   "usageNote": "Use for continuous improvement measured over successive PDCA or Deming cycles: a Lean line's first-pass yield, a support team's resolution rate, a product's maturity score or a capability level, where each gain was held by a named standard, rule or practice. Levels must be non-decreasing on one stated scale; wheel spacing shows order only, not elapsed time. Not for cycles without a measured level, falling values, or more than five cycles.",
+   "width": 980,
+   "height": 569,
+   "bytes": 236910,
+   "sha256": "3e24672e0a0229585539452da5a9d958fced1587967fd74bba3926a8513d425b",
+   "thumbWidth": 1200,
+   "thumbHeight": 697,
+   "svg": "svg/framework-pdca-wheels-slope-standard-wedges.svg",
+   "thumb": "thumbs/framework-pdca-wheels-slope-standard-wedges.webp",
+   "reviewed": true
   },
   {
    "id": "framework-peer-ring-labeled-relations",
@@ -7485,7 +7521,16 @@
     "timeline"
    ],
    "description": "A pendulum hangs from a solid ceiling bracket over a graduated arc whose two ends are the named poles of one spectrum. Each of three to eight periods is a bob on the arc, swung from straight down by an angle exactly proportional to its supplied position from -100 to +100 (60 degrees at either pole); earlier periods are ghosted bobs and rods, older ones fainter, and the latest is the solid pendulum. Nested arcs with arrowheads trace each swing from one period to the next, and every bob carries its period and an optional short note.",
-   "usageNote": "Use to show how a choice between two poles has swung back and forth over time: centralize versus decentralize, office versus remote work, insource versus outsource, build versus buy, growth versus profit, regulation versus deregulation. Positions are supplied on a -100 to +100 scale and the periods are listed oldest first. Not for items placed once on an ordered scale (use a spectrum), events without a position (use a timeline), two independent measures (use a matrix), or exact values over time (use a line chart)."
+   "usageNote": "Use to show how a choice between two poles has swung back and forth over time: centralize versus decentralize, office versus remote work, insource versus outsource, build versus buy, growth versus profit, regulation versus deregulation. Positions are supplied on a -100 to +100 scale and the periods are listed oldest first. Not for items placed once on an ordered scale (use a spectrum), events without a position (use a timeline), two independent measures (use a matrix), or exact values over time (use a line chart).",
+   "width": 868,
+   "height": 669,
+   "bytes": 65204,
+   "sha256": "87aa4f9f7ed8fb179904ece0801497fe45ba78c30b6aa73f0a523b9a6dde957c",
+   "thumbWidth": 1200,
+   "thumbHeight": 925,
+   "svg": "svg/framework-pendulum-arc-position-history.svg",
+   "thumb": "thumbs/framework-pendulum-arc-position-history.webp",
+   "reviewed": true
   },
   {
    "id": "framework-perimeter-fence-missing-pickets",
@@ -7576,7 +7621,16 @@
     "framework"
    ],
    "description": "Five to twelve numbered signals stand as solid pushpins on a framed board seen from above. Strings sag between the pins the request links, and one closed loop of string runs round the pins that support the conclusion, shading the area it encloses and carrying the conclusion's text. Pins with no link stay muted. Each pin leads to its numbered label and source at the side, with a key below.",
-   "usageNote": "Use for connecting scattered observations into one finding: research synthesis from interviews and surveys, a root-cause investigation, market or competitive insight, an incident review. Pin positions are schematic and show no measure, rank or time. Not for ordered steps, quantities, hierarchies or more than one conclusion."
+   "usageNote": "Use for connecting scattered observations into one finding: research synthesis from interviews and surveys, a root-cause investigation, market or competitive insight, an incident review. Pin positions are schematic and show no measure, rank or time. Not for ordered steps, quantities, hierarchies or more than one conclusion.",
+   "width": 1120,
+   "height": 467,
+   "bytes": 135902,
+   "sha256": "745c1cdd6d15eb67f2c63b213dc5849b559f7534555d8c3f27ab61ce6305b8ad",
+   "thumbWidth": 1200,
+   "thumbHeight": 500,
+   "svg": "svg/framework-pinboard-strings-connected-signals.svg",
+   "thumb": "thumbs/framework-pinboard-strings-connected-signals.webp",
+   "reviewed": true
   },
   {
    "id": "framework-pinwheel-cross-solid",
@@ -7586,7 +7640,16 @@
     "list"
    ],
    "description": "A plus-shaped cross drawn as a true isometric solid, divided by four offset seams into four congruent L-shaped pieces that interlock like a pinwheel around a square center post. Each piece has a wide and a narrow leg, real thickness and three lit faces, with its number laid flat in its top. With scores, each piece stands exactly as tall as its score on one shared scale and the center post stands at the maximum; without them every piece shares one schematic height. A leader runs from each arm tip to an icon label with its title, optional score pill and description, two labels on each side.",
-   "usageNote": "Use for exactly four parts that together make one framework around a shared core, optionally each with a supplied score on a common scale: the four pillars of a strategy with maturity scores, the dimensions of a readiness assessment, the focus areas of an operating model, the commitments of a sustainability program. Pieces read clockwise from top left; position implies no rank or sequence. Piece footprints are schematic and only height carries a score. Not for more or fewer than four parts, sequences, cycles, or scores on different scales."
+   "usageNote": "Use for exactly four parts that together make one framework around a shared core, optionally each with a supplied score on a common scale: the four pillars of a strategy with maturity scores, the dimensions of a readiness assessment, the focus areas of an operating model, the commitments of a sustainability program. Pieces read clockwise from top left; position implies no rank or sequence. Piece footprints are schematic and only height carries a score. Not for more or fewer than four parts, sequences, cycles, or scores on different scales.",
+   "width": 1156,
+   "height": 531,
+   "bytes": 81992,
+   "sha256": "faf2ab177eab4817323a1216c0115fee213c4de4afd349fb4d7fa3f48ae7f2ee",
+   "thumbWidth": 1200,
+   "thumbHeight": 551,
+   "svg": "svg/framework-pinwheel-cross-solid.svg",
+   "thumb": "thumbs/framework-pinwheel-cross-solid.webp",
+   "reviewed": true
   },
   {
    "id": "framework-projected-3d-gear-callouts",
@@ -7653,7 +7716,16 @@
     "framework"
    ],
    "description": "A thick rounded triangle lying on the floor, seen from above: a bevelled rim band runs round its outline, and inside it three raised lobes, one per side, are separated by curved seams that sweep from a central hub out to the three corners as clean grooves down to the tray floor. Each lobe carries its icon badge and name on its top face, the hub can carry the framework's name, and each lobe's note sits on a card beside the solid on a leader from a marker on that lobe.",
-   "usageNote": "Use for a framework of exactly three equal pillars that together make one whole: people, process and technology; desirability, feasibility and viability; environmental, social and governance; three strategic priorities or brand values. The equal lobes and the seams show belonging and balance only, never order, share, weight or sequence. Not for two or four or more parts, ordered steps, cycles where one stage feeds the next, or quantities."
+   "usageNote": "Use for a framework of exactly three equal pillars that together make one whole: people, process and technology; desirability, feasibility and viability; environmental, social and governance; three strategic priorities or brand values. The equal lobes and the seams show belonging and balance only, never order, share, weight or sequence. Not for two or four or more parts, ordered steps, cycles where one stage feeds the next, or quantities.",
+   "width": 1024,
+   "height": 611,
+   "bytes": 215979,
+   "sha256": "e9ca9abe971517eef18c9aca9c85e357fd9ea03fe2c6c1e202b90d5eafea620c",
+   "thumbWidth": 1200,
+   "thumbHeight": 716,
+   "svg": "svg/framework-rimmed-trefoil-lobes.svg",
+   "thumb": "thumbs/framework-rimmed-trefoil-lobes.webp",
+   "reviewed": true
   },
   {
    "id": "framework-ring-sectors-selected-statement-callout",
@@ -12279,7 +12351,16 @@
     "timeline"
    ],
    "description": "Four to five 3D-folded arched ribbon arrows alternating up and down in a continuous sine wave—each arch rises as a lit front curved strip carrying its step index, folds over its rounded crest into a shaded receding back-strip ending in a pointed arrowhead with an icon that hands off into the next inverted arch, paired with crest/trough titles and left/right endpoint cards.",
-   "usageNote": "Suits 4–5 stage iterative workflows, alternating feedback processes, or rhythmic end-to-end pipelines framed by a starting input and final outcome, such as experimentation loops, design-build-test cycles, customer journeys, or supply-chain handoffs. Not for branching workflows or quantitative charts."
+   "usageNote": "Suits 4–5 stage iterative workflows, alternating feedback processes, or rhythmic end-to-end pipelines framed by a starting input and final outcome, such as experimentation loops, design-build-test cycles, customer journeys, or supply-chain handoffs. Not for branching workflows or quantitative charts.",
+   "width": 1016,
+   "height": 443,
+   "bytes": 58466,
+   "sha256": "591d8f518706cb54b865b9e9269e234592711648c6d4c7fd328fb02f8873383d",
+   "thumbWidth": 1200,
+   "thumbHeight": 523,
+   "svg": "svg/process-folded-arch-wave-arrows.svg",
+   "thumb": "thumbs/process-folded-arch-wave-arrows.webp",
+   "reviewed": true
   },
   {
    "id": "process-folded-chevron-spine",
@@ -12488,7 +12569,16 @@
     "roadmap"
    ],
    "description": "Three to six stages as consecutive segments of one thin standing wall that winds outward along an Archimedean spiral from a curled core, seen from above in projection. Each segment's length along the spiral is its share of the summed durations, and its wall height is its value on one scale from zero. A leader runs from each segment's visible face to its numbered title, value, duration and description, and a key states both scales.",
-   "usageNote": "Use for three to six consecutive stages that each last a known time and reach a measured level: maturity growth, compounding programs, expanding market reach, capability building, adoption waves. Not for stages without durations and values, cycles, branching paths, or comparisons between independent items."
+   "usageNote": "Use for three to six consecutive stages that each last a known time and reach a measured level: maturity growth, compounding programs, expanding market reach, capability building, adoption waves. Not for stages without durations and values, cycles, branching paths, or comparisons between independent items.",
+   "width": 910,
+   "height": 439,
+   "bytes": 211295,
+   "sha256": "8b04674c1ed2f13b5dd6fcec0a7c75bd35222c72214bb322b5876ac2417dd561",
+   "thumbWidth": 1200,
+   "thumbHeight": 579,
+   "svg": "svg/process-isometric-spiral-wall-rising-segments.svg",
+   "thumb": "thumbs/process-isometric-spiral-wall-rising-segments.webp",
+   "reviewed": true
   },
   {
    "id": "process-isometric-track-item-stacks-sprint-loop",
@@ -12568,7 +12658,16 @@
     "funnel"
    ],
    "description": "Two to four upright filter screens stand in a row across one floor in an oblique view, each a solid frame with real thickness holding a thin see-through mesh. Exactly one shaded dot per counted unit lies on the floor before the first screen and in each gap; in every gap the units the next screen holds back rest stacked against its front in a muted tone, so passed plus held equals the count that reached it. The last screen's survivors ride on a solid arrow pointing on, with the final count and outcome at its tip. Each screen's criterion, passed and held counts sit under it; the starting count and what one dot stands for sit under the first pile.",
-   "usageNote": "Use for one cohort filtered by two to four named criteria in order, with supplied, non-increasing whole counts after each screen: candidates through hiring screens, vendors through a shortlist, ideas through funding filters, applications through eligibility checks. One dot stands for a supplied number of units that divides every count, with at most 40 dots at the start. Held counts are derived from adjacent counts. Not for counts that grow, unordered criteria, fractional amounts, branching paths or volumes no whole dot value divides."
+   "usageNote": "Use for one cohort filtered by two to four named criteria in order, with supplied, non-increasing whole counts after each screen: candidates through hiring screens, vendors through a shortlist, ideas through funding filters, applications through eligibility checks. One dot stands for a supplied number of units that divides every count, with at most 40 dots at the start. Held counts are derived from adjacent counts. Not for counts that grow, unordered criteria, fractional amounts, branching paths or volumes no whole dot value divides.",
+   "width": 776,
+   "height": 427,
+   "bytes": 110312,
+   "sha256": "c95fcdb49ea13e7bd073126e7540e00fa42f996d174326059279ceaee01360e0",
+   "thumbWidth": 1200,
+   "thumbHeight": 660,
+   "svg": "svg/process-mesh-screens-unit-dots-pass-hold.svg",
+   "thumb": "thumbs/process-mesh-screens-unit-dots-pass-hold.webp",
+   "reviewed": true
   },
   {
    "id": "process-metro-routes-bundled-lines-interchange-capsules",
@@ -12579,7 +12678,16 @@
     "journey"
    ],
    "description": "Two to four colored routes run left to right through their ordered stations on octilinear lines. Stations shared by several routes become one interchange capsule where the routes meet and run side by side before parting with 45° bends; stations on one route are ring markers. Station names sit above or below their marks, clear of every line, under a key of route names.",
-   "usageNote": "Use when several paths share some steps and not others, and the reader needs to see where they meet and where each goes its own way: learning or career paths sharing core modules, onboarding tracks by role, product workstreams converging on shared milestones, customer journeys by segment sharing touchpoints. Order only: no dates, durations or distances. Not for a single path, for paths that share nothing, or for networks whose routes visit shared stations in conflicting orders."
+   "usageNote": "Use when several paths share some steps and not others, and the reader needs to see where they meet and where each goes its own way: learning or career paths sharing core modules, onboarding tracks by role, product workstreams converging on shared milestones, customer journeys by segment sharing touchpoints. Order only: no dates, durations or distances. Not for a single path, for paths that share nothing, or for networks whose routes visit shared stations in conflicting orders.",
+   "width": 935,
+   "height": 366,
+   "bytes": 57591,
+   "sha256": "778319312a727d30f2e98fd596f7e02a08b9a6a2814800ac8ff39d548afcc68d",
+   "thumbWidth": 1200,
+   "thumbHeight": 470,
+   "svg": "svg/process-metro-routes-bundled-lines-interchange-capsules.svg",
+   "thumb": "thumbs/process-metro-routes-bundled-lines-interchange-capsules.webp",
+   "reviewed": true
   },
   {
    "id": "process-opposing-spiral-loops",

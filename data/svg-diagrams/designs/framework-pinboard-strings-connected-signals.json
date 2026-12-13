@@ -1,0 +1,36 @@
+{
+ "id": "framework-pinboard-strings-connected-signals",
+ "title": "Framework · framed pinboard · numbered pushpins · sagging strings between linked pins · string loop enclosing a labelled conclusion",
+ "description": "Five to twelve numbered signals stand as solid pushpins on a framed board seen from above. Strings sag between the pins the request links, and one closed loop of string runs round the pins that support the conclusion, shading the area it encloses and carrying the conclusion's text. Pins with no link stay muted. Each pin leads to its numbered label and source at the side, with a key below.",
+ "usageNote": "Use for connecting scattered observations into one finding: research synthesis from interviews and surveys, a root-cause investigation, market or competitive insight, an incident review. Pin positions are schematic and show no measure, rank or time. Not for ordered steps, quantities, hierarchies or more than one conclusion.",
+ "categories": [
+  "framework"
+ ],
+ "width": 1120,
+ "height": 467,
+ "bytes": 135902,
+ "sha256": "745c1cdd6d15eb67f2c63b213dc5849b559f7534555d8c3f27ab61ce6305b8ad",
+ "thumbWidth": 1200,
+ "thumbHeight": 500,
+ "upstream": {
+  "sha256": "92f60e4dd108f7819b1a1926b7352c4278522de602e4de6afa7af3d63f182afe",
+  "bytes": 107374,
+  "renderedAt": "2026-12-13T00:53:38.696Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:12:01.455Z",
+  "summary": "Rewrapped two two-line signal labels to remove orphaned words, moved greys onto the zinc ramp, and aligned the conclusion text blue from #184099 to #1e40af.",
+  "changes": {
+   "textLines": 4,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 438552,
+   "docxBytes": 381134,
+   "at": "2026-12-13T21:10:04.219Z"
+  }
+ }
+}

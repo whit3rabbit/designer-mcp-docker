@@ -1,0 +1,36 @@
+{
+ "id": "framework-rimmed-trefoil-lobes",
+ "title": "Framework · rounded-triangle solid · bevelled rim · three lobes split by pinwheel seams · icon and name on each lobe · optional hub label · side notes with leaders",
+ "description": "A thick rounded triangle lying on the floor, seen from above: a bevelled rim band runs round its outline, and inside it three raised lobes, one per side, are separated by curved seams that sweep from a central hub out to the three corners as clean grooves down to the tray floor. Each lobe carries its icon badge and name on its top face, the hub can carry the framework's name, and each lobe's note sits on a card beside the solid on a leader from a marker on that lobe.",
+ "usageNote": "Use for a framework of exactly three equal pillars that together make one whole: people, process and technology; desirability, feasibility and viability; environmental, social and governance; three strategic priorities or brand values. The equal lobes and the seams show belonging and balance only, never order, share, weight or sequence. Not for two or four or more parts, ordered steps, cycles where one stage feeds the next, or quantities.",
+ "categories": [
+  "framework"
+ ],
+ "width": 1024,
+ "height": 611,
+ "bytes": 215979,
+ "sha256": "e9ca9abe971517eef18c9aca9c85e357fd9ea03fe2c6c1e202b90d5eafea620c",
+ "thumbWidth": 1200,
+ "thumbHeight": 716,
+ "upstream": {
+  "sha256": "63f07b1ba3d46789905e3a968a5706646413794deee71d9cd32cccf30b6806ed",
+  "bytes": 179375,
+  "renderedAt": "2026-12-13T00:54:16.603Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:13:24.984Z",
+  "summary": "Rewrapped the Feasibility and Viability note cards to eliminate an orphaned word and balance line widths, moved neutral greys onto the zinc ramp, and widened the embedded font.",
+  "changes": {
+   "textLines": 6,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 395354,
+   "docxBytes": 327242,
+   "at": "2026-12-13T21:12:10.197Z"
+  }
+ }
+}

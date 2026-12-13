@@ -1,0 +1,37 @@
+{
+ "id": "chart-isometric-dumbbell-rails-paired-marker-blocks",
+ "title": "Chart · isometric dumbbell rails · paired marker blocks",
+ "description": "Two or three front-facing solid span assemblies align their exact paired endpoint centers on one horizontal numeric scale. Broad connecting rails join substantial value-labeled endpoints; equal values share one coincident two-color block.",
+ "usageNote": "Use for two observations of one comparable nonnegative quantity across a few categories: handling times, customer counts or planned and actual units. The beam shows a gap without implying favorability or intermediate observations. Not for mixed units, negative values, rankings or more than two observations per item.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 748,
+ "height": 467,
+ "bytes": 81721,
+ "sha256": "40b010e39e00d3c33cb863c7341acc73cd271a682d3267b9af29434f94b93e69",
+ "thumbWidth": 1200,
+ "thumbHeight": 749,
+ "upstream": {
+  "sha256": "2d309e7e3ff803cfb49728c916be4c37416e1d65234989abb5806d8f4db2a3bf",
+  "bytes": 48647,
+  "renderedAt": "2026-12-13T00:44:04.215Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:13:28.148Z",
+  "summary": "Reworded the subtitle to begin with Example, moved slate greys onto the zinc ramp, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 154359,
+   "docxBytes": 95874,
+   "at": "2026-12-13T21:12:11.593Z"
+  }
+ }
+}

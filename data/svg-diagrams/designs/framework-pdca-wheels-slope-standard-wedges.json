@@ -1,0 +1,38 @@
+{
+ "id": "framework-pdca-wheels-slope-standard-wedges",
+ "title": "Framework · PDCA wheels climbing a valued solid slope · standard wedge under each wheel · period, level and standard on the plinth",
+ "description": "Two to five successive Plan-Do-Check-Act cycles drawn as thick extruded wheels of four arrowed quarters, each standing on a solid ramp whose surface rises from cycle to cycle to the supplied level on a stated scale, held from rolling back by a solid wedge. The ramp's plinth names each cycle's period, level and the standard that locked the gain in, and a gauge post at the end shows the scale.",
+ "usageNote": "Use for continuous improvement measured over successive PDCA or Deming cycles: a Lean line's first-pass yield, a support team's resolution rate, a product's maturity score or a capability level, where each gain was held by a named standard, rule or practice. Levels must be non-decreasing on one stated scale; wheel spacing shows order only, not elapsed time. Not for cycles without a measured level, falling values, or more than five cycles.",
+ "categories": [
+  "cycle",
+  "framework",
+  "process"
+ ],
+ "width": 980,
+ "height": 569,
+ "bytes": 236910,
+ "sha256": "3e24672e0a0229585539452da5a9d958fced1587967fd74bba3926a8513d425b",
+ "thumbWidth": 1200,
+ "thumbHeight": 697,
+ "upstream": {
+  "sha256": "f2d0c396390dd34db9e8af4b30947d41f5e8a9a2db0f143168788b7ff50461f9",
+  "bytes": 207766,
+  "renderedAt": "2026-12-13T00:53:30.075Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:12:55.123Z",
+  "summary": "Made the four plinth standard captions parallel noun phrases and rebalanced line breaks in T6, T9, and T12 to remove dangling prepositions while keeping all colours and geometry unchanged.",
+  "changes": {
+   "textLines": 8,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 351012,
+   "docxBytes": 275327,
+   "at": "2026-12-13T21:11:18.985Z"
+  }
+ }
+}
