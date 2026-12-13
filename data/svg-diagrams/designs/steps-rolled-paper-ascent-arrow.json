@@ -1,0 +1,36 @@
+{
+ "id": "steps-rolled-paper-ascent-arrow",
+ "title": "Steps · rolled paper strip climbing in oblique depth · half-cylinder rolls with shaded insides · numbered icon panels · arrowhead outcome panel",
+ "description": "One paper strip of constant height drawn in oblique depth, standing on a shared floor and stepping back and up to the right. Each step is a flat front-facing panel in its own palette colour; its right edge rolls back over a half-cylinder into a short grey run of the paper's back, which rolls again over a second half-cylinder onto the next, higher panel. Every roll is shaded by its surface normal under one light: the outer surfaces turn from lit to shaded, the insides darken toward the curl and lighten toward the lip, and earlier panels and rolls cover later ones. A contact shadow follows the strip along the floor. Each panel carries its two-digit step number, an icon, its title and a description; the last panel ends in an arrowhead and carries the outcome.",
+ "usageNote": "Use for three to six ordered steps that build toward one outcome: a product launch, a sales team's path to a target, a learning programme, a career ladder, a transformation plan or a fundraising sequence. Rise and spacing are schematic and show order only. Not for cycles, branching processes, dated timelines or numeric comparisons.",
+ "categories": [
+  "process"
+ ],
+ "width": 1044,
+ "height": 511,
+ "bytes": 96013,
+ "sha256": "90be33b39cc158a46595a148be1d22800b84cbc67af62ce2c56a2f6ac32fc072",
+ "thumbWidth": 1200,
+ "thumbHeight": 587,
+ "upstream": {
+  "sha256": "ecf4213889cc08f75fa4eb26a04a1d48f90c91840de7ad9254bcdfff05450e5c",
+  "bytes": 63204,
+  "renderedAt": "2026-12-13T01:12:24.328Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:15:59.803Z",
+  "summary": "Reworded the subtitle to begin with Example, balanced orphaned wraps on steps 03, 04 and the outcome panel while unifying buyer wording, moved text and icon greys to zinc, and preserved the 3D roll shading colours to avoid seams.",
+  "changes": {
+   "textLines": 8,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 294005,
+   "docxBytes": 226445,
+   "at": "2026-12-13T22:15:16.028Z"
+  }
+ }
+}

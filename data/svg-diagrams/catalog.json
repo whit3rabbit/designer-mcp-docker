@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 149
+   "baked": 150
   },
   {
    "id": "table",
@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 70
+   "baked": 71
   },
   {
    "id": "roadmap",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 194
+   "baked": 199
   },
   {
    "id": "funnel",
@@ -120,19 +120,19 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 36
+   "baked": 37
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 171
+   "baked": 174
   },
   {
    "id": "map",
    "title": "Map",
    "total": 24,
-   "baked": 17
+   "baked": 18
   },
   {
    "id": "list",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 177
+   "baked": 178
   }
  ],
  "total": 1073,
- "baked": 822,
+ "baked": 830,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -3919,7 +3919,16 @@
     "chart"
    ],
    "description": "Five to seven series drawn as smooth filled areas, each rising from its own baseline, with the baselines stepped down the page over one shared category axis of six to twelve ordered periods. Every row uses one value scale, drawn as a ruler beside the back row, and is tall enough to overlap the row behind it; each row is named beside its baseline with its highest amount and the period that reaches it.",
-   "usageNote": "Suits comparing when several series peak and how the peak shifts from one to the next: seasonal demand per product line, hourly visits per weekday, support load per region by month, energy use per building by hour, sign-ups per campaign by week. Needs one nonnegative amount per series and period in one unit. It shows shape and timing, and front rows hide parts of the rows behind: use small-multiple panels or a table when every amount must be read, a stacked area when the series add up to a total, and a line chart for two or three series."
+   "usageNote": "Suits comparing when several series peak and how the peak shifts from one to the next: seasonal demand per product line, hourly visits per weekday, support load per region by month, energy use per building by hour, sign-ups per campaign by week. Needs one nonnegative amount per series and period in one unit. It shows shape and timing, and front rows hide parts of the rows behind: use small-multiple panels or a table when every amount must be read, a stacked area when the series add up to a total, and a line chart for two or three series.",
+   "width": 818,
+   "height": 571,
+   "bytes": 61788,
+   "sha256": "f7c58edd27c07c66b6c03612c03f12faf3ba76b250fefb5a784a8730f69b6f1d",
+   "thumbWidth": 1200,
+   "thumbHeight": 838,
+   "svg": "svg/chart-ridgeline-overlapping-rows-shared-scale.svg",
+   "thumb": "thumbs/chart-ridgeline-overlapping-rows-shared-scale.webp",
+   "reviewed": true
   },
   {
    "id": "chart-risk-appetite-tiered-towers",
@@ -3975,7 +3984,16 @@
     "stats"
    ],
    "description": "Exactly one hundred standing person figures packed in centered rows that fill a disc. Consecutive highlighted parts fill whole figures from the bottom row upward, left to right, in one-hue tones over a tinted level; the final part stays neutral at the top. A derived headline share with its label sits left of the disc, and a key with exact shares, optional notes and a one-figure unit glyph sits right.",
-   "usageNote": "Use for one population expressed as whole people out of one hundred: customers who renewed, employees who completed training, respondents who agree, patients who recovered, voters who turned out. The highlighted parts add up to the headline share and the neutral part is the rest. Not for fractional percentages rounded to a hundred, non-person units such as money or time, overlapping categories, or more than three highlighted parts."
+   "usageNote": "Use for one population expressed as whole people out of one hundred: customers who renewed, employees who completed training, respondents who agree, patients who recovered, voters who turned out. The highlighted parts add up to the headline share and the neutral part is the rest. Not for fractional percentages rounded to a hundred, non-person units such as money or time, overlapping categories, or more than three highlighted parts.",
+   "width": 916,
+   "height": 463,
+   "bytes": 60009,
+   "sha256": "cf5477ebc0472489681ec28adda96f191f831c5a4d0a5cb1b316809d6fc2c31a",
+   "thumbWidth": 1200,
+   "thumbHeight": 606,
+   "svg": "svg/chart-round-person-unit-field.svg",
+   "thumb": "thumbs/chart-round-person-unit-field.webp",
+   "reviewed": true
   },
   {
    "id": "chart-salami-slices-incremental-cuts",
@@ -4055,7 +4073,16 @@
     "comparison"
    ],
    "description": "A row of three to six equal donuts, one per group, each split into the same parts in the same order and colour. One key of the parts runs down the side as the row headers of a ledger whose columns sit under each donut with every exact amount and an optional derived total. Each centre shows one rounded share: a supplied focus part's in every donut, or each group's largest part, named.",
-   "usageNote": "Use to compare how several groups split into the same parts, such as channel mix by region, spend mix by department, device mix by year, or headcount mix by office. Amounts share one unit and may be zero; percentage inputs total 100 per group. Not for one whole on its own, for parts that differ between groups, for negative values, or for rates that do not add up to a whole."
+   "usageNote": "Use to compare how several groups split into the same parts, such as channel mix by region, spend mix by department, device mix by year, or headcount mix by office. Amounts share one unit and may be zero; percentage inputs total 100 per group. Not for one whole on its own, for parts that differ between groups, for negative values, or for rates that do not add up to a whole.",
+   "width": 720,
+   "height": 447,
+   "bytes": 58654,
+   "sha256": "7e0906dd27123d8a21073e42c8f0da63def7f98d100f830fa0c32eada6817194",
+   "thumbWidth": 1200,
+   "thumbHeight": 745,
+   "svg": "svg/chart-small-multiple-donuts-shared-key-aligned-value-ledger.svg",
+   "thumb": "thumbs/chart-small-multiple-donuts-shared-key-aligned-value-ledger.webp",
+   "reviewed": true
   },
   {
    "id": "chart-small-multiples-shared-scale-line-panels",
@@ -13212,7 +13239,16 @@
     "framework"
    ],
    "description": "Three to eight ordered steps stand as upright projected slabs in a left-to-right row on a single extruded horizontal arrow plinth, each carrying a top number badge, centered title and bottom icon badge, with optional phase brackets beneath the plinth.",
-   "usageNote": "Use for an ordered horizontal progression or change model of three to eight steps, optionally grouped into consecutive phases: organizational change models, rollout playbooks, onboarding flows, implementation stages or approval pipelines. Steps are equal and schematic, showing sequence rather than measured duration or value. Not for repeating cycles, branching decisions or parallel tracks."
+   "usageNote": "Use for an ordered horizontal progression or change model of three to eight steps, optionally grouped into consecutive phases: organizational change models, rollout playbooks, onboarding flows, implementation stages or approval pipelines. Steps are equal and schematic, showing sequence rather than measured duration or value. Not for repeating cycles, branching decisions or parallel tracks.",
+   "width": 1058,
+   "height": 435,
+   "bytes": 90395,
+   "sha256": "fccc26aba54a3e5fccc3282dd87f6ecee43bdb5e7262e8ee526fa270c6be84bf",
+   "thumbWidth": 1200,
+   "thumbHeight": 493,
+   "svg": "svg/process-arrow-plinth-step-slabs.svg",
+   "thumb": "thumbs/process-arrow-plinth-step-slabs.webp",
+   "reviewed": true
   },
   {
    "id": "process-arrow-shaft-open-c-rings-scope",
@@ -16717,7 +16753,16 @@
     "process"
    ],
    "description": "One paper strip of constant height drawn in oblique depth, standing on a shared floor and stepping back and up to the right. Each step is a flat front-facing panel in its own palette colour; its right edge rolls back over a half-cylinder into a short grey run of the paper's back, which rolls again over a second half-cylinder onto the next, higher panel. Every roll is shaded by its surface normal under one light: the outer surfaces turn from lit to shaded, the insides darken toward the curl and lighten toward the lip, and earlier panels and rolls cover later ones. A contact shadow follows the strip along the floor. Each panel carries its two-digit step number, an icon, its title and a description; the last panel ends in an arrowhead and carries the outcome.",
-   "usageNote": "Use for three to six ordered steps that build toward one outcome: a product launch, a sales team's path to a target, a learning programme, a career ladder, a transformation plan or a fundraising sequence. Rise and spacing are schematic and show order only. Not for cycles, branching processes, dated timelines or numeric comparisons."
+   "usageNote": "Use for three to six ordered steps that build toward one outcome: a product launch, a sales team's path to a target, a learning programme, a career ladder, a transformation plan or a fundraising sequence. Rise and spacing are schematic and show order only. Not for cycles, branching processes, dated timelines or numeric comparisons.",
+   "width": 1044,
+   "height": 511,
+   "bytes": 96013,
+   "sha256": "90be33b39cc158a46595a148be1d22800b84cbc67af62ce2c56a2f6ac32fc072",
+   "thumbWidth": 1200,
+   "thumbHeight": 587,
+   "svg": "svg/steps-rolled-paper-ascent-arrow.svg",
+   "thumb": "thumbs/steps-rolled-paper-ascent-arrow.webp",
+   "reviewed": true
   },
   {
    "id": "steps-snake-path-u-turns-icon-stops",
@@ -16726,7 +16771,16 @@
     "process"
    ],
    "description": "Four to nine ordered steps follow a continuous winding path across two to four columns, with measured icon stops and numbered captions. Arrows preserve direction through each rounded turn.",
-   "usageNote": "Use for four to nine steps of one long process, such as a customer onboarding program, a product development lifecycle, or a hiring process, where a single row would be too wide. Not for cycles that repeat, steps in parallel tracks, dated milestones, or items with no order."
+   "usageNote": "Use for four to nine steps of one long process, such as a customer onboarding program, a product development lifecycle, or a hiring process, where a single row would be too wide. Not for cycles that repeat, steps in parallel tracks, dated milestones, or items with no order.",
+   "width": 676,
+   "height": 610,
+   "bytes": 56781,
+   "sha256": "1364d5734214290ada45df541ae99a07a1c495979bfb4c77b282cd50fa94d739",
+   "thumbWidth": 1200,
+   "thumbHeight": 1083,
+   "svg": "svg/steps-snake-path-u-turns-icon-stops.svg",
+   "thumb": "thumbs/steps-snake-path-u-turns-icon-stops.webp",
+   "reviewed": true
   },
   {
    "id": "steps-spiral-staircase",
@@ -16755,7 +16809,16 @@
     "timeline"
    ],
    "description": "A continuous vertical accordion-folded paper ribbon zig-zagging top-to-bottom across 4–6 sequential steps. The top bar opens with a swallowtail notched entry tail on the left, alternating darkened diagonal back-fold strips connect each bar behind the fold in true zig-zag order, and the final bar exits right into a pointed arrowhead. Each bar carries alternating icons, step indices, titles, and concise subtitles, flanked by top-left entry and bottom-right outcome cards.",
-   "usageNote": "Suits linear 4–6 step operational workflows, approval chains, onboarding sequences, or staged handoffs moving from a defined starting trigger to a clear final deliverable: procurement approval, release pipelines, customer onboarding, or compliance sign-off. Not for branching decisions, parallel tracks, or quantitative charts."
+   "usageNote": "Suits linear 4–6 step operational workflows, approval chains, onboarding sequences, or staged handoffs moving from a defined starting trigger to a clear final deliverable: procurement approval, release pipelines, customer onboarding, or compliance sign-off. Not for branching decisions, parallel tracks, or quantitative charts.",
+   "width": 1016,
+   "height": 513,
+   "bytes": 58931,
+   "sha256": "5f42c0011671ee4d3e7bea122e016cf23db036aa6dab65de0616a7905590f0a0",
+   "thumbWidth": 1200,
+   "thumbHeight": 606,
+   "svg": "svg/steps-vertical-origami-ribbon.svg",
+   "thumb": "thumbs/steps-vertical-origami-ribbon.webp",
+   "reviewed": true
   },
   {
    "id": "steps-zigzag-folded-arrow",
@@ -17959,7 +18022,16 @@
     "process"
    ],
    "description": "Trace one order from dispatch through parallel aisles and back. Storage bays, numbered stops and the travel total all follow the supplied aisle spacing and picking sequence.",
-   "usageNote": "Use a front-cross-aisle return layout. Supply aisle and bay counts, centerline spacings in meters and stops in pick order. Dispatch sits one aisle spacing left of aisle one. Between different aisles, the picker returns to the front."
+   "usageNote": "Use a front-cross-aisle return layout. Supply aisle and bay counts, centerline spacings in meters and stops in pick order. Dispatch sits one aisle spacing left of aisle one. Between different aisles, the picker returns to the front.",
+   "width": 516,
+   "height": 387,
+   "bytes": 60323,
+   "sha256": "94964ead59b8a80b739773538f3cdc8f00bb3b93106060eb0deb94638c92dbd6",
+   "thumbWidth": 1200,
+   "thumbHeight": 900,
+   "svg": "svg/warehouse-order-pick-path.svg",
+   "thumb": "thumbs/warehouse-order-pick-path.webp",
+   "reviewed": true
   },
   {
    "id": "wheel-equal-segments-inner-labels-center-hub",

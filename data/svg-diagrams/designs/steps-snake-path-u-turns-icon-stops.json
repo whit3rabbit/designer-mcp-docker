@@ -1,0 +1,36 @@
+{
+ "id": "steps-snake-path-u-turns-icon-stops",
+ "title": "Steps · snake path · icon stops and numbered captions",
+ "description": "Four to nine ordered steps follow a continuous winding path across two to four columns, with measured icon stops and numbered captions. Arrows preserve direction through each rounded turn.",
+ "usageNote": "Use for four to nine steps of one long process, such as a customer onboarding program, a product development lifecycle, or a hiring process, where a single row would be too wide. Not for cycles that repeat, steps in parallel tracks, dated milestones, or items with no order.",
+ "categories": [
+  "process"
+ ],
+ "width": 676,
+ "height": 610,
+ "bytes": 56781,
+ "sha256": "1364d5734214290ada45df541ae99a07a1c495979bfb4c77b282cd50fa94d739",
+ "thumbWidth": 1200,
+ "thumbHeight": 1083,
+ "upstream": {
+  "sha256": "cf562959113319df3d36a5099936b051f2809a49420a912544dc8aec2863a725",
+  "bytes": 25006,
+  "renderedAt": "2026-12-13T01:12:25.473Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:15:27.595Z",
+  "summary": "Balanced wrapped step captions to remove single-word orphans, unified customer terminology in Step 3, tightened Step 7 copy, and mapped greys to the zinc ramp.",
+  "changes": {
+   "textLines": 11,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 225116,
+   "docxBytes": 167235,
+   "at": "2026-12-13T22:10:30.879Z"
+  }
+ }
+}
