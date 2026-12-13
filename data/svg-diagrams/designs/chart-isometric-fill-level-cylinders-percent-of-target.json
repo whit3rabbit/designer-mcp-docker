@@ -1,0 +1,37 @@
+{
+ "id": "chart-isometric-fill-level-cylinders-percent-of-target",
+ "title": "Progress chart · isometric cylinders of equal target height · exact accent fill level · plinth labels with targets",
+ "description": "Three to six projected cylinders of one size stand in a row on a shared plinth; each full cylinder stands for its own target, its accent fill rises exactly to the share of the target reached under a neutral unfilled rest, and any excess up to twice the target rises above it in a deeper accent. The derived percentage and actual value sit above each cylinder; the metric label and its target sit on the plinth's front face.",
+ "usageNote": "Use for several measures each tracked against its own target, compared by the share reached: sales quota attainment by region or rep, fundraising toward campaign goals, OKR key results, migration or rollout completion, hiring against plan. Values may use different units because each is read against its own target. Not for measures without targets, values more than twice their target, negative values, comparing absolute amounts across metrics, time series or more than six metrics.",
+ "categories": [
+  "chart",
+  "stats"
+ ],
+ "width": 864,
+ "height": 453,
+ "bytes": 213668,
+ "sha256": "b922176369b89b5c8d98b84a8a5e7382fa1ac5fdaa1187871a3d6f8875082edc",
+ "thumbWidth": 1200,
+ "thumbHeight": 629,
+ "upstream": {
+  "sha256": "4b94fb200e7bca10313f2dbccad343b0002ec1c50ed70d10cd5c7d4347525114",
+  "bytes": 183058,
+  "renderedAt": "2026-12-13T00:44:07.553Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:28:09.603Z",
+  "summary": "Updated subtitle to include Partner channel, aligned excess fill blue to #2563eb, harmonized all neutrals to zinc, and restored distinct 3D plinth face shading.",
+  "changes": {
+   "textLines": 1,
+   "colors": 11
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 219636,
+   "docxBytes": 156350,
+   "at": "2026-12-13T21:27:13.753Z"
+  }
+ }
+}

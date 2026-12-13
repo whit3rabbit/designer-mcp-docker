@@ -1,0 +1,37 @@
+{
+ "id": "process-ribbon-loop-track",
+ "title": "Process · continuous ribbon loop-de-loop track · core icon medallions · aligned cards",
+ "description": "A continuous horizontal ribbon track that curls upward into three to five circular loop-de-loops with exact tangent joins, over-and-under crossing shadows, smooth inter-stage color transitions, centered loop icon badges, and aligned stage callout cards beneath the baseline.",
+ "usageNote": "Use for three to five sequential lifecycle stages, customer journeys, onboarding pipelines, or repeatable operational milestones that progress linearly while each stage forms a focused loop of activity. Works across customer lifecycle tracks, product delivery stages, sales pipelines, and service workflows. Not for branching decisions, hierarchical trees, or quantitative comparisons.",
+ "categories": [
+  "process",
+  "journey"
+ ],
+ "width": 916,
+ "height": 395,
+ "bytes": 60972,
+ "sha256": "2943d89527f2e98a8af70fecc37659129b39d1d14269c0c7d045360ac79f05a2",
+ "thumbWidth": 1200,
+ "thumbHeight": 517,
+ "upstream": {
+  "sha256": "e43228956856afbccfd77a7f0be19010c1aa499abd3fc2b84a24bf111ce3d7f0",
+  "bytes": 28709,
+  "renderedAt": "2026-12-13T01:07:14.120Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:27:32.280Z",
+  "summary": "Tightened the heading and subtitle to match the four stages, removed the orphaned fourth line on card 04, moved greys to zinc, and widened the embedded font.",
+  "changes": {
+   "textLines": 4,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 261422,
+   "docxBytes": 206097,
+   "at": "2026-12-13T21:26:41.281Z"
+  }
+ }
+}

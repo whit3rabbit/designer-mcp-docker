@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 123
+   "baked": 125
   },
   {
    "id": "table",
@@ -30,13 +30,13 @@
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 41
+   "baked": 42
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 123
+   "baked": 126
   },
   {
    "id": "funnel",
@@ -120,13 +120,13 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 25
+   "baked": 26
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 109
+   "baked": 111
   },
   {
    "id": "map",
@@ -150,7 +150,7 @@
    "id": "journey",
    "title": "Journey",
    "total": 16,
-   "baked": 10
+   "baked": 11
   },
   {
    "id": "anatomy",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 114
+   "baked": 117
   }
  ],
  "total": 1073,
- "baked": 634,
+ "baked": 642,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -2603,7 +2603,16 @@
     "stats"
    ],
    "description": "Three to six projected cylinders of one size stand in a row on a shared plinth; each full cylinder stands for its own target, its accent fill rises exactly to the share of the target reached under a neutral unfilled rest, and any excess up to twice the target rises above it in a deeper accent. The derived percentage and actual value sit above each cylinder; the metric label and its target sit on the plinth's front face.",
-   "usageNote": "Use for several measures each tracked against its own target, compared by the share reached: sales quota attainment by region or rep, fundraising toward campaign goals, OKR key results, migration or rollout completion, hiring against plan. Values may use different units because each is read against its own target. Not for measures without targets, values more than twice their target, negative values, comparing absolute amounts across metrics, time series or more than six metrics."
+   "usageNote": "Use for several measures each tracked against its own target, compared by the share reached: sales quota attainment by region or rep, fundraising toward campaign goals, OKR key results, migration or rollout completion, hiring against plan. Values may use different units because each is read against its own target. Not for measures without targets, values more than twice their target, negative values, comparing absolute amounts across metrics, time series or more than six metrics.",
+   "width": 864,
+   "height": 453,
+   "bytes": 213668,
+   "sha256": "b922176369b89b5c8d98b84a8a5e7382fa1ac5fdaa1187871a3d6f8875082edc",
+   "thumbWidth": 1200,
+   "thumbHeight": 629,
+   "svg": "svg/chart-isometric-fill-level-cylinders-percent-of-target.svg",
+   "thumb": "thumbs/chart-isometric-fill-level-cylinders-percent-of-target.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-growing-pies-lifted-share-wedge",
@@ -2809,7 +2818,16 @@
     "chart"
    ],
    "description": "Additive components share one joined area solid, exact cumulative front boundaries and a common zero. The outer silhouette and period totals show the whole; direct latest labels identify each band.",
-   "usageNote": "Use for mutually exclusive additive components of one common quantity across equally spaced supplied periods. Source order runs bottom to top. Absolute amounts remain absolute, with no 100% normalization. Front boundaries encode amounts and totals; uniform depth is schematic. Straight connections are the area-chart convention between observations, not additional observations or a forecast. Zero components and periods remain empty, including ending zeros."
+   "usageNote": "Use for mutually exclusive additive components of one common quantity across equally spaced supplied periods. Source order runs bottom to top. Absolute amounts remain absolute, with no 100% normalization. Front boundaries encode amounts and totals; uniform depth is schematic. Straight connections are the area-chart convention between observations, not additional observations or a forecast. Zero components and periods remain empty, including ending zeros.",
+   "width": 660,
+   "height": 399,
+   "bytes": 62135,
+   "sha256": "e6bcb9b28bdc3fd923d9543f8cde8b3258f731d9ae738b2c9bc370561b30a65d",
+   "thumbWidth": 1200,
+   "thumbHeight": 725,
+   "svg": "svg/chart-isometric-stacked-area-joined-component-bands.svg",
+   "thumb": "thumbs/chart-isometric-stacked-area-joined-component-bands.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-stacked-prism-columns-segment-values",
@@ -8125,7 +8143,16 @@
     "framework"
    ],
    "description": "Four continuous perspective fields hold exact keyed objectives. Explicit upward influence hypotheses fork and join between learning and growth, internal processes, customers and financial objectives, with upright measured text and shared routed corridors.",
-   "usageNote": "For a selective proposed strategy map using the standard four business perspectives and explicitly supplied adjacent-perspective influence hypotheses. Empty perspectives and unlinked objectives remain visible. Not a complete balanced scorecard, a chronological work plan, measured causal proof, a numeric target dashboard or inferred links between independent goal lists."
+   "usageNote": "For a selective proposed strategy map using the standard four business perspectives and explicitly supplied adjacent-perspective influence hypotheses. Empty perspectives and unlinked objectives remain visible. Not a complete balanced scorecard, a chronological work plan, measured causal proof, a numeric target dashboard or inferred links between independent goal lists.",
+   "width": 848,
+   "height": 455,
+   "bytes": 53315,
+   "sha256": "1abafeccb7887ad6f4bdde617a021bb119b8e4b1cccbcc10afa0a98725a5c075",
+   "thumbWidth": 1200,
+   "thumbHeight": 644,
+   "svg": "svg/framework-strategy-map-perspective-owned-objective-links.svg",
+   "thumb": "thumbs/framework-strategy-map-perspective-owned-objective-links.webp",
+   "reviewed": true
   },
   {
    "id": "framework-suspended-slab-thread-dependency",
@@ -8208,7 +8235,16 @@
     "framework"
    ],
    "description": "McKinsey's three horizons of growth drawn as three fixed overlapping schematic value-over-time curves in one accent ramp, each marked and labeled above the middle of its own card, with a card per horizon holding its supplied focus and two to five initiatives.",
-   "usageNote": "Use to balance a portfolio across today's core, emerging and future opportunities: a bank's or retailer's growth strategy, an R&D or product portfolio, a public agency's modernization program, or a university's research agenda. Each horizon carries a short focus statement and its initiatives. Curves are schematic shapes of the model, not measured value or dates. Not for measured revenue over time, timelines with dates, roadmaps by quarter or more than three groups."
+   "usageNote": "Use to balance a portfolio across today's core, emerging and future opportunities: a bank's or retailer's growth strategy, an R&D or product portfolio, a public agency's modernization program, or a university's research agenda. Each horizon carries a short focus statement and its initiatives. Curves are schematic shapes of the model, not measured value or dates. Not for measured revenue over time, timelines with dates, roadmaps by quarter or more than three groups.",
+   "width": 836,
+   "height": 639,
+   "bytes": 63940,
+   "sha256": "bf8b09a8dbbdb50b66f233a1377efffb244dcf46f4f2a4182f0b6047473349a0",
+   "thumbWidth": 1200,
+   "thumbHeight": 917,
+   "svg": "svg/framework-three-horizons-overlapping-curves-initiatives.svg",
+   "thumb": "thumbs/framework-three-horizons-overlapping-curves-initiatives.webp",
+   "reviewed": true
   },
   {
    "id": "framework-traffic-light-signals",
@@ -8218,7 +8254,16 @@
     "comparison"
    ],
    "description": "A centered dimensional vertical traffic-signal housing with three deeply recessed circular lamps—red on top, amber in the middle, and green at the bottom—each topped by a curved sun-hood visor over a convex Fresnel-ring lens. Three equal-height horizontal banner pairs emerge from behind the casing on each lamp's centerline, alternating a semantic signal-colored title pill with an outer numbered disc against a quiet bordered description capsule on the opposite side.",
-   "usageNote": "Use for three-level traffic-light frameworks, go/no-go gates, RAG status rubrics, risk triage thresholds, compliance or investment screening criteria, and customer health tiers ordered strictly from stop or critical (top, red) through caution or review (middle, amber) to proceed or healthy (bottom, green). Not for fewer or more than three levels, proportional data charts, cycles, branching flows, or dated timelines."
+   "usageNote": "Use for three-level traffic-light frameworks, go/no-go gates, RAG status rubrics, risk triage thresholds, compliance or investment screening criteria, and customer health tiers ordered strictly from stop or critical (top, red) through caution or review (middle, amber) to proceed or healthy (bottom, green). Not for fewer or more than three levels, proportional data charts, cycles, branching flows, or dated timelines.",
+   "width": 720,
+   "height": 471,
+   "bytes": 61596,
+   "sha256": "2594facbeb277499d1f027d5fbb035ce495e4f70fb67a76975d4e9443c1cacfa",
+   "thumbWidth": 1200,
+   "thumbHeight": 785,
+   "svg": "svg/framework-traffic-light-signals.svg",
+   "thumb": "thumbs/framework-traffic-light-signals.webp",
+   "reviewed": true
   },
   {
    "id": "framework-triangle-corner-cards-center-label",
@@ -13190,7 +13235,16 @@
     "comparison"
    ],
    "description": "Two sets of projected counting trays show exactly how ballots move after one elimination. The final trays distinguish retained ballots, transfers, and exhausted rankings.",
-   "usageNote": "Use for internal priority, shortlist or committee elections with three named choices, a single unique lowest first-round tally, and the majority rule for continuing ballots."
+   "usageNote": "Use for internal priority, shortlist or committee elections with three named choices, a single unique lowest first-round tally, and the majority rule for continuing ballots.",
+   "width": 618,
+   "height": 625,
+   "bytes": 95223,
+   "sha256": "f33805eda7c5a97c4d7bf1f659ec5455012e183af53b1d1a663784db57408d08",
+   "thumbWidth": 1200,
+   "thumbHeight": 1214,
+   "svg": "svg/process-ranked-ballot-transfer-trays.svg",
+   "thumb": "thumbs/process-ranked-ballot-transfer-trays.webp",
+   "reviewed": true
   },
   {
    "id": "process-receding-arch-shells",
@@ -13237,7 +13291,16 @@
     "journey"
    ],
    "description": "A continuous horizontal ribbon track that curls upward into three to five circular loop-de-loops with exact tangent joins, over-and-under crossing shadows, smooth inter-stage color transitions, centered loop icon badges, and aligned stage callout cards beneath the baseline.",
-   "usageNote": "Use for three to five sequential lifecycle stages, customer journeys, onboarding pipelines, or repeatable operational milestones that progress linearly while each stage forms a focused loop of activity. Works across customer lifecycle tracks, product delivery stages, sales pipelines, and service workflows. Not for branching decisions, hierarchical trees, or quantitative comparisons."
+   "usageNote": "Use for three to five sequential lifecycle stages, customer journeys, onboarding pipelines, or repeatable operational milestones that progress linearly while each stage forms a focused loop of activity. Works across customer lifecycle tracks, product delivery stages, sales pipelines, and service workflows. Not for branching decisions, hierarchical trees, or quantitative comparisons.",
+   "width": 916,
+   "height": 395,
+   "bytes": 60972,
+   "sha256": "2943d89527f2e98a8af70fecc37659129b39d1d14269c0c7d045360ac79f05a2",
+   "thumbWidth": 1200,
+   "thumbHeight": 517,
+   "svg": "svg/process-ribbon-loop-track.svg",
+   "thumb": "thumbs/process-ribbon-loop-track.webp",
+   "reviewed": true
   },
   {
    "id": "process-ribbon-over-valued-hurdles",
@@ -13257,7 +13320,16 @@
     "roadmap"
    ],
    "description": "Three to five continuous ascending 3D ribbon arches climbing diagonally from bottom-left to top-right, with icons on the lit rising faces, bold step numbers on the shaded descending undersides, and alternating below/above captions.",
-   "usageNote": "Use for an ascending three-to-five stage growth path, maturity journey, or sequential workflow where each stage elevates directly into the next. Not for branching flows, cycles, or quantitative charts."
+   "usageNote": "Use for an ascending three-to-five stage growth path, maturity journey, or sequential workflow where each stage elevates directly into the next. Not for branching flows, cycles, or quantitative charts.",
+   "width": 828,
+   "height": 497,
+   "bytes": 55651,
+   "sha256": "c4724c9fb0116bee9749efc9f88a8e91086c2376695724d21a4c6cb65140286d",
+   "thumbWidth": 1200,
+   "thumbHeight": 720,
+   "svg": "svg/process-rising-arch-ribbons.svg",
+   "thumb": "thumbs/process-rising-arch-ribbons.webp",
+   "reviewed": true
   },
   {
    "id": "process-road-potholes-journey-friction",
