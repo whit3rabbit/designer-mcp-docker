@@ -30,13 +30,13 @@
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 33
+   "baked": 34
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 88
+   "baked": 90
   },
   {
    "id": "funnel",
@@ -72,7 +72,7 @@
    "id": "tree",
    "title": "Tree",
    "total": 34,
-   "baked": 28
+   "baked": 29
   },
   {
    "id": "mind-map",
@@ -96,7 +96,7 @@
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 27
+   "baked": 28
   },
   {
    "id": "swot",
@@ -114,19 +114,19 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 34
+   "baked": 35
   },
   {
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 21
+   "baked": 22
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 82
+   "baked": 85
   },
   {
    "id": "map",
@@ -138,7 +138,7 @@
    "id": "list",
    "title": "List",
    "total": 32,
-   "baked": 26
+   "baked": 27
   },
   {
    "id": "cards",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 82
+   "baked": 86
   }
  ],
  "total": 1073,
- "baked": 544,
+ "baked": 553,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -2210,7 +2210,16 @@
     "stats"
    ],
    "description": "A shaded haystack mound tagged with the total searched, its front wedge cut away to show the relevant items still hidden inside as needles. Beside it a tray holds one solid needle per found unit and a dashed outline for each unit still hidden, with the derived hit rate (relevant of total) and find rate (found of relevant) below.",
-   "usageNote": "Use to show a few relevant items inside a very large pool and how many of them were found: real intrusions among security alerts, strong candidates among applicants, fraudulent payments among transactions, defects among inspected parts. Needs the total searched, the relevant count and the found count. Stack size and needle positions are schematic. Not for trends over time, several categories, or ratios that are not rare finds."
+   "usageNote": "Use to show a few relevant items inside a very large pool and how many of them were found: real intrusions among security alerts, strong candidates among applicants, fraudulent payments among transactions, defects among inspected parts. Needs the total searched, the relevant count and the found count. Stack size and needle positions are schematic. Not for trends over time, several categories, or ratios that are not rare finds.",
+   "width": 724,
+   "height": 575,
+   "bytes": 180246,
+   "sha256": "b4ba6680ed25835605d2d358adb225f56169758a7ba78ce4c2974047aa153c6a",
+   "thumbWidth": 1200,
+   "thumbHeight": 953,
+   "svg": "svg/chart-haystack-needles-found-hidden-ratio.svg",
+   "thumb": "thumbs/chart-haystack-needles-found-hidden-ratio.webp",
+   "reviewed": true
   },
   {
    "id": "chart-hemicycle-seat-rows-group-blocks-target-line",
@@ -2238,7 +2247,16 @@
     "tree"
    ],
    "description": "A top-center master donut chart showing the exact proportional total across 3–5 parent groups, branching via quiet orthogonal tree rails into aligned child breakdown donuts below—each child donut splits its parent group into tonal sub-segments with its derived share and subtotal in the center medallion and a color-keyed breakdown card below.",
-   "usageNote": "Suits hierarchical part-to-whole quantitative breakdowns where a single total divides into 3–5 primary categories and each category further splits into 2–4 measured sub-streams, such as ARR by product line and tier, budget allocation by department and cost type, or traffic by channel and source. Every arc sweep, total, and percentage derives strictly from supplied numeric values."
+   "usageNote": "Suits hierarchical part-to-whole quantitative breakdowns where a single total divides into 3–5 primary categories and each category further splits into 2–4 measured sub-streams, such as ARR by product line and tier, budget allocation by department and cost type, or traffic by channel and source. Every arc sweep, total, and percentage derives strictly from supplied numeric values.",
+   "width": 920,
+   "height": 619,
+   "bytes": 61025,
+   "sha256": "dfe6174194a7f81ec03f9f3e70724444fa6fde1fa7995179eb875e53631ce42a",
+   "thumbWidth": 1200,
+   "thumbHeight": 808,
+   "svg": "svg/chart-hierarchical-donut-breakdown.svg",
+   "thumb": "thumbs/chart-hierarchical-donut-breakdown.webp",
+   "reviewed": true
   },
   {
    "id": "chart-high-jump-raising-bar",
@@ -2266,7 +2284,16 @@
     "chart"
    ],
    "description": "One supplied capacity drawn as the sand of an hourglass. The sand still in the upper bulb is the derived remaining amount, and the sand in the lower bulb is what has been used, stacked as one stratum per supplied part. Every sand area is proportional to its amount on one scale, solved against the curved glass. A callout names the remaining amount beside the upper bulb, and one callout per stratum gives its amount and share beside the lower bulb, under the derived used total.",
-   "usageNote": "Suits one finite allowance that is being used up, where both what is left and what the used part went to matter: a budget spent by category, sprint hours by workstream, a data or credit quota by team, leave days by type. Needs a capacity and two to five used parts in one unit that do not exceed it. Not for progress toward a target that can be exceeded, several allowances compared side by side, or change over time: use a bullet chart, fill-level cylinders or a burn-down line. Each layer and any positive remaining amount must be large enough to draw visibly."
+   "usageNote": "Suits one finite allowance that is being used up, where both what is left and what the used part went to matter: a budget spent by category, sprint hours by workstream, a data or credit quota by team, leave days by type. Needs a capacity and two to five used parts in one unit that do not exceed it. Not for progress toward a target that can be exceeded, several allowances compared side by side, or change over time: use a bullet chart, fill-level cylinders or a burn-down line. Each layer and any positive remaining amount must be large enough to draw visibly.",
+   "width": 638,
+   "height": 549,
+   "bytes": 77466,
+   "sha256": "62714939356a18f404b638b4b13764ecbe9d88df9d936db94764ec3c03e663ad",
+   "thumbWidth": 1200,
+   "thumbHeight": 1033,
+   "svg": "svg/chart-hourglass-remaining-spent-strata.svg",
+   "thumb": "thumbs/chart-hourglass-remaining-spent-strata.webp",
+   "reviewed": true
   },
   {
    "id": "chart-hourglass-row-remaining-volume-compare",
@@ -7074,7 +7101,16 @@
     "matrix"
    ],
    "description": "The parts of one whole drawn as the interlocking pieces of a jigsaw in a tray, each piece carrying its label. A part that is in place sits seated and filled; a part that is missing hovers tilted above its open slot, pale and casting a shadow into the empty recess, so the gaps in the whole are seen at once. A key names the two states with the derived count of pieces in place.",
-   "usageNote": "Suits showing which parts of one whole are in place and which are still missing: launch readiness, capabilities of a platform, roles hired for a team, documents collected for an application, steps of a checklist that has no order. Needs 6, 8, 9, 10 or 12 parts, each either in place or missing. Not for graded levels, ordered steps, dependencies between parts, or parts with amounts: use a maturity matrix, a process, a dependency map or a chart. Neighboring pieces imply no relationship."
+   "usageNote": "Suits showing which parts of one whole are in place and which are still missing: launch readiness, capabilities of a platform, roles hired for a team, documents collected for an application, steps of a checklist that has no order. Needs 6, 8, 9, 10 or 12 parts, each either in place or missing. Not for graded levels, ordered steps, dependencies between parts, or parts with amounts: use a maturity matrix, a process, a dependency map or a chart. Neighboring pieces imply no relationship.",
+   "width": 780,
+   "height": 823,
+   "bytes": 124887,
+   "sha256": "9cc9c7a17b37ddb158ea1b76c9e91ce540b69123da28248986be11059c1f9b57",
+   "thumbWidth": 1200,
+   "thumbHeight": 1266,
+   "svg": "svg/framework-jigsaw-placed-missing-pieces.svg",
+   "thumb": "thumbs/framework-jigsaw-placed-missing-pieces.webp",
+   "reviewed": true
   },
   {
    "id": "framework-jigsaw-puzzle-cube",
@@ -7273,7 +7309,16 @@
     "framework"
    ],
    "description": "A desired outcome opens into customer-opportunity fields. Each explored solution owns its adjacent assumption test, retaining exact four-level membership through measured shared branch enclosures.",
-   "usageNote": "A selective Teresa Torres opportunity solution tree: one desired outcome, two supplied customer needs or pain points, one or two explored solutions per opportunity, and one named assumption test per solution. Suits product onboarding, patient-service discovery or student-support discovery. Unlike a taxonomy or metric driver tree, these are proposed paths and tests of assumptions, not decomposition, observed impact or arithmetic. Not a complete opportunity hierarchy, test-result report or feature roadmap."
+   "usageNote": "A selective Teresa Torres opportunity solution tree: one desired outcome, two supplied customer needs or pain points, one or two explored solutions per opportunity, and one named assumption test per solution. Suits product onboarding, patient-service discovery or student-support discovery. Unlike a taxonomy or metric driver tree, these are proposed paths and tests of assumptions, not decomposition, observed impact or arithmetic. Not a complete opportunity hierarchy, test-result report or feature roadmap.",
+   "width": 920,
+   "height": 463,
+   "bytes": 53500,
+   "sha256": "6e67ca79f2cfe4e9ffcd271d4b23d8e51bf9f3bd710e833ad45c55a8b0c06983",
+   "thumbWidth": 1200,
+   "thumbHeight": 604,
+   "svg": "svg/framework-opportunity-solution-branches-owned-assumption-tests.svg",
+   "thumb": "thumbs/framework-opportunity-solution-branches-owned-assumption-tests.webp",
+   "reviewed": true
   },
   {
    "id": "framework-opposed-fans-shared-core",
@@ -7319,7 +7364,16 @@
     "hub-and-spoke"
    ],
    "description": "A paper star seen from above, folded from five to eight kite-shaped points around a white center disc that carries the topic. Each point is creased along its center line and both halves are shaded from their own facet normal under one light from the upper left, so which half is lit changes truthfully around the star. A point's length beyond the star's body is its score on a shared 1 to 5 scale drawn as labelled rings, with a numbered marker past each tip; a leader runs from it to the factor's icon, title and description in the column on its side.",
-   "usageNote": "Use for five to eight factors of one topic, each with a supplied 1 to 5 score: drivers of customer renewal rated by importance, capabilities of a team rated by maturity, risks of a launch rated by severity, criteria of a vendor choice rated by weight. Points read clockwise from the top; position implies no rank. Length is exact on the 1 to 5 scale; colors only tell the points apart. Not for unscored lists, values on other scales, sequences, or more than eight factors."
+   "usageNote": "Use for five to eight factors of one topic, each with a supplied 1 to 5 score: drivers of customer renewal rated by importance, capabilities of a team rated by maturity, risks of a launch rated by severity, criteria of a vendor choice rated by weight. Points read clockwise from the top; position implies no rank. Length is exact on the 1 to 5 scale; colors only tell the points apart. Not for unscored lists, values on other scales, sequences, or more than eight factors.",
+   "width": 1116,
+   "height": 701,
+   "bytes": 65594,
+   "sha256": "39e0dfb47450954aa2e67b62922e2f2044b24d5790985f353a73d53562b75055",
+   "thumbWidth": 1200,
+   "thumbHeight": 754,
+   "svg": "svg/framework-origami-folded-star.svg",
+   "thumb": "thumbs/framework-origami-folded-star.webp",
+   "reviewed": true
   },
   {
    "id": "framework-parking-lot-deferred-topics",
@@ -7329,7 +7383,16 @@
     "list"
    ],
    "description": "An isometric parking lot with two or three painted rows of bays, one row per group and as many bays as its capacity. Each deferred item is a solid car with body, cabin, windows and wheels, parked in its group's row, numbered on its roof and colored by how long it has been parked, in duration bands shown in a key of small cars; open bays are dashed. A numbered list per row beside the lot names each car and its duration.",
-   "usageNote": "Use for items deliberately set aside for later, grouped and aged: meeting topics put in the parking lot, feature ideas held for a future release, decisions waiting on information, requests queued for next budget. Bay order within a row is listing order only. Not for priorities, scores, progress or flows between stages."
+   "usageNote": "Use for items deliberately set aside for later, grouped and aged: meeting topics put in the parking lot, feature ideas held for a future release, decisions waiting on information, requests queued for next budget. Bay order within a row is listing order only. Not for priorities, scores, progress or flows between stages.",
+   "width": 850,
+   "height": 481,
+   "bytes": 176609,
+   "sha256": "41d62de02a9ff1fcec0950772bf2c3b054e6d0386e43eeb330d16e99a5721670",
+   "thumbWidth": 1200,
+   "thumbHeight": 679,
+   "svg": "svg/framework-parking-lot-deferred-topics.svg",
+   "thumb": "thumbs/framework-parking-lot-deferred-topics.webp",
+   "reviewed": true
   },
   {
    "id": "framework-pdca-wheels-slope-standard-wedges",
@@ -11949,7 +12012,16 @@
     "roadmap"
    ],
    "description": "One substantial continuous solid band makes three horizontal caption-bearing flights joined by two quiet rounded returns, with one final forward tip.",
-   "usageNote": "For a compact three-phase business process such as a service launch, office move or campaign preparation. Read the supplied phases from the upper flight to the middle and lower flights, following the continuous path through its two returns. Each complete title and optional description belongs directly to its flight. The band is an ordered progression, not a cycle; widths, turns and uniform depth carry no duration, effort, quantity, dependency or completion claims."
+   "usageNote": "For a compact three-phase business process such as a service launch, office move or campaign preparation. Read the supplied phases from the upper flight to the middle and lower flights, following the continuous path through its two returns. Each complete title and optional description belongs directly to its flight. The band is an ordered progression, not a cycle; widths, turns and uniform depth carry no duration, effort, quantity, dependency or completion claims.",
+   "width": 522,
+   "height": 481,
+   "bytes": 105386,
+   "sha256": "ac50a99c97aa73dff9092e05c9881e6631a933f25bba2e433795917de85ab1e6",
+   "thumbWidth": 1200,
+   "thumbHeight": 1106,
+   "svg": "svg/process-dimensional-three-flight-serpentine-caption-band.svg",
+   "thumb": "thumbs/process-dimensional-three-flight-serpentine-caption-band.webp",
+   "reviewed": true
   },
   {
    "id": "process-diverging-fan-bands",
@@ -11968,7 +12040,16 @@
     "process"
    ],
    "description": "Four to eight steps of one chain in order as a row of solid dominoes on a floor, seen from the front and slightly above. Every step that is done has toppled and leans on the domino after it, each resting exactly where it touches the next, and every step still open stands upright, so the point the chain has reached is where the leaning stops. The pips on each domino count its step number, names sit under the bases, and a key names the two states.",
-   "usageNote": "Suits a strict chain where each step sets off the next and progress is a single point: a rollout that reaches teams one after another, an approval or handover chain, prerequisites in a learning path, a cause-and-effect sequence that has partly played out. Needs four to eight ordered steps, the done ones first. Not for parallel work, steps done out of order, durations or quantities: use a checklist, a Gantt chart or a process with stage values."
+   "usageNote": "Suits a strict chain where each step sets off the next and progress is a single point: a rollout that reaches teams one after another, an approval or handover chain, prerequisites in a learning path, a cause-and-effect sequence that has partly played out. Needs four to eight ordered steps, the done ones first. Not for parallel work, steps done out of order, durations or quantities: use a checklist, a Gantt chart or a process with stage values.",
+   "width": 924,
+   "height": 411,
+   "bytes": 56182,
+   "sha256": "1e11aeacdbda620edf8dc2455ad1b980ffd1929bbc02285bce4c37ebfa3bb00c",
+   "thumbWidth": 1200,
+   "thumbHeight": 534,
+   "svg": "svg/process-domino-chain-toppled-standing-steps.svg",
+   "thumb": "thumbs/process-domino-chain-toppled-standing-steps.webp",
+   "reviewed": true
   },
   {
    "id": "process-double-helix-rungs",

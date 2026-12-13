@@ -1,0 +1,36 @@
+{
+ "id": "framework-opportunity-solution-branches-owned-assumption-tests",
+ "title": "Opportunity solution tree · branch fields · owned assumption tests",
+ "description": "A desired outcome opens into customer-opportunity fields. Each explored solution owns its adjacent assumption test, retaining exact four-level membership through measured shared branch enclosures.",
+ "usageNote": "A selective Teresa Torres opportunity solution tree: one desired outcome, two supplied customer needs or pain points, one or two explored solutions per opportunity, and one named assumption test per solution. Suits product onboarding, patient-service discovery or student-support discovery. Unlike a taxonomy or metric driver tree, these are proposed paths and tests of assumptions, not decomposition, observed impact or arithmetic. Not a complete opportunity hierarchy, test-result report or feature roadmap.",
+ "categories": [
+  "framework"
+ ],
+ "width": 920,
+ "height": 463,
+ "bytes": 53500,
+ "sha256": "6e67ca79f2cfe4e9ffcd271d4b23d8e51bf9f3bd710e833ad45c55a8b0c06983",
+ "thumbWidth": 1200,
+ "thumbHeight": 604,
+ "upstream": {
+  "sha256": "955210c254ada9cb1374e49406abf466f4c2fb90d785f4eae3c727b848774123",
+  "bytes": 19586,
+  "renderedAt": "2026-12-13T00:53:24.214Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:27:28.709Z",
+  "summary": "Reworded subtitle to lead with Example and rebalanced six block wraps to remove orphaned words; no colour changes needed (audit already clean, greys auto-moved to zinc)",
+  "changes": {
+   "textLines": 13,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 258283,
+   "docxBytes": 193477,
+   "at": "2026-12-13T16:23:19.704Z"
+  }
+ }
+}

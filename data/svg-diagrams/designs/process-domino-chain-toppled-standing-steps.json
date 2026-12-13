@@ -1,0 +1,36 @@
+{
+ "id": "process-domino-chain-toppled-standing-steps",
+ "title": "Process · domino chain · done steps toppled onto the next · open steps standing · pips count the step · names under the bases",
+ "description": "Four to eight steps of one chain in order as a row of solid dominoes on a floor, seen from the front and slightly above. Every step that is done has toppled and leans on the domino after it, each resting exactly where it touches the next, and every step still open stands upright, so the point the chain has reached is where the leaning stops. The pips on each domino count its step number, names sit under the bases, and a key names the two states.",
+ "usageNote": "Suits a strict chain where each step sets off the next and progress is a single point: a rollout that reaches teams one after another, an approval or handover chain, prerequisites in a learning path, a cause-and-effect sequence that has partly played out. Needs four to eight ordered steps, the done ones first. Not for parallel work, steps done out of order, durations or quantities: use a checklist, a Gantt chart or a process with stage values.",
+ "categories": [
+  "process"
+ ],
+ "width": 924,
+ "height": 411,
+ "bytes": 56182,
+ "sha256": "1e11aeacdbda620edf8dc2455ad1b980ffd1929bbc02285bce4c37ebfa3bb00c",
+ "thumbWidth": 1200,
+ "thumbHeight": 534,
+ "upstream": {
+  "sha256": "84f317f946698187591a886c3789413a7fb927878de19926f5916d1f74f60d64",
+  "bytes": 21032,
+  "renderedAt": "2026-12-13T01:05:21.413Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:28:48.833Z",
+  "summary": "Reworded the subtitle to start with Example, moved the ad-hoc blues of the toppled dominoes onto the gallery accent ramp (#1e40af/#1d4ed8/#2563eb/#bfdbfe), greys onto zinc; audit stays clean",
+  "changes": {
+   "textLines": 1,
+   "colors": 14
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 219493,
+   "docxBytes": 160316,
+   "at": "2026-12-13T16:27:40.582Z"
+  }
+ }
+}

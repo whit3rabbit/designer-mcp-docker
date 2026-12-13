@@ -1,0 +1,37 @@
+{
+ "id": "process-dimensional-three-flight-serpentine-caption-band",
+ "title": "Process · three broad serpentine flights · directly owned captions",
+ "description": "One substantial continuous solid band makes three horizontal caption-bearing flights joined by two quiet rounded returns, with one final forward tip.",
+ "usageNote": "For a compact three-phase business process such as a service launch, office move or campaign preparation. Read the supplied phases from the upper flight to the middle and lower flights, following the continuous path through its two returns. Each complete title and optional description belongs directly to its flight. The band is an ordered progression, not a cycle; widths, turns and uniform depth carry no duration, effort, quantity, dependency or completion claims.",
+ "categories": [
+  "process",
+  "roadmap"
+ ],
+ "width": 522,
+ "height": 481,
+ "bytes": 105386,
+ "sha256": "ac50a99c97aa73dff9092e05c9881e6631a933f25bba2e433795917de85ab1e6",
+ "thumbWidth": 1200,
+ "thumbHeight": 1106,
+ "upstream": {
+  "sha256": "9afe8cda4d53cd270990253c9ebb9c354bde968cfd3b203f5f14f4585a6e0877",
+  "bytes": 67578,
+  "renderedAt": "2026-12-13T01:05:19.384Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:28:34.499Z",
+  "summary": "Darkened the band to the accent-family darker step #1d4ed8 so the white captions on the sheen-lit top flight meet 4.5:1, and reworded the subtitle to mark the scenario as an example",
+  "changes": {
+   "textLines": 1,
+   "colors": 3
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 159242,
+   "docxBytes": 104650,
+   "at": "2026-12-13T16:27:24.349Z"
+  }
+ }
+}

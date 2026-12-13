@@ -1,0 +1,37 @@
+{
+ "id": "framework-jigsaw-placed-missing-pieces",
+ "title": "Jigsaw · interlocking labeled pieces · placed pieces seated in the tray · missing pieces lifted over their open slots · count key",
+ "description": "The parts of one whole drawn as the interlocking pieces of a jigsaw in a tray, each piece carrying its label. A part that is in place sits seated and filled; a part that is missing hovers tilted above its open slot, pale and casting a shadow into the empty recess, so the gaps in the whole are seen at once. A key names the two states with the derived count of pieces in place.",
+ "usageNote": "Suits showing which parts of one whole are in place and which are still missing: launch readiness, capabilities of a platform, roles hired for a team, documents collected for an application, steps of a checklist that has no order. Needs 6, 8, 9, 10 or 12 parts, each either in place or missing. Not for graded levels, ordered steps, dependencies between parts, or parts with amounts: use a maturity matrix, a process, a dependency map or a chart. Neighboring pieces imply no relationship.",
+ "categories": [
+  "framework",
+  "matrix"
+ ],
+ "width": 780,
+ "height": 823,
+ "bytes": 124887,
+ "sha256": "9cc9c7a17b37ddb158ea1b76c9e91ce540b69123da28248986be11059c1f9b57",
+ "thumbWidth": 1200,
+ "thumbHeight": 1266,
+ "upstream": {
+  "sha256": "d9c59e1b831742398f0c84809a3979e2ad3e2a9200691e13582162541a9928c7",
+  "bytes": 90504,
+  "renderedAt": "2026-12-13T00:53:11.183Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:28:27.543Z",
+  "summary": "Subtitle now leads with Example, the seven placed-piece labels unified onto the near-black the passing siblings used so every label meets contrast, and the Billing setup and Support training labels nudged up off the darkest gradient band.",
+  "changes": {
+   "textLines": 1,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 302366,
+   "docxBytes": 215175,
+   "at": "2026-12-13T16:27:17.805Z"
+  }
+ }
+}
