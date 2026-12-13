@@ -1,0 +1,37 @@
+{
+ "id": "timeline-exact-date-intervals-day-scale",
+ "title": "Timeline · exact date intervals · elapsed-day scale",
+ "description": "Independent date-only [start,end) intervals occupy their exact elapsed-day distances on one shared calendar axis with preserved overlaps.",
+ "usageNote": "For hiring windows, service availability or launch phases with supplied exact dates. Unlike period-membership Gantt designs, partial-period starts and elapsed durations are preserved; right boundaries are exclusive and dates never round to slots.",
+ "categories": [
+  "timeline",
+  "roadmap"
+ ],
+ "width": 934,
+ "height": 448,
+ "bytes": 50896,
+ "sha256": "4585bc4fc0158b6a385bcac77a58c1fddb4cda2c9697e3a56c856edd0a100c2f",
+ "thumbWidth": 1200,
+ "thumbHeight": 576,
+ "upstream": {
+  "sha256": "73c6e2cb01ebf98c80edf50c4290b3b424eb4d5ef3dc0b0d153de56537560444",
+  "bytes": 22024,
+  "renderedAt": "2026-12-13T01:13:15.444Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:53:07.228Z",
+  "summary": "No text or colour edits needed; kept the data-only timeline as authored while the automatic zinc grey pass and font widening applied.",
+  "changes": {
+   "textLines": 0,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 179827,
+   "docxBytes": 113996,
+   "at": "2026-12-13T14:51:53.079Z"
+  }
+ }
+}

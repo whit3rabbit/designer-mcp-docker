@@ -1,0 +1,37 @@
+{
+ "id": "cycle-swirl-hub-nodes",
+ "title": "Cycle · swirl-tail hub nodes · paired stage ledger",
+ "description": "Circular stage medallions with tangentially swept swirl tails orbit a central hub in clockwise order, paired with an aligned numbered ledger of stage descriptions.",
+ "usageNote": "Repeating multi-stage workflows, product or service lifecycles, customer retention loops, and operational improvement cycles where each stage needs a concise explanation beside the visual loop. Schematic equal spacing; not for quantitative shares, elapsed durations, or branching workflows.",
+ "categories": [
+  "cycle",
+  "process"
+ ],
+ "width": 894,
+ "height": 521,
+ "bytes": 59255,
+ "sha256": "4fc1e7b7ac3eae03d2d0d7d887b42652dd209e9c0dec477ea3926257a8f36bf3",
+ "thumbWidth": 1200,
+ "thumbHeight": 699,
+ "upstream": {
+  "sha256": "ea9293f5d520979723ea072b84faf64101e447346bb3cf6aa9e588edba74f2c8",
+  "bytes": 27832,
+  "renderedAt": "2026-12-13T00:50:17.317Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:52:54.777Z",
+  "summary": "Subtitle now leads with Example, hub label restated as One cycle instead of repeating the heading, and greys moved onto the zinc ramp; the blue stage ramp was kept as a scale",
+  "changes": {
+   "textLines": 2,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 415913,
+   "docxBytes": 358464,
+   "at": "2026-12-13T14:51:34.140Z"
+  }
+ }
+}

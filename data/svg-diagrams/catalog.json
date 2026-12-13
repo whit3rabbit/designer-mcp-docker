@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 37
+   "baked": 39
   },
   {
    "id": "table",
@@ -24,19 +24,19 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 23
+   "baked": 25
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 17
+   "baked": 19
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 22
+   "baked": 23
   },
   {
    "id": "funnel",
@@ -48,7 +48,7 @@
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 46
+   "baked": 50
   },
   {
    "id": "flowchart",
@@ -84,13 +84,13 @@
    "id": "pyramid",
    "title": "Pyramid",
    "total": 36,
-   "baked": 15
+   "baked": 17
   },
   {
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 25
+   "baked": 27
   },
   {
    "id": "matrix",
@@ -114,7 +114,7 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 19
+   "baked": 21
   },
   {
    "id": "stats",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 24
+   "baked": 25
   },
   {
    "id": "map",
@@ -150,7 +150,7 @@
    "id": "journey",
    "title": "Journey",
    "total": 16,
-   "baked": 2
+   "baked": 3
   },
   {
    "id": "anatomy",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 23
+   "baked": 24
   }
  ],
  "total": 1073,
- "baked": 297,
+ "baked": 307,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1145,7 +1145,16 @@
     "comparison"
    ],
    "description": "A row of three to six columns, each a stack of identical toy bricks with real thickness, one brick per supplied unit, seams between the bricks and round studs on the top brick. The top brick's front face carries the column's count, its label and description stand above the stack, and a key brick says what one brick stands for.",
-   "usageNote": "Use to compare a few small whole-number counts where each unit is a building block: approved hires by team, features shipped per quarter, new stores per region, enterprise deals by segment. Each column takes a whole count from 1 to 10 in the supplied order. Not for fractional, large or negative amounts, zero counts, or more than six columns."
+   "usageNote": "Use to compare a few small whole-number counts where each unit is a building block: approved hires by team, features shipped per quarter, new stores per region, enterprise deals by segment. Each column takes a whole count from 1 to 10 in the supplied order. Not for fractional, large or negative amounts, zero counts, or more than six columns.",
+   "width": 966,
+   "height": 665,
+   "bytes": 129137,
+   "sha256": "d9b7ccc43d5ca4ce384b817803d76a291761d4d7e51ecafb0fcf1b08a5f718a4",
+   "thumbWidth": 1200,
+   "thumbHeight": 826,
+   "svg": "svg/chart-brick-stack-columns.svg",
+   "thumb": "thumbs/chart-brick-stack-columns.webp",
+   "reviewed": true
   },
   {
    "id": "chart-bubble-grid-area-values-row-column-totals",
@@ -4504,7 +4513,16 @@
     "hub-and-spoke"
    ],
    "description": "Four to six camera-shutter aperture blades rotating around a regular polygonal negative-space hub, each blade bounded by exact parallel edge gutters and a shared outer circle with directional bevel shading, corner stage numerals, centered icons, and ring-anchored flanking callouts on left and right.",
-   "usageNote": "Suits 4–6 part cyclic models, operating frameworks, product pillars, or recurring stages anchored to one central theme. Canonical 5-stage view forms a regular pentagon aperture. Not for proportional pie charts or branching flows."
+   "usageNote": "Suits 4–6 part cyclic models, operating frameworks, product pillars, or recurring stages anchored to one central theme. Canonical 5-stage view forms a regular pentagon aperture. Not for proportional pie charts or branching flows.",
+   "width": 896,
+   "height": 467,
+   "bytes": 60015,
+   "sha256": "f00650fd152c4e5e6a1312c00e4d665e550c53ce9dc234462f45352acd288f65",
+   "thumbWidth": 1200,
+   "thumbHeight": 626,
+   "svg": "svg/cycle-pentagon-aperture-wedges.svg",
+   "thumb": "thumbs/cycle-pentagon-aperture-wedges.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-pinwheel-folded-blades",
@@ -4638,7 +4656,16 @@
     "hub-and-spoke"
    ],
    "description": "A ringed central hub medallion surrounded by 5–7 sculpted curved propeller blades with smooth concave-to-convex Bezier contours, root step numbers, outer paddle icons, and balanced left-and-right linked detail cards.",
-   "usageNote": "Suits continuous 5–7 stage operating cycles, capability wheels, or recurring improvement loops anchored around one unifying core goal, such as continuous improvement cycles, customer lifecycle wheels, security operations loops, or brand-growth engines. Not for linear timelines, branching workflows, or quantitative charts."
+   "usageNote": "Suits continuous 5–7 stage operating cycles, capability wheels, or recurring improvement loops anchored around one unifying core goal, such as continuous improvement cycles, customer lifecycle wheels, security operations loops, or brand-growth engines. Not for linear timelines, branching workflows, or quantitative charts.",
+   "width": 880,
+   "height": 531,
+   "bytes": 65279,
+   "sha256": "2a4b76c7b03ea6560e750cbf983a3e07881d05d0672b6b144e57f578a83a71ea",
+   "thumbWidth": 1200,
+   "thumbHeight": 724,
+   "svg": "svg/cycle-sculpted-propeller-hub.svg",
+   "thumb": "thumbs/cycle-sculpted-propeller-hub.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-segmented-expanding-spiral",
@@ -4706,7 +4733,16 @@
     "process"
    ],
    "description": "Circular stage medallions with tangentially swept swirl tails orbit a central hub in clockwise order, paired with an aligned numbered ledger of stage descriptions.",
-   "usageNote": "Repeating multi-stage workflows, product or service lifecycles, customer retention loops, and operational improvement cycles where each stage needs a concise explanation beside the visual loop. Schematic equal spacing; not for quantitative shares, elapsed durations, or branching workflows."
+   "usageNote": "Repeating multi-stage workflows, product or service lifecycles, customer retention loops, and operational improvement cycles where each stage needs a concise explanation beside the visual loop. Schematic equal spacing; not for quantitative shares, elapsed durations, or branching workflows.",
+   "width": 894,
+   "height": 521,
+   "bytes": 59255,
+   "sha256": "4fc1e7b7ac3eae03d2d0d7d887b42652dd209e9c0dec477ea3926257a8f36bf3",
+   "thumbWidth": 1200,
+   "thumbHeight": 699,
+   "svg": "svg/cycle-swirl-hub-nodes.svg",
+   "thumb": "thumbs/cycle-swirl-hub-nodes.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-swirling-blade-vortex",
@@ -4754,7 +4790,16 @@
     "framework"
    ],
    "description": "Three 120-degree rotationally symmetric interlocking ribbon arms form a closed equilateral synergy triangle with uniform channel seams, centered icon badges, and three leader-linked callout cards.",
-   "usageNote": "Explaining three mutually reinforcing pillars, forces, or capabilities that interlock into one continuous synergy loop (such as People-Process-Technology, Insight-Execution-Ownership, or Strategy-Operations-Culture). Fixed three-part schematic structure; not for variable counts, quantitative shares, or branching workflows."
+   "usageNote": "Explaining three mutually reinforcing pillars, forces, or capabilities that interlock into one continuous synergy loop (such as People-Process-Technology, Insight-Execution-Ownership, or Strategy-Operations-Culture). Fixed three-part schematic structure; not for variable counts, quantitative shares, or branching workflows.",
+   "width": 816,
+   "height": 475,
+   "bytes": 54203,
+   "sha256": "451dc4ebde87b4cebad1675690d649f38155432cad84d157820230d277b94b73",
+   "thumbWidth": 1200,
+   "thumbHeight": 699,
+   "svg": "svg/cycle-triangular-synergy-loop.svg",
+   "thumb": "thumbs/cycle-triangular-synergy-loop.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-twin-loops-bridged",
@@ -7702,7 +7747,16 @@
     "comparison"
    ],
    "description": "Two sequential routes share one elapsed-time ruler. Raised active sections and recessed waiting intervals show where elapsed time changes for the same journey.",
-   "usageNote": "Use for alternative onboarding, service, booking or pickup routes with supplied consecutive customer activity and waiting durations."
+   "usageNote": "Use for alternative onboarding, service, booking or pickup routes with supplied consecutive customer activity and waiting durations.",
+   "width": 836,
+   "height": 641,
+   "bytes": 80651,
+   "sha256": "6b69b10efaf75290b4a06d2743524e9eb06638021c78792720e61f546b9317db",
+   "thumbWidth": 1200,
+   "thumbHeight": 920,
+   "svg": "svg/journey-service-route-effort-profiles.svg",
+   "thumb": "thumbs/journey-service-route-effort-profiles.webp",
+   "reviewed": true
   },
   {
    "id": "journey-stage-columns-touchpoints-emotion-curve",
@@ -11218,7 +11272,16 @@
     "layers"
    ],
    "description": "Three increasingly broad semicircular tiers form a compact stepped hierarchy. Each upright front face owns its level title and explanation.",
-   "usageNote": "Strategy from purpose to daily action, learning from mastery to foundations, or ordered service tiers. Qualitative top-to-bottom hierarchy, not numerical sizes or conversion rates."
+   "usageNote": "Strategy from purpose to daily action, learning from mastery to foundations, or ordered service tiers. Qualitative top-to-bottom hierarchy, not numerical sizes or conversion rates.",
+   "width": 520,
+   "height": 524,
+   "bytes": 75506,
+   "sha256": "fb769d080d51dd16dfde60bae687a05697fbe427530b28686dc2342cf6d09d63",
+   "thumbWidth": 1200,
+   "thumbHeight": 1209,
+   "svg": "svg/pyramid-semicircular-step-tiers-owned-front-captions.svg",
+   "thumb": "thumbs/pyramid-semicircular-step-tiers-owned-front-captions.webp",
+   "reviewed": true
   },
   {
    "id": "pyramid-serpentine-rail-tiers",
@@ -11345,7 +11408,16 @@
     "layers"
    ],
    "description": "Five-level schematic pyramid formed by overlapping origami-wrapped conical ribbon layers alternating left and right from apex to rounded base, with shaded back-collar turns, clipped inter-layer cast shadows, conical specular sheen, centered face icons, ring-anchored flanking callouts, and a Schematic shape disclosure.",
-   "usageNote": "Suits five-level hierarchies, strategic priorities, maturity stacks, or layered frameworks ordered from apex to base where each tier wraps around and supports the layers above it. Taper and wrap areas are schematic. Not for proportional area charts or branching trees."
+   "usageNote": "Suits five-level hierarchies, strategic priorities, maturity stacks, or layered frameworks ordered from apex to base where each tier wraps around and supports the layers above it. Taper and wrap areas are schematic. Not for proportional area charts or branching trees.",
+   "width": 896,
+   "height": 507,
+   "bytes": 60475,
+   "sha256": "be6dd0080f22781677beea3b4ca2dce34dbdd4f4ba2bdce52591f80127dfb9dc",
+   "thumbWidth": 1200,
+   "thumbHeight": 679,
+   "svg": "svg/pyramid-wrapped-cone-petals.svg",
+   "thumb": "thumbs/pyramid-wrapped-cone-petals.webp",
+   "reviewed": true
   },
   {
    "id": "radar-shared-scale-polygon-profiles",
@@ -12785,7 +12857,16 @@
     "roadmap"
    ],
    "description": "Independent date-only [start,end) intervals occupy their exact elapsed-day distances on one shared calendar axis with preserved overlaps.",
-   "usageNote": "For hiring windows, service availability or launch phases with supplied exact dates. Unlike period-membership Gantt designs, partial-period starts and elapsed durations are preserved; right boundaries are exclusive and dates never round to slots."
+   "usageNote": "For hiring windows, service availability or launch phases with supplied exact dates. Unlike period-membership Gantt designs, partial-period starts and elapsed durations are preserved; right boundaries are exclusive and dates never round to slots.",
+   "width": 934,
+   "height": 448,
+   "bytes": 50896,
+   "sha256": "4585bc4fc0158b6a385bcac77a58c1fddb4cda2c9697e3a56c856edd0a100c2f",
+   "thumbWidth": 1200,
+   "thumbHeight": 576,
+   "svg": "svg/timeline-exact-date-intervals-day-scale.svg",
+   "thumb": "thumbs/timeline-exact-date-intervals-day-scale.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-extruded-road-valued-landings",
@@ -12806,7 +12887,16 @@
     "roadmap"
    ],
    "description": "A thick solid road lies on the floor in a widening spiral, starting tight at the centre on the first date and curling outward to the foreground on the last. Four to eight milestones stand on it as solid poles with numbered flags, each placed along the road's length in proportion to the time elapsed since the first date. Matching numbered labels with month and year, title and description read in date order, the earlier half in a column left of the spiral and the later half on the right.",
-   "usageNote": "Use for four to eight exactly dated milestones of something that grew over time: a company history, a product's evolution, a programme expanding, a research lab's discoveries. Distance along the road is elapsed time; the widening road is schematic and shows no amount. Not for undated or merely ordered steps, many events, durations or values (use a chart)."
+   "usageNote": "Use for four to eight exactly dated milestones of something that grew over time: a company history, a product's evolution, a programme expanding, a research lab's discoveries. Distance along the road is elapsed time; the widening road is schematic and shows no amount. Not for undated or merely ordered steps, many events, durations or values (use a chart).",
+   "width": 1002,
+   "height": 541,
+   "bytes": 201306,
+   "sha256": "6333a931bc85373aef51dfc99ad995cce0a63c2acf27bfb8238c8aca02e541e0",
+   "thumbWidth": 1200,
+   "thumbHeight": 648,
+   "svg": "svg/timeline-ground-spiral-band-milestone-poles.svg",
+   "thumb": "thumbs/timeline-ground-spiral-band-milestone-poles.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-history-large-years-grid",

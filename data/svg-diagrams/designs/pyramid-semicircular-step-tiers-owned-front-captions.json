@@ -1,0 +1,37 @@
+{
+ "id": "pyramid-semicircular-step-tiers-owned-front-captions",
+ "title": "Pyramid · semicircular step tiers · owned front captions",
+ "description": "Three increasingly broad semicircular tiers form a compact stepped hierarchy. Each upright front face owns its level title and explanation.",
+ "usageNote": "Strategy from purpose to daily action, learning from mastery to foundations, or ordered service tiers. Qualitative top-to-bottom hierarchy, not numerical sizes or conversion rates.",
+ "categories": [
+  "pyramid",
+  "layers"
+ ],
+ "width": 520,
+ "height": 524,
+ "bytes": 75506,
+ "sha256": "fb769d080d51dd16dfde60bae687a05697fbe427530b28686dc2342cf6d09d63",
+ "thumbWidth": 1200,
+ "thumbHeight": 1209,
+ "upstream": {
+  "sha256": "4c385d83f061214e674c3f761520b04baab567b885a831a632fe331952d6203d",
+  "bytes": 37806,
+  "renderedAt": "2026-12-13T01:09:31.438Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:52:41.273Z",
+  "summary": "Rewrapped the two tier captions to remove orphaned second lines (plans into action, that guide us); greys moved to zinc automatically; colours already met contrast so the blue tier ramp stays.",
+  "changes": {
+   "textLines": 4,
+   "colors": 3
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 164154,
+   "docxBytes": 102481,
+   "at": "2026-12-13T14:50:59.823Z"
+  }
+ }
+}
