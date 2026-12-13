@@ -1,0 +1,36 @@
+{
+ "id": "framework-keystone-arch-stones",
+ "title": "Framework · masonry arch with depth · two foundation piers · named wedge stones each side · accented keystone · supported deck",
+ "description": "One masonry arch drawn with real depth under a shared light: two foundation piers, each holding a title and a description, carry two or three wedge-shaped stones per side, cut exactly around a semicircle with mortar joints, and one accented keystone locks them at the crown. A deck resting on the keystone names what the arch supports. Stone names sit upright on their stones; a name too long for its stone moves outside on a leader.",
+ "usageNote": "Suits one outcome that rests on two foundations, a few ordered prerequisites on each, and a single element that holds the rest together: launch prerequisites, a value proposition and its supports, a team's roles around one critical owner, a strategy and its enablers. Each side reads bottom to top, each stone resting on the one below. Needs exactly two foundations, the same number of stones on both sides (two or three) and one keystone. Not for a plain list of equal pillars, a sequence of steps, a hierarchy, or content with no single critical element.",
+ "categories": [
+  "framework"
+ ],
+ "width": 678,
+ "height": 549,
+ "bytes": 54603,
+ "sha256": "5c366a1b5f339f39b696ac382bd94cfa16eb22727408ec637e3831aed51f2d11",
+ "thumbWidth": 1200,
+ "thumbHeight": 972,
+ "upstream": {
+  "sha256": "7a5ba7f935a1d73fd6c5a0b096228f1914c1af32603584e5b3de220e34af385b",
+  "bytes": 17213,
+  "renderedAt": "2026-12-13T00:53:16.515Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:12:10.972Z",
+  "summary": "Subtitle rewritten to Example launch plan per example-data rule; greys moved to the zinc ramp automatically; no contrast, overlap or width defects found.",
+  "changes": {
+   "textLines": 1,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 223117,
+   "docxBytes": 167663,
+   "at": "2026-12-13T16:10:37.484Z"
+  }
+ }
+}

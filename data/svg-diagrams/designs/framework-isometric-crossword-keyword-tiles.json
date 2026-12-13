@@ -1,0 +1,37 @@
+{
+ "id": "framework-isometric-crossword-keyword-tiles",
+ "title": "Framework · isometric crossword · theme word across in raised accent tiles · related words crossing it down at shared letters · numbered clues beside",
+ "description": "One theme word laid across as a row of raised solid letter tiles in the accent, with three to six related words each running down through a letter they share with it, every letter a lit tile with its letter on the top. The crossings are found from the words themselves, and the theme and each word's numbered clue stand in a list beside the grid.",
+ "usageNote": "Use for one word and the ideas gathered around it: company values, campaign keywords, strategy themes, a program's pillars. The grid shows which letters the words share only, never rank, weight or order. Not for quantities, sequences, words that share no letters with the theme, or more than six related words.",
+ "categories": [
+  "framework",
+  "list"
+ ],
+ "width": 712,
+ "height": 461,
+ "bytes": 69920,
+ "sha256": "29db23feb9ac73fbea110dad0b73848157f00ecf36620e8e65f9f11fe3a5207f",
+ "thumbWidth": 1200,
+ "thumbHeight": 777,
+ "upstream": {
+  "sha256": "49d73d65f35dcee29b06f14a69fb4fe733547c9449792a33f5547ce655f64e67",
+  "bytes": 38444,
+  "renderedAt": "2026-12-13T00:53:07.895Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:11:07.644Z",
+  "summary": "Polished two clue lines for idiom and kept one working hour together on its own line; greys moved to the zinc ramp, with the blue tile scale and tints left as data.",
+  "changes": {
+   "textLines": 4,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 322055,
+   "docxBytes": 272881,
+   "at": "2026-12-13T16:07:48.763Z"
+  }
+ }
+}

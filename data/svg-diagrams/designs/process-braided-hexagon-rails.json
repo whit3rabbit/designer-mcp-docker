@@ -1,0 +1,37 @@
+{
+ "id": "process-braided-hexagon-rails",
+ "title": "Process · braided hexagon rails · alternating over-under weave · flanking callouts",
+ "description": "Two continuous rounded-corner zigzag rails braiding over and under each other in true alternating depth around 3–6 flat-top rounded hexagon step tiles (with flat vertical bookend edges on the first and last tiles). Each tile carries a progressive tonal fill, icon, step numeral, and short phase label, while circular anchor markers on the alternating top and bottom rail crests connect via vertical stems to bordered callout cards.",
+ "usageNote": "Suits linear 3–6 step processes, delivery pipelines, implementation phases, and onboarding sequences where progressive buildup and alternating callout rhythm keep dense stage details easy to scan: product delivery, customer onboarding, audit workflows, or M&A integration. Not for branching decisions, cycles, or quantitative charts.",
+ "categories": [
+  "process",
+  "timeline"
+ ],
+ "width": 936,
+ "height": 491,
+ "bytes": 65041,
+ "sha256": "efdabd99424a20b86df1f59f912b8fc2679105f6053ec1e7c6bb54237214ed32",
+ "thumbWidth": 1200,
+ "thumbHeight": 629,
+ "upstream": {
+  "sha256": "0c468c2181abf3f4e81eadec691e52fa173c723813a13171bbd9c39059d14c3f",
+  "bytes": 36525,
+  "renderedAt": "2026-12-13T01:04:32.108Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:11:16.746Z",
+  "summary": "Moved the illustrative hedge out of the heading into an Example prefix on the subtitle, rebalanced two callout bodies to remove orphaned last-line words, and set the Validate tile text to white for contrast.",
+  "changes": {
+   "textLines": 7,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 397241,
+   "docxBytes": 337367,
+   "at": "2026-12-13T16:09:51.303Z"
+  }
+ }
+}

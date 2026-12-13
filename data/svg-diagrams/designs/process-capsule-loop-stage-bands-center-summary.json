@@ -1,0 +1,37 @@
+{
+ "id": "process-capsule-loop-stage-bands-center-summary",
+ "title": "Cycle · capsule loop · stage bands · center summary",
+ "description": "Opposed sequences run along the two straight sides of a continuous capsule and turn back around a shared center summary.",
+ "usageNote": "Recurring service review, replenishment operations and course improvement. A schematic repeated sequence, without inferred timing or completion.",
+ "categories": [
+  "cycle",
+  "process"
+ ],
+ "width": 770,
+ "height": 471,
+ "bytes": 54270,
+ "sha256": "a7fb3ec455185746e6bcb56b3a6fd9b6b829adadac7ea020fa43783593e1a43f",
+ "thumbWidth": 1200,
+ "thumbHeight": 734,
+ "upstream": {
+  "sha256": "83f2d1a921a53516da1b8ca469c36fe3467a2a93922d6e787e209792132b4047",
+  "bytes": 18346,
+  "renderedAt": "2026-12-13T01:04:38.584Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:11:21.682Z",
+  "summary": "Subtitle now opens with Example and the center summary rewrapped to remove the orphaned word revision; greys moved to zinc automatically, no colour edits needed as contrast already passed",
+  "changes": {
+   "textLines": 3,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 193868,
+   "docxBytes": 142388,
+   "at": "2026-12-13T16:10:22.504Z"
+  }
+ }
+}

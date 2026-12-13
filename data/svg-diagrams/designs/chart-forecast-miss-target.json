@@ -1,0 +1,37 @@
+{
+ "id": "chart-forecast-miss-target",
+ "title": "Accuracy target · tolerance rings · keyed darts at signed misses · average miss and scatter",
+ "description": "A target whose rings are supplied tolerances. Each observation is a dart at its signed miss on two measures in one unit, an arrow runs from the bullseye to the average miss, and a dashed circle shows the scatter around it. A keyed ledger lists every miss.",
+ "usageNote": "Use to show whether three to nine estimates, forecasts or deliveries miss in a consistent direction or simply scatter: cost and schedule variance of projects, forecast error by region, delivery offsets. Both measures share one unit, and zero on each is a perfect result. It does not suit measures in different units.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 762,
+ "height": 517,
+ "bytes": 64975,
+ "sha256": "1fb69734d8bae640a9e083fda99c759d9b3c4ba844b0a0946d04d834e6593b75",
+ "thumbWidth": 1200,
+ "thumbHeight": 814,
+ "upstream": {
+  "sha256": "f4e5ae23b4b3503f958e45f432b1e4e2d88653fca2e0d96cd13931c38a288166",
+  "bytes": 37634,
+  "renderedAt": "2026-12-13T00:43:20.447Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:12:11.165Z",
+  "summary": "Marked the subtitle as example data, rewrapped the scatter note to remove its orphaned word, and lifted low-contrast grey axis text onto the zinc text step",
+  "changes": {
+   "textLines": 3,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 339073,
+   "docxBytes": 285829,
+   "at": "2026-12-13T16:10:37.249Z"
+  }
+ }
+}

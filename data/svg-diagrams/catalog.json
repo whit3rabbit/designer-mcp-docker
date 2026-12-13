@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 102
+   "baked": 104
   },
   {
    "id": "table",
@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 53
+   "baked": 54
   },
   {
    "id": "roadmap",
@@ -36,19 +36,19 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 73
+   "baked": 77
   },
   {
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 30
+   "baked": 31
   },
   {
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 62
+   "baked": 63
   },
   {
    "id": "flowchart",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 68
+   "baked": 69
   },
   {
    "id": "map",
@@ -138,7 +138,7 @@
    "id": "list",
    "title": "List",
    "total": 32,
-   "baked": 23
+   "baked": 24
   },
   {
    "id": "cards",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 67
+   "baked": 69
   }
  ],
  "total": 1073,
- "baked": 501,
+ "baked": 509,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -2005,7 +2005,16 @@
     "comparison"
    ],
    "description": "A target whose rings are supplied tolerances. Each observation is a dart at its signed miss on two measures in one unit, an arrow runs from the bullseye to the average miss, and a dashed circle shows the scatter around it. A keyed ledger lists every miss.",
-   "usageNote": "Use to show whether three to nine estimates, forecasts or deliveries miss in a consistent direction or simply scatter: cost and schedule variance of projects, forecast error by region, delivery offsets. Both measures share one unit, and zero on each is a perfect result. It does not suit measures in different units."
+   "usageNote": "Use to show whether three to nine estimates, forecasts or deliveries miss in a consistent direction or simply scatter: cost and schedule variance of projects, forecast error by region, delivery offsets. Both measures share one unit, and zero on each is a perfect result. It does not suit measures in different units.",
+   "width": 762,
+   "height": 517,
+   "bytes": 64975,
+   "sha256": "1fb69734d8bae640a9e083fda99c759d9b3c4ba844b0a0946d04d834e6593b75",
+   "thumbWidth": 1200,
+   "thumbHeight": 814,
+   "svg": "svg/chart-forecast-miss-target.svg",
+   "thumb": "thumbs/chart-forecast-miss-target.webp",
+   "reviewed": true
   },
   {
    "id": "chart-galton-board-outcome-distribution",
@@ -6883,7 +6892,16 @@
     "list"
    ],
    "description": "One theme word laid across as a row of raised solid letter tiles in the accent, with three to six related words each running down through a letter they share with it, every letter a lit tile with its letter on the top. The crossings are found from the words themselves, and the theme and each word's numbered clue stand in a list beside the grid.",
-   "usageNote": "Use for one word and the ideas gathered around it: company values, campaign keywords, strategy themes, a program's pillars. The grid shows which letters the words share only, never rank, weight or order. Not for quantities, sequences, words that share no letters with the theme, or more than six related words."
+   "usageNote": "Use for one word and the ideas gathered around it: company values, campaign keywords, strategy themes, a program's pillars. The grid shows which letters the words share only, never rank, weight or order. Not for quantities, sequences, words that share no letters with the theme, or more than six related words.",
+   "width": 712,
+   "height": 461,
+   "bytes": 69920,
+   "sha256": "29db23feb9ac73fbea110dad0b73848157f00ecf36620e8e65f9f11fe3a5207f",
+   "thumbWidth": 1200,
+   "thumbHeight": 777,
+   "svg": "svg/framework-isometric-crossword-keyword-tiles.svg",
+   "thumb": "thumbs/framework-isometric-crossword-keyword-tiles.webp",
+   "reviewed": true
   },
   {
    "id": "framework-isometric-cube-interlocking-blocks",
@@ -6961,7 +6979,16 @@
     "framework"
    ],
    "description": "One masonry arch drawn with real depth under a shared light: two foundation piers, each holding a title and a description, carry two or three wedge-shaped stones per side, cut exactly around a semicircle with mortar joints, and one accented keystone locks them at the crown. A deck resting on the keystone names what the arch supports. Stone names sit upright on their stones; a name too long for its stone moves outside on a leader.",
-   "usageNote": "Suits one outcome that rests on two foundations, a few ordered prerequisites on each, and a single element that holds the rest together: launch prerequisites, a value proposition and its supports, a team's roles around one critical owner, a strategy and its enablers. Each side reads bottom to top, each stone resting on the one below. Needs exactly two foundations, the same number of stones on both sides (two or three) and one keystone. Not for a plain list of equal pillars, a sequence of steps, a hierarchy, or content with no single critical element."
+   "usageNote": "Suits one outcome that rests on two foundations, a few ordered prerequisites on each, and a single element that holds the rest together: launch prerequisites, a value proposition and its supports, a team's roles around one critical owner, a strategy and its enablers. Each side reads bottom to top, each stone resting on the one below. Needs exactly two foundations, the same number of stones on both sides (two or three) and one keystone. Not for a plain list of equal pillars, a sequence of steps, a hierarchy, or content with no single critical element.",
+   "width": 678,
+   "height": 549,
+   "bytes": 54603,
+   "sha256": "5c366a1b5f339f39b696ac382bd94cfa16eb22727408ec637e3831aed51f2d11",
+   "thumbWidth": 1200,
+   "thumbHeight": 972,
+   "svg": "svg/framework-keystone-arch-stones.svg",
+   "thumb": "thumbs/framework-keystone-arch-stones.webp",
+   "reviewed": true
   },
   {
    "id": "framework-lewin-ice-states",
@@ -11388,7 +11415,16 @@
     "funnel"
    ],
    "description": "One thick band, as wide as the supplied total, runs left to right through two to five solid rings wrapped around it, one per stage in order, each ring passing in front of the band and behind it. After the last ring the band splits into two to five output ribbons whose widths are exactly the outputs' shares of the band, each ending in a tapered tip beside its name, amount and share.",
-   "usageNote": "Use for a whole that passes through ordered stages and then divides into supplied outputs that add up to it: leads through qualification into accepted, nurture and disqualified, records through a data pipeline into loaded, quarantined and rejected, a production batch through checks into product grades, a budget through approvals into allocations. Ring spacing shows order only, never time or loss; ribbon widths carry the amounts. Not for stages that each lose volume (use a funnel), outputs that do not add up to the total, or outputs under a twentieth of it."
+   "usageNote": "Use for a whole that passes through ordered stages and then divides into supplied outputs that add up to it: leads through qualification into accepted, nurture and disqualified, records through a data pipeline into loaded, quarantined and rejected, a production batch through checks into product grades, a budget through approvals into allocations. Ring spacing shows order only, never time or loss; ribbon widths carry the amounts. Not for stages that each lose volume (use a funnel), outputs that do not add up to the total, or outputs under a twentieth of it.",
+   "width": 996,
+   "height": 483,
+   "bytes": 223284,
+   "sha256": "2e20ffa7318597a12d695c12e39800eee25e1a1f723b4da2b70c583281514c66",
+   "thumbWidth": 1200,
+   "thumbHeight": 582,
+   "svg": "svg/process-band-wrapped-stage-rings-split-outputs.svg",
+   "thumb": "thumbs/process-band-wrapped-stage-rings-split-outputs.webp",
+   "reviewed": true
   },
   {
    "id": "process-belt-pulley-drive",
@@ -11434,7 +11470,16 @@
     "timeline"
    ],
    "description": "Two continuous rounded-corner zigzag rails braiding over and under each other in true alternating depth around 3–6 flat-top rounded hexagon step tiles (with flat vertical bookend edges on the first and last tiles). Each tile carries a progressive tonal fill, icon, step numeral, and short phase label, while circular anchor markers on the alternating top and bottom rail crests connect via vertical stems to bordered callout cards.",
-   "usageNote": "Suits linear 3–6 step processes, delivery pipelines, implementation phases, and onboarding sequences where progressive buildup and alternating callout rhythm keep dense stage details easy to scan: product delivery, customer onboarding, audit workflows, or M&A integration. Not for branching decisions, cycles, or quantitative charts."
+   "usageNote": "Suits linear 3–6 step processes, delivery pipelines, implementation phases, and onboarding sequences where progressive buildup and alternating callout rhythm keep dense stage details easy to scan: product delivery, customer onboarding, audit workflows, or M&A integration. Not for branching decisions, cycles, or quantitative charts.",
+   "width": 936,
+   "height": 491,
+   "bytes": 65041,
+   "sha256": "efdabd99424a20b86df1f59f912b8fc2679105f6053ec1e7c6bb54237214ed32",
+   "thumbWidth": 1200,
+   "thumbHeight": 629,
+   "svg": "svg/process-braided-hexagon-rails.svg",
+   "thumb": "thumbs/process-braided-hexagon-rails.webp",
+   "reviewed": true
   },
   {
    "id": "process-braided-inputs-merge-arrow",
@@ -11481,7 +11526,16 @@
     "process"
    ],
    "description": "Four to six ordered stages drawn as one continuous lit round pipe, its diameter at each stage exactly proportional to that stage's supplied capacity on one zero-based scale, with flared reducers and collars between stages and an open end showing the wall. A solid core stream as wide as the narrowest stage runs the whole length, so the pale shell around it is the capacity each wider stage leaves unused; the narrowest stage is filled by the core and marked as the constraint. Stage names sit above, capacities and derived unused amounts below, with a diameter scale and key.",
-   "usageNote": "Suits a line of stages whose throughput is set by its tightest stage when the capacities are known: order fulfilment, a manufacturing line, a hiring pipeline, a data pipeline, a support queue, a release process. Needs one positive capacity per stage in one unit. It shows where the constraint is and how much capacity elsewhere goes unused, not how many items survive each stage: use a funnel for narrowing counts and a schematic bottleneck when no capacities are supplied. Not for branching or parallel flows."
+   "usageNote": "Suits a line of stages whose throughput is set by its tightest stage when the capacities are known: order fulfilment, a manufacturing line, a hiring pipeline, a data pipeline, a support queue, a release process. Needs one positive capacity per stage in one unit. It shows where the constraint is and how much capacity elsewhere goes unused, not how many items survive each stage: use a funnel for narrowing counts and a schematic bottleneck when no capacities are supplied. Not for branching or parallel flows.",
+   "width": 812,
+   "height": 491,
+   "bytes": 88507,
+   "sha256": "e301a79313a6dcfac6d2d11e81ec91f43c096cd22942e8cf8c03264fb6e4eb7b",
+   "thumbWidth": 1200,
+   "thumbHeight": 726,
+   "svg": "svg/process-capacity-pipe-constraint-core.svg",
+   "thumb": "thumbs/process-capacity-pipe-constraint-core.webp",
+   "reviewed": true
   },
   {
    "id": "process-capsule-loop-stage-bands-center-summary",
@@ -11491,7 +11545,16 @@
     "process"
    ],
    "description": "Opposed sequences run along the two straight sides of a continuous capsule and turn back around a shared center summary.",
-   "usageNote": "Recurring service review, replenishment operations and course improvement. A schematic repeated sequence, without inferred timing or completion."
+   "usageNote": "Recurring service review, replenishment operations and course improvement. A schematic repeated sequence, without inferred timing or completion.",
+   "width": 770,
+   "height": 471,
+   "bytes": 54270,
+   "sha256": "a7fb3ec455185746e6bcb56b3a6fd9b6b829adadac7ea020fa43783593e1a43f",
+   "thumbWidth": 1200,
+   "thumbHeight": 734,
+   "svg": "svg/process-capsule-loop-stage-bands-center-summary.svg",
+   "thumb": "thumbs/process-capsule-loop-stage-bands-center-summary.webp",
+   "reviewed": true
   },
   {
    "id": "process-capsule-wrapping-arrows",
@@ -15051,7 +15114,16 @@
     "comparison"
    ],
    "description": "Two cards side by side, each tinted with its accent color, with the icon centered at the top, then the name, traits, and checked points, joined by a VS badge.",
-   "usageNote": "Use for a contrast between exactly two options, such as two products, approaches, or plans. Not for processes, timelines, or three or more options."
+   "usageNote": "Use for a contrast between exactly two options, such as two products, approaches, or plans. Not for processes, timelines, or three or more options.",
+   "width": 752,
+   "height": 347,
+   "bytes": 52721,
+   "sha256": "96dc0151a08838825c50022b3c4f402e2ddbee2837655a8169ebdc34dcef58a3",
+   "thumbWidth": 1200,
+   "thumbHeight": 554,
+   "svg": "svg/versus-top-icon-tinted-checklist.svg",
+   "thumb": "thumbs/versus-top-icon-tinted-checklist.webp",
+   "reviewed": true
   },
   {
    "id": "waffle-hundred-cells-part-counts",
