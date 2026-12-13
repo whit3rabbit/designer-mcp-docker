@@ -1,0 +1,37 @@
+{
+ "id": "chart-golf-holes-par-strokes",
+ "title": "Chart · golf holes from above, fairway length and mowing stripes as par · one ball-flight tracer per stroke · aligned scorecard with golf notation and totals",
+ "description": "A strip of golf holes seen from above, tees on one baseline. Each hole's fairway is exactly as long as its planned count on one shared scale, mowed in one stripe per planned unit through to the green, with the flag in the cup. The ball's flight runs from the tee to the cup in one tracer per actual unit, the last as a putt, and a pill above the hole names the derived golf score. A scorecard aligned under the holes lists each hole's name, par, strokes (circled under par, boxed over par, doubled at two or more) and the derived score to par, with totals.",
+ "usageNote": "Use for three to six items each measured as a whole planned count against a whole actual count on the same basis: projects against planned sprints, deals against planned meetings, hires against planned interview rounds, releases against planned weeks. Hole lengths are exact; the bend of each fairway and the even spacing of shots are schematic. Not for fractional amounts, money, more than six items, or plan-versus-actual over time (use a line or variance chart).",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 848,
+ "height": 661,
+ "bytes": 124319,
+ "sha256": "5480d175dab59ef22c7a12eb1f108088ae4087b18ec88cca6f3203ccd39da63d",
+ "thumbWidth": 1200,
+ "thumbHeight": 936,
+ "upstream": {
+  "sha256": "7f057341c992f83bc9ac364a6af72c92506da6f2cb51e5871bd16407b0d9588e",
+  "bytes": 95367,
+  "renderedAt": "2026-12-13T00:43:25.733Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:19:16.892Z",
+  "summary": "Tightened the footnote to name sprints as the unit, dropping the dangling in-sprints clause; greys moved to the zinc ramp automatically; audit stayed clean.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 323675,
+   "docxBytes": 264362,
+   "at": "2026-12-13T16:17:48.526Z"
+  }
+ }
+}

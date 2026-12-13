@@ -1,0 +1,37 @@
+{
+ "id": "process-component-parts-rollup",
+ "title": "Bill of materials · subassembly trays · component quantities",
+ "description": "Cutaway trays show all copies in one finished assembly. The same units regroup into exact component bins for ordering.",
+ "usageNote": "Use for a small bill of materials, installation kit, or equipment pack where every component has a known per-subassembly count.",
+ "categories": [
+  "process",
+  "comparison"
+ ],
+ "width": 770,
+ "height": 635,
+ "bytes": 225520,
+ "sha256": "ac31f63056448c9af89ec25dfc444ddf8b67c92e6b2fdbd15b0162a7e72f1b12",
+ "thumbWidth": 1200,
+ "thumbHeight": 990,
+ "upstream": {
+  "sha256": "f94fc20e145846de3698dcaa679b1e49228142e87ec42d70aa5134faaf929fa0",
+  "bytes": 194046,
+  "renderedAt": "2026-12-13T01:04:43.053Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:19:06.509Z",
+  "summary": "Subtitle now opens with Example in plain words; greys moved onto the zinc ramp, leaving a clean audit and clean slide and page imports",
+  "changes": {
+   "textLines": 1,
+   "colors": 11
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 242612,
+   "docxBytes": 181836,
+   "at": "2026-12-13T16:17:45.908Z"
+  }
+ }
+}

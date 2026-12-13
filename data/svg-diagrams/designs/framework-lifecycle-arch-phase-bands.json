@@ -1,0 +1,37 @@
+{
+ "id": "framework-lifecycle-arch-phase-bands",
+ "title": "Framework · lifecycle arch · owned phase bands",
+ "description": "One explicitly qualitative rise-and-fall profile crosses phase-owned fields; each phase keeps its supplied response action.",
+ "usageNote": "Product stewardship, membership programmes and event attention cycles. Illustrative lifecycle framing, without measured observations or equal phase durations.",
+ "categories": [
+  "framework",
+  "process"
+ ],
+ "width": 728,
+ "height": 500,
+ "bytes": 53262,
+ "sha256": "4ce87da06f3582fa1c98eff2da4e42551c7eabca91f5ea9948b09fc1c4126d8c",
+ "thumbWidth": 1200,
+ "thumbHeight": 824,
+ "upstream": {
+  "sha256": "e9492d7bd3e9a523e0fbe1c07aee9e9d0b41967cea6d0d8ead34da9e1a180aa1",
+  "bytes": 17406,
+  "renderedAt": "2026-12-13T00:53:18.748Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:19:11.818Z",
+  "summary": "Subtitle now leads with Example; balanced the two orphaned caption lines (Remove friction early and often; Revisit needs and the offer); greys moved to the zinc ramp",
+  "changes": {
+   "textLines": 5,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 211112,
+   "docxBytes": 145779,
+   "at": "2026-12-13T16:17:39.637Z"
+  }
+ }
+}

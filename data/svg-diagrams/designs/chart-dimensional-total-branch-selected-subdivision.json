@@ -1,0 +1,37 @@
+{
+ "id": "chart-dimensional-total-branch-selected-subdivision",
+ "title": "Allocation tree · one whole · selected branch subdivision",
+ "description": "One substantial front-facing solid splits a derived whole into two to four exact amount-thickness branches. Only the selected parent continues into its two to four actual sub-parts; unexpanded leaves end early, preserving unequal-depth ownership in one coherent silhouette.",
+ "usageNote": "Use for a positive common-unit allocation with two to four parts and an exact complete two-to-four-part breakdown of one selected parent. The whole and both branching levels share one absolute vertical front-thickness scale. Unexpanded leaves have no inferred children. Branch reach, gaps and shallow material depth encode no quantity. The composition rejects zero or negative parts and any positive distinctions or captions that cannot fit their true owned geometry; it never inflates a branch. Not for independent margins, pairwise flow matrices, overlapping groups or normalized child shares.",
+ "categories": [
+  "chart",
+  "tree"
+ ],
+ "width": 838,
+ "height": 573,
+ "bytes": 135944,
+ "sha256": "ec987895d67887cc73ea95871a291ad5bda2112963a5f52c1d9e800260c86436",
+ "thumbWidth": 1200,
+ "thumbHeight": 820,
+ "upstream": {
+  "sha256": "f789b38c231f928fbcb16d8d6f8571409e45ab485d548134c1dd575fbcd99249",
+  "bytes": 102648,
+  "renderedAt": "2026-12-12T22:22:10.041Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:19:56.179Z",
+  "summary": "Subtitle reworded to open with Example; bar fronts darkened to #1d4ed8 and end caps normalised to #2563eb so every white label clears 4.5:1, fixing the Staff label that white sheen had dropped to 4.1:1",
+  "changes": {
+   "textLines": 1,
+   "colors": 3
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 200670,
+   "docxBytes": 130359,
+   "at": "2026-12-13T16:18:49.694Z"
+  }
+ }
+}

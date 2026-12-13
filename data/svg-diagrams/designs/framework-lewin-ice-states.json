@@ -1,0 +1,37 @@
+{
+ "id": "framework-lewin-ice-states",
+ "title": "Framework · Lewin unfreeze, change, refreeze · three projected ice solids on one floor · old block, slumped melt in a pool, refrozen new shape · numbered phase columns on the floor's front face",
+ "description": "Kurt Lewin's three-stage change model as three translucent projected ice solids standing corner-on along one floor: an L-shaped block beginning to drip into a small puddle (Unfreeze), the same block slumped low and rounded in a wide flat pool with floating chips (Change), and a crisp plus-shaped block refrozen from the same volume of ice, the old footprint dashed around it (Refreeze). Flat arrows on the floor lead from phase to phase. Each phase's number, name, one-line goal and two or three key actions sit on the floor's front face directly below its solid, with a schematic-shapes note.",
+ "usageNote": "Suits any change that loosens an established way of working, moves it, then fixes the new way in place: an operating-model redesign, a reorganisation, a system or tool migration, a culture or behaviour change, a new sales process or a policy rollout. Needs exactly the three Lewin phases, each with a short goal and two or three actions or measures. Not for more than three stages, for cyclical or continuous improvement, or for numeric progress: the shapes are schematic.",
+ "categories": [
+  "framework",
+  "process"
+ ],
+ "width": 978,
+ "height": 495,
+ "bytes": 266821,
+ "sha256": "46601e60e2f5780cd0317404aedffae3ae45cbd673db92f7b21f917954d19fe0",
+ "thumbWidth": 1200,
+ "thumbHeight": 607,
+ "upstream": {
+  "sha256": "58884c14814449f38f7b65b50d6cd56865e500e203003ef75ac58e46117b461d",
+  "bytes": 233787,
+  "renderedAt": "2026-12-13T00:53:17.931Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:20:01.334Z",
+  "summary": "Subtitle now begins with Example, and the slate greys moved onto the zinc ramp; a verb-led rewrite of the phase 2 stand-up bullet was refused by the 146px line cap, so that label keeps its original wording",
+  "changes": {
+   "textLines": 1,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 381524,
+   "docxBytes": 314437,
+   "at": "2026-12-13T16:18:51.535Z"
+  }
+ }
+}

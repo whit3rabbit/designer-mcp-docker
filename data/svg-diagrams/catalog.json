@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 104
+   "baked": 106
   },
   {
    "id": "table",
@@ -36,13 +36,13 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 82
+   "baked": 86
   },
   {
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 31
+   "baked": 32
   },
   {
    "id": "cycle",
@@ -72,7 +72,7 @@
    "id": "tree",
    "title": "Tree",
    "total": 34,
-   "baked": 27
+   "baked": 28
   },
   {
    "id": "mind-map",
@@ -114,7 +114,7 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 31
+   "baked": 33
   },
   {
    "id": "stats",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 77
+   "baked": 79
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 74
+   "baked": 78
   }
  ],
  "total": 1073,
- "baked": 527,
+ "baked": 535,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1667,7 +1667,16 @@
     "tree"
    ],
    "description": "One substantial front-facing solid splits a derived whole into two to four exact amount-thickness branches. Only the selected parent continues into its two to four actual sub-parts; unexpanded leaves end early, preserving unequal-depth ownership in one coherent silhouette.",
-   "usageNote": "Use for a positive common-unit allocation with two to four parts and an exact complete two-to-four-part breakdown of one selected parent. The whole and both branching levels share one absolute vertical front-thickness scale. Unexpanded leaves have no inferred children. Branch reach, gaps and shallow material depth encode no quantity. The composition rejects zero or negative parts and any positive distinctions or captions that cannot fit their true owned geometry; it never inflates a branch. Not for independent margins, pairwise flow matrices, overlapping groups or normalized child shares."
+   "usageNote": "Use for a positive common-unit allocation with two to four parts and an exact complete two-to-four-part breakdown of one selected parent. The whole and both branching levels share one absolute vertical front-thickness scale. Unexpanded leaves have no inferred children. Branch reach, gaps and shallow material depth encode no quantity. The composition rejects zero or negative parts and any positive distinctions or captions that cannot fit their true owned geometry; it never inflates a branch. Not for independent margins, pairwise flow matrices, overlapping groups or normalized child shares.",
+   "width": 838,
+   "height": 573,
+   "bytes": 135944,
+   "sha256": "ec987895d67887cc73ea95871a291ad5bda2112963a5f52c1d9e800260c86436",
+   "thumbWidth": 1200,
+   "thumbHeight": 820,
+   "svg": "svg/chart-dimensional-total-branch-selected-subdivision.svg",
+   "thumb": "thumbs/chart-dimensional-total-branch-selected-subdivision.webp",
+   "reviewed": true
   },
   {
    "id": "chart-diminishing-returns-stair",
@@ -2108,7 +2117,16 @@
     "comparison"
    ],
    "description": "A strip of golf holes seen from above, tees on one baseline. Each hole's fairway is exactly as long as its planned count on one shared scale, mowed in one stripe per planned unit through to the green, with the flag in the cup. The ball's flight runs from the tee to the cup in one tracer per actual unit, the last as a putt, and a pill above the hole names the derived golf score. A scorecard aligned under the holes lists each hole's name, par, strokes (circled under par, boxed over par, doubled at two or more) and the derived score to par, with totals.",
-   "usageNote": "Use for three to six items each measured as a whole planned count against a whole actual count on the same basis: projects against planned sprints, deals against planned meetings, hires against planned interview rounds, releases against planned weeks. Hole lengths are exact; the bend of each fairway and the even spacing of shots are schematic. Not for fractional amounts, money, more than six items, or plan-versus-actual over time (use a line or variance chart)."
+   "usageNote": "Use for three to six items each measured as a whole planned count against a whole actual count on the same basis: projects against planned sprints, deals against planned meetings, hires against planned interview rounds, releases against planned weeks. Hole lengths are exact; the bend of each fairway and the even spacing of shots are schematic. Not for fractional amounts, money, more than six items, or plan-versus-actual over time (use a line or variance chart).",
+   "width": 848,
+   "height": 661,
+   "bytes": 124319,
+   "sha256": "5480d175dab59ef22c7a12eb1f108088ae4087b18ec88cca6f3203ccd39da63d",
+   "thumbWidth": 1200,
+   "thumbHeight": 936,
+   "svg": "svg/chart-golf-holes-par-strokes.svg",
+   "thumb": "thumbs/chart-golf-holes-par-strokes.webp",
+   "reviewed": true
   },
   {
    "id": "chart-graduated-pricing-crossover",
@@ -7115,7 +7133,16 @@
     "process"
    ],
    "description": "Kurt Lewin's three-stage change model as three translucent projected ice solids standing corner-on along one floor: an L-shaped block beginning to drip into a small puddle (Unfreeze), the same block slumped low and rounded in a wide flat pool with floating chips (Change), and a crisp plus-shaped block refrozen from the same volume of ice, the old footprint dashed around it (Refreeze). Flat arrows on the floor lead from phase to phase. Each phase's number, name, one-line goal and two or three key actions sit on the floor's front face directly below its solid, with a schematic-shapes note.",
-   "usageNote": "Suits any change that loosens an established way of working, moves it, then fixes the new way in place: an operating-model redesign, a reorganisation, a system or tool migration, a culture or behaviour change, a new sales process or a policy rollout. Needs exactly the three Lewin phases, each with a short goal and two or three actions or measures. Not for more than three stages, for cyclical or continuous improvement, or for numeric progress: the shapes are schematic."
+   "usageNote": "Suits any change that loosens an established way of working, moves it, then fixes the new way in place: an operating-model redesign, a reorganisation, a system or tool migration, a culture or behaviour change, a new sales process or a policy rollout. Needs exactly the three Lewin phases, each with a short goal and two or three actions or measures. Not for more than three stages, for cyclical or continuous improvement, or for numeric progress: the shapes are schematic.",
+   "width": 978,
+   "height": 495,
+   "bytes": 266821,
+   "sha256": "46601e60e2f5780cd0317404aedffae3ae45cbd673db92f7b21f917954d19fe0",
+   "thumbWidth": 1200,
+   "thumbHeight": 607,
+   "svg": "svg/framework-lewin-ice-states.svg",
+   "thumb": "thumbs/framework-lewin-ice-states.webp",
+   "reviewed": true
   },
   {
    "id": "framework-lifecycle-arch-phase-bands",
@@ -7125,7 +7152,16 @@
     "process"
    ],
    "description": "One explicitly qualitative rise-and-fall profile crosses phase-owned fields; each phase keeps its supplied response action.",
-   "usageNote": "Product stewardship, membership programmes and event attention cycles. Illustrative lifecycle framing, without measured observations or equal phase durations."
+   "usageNote": "Product stewardship, membership programmes and event attention cycles. Illustrative lifecycle framing, without measured observations or equal phase durations.",
+   "width": 728,
+   "height": 500,
+   "bytes": 53262,
+   "sha256": "4ce87da06f3582fa1c98eff2da4e42551c7eabca91f5ea9948b09fc1c4126d8c",
+   "thumbWidth": 1200,
+   "thumbHeight": 824,
+   "svg": "svg/framework-lifecycle-arch-phase-bands.svg",
+   "thumb": "thumbs/framework-lifecycle-arch-phase-bands.webp",
+   "reviewed": true
   },
   {
    "id": "framework-lotus-bloom-petals",
@@ -7135,7 +7171,16 @@
     "hub-and-spoke"
    ],
    "description": "Four or six gracefully curved pointed lotus petals fanning symmetrically from a shared stem base in a 3D overlapping bloom with crisp separation gutters, clipped under-petal cast shadows, centered icons, an optional unifying base label, and icon-badged flanking callouts linked by quiet leaders.",
-   "usageNote": "Suits 4- or 6-pillar holistic frameworks, capability models, brand architectures, and balanced strategic themes radiating from one shared foundation. Not for sequential step-by-step processes, strict hierarchies, or quantitative charts."
+   "usageNote": "Suits 4- or 6-pillar holistic frameworks, capability models, brand architectures, and balanced strategic themes radiating from one shared foundation. Not for sequential step-by-step processes, strict hierarchies, or quantitative charts.",
+   "width": 980,
+   "height": 453,
+   "bytes": 65300,
+   "sha256": "6a3bd93adaad81a49f1d98f710f62e46fe0a9eee68242730bcedfa7e7a84e2db",
+   "thumbWidth": 1200,
+   "thumbHeight": 555,
+   "svg": "svg/framework-lotus-bloom-petals.svg",
+   "thumb": "thumbs/framework-lotus-bloom-petals.webp",
+   "reviewed": true
   },
   {
    "id": "framework-lotus-fanned-petals",
@@ -7145,7 +7190,16 @@
     "hub-and-spoke"
    ],
    "description": "A lotus flower in front view: three to seven pointed petals fan up and out from one root, the upright middle petals behind and the outer petals lying in front, each petal lit from the upper left with a darker root, a lighter tip, a shaded far half, a soft central vein and a flat shadow on the petal behind. Each petal holds one item's icon badge clear of the petals in front. A cup of green sepals covers the roots, and the flower rests on an ellipse of calm water with ripples and a notched lily pad. A leader runs from each petal tip to the item's title and description in a column beside the flower, the left half of the petals on the left.",
-   "usageNote": "Use for three to seven peer pillars that together make one balanced whole: wellbeing or culture pillars, the dimensions of holistic growth, brand values, the elements of a balanced life, care principles in a clinic, the parts of a sustainability commitment. Petals run left to right in supplied order; a petal's size or position implies no rank or quantity. Not for processes, quantities, hierarchies, comparisons or more than seven items."
+   "usageNote": "Use for three to seven peer pillars that together make one balanced whole: wellbeing or culture pillars, the dimensions of holistic growth, brand values, the elements of a balanced life, care principles in a clinic, the parts of a sustainability commitment. Petals run left to right in supplied order; a petal's size or position implies no rank or quantity. Not for processes, quantities, hierarchies, comparisons or more than seven items.",
+   "width": 974,
+   "height": 435,
+   "bytes": 154747,
+   "sha256": "fb6d92f72a45bb304bf4c25d99d8065e543798adb8d97a0d6b2cf6a7bc2ac633",
+   "thumbWidth": 1200,
+   "thumbHeight": 536,
+   "svg": "svg/framework-lotus-fanned-petals.svg",
+   "thumb": "thumbs/framework-lotus-fanned-petals.webp",
+   "reviewed": true
   },
   {
    "id": "framework-meshing-gear-train",
@@ -11755,7 +11809,16 @@
     "comparison"
    ],
    "description": "Cutaway trays show all copies in one finished assembly. The same units regroup into exact component bins for ordering.",
-   "usageNote": "Use for a small bill of materials, installation kit, or equipment pack where every component has a known per-subassembly count."
+   "usageNote": "Use for a small bill of materials, installation kit, or equipment pack where every component has a known per-subassembly count.",
+   "width": 770,
+   "height": 635,
+   "bytes": 225520,
+   "sha256": "ac31f63056448c9af89ec25dfc444ddf8b67c92e6b2fdbd15b0162a7e72f1b12",
+   "thumbWidth": 1200,
+   "thumbHeight": 990,
+   "svg": "svg/process-component-parts-rollup.svg",
+   "thumb": "thumbs/process-component-parts-rollup.webp",
+   "reviewed": true
   },
   {
    "id": "process-conical-slices-owned-stage-notes",
@@ -11765,7 +11828,16 @@
     "funnel"
    ],
    "description": "Separated curved stage slices narrow toward one focus, while each stage keeps its own explanatory field.",
-   "usageNote": "Idea refinement; Supplier screening; Campaign development. Qualitative focus only; not a measured population funnel or conversion chart."
+   "usageNote": "Idea refinement; Supplier screening; Campaign development. Qualitative focus only; not a measured population funnel or conversion chart.",
+   "width": 761,
+   "height": 434,
+   "bytes": 65333,
+   "sha256": "be7950f47931aebbf7cfd17b35e623a56371a9c5caa3bf3e671c6c2a788f433a",
+   "thumbWidth": 1200,
+   "thumbHeight": 684,
+   "svg": "svg/process-conical-slices-owned-stage-notes.svg",
+   "thumb": "thumbs/process-conical-slices-owned-stage-notes.webp",
+   "reviewed": true
   },
   {
    "id": "process-converging-lens-rings",
