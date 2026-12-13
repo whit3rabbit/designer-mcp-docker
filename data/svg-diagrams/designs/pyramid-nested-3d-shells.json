@@ -1,0 +1,37 @@
+{
+ "id": "pyramid-nested-3d-shells",
+ "title": "Pyramid · nested 3D chevron shells · solid apex · corner detail cards",
+ "description": "Three to five nested 3D chevron-arch shells receding diagonally into a final solid triangular pyramid apex, each shell rendered with a lit top-right roof facet, a medium front-left flank carrying a step badge and slope-aligned label, and a deeply shaded hollow interior framing the next inner shell, flanked by linked detail cards.",
+ "usageNote": "Suits 3–5 layer nested hierarchies, maturity stacks, narrowing focus models, or defense-in-depth architectures where each outer layer encloses the next down to a core apex, such as customer value hierarchies, strategic focus pyramids, security rings, or funnel-to-core models. Shell sizes are schematic; not for quantitative area charts.",
+ "categories": [
+  "pyramid",
+  "layers"
+ ],
+ "width": 854,
+ "height": 469,
+ "bytes": 58316,
+ "sha256": "34f83ae3248288524470e28fc17795e959a5c9462e2d930474d557691c712609",
+ "thumbWidth": 1200,
+ "thumbHeight": 659,
+ "upstream": {
+  "sha256": "02abd47d39f380f874f8c11ad3add61d876b359c6c2af4d64b1da88474b850ef",
+  "bytes": 28459,
+  "renderedAt": "2026-12-13T01:09:25.755Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:51:33.248Z",
+  "summary": "Dropped the parenthetical hedge from the heading, moved the example marker to the subtitle, rebalanced the two card bodies that ended in orphaned words, and darkened the step 4 badge text for contrast.",
+  "changes": {
+   "textLines": 8,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 331426,
+   "docxBytes": 279047,
+   "at": "2026-12-13T14:48:53.165Z"
+  }
+ }
+}

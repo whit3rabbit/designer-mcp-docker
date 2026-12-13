@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 35
+   "baked": 37
   },
   {
    "id": "table",
@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 22
+   "baked": 23
   },
   {
    "id": "roadmap",
@@ -42,13 +42,13 @@
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 19
+   "baked": 20
   },
   {
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 45
+   "baked": 46
   },
   {
    "id": "flowchart",
@@ -60,7 +60,7 @@
    "id": "architecture",
    "title": "Architecture",
    "total": 40,
-   "baked": 27
+   "baked": 28
   },
   {
    "id": "org-chart",
@@ -72,31 +72,31 @@
    "id": "tree",
    "title": "Tree",
    "total": 34,
-   "baked": 24
+   "baked": 25
   },
   {
    "id": "mind-map",
    "title": "Mind map",
    "total": 16,
-   "baked": 14
+   "baked": 15
   },
   {
    "id": "pyramid",
    "title": "Pyramid",
    "total": 36,
-   "baked": 13
+   "baked": 15
   },
   {
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 23
+   "baked": 25
   },
   {
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 16
+   "baked": 17
   },
   {
    "id": "swot",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 23
+   "baked": 24
   },
   {
    "id": "map",
@@ -166,7 +166,7 @@
   }
  ],
  "total": 1073,
- "baked": 289,
+ "baked": 297,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1155,7 +1155,16 @@
     "matrix"
    ],
    "description": "Rows by columns of circles on quiet guide lines, each circle's area exactly proportional to its value on one shared scale from zero, with exact values inside or below each circle, derived totals for every complete row and column past dividers, and a key of reference circles. Zero is a small open ring; a crossing without a supplied value is a dashed ring.",
-   "usageNote": "Use to show how one additive measure spreads across two lists when the pattern of large and small amounts matters more than exact shades, such as leads by channel and month, feature usage by customer segment, skills by team, or orders by store and weekday. Values share one unit and may be zero; unsupplied crossings stay visibly empty and drop their totals. Not for negative values, rates or averages that do not add up, values in different units, or good-or-bad ratings."
+   "usageNote": "Use to show how one additive measure spreads across two lists when the pattern of large and small amounts matters more than exact shades, such as leads by channel and month, feature usage by customer segment, skills by team, or orders by store and weekday. Values share one unit and may be zero; unsupplied crossings stay visibly empty and drop their totals. Not for negative values, rates or averages that do not add up, values in different units, or good-or-bad ratings.",
+   "width": 680,
+   "height": 745,
+   "bytes": 63433,
+   "sha256": "c717733cad8055859613b4813e0cd858265c5ac9ccdc323ccdb414fd82e04870",
+   "thumbWidth": 1200,
+   "thumbHeight": 1315,
+   "svg": "svg/chart-bubble-grid-area-values-row-column-totals.svg",
+   "thumb": "thumbs/chart-bubble-grid-area-values-row-column-totals.webp",
+   "reviewed": true
   },
   {
    "id": "chart-bubble-trail-growth-arrow",
@@ -4610,7 +4619,16 @@
     "cycle"
    ],
    "description": "Three to eight discrete icon badges joined by clockwise arc arrows, with measured radial caption cards and an optional central loop-name pill.",
-   "usageNote": "Use for three to eight stages that repeat in a loop, such as a product or customer lifecycle, a plan-do-check-act loop, a release cycle, or a feedback loop. Not for one-way processes with an end, timelines, comparisons, hierarchies, or funnels. Equal node spacing shows recurrence and sequence, never duration or quantitative shares."
+   "usageNote": "Use for three to eight stages that repeat in a loop, such as a product or customer lifecycle, a plan-do-check-act loop, a release cycle, or a feedback loop. Not for one-way processes with an end, timelines, comparisons, hierarchies, or funnels. Equal node spacing shows recurrence and sequence, never duration or quantitative shares.",
+   "width": 784,
+   "height": 599,
+   "bytes": 55501,
+   "sha256": "1bef3ad11935787ffd855072d70bcee8829961089709aaae19a700653486d2a6",
+   "thumbWidth": 1200,
+   "thumbHeight": 917,
+   "svg": "svg/cycle-ring-icon-nodes-outer-labels.svg",
+   "thumb": "thumbs/cycle-ring-icon-nodes-outer-labels.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-sculpted-propeller-hub",
@@ -6923,7 +6941,16 @@
     "comparison"
    ],
    "description": "Two funnels share one exact count scale and the same three to six ordered stages: the first cohort's bands extend left and the second's right from a central spine of stage names, joined by tapered transitions. Each band end carries its exact count and the share kept from the previous stage; the spine carries the gap between the two kept shares in percentage points, and each side's header its overall conversion.",
-   "usageNote": "Use to compare two cohorts through the same funnel stages: A/B test variants, this quarter against last, mobile against desktop visitors, two regions' hiring pipelines, two channels' sign-up journeys. Shows where the two funnels diverge. Not for more than two cohorts, stages that differ between cohorts, counts that increase between stages, schematic funnels without counts, or flows that split and rejoin."
+   "usageNote": "Use to compare two cohorts through the same funnel stages: A/B test variants, this quarter against last, mobile against desktop visitors, two regions' hiring pipelines, two channels' sign-up journeys. Shows where the two funnels diverge. Not for more than two cohorts, stages that differ between cohorts, counts that increase between stages, schematic funnels without counts, or flows that split and rejoin.",
+   "width": 818,
+   "height": 467,
+   "bytes": 53153,
+   "sha256": "36bd1bbdcb5824dc0c38de06dba01ccc34306e1d7190fb9da376c36900cd0c4c",
+   "thumbWidth": 1200,
+   "thumbHeight": 685,
+   "svg": "svg/funnel-mirrored-paired-cohorts-shared-scale-spine-gaps.svg",
+   "thumb": "thumbs/funnel-mirrored-paired-cohorts-shared-scale-spine-gaps.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-origami-folded-bands",
@@ -7556,7 +7583,16 @@
     "comparison"
    ],
    "description": "Position each server, switch or storage appliance in its supplied rack units. The elevation reveals contiguous expansion space, while the load summary checks usable power headroom.",
-   "usageNote": "Supply usable rack height in U, its usable watt budget and installed devices. The bottom slot is U1. Device ranges cannot overlap; power is the declared planning load, which may exceed budget."
+   "usageNote": "Supply usable rack height in U, its usable watt budget and installed devices. The bottom slot is U1. Device ranges cannot overlap; power is the declared planning load, which may exceed budget.",
+   "width": 482,
+   "height": 413,
+   "bytes": 66457,
+   "sha256": "08bc65f750e4bbc3feb67e6d0a488a115c818f811c3e076389e6ef1a56375d6c",
+   "thumbWidth": 1200,
+   "thumbHeight": 1028,
+   "svg": "svg/infrastructure-rack-elevation.svg",
+   "thumb": "thumbs/infrastructure-rack-elevation.webp",
+   "reviewed": true
   },
   {
    "id": "infrastructure-rack-row-device-fronts",
@@ -11079,7 +11115,16 @@
     "layers"
    ],
    "description": "Three to five nested 3D chevron-arch shells receding diagonally into a final solid triangular pyramid apex, each shell rendered with a lit top-right roof facet, a medium front-left flank carrying a step badge and slope-aligned label, and a deeply shaded hollow interior framing the next inner shell, flanked by linked detail cards.",
-   "usageNote": "Suits 3–5 layer nested hierarchies, maturity stacks, narrowing focus models, or defense-in-depth architectures where each outer layer encloses the next down to a core apex, such as customer value hierarchies, strategic focus pyramids, security rings, or funnel-to-core models. Shell sizes are schematic; not for quantitative area charts."
+   "usageNote": "Suits 3–5 layer nested hierarchies, maturity stacks, narrowing focus models, or defense-in-depth architectures where each outer layer encloses the next down to a core apex, such as customer value hierarchies, strategic focus pyramids, security rings, or funnel-to-core models. Shell sizes are schematic; not for quantitative area charts.",
+   "width": 854,
+   "height": 469,
+   "bytes": 58316,
+   "sha256": "34f83ae3248288524470e28fc17795e959a5c9462e2d930474d557691c712609",
+   "thumbWidth": 1200,
+   "thumbHeight": 659,
+   "svg": "svg/pyramid-nested-3d-shells.svg",
+   "thumb": "thumbs/pyramid-nested-3d-shells.webp",
+   "reviewed": true
   },
   {
    "id": "pyramid-nested-relief-triangles",
@@ -11118,7 +11163,16 @@
     "layers"
    ],
    "description": "Four to seven continuous horizontal ribbon bands that crease sharply upward at the center into a 3D faceted origami pyramid ridge with lit left facets, shaded right facets, a central spine highlight, an inverted-V shadowed base arch, left-wing icons and titles, and slope-hugging right-wing descriptions.",
-   "usageNote": "Use for a four-to-seven level maturity pyramid, capability hierarchy, or layered priority stack where each level pairs a concise title with an explanatory description across full-width bands. Not for branching flows, timelines, or quantitative charts."
+   "usageNote": "Use for a four-to-seven level maturity pyramid, capability hierarchy, or layered priority stack where each level pairs a concise title with an explanatory description across full-width bands. Not for branching flows, timelines, or quantitative charts.",
+   "width": 862,
+   "height": 463,
+   "bytes": 59682,
+   "sha256": "95be97317517d5019076e347f630702fa2dc6d8db35a913cc6983448f7a5d29f",
+   "thumbWidth": 1200,
+   "thumbHeight": 644,
+   "svg": "svg/pyramid-origami-ridge-bands.svg",
+   "thumb": "thumbs/pyramid-origami-ridge-bands.webp",
+   "reviewed": true
   },
   {
    "id": "pyramid-projected-cube-tier-components",
@@ -12644,7 +12698,16 @@
     "timeline"
    ],
    "description": "Three chronological date bands alternate across one continuous upright spine. Broad rounded wings carry their own milestone title and note; the date belongs to the same band at its root.",
-   "usageNote": "A company story, a programme rollout or an exhibition schedule with three dated milestones. Vertical order is chronological; equal band spacing is schematic and does not encode elapsed time or duration."
+   "usageNote": "A company story, a programme rollout or an exhibition schedule with three dated milestones. Vertical order is chronological; equal band spacing is schematic and does not encode elapsed time or duration.",
+   "width": 664,
+   "height": 517,
+   "bytes": 49321,
+   "sha256": "c4d898042130aa809d53c0d13140135b419917c674d3fdffe625c0461d326fc3",
+   "thumbWidth": 1200,
+   "thumbHeight": 934,
+   "svg": "svg/timeline-alternating-hooked-bands-integrated-date-spine.svg",
+   "thumb": "thumbs/timeline-alternating-hooked-bands-integrated-date-spine.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-clock-face-scheduled-arcs",
@@ -13020,7 +13083,16 @@
     "mind-map"
    ],
    "description": "A left-to-right taxonomy with measured root and category cards, compact leaf pills, and curved parent-child links. Every subtree uses its top-level branch color; terminal root branches are drawn honestly as leaves.",
-   "usageNote": "Use for a classification of four to thirty concepts under two to six root branches over up to four levels, such as a product catalog, content taxonomy or platform service catalog. A branch may be terminal or have descendants; only nodes with children draw category cards. Not for processes, timelines, people org charts, comparisons or yes/no decisions."
+   "usageNote": "Use for a classification of four to thirty concepts under two to six root branches over up to four levels, such as a product catalog, content taxonomy or platform service catalog. A branch may be terminal or have descendants; only nodes with children draw category cards. Not for processes, timelines, people org charts, comparisons or yes/no decisions.",
+   "width": 616,
+   "height": 537,
+   "bytes": 53350,
+   "sha256": "626239afed0ec1804442d12e2ce4e69362618475c0fec8d55e558f8ec63112b1",
+   "thumbWidth": 1200,
+   "thumbHeight": 1046,
+   "svg": "svg/tree-left-right-curved-links-leaf-pills.svg",
+   "thumb": "thumbs/tree-left-right-curved-links-leaf-pills.webp",
+   "reviewed": true
   },
   {
    "id": "tree-objectives-key-results-progress-rows",

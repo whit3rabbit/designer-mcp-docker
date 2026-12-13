@@ -1,0 +1,36 @@
+{
+ "id": "cycle-ring-icon-nodes-outer-labels",
+ "title": "Cycle · ring of icon nodes · clockwise arc arrows · labels outside · optional center",
+ "description": "Three to eight discrete icon badges joined by clockwise arc arrows, with measured radial caption cards and an optional central loop-name pill.",
+ "usageNote": "Use for three to eight stages that repeat in a loop, such as a product or customer lifecycle, a plan-do-check-act loop, a release cycle, or a feedback loop. Not for one-way processes with an end, timelines, comparisons, hierarchies, or funnels. Equal node spacing shows recurrence and sequence, never duration or quantitative shares.",
+ "categories": [
+  "cycle"
+ ],
+ "width": 784,
+ "height": 599,
+ "bytes": 55501,
+ "sha256": "1bef3ad11935787ffd855072d70bcee8829961089709aaae19a700653486d2a6",
+ "thumbWidth": 1200,
+ "thumbHeight": 917,
+ "upstream": {
+  "sha256": "9d0681578ce30b7536d96989427393f21cf5bc544e05460975a9c6eb85fbf1b6",
+  "bytes": 20174,
+  "renderedAt": "2026-12-13T00:50:10.834Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:50:15.075Z",
+  "summary": "Rewrapped five stage captions to break at phrase boundaries with balanced lines; greys moved to the zinc ramp automatically, no colour edits needed.",
+  "changes": {
+   "textLines": 10,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 241779,
+   "docxBytes": 184600,
+   "at": "2026-12-13T14:48:02.767Z"
+  }
+ }
+}
