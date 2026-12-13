@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 20
+   "baked": 21
   },
   {
    "id": "table",
@@ -18,19 +18,19 @@
    "id": "pricing",
    "title": "Pricing",
    "total": 9,
-   "baked": 2
+   "baked": 3
   },
   {
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 11
+   "baked": 12
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 8
+   "baked": 9
   },
   {
    "id": "process",
@@ -48,7 +48,7 @@
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 20
+   "baked": 21
   },
   {
    "id": "flowchart",
@@ -72,13 +72,13 @@
    "id": "tree",
    "title": "Tree",
    "total": 34,
-   "baked": 14
+   "baked": 15
   },
   {
    "id": "mind-map",
    "title": "Mind map",
    "total": 16,
-   "baked": 7
+   "baked": 9
   },
   {
    "id": "pyramid",
@@ -90,13 +90,13 @@
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 12
+   "baked": 13
   },
   {
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 10
+   "baked": 11
   },
   {
    "id": "swot",
@@ -114,7 +114,7 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 14
+   "baked": 15
   },
   {
    "id": "stats",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 13
+   "baked": 14
   }
  ],
  "total": 1073,
- "baked": 193,
+ "baked": 201,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -3349,7 +3349,16 @@
     "comparison"
    ],
    "description": "Equal schematic identity ribbons carry exact before and after counterparts through a supplied reordering, with crossings kept separate.",
-   "usageNote": "Role-title migration, terminology replacement and offer repositioning. Identity correspondence, without quantities, strength or a many-to-one merger."
+   "usageNote": "Role-title migration, terminology replacement and offer repositioning. Identity correspondence, without quantities, strength or a many-to-one merger.",
+   "width": 703,
+   "height": 486,
+   "bytes": 50155,
+   "sha256": "bce160916d3aa539d0ad90683b12d6a88e07ad6bed25671df6a2b74287fe12c8",
+   "thumbWidth": 1200,
+   "thumbHeight": 829,
+   "svg": "svg/comparison-permuted-ribbons-keyed-counterparts.svg",
+   "thumb": "thumbs/comparison-permuted-ribbons-keyed-counterparts.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-perspective-hexagon-carousel",
@@ -3578,7 +3587,16 @@
     "framework"
    ],
    "description": "Two parallel paths leave one source and converge at one outcome. Each passage has its own intermediate concept and two directed linking phrases.",
-   "usageNote": "Use for a four-concept diamond with exactly two routes from source to outcome."
+   "usageNote": "Use for a four-concept diamond with exactly two routes from source to outcome.",
+   "width": 619,
+   "height": 327,
+   "bytes": 49732,
+   "sha256": "2cbd5129fbfa02d2df49021cda3127314e1599000d24ebf14e69b48f58b995c3",
+   "thumbWidth": 1200,
+   "thumbHeight": 634,
+   "svg": "svg/concept-map-parallel-passages.svg",
+   "thumb": "thumbs/concept-map-parallel-passages.webp",
+   "reviewed": true
   },
   {
    "id": "concept-map-predicate-crossing",
@@ -4002,7 +4020,16 @@
     "cycle"
    ],
    "description": "Four to eight outward-facing concave C-shaped arcs interlock around a central open ring like a braided scalloped flower. Every arc crosses over its clockwise neighbor and under its counter-clockwise neighbor in a true cyclic weave with subtle cast-shadow creases at each crossing, holding its bold step numeral inside the scalloped bay. Flanking left and right columns align color-matched icon badges, step pills, titles and descriptions directly across from their bays.",
-   "usageNote": "Use for four to eight recurring stages of a closed cycle where each stage leads into the next and the final stage feeds back into the first: a product growth loop, a continuous improvement cycle, an annual planning rhythm, a customer lifecycle or a research loop. Equal arcs show sequence and recurrence only, never duration, weight or volume. Not for one-way linear steps, branching workflows, fewer than four stages or quantitative comparisons."
+   "usageNote": "Use for four to eight recurring stages of a closed cycle where each stage leads into the next and the final stage feeds back into the first: a product growth loop, a continuous improvement cycle, an annual planning rhythm, a customer lifecycle or a research loop. Equal arcs show sequence and recurrence only, never duration, weight or volume. Not for one-way linear steps, branching workflows, fewer than four stages or quantitative comparisons.",
+   "width": 1012,
+   "height": 511,
+   "bytes": 65321,
+   "sha256": "4bbd3ec58c61412dcf15b90b76cb506eba7077b53e8cbbf9105efcba02d513ac",
+   "thumbWidth": 1200,
+   "thumbHeight": 606,
+   "svg": "svg/cycle-interlaced-s-arcs.svg",
+   "thumb": "thumbs/cycle-interlaced-s-arcs.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-interlinked-rounded-squares",
@@ -6975,7 +7002,16 @@
     "hub-and-spoke"
    ],
    "description": "One measured central icon card between two columns of icon cards, joined by a branching rail on each side. Every card has a title and an independently optional description.",
-   "usageNote": "Use for one product, platform, team or idea and two to eight directly related capabilities, stakeholders or parts. Connections express association without direction or sequence. Choose another design for directed data flow, ordered steps, comparisons or multi-level hierarchies."
+   "usageNote": "Use for one product, platform, team or idea and two to eight directly related capabilities, stakeholders or parts. Connections express association without direction or sequence. Choose another design for directed data flow, ordered steps, comparisons or multi-level hierarchies.",
+   "width": 1004,
+   "height": 433,
+   "bytes": 56424,
+   "sha256": "96d40a853405797102616980463ba87a66e3f60e5b340bf072aab18bde6f61e6",
+   "thumbWidth": 1200,
+   "thumbHeight": 518,
+   "svg": "svg/hub-side-columns-elbow-cards.svg",
+   "thumb": "thumbs/hub-side-columns-elbow-cards.webp",
+   "reviewed": true
   },
   {
    "id": "hub-spiral-hexagon-arms",
@@ -7472,7 +7508,16 @@
     "pricing"
    ],
    "description": "Three open arches nest around each other, with every added scope named inside its crown.",
-   "usageNote": "Cumulative support packages, learning stages or service coverage. Supply inner to outer; every outer scope includes the earlier scopes."
+   "usageNote": "Cumulative support packages, learning stages or service coverage. Supply inner to outer; every outer scope includes the earlier scopes.",
+   "width": 736,
+   "height": 547,
+   "bytes": 205071,
+   "sha256": "7504ecefbe54a01a7ae597f7d4b34996ad7ff1f0500a693b1895da1850469bba",
+   "thumbWidth": 1200,
+   "thumbHeight": 892,
+   "svg": "svg/layers-nested-open-arches-owned-scope-captions.svg",
+   "thumb": "thumbs/layers-nested-open-arches-owned-scope-captions.webp",
+   "reviewed": true
   },
   {
    "id": "layers-offset-cylinder-stack",
@@ -8410,7 +8455,16 @@
     "matrix"
    ],
    "description": "A grid of three to five ordered likelihood rows by three to five ordered impact columns, each cell washed in the tone of its supplied rating from least to most severe. Keyed short-code markers sit in their assessed cells; an optional dashed arrow, straight or bowed around other markers, moves an entry to its expected cell after treatment. A register beside the grid lists every entry with its assessed rating and, when it moves, its residual rating, and a legend keys the ratings and marker kinds.",
-   "usageNote": "Use to show where a set of risks, hazards or issues sits on a likelihood and impact scale and where treatment is expected to move them: programme and project risk registers, operational, security, compliance, supplier, health and safety or financial risk reviews. Ratings are supplied per cell, not computed from position. Not for numeric scatter data, for priority sorting of tasks (use a priority matrix), or for continuous heat values."
+   "usageNote": "Use to show where a set of risks, hazards or issues sits on a likelihood and impact scale and where treatment is expected to move them: programme and project risk registers, operational, security, compliance, supplier, health and safety or financial risk reviews. Ratings are supplied per cell, not computed from position. Not for numeric scatter data, for priority sorting of tasks (use a priority matrix), or for continuous heat values.",
+   "width": 1042,
+   "height": 677,
+   "bytes": 68656,
+   "sha256": "26c83728f59c76a32df6bc6d4b6bfa99e5d9eb2799669e1d80733e7d0f017fff",
+   "thumbWidth": 1200,
+   "thumbHeight": 780,
+   "svg": "svg/matrix-risk-likelihood-impact-graded-cells-keyed-risks.svg",
+   "thumb": "thumbs/matrix-risk-likelihood-impact-graded-cells-keyed-risks.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-scenario-regret-relief",
@@ -8489,7 +8543,16 @@
     "tree"
    ],
    "description": "A left topic fans into three continuous branch fields. Each icon and branch label owns two fitted leaf prongs, keeping the second level part of the branch rather than separate cards.",
-   "usageNote": "Research planning, an operating-model outline or a learning curriculum. The two leaf fields belong explicitly to their branch; repeated terms across branches stay separate and no flow or weights are inferred."
+   "usageNote": "Research planning, an operating-model outline or a learning curriculum. The two leaf fields belong explicitly to their branch; repeated terms across branches stay separate and no flow or weights are inferred.",
+   "width": 586,
+   "height": 515,
+   "bytes": 81557,
+   "sha256": "dc13072573dec4c732d59dcf6d65f1858b825260ee97e3891f33700655ff15ff",
+   "thumbWidth": 1200,
+   "thumbHeight": 1054,
+   "svg": "svg/mind-map-left-root-fan-branches-forked-leaf-fields.svg",
+   "thumb": "thumbs/mind-map-left-root-fan-branches-forked-leaf-fields.webp",
+   "reviewed": true
   },
   {
    "id": "mind-map-radial-curved-branches-leaf-rails",
@@ -10687,7 +10750,16 @@
     "timeline"
    ],
    "description": "A tunnel seen from its mouth in true one-point perspective, lined with three to six consecutive rings, one per phase, each reaching as far into the tunnel as its duration, so equal durations shrink with distance. Every ring steps in at its joint, showing the lining's thickness. Rings already passed are lit in the accent and rings ahead stay dim, split exactly where a marker on the floor shows the elapsed time. The exit at the far end is a bright opening holding the goal and the share of planned time elapsed; numbered labels with leaders name each phase and its duration.",
-   "usageNote": "Use for a plan of three to six consecutive phases with known durations heading toward one goal, where it matters how far along the plan is: a turnaround or restructuring, a platform migration, a recovery program, a product rebuild, a long certification. Depth is planned duration and the lit part is elapsed time, never work completed, effort or confidence. Not for parallel workstreams, dated milestones without durations, cycles or comparisons."
+   "usageNote": "Use for a plan of three to six consecutive phases with known durations heading toward one goal, where it matters how far along the plan is: a turnaround or restructuring, a platform migration, a recovery program, a product rebuild, a long certification. Depth is planned duration and the lit part is elapsed time, never work completed, effort or confidence. Not for parallel workstreams, dated milestones without durations, cycles or comparisons.",
+   "width": 958,
+   "height": 635,
+   "bytes": 174806,
+   "sha256": "c19490a06176af1eeb5f4281e1ba74e33de47deee17d468a732700997732c8b3",
+   "thumbWidth": 1200,
+   "thumbHeight": 795,
+   "svg": "svg/roadmap-perspective-tunnel-phase-rings-exit.svg",
+   "thumb": "thumbs/roadmap-perspective-tunnel-phase-rings-exit.webp",
+   "reviewed": true
   },
   {
    "id": "roadmap-phase-owned-work-prerequisite-map",

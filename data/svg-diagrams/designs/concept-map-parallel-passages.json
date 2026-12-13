@@ -1,0 +1,37 @@
+{
+ "id": "concept-map-parallel-passages",
+ "title": "Concept map · two paths between shared endpoints",
+ "description": "Two parallel paths leave one source and converge at one outcome. Each passage has its own intermediate concept and two directed linking phrases.",
+ "usageNote": "Use for a four-concept diamond with exactly two routes from source to outcome.",
+ "categories": [
+  "mind-map",
+  "framework"
+ ],
+ "width": 619,
+ "height": 327,
+ "bytes": 49732,
+ "sha256": "2cbd5129fbfa02d2df49021cda3127314e1599000d24ebf14e69b48f58b995c3",
+ "thumbWidth": 1200,
+ "thumbHeight": 634,
+ "upstream": {
+  "sha256": "9c8547c1eb8d58de0c72bcf284041bb8a7b3f2ad5f692c05d41365d412a47cf8",
+  "bytes": 12332,
+  "renderedAt": "2026-12-13T00:48:29.811Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:15:51.693Z",
+  "summary": "No wording change needed; moved greys onto the zinc ramp and widened the embedded font, keeping the blue accent and its light tint distinct.",
+  "changes": {
+   "textLines": 0,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 151241,
+   "docxBytes": 105855,
+   "at": "2026-12-13T14:13:54.411Z"
+  }
+ }
+}
