@@ -1,0 +1,37 @@
+{
+ "id": "chart-cascading-buckets-overflow-tiers",
+ "title": "Overflow waterfall · projected buckets on descending shelves · volume to scale · overflow streams as wide as the amount passed on · tier labels on the shelf fronts",
+ "description": "A projected staircase descending left to right with one open, tapered bucket standing on each shelf. A source spout pours the supplied amount into the first bucket; each capped bucket's volume is its capacity on one shared scale, it fills to the lesser of its capacity and what reaches it, and only the excess spills over its lip as a stream, as wide as the amount it carries, into the next bucket. The last, uncapped bucket is sized to the whole inflow and holds whatever remains. Each shelf front names its tier with the amount received, the capacity and whether the flow overflows, ends there or never reaches it.",
+ "usageNote": "Use for amounts paid out in strict priority, each tier filled before the next receives anything: a private-equity distribution waterfall, creditor recovery by seniority, budget priorities funded in order, insurance layers absorbing a loss, cash allocated to reserves before dividends. Amounts share one unit and scale. Not for tiers paid in parallel or pro rata, for running totals that rise and fall (use a bridge waterfall), or for shares of a whole without an order of priority.",
+ "categories": [
+  "chart",
+  "process"
+ ],
+ "width": 986,
+ "height": 757,
+ "bytes": 264186,
+ "sha256": "bdeb42bc5a54ce8b1b1681e3b0d77db3a75e33f3dd11e8b6362330a1b1b7c46c",
+ "thumbWidth": 1200,
+ "thumbHeight": 921,
+ "upstream": {
+  "sha256": "d44def4bb077386bd20eff38d8b268dd6c3f2e09f3044f81a492399095ebc601",
+  "bytes": 233042,
+  "renderedAt": "2026-12-13T00:42:26.890Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:06:17.061Z",
+  "summary": "Moved text and stream blues onto the accent ramp and darkened the four 12px status labels to meet contrast; wording already read well, so no text changed.",
+  "changes": {
+   "textLines": 0,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 426234,
+   "docxBytes": 345492,
+   "at": "2026-12-13T15:04:47.643Z"
+  }
+ }
+}

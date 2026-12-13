@@ -1,0 +1,37 @@
+{
+ "id": "framework-capability-map-domain-columns-graded-tiles",
+ "title": "Capability map · domain columns · graded capability tiles · grade key",
+ "description": "Three to six ordered domain panels side by side, each headed by its name and capability count, holding uniform capability tiles on one pitch, every tile shaded by its supplied grade on an ordered three- or four-step scale, with an optional flag marker and a grade key.",
+ "usageNote": "Suits an enterprise or business capability map graded by maturity, an investment heat map (divest, maintain, invest), a function-by-function readiness or risk rating, or a service catalog marked by coverage: what the organization does, grouped by domain, and how each capability rates. Grades are supplied classifications, not scores; tile position and panel size do not rank capabilities. Not for processes, dependencies between capabilities, or numeric measures.",
+ "categories": [
+  "framework",
+  "architecture"
+ ],
+ "width": 996,
+ "height": 573,
+ "bytes": 65059,
+ "sha256": "da7d5b869584a75d902d7768f8a7cab39cdf3dc96396942d4c61697d486a395d",
+ "thumbWidth": 1200,
+ "thumbHeight": 690,
+ "upstream": {
+  "sha256": "c6709f13e3d85d5a7f2bf51914453cc41b2a9bc712520afbb7b3fe83cf4784f6",
+  "bytes": 32109,
+  "renderedAt": "2026-12-13T00:52:12.751Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:06:50.508Z",
+  "summary": "Subtitle now leads with Example, first domain heading rewrapped to avoid an orphaned word, greys moved to the zinc ramp; the blue maturity scale is untouched.",
+  "changes": {
+   "textLines": 3,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 345479,
+   "docxBytes": 262255,
+   "at": "2026-12-13T15:05:16.910Z"
+  }
+ }
+}

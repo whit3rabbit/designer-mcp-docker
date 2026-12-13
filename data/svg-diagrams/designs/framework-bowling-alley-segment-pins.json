@@ -1,0 +1,37 @@
+{
+ "id": "framework-bowling-alley-segment-pins",
+ "title": "Framework · bowling alley · turned pins in a triangle on a projected lane · head pin the beachhead · won pins fallen, targeted tilting, later standing · knock-on arcs",
+ "description": "A projected bowling lane with gutters and a ball rolling toward a triangle of three to ten turned pins. The head pin is the first segment, the beachhead; the rest fill the rows behind it in order. Each pin's posture shows its state: won pins lie knocked down, targeted pins lean, later pins stand. Supplied knock-on links run as arcs across the lane from one pin to another, and every pin leads to its name and state.",
+ "usageNote": "Use for Moore's bowling alley strategy and any plan that wins one foothold and uses it to take the next: market segments from a beachhead, land-and-expand across departments of one customer, a regional or country rollout, a product line extended to adjacent uses. Pin positions show order only, never size, value or distance; arcs only the supplied knock-on links. Not for quantities, timelines with dates, or more than ten segments.",
+ "categories": [
+  "framework",
+  "process"
+ ],
+ "width": 814,
+ "height": 523,
+ "bytes": 246212,
+ "sha256": "503852b15d0839daa434ec12e11b79ae857cb8dc669ce5bd6bd090ab27819e3a",
+ "thumbWidth": 1200,
+ "thumbHeight": 771,
+ "upstream": {
+  "sha256": "77f03a8368b3c75f9d2859473c7ebffe6c86d8324a4907bf502bd47a2caa9201",
+  "bytes": 209494,
+  "renderedAt": "2026-12-13T00:51:39.092Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:06:54.022Z",
+  "summary": "Subtitle now opens with Example, and the Won and Targeted now state labels moved from the off-ramp blue #184099 to the accent family step #1e40af while the pin scale kept every step.",
+  "changes": {
+   "textLines": 1,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 375006,
+   "docxBytes": 312858,
+   "at": "2026-12-13T15:03:05.648Z"
+  }
+ }
+}

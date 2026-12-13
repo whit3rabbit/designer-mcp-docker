@@ -1,0 +1,37 @@
+{
+ "id": "flowchart-isometric-horizontal-swimlanes-owner-handoffs",
+ "title": "Flowchart · isometric horizontal swimlanes · owner handoffs",
+ "description": "Two to four shallow solid department ribbons retain horizontal swimlane reading. Two to six low task blocks progress left to right through their exact owner rows, joined by visible orthogonal handoff arrows that clear the complete raised silhouettes.",
+ "usageNote": "A compact departmental handoff workflow for order fulfillment, employee onboarding or invoice processing. Two to six supplied consecutive tasks belong to two to four explicitly named departments; returning to a department advances the workflow and does not mean rework. No durations, parallelism, decisions or completion states are inferred.",
+ "categories": [
+  "flowchart",
+  "process"
+ ],
+ "width": 1072,
+ "height": 421,
+ "bytes": 74789,
+ "sha256": "71b5c550b6f58a8c8a84ef497f8c176e8c531d37b430cae89152da2ca10585fa",
+ "thumbWidth": 1200,
+ "thumbHeight": 471,
+ "upstream": {
+  "sha256": "dde1b36163befe2076f154931a0f21426288f80cfd1f49a13333e121b5f9578c",
+  "bytes": 38007,
+  "renderedAt": "2026-12-13T00:51:25.633Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:05:44.145Z",
+  "summary": "Subtitle now leads with Example and names the handoff flow; greys moved to the zinc ramp, isometric blues kept, audit stays clean",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 166305,
+   "docxBytes": 106997,
+   "at": "2026-12-13T15:03:58.971Z"
+  }
+ }
+}

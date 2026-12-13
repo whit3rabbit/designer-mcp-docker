@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 46
+   "baked": 49
   },
   {
    "id": "table",
@@ -24,19 +24,19 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 28
+   "baked": 31
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 20
+   "baked": 21
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 28
+   "baked": 33
   },
   {
    "id": "funnel",
@@ -54,13 +54,13 @@
    "id": "flowchart",
    "title": "Flowchart",
    "total": 11,
-   "baked": 6
+   "baked": 8
   },
   {
    "id": "architecture",
    "title": "Architecture",
    "total": 40,
-   "baked": 29
+   "baked": 30
   },
   {
    "id": "org-chart",
@@ -114,7 +114,7 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 22
+   "baked": 23
   },
   {
    "id": "stats",
@@ -126,13 +126,13 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 30
+   "baked": 32
   },
   {
    "id": "map",
    "title": "Map",
    "total": 24,
-   "baked": 11
+   "baked": 13
   },
   {
    "id": "list",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 30
+   "baked": 32
   }
  ],
  "total": 1073,
- "baked": 333,
+ "baked": 345,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1294,7 +1294,16 @@
     "comparison"
    ],
    "description": "Three to eight levers ranked from the largest measured effect down, each drawn on one row as an object whose length from its zero line is exactly its effect on one shared scale. Incentives are tapered carrot roots with ridged skin running right from the central gutter, their feathery tops growing inside it; penalties and mandates are wooden sticks with bark grain, a knot, a side twig and a cut end running left. Each lever's label sits across the gutter on the empty side, its value at the object's tip, over mirrored axes with matching ticks and a caption naming the measure.",
-   "usageNote": "For comparing the measured effect of incentive levers against penalty or mandate levers on one outcome: adoption drivers in a rollout, behaviour-change or public-health policies, compliance programs, sales-team motivation schemes, customer payment terms. Every effect is positive and shares one unit, with at least one carrot and one stick. Not for judged scores without a measurement, levers that reduced the outcome, unrelated measures, or forces for and against a change (use a force-field design)."
+   "usageNote": "For comparing the measured effect of incentive levers against penalty or mandate levers on one outcome: adoption drivers in a rollout, behaviour-change or public-health policies, compliance programs, sales-team motivation schemes, customer payment terms. Every effect is positive and shares one unit, with at least one carrot and one stick. Not for judged scores without a measurement, levers that reduced the outcome, unrelated measures, or forces for and against a change (use a force-field design).",
+   "width": 784,
+   "height": 561,
+   "bytes": 78654,
+   "sha256": "939be94b1d301557f9e3240bbd24e4fd61b229fad13a5465d92caf075fb0c07b",
+   "thumbWidth": 1200,
+   "thumbHeight": 859,
+   "svg": "svg/chart-carrot-stick-levers.svg",
+   "thumb": "thumbs/chart-carrot-stick-levers.webp",
+   "reviewed": true
   },
   {
    "id": "chart-cascading-buckets-overflow-tiers",
@@ -1304,7 +1313,16 @@
     "process"
    ],
    "description": "A projected staircase descending left to right with one open, tapered bucket standing on each shelf. A source spout pours the supplied amount into the first bucket; each capped bucket's volume is its capacity on one shared scale, it fills to the lesser of its capacity and what reaches it, and only the excess spills over its lip as a stream, as wide as the amount it carries, into the next bucket. The last, uncapped bucket is sized to the whole inflow and holds whatever remains. Each shelf front names its tier with the amount received, the capacity and whether the flow overflows, ends there or never reaches it.",
-   "usageNote": "Use for amounts paid out in strict priority, each tier filled before the next receives anything: a private-equity distribution waterfall, creditor recovery by seniority, budget priorities funded in order, insurance layers absorbing a loss, cash allocated to reserves before dividends. Amounts share one unit and scale. Not for tiers paid in parallel or pro rata, for running totals that rise and fall (use a bridge waterfall), or for shares of a whole without an order of priority."
+   "usageNote": "Use for amounts paid out in strict priority, each tier filled before the next receives anything: a private-equity distribution waterfall, creditor recovery by seniority, budget priorities funded in order, insurance layers absorbing a loss, cash allocated to reserves before dividends. Amounts share one unit and scale. Not for tiers paid in parallel or pro rata, for running totals that rise and fall (use a bridge waterfall), or for shares of a whole without an order of priority.",
+   "width": 986,
+   "height": 757,
+   "bytes": 264186,
+   "sha256": "bdeb42bc5a54ce8b1b1681e3b0d77db3a75e33f3dd11e8b6362330a1b1b7c46c",
+   "thumbWidth": 1200,
+   "thumbHeight": 921,
+   "svg": "svg/chart-cascading-buckets-overflow-tiers.svg",
+   "thumb": "thumbs/chart-cascading-buckets-overflow-tiers.webp",
+   "reviewed": true
   },
   {
    "id": "chart-chocolate-bar-squares-budget-eaten",
@@ -5522,7 +5540,16 @@
     "process"
    ],
    "description": "Four sculpted curved ribbon arrows rising together from a shared vertical trunk anchored on an origin plinth and arching symmetrically outward left and right across two tiers. Lower jets cross cleanly in front of taller inner jets with clipped curved overlap shadows, directional arc sheen, specular rim highlights, and arrowhead numerals, flanked by four color-matched icon-badged callout blocks.",
-   "usageNote": "Use to show one shared source, platform, or initiative diverging simultaneously into four distinct streams, outputs, or strategic directions—such as a core data platform feeding four products, a central campaign driving four channels, or a shared foundation enabling four outcomes. Not for sequential step-by-step timelines, branching decisions, or quantitative charts."
+   "usageNote": "Use to show one shared source, platform, or initiative diverging simultaneously into four distinct streams, outputs, or strategic directions—such as a core data platform feeding four products, a central campaign driving four channels, or a shared foundation enabling four outcomes. Not for sequential step-by-step timelines, branching decisions, or quantitative charts.",
+   "width": 916,
+   "height": 459,
+   "bytes": 57164,
+   "sha256": "22143167ae0508cc9961a0386bfb4bec29cc4a965e4a8ccb57bd4a076fcbbf64",
+   "thumbWidth": 1200,
+   "thumbHeight": 601,
+   "svg": "svg/flow-fountain-jet-arrows.svg",
+   "thumb": "thumbs/flow-fountain-jet-arrows.webp",
+   "reviewed": true
   },
   {
    "id": "flow-garden-hose-kinks-throughput",
@@ -5590,7 +5617,16 @@
     "process"
    ],
    "description": "Two to four shallow solid department ribbons retain horizontal swimlane reading. Two to six low task blocks progress left to right through their exact owner rows, joined by visible orthogonal handoff arrows that clear the complete raised silhouettes.",
-   "usageNote": "A compact departmental handoff workflow for order fulfillment, employee onboarding or invoice processing. Two to six supplied consecutive tasks belong to two to four explicitly named departments; returning to a department advances the workflow and does not mean rework. No durations, parallelism, decisions or completion states are inferred."
+   "usageNote": "A compact departmental handoff workflow for order fulfillment, employee onboarding or invoice processing. Two to six supplied consecutive tasks belong to two to four explicitly named departments; returning to a department advances the workflow and does not mean rework. No durations, parallelism, decisions or completion states are inferred.",
+   "width": 1072,
+   "height": 421,
+   "bytes": 74789,
+   "sha256": "71b5c550b6f58a8c8a84ef497f8c176e8c531d37b430cae89152da2ca10585fa",
+   "thumbWidth": 1200,
+   "thumbHeight": 471,
+   "svg": "svg/flowchart-isometric-horizontal-swimlanes-owner-handoffs.svg",
+   "thumb": "thumbs/flowchart-isometric-horizontal-swimlanes-owner-handoffs.webp",
+   "reviewed": true
   },
   {
    "id": "flowchart-solid-decision-spine-shared-stop-bus",
@@ -5600,7 +5636,16 @@
     "process"
    ],
    "description": "Three measured solid diamonds form one horizontal sequential decision spine. Each continuation leads to the next check while each alternative answer joins one separate stop bus and common terminal.",
-   "usageNote": "Service-intake checks, programme eligibility or hiring qualification where every ordered condition must pass. Exactly three supplied decisions, one completion terminal and one common stop terminal. Not independent parallel checks, inferred outcomes or retry workflows."
+   "usageNote": "Service-intake checks, programme eligibility or hiring qualification where every ordered condition must pass. Exactly three supplied decisions, one completion terminal and one common stop terminal. Not independent parallel checks, inferred outcomes or retry workflows.",
+   "width": 1020,
+   "height": 409,
+   "bytes": 60854,
+   "sha256": "5eb2e520bdce73172086c32fb462e328ca3b535d3a322ffe509d066c11572085",
+   "thumbWidth": 1200,
+   "thumbHeight": 481,
+   "svg": "svg/flowchart-solid-decision-spine-shared-stop-bus.svg",
+   "thumb": "thumbs/flowchart-solid-decision-spine-shared-stop-bus.webp",
+   "reviewed": true
   },
   {
    "id": "flowchart-swimlanes-actor-rows-step-cards",
@@ -5752,7 +5797,16 @@
     "process"
    ],
    "description": "A projected bowling lane with gutters and a ball rolling toward a triangle of three to ten turned pins. The head pin is the first segment, the beachhead; the rest fill the rows behind it in order. Each pin's posture shows its state: won pins lie knocked down, targeted pins lean, later pins stand. Supplied knock-on links run as arcs across the lane from one pin to another, and every pin leads to its name and state.",
-   "usageNote": "Use for Moore's bowling alley strategy and any plan that wins one foothold and uses it to take the next: market segments from a beachhead, land-and-expand across departments of one customer, a regional or country rollout, a product line extended to adjacent uses. Pin positions show order only, never size, value or distance; arcs only the supplied knock-on links. Not for quantities, timelines with dates, or more than ten segments."
+   "usageNote": "Use for Moore's bowling alley strategy and any plan that wins one foothold and uses it to take the next: market segments from a beachhead, land-and-expand across departments of one customer, a regional or country rollout, a product line extended to adjacent uses. Pin positions show order only, never size, value or distance; arcs only the supplied knock-on links. Not for quantities, timelines with dates, or more than ten segments.",
+   "width": 814,
+   "height": 523,
+   "bytes": 246212,
+   "sha256": "503852b15d0839daa434ec12e11b79ae857cb8dc669ce5bd6bd090ab27819e3a",
+   "thumbWidth": 1200,
+   "thumbHeight": 771,
+   "svg": "svg/framework-bowling-alley-segment-pins.svg",
+   "thumb": "thumbs/framework-bowling-alley-segment-pins.webp",
+   "reviewed": true
   },
   {
    "id": "framework-business-model-canvas",
@@ -5771,7 +5825,16 @@
     "architecture"
    ],
    "description": "Three to six ordered domain panels side by side, each headed by its name and capability count, holding uniform capability tiles on one pitch, every tile shaded by its supplied grade on an ordered three- or four-step scale, with an optional flag marker and a grade key.",
-   "usageNote": "Suits an enterprise or business capability map graded by maturity, an investment heat map (divest, maintain, invest), a function-by-function readiness or risk rating, or a service catalog marked by coverage: what the organization does, grouped by domain, and how each capability rates. Grades are supplied classifications, not scores; tile position and panel size do not rank capabilities. Not for processes, dependencies between capabilities, or numeric measures."
+   "usageNote": "Suits an enterprise or business capability map graded by maturity, an investment heat map (divest, maintain, invest), a function-by-function readiness or risk rating, or a service catalog marked by coverage: what the organization does, grouped by domain, and how each capability rates. Grades are supplied classifications, not scores; tile position and panel size do not rank capabilities. Not for processes, dependencies between capabilities, or numeric measures.",
+   "width": 996,
+   "height": 573,
+   "bytes": 65059,
+   "sha256": "da7d5b869584a75d902d7768f8a7cab39cdf3dc96396942d4c61697d486a395d",
+   "thumbWidth": 1200,
+   "thumbHeight": 690,
+   "svg": "svg/framework-capability-map-domain-columns-graded-tiles.svg",
+   "thumb": "thumbs/framework-capability-map-domain-columns-graded-tiles.webp",
+   "reviewed": true
   },
   {
    "id": "framework-categorical-choice-columns-combination-paths",
@@ -8808,7 +8871,16 @@
     "comparison"
    ],
    "description": "Every site has a planned outline and an actual disc on one area scale. A matched ledger shows the exact quantities and signed gap for every site.",
-   "usageNote": "Use for comparable site-level orders, capacity, customers or shipment counts at one to six supplied U.S. coordinates."
+   "usageNote": "Use for comparable site-level orders, capacity, customers or shipment counts at one to six supplied U.S. coordinates.",
+   "width": 856,
+   "height": 619,
+   "bytes": 276988,
+   "sha256": "d303ae189dd0d398e50a963675c22df62bbe344bc1fb77a06bac2b3fe9c7ce05",
+   "thumbWidth": 1200,
+   "thumbHeight": 868,
+   "svg": "svg/map-site-plan-variance-discs.svg",
+   "thumb": "thumbs/map-site-plan-variance-discs.webp",
+   "reviewed": true
   },
   {
    "id": "map-state-territory-reassignment",
@@ -8818,7 +8890,16 @@
     "comparison"
    ],
    "description": "Fixed geographic boundaries compare current and proposed territory membership. Lettered anchors and the transfer ledger link every reassigned state across the pair.",
-   "usageNote": "Use for support, sales, or service coverage plans defined at US state level. Supply exact state codes and membership under both versions; only supplied states enter the reconciliation."
+   "usageNote": "Use for support, sales, or service coverage plans defined at US state level. Supply exact state codes and membership under both versions; only supplied states enter the reconciliation.",
+   "width": 808,
+   "height": 631,
+   "bytes": 242574,
+   "sha256": "772ca8a8d44042ee7734db3045d5e9f952d55138e88c2ff4fdeaec486191c684",
+   "thumbWidth": 1200,
+   "thumbHeight": 937,
+   "svg": "svg/map-state-territory-reassignment.svg",
+   "thumb": "thumbs/map-state-territory-reassignment.webp",
+   "reviewed": true
   },
   {
    "id": "map-team-hours-utc-overlap",
@@ -13139,7 +13220,16 @@
     "timeline"
    ],
    "description": "A minimal horizontal timeline on one shared panel, with measured milestone titles and descriptions above connected markers and optional supplied dates below",
-   "usageNote": "Use for three to eight milestones in time order that need a clean, typographic look, such as a product history, a launch plan, a release schedule, or key dates in a project, with or without dates. Not for comparisons, hierarchies, cycles that repeat, or items with no order in time."
+   "usageNote": "Use for three to eight milestones in time order that need a clean, typographic look, such as a product history, a launch plan, a release schedule, or key dates in a project, with or without dates. Not for comparisons, hierarchies, cycles that repeat, or items with no order in time.",
+   "width": 1124,
+   "height": 261,
+   "bytes": 51876,
+   "sha256": "8423db40feff5dbd1dcc7ddfad9d7a51631e28c6663b73f3ac1175cd6af4a05e",
+   "thumbWidth": 1200,
+   "thumbHeight": 279,
+   "svg": "svg/timeline-horizontal-minimal-markers-text-labels.svg",
+   "thumb": "thumbs/timeline-horizontal-minimal-markers-text-labels.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-isometric-fortnight-calendar-marked-date-tiles",
@@ -13149,7 +13239,16 @@
     "roadmap"
    ],
    "description": "Fourteen low date tiles form a familiar seven-weekday, two-week calendar. One to four equal milestone markers stand on their exact Gregorian dates and connect to short external dated captions; all unmarked days and weekends remain visible.",
-   "usageNote": "A dated fortnight overview for campaign releases, training programmes or office moves. The explicit start must be a real Monday; the frame contains that date and the following thirteen days without snapping. One to four distinct event dates, at most two per week, retain their supplied names and source order. Marker size carries no quantity or duration."
+   "usageNote": "A dated fortnight overview for campaign releases, training programmes or office moves. The explicit start must be a real Monday; the frame contains that date and the following thirteen days without snapping. One to four distinct event dates, at most two per week, retain their supplied names and source order. Marker size carries no quantity or duration.",
+   "width": 766,
+   "height": 447,
+   "bytes": 117662,
+   "sha256": "ee7fbc8f08b06110e81bbf50c178739b7f8950daacf55f81942defa3a961e6b1",
+   "thumbWidth": 1200,
+   "thumbHeight": 700,
+   "svg": "svg/timeline-isometric-fortnight-calendar-marked-date-tiles.svg",
+   "thumb": "thumbs/timeline-isometric-fortnight-calendar-marked-date-tiles.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-isometric-value-height-duration-slabs-milestone-flags",
@@ -13158,7 +13257,16 @@
     "timeline"
    ],
    "description": "Two to five projected slabs stand end to end on one gently receding plinth, each slab's length exactly proportional to its phase's duration in years and its height exactly proportional to the phase's value of one shared measure from a common zero; each phase's value and name hang below the plinth, the plinth's front carries a tick and year at every phase boundary, two to seven milestones stand as flags on the slab tops at their exact years, and a key names what height and length show.",
-   "usageNote": "Use for a growth story told in consecutive multi-year phases where each phase has one supplied value of a shared measure, such as headcount or revenue by company era, users by product stage, population by city period or budget by programme phase, with a few dated milestones. Not when phases lack values, overlap, or need month-level dates, nor for several measures per phase or more than a handful of milestones."
+   "usageNote": "Use for a growth story told in consecutive multi-year phases where each phase has one supplied value of a shared measure, such as headcount or revenue by company era, users by product stage, population by city period or budget by programme phase, with a few dated milestones. Not when phases lack values, overlap, or need month-level dates, nor for several measures per phase or more than a handful of milestones.",
+   "width": 856,
+   "height": 637,
+   "bytes": 73281,
+   "sha256": "4e1f04206ad045aa356467310752f0a9df16091c3067bc25a946549161550ac0",
+   "thumbWidth": 1200,
+   "thumbHeight": 893,
+   "svg": "svg/timeline-isometric-value-height-duration-slabs-milestone-flags.svg",
+   "thumb": "thumbs/timeline-isometric-value-height-duration-slabs-milestone-flags.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-paired-rails-shared-milestone-bridges",

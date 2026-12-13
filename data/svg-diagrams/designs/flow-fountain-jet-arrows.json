@@ -1,0 +1,37 @@
+{
+ "id": "flow-fountain-jet-arrows",
+ "title": "Flow · fountain jet of four diverging curved arrows · shared origin plinth · flanking badged callouts",
+ "description": "Four sculpted curved ribbon arrows rising together from a shared vertical trunk anchored on an origin plinth and arching symmetrically outward left and right across two tiers. Lower jets cross cleanly in front of taller inner jets with clipped curved overlap shadows, directional arc sheen, specular rim highlights, and arrowhead numerals, flanked by four color-matched icon-badged callout blocks.",
+ "usageNote": "Use to show one shared source, platform, or initiative diverging simultaneously into four distinct streams, outputs, or strategic directions—such as a core data platform feeding four products, a central campaign driving four channels, or a shared foundation enabling four outcomes. Not for sequential step-by-step timelines, branching decisions, or quantitative charts.",
+ "categories": [
+  "hub-and-spoke",
+  "process"
+ ],
+ "width": 916,
+ "height": 459,
+ "bytes": 57164,
+ "sha256": "22143167ae0508cc9961a0386bfb4bec29cc4a965e4a8ccb57bd4a076fcbbf64",
+ "thumbWidth": 1200,
+ "thumbHeight": 601,
+ "upstream": {
+  "sha256": "d65e4a24bc0fe7d197745ed1d328112abbfe85b2e2bad0bdcec231a2c2ab9e61",
+  "bytes": 26943,
+  "renderedAt": "2026-12-13T00:51:21.383Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:05:55.940Z",
+  "summary": "Dropped the parenthetical hedge from the heading, marked the subtitle as example data, rebalanced three callout paragraphs to remove orphaned last words, and darkened the 01 and 02 arrowhead numerals to meet contrast.",
+  "changes": {
+   "textLines": 9,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 315062,
+   "docxBytes": 258663,
+   "at": "2026-12-13T15:04:09.365Z"
+  }
+ }
+}

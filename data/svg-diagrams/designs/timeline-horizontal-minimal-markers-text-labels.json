@@ -1,0 +1,36 @@
+{
+ "id": "timeline-horizontal-minimal-markers-text-labels",
+ "title": "Timeline · horizontal line · markers · labels above and dates below",
+ "description": "A minimal horizontal timeline on one shared panel, with measured milestone titles and descriptions above connected markers and optional supplied dates below",
+ "usageNote": "Use for three to eight milestones in time order that need a clean, typographic look, such as a product history, a launch plan, a release schedule, or key dates in a project, with or without dates. Not for comparisons, hierarchies, cycles that repeat, or items with no order in time.",
+ "categories": [
+  "timeline"
+ ],
+ "width": 1124,
+ "height": 261,
+ "bytes": 51876,
+ "sha256": "8423db40feff5dbd1dcc7ddfad9d7a51631e28c6663b73f3ac1175cd6af4a05e",
+ "thumbWidth": 1200,
+ "thumbHeight": 279,
+ "upstream": {
+  "sha256": "e1504773b89ab8d524198979ca9341da775ee6bb7fae2aa8879319690ce45762",
+  "bytes": 21084,
+  "renderedAt": "2026-12-13T01:13:20.990Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:05:57.088Z",
+  "summary": "Rebalanced two orphaned description lines, moved the year labels from the near-miss blue 184099 to the accent-family 1e40af, and let the greys move to zinc; wording otherwise kept",
+  "changes": {
+   "textLines": 4,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 171648,
+   "docxBytes": 124152,
+   "at": "2026-12-13T15:01:35.444Z"
+  }
+ }
+}

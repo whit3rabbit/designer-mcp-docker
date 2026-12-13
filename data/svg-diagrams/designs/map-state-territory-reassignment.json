@@ -1,0 +1,37 @@
+{
+ "id": "map-state-territory-reassignment",
+ "title": "Territory reassignment · matched state maps · transfer ledger",
+ "description": "Fixed geographic boundaries compare current and proposed territory membership. Lettered anchors and the transfer ledger link every reassigned state across the pair.",
+ "usageNote": "Use for support, sales, or service coverage plans defined at US state level. Supply exact state codes and membership under both versions; only supplied states enter the reconciliation.",
+ "categories": [
+  "map",
+  "comparison"
+ ],
+ "width": 808,
+ "height": 631,
+ "bytes": 242574,
+ "sha256": "772ca8a8d44042ee7734db3045d5e9f952d55138e88c2ff4fdeaec486191c684",
+ "thumbWidth": 1200,
+ "thumbHeight": 937,
+ "upstream": {
+  "sha256": "8ca51323163c4490d2d5ed07e1c8039254e8b3b03b2b9c83d05b6a43ff3d2244",
+  "bytes": 210644,
+  "renderedAt": "2026-12-13T00:59:24.247Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:05:52.437Z",
+  "summary": "Subtitle now opens with Example instead of Illustrative, the reassigned-areas stat was rewrapped to avoid an orphaned word, and greys moved onto the zinc ramp.",
+  "changes": {
+   "textLines": 3,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 278892,
+   "docxBytes": 221637,
+   "at": "2026-12-13T15:04:07.109Z"
+  }
+ }
+}

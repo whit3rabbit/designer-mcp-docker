@@ -1,0 +1,37 @@
+{
+ "id": "flowchart-solid-decision-spine-shared-stop-bus",
+ "title": "Flowchart · solid decision spine · shared stop bus",
+ "description": "Three measured solid diamonds form one horizontal sequential decision spine. Each continuation leads to the next check while each alternative answer joins one separate stop bus and common terminal.",
+ "usageNote": "Service-intake checks, programme eligibility or hiring qualification where every ordered condition must pass. Exactly three supplied decisions, one completion terminal and one common stop terminal. Not independent parallel checks, inferred outcomes or retry workflows.",
+ "categories": [
+  "flowchart",
+  "process"
+ ],
+ "width": 1020,
+ "height": 409,
+ "bytes": 60854,
+ "sha256": "5eb2e520bdce73172086c32fb462e328ca3b535d3a322ffe509d066c11572085",
+ "thumbWidth": 1200,
+ "thumbHeight": 481,
+ "upstream": {
+  "sha256": "e2a2d8ff93cba37fe1600c24ace70436c41e0ee1d5f9548629f286eec40d80f3",
+  "bytes": 24928,
+  "renderedAt": "2026-12-13T00:51:27.509Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:05:45.003Z",
+  "summary": "Subtitle now opens with Example per the example-data rule, and greys moved onto the zinc ramp; the five-step blue scale and all labels were already clean so they stay.",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 171475,
+   "docxBytes": 120991,
+   "at": "2026-12-13T15:04:01.448Z"
+  }
+ }
+}
