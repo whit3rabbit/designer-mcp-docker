@@ -1,0 +1,37 @@
+{
+ "id": "framework-meshing-gear-train",
+ "title": "Framework · central hub gear with a labelled collar · three to six driver gears meshing with it tooth in gap · involute teeth, recessed web and visible thickness · icon hub on each driver · side labels with leaders",
+ "description": "A large hub gear whose collar holds the central goal's icon and title, surrounded by three to six equal driver gears. Every driver sits with its pitch circle exactly tangent to the hub's, rotated so its tooth gap receives a hub tooth, and the drivers stand clear of each other. Each gear has involute tooth flanks, a raised rim around a recessed web, visible thickness and an icon badge on its boss; leaders run from each driver to its title and description in a column on its side.",
+ "usageNote": "Use for the drivers of one central outcome that each engage it directly: levers of customer retention, capabilities behind a product launch, programs moving a sustainability goal, functions sustaining operational excellence. Drivers read left column top to bottom, then right column top to bottom; position implies no rank or sequence. Drivers mesh only with the hub, never with each other. Gear sizes are schematic: the hub is larger because it is the center, and equal drivers imply no equal weight. Not for sequential processes, chains where each driver turns the next, or quantities.",
+ "categories": [
+  "framework",
+  "hub-and-spoke"
+ ],
+ "width": 936,
+ "height": 530,
+ "bytes": 109536,
+ "sha256": "88918ba90e407affc9a22a19e9cf2c55ad39bb8653480d144c64d2c53ab7c4d8",
+ "thumbWidth": 1200,
+ "thumbHeight": 679,
+ "upstream": {
+  "sha256": "69bb6d8af646bdd0376cff4de875966f5c01c180ce03e8cc56b797fc0f9b7e37",
+  "bytes": 72764,
+  "renderedAt": "2026-12-13T00:53:22.165Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:25:01.861Z",
+  "summary": "Rebalanced the Community description so no line ends in a single orphaned word; audit was already clean and greys moved onto the zinc ramp automatically.",
+  "changes": {
+   "textLines": 3,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 492883,
+   "docxBytes": 439024,
+   "at": "2026-12-13T16:22:37.128Z"
+  }
+ }
+}

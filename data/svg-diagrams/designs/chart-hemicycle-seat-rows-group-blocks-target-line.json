@@ -1,0 +1,36 @@
+{
+ "id": "chart-hemicycle-seat-rows-group-blocks-target-line",
+ "title": "Chart · hemicycle · one dot per unit in semicircular rows · contiguous group blocks · optional target line",
+ "description": "Every unit of one complete whole is an equal dot in concentric semicircular rows. Groups fill the arc from left to right in supplied order, so each forms one wedge-like block; the total and its name sit in the hole, and a side key gives each group's exact count and rounded share. An optional dashed line marks a supplied target count between the exact seats it separates.",
+ "usageNote": "Use for a countable whole of ten to two hundred units split into two to eight groups, where reading the blocks against each other and against a threshold matters: a board or council vote against a majority, committee or panel composition, a workforce by role, survey responses by answer, customers by plan. Unlike a donut, each dot is one countable unit; unlike a waffle, the arc reads as a chamber and the target line shows whether the leading groups reach it. Not for fractional amounts, more than two hundred units, measurements without a countable unit or incomplete wholes.",
+ "categories": [
+  "chart"
+ ],
+ "width": 548,
+ "height": 391,
+ "bytes": 57640,
+ "sha256": "3e93a71d59023a314a6e3d1cf7d8fbfdc0ed677fc30272bb846013a382a39b58",
+ "thumbWidth": 1200,
+ "thumbHeight": 856,
+ "upstream": {
+  "sha256": "9f6d74eaf5068e357eea440f491313a60f705df7da74dca72f8ecbeb2a1e42e1",
+  "bytes": 27328,
+  "renderedAt": "2026-12-13T00:43:30.222Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:27:14.514Z",
+  "summary": "Subtitle now marks the data as an example and states the pass threshold in plain words; greys moved to the zinc ramp.",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 252520,
+   "docxBytes": 205549,
+   "at": "2026-12-13T16:21:54.011Z"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "chart-high-jump-raising-bar",
+ "title": "Chart · high-jump stands in a row on a shared plinth · striped crossbar at each period's standard on graduated uprights · flight arc peaking at the actual result over or under the bar",
+ "description": "A row of projected high-jump stands on one plinth, one per period, left to right. Each stand's square uprights carry graduations of one shared value scale, labelled beside the first stand, and a striped round crossbar rests on pegs at that period's standard. A dashed flight arc crosses the stand from front to back and peaks at the period's actual result, passing over a bar it cleared and under one it missed, with the exact clearance as a vertical gap. Period labels sit on the plinth's front wall; under each stand a column gives the result, the standard and the derived margin. A key names the bar and the result.",
+ "usageNote": "Use for a standard that is reset each period against an actual result in the same unit, where higher is better: a hiring bar against candidate scores, a minimum quality score against the audit result, a sales threshold against bookings, a pass mark against average exam scores. Three to six periods, oldest first. Not for lower-is-better measures, several measures at once, targets without results, or long series (use a line chart).",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 882,
+ "height": 565,
+ "bytes": 273487,
+ "sha256": "6f4d59eb49203a70c1621cc7d5a2528d87e46079f184a196ec38a90dcb5a9808",
+ "thumbWidth": 1200,
+ "thumbHeight": 769,
+ "upstream": {
+  "sha256": "ca2f615f48daee37066a61d00ea9c8acdafd94a853f46d17a4e3290713de540e",
+  "bytes": 241171,
+  "renderedAt": "2026-12-13T00:43:31.450Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:25:13.074Z",
+  "summary": "Moved the near-miss accent blue #184099 on the cleared and missed margin labels to the accent family step #1e40af; wording already consistent so text is unchanged.",
+  "changes": {
+   "textLines": 0,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 217781,
+   "docxBytes": 143643,
+   "at": "2026-12-13T16:23:11.907Z"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "framework-origami-boat-facets",
+ "title": "Framework · folded paper boat in projected view · four lit facets, one per part · pond with ripples and strip reflection · numbered leaders on both sides",
+ "description": "A paper boat built from its real fold geometry and seen from slightly above: a creased sail rising from inside the hull, the near hull wall folded into a bow flap, a stern flap and a base meeting at mid-ship, and the far wall's inside showing over the gunwale, every facet shaded by one light. It floats on an elliptical pond whose surface cuts the hull, with ripple rings and a reflection of the hull broken into thinning strips. Exactly four parts each own one facet carrying its icon badge; a leader runs from it to a numbered entry with title and description, two on each side.",
+ "usageNote": "Use for the four parts of something being launched: what a product launch needs, the pillars of a new venture, the elements of a change program, what a new team sets sail with. The sail holds what drives it and the hull's base what everything rests on; the flaps hold the two parts between. Facet sizes come from the fold, are schematic and imply no weight. Not for quantities, processes, rankings, or anything but exactly four parts.",
+ "categories": [
+  "framework"
+ ],
+ "width": 1144,
+ "height": 497,
+ "bytes": 63969,
+ "sha256": "8ad60609f2bd413c3bd7fefdc170976258408f573af8be80ff31e7f46f490b29",
+ "thumbWidth": 1200,
+ "thumbHeight": 521,
+ "upstream": {
+  "sha256": "6a5efa31e447f81f403a119b9318f8a365492577c95653443353899d889b4946",
+  "bytes": 32716,
+  "renderedAt": "2026-12-13T00:53:26.605Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:27:10.015Z",
+  "summary": "Rewrapped the first entry description into three balanced noun-phrase lines ending the orphaned word one, and let the automatic zinc grey move settle the hull, badges and text",
+  "changes": {
+   "textLines": 3,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 292718,
+   "docxBytes": 237012,
+   "at": "2026-12-13T16:23:03.521Z"
+  }
+ }
+}

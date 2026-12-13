@@ -1,0 +1,37 @@
+{
+ "id": "framework-jigsaw-puzzle-cube",
+ "title": "Framework · isometric puzzle cube · three faces, one per group · four interlocking jigsaw pieces per face, tabs folding across the cube's edges · leadered labels in two columns · face captions",
+ "description": "One isometric cube whose three visible faces each stand for one group, colored by group and shaded by the shared light. Every face is cut into four jigsaw pieces whose tabs and sockets lock exactly, both within a face and across the cube's edges, where a tab folds over onto the neighbouring face. Each piece is one component: a leader runs from a marker on the piece to its title and description in a column on either side, and each face carries its group's caption.",
+ "usageNote": "Use for one whole made of three groups of four parts that fit together: the people, process and technology of an operating model, the layers of a product offering, the pillars of a strategy, the subject areas of a curriculum. Needs exactly three groups with exactly four components each. Equal pieces carry no size or weight; piece position and which neighbours lock imply no rank, sequence or dependency. Not for quantities, ordered steps, rankings or groups of unequal size.",
+ "categories": [
+  "framework",
+  "list"
+ ],
+ "width": 980,
+ "height": 663,
+ "bytes": 322453,
+ "sha256": "62ebd480eb5bd5c26f92056947ae78b35aed313a6fec08b4bb3e1843daf92e5c",
+ "thumbWidth": 1200,
+ "thumbHeight": 812,
+ "upstream": {
+  "sha256": "bfb405e854f9145893b06d720b8fecaa7b8634c25cbbe7e743bb00fce3f5e5c6",
+  "bytes": 288708,
+  "renderedAt": "2026-12-13T00:53:12.503Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:23:41.950Z",
+  "summary": "Led the subtitle with Example, fixed the orphaned word and rebalanced three description wraps, and moved the near-miss fold-tab blue #245cd6 to the canonical darker accent #1d4ed8; audit stays clean.",
+  "changes": {
+   "textLines": 9,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 515535,
+   "docxBytes": 445618,
+   "at": "2026-12-13T16:13:45.620Z"
+  }
+ }
+}

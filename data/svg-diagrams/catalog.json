@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 106
+   "baked": 108
   },
   {
    "id": "table",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 86
+   "baked": 88
   },
   {
    "id": "funnel",
@@ -108,13 +108,13 @@
    "id": "venn",
    "title": "Venn",
    "total": 9,
-   "baked": 6
+   "baked": 7
   },
   {
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 33
+   "baked": 34
   },
   {
    "id": "stats",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 79
+   "baked": 82
   },
   {
    "id": "map",
@@ -138,7 +138,7 @@
    "id": "list",
    "title": "List",
    "total": 32,
-   "baked": 25
+   "baked": 26
   },
   {
    "id": "cards",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 78
+   "baked": 82
   }
  ],
  "total": 1073,
- "baked": 535,
+ "baked": 544,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -2155,7 +2155,16 @@
     "process"
    ],
    "description": "Three to six drawn plants stand in a row on a solid soil slab cut open at the front. Each plant's height above the ground line is its stage's result and its taproot reaches down into the cut face to the stage's investment, both on one value scale read on one axis whose zero is the ground. Leaves and lateral roots grow with each measure, each tip carries its exact value tag, and a card under each plant holds the stage label, title and description.",
-   "usageNote": "Use for three to six ordered stages where a visible result rests on a hidden investment: startup revenue on capital invested, customer spend on marketing spend, billable hours on training hours. Both measures share one unit. Even spacing shows order only. Not for unvalued steps, negative values, measures in different units or more than two measures."
+   "usageNote": "Use for three to six ordered stages where a visible result rests on a hidden investment: startup revenue on capital invested, customer spend on marketing spend, billable hours on training hours. Both measures share one unit. Even spacing shows order only. Not for unvalued steps, negative values, measures in different units or more than two measures.",
+   "width": 896,
+   "height": 657,
+   "bytes": 85302,
+   "sha256": "a15d724f62b0385e88db75db9a0a7ede68dc29c7fbbec47af66ef9b211f45603",
+   "thumbWidth": 1200,
+   "thumbHeight": 880,
+   "svg": "svg/chart-growth-plants-root-depth-cutaway.svg",
+   "thumb": "thumbs/chart-growth-plants-root-depth-cutaway.webp",
+   "reviewed": true
   },
   {
    "id": "chart-growth-rings-cumulative-totals-cut-scale",
@@ -2210,7 +2219,16 @@
     "chart"
    ],
    "description": "Every unit of one complete whole is an equal dot in concentric semicircular rows. Groups fill the arc from left to right in supplied order, so each forms one wedge-like block; the total and its name sit in the hole, and a side key gives each group's exact count and rounded share. An optional dashed line marks a supplied target count between the exact seats it separates.",
-   "usageNote": "Use for a countable whole of ten to two hundred units split into two to eight groups, where reading the blocks against each other and against a threshold matters: a board or council vote against a majority, committee or panel composition, a workforce by role, survey responses by answer, customers by plan. Unlike a donut, each dot is one countable unit; unlike a waffle, the arc reads as a chamber and the target line shows whether the leading groups reach it. Not for fractional amounts, more than two hundred units, measurements without a countable unit or incomplete wholes."
+   "usageNote": "Use for a countable whole of ten to two hundred units split into two to eight groups, where reading the blocks against each other and against a threshold matters: a board or council vote against a majority, committee or panel composition, a workforce by role, survey responses by answer, customers by plan. Unlike a donut, each dot is one countable unit; unlike a waffle, the arc reads as a chamber and the target line shows whether the leading groups reach it. Not for fractional amounts, more than two hundred units, measurements without a countable unit or incomplete wholes.",
+   "width": 548,
+   "height": 391,
+   "bytes": 57640,
+   "sha256": "3e93a71d59023a314a6e3d1cf7d8fbfdc0ed677fc30272bb846013a382a39b58",
+   "thumbWidth": 1200,
+   "thumbHeight": 856,
+   "svg": "svg/chart-hemicycle-seat-rows-group-blocks-target-line.svg",
+   "thumb": "thumbs/chart-hemicycle-seat-rows-group-blocks-target-line.webp",
+   "reviewed": true
   },
   {
    "id": "chart-hierarchical-donut-breakdown",
@@ -2230,7 +2248,16 @@
     "comparison"
    ],
    "description": "A row of projected high-jump stands on one plinth, one per period, left to right. Each stand's square uprights carry graduations of one shared value scale, labelled beside the first stand, and a striped round crossbar rests on pegs at that period's standard. A dashed flight arc crosses the stand from front to back and peaks at the period's actual result, passing over a bar it cleared and under one it missed, with the exact clearance as a vertical gap. Period labels sit on the plinth's front wall; under each stand a column gives the result, the standard and the derived margin. A key names the bar and the result.",
-   "usageNote": "Use for a standard that is reset each period against an actual result in the same unit, where higher is better: a hiring bar against candidate scores, a minimum quality score against the audit result, a sales threshold against bookings, a pass mark against average exam scores. Three to six periods, oldest first. Not for lower-is-better measures, several measures at once, targets without results, or long series (use a line chart)."
+   "usageNote": "Use for a standard that is reset each period against an actual result in the same unit, where higher is better: a hiring bar against candidate scores, a minimum quality score against the audit result, a sales threshold against bookings, a pass mark against average exam scores. Three to six periods, oldest first. Not for lower-is-better measures, several measures at once, targets without results, or long series (use a line chart).",
+   "width": 882,
+   "height": 565,
+   "bytes": 273487,
+   "sha256": "6f4d59eb49203a70c1621cc7d5a2528d87e46079f184a196ec38a90dcb5a9808",
+   "thumbWidth": 1200,
+   "thumbHeight": 769,
+   "svg": "svg/chart-high-jump-raising-bar.svg",
+   "thumb": "thumbs/chart-high-jump-raising-bar.webp",
+   "reviewed": true
   },
   {
    "id": "chart-hourglass-remaining-spent-strata",
@@ -7057,7 +7084,16 @@
     "list"
    ],
    "description": "One isometric cube whose three visible faces each stand for one group, colored by group and shaded by the shared light. Every face is cut into four jigsaw pieces whose tabs and sockets lock exactly, both within a face and across the cube's edges, where a tab folds over onto the neighbouring face. Each piece is one component: a leader runs from a marker on the piece to its title and description in a column on either side, and each face carries its group's caption.",
-   "usageNote": "Use for one whole made of three groups of four parts that fit together: the people, process and technology of an operating model, the layers of a product offering, the pillars of a strategy, the subject areas of a curriculum. Needs exactly three groups with exactly four components each. Equal pieces carry no size or weight; piece position and which neighbours lock imply no rank, sequence or dependency. Not for quantities, ordered steps, rankings or groups of unequal size."
+   "usageNote": "Use for one whole made of three groups of four parts that fit together: the people, process and technology of an operating model, the layers of a product offering, the pillars of a strategy, the subject areas of a curriculum. Needs exactly three groups with exactly four components each. Equal pieces carry no size or weight; piece position and which neighbours lock imply no rank, sequence or dependency. Not for quantities, ordered steps, rankings or groups of unequal size.",
+   "width": 980,
+   "height": 663,
+   "bytes": 322453,
+   "sha256": "62ebd480eb5bd5c26f92056947ae78b35aed313a6fec08b4bb3e1843daf92e5c",
+   "thumbWidth": 1200,
+   "thumbHeight": 812,
+   "svg": "svg/framework-jigsaw-puzzle-cube.svg",
+   "thumb": "thumbs/framework-jigsaw-puzzle-cube.webp",
+   "reviewed": true
   },
   {
    "id": "framework-johari-window-sliding-mullions",
@@ -7209,7 +7245,16 @@
     "hub-and-spoke"
    ],
    "description": "A large hub gear whose collar holds the central goal's icon and title, surrounded by three to six equal driver gears. Every driver sits with its pitch circle exactly tangent to the hub's, rotated so its tooth gap receives a hub tooth, and the drivers stand clear of each other. Each gear has involute tooth flanks, a raised rim around a recessed web, visible thickness and an icon badge on its boss; leaders run from each driver to its title and description in a column on its side.",
-   "usageNote": "Use for the drivers of one central outcome that each engage it directly: levers of customer retention, capabilities behind a product launch, programs moving a sustainability goal, functions sustaining operational excellence. Drivers read left column top to bottom, then right column top to bottom; position implies no rank or sequence. Drivers mesh only with the hub, never with each other. Gear sizes are schematic: the hub is larger because it is the center, and equal drivers imply no equal weight. Not for sequential processes, chains where each driver turns the next, or quantities."
+   "usageNote": "Use for the drivers of one central outcome that each engage it directly: levers of customer retention, capabilities behind a product launch, programs moving a sustainability goal, functions sustaining operational excellence. Drivers read left column top to bottom, then right column top to bottom; position implies no rank or sequence. Drivers mesh only with the hub, never with each other. Gear sizes are schematic: the hub is larger because it is the center, and equal drivers imply no equal weight. Not for sequential processes, chains where each driver turns the next, or quantities.",
+   "width": 936,
+   "height": 530,
+   "bytes": 109536,
+   "sha256": "88918ba90e407affc9a22a19e9cf2c55ad39bb8653480d144c64d2c53ab7c4d8",
+   "thumbWidth": 1200,
+   "thumbHeight": 679,
+   "svg": "svg/framework-meshing-gear-train.svg",
+   "thumb": "thumbs/framework-meshing-gear-train.webp",
+   "reviewed": true
   },
   {
    "id": "framework-multitool-blades-adoption-angles",
@@ -7237,7 +7282,16 @@
     "framework"
    ],
    "description": "Two separately named perspectives form opposing segmented fans around one shared subject.",
-   "usageNote": "Use for offer demand and supply, decision benefits and costs, or programme enablers and outcomes. The two perspectives have independent membership; sectors encode no amount or ranking."
+   "usageNote": "Use for offer demand and supply, decision benefits and costs, or programme enablers and outcomes. The two perspectives have independent membership; sectors encode no amount or ranking.",
+   "width": 540,
+   "height": 630,
+   "bytes": 48950,
+   "sha256": "9998b9fb4891924509ac7d1977620d4f099feff1a2a1f5b209f99681f5e28f0c",
+   "thumbWidth": 1200,
+   "thumbHeight": 1400,
+   "svg": "svg/framework-opposed-fans-shared-core.svg",
+   "thumb": "thumbs/framework-opposed-fans-shared-core.webp",
+   "reviewed": true
   },
   {
    "id": "framework-origami-boat-facets",
@@ -7246,7 +7300,16 @@
     "framework"
    ],
    "description": "A paper boat built from its real fold geometry and seen from slightly above: a creased sail rising from inside the hull, the near hull wall folded into a bow flap, a stern flap and a base meeting at mid-ship, and the far wall's inside showing over the gunwale, every facet shaded by one light. It floats on an elliptical pond whose surface cuts the hull, with ripple rings and a reflection of the hull broken into thinning strips. Exactly four parts each own one facet carrying its icon badge; a leader runs from it to a numbered entry with title and description, two on each side.",
-   "usageNote": "Use for the four parts of something being launched: what a product launch needs, the pillars of a new venture, the elements of a change program, what a new team sets sail with. The sail holds what drives it and the hull's base what everything rests on; the flaps hold the two parts between. Facet sizes come from the fold, are schematic and imply no weight. Not for quantities, processes, rankings, or anything but exactly four parts."
+   "usageNote": "Use for the four parts of something being launched: what a product launch needs, the pillars of a new venture, the elements of a change program, what a new team sets sail with. The sail holds what drives it and the hull's base what everything rests on; the flaps hold the two parts between. Facet sizes come from the fold, are schematic and imply no weight. Not for quantities, processes, rankings, or anything but exactly four parts.",
+   "width": 1144,
+   "height": 497,
+   "bytes": 63969,
+   "sha256": "8ad60609f2bd413c3bd7fefdc170976258408f573af8be80ff31e7f46f490b29",
+   "thumbWidth": 1200,
+   "thumbHeight": 521,
+   "svg": "svg/framework-origami-boat-facets.svg",
+   "thumb": "thumbs/framework-origami-boat-facets.webp",
+   "reviewed": true
   },
   {
    "id": "framework-origami-folded-star",
@@ -11622,7 +11685,16 @@
     "process"
    ],
    "description": "Four to six sequential steps form an articulated bicycle chain weaving in a three-tier S-wave from left to right. Consecutive circular sprocket heads are joined by smooth concave waisted link plates built from exact externally tangent arcs with stamped inner chamfers and layered overlap at each shared joint. Each sprocket carries a recessed disc with a circular icon badge; step number, label and optional description sit in the open bay beside each sprocket.",
-   "usageNote": "Use for a sequential operational process where every step physically couples to the next: supply chain fulfillment, incident response, software delivery, manufacturing assembly, or customer onboarding. Sprockets and link pitches are equal and schematic; not for step volumes, durations, branching decisions, or return loops."
+   "usageNote": "Use for a sequential operational process where every step physically couples to the next: supply chain fulfillment, incident response, software delivery, manufacturing assembly, or customer onboarding. Sprockets and link pitches are equal and schematic; not for step volumes, durations, branching decisions, or return loops.",
+   "width": 1070,
+   "height": 633,
+   "bytes": 61126,
+   "sha256": "5cae681bb2542bf64d3ea289a477002234f21710126a58db18357aff50f2b20f",
+   "thumbWidth": 1200,
+   "thumbHeight": 710,
+   "svg": "svg/process-bike-chain-links.svg",
+   "thumb": "thumbs/process-bike-chain-links.webp",
+   "reviewed": true
   },
   {
    "id": "process-bottleneck-narrow-throat",
@@ -15256,7 +15328,16 @@
     "comparison"
    ],
    "description": "Two matched Venn panels share one circle-area scale. An exclusive ledger reconciles gains and losses in the single-channel, shared, and uncovered populations.",
-   "usageNote": "Use for a fixed population covered by two channels, teams, or policy scopes under two measured plans. The panels compare counts across conditions."
+   "usageNote": "Use for a fixed population covered by two channels, teams, or policy scopes under two measured plans. The panels compare counts across conditions.",
+   "width": 646,
+   "height": 607,
+   "bytes": 56072,
+   "sha256": "30f8f2857a12330d186310c8e62c1d0a910244396c660a3da79a1b2ed84d136b",
+   "thumbWidth": 1200,
+   "thumbHeight": 1127,
+   "svg": "svg/venn-paired-coverage-reconciliation.svg",
+   "thumb": "thumbs/venn-paired-coverage-reconciliation.webp",
+   "reviewed": true
   },
   {
    "id": "venn-solid-parent-capsule-disjoint-child-membership-fields",
