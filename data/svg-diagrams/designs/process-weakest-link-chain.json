@@ -1,0 +1,37 @@
+{
+ "id": "process-weakest-link-chain",
+ "title": "Weakest link · interlocked chain · link thickness to scale · thinnest link marked",
+ "description": "A chain of interlocked links, one per stage, each drawn as thick as its value on one scale. The thinnest link is marked and named, and every link carries its label and value.",
+ "usageNote": "Use when a sequence of three to seven stages is only as strong as its weakest one: capacity per stage, reliability per dependency, quality score per handoff, cover per shift. Values are positive and share one unit, and the smallest is at least an eighth of the largest. It does not show flow between stages or add the values up.",
+ "categories": [
+  "process",
+  "chart"
+ ],
+ "width": 674,
+ "height": 415,
+ "bytes": 59381,
+ "sha256": "229ac6cbf83da033816ef7a19154bf912ef49fa5dd733a2a5e0224c6c716550b",
+ "thumbWidth": 1200,
+ "thumbHeight": 739,
+ "upstream": {
+  "sha256": "d8d5107286b23fa8386302f493ad2f9890f2813388a9c8bdfa34f9c4772c8461",
+  "bytes": 28748,
+  "renderedAt": "2026-12-13T01:08:28.776Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:03:45.110Z",
+  "summary": "Reworded the subtitle to begin with Example, tightened and rebalanced the weakest-link callout, and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 3,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 185648,
+   "docxBytes": 136651,
+   "at": "2026-12-13T23:01:52.301Z"
+  }
+ }
+}

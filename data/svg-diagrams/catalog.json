@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 191
+   "baked": 192
   },
   {
    "id": "table",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 229
+   "baked": 232
   },
   {
    "id": "funnel",
@@ -60,7 +60,7 @@
    "id": "architecture",
    "title": "Architecture",
    "total": 40,
-   "baked": 38
+   "baked": 39
   },
   {
    "id": "org-chart",
@@ -120,13 +120,13 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 49
+   "baked": 51
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 346
+   "baked": 353
   },
   {
    "id": "map",
@@ -166,7 +166,7 @@
   }
  ],
  "total": 1073,
- "baked": 1044,
+ "baked": 1051,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -15524,7 +15524,16 @@
     "chart"
    ],
    "description": "Two to four isometric clusters in a row joined by arrows, each built from exactly as many identical unit cubes as its stage counts, stacked as a near-cubic block inside the same envelope, so fewer, larger cubes fill the same volume as the count falls. The gaps between cubes narrow from stage to stage until a final count of one is a single solid cube filling the envelope. Under each cluster sit its stage name, count and a short description; arrows carry how many fewer units the next stage has.",
-   "usageNote": "Use for consolidation in stages with real counts that fall to fewer, more integrated units: IT systems merged onto shared platforms, suppliers rationalized to a preferred few, teams or offices merged, data sources folded into one warehouse, product lines simplified. Cube counts are exact; the gaps between cubes are schematic and show order only, never a measured degree of integration. Not for counts that grow, more than 64 units in a stage, unrelated categories or splits into several outcomes."
+   "usageNote": "Use for consolidation in stages with real counts that fall to fewer, more integrated units: IT systems merged onto shared platforms, suppliers rationalized to a preferred few, teams or offices merged, data sources folded into one warehouse, product lines simplified. Cube counts are exact; the gaps between cubes are schematic and show order only, never a measured degree of integration. Not for counts that grow, more than 64 units in a stage, unrelated categories or splits into several outcomes.",
+   "width": 924,
+   "height": 435,
+   "bytes": 73125,
+   "sha256": "dbba744a6aa1174b6dd3ca599db6fada8bfe37388f5368e375193f4ac8d7d6ba",
+   "thumbWidth": 1200,
+   "thumbHeight": 565,
+   "svg": "svg/process-isometric-unit-cubes-consolidating-clusters.svg",
+   "thumb": "thumbs/process-isometric-unit-cubes-consolidating-clusters.webp",
+   "reviewed": true
   },
   {
    "id": "process-isometric-work-blocks-wait-slabs-exact-durations",
@@ -16365,7 +16374,16 @@
     "chart"
    ],
    "description": "A chain of interlocked links, one per stage, each drawn as thick as its value on one scale. The thinnest link is marked and named, and every link carries its label and value.",
-   "usageNote": "Use when a sequence of three to seven stages is only as strong as its weakest one: capacity per stage, reliability per dependency, quality score per handoff, cover per shift. Values are positive and share one unit, and the smallest is at least an eighth of the largest. It does not show flow between stages or add the values up."
+   "usageNote": "Use when a sequence of three to seven stages is only as strong as its weakest one: capacity per stage, reliability per dependency, quality score per handoff, cover per shift. Values are positive and share one unit, and the smallest is at least an eighth of the largest. It does not show flow between stages or add the values up.",
+   "width": 674,
+   "height": 415,
+   "bytes": 59381,
+   "sha256": "229ac6cbf83da033816ef7a19154bf912ef49fa5dd733a2a5e0224c6c716550b",
+   "thumbWidth": 1200,
+   "thumbHeight": 739,
+   "svg": "svg/process-weakest-link-chain.svg",
+   "thumb": "thumbs/process-weakest-link-chain.webp",
+   "reviewed": true
   },
   {
    "id": "process-winding-road",
@@ -17610,7 +17628,16 @@
     "comparison"
    ],
    "description": "Place each opportunity on its exact age and stack colliding points within the stage. A threshold separates the deals requiring follow-up; the oldest deal and count over target are calculated per stage.",
-   "usageNote": "Supply stages in pipeline order, their maximum target age in days and one row per open opportunity with its current stage and elapsed days in stage."
+   "usageNote": "Supply stages in pipeline order, their maximum target age in days and one row per open opportunity with its current stage and elapsed days in stage.",
+   "width": 582,
+   "height": 381,
+   "bytes": 54415,
+   "sha256": "6e8510166a54536a5342d9086e5ed49805fdfab230a4b620d2c5b301d69bf934",
+   "thumbWidth": 1200,
+   "thumbHeight": 786,
+   "svg": "svg/sales-opportunity-age-distribution.svg",
+   "thumb": "thumbs/sales-opportunity-age-distribution.webp",
+   "reviewed": true
   },
   {
    "id": "sales-quarter-coverage",
@@ -17639,7 +17666,16 @@
     "process"
    ],
    "description": "One allocation splits first by group, then into named uses. The two splits retain the same unit scale.",
-   "usageNote": "Supply three to six mutually exclusive terminal allocations in two or three named groups. The chart derives every group and root total."
+   "usageNote": "Supply three to six mutually exclusive terminal allocations in two or three named groups. The chart derives every group and root total.",
+   "width": 511,
+   "height": 449,
+   "bytes": 51264,
+   "sha256": "3d7eaed0a3bb445bcf1a7502e5c093c797b10ecaee8c1d0af8684da34667cc6d",
+   "thumbWidth": 1200,
+   "thumbHeight": 1054,
+   "svg": "svg/sankey-branch-allocation.svg",
+   "thumb": "thumbs/sankey-branch-allocation.webp",
+   "reviewed": true
   },
   {
    "id": "sankey-isometric-solid-ribbons-source-destination-values",
@@ -17649,7 +17685,16 @@
     "architecture"
    ],
    "description": "Four possible noncrossing upright ribbon routes split two source openings into three destination openings. Vertical front-plane thickness shows each supplied amount; shallow constant extrusion adds material, and direct labels retain route amounts and derived endpoint totals.",
-   "usageNote": "Use for two ordered sources allocating one common quantity to three ordered uses, with source one feeding use one or two and source two feeding use two or three. Suits programme funding, campaign expenditure or staffing-hour allocation. Totals add only supplied transfers; omitted pairs assert no observed zero. Explicit zero transfers have no solid thickness and retain a dashed trace and direct zero. At least one supplied transfer must be positive. This is a two-column allocation, not a multi-stage conservation model or arbitrary crossing network. Extrusion depth and horizontal length encode no quantity."
+   "usageNote": "Use for two ordered sources allocating one common quantity to three ordered uses, with source one feeding use one or two and source two feeding use two or three. Suits programme funding, campaign expenditure or staffing-hour allocation. Totals add only supplied transfers; omitted pairs assert no observed zero. Explicit zero transfers have no solid thickness and retain a dashed trace and direct zero. At least one supplied transfer must be positive. This is a two-column allocation, not a multi-stage conservation model or arbitrary crossing network. Extrusion depth and horizontal length encode no quantity.",
+   "width": 676,
+   "height": 543,
+   "bytes": 173485,
+   "sha256": "95423647859f04e89ec2747546818520c9a642dedab3d88cef85691e610228cf",
+   "thumbWidth": 1200,
+   "thumbHeight": 964,
+   "svg": "svg/sankey-isometric-solid-ribbons-source-destination-values.svg",
+   "thumb": "thumbs/sankey-isometric-solid-ribbons-source-destination-values.webp",
+   "reviewed": true
   },
   {
    "id": "sankey-retention-branches",
@@ -17828,7 +17873,16 @@
     "chart"
    ],
    "description": "An open steel electrical panel seen in projection, its door swung wide. Inside, one breaker per circuit in two numbered columns, each switch thrown to on or sitting tripped from its supplied state, beside a recessed load bar drawn to scale of its supplied load as a percentage of rating with a tick at 100%. The door's directory card lists each numbered circuit with its exact load and marks the tripped ones.",
-   "usageNote": "Use to show which parts of a system gave way under load and how close the rest are: services that failed during a traffic peak, teams overloaded past capacity, budget lines frozen after overspending, suppliers that stopped delivering. Needs four to ten named circuits, each with a supplied load as a percentage of its own capacity and whether it tripped. Not for amounts without a capacity, trends over time, or more than ten items."
+   "usageNote": "Use to show which parts of a system gave way under load and how close the rest are: services that failed during a traffic peak, teams overloaded past capacity, budget lines frozen after overspending, suppliers that stopped delivering. Needs four to ten named circuits, each with a supplied load as a percentage of its own capacity and whether it tripped. Not for amounts without a capacity, trends over time, or more than ten items.",
+   "width": 916,
+   "height": 521,
+   "bytes": 183150,
+   "sha256": "1f4cbc184da36abdfa98a9c1b64834993023736680c51eb7b97c1d9748d0ae76",
+   "thumbWidth": 1200,
+   "thumbHeight": 682,
+   "svg": "svg/stats-breaker-panel-tripped-circuits.svg",
+   "thumb": "thumbs/stats-breaker-panel-tripped-circuits.webp",
+   "reviewed": true
   },
   {
    "id": "stats-card-row-delta-pills",
@@ -17856,7 +17910,16 @@
     "chart"
    ],
    "description": "An open crayon box seen from the front and slightly above: a tall back panel, low side walls and a front flap folded down flat. Six to ten round crayons stand on the box floor, one per feature, each with a paper wrapper banded at both ends and a conical wax tip. Each crayon's length from the floor to its tip is the supplied unused share of full length: an unused crayon stands as tall as the back panel with a sharp tip, worn crayons are shorter with blunt tips and torn wrappers, and a fully used one leaves only an empty ring on the floor. Each name and percentage is printed on the flap in front of its crayon, with a one-line key.",
-   "usageNote": "Use for a set of features, tools or offerings with a supplied percentage each of the users, accounts or members that use them: product features by share of active accounts, internal tools by share of staff using them weekly, course modules by share of students completing them. Wear encodes the supplied percentage exactly, so the most used items are the shortest. Not for amounts that add up to a whole, rankings without percentages, trends over time or more than ten items."
+   "usageNote": "Use for a set of features, tools or offerings with a supplied percentage each of the users, accounts or members that use them: product features by share of active accounts, internal tools by share of staff using them weekly, course modules by share of students completing them. Wear encodes the supplied percentage exactly, so the most used items are the shortest. Not for amounts that add up to a whole, rankings without percentages, trends over time or more than ten items.",
+   "width": 866,
+   "height": 553,
+   "bytes": 228970,
+   "sha256": "a2ac3c9942002b86e1f900464abe4b2f787a055db5bc5650558c7cf94b41517f",
+   "thumbWidth": 1200,
+   "thumbHeight": 766,
+   "svg": "svg/stats-crayon-box-feature-usage.svg",
+   "thumb": "thumbs/stats-crayon-box-feature-usage.webp",
+   "reviewed": true
   },
   {
    "id": "stats-divided-grid-side-icon-values",

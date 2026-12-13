@@ -1,0 +1,37 @@
+{
+ "id": "sankey-isometric-solid-ribbons-source-destination-values",
+ "title": "Sankey · upright solid ribbons · direct flow values · endpoint totals",
+ "description": "Four possible noncrossing upright ribbon routes split two source openings into three destination openings. Vertical front-plane thickness shows each supplied amount; shallow constant extrusion adds material, and direct labels retain route amounts and derived endpoint totals.",
+ "usageNote": "Use for two ordered sources allocating one common quantity to three ordered uses, with source one feeding use one or two and source two feeding use two or three. Suits programme funding, campaign expenditure or staffing-hour allocation. Totals add only supplied transfers; omitted pairs assert no observed zero. Explicit zero transfers have no solid thickness and retain a dashed trace and direct zero. At least one supplied transfer must be positive. This is a two-column allocation, not a multi-stage conservation model or arbitrary crossing network. Extrusion depth and horizontal length encode no quantity.",
+ "categories": [
+  "chart",
+  "architecture"
+ ],
+ "width": 676,
+ "height": 543,
+ "bytes": 173485,
+ "sha256": "95423647859f04e89ec2747546818520c9a642dedab3d88cef85691e610228cf",
+ "thumbWidth": 1200,
+ "thumbHeight": 964,
+ "upstream": {
+  "sha256": "a6014e7217c535678a34b56b578affe3ee876bc7c4e059adc2607bb1f86ac855",
+  "bytes": 142378,
+  "renderedAt": "2026-12-13T01:10:41.524Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:03:11.466Z",
+  "summary": "Replaced the illustrative subtitle with plain example wording, clarified the unit label to Flows and totals (€000), and moved neutral greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 195866,
+   "docxBytes": 139907,
+   "at": "2026-12-13T23:02:15.533Z"
+  }
+ }
+}

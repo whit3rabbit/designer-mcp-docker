@@ -1,0 +1,37 @@
+{
+ "id": "stats-breaker-panel-tripped-circuits",
+ "title": "Stats · open breaker panel · one switch per circuit, on or tripped · load bar to scale of rating · directory card on the swung-open door",
+ "description": "An open steel electrical panel seen in projection, its door swung wide. Inside, one breaker per circuit in two numbered columns, each switch thrown to on or sitting tripped from its supplied state, beside a recessed load bar drawn to scale of its supplied load as a percentage of rating with a tick at 100%. The door's directory card lists each numbered circuit with its exact load and marks the tripped ones.",
+ "usageNote": "Use to show which parts of a system gave way under load and how close the rest are: services that failed during a traffic peak, teams overloaded past capacity, budget lines frozen after overspending, suppliers that stopped delivering. Needs four to ten named circuits, each with a supplied load as a percentage of its own capacity and whether it tripped. Not for amounts without a capacity, trends over time, or more than ten items.",
+ "categories": [
+  "stats",
+  "chart"
+ ],
+ "width": 916,
+ "height": 521,
+ "bytes": 183150,
+ "sha256": "1f4cbc184da36abdfa98a9c1b64834993023736680c51eb7b97c1d9748d0ae76",
+ "thumbWidth": 1200,
+ "thumbHeight": 682,
+ "upstream": {
+  "sha256": "429d40e6b47a1840ad62e63fe0c89e62a2d6cd7122e0326a3bb16c6bd87bb0b4",
+  "bytes": 153333,
+  "renderedAt": "2026-12-13T01:11:09.142Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:03:00.200Z",
+  "summary": "Recoloured the near-miss accent blue to the standard dark accent and darkened the row numbers on the pink tripped rows to fix the three low-contrast text lines; wording needed no change.",
+  "changes": {
+   "textLines": 0,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 312545,
+   "docxBytes": 251716,
+   "at": "2026-12-13T23:02:34.580Z"
+  }
+ }
+}
