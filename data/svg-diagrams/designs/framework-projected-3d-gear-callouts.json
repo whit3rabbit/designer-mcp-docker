@@ -1,0 +1,37 @@
+{
+ "id": "framework-projected-3d-gear-callouts",
+ "title": "Framework · projected 3D mechanical gear · face icons · split color-coded callouts",
+ "description": "A central tilted 3D extruded mechanical gear with trapezoidal teeth, shaded directional outer tooth flanks, a hollow through-bore with visible curved inner wall, icons mounted on the lit front face, and 4–6 aligned left/right detail cards linked by color-coded leaders and ring markers.",
+ "usageNote": "Suits 4–6 interlocked operational levers, system mechanics, or engine components that drive a unified outcome: revenue operations engines, manufacturing capabilities, platform reliability mechanics, supply chain drivers, and operating frameworks. Not for sequential timelines, hierarchies, or quantitative comparisons.",
+ "categories": [
+  "framework",
+  "hub-and-spoke"
+ ],
+ "width": 904,
+ "height": 437,
+ "bytes": 66448,
+ "sha256": "123b6526da1388cc8db64e55990e3c3d167da04d5373b446e952727def88026e",
+ "thumbWidth": 1200,
+ "thumbHeight": 580,
+ "upstream": {
+  "sha256": "4ec7def78debc91c41d4ecb69302ee889edc482c1a679b0faa920310d9f65b8a",
+  "bytes": 34234,
+  "renderedAt": "2026-12-13T00:53:40.922Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:09:50.288Z",
+  "summary": "Removed parenthetical hedge from heading, framed subtitle as an example, aligned CRM Architecture blue to #1e40af, and raised Territory Design and Demand Capture contrast to pass WCAG AA.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 372022,
+   "docxBytes": 317370,
+   "at": "2026-12-13T21:08:26.864Z"
+  }
+ }
+}

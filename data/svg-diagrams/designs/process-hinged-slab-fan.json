@@ -1,0 +1,37 @@
+{
+ "id": "process-hinged-slab-fan",
+ "title": "Process · solid slabs fanning on one hinge from lying flat to standing upright · numbered titles beside each slab's free end",
+ "description": "Three to six solid slabs with real thickness share one hinge at the floor and fan open in order, the first lying flat and the last standing upright, like pages turning or blocks being raised. Each slab's free end leads to its numbered title and description, on the left for slabs still low and on the right for those nearly upright.",
+ "usageNote": "Use for three to six ordered stages that bring something up from nothing to standing: an idea raised to launch, a policy drafted to adopted, a team set up to self-running, a product built to scale. Equal angles show order only, never duration, effort or progress amounts. Not for cycles, branching paths, quantities or comparisons.",
+ "categories": [
+  "process",
+  "roadmap"
+ ],
+ "width": 968,
+ "height": 525,
+ "bytes": 70505,
+ "sha256": "f8851929e2dfa7f74838a241cf46cb448e151ddea2d3e6dc2d06fbe48e05aaa1",
+ "thumbWidth": 1200,
+ "thumbHeight": 651,
+ "upstream": {
+  "sha256": "03be9d472aba15451b535d3813a155caa4cec0511b0cb349a50a0ec2b86969a4",
+  "bytes": 37487,
+  "renderedAt": "2026-12-13T01:05:35.716Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:09:27.270Z",
+  "summary": "Moved greys to zinc, aligned stage 01 heading to accent blue #1e40af, and darkened stage 05 heading to #52525b to fix low contrast.",
+  "changes": {
+   "textLines": 0,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 320510,
+   "docxBytes": 257521,
+   "at": "2026-12-13T21:08:58.932Z"
+  }
+ }
+}

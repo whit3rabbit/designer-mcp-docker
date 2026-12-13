@@ -24,19 +24,19 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 54
+   "baked": 55
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 35
+   "baked": 37
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 97
+   "baked": 102
   },
   {
    "id": "funnel",
@@ -114,7 +114,7 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 36
+   "baked": 37
   },
   {
    "id": "stats",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 90
+   "baked": 91
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 91
+   "baked": 94
   }
  ],
  "total": 1073,
- "baked": 570,
+ "baked": 578,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -2408,7 +2408,16 @@
     "framework"
    ],
    "description": "A shared convex field is cut into portfolio groups and initiatives by funding, with exact values keyed beside the allocation.",
-   "usageNote": "Use for a complete allocation of one additive amount among initiatives grouped by program, funding source, or business line. An individual initiative must account for at least 4% of the total."
+   "usageNote": "Use for a complete allocation of one additive amount among initiatives grouped by program, funding source, or business line. An individual initiative must account for at least 4% of the total.",
+   "width": 658,
+   "height": 599,
+   "bytes": 56632,
+   "sha256": "fcfbdcbf2409f53fda769b50a27103e6a2835cde32c0e93e49829a0118a9c33f",
+   "thumbWidth": 1200,
+   "thumbHeight": 1092,
+   "svg": "svg/chart-investment-voronoi-portfolio.svg",
+   "thumb": "thumbs/chart-investment-voronoi-portfolio.webp",
+   "reviewed": true
   },
   {
    "id": "chart-invoice-variance-area-cuts",
@@ -7549,7 +7558,16 @@
     "framework"
    ],
    "description": "Show 2–5 distinct peer pillars as equal segments of a semicircle around one shared foundation. Pillars and foundation have labels up to 28 characters and independently optional specific descriptions up to 80. Preserve pillar order. Equal segment area expresses peer concepts, not numerical proportions or rank.",
-   "usageNote": "Show 2–5 distinct peer pillars as equal segments of a semicircle around one shared foundation. Pillars and foundation have labels up to 28 characters and independently optional specific descriptions up to 80. Preserve pillar order. Equal segment area expresses peer concepts, not numerical proportions or rank."
+   "usageNote": "Show 2–5 distinct peer pillars as equal segments of a semicircle around one shared foundation. Pillars and foundation have labels up to 28 characters and independently optional specific descriptions up to 80. Preserve pillar order. Equal segment area expresses peer concepts, not numerical proportions or rank.",
+   "width": 741,
+   "height": 456,
+   "bytes": 49320,
+   "sha256": "6d558df17ecb6076ad7da593c54066b4093b39f45999d156269c7a07ef28579b",
+   "thumbWidth": 1200,
+   "thumbHeight": 738,
+   "svg": "svg/framework-pillars-segmented-semicircle.svg",
+   "thumb": "thumbs/framework-pillars-segmented-semicircle.webp",
+   "reviewed": true
   },
   {
    "id": "framework-pinboard-strings-connected-signals",
@@ -7578,7 +7596,16 @@
     "hub-and-spoke"
    ],
    "description": "A central tilted 3D extruded mechanical gear with trapezoidal teeth, shaded directional outer tooth flanks, a hollow through-bore with visible curved inner wall, icons mounted on the lit front face, and 4–6 aligned left/right detail cards linked by color-coded leaders and ring markers.",
-   "usageNote": "Suits 4–6 interlocked operational levers, system mechanics, or engine components that drive a unified outcome: revenue operations engines, manufacturing capabilities, platform reliability mechanics, supply chain drivers, and operating frameworks. Not for sequential timelines, hierarchies, or quantitative comparisons."
+   "usageNote": "Suits 4–6 interlocked operational levers, system mechanics, or engine components that drive a unified outcome: revenue operations engines, manufacturing capabilities, platform reliability mechanics, supply chain drivers, and operating frameworks. Not for sequential timelines, hierarchies, or quantitative comparisons.",
+   "width": 904,
+   "height": 437,
+   "bytes": 66448,
+   "sha256": "123b6526da1388cc8db64e55990e3c3d167da04d5373b446e952727def88026e",
+   "thumbWidth": 1200,
+   "thumbHeight": 580,
+   "svg": "svg/framework-projected-3d-gear-callouts.svg",
+   "thumb": "thumbs/framework-projected-3d-gear-callouts.webp",
+   "reviewed": true
   },
   {
    "id": "framework-quarter-ring-opposed-group-brackets",
@@ -12178,7 +12205,16 @@
     "timeline"
    ],
    "description": "Three to five thick 3D extruded chevron slabs advancing left-to-right in progressive perspective height, each featuring a lit front face with step index and icon, two shaded outer bevel flanks meeting at a crisp horizontal nose crease, specular front edge highlights, and grounded floor shadow. Balanced left and right detail cards with numbered pills link directly to each chevron via non-crossing orthogonal leaders.",
-   "usageNote": "Suits sequential workflows, stage-gate processes, operational lifecycles, or progressive execution phases of 3–5 steps advancing toward a clear outcome: incident response, product launch phases, sales execution stages, or customer onboarding. Perspective height progression is schematic. Not for branching decisions, cyclic loops, or quantitative charts."
+   "usageNote": "Suits sequential workflows, stage-gate processes, operational lifecycles, or progressive execution phases of 3–5 steps advancing toward a clear outcome: incident response, product launch phases, sales execution stages, or customer onboarding. Perspective height progression is schematic. Not for branching decisions, cyclic loops, or quantitative charts.",
+   "width": 1004,
+   "height": 471,
+   "bytes": 58402,
+   "sha256": "2e29b7eb4409ae32d407586522d4682a42fe1d877ee3197936dd07560d115d6d",
+   "thumbWidth": 1200,
+   "thumbHeight": 563,
+   "svg": "svg/process-extruded-perspective-chevrons.svg",
+   "thumb": "thumbs/process-extruded-perspective-chevrons.webp",
+   "reviewed": true
   },
   {
    "id": "process-extruded-rising-arrow",
@@ -12206,7 +12242,16 @@
     "roadmap"
    ],
    "description": "Three to six rounded 3D domino slabs standing on a shared horizontal ground rail and tipping progressively rightward from upright to steeply angled. Each solid slab renders a sunlit top bevel, shaded right thickness wall, subtle front gradient, specular edge highlight, and floor contact shadow, carrying a circular icon badge, center divider bar, and zero-padded step number on its tilted front face. A continuous ground rail with end ticks separates the domino cascade from aligned title and description columns centered below each slab.",
-   "usageNote": "Use for three to six sequential steps where each action triggers or builds momentum into the next—such as domino-effect business cascades, operational bottleneck chains, incident propagation paths, onboarding-to-retention sequences, or phased rollout momentum. Tilt progression shows sequence and momentum only, never quantitative size, duration, or severity. Not for branching flows, cycles, parallel tracks, dated timelines, or numeric comparisons."
+   "usageNote": "Use for three to six sequential steps where each action triggers or builds momentum into the next—such as domino-effect business cascades, operational bottleneck chains, incident propagation paths, onboarding-to-retention sequences, or phased rollout momentum. Tilt progression shows sequence and momentum only, never quantitative size, duration, or severity. Not for branching flows, cycles, parallel tracks, dated timelines, or numeric comparisons.",
+   "width": 886,
+   "height": 441,
+   "bytes": 67424,
+   "sha256": "0c997bafc1eb3f1fddc01de8473ecb3288bd3e45f4de169845c882b217899cea",
+   "thumbWidth": 1200,
+   "thumbHeight": 597,
+   "svg": "svg/process-falling-domino-slabs.svg",
+   "thumb": "thumbs/process-falling-domino-slabs.webp",
+   "reviewed": true
   },
   {
    "id": "process-fitted-tiles-turning-sequence",
@@ -12215,7 +12260,16 @@
     "process"
    ],
    "description": "Broad fitted fields keep adjacent stages physically connected through a two-row ordered workflow.",
-   "usageNote": "For recruitment, editorial production or vendor onboarding. Field order shows the proposed sequence and adjacent handoffs; widths do not encode duration or completion."
+   "usageNote": "For recruitment, editorial production or vendor onboarding. Field order shows the proposed sequence and adjacent handoffs; widths do not encode duration or completion.",
+   "width": 680,
+   "height": 456,
+   "bytes": 53046,
+   "sha256": "f0eac9ef8add553c128a5162277fa6b5dc1b9cf6975ada8e7a22581decbd15ff",
+   "thumbWidth": 1200,
+   "thumbHeight": 805,
+   "svg": "svg/process-fitted-tiles-turning-sequence.svg",
+   "thumb": "thumbs/process-fitted-tiles-turning-sequence.webp",
+   "reviewed": true
   },
   {
    "id": "process-folded-arch-wave-arrows",
@@ -12303,7 +12357,16 @@
     "roadmap"
    ],
    "description": "Three to six solid slabs with real thickness share one hinge at the floor and fan open in order, the first lying flat and the last standing upright, like pages turning or blocks being raised. Each slab's free end leads to its numbered title and description, on the left for slabs still low and on the right for those nearly upright.",
-   "usageNote": "Use for three to six ordered stages that bring something up from nothing to standing: an idea raised to launch, a policy drafted to adopted, a team set up to self-running, a product built to scale. Equal angles show order only, never duration, effort or progress amounts. Not for cycles, branching paths, quantities or comparisons."
+   "usageNote": "Use for three to six ordered stages that bring something up from nothing to standing: an idea raised to launch, a policy drafted to adopted, a team set up to self-running, a product built to scale. Equal angles show order only, never duration, effort or progress amounts. Not for cycles, branching paths, quantities or comparisons.",
+   "width": 968,
+   "height": 525,
+   "bytes": 70505,
+   "sha256": "f8851929e2dfa7f74838a241cf46cb448e151ddea2d3e6dc2d06fbe48e05aaa1",
+   "thumbWidth": 1200,
+   "thumbHeight": 651,
+   "svg": "svg/process-hinged-slab-fan.svg",
+   "thumb": "thumbs/process-hinged-slab-fan.webp",
+   "reviewed": true
   },
   {
    "id": "process-holding-stack-runway",
@@ -12388,7 +12451,16 @@
     "process"
    ],
    "description": "Three to six stages stack diagonally as slabs, each resting on the back of the one below, into one rising projected arrow whose final stage is an extruded arrowhead prism. Each stage carries an icon badge on its exposed top and an upright callout, alternating left and right, with a leader to its own block.",
-   "usageNote": "Use for an ordered progression that builds toward one goal: maturity roadmaps, capability build-ups, product launch phases, career or skill ladders, transformation programmes. Steps are equal and schematic, not measured effort, time or value. Not for repeating cycles, parallel tracks or independent options."
+   "usageNote": "Use for an ordered progression that builds toward one goal: maturity roadmaps, capability build-ups, product launch phases, career or skill ladders, transformation programmes. Steps are equal and schematic, not measured effort, time or value. Not for repeating cycles, parallel tracks or independent options.",
+   "width": 972,
+   "height": 625,
+   "bytes": 76464,
+   "sha256": "a5327bc3c9564d08fa6a7e0833984ad0a4cf36dc791bc9cb583780a463bd5678",
+   "thumbWidth": 1200,
+   "thumbHeight": 772,
+   "svg": "svg/process-isometric-block-arrow-ascent.svg",
+   "thumb": "thumbs/process-isometric-block-arrow-ascent.webp",
+   "reviewed": true
   },
   {
    "id": "process-isometric-pedestal-columns",
