@@ -18,7 +18,7 @@
    "id": "pricing",
    "title": "Pricing",
    "total": 9,
-   "baked": 5
+   "baked": 6
   },
   {
    "id": "timeline",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 80
+   "baked": 82
   },
   {
    "id": "funnel",
@@ -96,7 +96,7 @@
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 26
+   "baked": 27
   },
   {
    "id": "swot",
@@ -120,13 +120,13 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 20
+   "baked": 21
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 72
+   "baked": 77
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 71
+   "baked": 74
   }
  ],
  "total": 1073,
- "baked": 517,
+ "baked": 527,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1995,7 +1995,16 @@
     "chart"
    ],
    "description": "A solid line of supplied actual values over three to eight ordered periods, then two to five forecast periods with a dashed base scenario continuing from the last actual inside a shaded band between supplied low and high scenarios. Header tabs and a dashed divider mark where the forecast begins; scenario names and final values label the line ends, and the value axis spans the supplied values rather than always starting at zero.",
-   "usageNote": "Suits a supplied outlook continuing a measured history: revenue or bookings scenarios, headcount or demand plans, cost projections, user growth targets and capacity forecasts. Needs actual values for the history and exactly three supplied scenarios (low, base, high) for every forecast period, in one unit. The band is a scenario range, not a statistical confidence interval. Not for comparing unrelated series, history without a forecast, or forecasts without scenarios; use a line chart for those."
+   "usageNote": "Suits a supplied outlook continuing a measured history: revenue or bookings scenarios, headcount or demand plans, cost projections, user growth targets and capacity forecasts. Needs actual values for the history and exactly three supplied scenarios (low, base, high) for every forecast period, in one unit. The band is a scenario range, not a statistical confidence interval. Not for comparing unrelated series, history without a forecast, or forecasts without scenarios; use a line chart for those.",
+   "width": 732,
+   "height": 443,
+   "bytes": 56073,
+   "sha256": "8ce8f5c99e31ae5d0742eabeb8b2718efbd3d863ac6e276a168fdce807e459cc",
+   "thumbWidth": 1200,
+   "thumbHeight": 726,
+   "svg": "svg/chart-forecast-history-line-scenario-range-bands.svg",
+   "thumb": "thumbs/chart-forecast-history-line-scenario-range-bands.webp",
+   "reviewed": true
   },
   {
    "id": "chart-forecast-miss-target",
@@ -2043,7 +2052,16 @@
     "stats"
    ],
    "description": "A projected multi-storey parking garage in cutaway: two to four open concrete decks with slab thickness stacked over back columns, joined by sloped ramps with painted arrows in a ramp bay at the left. Each deck is as long as its group's capacity, painted with one bay and wheel stop per unit, and holds one solid car with body, cabin, glass and wheels per unit in use, filling from the ramp so the empty bays at the far end show what is left. A readout beside each deck gives its name and its count in use over its capacity with the unit.",
-   "usageNote": "Use for whole units in use against each pool's own fixed capacity: reserved cloud instances running per region, licence seats assigned per team, desks booked per office floor, rooms or appointment slots taken per site. Deck length is capacity and parked cars count exactly. Not for amounts that are not whole units, usage above capacity, more than four pools, more than twelve units per pool, or trends over time."
+   "usageNote": "Use for whole units in use against each pool's own fixed capacity: reserved cloud instances running per region, licence seats assigned per team, desks booked per office floor, rooms or appointment slots taken per site. Deck length is capacity and parked cars count exactly. Not for amounts that are not whole units, usage above capacity, more than four pools, more than twelve units per pool, or trends over time.",
+   "width": 750,
+   "height": 567,
+   "bytes": 98573,
+   "sha256": "8635b302ab1e9a957661be5d6b4fba6e9f15525d3f1c039db84e64e6e001ca67",
+   "thumbWidth": 1200,
+   "thumbHeight": 907,
+   "svg": "svg/chart-garage-decks-parked-units.svg",
+   "thumb": "thumbs/chart-garage-decks-parked-units.webp",
+   "reviewed": true
   },
   {
    "id": "chart-gauge-arc-target",
@@ -2100,7 +2118,16 @@
     "pricing"
    ],
    "description": "Three progressive tariff profiles are traced from their base charges through every rate break. A linked band shows each cheapest interval, with break-even locations pinned back to their plotted crossings.",
-   "usageNote": "Use for usage-based software, storage or production pricing with a fixed charge and graduated marginal rates in one common price unit."
+   "usageNote": "Use for usage-based software, storage or production pricing with a fixed charge and graduated marginal rates in one common price unit.",
+   "width": 832,
+   "height": 587,
+   "bytes": 56431,
+   "sha256": "5b22e89e4d3a0f3bad282ae869b3f36ee2c76a6e5317d433ec9233b7e703e4a6",
+   "thumbWidth": 1200,
+   "thumbHeight": 847,
+   "svg": "svg/chart-graduated-pricing-crossover.svg",
+   "thumb": "thumbs/chart-graduated-pricing-crossover.webp",
+   "reviewed": true
   },
   {
    "id": "chart-growth-plants-root-depth-cutaway",
@@ -2119,7 +2146,16 @@
     "chart"
    ],
    "description": "Three to eight ordered periods of one running total drawn as concentric rings with a quarter cut away. Each ring's outer radius is exactly proportional to the total at that period's end, so a ring's thickness is the amount added in the period. Guides drop from every ring boundary on the straight cut edge to a stepped ledger of period, total and derived addition, with a key stating that radius, not area, carries the value.",
-   "usageNote": "Suits a total that only accumulates and whose strong and lean periods matter: customers at each year end, recurring revenue by year, installed capacity, members, a fund's contributions. Needs one nonnegative, never decreasing total per period in one unit. It shows the rhythm of growth, not shares or rates: use a waterfall for signed changes, a line or area chart for totals that can fall or for more than eight periods, and bars when periods must be compared by area."
+   "usageNote": "Suits a total that only accumulates and whose strong and lean periods matter: customers at each year end, recurring revenue by year, installed capacity, members, a fund's contributions. Needs one nonnegative, never decreasing total per period in one unit. It shows the rhythm of growth, not shares or rates: use a waterfall for signed changes, a line or area chart for totals that can fall or for more than eight periods, and bars when periods must be compared by area.",
+   "width": 754,
+   "height": 619,
+   "bytes": 52573,
+   "sha256": "ed12b47e673d1a026a59acca70da78bd26dc7fbaaa3e803fdaba9cf36d66062e",
+   "thumbWidth": 1200,
+   "thumbHeight": 985,
+   "svg": "svg/chart-growth-rings-cumulative-totals-cut-scale.svg",
+   "thumb": "thumbs/chart-growth-rings-cumulative-totals-cut-scale.webp",
+   "reviewed": true
   },
   {
    "id": "chart-hairpin-arc-bars",
@@ -2128,7 +2164,16 @@
     "chart"
    ],
    "description": "A quantitative horizontal bar chart whose four to six categories route around concentric 180° semicircular U-turn conduits from an aligned bottom label stack up to a shared vertical zero-baseline, extending rightward as exact-scale flat-ended bars with numeric value labels and a top scale axis, optionally paired with a structured breakdown panel.",
-   "usageNote": "Use to compare four to six nonnegative amounts or percentages across categories—such as feature adoption rates, channel conversion shares, departmental completion metrics, or regional volumes—especially when pairing exact quantitative comparison with brief per-category context. Hairpin arcs on the left are routing conduits; bar lengths are measured strictly rightward from the vertical zero-baseline. Not for negative values, time-series trends, or part-to-whole totals."
+   "usageNote": "Use to compare four to six nonnegative amounts or percentages across categories—such as feature adoption rates, channel conversion shares, departmental completion metrics, or regional volumes—especially when pairing exact quantitative comparison with brief per-category context. Hairpin arcs on the left are routing conduits; bar lengths are measured strictly rightward from the vertical zero-baseline. Not for negative values, time-series trends, or part-to-whole totals.",
+   "width": 822,
+   "height": 511,
+   "bytes": 56017,
+   "sha256": "e32c706de5cee47d4e8eacf126e4bc60d5034437cb9a64cdb952c5733f6981c8",
+   "thumbWidth": 1200,
+   "thumbHeight": 746,
+   "svg": "svg/chart-hairpin-arc-bars.svg",
+   "thumb": "thumbs/chart-hairpin-arc-bars.webp",
+   "reviewed": true
   },
   {
    "id": "chart-haystack-needles-found-hidden-ratio",
@@ -6891,7 +6936,16 @@
     "framework"
    ],
    "description": "Four rounded stadium bars woven over and under each other in a 2x2 basket-weave lattice: two horizontal and two vertical bars cross at four intersections so each bar passes over one neighbour and under the other, with subtle cast-shadow creases along every crossing edge. Each bar carries a circular icon badge in its outer cap and a bold two-digit numeral at its over-crossing square, paired with four aligned callout blocks in left and right columns.",
-   "usageNote": "Use for four mutually reinforcing pillars, capabilities or workstreams that lock together as one system: operating models, product-led growth pillars, governance foundations, customer trust frameworks. Bars run clockwise from the top left; the basket weave, bar positions and equal bar sizes are schematic and imply no rank, sequence, measured weight or one-way dependency. Not for ordered processes, hierarchies, quantities or sets with fewer or more than four parts."
+   "usageNote": "Use for four mutually reinforcing pillars, capabilities or workstreams that lock together as one system: operating models, product-led growth pillars, governance foundations, customer trust frameworks. Bars run clockwise from the top left; the basket weave, bar positions and equal bar sizes are schematic and imply no rank, sequence, measured weight or one-way dependency. Not for ordered processes, hierarchies, quantities or sets with fewer or more than four parts.",
+   "width": 776,
+   "height": 397,
+   "bytes": 54182,
+   "sha256": "537f11af619a365ee413e81e34a9d0230e01116fd5ce77b3d315cc0ae37f926a",
+   "thumbWidth": 1200,
+   "thumbHeight": 614,
+   "svg": "svg/framework-interwoven-lattice-bars.svg",
+   "thumb": "thumbs/framework-interwoven-lattice-bars.webp",
+   "reviewed": true
   },
   {
    "id": "framework-interwoven-loop-pinwheel",
@@ -6956,7 +7010,16 @@
     "framework"
    ],
    "description": "A genuine solid gabled roof rests on two to four distinct pillar solids, all seated on one shared foundation. Each support owns a short explanation on its upright front face.",
-   "usageNote": "Use for a familiar strategy house: business priorities supporting a goal, a school's ethos, or a public-service charter built on shared principles. Roof names the shared aim, pillars explain parallel supports and foundation names the common enabling principle. Dimensions are schematic; no sequence, numerical strength or guaranteed outcome is implied."
+   "usageNote": "Use for a familiar strategy house: business priorities supporting a goal, a school's ethos, or a public-service charter built on shared principles. Roof names the shared aim, pillars explain parallel supports and foundation names the common enabling principle. Dimensions are schematic; no sequence, numerical strength or guaranteed outcome is implied.",
+   "width": 636,
+   "height": 407,
+   "bytes": 59298,
+   "sha256": "8e5c217c90d7083a7e4fb3ba68bbaf80724444784410c56734e09ffb737afcfc",
+   "thumbWidth": 1200,
+   "thumbHeight": 768,
+   "svg": "svg/framework-isometric-strategy-house-roof-pillars-foundation.svg",
+   "thumb": "thumbs/framework-isometric-strategy-house-roof-pillars-foundation.webp",
+   "reviewed": true
   },
   {
    "id": "framework-jigsaw-placed-missing-pieces",
@@ -6986,7 +7049,16 @@
     "matrix"
    ],
    "description": "A Johari window drawn as a real window in front-oblique projection: a frame with depth, a sill, and a mullion and transom that split the glass into Open, Blind, Hidden and Unknown panes. The panes' widths are the shares of traits known and not known to self, their heights the shares known and not known to others, so Open grows with feedback and disclosure. Each glass pane carries its name, its count and its traits; brackets above and to the left name the four sides with their counts. Optionally, triangles on the head and jamb mark where the splits stood at an earlier assessment, with arrows to where they stand now.",
-   "usageNote": "Use for self-awareness and feedback exercises: a person's adjective exercise, a leader's 360 review before and after, a team's working-style discovery, a brand's perception audit comparing what the company and customers know. Not for other two-by-two matrices (the pane names are fixed), numeric scores, or more than six traits in one pane."
+   "usageNote": "Use for self-awareness and feedback exercises: a person's adjective exercise, a leader's 360 review before and after, a team's working-style discovery, a brand's perception audit comparing what the company and customers know. Not for other two-by-two matrices (the pane names are fixed), numeric scores, or more than six traits in one pane.",
+   "width": 790,
+   "height": 639,
+   "bytes": 112744,
+   "sha256": "20b42c7a819aa911608d4702085d629afc9f5e3ed00f5cc7ba80885cc02af4d2",
+   "thumbWidth": 1200,
+   "thumbHeight": 970,
+   "svg": "svg/framework-johari-window-sliding-mullions.svg",
+   "thumb": "thumbs/framework-johari-window-sliding-mullions.webp",
+   "reviewed": true
   },
   {
    "id": "framework-kano-three-curves-classified-features",
@@ -11635,7 +11707,16 @@
     "process"
    ],
    "description": "Three to six upright capsules in a row, every second one hanging lower, each a raised plate holding its step's icon badge concentric with one rounded end, its label and a short note. One thick constant-width arrow band per step leaves from behind its own capsule's end, where a shaded fold shows it turning over the rim, arcs in a semicircle over the top or under the bottom, and lands its arrowhead on the next capsule's opposite end, casting a shadow on it; the bands alternate over and under so they weave a continuous path, and each carries its step number at its apex. The last band hands on past the final capsule.",
-   "usageNote": "Use for three to six sequential steps where work passes from one stage, team or owner to the next: content production, order fulfilment, hiring pipelines, incident handling, product delivery, customer onboarding. Equal capsules and spacing show order only, never duration or effort. Not for branching or parallel flows, cycles, dated timelines or quantities."
+   "usageNote": "Use for three to six sequential steps where work passes from one stage, team or owner to the next: content production, order fulfilment, hiring pipelines, incident handling, product delivery, customer onboarding. Equal capsules and spacing show order only, never duration or effort. Not for branching or parallel flows, cycles, dated timelines or quantities.",
+   "width": 1092,
+   "height": 721,
+   "bytes": 253202,
+   "sha256": "77140e767c84bfec78634292f29ad19a0a28718d9c1918691fddeb7524ce0b23",
+   "thumbWidth": 1200,
+   "thumbHeight": 792,
+   "svg": "svg/process-capsule-wrapping-arrows.svg",
+   "thumb": "thumbs/process-capsule-wrapping-arrows.webp",
+   "reviewed": true
   },
   {
    "id": "process-coiled-pillar-ribbon",
@@ -11655,7 +11736,16 @@
     "process"
    ],
    "description": "A horizontal cylinder seen slightly from above and from its left end, lit on top and shaded underneath, with one continuous ribbon coiled round it as a helix: each turn is one step in its own palette color, crossing the front of the rod nearly upright with the step number on its outer face, folding over the rod's top and bottom silhouettes and showing its darker inner face where it passes behind. Each step's title and description sit on the exposed rod after its turn. Turns are evenly spaced, or spaced exactly by supplied step durations.",
-   "usageNote": "Use for four to six sequential steps that build on one another along a single thread: implementation and rollout phases, onboarding programs, manufacturing or fulfilment stages, project delivery methods, sales or hiring processes. Supplied durations set the spacing between turns to scale. Not for branching or parallel flows, cycles that return to the start, more than six steps, or long paragraphs per step."
+   "usageNote": "Use for four to six sequential steps that build on one another along a single thread: implementation and rollout phases, onboarding programs, manufacturing or fulfilment stages, project delivery methods, sales or hiring processes. Supplied durations set the spacing between turns to scale. Not for branching or parallel flows, cycles that return to the start, more than six steps, or long paragraphs per step.",
+   "width": 1158,
+   "height": 345,
+   "bytes": 247612,
+   "sha256": "7b6290e3f364dc67ebbd6c23464e108cdd65d57d5591f264a36104d6ccc2a68f",
+   "thumbWidth": 1200,
+   "thumbHeight": 358,
+   "svg": "svg/process-coiled-ribbon-posts.svg",
+   "thumb": "thumbs/process-coiled-ribbon-posts.webp",
+   "reviewed": true
   },
   {
    "id": "process-component-parts-rollup",
