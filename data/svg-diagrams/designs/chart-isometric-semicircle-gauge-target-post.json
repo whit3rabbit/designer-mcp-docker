@@ -1,0 +1,37 @@
+{
+ "id": "chart-isometric-semicircle-gauge-target-post",
+ "title": "Chart · isometric semicircle gauge · exact value arc · target post",
+ "description": "A thick half-ring on a round plinth fills from the exact supplied lower bound to the current value. A small upright post marks the supplied target angle, with the current value, target and bounds directly readable.",
+ "usageNote": "Use for a single bounded measure with an explicit target: quota attainment, project completion or capacity use. Both bounds and the target must be supplied. Not for part-to-whole breakdowns, a time trend or a target inferred from the current value.",
+ "categories": [
+  "chart",
+  "stats"
+ ],
+ "width": 596,
+ "height": 457,
+ "bytes": 88564,
+ "sha256": "02ad63c95719ca083891e999f9f27d71d59e40cdc9e9c347a73aef9d2d4dbff6",
+ "thumbWidth": 1200,
+ "thumbHeight": 920,
+ "upstream": {
+  "sha256": "10c6e0b0a44682a00c3402e2ee86bf64159b48d4fe4158d71f826e34e55966cf",
+  "bytes": 53414,
+  "renderedAt": "2026-12-13T00:44:20.758Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:26:02.217Z",
+  "summary": "Updated subtitle to plain-word Example phrasing, moved greys onto the zinc ramp, and widened the embedded font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 170124,
+   "docxBytes": 121433,
+   "at": "2026-12-13T21:25:29.619Z"
+  }
+ }
+}

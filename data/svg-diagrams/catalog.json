@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 122
+   "baked": 123
   },
   {
    "id": "table",
@@ -30,13 +30,13 @@
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 40
+   "baked": 41
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 119
+   "baked": 123
   },
   {
    "id": "funnel",
@@ -96,7 +96,7 @@
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 28
+   "baked": 29
   },
   {
    "id": "swot",
@@ -120,13 +120,13 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 24
+   "baked": 25
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 107
+   "baked": 109
   },
   {
    "id": "map",
@@ -138,7 +138,7 @@
    "id": "list",
    "title": "List",
    "total": 32,
-   "baked": 29
+   "baked": 30
   },
   {
    "id": "cards",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 109
+   "baked": 114
   }
  ],
  "total": 1073,
- "baked": 624,
+ "baked": 634,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -2566,7 +2566,16 @@
     "chart"
    ],
    "description": "A single square projected tower split into two to seven floating segments with small even gaps on a low square plinth; the first part sits at the bottom and each next part stacks above it, every segment's height exactly proportional to its supplied positive amount on one scale, and an upright label column beside the tower names each part with its exact value and rounded share on a leader to its own segment, with an optional derived total and its label above the tower.",
-   "usageNote": "Use for one whole built up from two to seven ordered parts in one common unit, where the stacking order means something: a price built up from cost, margin and tax, the cost of a product from materials to shipping, the time budget of a process from intake to delivery, a revenue build from base to expansion, or a complete percentage breakdown in a meaningful order. The tower's footprint and the gaps between segments carry no data; only segment heights do. Not for unordered mixes (use a donut), unrelated rates, partial percentage totals, zero or negative parts, mixed quantities, changes over time or more than seven parts. Very small parts keep their exact values in their labels even when their segment is barely visible."
+   "usageNote": "Use for one whole built up from two to seven ordered parts in one common unit, where the stacking order means something: a price built up from cost, margin and tax, the cost of a product from materials to shipping, the time budget of a process from intake to delivery, a revenue build from base to expansion, or a complete percentage breakdown in a meaningful order. The tower's footprint and the gaps between segments carry no data; only segment heights do. Not for unordered mixes (use a donut), unrelated rates, partial percentage totals, zero or negative parts, mixed quantities, changes over time or more than seven parts. Very small parts keep their exact values in their labels even when their segment is barely visible.",
+   "width": 440,
+   "height": 635,
+   "bytes": 78475,
+   "sha256": "dabc27a6a0d8060d9aac8e820f6d619934e6fbacacc4d420d35f1e30bee2eb33",
+   "thumbWidth": 1173,
+   "thumbHeight": 1693,
+   "svg": "svg/chart-isometric-exploded-stack-ordered-share-segments.svg",
+   "thumb": "thumbs/chart-isometric-exploded-stack-ordered-share-segments.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-extruded-donut-share-slices",
@@ -2782,7 +2791,16 @@
     "stats"
    ],
    "description": "A thick half-ring on a round plinth fills from the exact supplied lower bound to the current value. A small upright post marks the supplied target angle, with the current value, target and bounds directly readable.",
-   "usageNote": "Use for a single bounded measure with an explicit target: quota attainment, project completion or capacity use. Both bounds and the target must be supplied. Not for part-to-whole breakdowns, a time trend or a target inferred from the current value."
+   "usageNote": "Use for a single bounded measure with an explicit target: quota attainment, project completion or capacity use. Both bounds and the target must be supplied. Not for part-to-whole breakdowns, a time trend or a target inferred from the current value.",
+   "width": 596,
+   "height": 457,
+   "bytes": 88564,
+   "sha256": "02ad63c95719ca083891e999f9f27d71d59e40cdc9e9c347a73aef9d2d4dbff6",
+   "thumbWidth": 1200,
+   "thumbHeight": 920,
+   "svg": "svg/chart-isometric-semicircle-gauge-target-post.svg",
+   "thumb": "thumbs/chart-isometric-semicircle-gauge-target-post.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-stacked-area-joined-component-bands",
@@ -7833,7 +7851,16 @@
     "matrix"
    ],
    "description": "A circle split into four named quadrants and three or four named rings, with each entry a numbered blip inside its quadrant and ring. Each quadrant's corner card keys the numbers to labels, grouped by ring; optional new marks and inward or outward arrows carry a translated key.",
-   "usageNote": "For sorting six to twenty named items into four categories and three or four ordered commitment levels: technology radars (adopt, trial, assess, hold), vendor and tool shortlists, initiative portfolios by readiness, market or channel bets by commitment, and practices by maturity. A position within a ring, the numbering and the circle's areas are schematic, not scores or ranks. Not for numeric measurements, two-axis scoring (use a quadrant matrix), or items without a ring level."
+   "usageNote": "For sorting six to twenty named items into four categories and three or four ordered commitment levels: technology radars (adopt, trial, assess, hold), vendor and tool shortlists, initiative portfolios by readiness, market or channel bets by commitment, and practices by maturity. A position within a ring, the numbering and the circle's areas are schematic, not scores or ranks. Not for numeric measurements, two-axis scoring (use a quadrant matrix), or items without a ring level.",
+   "width": 1046,
+   "height": 763,
+   "bytes": 64073,
+   "sha256": "6be3fd8b3c0dd39878faec173ca391d85f5d5359ec64f93b661a7801620222f1",
+   "thumbWidth": 1200,
+   "thumbHeight": 875,
+   "svg": "svg/framework-radar-ring-quadrants-numbered-blips.svg",
+   "thumb": "thumbs/framework-radar-ring-quadrants-numbered-blips.webp",
+   "reviewed": true
   },
   {
    "id": "framework-rimmed-trefoil-lobes",
@@ -7903,7 +7930,7 @@
    "width": 856,
    "height": 449,
    "bytes": 54527,
-   "sha256": "5da907827f7035b594f94439abb5aff9011648c7079d11f7b0a00a6ef01eb810",
+   "sha256": "6bb4e173e9a28335fa691e93d3565b380bcd0d6aefe4514f379d1c9a79723369",
    "thumbWidth": 1200,
    "thumbHeight": 629,
    "svg": "svg/framework-risk-bow-tie-path-owned-barriers.svg",
@@ -8004,7 +8031,16 @@
     "list"
    ],
    "description": "A pegboard seen almost face on, divided into painted zones, one per group. Every expected item has a painted tool silhouette under a peg: an item in place hangs there as a solid tool with real thickness, a missing item leaves only the painted outline and an empty peg. Each zone names its group with the derived count of items in place, each slot carries its item's label, and a key names the two states.",
-   "usageNote": "Suits showing which expected items are on hand and which are missing, grouped by area: team capabilities by practice, readiness checklists by workstream, controls or certifications by domain, equipment or licences by site, platform features by module. Needs 2 to 4 groups and 4 to 10 items, each in place or missing. The tool drawn in a slot is only a picture and carries no meaning; slot order is display order only. Not for graded levels, amounts, progress percentages or ordered steps."
+   "usageNote": "Suits showing which expected items are on hand and which are missing, grouped by area: team capabilities by practice, readiness checklists by workstream, controls or certifications by domain, equipment or licences by site, platform features by module. Needs 2 to 4 groups and 4 to 10 items, each in place or missing. The tool drawn in a slot is only a picture and carries no meaning; slot order is display order only. Not for graded levels, amounts, progress percentages or ordered steps.",
+   "width": 932,
+   "height": 483,
+   "bytes": 198227,
+   "sha256": "ff85b11addedb98d4d143181dc0fe68c752baa94513202ff2c6490da667bb497",
+   "thumbWidth": 1200,
+   "thumbHeight": 622,
+   "svg": "svg/framework-shadow-board-missing-capabilities.svg",
+   "thumb": "thumbs/framework-shadow-board-missing-capabilities.webp",
+   "reviewed": true
   },
   {
    "id": "framework-shared-stem-arrow-bars-owned-ledger",
@@ -8109,7 +8145,16 @@
     "process"
    ],
    "description": "The Swiss cheese model of how failures get through: three to five layers of defence drawn as upright slices of cheese standing one behind the other, each with holes. One arrow starts at the named hazard, passes through the hole that lines up in every slice, and ends at the named loss. Each slice is named below with the weakness that let the hazard through that layer.",
-   "usageNote": "Suits explaining how an incident or failure got past several safeguards, or could: a security breach, a patient-safety or workplace incident, a production outage, a fraud or quality escape. Needs a hazard, a resulting loss and three to five layers of defence, each with the weakness in it. Not for a single cause, a ranked list of risks or a likelihood and impact assessment: use a fishbone, a risk matrix or a bow-tie. Hole sizes and positions are schematic."
+   "usageNote": "Suits explaining how an incident or failure got past several safeguards, or could: a security breach, a patient-safety or workplace incident, a production outage, a fraud or quality escape. Needs a hazard, a resulting loss and three to five layers of defence, each with the weakness in it. Not for a single cause, a ranked list of risks or a likelihood and impact assessment: use a fishbone, a risk matrix or a bow-tie. Hole sizes and positions are schematic.",
+   "width": 980,
+   "height": 489,
+   "bytes": 55450,
+   "sha256": "78276d4d37b492c21ca90ab475100f6b9a49b725ccd5b9cbf0cac3d5fa0a104e",
+   "thumbWidth": 1200,
+   "thumbHeight": 599,
+   "svg": "svg/framework-swiss-cheese-defence-slices-aligned-path.svg",
+   "thumb": "thumbs/framework-swiss-cheese-defence-slices-aligned-path.webp",
+   "reviewed": true
   },
   {
    "id": "framework-temple-fluted-columns",
@@ -8118,7 +8163,16 @@
     "framework"
    ],
    "description": "A classical temple seen straight on from a little above: a triangular pediment over an entablature whose architrave carries the goal, three to six fluted round columns with stone bases and capitals standing before a shaded cella wall, each in its own color with an icon badge and its title and description beneath, all on stepped stone tiers over a podium that carries an optional foundation.",
-   "usageNote": "Use when one overarching goal rests on several parallel supports: strategic priorities under a company aim, brand values under a promise, workstreams under a programme, principles under a school's ethos. Columns are equal and carry no value, rank or sequence. Not for quantities, processes, hierarchies or timelines."
+   "usageNote": "Use when one overarching goal rests on several parallel supports: strategic priorities under a company aim, brand values under a promise, workstreams under a programme, principles under a school's ethos. Columns are equal and carry no value, rank or sequence. Not for quantities, processes, hierarchies or timelines.",
+   "width": 752,
+   "height": 773,
+   "bytes": 179187,
+   "sha256": "fbc5387df182f804e50d1b94e5a208f5aa07c0a14588addc00e556fcf9db3c0c",
+   "thumbWidth": 1200,
+   "thumbHeight": 1234,
+   "svg": "svg/framework-temple-fluted-columns.svg",
+   "thumb": "thumbs/framework-temple-fluted-columns.webp",
+   "reviewed": true
   },
   {
    "id": "framework-temple-pillars-exploded-focus-column",
@@ -8127,7 +8181,16 @@
     "framework"
    ],
    "description": "A classical temple seen straight on from a little above: a pediment and entablature whose architrave carries the goal, three to six equal fluted round columns before a shaded cella wall on three stone steps, each named beneath. The focus column stands in the accent, and a quiet tinted projection band carries it out to an enlarged copy beside the temple, taken apart into its plinth, two to five floating fluted drums and its capital. Each drum, bottom first, is one component of that pillar, led out to its title and description.",
-   "usageNote": "Use when one goal rests on several parallel pillars and one of them needs its own breakdown: strategy pillars with a deep dive into one, company values with one expanded into behaviours, a capability framework with one capability split into its building blocks, a programme's workstreams with one opened into its projects. Columns are equal and carry no value or rank; drums read bottom first as the components' supplied order, never as sizes or scores. Not for quantities, processes, timelines or breakdowns of more than one pillar."
+   "usageNote": "Use when one goal rests on several parallel pillars and one of them needs its own breakdown: strategy pillars with a deep dive into one, company values with one expanded into behaviours, a capability framework with one capability split into its building blocks, a programme's workstreams with one opened into its projects. Columns are equal and carry no value or rank; drums read bottom first as the components' supplied order, never as sizes or scores. Not for quantities, processes, timelines or breakdowns of more than one pillar.",
+   "width": 990,
+   "height": 599,
+   "bytes": 194687,
+   "sha256": "bc14233ca0ed5dc5c9b517705b21fc2ddbd80039d9ba5955fbac75bdc181a59c",
+   "thumbWidth": 1200,
+   "thumbHeight": 726,
+   "svg": "svg/framework-temple-pillars-exploded-focus-column.svg",
+   "thumb": "thumbs/framework-temple-pillars-exploded-focus-column.webp",
+   "reviewed": true
   },
   {
    "id": "framework-tessellated-triangle-shared-focus",
@@ -13108,7 +13171,16 @@
     "comparison"
    ],
    "description": "Matched run ribbons connect every job across first-in order and shortest-run-first order. The shared clock exposes exactly who waits longer and how average waiting changes.",
-   "usageNote": "Use for a small complete batch of work ready at the same time on one uninterrupted resource."
+   "usageNote": "Use for a small complete batch of work ready at the same time on one uninterrupted resource.",
+   "width": 768,
+   "height": 727,
+   "bytes": 61456,
+   "sha256": "fd1aba82aee8d49a3308bdb8fbcf3900adc454a0b3c26d063d90e7ef9014562f",
+   "thumbWidth": 1200,
+   "thumbHeight": 1136,
+   "svg": "svg/process-queue-order-wait-braid.svg",
+   "thumb": "thumbs/process-queue-order-wait-braid.webp",
+   "reviewed": true
   },
   {
    "id": "process-ranked-ballot-transfer-trays",
@@ -13127,7 +13199,16 @@
     "process"
    ],
    "description": "Three to six half-annulus arch shells with real thickness stand one behind another astride a projected path that recedes up and to the right and ends in an arrow solid. Each arch shows its numbered front face, its lit outer roof and, through the opening, its shaded inner wall, and casts its shadow on the path behind it. Arch depth along the path is drawn to scale from supplied durations, or equal when none are given. Stage titles and descriptions sit alternately below and above the path with leaders to their arch, and an optional goal sits at the arrow's tip.",
-   "usageNote": "Use for three to six sequential stages toward one goal: a product rollout, programme or migration phases, a customer adoption journey, a hiring or onboarding path. Supplied durations set each arch's depth on one shared scale; without them arch depths are equal and schematic. Not for cycles, branching processes, parallel tracks or more than six stages."
+   "usageNote": "Use for three to six sequential stages toward one goal: a product rollout, programme or migration phases, a customer adoption journey, a hiring or onboarding path. Supplied durations set each arch's depth on one shared scale; without them arch depths are equal and schematic. Not for cycles, branching processes, parallel tracks or more than six stages.",
+   "width": 1140,
+   "height": 784,
+   "bytes": 184902,
+   "sha256": "762b9318777d417e5eed46996157171216a60c26fbd1895ddf8181e82c5f581c",
+   "thumbWidth": 1200,
+   "thumbHeight": 825,
+   "svg": "svg/process-receding-arch-shells.svg",
+   "thumb": "thumbs/process-receding-arch-shells.webp",
+   "reviewed": true
   },
   {
    "id": "process-ribbon-figure-eight-loops",
@@ -13137,7 +13218,16 @@
     "roadmap"
    ],
    "description": "A single ribbon runs from a notched tail to an arrowhead, tying itself into one loop per step, the loops alternately above and below the line so neighbouring loops pair into figure-eights. At each loop's crossing the later pass runs over the earlier one with a gap edge and a contact shadow, and the ribbon darkens to its reverse face where it travels back over the loop's crown. Each step's color blends into the next along the ribbon, each loop's eye holds the step's icon, and a short stem leads from each crown to a numbered pill, the step's title and its description.",
-   "usageNote": "Use for three to six connected steps that each carry on from the last: interlinked delivery phases, customer onboarding, handovers between teams, a continuous improvement plan, a supply chain from sourcing to delivery. Equal loops show order only, never duration or effort. Not for cycles that return to the start, branching processes, dated timelines that need a time scale, or comparisons."
+   "usageNote": "Use for three to six connected steps that each carry on from the last: interlinked delivery phases, customer onboarding, handovers between teams, a continuous improvement plan, a supply chain from sourcing to delivery. Equal loops show order only, never duration or effort. Not for cycles that return to the start, branching processes, dated timelines that need a time scale, or comparisons.",
+   "width": 866,
+   "height": 693,
+   "bytes": 112500,
+   "sha256": "11b3b37b1e3c4687e5c5d106bf77ae279ddfc45022edc263d7725f513091a6e2",
+   "thumbWidth": 1200,
+   "thumbHeight": 960,
+   "svg": "svg/process-ribbon-figure-eight-loops.svg",
+   "thumb": "thumbs/process-ribbon-figure-eight-loops.webp",
+   "reviewed": true
   },
   {
    "id": "process-ribbon-loop-track",

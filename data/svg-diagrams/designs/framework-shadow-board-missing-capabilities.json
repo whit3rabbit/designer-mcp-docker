@@ -1,0 +1,37 @@
+{
+ "id": "framework-shadow-board-missing-capabilities",
+ "title": "Framework · 5S shadow board · painted tool silhouettes in group zones · solid tools hung where in place · bare outlines where missing · derived zone counts",
+ "description": "A pegboard seen almost face on, divided into painted zones, one per group. Every expected item has a painted tool silhouette under a peg: an item in place hangs there as a solid tool with real thickness, a missing item leaves only the painted outline and an empty peg. Each zone names its group with the derived count of items in place, each slot carries its item's label, and a key names the two states.",
+ "usageNote": "Suits showing which expected items are on hand and which are missing, grouped by area: team capabilities by practice, readiness checklists by workstream, controls or certifications by domain, equipment or licences by site, platform features by module. Needs 2 to 4 groups and 4 to 10 items, each in place or missing. The tool drawn in a slot is only a picture and carries no meaning; slot order is display order only. Not for graded levels, amounts, progress percentages or ordered steps.",
+ "categories": [
+  "framework",
+  "list"
+ ],
+ "width": 932,
+ "height": 483,
+ "bytes": 198227,
+ "sha256": "ff85b11addedb98d4d143181dc0fe68c752baa94513202ff2c6490da667bb497",
+ "thumbWidth": 1200,
+ "thumbHeight": 622,
+ "upstream": {
+  "sha256": "56b063804a80254da9607e992dcdadb4a814d399585cce012e570cddc024f675",
+  "bytes": 167039,
+  "renderedAt": "2026-12-13T00:54:27.520Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:25:30.602Z",
+  "summary": "Moved greys onto the zinc ramp, replaced near-miss accent blue #245cd6 with #1d4ed8 to preserve handle shading, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 0,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 288886,
+   "docxBytes": 221483,
+   "at": "2026-12-13T21:24:04.384Z"
+  }
+ }
+}
