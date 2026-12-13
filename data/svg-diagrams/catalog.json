@@ -6,13 +6,13 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 78
+   "baked": 82
   },
   {
    "id": "table",
    "title": "Table",
    "total": 16,
-   "baked": 12
+   "baked": 13
   },
   {
    "id": "pricing",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 56
+   "baked": 57
   },
   {
    "id": "funnel",
@@ -90,7 +90,7 @@
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 30
+   "baked": 31
   },
   {
    "id": "matrix",
@@ -114,19 +114,19 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 27
+   "baked": 29
   },
   {
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 15
+   "baked": 16
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 51
+   "baked": 52
   },
   {
    "id": "map",
@@ -138,7 +138,7 @@
    "id": "list",
    "title": "List",
    "total": 32,
-   "baked": 18
+   "baked": 19
   },
   {
    "id": "cards",
@@ -156,17 +156,17 @@
    "id": "anatomy",
    "title": "Anatomy",
    "total": 11,
-   "baked": 10
+   "baked": 11
   },
   {
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 52
+   "baked": 56
   }
  ],
  "total": 1073,
- "baked": 440,
+ "baked": 449,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1697,7 +1697,16 @@
     "stats"
    ],
    "description": "An exact bin-boundary cut divides a frequency distribution with its cumulative checkpoints on the same axis.",
-   "usageNote": "Use for a service deadline, production tolerance cutoff, or delivery-time commitment when raw counts are available in equally spaced contiguous bins and the cutoff is one interior bin edge."
+   "usageNote": "Use for a service deadline, production tolerance cutoff, or delivery-time commitment when raw counts are available in equally spaced contiguous bins and the cutoff is one interior bin edge.",
+   "width": 588,
+   "height": 579,
+   "bytes": 59075,
+   "sha256": "fdb6882631d877f72f262850b34cbfc768bd1a58d41b31ba3e64f3abffdf9a32",
+   "thumbWidth": 1200,
+   "thumbHeight": 1182,
+   "svg": "svg/chart-distribution-threshold-cut.svg",
+   "thumb": "thumbs/chart-distribution-threshold-cut.webp",
+   "reviewed": true
   },
   {
    "id": "chart-diverging-scale-neutral-centered-rows",
@@ -6416,7 +6425,16 @@
     "comparison"
    ],
    "description": "A force-field analysis drawn as two sets of solid tapered arrows pressing on one central wall that carries the proposed change. Driving forces push from the left and restraining forces from the right, each arrow as long as its supplied strength on one shared scale of one to five, with the score on its shaft and faint unit lines behind. The two sides sit on staggered rows so no force is paired with an opposing one. Each side has its own heading.",
-   "usageNote": "Suits weighing what pushes for and against one proposed change when each force has a judged strength: adopting a tool, a reorganization, a policy or pricing change, a migration. Needs two to five driving and two to five restraining forces, each scored from one to five. Not for comparing two options, pros and cons without strengths, or customer switching forces with their four fixed roles: use a comparison, a pros and cons list, or the switching-forces framework."
+   "usageNote": "Suits weighing what pushes for and against one proposed change when each force has a judged strength: adopting a tool, a reorganization, a policy or pricing change, a migration. Needs two to five driving and two to five restraining forces, each scored from one to five. Not for comparing two options, pros and cons without strengths, or customer switching forces with their four fixed roles: use a comparison, a pros and cons list, or the switching-forces framework.",
+   "width": 906,
+   "height": 649,
+   "bytes": 61418,
+   "sha256": "f372dd6d1b328afcf9af23720cb7470c352529b56a9e365c1e46bcc628c1dfb7",
+   "thumbWidth": 1200,
+   "thumbHeight": 860,
+   "svg": "svg/framework-force-field-opposed-tapered-arrows.svg",
+   "thumb": "thumbs/framework-force-field-opposed-tapered-arrows.webp",
+   "reviewed": true
   },
   {
    "id": "framework-four-leaf-clover",
@@ -6426,7 +6444,16 @@
     "hub-and-spoke"
    ],
    "description": "A four-leaf clover on a curved, tapering stem over a quiet ground shadow: four heart-shaped leaflets radiate diagonally from a central calyx, clockwise from top-left, each modeled with a base-to-tip gradient, sunlit and shaded fold halves across its midrib, a delicate inner rim highlight, a tapered central vein and branching lateral veins. Each leaflet carries one pillar's circular icon badge inside its widest body, and an optional compact bordered capsule at the center names the shared goal clear of all four badges. A marker on each leaflet's outer flank links by a leader to the pillar's title and description in left and right columns beside the clover.",
-   "usageNote": "Use for exactly four peer pillars that together make a complete or fortunate whole: four keys to durable customer retention, four habits of high-trust engineering teams, four elements of a balanced strategy, four brand or culture values, or four parts of preparedness and opportunity. Leaflets run clockwise from top-left in supplied order and are drawn equally; position implies no rank, sequence or quantity. Not for processes, quantities, hierarchies, comparisons, or counts other than four."
+   "usageNote": "Use for exactly four peer pillars that together make a complete or fortunate whole: four keys to durable customer retention, four habits of high-trust engineering teams, four elements of a balanced strategy, four brand or culture values, or four parts of preparedness and opportunity. Leaflets run clockwise from top-left in supplied order and are drawn equally; position implies no rank, sequence or quantity. Not for processes, quantities, hierarchies, comparisons, or counts other than four.",
+   "width": 856,
+   "height": 525,
+   "bytes": 70161,
+   "sha256": "2c71ac59ee826fde217efb6c26334e333f605b1cda55a868a8ef4ef38d1ee6cc",
+   "thumbWidth": 1200,
+   "thumbHeight": 736,
+   "svg": "svg/framework-four-leaf-clover.svg",
+   "thumb": "thumbs/framework-four-leaf-clover.webp",
+   "reviewed": true
   },
   {
    "id": "framework-four-lenses-shared-focus",
@@ -6435,7 +6462,16 @@
     "framework"
    ],
    "description": "Four named conceptual lenses share one explicit focus while their own descriptions remain in distinct outer lobes.",
-   "usageNote": "Use for a product proposal examined through four perspectives, community priorities or the principles behind an offer. Overlaps are conceptual lenses, not set-membership regions or quantitative Venn areas."
+   "usageNote": "Use for a product proposal examined through four perspectives, community priorities or the principles behind an offer. Overlaps are conceptual lenses, not set-membership regions or quantitative Venn areas.",
+   "width": 553,
+   "height": 599,
+   "bytes": 48972,
+   "sha256": "4eb16c91944a73ed9cd2132c41f8a1706825a70a837e554135cbb4304a3036ee",
+   "thumbWidth": 1200,
+   "thumbHeight": 1300,
+   "svg": "svg/framework-four-lenses-shared-focus.svg",
+   "thumb": "thumbs/framework-four-lenses-shared-focus.webp",
+   "reviewed": true
   },
   {
    "id": "framework-framed-isometric-cube",
@@ -6483,7 +6519,16 @@
     "hub-and-spoke"
    ],
    "description": "Three 120-degree rotationally symmetric hexagonal C-blocks interlock around a central negative-space chamber with sculpted 3D inner bevel walls, centered icon medallions, and curved leader-linked callout cards.",
-   "usageNote": "Presenting three mutually supporting pillars, strategic options, or core capabilities that interlock around one shared foundation without implying sequence or numeric weighting. Fixed three-part schematic structure; not for variable counts, quantitative shares, or set-intersection Venn logic."
+   "usageNote": "Presenting three mutually supporting pillars, strategic options, or core capabilities that interlock around one shared foundation without implying sequence or numeric weighting. Fixed three-part schematic structure; not for variable counts, quantitative shares, or set-intersection Venn logic.",
+   "width": 944,
+   "height": 435,
+   "bytes": 56098,
+   "sha256": "389989017810da64ce3fe003d560fb231e57e8134a16b6a935d954a3a4f39fa5",
+   "thumbWidth": 1200,
+   "thumbHeight": 553,
+   "svg": "svg/framework-hexagonal-interlock-triad.svg",
+   "thumb": "thumbs/framework-hexagonal-interlock-triad.webp",
+   "reviewed": true
   },
   {
    "id": "framework-hexagonal-prism-cluster-adjacent-capabilities",
@@ -8913,7 +8958,16 @@
     "process"
    ],
    "description": "Three to six stacked 3D cylindrical discs offset left and right in an alternating column, each with a double-rimmed metallic top lid carrying its step index, a shaded curved wall with an icon badge, a cast shadow onto the lid below, and a paired alternating callout card.",
-   "usageNote": "Use for three to six ordered system layers, cost or latency breakdowns, maturity tiers, or sequential operational stages where alternating left-right visual rhythm and optional proportional layer heights highlight both stack order and relative weight. Works across cloud architecture layers, budget allocations, supply-chain cost stacks, and phased delivery stages. Not for branching workflows, hierarchical trees, or datasets with extreme value ratios where one layer is too thin to hold its wall mark."
+   "usageNote": "Use for three to six ordered system layers, cost or latency breakdowns, maturity tiers, or sequential operational stages where alternating left-right visual rhythm and optional proportional layer heights highlight both stack order and relative weight. Works across cloud architecture layers, budget allocations, supply-chain cost stacks, and phased delivery stages. Not for branching workflows, hierarchical trees, or datasets with extreme value ratios where one layer is too thin to hold its wall mark.",
+   "width": 938,
+   "height": 485,
+   "bytes": 64362,
+   "sha256": "dff083d8f419e3a5d505f45b107227e4819a96b5914338a9b5d57fd6fcc0decf",
+   "thumbWidth": 1200,
+   "thumbHeight": 621,
+   "svg": "svg/layers-offset-cylinder-stack.svg",
+   "thumb": "thumbs/layers-offset-cylinder-stack.webp",
+   "reviewed": true
   },
   {
    "id": "layers-rocket-body-bands",
@@ -10820,7 +10874,16 @@
     "comparison"
    ],
    "description": "The same core is shown at two wound radii. The removed annulus exposes how a change in radius translates into usable length at a fixed thickness.",
-   "usageNote": "Use for winding or consumption comparisons for paper, labels, film, or fabric under an ideal tightly wound model."
+   "usageNote": "Use for winding or consumption comparisons for paper, labels, film, or fabric under an ideal tightly wound model.",
+   "width": 752,
+   "height": 563,
+   "bytes": 52799,
+   "sha256": "7da3b224b0be1fe76d426f84d2dae7d3d9de82ee02cad0d61ee76315f8d09a3e",
+   "thumbWidth": 1200,
+   "thumbHeight": 899,
+   "svg": "svg/plan-wound-roll-stock.svg",
+   "thumb": "thumbs/plan-wound-roll-stock.webp",
+   "reviewed": true
   },
   {
    "id": "pricing-rows-right-price-feature-pills",
@@ -12004,7 +12067,16 @@
     "list"
    ],
    "description": "One panel: the subject's icon, name, and summary across the top, then pros with check marks and cons with cross marks in two columns split by a quiet rule, and an optional verdict in a tinted band at the foot.",
-   "usageNote": "Use to weigh one decision, product, approach, or choice by its advantages and drawbacks, with two to five of each and optionally a one-line verdict. Not for contrasting two or more options side by side, processes, timelines, or plain lists."
+   "usageNote": "Use to weigh one decision, product, approach, or choice by its advantages and drawbacks, with two to five of each and optionally a one-line verdict. Not for contrasting two or more options side by side, processes, timelines, or plain lists.",
+   "width": 608,
+   "height": 481,
+   "bytes": 52480,
+   "sha256": "a66213b637e502bb0f3c2b3547445e22cc571d8df8fee804e4edbcbb7cab0b8d",
+   "thumbWidth": 1200,
+   "thumbHeight": 950,
+   "svg": "svg/pros-cons-subject-header-split-marks.svg",
+   "thumb": "thumbs/pros-cons-subject-header-split-marks.webp",
+   "reviewed": true
   },
   {
    "id": "pyramid-claim-keyed-reason-support-bands",
@@ -12874,7 +12946,16 @@
     "table"
    ],
    "description": "A measured criteria column aligns with icon-headed option cards, showing five-dot ratings and optional equal-weight totals.",
-   "usageNote": "Compare two or three options using supplied whole-number ratings from one to five across three to six criteria. Higher must mean better for every criterion. Not for invented ratings, weighted totals, raw measurements, or yes/no feature lists."
+   "usageNote": "Compare two or three options using supplied whole-number ratings from one to five across three to six criteria. Higher must mean better for every criterion. Not for invented ratings, weighted totals, raw measurements, or yes/no feature lists.",
+   "width": 600,
+   "height": 549,
+   "bytes": 60127,
+   "sha256": "46dcb6a1321c9b08d9431368f39637d046649dae25de2953e336a80d50178a27",
+   "thumbWidth": 1200,
+   "thumbHeight": 1098,
+   "svg": "svg/scorecard-column-cards-dot-ratings.svg",
+   "thumb": "thumbs/scorecard-column-cards-dot-ratings.webp",
+   "reviewed": true
   },
   {
    "id": "scorecard-table-rating-dots-total-chips",

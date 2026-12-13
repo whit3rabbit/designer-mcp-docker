@@ -1,0 +1,37 @@
+{
+ "id": "scorecard-column-cards-dot-ratings",
+ "title": "Scorecard · option column cards · criteria rows · five-dot ratings · totals",
+ "description": "A measured criteria column aligns with icon-headed option cards, showing five-dot ratings and optional equal-weight totals.",
+ "usageNote": "Compare two or three options using supplied whole-number ratings from one to five across three to six criteria. Higher must mean better for every criterion. Not for invented ratings, weighted totals, raw measurements, or yes/no feature lists.",
+ "categories": [
+  "comparison",
+  "table"
+ ],
+ "width": 600,
+ "height": 549,
+ "bytes": 60127,
+ "sha256": "46dcb6a1321c9b08d9431368f39637d046649dae25de2953e336a80d50178a27",
+ "thumbWidth": 1200,
+ "thumbHeight": 1098,
+ "upstream": {
+  "sha256": "f1e7ee135c303f6662d12d763569a0d37e4c06810a3bf721d3360c7bc9e33286",
+  "bytes": 29903,
+  "renderedAt": "2026-12-13T01:11:01.452Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:48:40.691Z",
+  "summary": "Subtitle now marks the scores as example data (Example estimate from product team planning notes); no colour or geometry changes needed as the audit was already clean.",
+  "changes": {
+   "textLines": 1,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 164158,
+   "docxBytes": 103339,
+   "at": "2026-12-13T15:47:20.370Z"
+  }
+ }
+}

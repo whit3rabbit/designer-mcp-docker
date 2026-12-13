@@ -1,0 +1,36 @@
+{
+ "id": "framework-four-lenses-shared-focus",
+ "title": "Framework · four conceptual lenses · shared focus",
+ "description": "Four named conceptual lenses share one explicit focus while their own descriptions remain in distinct outer lobes.",
+ "usageNote": "Use for a product proposal examined through four perspectives, community priorities or the principles behind an offer. Overlaps are conceptual lenses, not set-membership regions or quantitative Venn areas.",
+ "categories": [
+  "framework"
+ ],
+ "width": 553,
+ "height": 599,
+ "bytes": 48972,
+ "sha256": "4eb16c91944a73ed9cd2132c41f8a1706825a70a837e554135cbb4304a3036ee",
+ "thumbWidth": 1200,
+ "thumbHeight": 1300,
+ "upstream": {
+  "sha256": "5e649ca22acf211311c0818e2f16f72d5be64daddc342d3ba4a4efa40c2ee8f6",
+  "bytes": 11581,
+  "renderedAt": "2026-12-13T00:52:34.625Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:44:31.500Z",
+  "summary": "Rewrapped the three two-line lens descriptions to remove orphaned last words and made the Business lens read in parallel with its siblings: Useful in the real world, Practical for the team, Sustainable over time, Dependable in daily use.",
+  "changes": {
+   "textLines": 6,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 237565,
+   "docxBytes": 188942,
+   "at": "2026-12-13T15:43:44.561Z"
+  }
+ }
+}

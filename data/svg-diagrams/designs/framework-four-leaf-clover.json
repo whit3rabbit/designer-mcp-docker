@@ -1,0 +1,37 @@
+{
+ "id": "framework-four-leaf-clover",
+ "title": "Framework · four-leaf clover on a curved stem · shaded heart-shaped leaflets with veins · icon badge on each leaf · optional centered goal hub · flank leaders to side callouts",
+ "description": "A four-leaf clover on a curved, tapering stem over a quiet ground shadow: four heart-shaped leaflets radiate diagonally from a central calyx, clockwise from top-left, each modeled with a base-to-tip gradient, sunlit and shaded fold halves across its midrib, a delicate inner rim highlight, a tapered central vein and branching lateral veins. Each leaflet carries one pillar's circular icon badge inside its widest body, and an optional compact bordered capsule at the center names the shared goal clear of all four badges. A marker on each leaflet's outer flank links by a leader to the pillar's title and description in left and right columns beside the clover.",
+ "usageNote": "Use for exactly four peer pillars that together make a complete or fortunate whole: four keys to durable customer retention, four habits of high-trust engineering teams, four elements of a balanced strategy, four brand or culture values, or four parts of preparedness and opportunity. Leaflets run clockwise from top-left in supplied order and are drawn equally; position implies no rank, sequence or quantity. Not for processes, quantities, hierarchies, comparisons, or counts other than four.",
+ "categories": [
+  "framework",
+  "hub-and-spoke"
+ ],
+ "width": 856,
+ "height": 525,
+ "bytes": 70161,
+ "sha256": "2c71ac59ee826fde217efb6c26334e333f605b1cda55a868a8ef4ef38d1ee6cc",
+ "thumbWidth": 1200,
+ "thumbHeight": 736,
+ "upstream": {
+  "sha256": "4841f64e17420782d4e32f9d419ac3b61c4bd8f3d3f2d6dcfb788d419d9a61e1",
+  "bytes": 34618,
+  "renderedAt": "2026-12-13T00:52:33.626Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:46:24.003Z",
+  "summary": "Rewrapped the two right-column descriptions to remove single-word orphan lines and moved the Fast time to value title from near-miss blue 184099 to accent blue 1e40af; greys moved to zinc automatically.",
+  "changes": {
+   "textLines": 5,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 423913,
+   "docxBytes": 364395,
+   "at": "2026-12-13T15:44:09.310Z"
+  }
+ }
+}
