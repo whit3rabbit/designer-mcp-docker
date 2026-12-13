@@ -1,0 +1,37 @@
+{
+ "id": "spectrum-pole-labels-positioned-markers",
+ "title": "Spectrum · ordered level names along one labeled axis · item cards stacked above their level marker",
+ "description": "Three to seven ordered levels along one named axis with its low and high ends labeled, a marker for each level, and three to twelve item cards stacked above the level each one sits at.",
+ "usageNote": "Use to place items on an ordered scale between two poles, such as practices on a maturity scale, options from conservative to aggressive, or tasks from low to high effort. The levels are ordered names, not numbers. Not for items on two axes (use a matrix), dated events (use a timeline), values to scale (use a chart), or sorting items into unordered groups.",
+ "categories": [
+  "matrix",
+  "chart"
+ ],
+ "width": 1258,
+ "height": 381,
+ "bytes": 53509,
+ "sha256": "4bcb7057f0cb8b3c06d7face67b4beb7a74119033373143feba959f61c5f1ed0",
+ "thumbWidth": 1200,
+ "thumbHeight": 363,
+ "upstream": {
+  "sha256": "51216e099c7b647cbe696049cf362aadea7aabd2dad58707d8aa1db13e91c2f1",
+  "bytes": 18768,
+  "renderedAt": "2026-12-13T01:11:06.749Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:07:39.196Z",
+  "summary": "Tightened heading to sentence case, marked the subtitle as example placements, and rewrote every card title and caption into parallel two-line noun and sentence forms; greys moved onto the zinc ramp, no contrast or overlap fixes were needed",
+  "changes": {
+   "textLines": 20,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 233871,
+   "docxBytes": 180756,
+   "at": "2026-12-13T23:04:41.299Z"
+  }
+ }
+}

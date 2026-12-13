@@ -1,0 +1,37 @@
+{
+ "id": "radar-shared-scale-polygon-profiles",
+ "title": "Radar · common numeric scale · polygon profiles · exact-value key",
+ "description": "Three to eight measured spokes with one to three closed profile lines and distinct line patterns; exact values remain in a side key.",
+ "usageNote": "Use for supplied scores on comparable dimensions sharing zero and a common maximum. Published scorecards compare criteria in aligned rows; this shows profile shape across a fixed dimension order. Not for mixed units, invented assessment scores, negative values or inferring an overall winner from polygon area.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 692,
+ "height": 499,
+ "bytes": 55147,
+ "sha256": "d4bf4960d64b159579ccba43a7d237ea799ae658b522010c7d306f3a150bffb2",
+ "thumbWidth": 1200,
+ "thumbHeight": 865,
+ "upstream": {
+  "sha256": "105d8b5eb0dc5e7241996b5e475ad6bbef36c0321f3e7ca01d8b47f8824112d6",
+  "bytes": 23276,
+  "renderedAt": "2026-12-13T01:10:12.244Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:10:17.541Z",
+  "summary": "Tightened heading, subtitle and footer copy, nudged the 2.5 scale label clear of the dashed series line to fix contrast, and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 4,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 222599,
+   "docxBytes": 171662,
+   "at": "2026-12-13T23:09:50.931Z"
+  }
+ }
+}
