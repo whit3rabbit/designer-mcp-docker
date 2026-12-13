@@ -1,0 +1,37 @@
+{
+ "id": "chart-bottle-stacked-fills",
+ "title": "Stacked column chart · glass bottles on one shared scale · liquid layers drawn to exact height · values in or beside each layer · series key",
+ "description": "Three to six identical glass bottles stand on one shared value axis, each a category. The cylindrical body runs from zero at its base to the stated maximum where the shoulder begins; inside it, colored liquid layers stack in series order, each layer exactly as tall as its supplied value, with curved front seams, a lit liquid surface on top, glass highlights, a neck and a ridged cap. Scale lines cross every bottle, each layer carries its value inside or on a leader beside the bottle, the category and its derived total stand below, and a key names the series from the top layer down.",
+ "usageNote": "Use to compare how a few totals are made up when the parts share one unit and one upper limit: revenue mix by region, time spent by activity per team, budget by cost type per department, headcount by level per office, ticket volume by channel per quarter. Fill heights are exact on one shared scale whose full body is the supplied maximum, so every total must fit under it. Not for percentages that must each total 100 (use a hundred percent bar), negative amounts, more than six categories or five series, or trends over many periods.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 976,
+ "height": 591,
+ "bytes": 74462,
+ "sha256": "53da4bc48acb1e0fd2ed358bb4314931fd0e31c05d50c671743baea5f2f6d6cd",
+ "thumbWidth": 1200,
+ "thumbHeight": 727,
+ "upstream": {
+  "sha256": "bc9b6ae6e45e63f591a33f27324dbd9a19e8ca1ac201b023259de154a79e304e",
+  "bytes": 44133,
+  "renderedAt": "2026-12-13T00:42:15.625Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:43:55.266Z",
+  "summary": "Unified the measure wording: heading now says FY2026 recognized revenue by region, matching the subtitle; greys moved to zinc, no colour edits needed as the data scale and all text already passed contrast.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 343439,
+   "docxBytes": 262840,
+   "at": "2026-12-13T14:43:02.988Z"
+  }
+ }
+}

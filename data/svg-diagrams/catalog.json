@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 33
+   "baked": 35
   },
   {
    "id": "table",
@@ -24,19 +24,19 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 20
+   "baked": 22
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 16
+   "baked": 17
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 20
+   "baked": 22
   },
   {
    "id": "funnel",
@@ -48,7 +48,7 @@
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 41
+   "baked": 45
   },
   {
    "id": "flowchart",
@@ -66,13 +66,13 @@
    "id": "org-chart",
    "title": "Org chart",
    "total": 9,
-   "baked": 8
+   "baked": 9
   },
   {
    "id": "tree",
    "title": "Tree",
    "total": 34,
-   "baked": 23
+   "baked": 24
   },
   {
    "id": "mind-map",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 21
+   "baked": 23
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 22
+   "baked": 23
   }
  ],
  "total": 1073,
- "baked": 280,
+ "baked": 289,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1107,7 +1107,16 @@
     "comparison"
    ],
    "description": "Three to six identical glass bottles stand on one shared value axis, each a category. The cylindrical body runs from zero at its base to the stated maximum where the shoulder begins; inside it, colored liquid layers stack in series order, each layer exactly as tall as its supplied value, with curved front seams, a lit liquid surface on top, glass highlights, a neck and a ridged cap. Scale lines cross every bottle, each layer carries its value inside or on a leader beside the bottle, the category and its derived total stand below, and a key names the series from the top layer down.",
-   "usageNote": "Use to compare how a few totals are made up when the parts share one unit and one upper limit: revenue mix by region, time spent by activity per team, budget by cost type per department, headcount by level per office, ticket volume by channel per quarter. Fill heights are exact on one shared scale whose full body is the supplied maximum, so every total must fit under it. Not for percentages that must each total 100 (use a hundred percent bar), negative amounts, more than six categories or five series, or trends over many periods."
+   "usageNote": "Use to compare how a few totals are made up when the parts share one unit and one upper limit: revenue mix by region, time spent by activity per team, budget by cost type per department, headcount by level per office, ticket volume by channel per quarter. Fill heights are exact on one shared scale whose full body is the supplied maximum, so every total must fit under it. Not for percentages that must each total 100 (use a hundred percent bar), negative amounts, more than six categories or five series, or trends over many periods.",
+   "width": 976,
+   "height": 591,
+   "bytes": 74462,
+   "sha256": "53da4bc48acb1e0fd2ed358bb4314931fd0e31c05d50c671743baea5f2f6d6cd",
+   "thumbWidth": 1200,
+   "thumbHeight": 727,
+   "svg": "svg/chart-bottle-stacked-fills.svg",
+   "thumb": "thumbs/chart-bottle-stacked-fills.webp",
+   "reviewed": true
   },
   {
    "id": "chart-box-whisker-sample-combs",
@@ -1117,7 +1126,16 @@
     "comparison"
    ],
    "description": "Each quartile box aligns to a packed row of raw measurements. The whiskers stop at actual observations inside the fences, and the points beyond stay visible.",
-   "usageNote": "Use for two groups with 10 to 24 observed numeric values each on the same measurement basis."
+   "usageNote": "Use for two groups with 10 to 24 observed numeric values each on the same measurement basis.",
+   "width": 748,
+   "height": 635,
+   "bytes": 57421,
+   "sha256": "9f52347a5e528330e4fb6bd25a5706ae1cea9b1b825c09708effe1e75d50e364",
+   "thumbWidth": 1200,
+   "thumbHeight": 1019,
+   "svg": "svg/chart-box-whisker-sample-combs.svg",
+   "thumb": "thumbs/chart-box-whisker-sample-combs.webp",
+   "reviewed": true
   },
   {
    "id": "chart-brick-stack-columns",
@@ -4439,7 +4457,16 @@
     "cycle"
    ],
    "description": "Two continuous C-shaped cycle bands meet the same central stage. Each loop owns two consecutive phase captions and an inner loop name; arrowheads return both paths to the single shared stage.",
-   "usageNote": "Delivery and discovery routines, customer and service improvement loops, or sales and renewal routines with an explicitly shared review stage. These are two closed cycles sharing a real stage, not one figure-eight path or synchronized copies."
+   "usageNote": "Delivery and discovery routines, customer and service improvement loops, or sales and renewal routines with an explicitly shared review stage. These are two closed cycles sharing a real stage, not one figure-eight path or synchronized copies.",
+   "width": 834,
+   "height": 347,
+   "bytes": 80205,
+   "sha256": "64bd5452a084bd25fb1723630847f6f21b77f6bf7c8189a0a3d2afe0dc55ef6c",
+   "thumbWidth": 1200,
+   "thumbHeight": 499,
+   "svg": "svg/cycle-paired-return-bands-one-shared-stage.svg",
+   "thumb": "thumbs/cycle-paired-return-bands-one-shared-stage.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-pencil-polygon-tips",
@@ -4498,7 +4525,16 @@
     "process"
    ],
    "description": "Four to six recurring stages forming a closed circular ring of sculpted 3D interlocking jigsaw arcs: each piece extends a C1-continuous tangent-arc tab clockwise into the next stage's matching socket across an exact uniform seam channel, with extruded 3D thickness skirts, directional chamfered bevel rims, pillowed faces, lit crest highlights, and centered circular icon badges around a central cycle hub medallion. Edge-anchored markers and clean leaders connect each stage to its numbered flanking title and description.",
-   "usageNote": "Use for 4–6 recurring lifecycle phases, continuous improvement loops, product discovery cycles, or closed operational processes where the final stage feeds back into the first. Equal arc lengths are schematic and carry no duration or numeric weight. Not for linear one-way processes with a hard end, branching workflows, quantitative shares, or cycles with fewer than four or more than six stages."
+   "usageNote": "Use for 4–6 recurring lifecycle phases, continuous improvement loops, product discovery cycles, or closed operational processes where the final stage feeds back into the first. Equal arc lengths are schematic and carry no duration or numeric weight. Not for linear one-way processes with a hard end, branching workflows, quantitative shares, or cycles with fewer than four or more than six stages.",
+   "width": 882,
+   "height": 539,
+   "bytes": 112869,
+   "sha256": "fbf3e0251b7970839293282eb1079d1e69a37ac8eabf7391a1a5184c2c74c1c2",
+   "thumbWidth": 1200,
+   "thumbHeight": 733,
+   "svg": "svg/cycle-puzzle-ring-stages.svg",
+   "thumb": "thumbs/cycle-puzzle-ring-stages.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-quarter-panels-stage-output-inner-loop",
@@ -4527,7 +4563,16 @@
     "framework"
    ],
    "description": "Four thick circular ribbon loops woven in a 2x2 rotational quatrefoil knot with C1-tangent S-inflections passing over one adjacent loop and under the next across crisp separation gutters, each loop cradling a sculpted teardrop icon medallion and linking to an outer corner callout card.",
-   "usageNote": "Use for a four-stage closed cycle, continuous improvement loop, or four-pillar operating model where stages interlock seamlessly into a single recurring system. Not for linear timelines, branching flows, or quantitative charts."
+   "usageNote": "Use for a four-stage closed cycle, continuous improvement loop, or four-pillar operating model where stages interlock seamlessly into a single recurring system. Not for linear timelines, branching flows, or quantitative charts.",
+   "width": 912,
+   "height": 473,
+   "bytes": 57772,
+   "sha256": "8cd24848bcc5b80afa1ef2877df8486d071c155c57fb0003dc2a6392852f026d",
+   "thumbWidth": 1200,
+   "thumbHeight": 622,
+   "svg": "svg/cycle-quatrefoil-ribbon-rings.svg",
+   "thumb": "thumbs/cycle-quatrefoil-ribbon-rings.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-recurring-work-rendezvous",
@@ -4604,7 +4649,16 @@
     "process"
    ],
    "description": "One continuous ribbon spirals outward from the center, one full turn per round, deepening in tone with each round and ending in an arrowhead. The same stages recur on every turn: each stage owns a spoke, so its markers line up from the inner round to the outer one, with the stage's icon badge and title outside the spiral. Numbered markers mark where each round starts at the top, keyed to a ledger of round titles and descriptions beside the spiral; an optional center names the loop and an optional pill names where the rounds lead.",
-   "usageNote": "Use for a loop of three to six stages that is run two to four times, each pass reaching further: product releases that repeat a build-and-learn loop at a growing scale, a curriculum that revisits the same skills at a deeper level, an account expansion that repeats the same sales motion, a research programme that reruns the same study design with larger samples. Not for a single loop with no successive rounds, a one-way process, stages that differ between rounds, or timelines with dates or durations; equal spacing shows order and recurrence, not time or size."
+   "usageNote": "Use for a loop of three to six stages that is run two to four times, each pass reaching further: product releases that repeat a build-and-learn loop at a growing scale, a curriculum that revisits the same skills at a deeper level, an account expansion that repeats the same sales motion, a research programme that reruns the same study design with larger samples. Not for a single loop with no successive rounds, a one-way process, stages that differ between rounds, or timelines with dates or durations; equal spacing shows order and recurrence, not time or size.",
+   "width": 926,
+   "height": 629,
+   "bytes": 88066,
+   "sha256": "f4d962d61e76ef6a8ab7191f2b80f94f7cd15f2ea2b6c57456f90e95604f0bf4",
+   "thumbWidth": 1200,
+   "thumbHeight": 815,
+   "svg": "svg/cycle-spiral-ribbon-rounds-aligned-stage-spokes.svg",
+   "thumb": "thumbs/cycle-spiral-ribbon-rounds-aligned-stage-spokes.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-square-hooked-corner-phase-ribbons",
@@ -9431,7 +9485,16 @@
     "tree"
    ],
    "description": "One leader card connects through a shared hierarchy rail to a row of manager cards. Each manager’s direct reports stack on a separate side rail. Measured avatars show supplied initials or role icons, with names and roles in coordinated cards.",
-   "usageNote": "Use for three to fifteen people over up to three reporting levels, with two to five direct reports to the leader and up to five reports per manager. Useful for leadership teams and departments whose teams fit compact vertical stacks. Names may be supplied independently. Use a general tree layout for deeper hierarchies."
+   "usageNote": "Use for three to fifteen people over up to three reporting levels, with two to five direct reports to the leader and up to five reports per manager. Useful for leadership teams and departments whose teams fit compact vertical stacks. Names may be supplied independently. Use a general tree layout for deeper hierarchies.",
+   "width": 968,
+   "height": 619,
+   "bytes": 59505,
+   "sha256": "9b3b3903a9fc71745a384fc1f1b95ae4199812f0f5b81843f59643a93076051c",
+   "thumbWidth": 1200,
+   "thumbHeight": 767,
+   "svg": "svg/org-chart-top-down-stacked-initials-cards.svg",
+   "thumb": "thumbs/org-chart-top-down-stacked-initials-cards.webp",
+   "reviewed": true
   },
   {
    "id": "parallel-coordinates-independent-axis-profiles",
@@ -12563,7 +12626,16 @@
     "roadmap"
    ],
    "description": "A solid calendar box whose front holds eight to twenty-four numbered doors in reading order. A done door stands open on its hinge, a leaf with real thickness turned out toward the viewer, and reveals a recess holding the icon of the completed work; doors still to come stay closed and print their number. Today's door is outlined, earlier doors not done stay closed in the negative tint, and a band across the box counts the opened, late and remaining doors. A key beside the box lists the opened, late and current doors by number.",
-   "usageNote": "Use for a countdown of working days, weeks, sprints or milestones toward one goal, where each slot is either done or not: the days before a product launch, the weeks of an onboarding programme, the cutover steps of a migration, the sprints before a release. Equal doors show order only, never duration or effort; late is derived from today's door. Not for quantities, percentages, branching plans or tasks without a single order."
+   "usageNote": "Use for a countdown of working days, weeks, sprints or milestones toward one goal, where each slot is either done or not: the days before a product launch, the weeks of an onboarding programme, the cutover steps of a migration, the sprints before a release. Equal doors show order only, never duration or effort; late is derived from today's door. Not for quantities, percentages, branching plans or tasks without a single order.",
+   "width": 926,
+   "height": 683,
+   "bytes": 148472,
+   "sha256": "8c90fb1a92d59d2d454482d367741a11cafb6bfbf0497e0a27ab76b982d98b4f",
+   "thumbWidth": 1200,
+   "thumbHeight": 885,
+   "svg": "svg/timeline-advent-calendar-doors-countdown.svg",
+   "thumb": "thumbs/timeline-advent-calendar-doors-countdown.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-alternating-hooked-bands-integrated-date-spine",
@@ -12621,7 +12693,16 @@
     "timeline"
    ],
    "description": "Two to five named eras run as full-height tinted bands across one proportional year axis, each spanning exactly its supplied inclusive years, with its name and year range in a header strip. Four to twelve dated events sit as markers on a central line inside the band of their year, with measured label cards alternating above and below on leaders. A year ruler runs under the bands; years outside every era stay unbanded.",
-   "usageNote": "Use when events read best against the periods that frame them: a company history across leadership or strategy eras, product generations with their launches, policy or regulatory periods with key decisions, a career across roles. Band widths show how long each era lasted, and each event sits inside its era at its year. Positions are whole years, so events in one year share a position; at most two events per year. Not for overlapping periods (use a phase-bar timeline), day- or month-precise dates, or undated stages."
+   "usageNote": "Use when events read best against the periods that frame them: a company history across leadership or strategy eras, product generations with their launches, policy or regulatory periods with key decisions, a career across roles. Band widths show how long each era lasted, and each event sits inside its era at its year. Positions are whole years, so events in one year share a position; at most two events per year. Not for overlapping periods (use a phase-bar timeline), day- or month-precise dates, or undated stages.",
+   "width": 870,
+   "height": 423,
+   "bytes": 59206,
+   "sha256": "14d3609971323306ab7e7aa23c1420658e715ece009d6e8580fdffbb8ea2ded9",
+   "thumbWidth": 1200,
+   "thumbHeight": 583,
+   "svg": "svg/timeline-era-bands-header-strip-alternating-event-cards.svg",
+   "thumb": "thumbs/timeline-era-bands-header-strip-alternating-event-cards.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-event-spheres-monthly-stacks",

@@ -1,0 +1,37 @@
+{
+ "id": "cycle-puzzle-ring-stages",
+ "title": "Cycle · sculpted interlocking puzzle ring · beveled 3D annular jigsaw arcs · central cycle hub · edge-anchored numbered callouts",
+ "description": "Four to six recurring stages forming a closed circular ring of sculpted 3D interlocking jigsaw arcs: each piece extends a C1-continuous tangent-arc tab clockwise into the next stage's matching socket across an exact uniform seam channel, with extruded 3D thickness skirts, directional chamfered bevel rims, pillowed faces, lit crest highlights, and centered circular icon badges around a central cycle hub medallion. Edge-anchored markers and clean leaders connect each stage to its numbered flanking title and description.",
+ "usageNote": "Use for 4–6 recurring lifecycle phases, continuous improvement loops, product discovery cycles, or closed operational processes where the final stage feeds back into the first. Equal arc lengths are schematic and carry no duration or numeric weight. Not for linear one-way processes with a hard end, branching workflows, quantitative shares, or cycles with fewer than four or more than six stages.",
+ "categories": [
+  "cycle",
+  "process"
+ ],
+ "width": 882,
+ "height": 539,
+ "bytes": 112869,
+ "sha256": "fbf3e0251b7970839293282eb1079d1e69a37ac8eabf7391a1a5184c2c74c1c2",
+ "thumbWidth": 1200,
+ "thumbHeight": 733,
+ "upstream": {
+  "sha256": "9f71d48bbd864e75f8dcb50680b18ceeac75fe393cf28a56a3be0ff21bf8705a",
+  "bytes": 82147,
+  "renderedAt": "2026-12-13T00:50:06.627Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:46:33.433Z",
+  "summary": "Rebalanced the Define description wrap and moved the six stage titles from near-miss blue #184099 to accent #1e40af, leaving the ring scale endpoint untouched; greys moved to zinc automatically.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 555129,
+   "docxBytes": 495715,
+   "at": "2026-12-13T14:43:53.908Z"
+  }
+ }
+}
