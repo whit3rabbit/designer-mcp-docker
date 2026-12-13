@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 101
+   "baked": 102
   },
   {
    "id": "table",
@@ -24,19 +24,19 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 52
+   "baked": 53
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 32
+   "baked": 33
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 70
+   "baked": 73
   },
   {
    "id": "funnel",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 65
+   "baked": 68
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 65
+   "baked": 67
   }
  ],
  "total": 1073,
- "baked": 493,
+ "baked": 501,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1882,7 +1882,16 @@
     "chart"
    ],
    "description": "A projected block of unit cubes cut into one slice per window day on a floor slab: the first slice stands at the full error budget derived from the objective and window, each later slice at the minutes left at the end of its day, and every incident's minutes stand as hollow dashed cubes on top of its day's slice, tagged with a chip naming the incident and its minutes. A dashed line on the block's front face falls evenly from the full budget to zero on the last day; remaining days are empty floor cells, and a block under the current day gives the minutes left and the burn rate against that even pace.",
-   "usageNote": "Use to show how a time-based service-level objective's error budget is being spent in the current window: API availability, checkout success, data freshness, latency or managed-service uptime, with each incident's downtime minutes. Cube counts, slice heights and the even-pace line are to scale. Not for overspent budgets, request-count budgets, several services at once or long histories of many windows."
+   "usageNote": "Use to show how a time-based service-level objective's error budget is being spent in the current window: API availability, checkout success, data freshness, latency or managed-service uptime, with each incident's downtime minutes. Cube counts, slice heights and the even-pace line are to scale. Not for overspent budgets, request-count budgets, several services at once or long histories of many windows.",
+   "width": 864,
+   "height": 727,
+   "bytes": 119530,
+   "sha256": "ac28d799461a990bebd514d83e8aaf8f4b435598dcba03a31be846f52c0ef216",
+   "thumbWidth": 1200,
+   "thumbHeight": 1010,
+   "svg": "svg/chart-error-budget-cube-slices.svg",
+   "thumb": "thumbs/chart-error-budget-cube-slices.webp",
+   "reviewed": true
   },
   {
    "id": "chart-exact-unit-share-icon-arrays",
@@ -1950,7 +1959,16 @@
     "process"
    ],
    "description": "A continuous 3D accordion-folded mountain ribbon rising from a shared zero baseline across four to six value-proportional peaks (bright ascending front faces over dark shaded descending fold-back faces with crease shadows), paired with peak icons, exact value chips, baseline category labels, an optional upper-left insight card, and an optional labeled target growth arrow scaled to the same axis.",
-   "usageNote": "Suits 4–6 period revenue trajectories, adoption milestones, capacity growth, and multi-stage quantitative progressions on a shared zero baseline, with an optional explicitly labeled target or forecast arrow. Not for negative values, dense time series, or non-quantitative lists."
+   "usageNote": "Suits 4–6 period revenue trajectories, adoption milestones, capacity growth, and multi-stage quantitative progressions on a shared zero baseline, with an optional explicitly labeled target or forecast arrow. Not for negative values, dense time series, or non-quantitative lists.",
+   "width": 840,
+   "height": 507,
+   "bytes": 59909,
+   "sha256": "f2f79703fb5084f55f0e734db5a0c9a8a19e3812be0d10a87b4e0d5fc4bde7a6",
+   "thumbWidth": 1200,
+   "thumbHeight": 724,
+   "svg": "svg/chart-folded-mountain-growth-arrow.svg",
+   "thumb": "thumbs/chart-folded-mountain-growth-arrow.webp",
+   "reviewed": true
   },
   {
    "id": "chart-folded-ribbon-columns-floor-labels",
@@ -1959,7 +1977,16 @@
     "chart"
    ],
    "description": "Three to five projected ribbons of one thickness stand in a row, each rising as a column whose height above the shared floor is exactly proportional to its amount with the exact value above its lit top, then folding at its foot into a strip that runs forward across the plinth, widening and fanning out from its neighbours, to a front plate that carries its category label upright.",
-   "usageNote": "Use for one nonnegative measure across three to five categories when a solid presentation look suits the slide, such as revenue by product, headcount by department, survey responses by channel or budget by program. Not for negative amounts, more than five categories, several measures, shares of one whole, long category names or precise reading against gridlines."
+   "usageNote": "Use for one nonnegative measure across three to five categories when a solid presentation look suits the slide, such as revenue by product, headcount by department, survey responses by channel or budget by program. Not for negative amounts, more than five categories, several measures, shares of one whole, long category names or precise reading against gridlines.",
+   "width": 850,
+   "height": 487,
+   "bytes": 79739,
+   "sha256": "f9887bf655100c08fba8a89d3af71d43dce441cde99bdb77d1a316b8fe668c33",
+   "thumbWidth": 1200,
+   "thumbHeight": 687,
+   "svg": "svg/chart-folded-ribbon-columns-floor-labels.svg",
+   "thumb": "thumbs/chart-folded-ribbon-columns-floor-labels.webp",
+   "reviewed": true
   },
   {
    "id": "chart-forecast-history-line-scenario-range-bands",
@@ -6792,7 +6819,16 @@
     "framework"
    ],
    "description": "A regular star whose every arm is a ribbon with visible thickness hugging one extended side of the center polygon. Each ribbon passes under its neighbour near its point and over its other neighbour at its far end, with a clear gap at every crossing, so the arms lock into one pinwheel around an open center holding the shared aim. A marker on each arm's point leads straight out to a note with the pillar's title and description in two side columns.",
-   "usageNote": "Use for six or seven mutually reinforcing parts of one aim: strategy pillars, operating principles, brand values, safety commitments, programme workstreams. Arms run clockwise from the top in supplied order; the weave, arm position and equal arm sizes are schematic and imply no rank, sequence, size or dependency between particular pillars. Not for ordered steps, measured shares or parts with nested points."
+   "usageNote": "Use for six or seven mutually reinforcing parts of one aim: strategy pillars, operating principles, brand values, safety commitments, programme workstreams. Arms run clockwise from the top in supplied order; the weave, arm position and equal arm sizes are schematic and imply no rank, sequence, size or dependency between particular pillars. Not for ordered steps, measured shares or parts with nested points.",
+   "width": 961,
+   "height": 656,
+   "bytes": 57047,
+   "sha256": "9915f08b1b63b4999d64b821f34eafd8d3966091867c3c4f718244d17d5d381a",
+   "thumbWidth": 1200,
+   "thumbHeight": 819,
+   "svg": "svg/framework-interlocking-star-ribbons.svg",
+   "thumb": "thumbs/framework-interlocking-star-ribbons.webp",
+   "reviewed": true
   },
   {
    "id": "framework-interwoven-cross-ribbons",
@@ -6828,7 +6864,16 @@
     "framework"
    ],
    "description": "Three to six elongated band loops, each lying along one side of a regular polygon around a central opening and rotated by 360/n. Each loop's tip hooks through the next loop's opening, so every neighbouring pair is linked: a loop passes over its neighbour at one crossing and under it at the other, with a thin ground-colored gap at every crossing. Each loop runs past its other corner to a solid head holding an icon badge; the central opening carries the shared goal and each part's caption sits beside its head.",
-   "usageNote": "Use for interdependent parts that hold one shared goal together: the pillars of an operating model, the functions of a product team, the partners of a program, the habits behind a wellbeing goal. Order runs clockwise from the top left and implies no rank or sequence. Every loop links only with its two neighbours; the weave is a motif for mutual dependence, not measured strength, flow or overlap. Not for sequential processes, hierarchies or quantities."
+   "usageNote": "Use for interdependent parts that hold one shared goal together: the pillars of an operating model, the functions of a product team, the partners of a program, the habits behind a wellbeing goal. Order runs clockwise from the top left and implies no rank or sequence. Every loop links only with its two neighbours; the weave is a motif for mutual dependence, not measured strength, flow or overlap. Not for sequential processes, hierarchies or quantities.",
+   "width": 876,
+   "height": 625,
+   "bytes": 56866,
+   "sha256": "eb47cf67bc7402c122df681f668b09905a6c5222373ad7d4fd6232632d0abb5c",
+   "thumbWidth": 1200,
+   "thumbHeight": 856,
+   "svg": "svg/framework-interwoven-loop-pinwheel.svg",
+   "thumb": "thumbs/framework-interwoven-loop-pinwheel.webp",
+   "reviewed": true
   },
   {
    "id": "framework-isometric-crossword-keyword-tiles",
@@ -11305,7 +11350,16 @@
     "roadmap"
    ],
    "description": "One long solid arrow, a round shaft with a cone head, runs left to right, and each stage is a thick open C-ring threaded on the shaft at equal steps, its opening facing up. Each ring's outer diameter is exactly proportional to its stage's supplied scope, the shaft passes behind the back of each ring and in front of nothing it should not, and stage names, scope figures and descriptions alternate above and below the arrow on leaders.",
-   "usageNote": "Use for three to six ordered stages that each carry one positive scope figure in a shared unit: programme phases with their headcount in scope, rollout waves by sites or users, onboarding stages by accounts. Ring diameter carries the scope; equal spacing and the arrow show order only, never time or effort. Not for stages without a figure, figures in different units, cycles, branching paths or scopes where the smallest is under a third of the largest."
+   "usageNote": "Use for three to six ordered stages that each carry one positive scope figure in a shared unit: programme phases with their headcount in scope, rollout waves by sites or users, onboarding stages by accounts. Ring diameter carries the scope; equal spacing and the arrow show order only, never time or effort. Not for stages without a figure, figures in different units, cycles, branching paths or scopes where the smallest is under a third of the largest.",
+   "width": 748,
+   "height": 609,
+   "bytes": 237684,
+   "sha256": "a3de281e4b54a75e8dd1d632ac4b4be90f8889f7857ee55614a3969a3bebea08",
+   "thumbWidth": 1200,
+   "thumbHeight": 977,
+   "svg": "svg/process-arrow-shaft-open-c-rings-scope.svg",
+   "thumb": "thumbs/process-arrow-shaft-open-c-rings-scope.webp",
+   "reviewed": true
   },
   {
    "id": "process-arrow-shaft-pennants",
@@ -11343,7 +11397,16 @@
     "process"
    ],
    "description": "Four to seven compound pulleys alternate low and high from left to right. Each stage's spoked front step drives the next pulley's rim through its own flat belt, drawn as a band of real width along the exact external tangents and wrapped round the far side of each pulley. The stage icon sits in each hub; number, label and description sit above high pulleys and below low ones, centered on their pulley.",
-   "usageNote": "Use for a sequence where each stage powers the next: a sales pipeline, a content production line, a hiring process, teams feeding one another in an operating model, a product delivery chain. Pulleys are equal and schematic; not for stage values, durations, branching or loops back to an earlier stage."
+   "usageNote": "Use for a sequence where each stage powers the next: a sales pipeline, a content production line, a hiring process, teams feeding one another in an operating model, a product delivery chain. Pulleys are equal and schematic; not for stage values, durations, branching or loops back to an earlier stage.",
+   "width": 850,
+   "height": 563,
+   "bytes": 63420,
+   "sha256": "cda743ab7b0c717e6ed6574eb083403bdcdea6ca8d5613faad1d0418bb6a6ad8",
+   "thumbWidth": 1200,
+   "thumbHeight": 795,
+   "svg": "svg/process-belt-pulley-drive.svg",
+   "thumb": "thumbs/process-belt-pulley-drive.webp",
+   "reviewed": true
   },
   {
    "id": "process-bike-chain-links",
@@ -14754,7 +14817,16 @@
     "comparison"
    ],
    "description": "Two touching isometric platforms, each named on its end cap: the front one carries a row of small solid blocks for the current items, grouped by successor, and the back one a solid slab per successor, exactly as long as the run of blocks it replaces; each block sends one straight floor lane with an arrow into its slab's front face, and retired blocks are neutral with a dashed lane to a pill naming their outcome. Titles stand on front faces and optional icons lie on roofs.",
-   "usageNote": "Use for a many-to-one consolidation or replacement of three to eight current items into one to four successors, optionally retiring some: SaaS tool consolidation, vendor rationalization, squads regrouped into tribes, legacy systems decommissioned onto a platform, a product line simplified into fewer offers. Slab length counts only the items replaced; heights are schematic. Not for one item splitting into several, items that move into more than one successor, new successors with no predecessor, process steps, or measured quantities."
+   "usageNote": "Use for a many-to-one consolidation or replacement of three to eight current items into one to four successors, optionally retiring some: SaaS tool consolidation, vendor rationalization, squads regrouped into tribes, legacy systems decommissioned onto a platform, a product line simplified into fewer offers. Slab length counts only the items replaced; heights are schematic. Not for one item splitting into several, items that move into more than one successor, new successors with no predecessor, process steps, or measured quantities.",
+   "width": 852,
+   "height": 627,
+   "bytes": 106691,
+   "sha256": "a0a9d129a024d7253b02cc7a141214624090a18441be6b23f09b3fe5cd359d19",
+   "thumbWidth": 1200,
+   "thumbHeight": 883,
+   "svg": "svg/transformation-isometric-merge-lanes-spanning-successor-slabs.svg",
+   "thumb": "thumbs/transformation-isometric-merge-lanes-spanning-successor-slabs.webp",
+   "reviewed": true
   },
   {
    "id": "transformation-two-panels-arrow",

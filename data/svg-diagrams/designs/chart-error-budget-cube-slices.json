@@ -1,0 +1,36 @@
+{
+ "id": "chart-error-budget-cube-slices",
+ "title": "Chart · error budget · unit-cube block in daily slices · incidents as hollow cubes · even-pace line",
+ "description": "A projected block of unit cubes cut into one slice per window day on a floor slab: the first slice stands at the full error budget derived from the objective and window, each later slice at the minutes left at the end of its day, and every incident's minutes stand as hollow dashed cubes on top of its day's slice, tagged with a chip naming the incident and its minutes. A dashed line on the block's front face falls evenly from the full budget to zero on the last day; remaining days are empty floor cells, and a block under the current day gives the minutes left and the burn rate against that even pace.",
+ "usageNote": "Use to show how a time-based service-level objective's error budget is being spent in the current window: API availability, checkout success, data freshness, latency or managed-service uptime, with each incident's downtime minutes. Cube counts, slice heights and the even-pace line are to scale. Not for overspent budgets, request-count budgets, several services at once or long histories of many windows.",
+ "categories": [
+  "chart"
+ ],
+ "width": 864,
+ "height": 727,
+ "bytes": 119530,
+ "sha256": "ac28d799461a990bebd514d83e8aaf8f4b435598dcba03a31be846f52c0ef216",
+ "thumbWidth": 1200,
+ "thumbHeight": 1010,
+ "upstream": {
+  "sha256": "9760ac96551af90c437ec350a0adc0a5913bfd9db40560de9ab84d894d0e9dc4",
+  "bytes": 90742,
+  "renderedAt": "2026-12-13T00:43:12.570Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:06:47.130Z",
+  "summary": "Moved the two accent-blue near-misses to true table steps: cube side faces #245cd6 to #1d4ed8 and the highlighted budget figures #184099 to #1e40af; greys moved to zinc automatically; wording kept as the data-driven labels already read well.",
+  "changes": {
+   "textLines": 0,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 420265,
+   "docxBytes": 326368,
+   "at": "2026-12-13T16:03:28.368Z"
+  }
+ }
+}

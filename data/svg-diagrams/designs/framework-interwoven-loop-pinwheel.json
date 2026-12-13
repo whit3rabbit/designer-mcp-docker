@@ -1,0 +1,36 @@
+{
+ "id": "framework-interwoven-loop-pinwheel",
+ "title": "Framework · three to six interwoven band loops in a pinwheel · each loop over one neighbour and under the other · icon badge in each solid head · goal in the central opening · captions beside the heads",
+ "description": "Three to six elongated band loops, each lying along one side of a regular polygon around a central opening and rotated by 360/n. Each loop's tip hooks through the next loop's opening, so every neighbouring pair is linked: a loop passes over its neighbour at one crossing and under it at the other, with a thin ground-colored gap at every crossing. Each loop runs past its other corner to a solid head holding an icon badge; the central opening carries the shared goal and each part's caption sits beside its head.",
+ "usageNote": "Use for interdependent parts that hold one shared goal together: the pillars of an operating model, the functions of a product team, the partners of a program, the habits behind a wellbeing goal. Order runs clockwise from the top left and implies no rank or sequence. Every loop links only with its two neighbours; the weave is a motif for mutual dependence, not measured strength, flow or overlap. Not for sequential processes, hierarchies or quantities.",
+ "categories": [
+  "framework"
+ ],
+ "width": 876,
+ "height": 625,
+ "bytes": 56866,
+ "sha256": "eb47cf67bc7402c122df681f668b09905a6c5222373ad7d4fd6232632d0abb5c",
+ "thumbWidth": 1200,
+ "thumbHeight": 856,
+ "upstream": {
+  "sha256": "164b43b46d9a65183d28914afe94ef9b55ac306b82f5f9ebefc9846e49bffc18",
+  "bytes": 20611,
+  "renderedAt": "2026-12-13T00:53:06.647Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:06:37.509Z",
+  "summary": "Subtitle now marks the data as an example, and the central goal rewrapped to balance its three lines; greys moved onto the zinc ramp automatically",
+  "changes": {
+   "textLines": 3,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 228931,
+   "docxBytes": 166554,
+   "at": "2026-12-13T16:03:39.378Z"
+  }
+ }
+}

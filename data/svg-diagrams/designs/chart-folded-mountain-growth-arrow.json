@@ -1,0 +1,38 @@
+{
+ "id": "chart-folded-mountain-growth-arrow",
+ "title": "Chart · folded mountain growth ribbon · proportional peaks · labeled target arrow",
+ "description": "A continuous 3D accordion-folded mountain ribbon rising from a shared zero baseline across four to six value-proportional peaks (bright ascending front faces over dark shaded descending fold-back faces with crease shadows), paired with peak icons, exact value chips, baseline category labels, an optional upper-left insight card, and an optional labeled target growth arrow scaled to the same axis.",
+ "usageNote": "Suits 4–6 period revenue trajectories, adoption milestones, capacity growth, and multi-stage quantitative progressions on a shared zero baseline, with an optional explicitly labeled target or forecast arrow. Not for negative values, dense time series, or non-quantitative lists.",
+ "categories": [
+  "chart",
+  "timeline",
+  "process"
+ ],
+ "width": 840,
+ "height": 507,
+ "bytes": 59909,
+ "sha256": "f2f79703fb5084f55f0e734db5a0c9a8a19e3812be0d10a87b4e0d5fc4bde7a6",
+ "thumbWidth": 1200,
+ "thumbHeight": 724,
+ "upstream": {
+  "sha256": "5a45745c10e452bf4f5e92fa90750c3e93e81dd68017fe4de025381fa2c4c30b",
+  "bytes": 32869,
+  "renderedAt": "2026-12-13T00:43:16.957Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:10:35.551Z",
+  "summary": "Dropped the parenthetical hedge from the heading, moved the example marker to an Example-prefixed subtitle, and recoloured the low-contrast FY26 Target label to the darker teal step of its own hue.",
+  "changes": {
+   "textLines": 2,
+   "colors": 11
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 266417,
+   "docxBytes": 213270,
+   "at": "2026-12-13T16:07:36.858Z"
+  }
+ }
+}

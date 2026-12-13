@@ -1,0 +1,36 @@
+{
+ "id": "framework-interlocking-star-ribbons",
+ "title": "Framework · interlocking star of ribbon arms · each arm over one neighbour and under the other · open center aim · marker leaders to side-column notes",
+ "description": "A regular star whose every arm is a ribbon with visible thickness hugging one extended side of the center polygon. Each ribbon passes under its neighbour near its point and over its other neighbour at its far end, with a clear gap at every crossing, so the arms lock into one pinwheel around an open center holding the shared aim. A marker on each arm's point leads straight out to a note with the pillar's title and description in two side columns.",
+ "usageNote": "Use for six or seven mutually reinforcing parts of one aim: strategy pillars, operating principles, brand values, safety commitments, programme workstreams. Arms run clockwise from the top in supplied order; the weave, arm position and equal arm sizes are schematic and imply no rank, sequence, size or dependency between particular pillars. Not for ordered steps, measured shares or parts with nested points.",
+ "categories": [
+  "framework"
+ ],
+ "width": 961,
+ "height": 656,
+ "bytes": 57047,
+ "sha256": "9915f08b1b63b4999d64b821f34eafd8d3966091867c3c4f718244d17d5d381a",
+ "thumbWidth": 1200,
+ "thumbHeight": 819,
+ "upstream": {
+  "sha256": "3741ad705333464f07ab58fa2a99fa7f482eea2efd5869571537590ed03b8335",
+  "bytes": 20948,
+  "renderedAt": "2026-12-13T00:52:47.834Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:05:48.018Z",
+  "summary": "Aligned the two noun-phrase pillar descriptions with the four imperative ones and let apply move the greys onto the zinc ramp; audit was already clean and stays clean.",
+  "changes": {
+   "textLines": 4,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 321594,
+   "docxBytes": 258978,
+   "at": "2026-12-13T16:03:26.169Z"
+  }
+ }
+}
