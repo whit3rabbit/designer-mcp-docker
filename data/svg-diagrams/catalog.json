@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 145
+   "baked": 146
   },
   {
    "id": "table",
@@ -30,13 +30,13 @@
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 49
+   "baked": 50
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 171
+   "baked": 175
   },
   {
    "id": "funnel",
@@ -84,7 +84,7 @@
    "id": "pyramid",
    "title": "Pyramid",
    "total": 36,
-   "baked": 24
+   "baked": 26
   },
   {
    "id": "layers",
@@ -96,7 +96,7 @@
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 39
+   "baked": 40
   },
   {
    "id": "swot",
@@ -120,13 +120,13 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 33
+   "baked": 34
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 156
+   "baked": 159
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 161
+   "baked": 162
   }
  ],
  "total": 1073,
- "baked": 773,
+ "baked": 781,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -3572,7 +3572,16 @@
     "comparison"
    ],
    "description": "One terrace stacks the total count by ranked cause. The inner terrace accumulates the exact addressable subset, making the growth of both quantities and the gap between them visible.",
-   "usageNote": "Use for ranked incident, refund, or audit findings where every record belongs to one cause and the addressable subset is explicitly counted."
+   "usageNote": "Use for ranked incident, refund, or audit findings where every record belongs to one cause and the addressable subset is explicitly counted.",
+   "width": 722,
+   "height": 635,
+   "bytes": 60516,
+   "sha256": "fd319096f373a44b4bbab36d5fcdf69b0d4b61352d52445291bf96a433c59abf",
+   "thumbWidth": 1200,
+   "thumbHeight": 1056,
+   "svg": "svg/chart-pareto-addressable-terraces.svg",
+   "thumb": "thumbs/chart-pareto-addressable-terraces.webp",
+   "reviewed": true
   },
   {
    "id": "chart-percentile-shift-bridge",
@@ -3696,7 +3705,16 @@
     "chart"
    ],
    "description": "A neutral beam as thick as the whole enters a projected triangular glass prism, shows through it, and leaves its far face as three to seven colored slab beams fanning apart. Each beam's thickness is exactly its value's share of the whole, so together they match the entering beam; each ends level with its label, value, share and description.",
-   "usageNote": "Use for one whole split into three to seven parts that add up to it exactly: a budget into allocations, a market into segments, revenue by source, survey responses by theme, a team's hours across work. Fan angles show order only. Not for flows that lose or gain along the way, multistage flows, change over time or parts below 4% of the whole."
+   "usageNote": "Use for one whole split into three to seven parts that add up to it exactly: a budget into allocations, a market into segments, revenue by source, survey responses by theme, a team's hours across work. Fan angles show order only. Not for flows that lose or gain along the way, multistage flows, change over time or parts below 4% of the whole.",
+   "width": 1076,
+   "height": 651,
+   "bytes": 79244,
+   "sha256": "60949bab93c7e1adce879e4d2a45d722edd0d6e8cc904ef46c6495b96857dea3",
+   "thumbWidth": 1200,
+   "thumbHeight": 726,
+   "svg": "svg/chart-prism-split-proportional-beams.svg",
+   "thumb": "thumbs/chart-prism-split-proportional-beams.webp",
+   "reviewed": true
   },
   {
    "id": "chart-radial-area-petals-direct-value-captions",
@@ -3706,7 +3724,16 @@
     "stats"
    ],
    "description": "Four equally angled petals surround a shared unit opening. Each coloured annular area is proportional to its supplied count. Categories sit outside their own petals; exact counts sit inside positive petals, while zero keeps an unfilled, directly labelled position.",
-   "usageNote": "Compare four programme participation counts, service request categories or event session totals. Petal area represents the amount; radius is not a linear scale. Categories need not partition one whole and no total is implied. Use a direct count chart when a positive petal is too small to carry its exact value."
+   "usageNote": "Compare four programme participation counts, service request categories or event session totals. Petal area represents the amount; radius is not a linear scale. Categories need not partition one whole and no total is implied. Use a direct count chart when a positive petal is too small to carry its exact value.",
+   "width": 520,
+   "height": 503,
+   "bytes": 48519,
+   "sha256": "f1b9e313a26797dd3a13ef1105c2d16d1cf41a4a4c9666b50ef5f170bce9c152",
+   "thumbWidth": 1200,
+   "thumbHeight": 1160,
+   "svg": "svg/chart-radial-area-petals-direct-value-captions.svg",
+   "thumb": "thumbs/chart-radial-area-petals-direct-value-captions.webp",
+   "reviewed": true
   },
   {
    "id": "chart-radial-clock-hands",
@@ -11879,7 +11906,16 @@
     "framework"
    ],
    "description": "Four peer quadrants forming a 2×2 square of interlocking 3D jigsaw puzzle pieces in a four-fold rotational pinwheel lock: each piece carries one tab and one socket with an exact uniform seam channel, an extruded thickness skirt along every downward-facing edge and socket recess, a directional chamfered bevel rim, a pillowed face, and a centered circular icon badge over a grounded contact shadow. Right-aligned left callouts and left-aligned right callouts anchor to the outer puzzle edges with markers and leaders.",
-   "usageNote": "Use for four interdependent pillars, functions, strategic dimensions, or system components that lock together into one whole: go-to-market alignment, operating model pillars, platform architecture capabilities, or cross-functional ownership areas. Piece areas are schematic and carry no numeric weight, sequence, or axis coordinates. Not for quantitative shares, 2×2 axis-plotted scores, ordered steps, hierarchies, or models with more or fewer than four parts."
+   "usageNote": "Use for four interdependent pillars, functions, strategic dimensions, or system components that lock together into one whole: go-to-market alignment, operating model pillars, platform architecture capabilities, or cross-functional ownership areas. Piece areas are schematic and carry no numeric weight, sequence, or axis coordinates. Not for quantitative shares, 2×2 axis-plotted scores, ordered steps, hierarchies, or models with more or fewer than four parts.",
+   "width": 870,
+   "height": 511,
+   "bytes": 81915,
+   "sha256": "3f50ff2683be39dc70de655266b02fc85557b820f8efee02b5be36400d7211e6",
+   "thumbWidth": 1200,
+   "thumbHeight": 705,
+   "svg": "svg/matrix-puzzle-quadrants.svg",
+   "thumb": "thumbs/matrix-puzzle-quadrants.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-quadrant-metric-cards-axes",
@@ -16177,7 +16213,16 @@
     "pyramid"
    ],
    "description": "Three to five toy bricks with real thickness, each resting on the right half of the one before so they climb as a staircase, with round studs on every exposed top. Each brick carries its number and title on its lit front face, and its description sits beneath its overhanging half.",
-   "usageNote": "Use for three to five steps where each builds on the one before: capability or maturity growth, building a product or team, learning paths, platform foundations. Equal bricks show order and dependence only, never size, effort or time. Not for cycles, unrelated categories, quantities or long titles."
+   "usageNote": "Use for three to five steps where each builds on the one before: capability or maturity growth, building a product or team, learning paths, platform foundations. Equal bricks show order and dependence only, never size, effort or time. Not for cycles, unrelated categories, quantities or long titles.",
+   "width": 1206,
+   "height": 517,
+   "bytes": 68862,
+   "sha256": "c1006ea58fc94ccf2e34f78ba37cd79450f8039a4d8dfb80e407edc7b2cba4c3",
+   "thumbWidth": 1200,
+   "thumbHeight": 514,
+   "svg": "svg/steps-isometric-brick-staircase.svg",
+   "thumb": "thumbs/steps-isometric-brick-staircase.webp",
+   "reviewed": true
   },
   {
    "id": "steps-isometric-cuboid-cluster",
@@ -16187,7 +16232,16 @@
     "pyramid"
    ],
    "description": "Three to six solid cuboid steps on one isometric grid winding upward from the front corner: each next step sits one cell farther back, alternately back-left and back-right, sharing a full side with the step before, and stands on as many neutral blocks as there are earlier steps, so it rises exactly one course. Every cell in front of a step is lower, so each top face shows its flat number and each outer side face stays in view. Steps deepen along one accent ramp; odd steps are labelled on the right and even steps on the left, with a level leader landing on the step's outer face without crossing another block.",
-   "usageNote": "Use for three to six stages that each build on the ones before: a go-to-market expansion, a customer-success or data maturity path, a skills ladder, a platform rollout. Equal rises show order only, never duration, effort or quantities. Not for cycles, branching paths, parallel tracks or quantitative comparisons."
+   "usageNote": "Use for three to six stages that each build on the ones before: a go-to-market expansion, a customer-success or data maturity path, a skills ladder, a platform rollout. Equal rises show order only, never duration, effort or quantities. Not for cycles, branching paths, parallel tracks or quantitative comparisons.",
+   "width": 882,
+   "height": 631,
+   "bytes": 104195,
+   "sha256": "fef8c1e9fc880299041cc41d0a51974b9ed787038fb8acbe549d4a0af154d9c2",
+   "thumbWidth": 1200,
+   "thumbHeight": 859,
+   "svg": "svg/steps-isometric-cuboid-cluster.svg",
+   "thumb": "thumbs/steps-isometric-cuboid-cluster.webp",
+   "reviewed": true
   },
   {
    "id": "steps-isometric-floors-switchback-ladders",
@@ -16226,7 +16280,16 @@
     "roadmap"
    ],
    "description": "Four to eight solid blocks in true isometric volume, each standing from the floor to its tread one rise above the last. The first flight climbs to a square corner landing twice as deep as a step, which is the supplied turning step; the second flight leaves the landing's side at a right angle and climbs on. Each tread carries its number, and a leader runs from a tread corner to the step's title and description: first-flight steps on the left, the landing and the second flight on the right. A contact shadow follows the L-shaped footprint.",
-   "usageNote": "Use for four to eight ordered steps with one change of direction partway: a pivot after a pilot, a two-phase roadmap, a migration from preparation to rollout, a career move between two tracks, a treatment plan that changes after an assessment. Equal steps and rises show order only, never duration or effort. Not for straight climbs without a turn, more than one pivot, cycles, branching paths or quantities."
+   "usageNote": "Use for four to eight ordered steps with one change of direction partway: a pivot after a pilot, a two-phase roadmap, a migration from preparation to rollout, a career move between two tracks, a treatment plan that changes after an assessment. Equal steps and rises show order only, never duration or effort. Not for straight climbs without a turn, more than one pivot, cycles, branching paths or quantities.",
+   "width": 982,
+   "height": 709,
+   "bytes": 76341,
+   "sha256": "71775039eafbea9ebbce32499423c0142f83bae02cc7d6a65054d9e4665ff382",
+   "thumbWidth": 1200,
+   "thumbHeight": 866,
+   "svg": "svg/steps-isometric-l-stair-landing.svg",
+   "thumb": "thumbs/steps-isometric-l-stair-landing.webp",
+   "reviewed": true
   },
   {
    "id": "steps-isometric-pinwheel-cuboids",
@@ -16284,7 +16347,16 @@
     "process"
    ],
    "description": "A vertical rail on the left with a numbered marker for every step, each joined to a white card on its right that holds a tinted icon tile, a title, and a description.",
-   "usageNote": "Use for three to seven steps of one process read top to bottom, such as setup instructions, an onboarding checklist, or an incident procedure, where each step needs a sentence of detail. Not for dated milestones, steps in two parallel tracks, cycles that repeat, or items with no order."
+   "usageNote": "Use for three to seven steps of one process read top to bottom, such as setup instructions, an onboarding checklist, or an incident procedure, where each step needs a sentence of detail. Not for dated milestones, steps in two parallel tracks, cycles that repeat, or items with no order.",
+   "width": 508,
+   "height": 539,
+   "bytes": 55913,
+   "sha256": "ad6a9d756c99328e3b9a16273f4f361d4b44350feb381bb1f54b8e1a81e17127",
+   "thumbWidth": 1200,
+   "thumbHeight": 1273,
+   "svg": "svg/steps-left-rail-numbered-icon-cards.svg",
+   "thumb": "thumbs/steps-left-rail-numbered-icon-cards.webp",
+   "reviewed": true
   },
   {
    "id": "steps-line-numbered-markers-icon-captions",

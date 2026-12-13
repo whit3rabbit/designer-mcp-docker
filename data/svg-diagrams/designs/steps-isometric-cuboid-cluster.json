@@ -1,0 +1,37 @@
+{
+ "id": "steps-isometric-cuboid-cluster",
+ "title": "Steps · winding isometric cuboid stair on a shared grid · each step one course above the last on counted neutral blocks · flat numbers · side callouts",
+ "description": "Three to six solid cuboid steps on one isometric grid winding upward from the front corner: each next step sits one cell farther back, alternately back-left and back-right, sharing a full side with the step before, and stands on as many neutral blocks as there are earlier steps, so it rises exactly one course. Every cell in front of a step is lower, so each top face shows its flat number and each outer side face stays in view. Steps deepen along one accent ramp; odd steps are labelled on the right and even steps on the left, with a level leader landing on the step's outer face without crossing another block.",
+ "usageNote": "Use for three to six stages that each build on the ones before: a go-to-market expansion, a customer-success or data maturity path, a skills ladder, a platform rollout. Equal rises show order only, never duration, effort or quantities. Not for cycles, branching paths, parallel tracks or quantitative comparisons.",
+ "categories": [
+  "process",
+  "pyramid"
+ ],
+ "width": 882,
+ "height": 631,
+ "bytes": 104195,
+ "sha256": "fef8c1e9fc880299041cc41d0a51974b9ed787038fb8acbe549d4a0af154d9c2",
+ "thumbWidth": 1200,
+ "thumbHeight": 859,
+ "upstream": {
+  "sha256": "297bf722e1e697399a02ae9154acdf0f89a09204164e579c87e9c41f4e711437",
+  "bytes": 72589,
+  "renderedAt": "2026-12-13T01:11:38.770Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:03:44.514Z",
+  "summary": "Reworded subtitle to lead with Example, made all five step descriptions parallel noun phrases with balanced two-line wraps, and applied the automatic zinc neutral ramp.",
+  "changes": {
+   "textLines": 9,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 314818,
+   "docxBytes": 256758,
+   "at": "2026-12-13T22:01:42.911Z"
+  }
+ }
+}

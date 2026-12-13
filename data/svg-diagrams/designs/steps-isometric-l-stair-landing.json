@@ -1,0 +1,37 @@
+{
+ "id": "steps-isometric-l-stair-landing",
+ "title": "Steps · isometric L-shaped stair of solid blocks · first flight, larger corner landing, second flight at a right angle · number on each tread · leaders to titles on both sides",
+ "description": "Four to eight solid blocks in true isometric volume, each standing from the floor to its tread one rise above the last. The first flight climbs to a square corner landing twice as deep as a step, which is the supplied turning step; the second flight leaves the landing's side at a right angle and climbs on. Each tread carries its number, and a leader runs from a tread corner to the step's title and description: first-flight steps on the left, the landing and the second flight on the right. A contact shadow follows the L-shaped footprint.",
+ "usageNote": "Use for four to eight ordered steps with one change of direction partway: a pivot after a pilot, a two-phase roadmap, a migration from preparation to rollout, a career move between two tracks, a treatment plan that changes after an assessment. Equal steps and rises show order only, never duration or effort. Not for straight climbs without a turn, more than one pivot, cycles, branching paths or quantities.",
+ "categories": [
+  "process",
+  "roadmap"
+ ],
+ "width": 982,
+ "height": 709,
+ "bytes": 76341,
+ "sha256": "71775039eafbea9ebbce32499423c0142f83bae02cc7d6a65054d9e4665ff382",
+ "thumbWidth": 1200,
+ "thumbHeight": 866,
+ "upstream": {
+  "sha256": "94bfc8daacc7da73af55cb88061fe19fad554ce2ac715730b2add53f84dea21a",
+  "bytes": 44633,
+  "renderedAt": "2026-12-13T01:12:13.382Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:02:56.818Z",
+  "summary": "Recoloured the unreadable white 1 on the bottom tread to black, rebalanced five right-side captions onto two even lines with verb-first wording, and moved greys onto the zinc ramp; audit is clean and slide and page imports render cleanly.",
+  "changes": {
+   "textLines": 10,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 383965,
+   "docxBytes": 306923,
+   "at": "2026-12-13T22:02:37.452Z"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "chart-radial-area-petals-direct-value-captions",
+ "title": "Chart · radial area petals · direct value captions",
+ "description": "Four equally angled petals surround a shared unit opening. Each coloured annular area is proportional to its supplied count. Categories sit outside their own petals; exact counts sit inside positive petals, while zero keeps an unfilled, directly labelled position.",
+ "usageNote": "Compare four programme participation counts, service request categories or event session totals. Petal area represents the amount; radius is not a linear scale. Categories need not partition one whole and no total is implied. Use a direct count chart when a positive petal is too small to carry its exact value.",
+ "categories": [
+  "chart",
+  "stats"
+ ],
+ "width": 520,
+ "height": 503,
+ "bytes": 48519,
+ "sha256": "f1b9e313a26797dd3a13ef1105c2d16d1cf41a4a4c9666b50ef5f170bce9c152",
+ "thumbWidth": 1200,
+ "thumbHeight": 1160,
+ "upstream": {
+  "sha256": "a212863c6c5ab43deb3b9788f12791a3b2b08a14c71f94d1af97e7967e4ee664",
+  "bytes": 14611,
+  "renderedAt": "2026-12-13T00:45:43.782Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:03:01.284Z",
+  "summary": "Rewrote subtitle to start with Example and shifted petals from #5c8af0 with black counts to gallery accent #2563eb with white counts.",
+  "changes": {
+   "textLines": 1,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 163320,
+   "docxBytes": 116047,
+   "at": "2026-12-13T22:02:20.152Z"
+  }
+ }
+}

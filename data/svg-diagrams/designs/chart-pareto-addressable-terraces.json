@@ -1,0 +1,37 @@
+{
+ "id": "chart-pareto-addressable-terraces",
+ "title": "Pareto · cumulative terraces · addressable subset",
+ "description": "One terrace stacks the total count by ranked cause. The inner terrace accumulates the exact addressable subset, making the growth of both quantities and the gap between them visible.",
+ "usageNote": "Use for ranked incident, refund, or audit findings where every record belongs to one cause and the addressable subset is explicitly counted.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 722,
+ "height": 635,
+ "bytes": 60516,
+ "sha256": "fd319096f373a44b4bbab36d5fcdf69b0d4b61352d52445291bf96a433c59abf",
+ "thumbWidth": 1200,
+ "thumbHeight": 1056,
+ "upstream": {
+  "sha256": "88225889bd7eb0905c9a3a724c90611e027d29ab6a9c0324d6971ae74f15d926",
+  "bytes": 30819,
+  "renderedAt": "2026-12-13T00:45:34.225Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:04:03.498Z",
+  "summary": "Reworded the subtitle to open with Example and tightened the subhead and footer copy, aligned near-miss accent blues to #1d4ed8 and #1e40af alongside zinc greys, and nudged the 138 label above the 150 gridline.",
+  "changes": {
+   "textLines": 3,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 248783,
+   "docxBytes": 179160,
+   "at": "2026-12-13T22:02:45.445Z"
+  }
+ }
+}
