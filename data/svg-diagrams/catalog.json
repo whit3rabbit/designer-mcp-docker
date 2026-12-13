@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 24
+   "baked": 25
   },
   {
    "id": "table",
@@ -24,19 +24,19 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 16
+   "baked": 17
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 12
+   "baked": 13
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 15
+   "baked": 17
   },
   {
    "id": "funnel",
@@ -48,7 +48,7 @@
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 27
+   "baked": 31
   },
   {
    "id": "flowchart",
@@ -66,13 +66,13 @@
    "id": "org-chart",
    "title": "Org chart",
    "total": 9,
-   "baked": 4
+   "baked": 5
   },
   {
    "id": "tree",
    "title": "Tree",
    "total": 34,
-   "baked": 17
+   "baked": 18
   },
   {
    "id": "mind-map",
@@ -96,7 +96,7 @@
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 14
+   "baked": 15
   },
   {
    "id": "swot",
@@ -114,7 +114,7 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 17
+   "baked": 18
   },
   {
    "id": "stats",
@@ -132,7 +132,7 @@
    "id": "map",
    "title": "Map",
    "total": 24,
-   "baked": 8
+   "baked": 9
   },
   {
    "id": "list",
@@ -144,7 +144,7 @@
    "id": "cards",
    "title": "Cards",
    "total": 11,
-   "baked": 8
+   "baked": 9
   },
   {
    "id": "journey",
@@ -166,7 +166,7 @@
   }
  ],
  "total": 1073,
- "baked": 234,
+ "baked": 243,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -3555,7 +3555,16 @@
     "comparison"
    ],
    "description": "A vertical zipper whose two fabric tapes are the two named sides. Each row is one pair of counterparts, labelled on its tape beside a hooked tooth. Joined pairs interlock into one closed seam above the slider; below it the tapes curve apart and the remaining teeth face each other across an open gap that holds the derived count still open.",
-   "usageNote": "Use to show how far two sides have been joined pair by pair, such as the workstreams of a merger integration, a migration from an old system to a new one, feature parity between two products, or two teams adopting one process, with four to eight pairs of which at least one is joined and one still open. Joined pairs are listed first; the closed length is the count of joined pairs, not effort, value or time. Not for scored comparisons, pros and cons, timelines with dates, or pairs with partial progress."
+   "usageNote": "Use to show how far two sides have been joined pair by pair, such as the workstreams of a merger integration, a migration from an old system to a new one, feature parity between two products, or two teams adopting one process, with four to eight pairs of which at least one is joined and one still open. Joined pairs are listed first; the closed length is the count of joined pairs, not effort, value or time. Not for scored comparisons, pros and cons, timelines with dates, or pairs with partial progress.",
+   "width": 538,
+   "height": 595,
+   "bytes": 63411,
+   "sha256": "265426040c713ebacd580673b03cfaf98ffc584d868dea6316f64a9210e2e90a",
+   "thumbWidth": 1200,
+   "thumbHeight": 1327,
+   "svg": "svg/comparison-zipper-joined-open-pairs.svg",
+   "thumb": "thumbs/comparison-zipper-joined-open-pairs.webp",
+   "reviewed": true
   },
   {
    "id": "concept-map-feedback-annulus",
@@ -4174,7 +4183,16 @@
     "process"
    ],
    "description": "Four interlocking 3/4-circle fraction-pie units locked in 90-degree rotational symmetry around a central vertex, each pairing a lit semicircle (carrying an upright icon and title) with a darker folded-under quarter-wedge (carrying 01–04 and crease shading), linked by horizontal leaders to four staggered corner callouts.",
-   "usageNote": "Suits 4-stage repeating business cycles, closed-loop frameworks, and continuous improvement processes where four equal phases interlock seamlessly—such as product discovery loops, PDCA quality cycles, quarterly revenue planning, or customer retention flywheels. Fixed to exactly 4 stages; not for linear timelines, branching workflows, or quantitative proportions."
+   "usageNote": "Suits 4-stage repeating business cycles, closed-loop frameworks, and continuous improvement processes where four equal phases interlock seamlessly—such as product discovery loops, PDCA quality cycles, quarterly revenue planning, or customer retention flywheels. Fixed to exactly 4 stages; not for linear timelines, branching workflows, or quantitative proportions.",
+   "width": 976,
+   "height": 549,
+   "bytes": 60939,
+   "sha256": "4117af65fdbd8df58c2ebaf5201a58b8c61d8f38826e43c06e7c84a42985274c",
+   "thumbWidth": 1200,
+   "thumbHeight": 675,
+   "svg": "svg/cycle-interlocking-fraction-pies.svg",
+   "thumb": "thumbs/cycle-interlocking-fraction-pies.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-isometric-arrow-ring-phase-owned-segments",
@@ -4184,7 +4202,16 @@
     "process"
    ],
    "description": "Broad shallow arrow solids form a clockwise annular cycle. Each phase owns a readable upright caption directly on its arrow's roof, with an open center and no satellite nodes.",
-   "usageNote": "For a recurring plan-do-check-act routine, editorial cycle or customer renewal cycle. Three to five equal schematic segments preserve phase order. Segment size is not duration, effort, volume or a guarantee of improvement."
+   "usageNote": "For a recurring plan-do-check-act routine, editorial cycle or customer renewal cycle. Three to five equal schematic segments preserve phase order. Segment size is not duration, effort, volume or a guarantee of improvement.",
+   "width": 642,
+   "height": 499,
+   "bytes": 145793,
+   "sha256": "a974dd59b6e6d5fc111c26aa94ec5ba7197b1253febdc6cee97967c95f9b51e5",
+   "thumbWidth": 1200,
+   "thumbHeight": 933,
+   "svg": "svg/cycle-isometric-arrow-ring-phase-owned-segments.svg",
+   "thumb": "thumbs/cycle-isometric-arrow-ring-phase-owned-segments.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-isometric-loop-track-stage-blocks",
@@ -4221,7 +4248,16 @@
     "cycle"
    ],
    "description": "Three to six equal solid blocks, each with an icon on its roof, stand evenly around a round plinth; a raised arc channel with a painted head runs clockwise from each block to the next, an optional hub drum in the middle carries the loop's name upright on its roof, and each stage's title and optional description stand upright outside the plinth beside its block.",
-   "usageNote": "For a loop of three to six stages that repeats, such as plan-do-check-act, build-measure-learn, a sales or account cycle, quarterly planning, or a release or content cycle. Equal spacing shows order and recurrence, not duration, effort or share. Not for one-way processes with an end, branching flows, more than six stages or long stage descriptions."
+   "usageNote": "For a loop of three to six stages that repeats, such as plan-do-check-act, build-measure-learn, a sales or account cycle, quarterly planning, or a release or content cycle. Equal spacing shows order and recurrence, not duration, effort or share. Not for one-way processes with an end, branching flows, more than six stages or long stage descriptions.",
+   "width": 848,
+   "height": 522,
+   "bytes": 139490,
+   "sha256": "60881c93f153d8c2b367569585e2723862e77c12d9324d63d6eb45165c65ba9e",
+   "thumbWidth": 1200,
+   "thumbHeight": 739,
+   "svg": "svg/cycle-isometric-round-plinth-arc-arrows-icon-blocks-outer-labels.svg",
+   "thumb": "thumbs/cycle-isometric-round-plinth-arc-arrows-icon-blocks-outer-labels.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-knotted-band-lobes",
@@ -4240,7 +4276,16 @@
     "cycle"
    ],
    "description": "Two to five racetrack bands of one constant width share one spine, each the exact offset of the one inside it with concentric semicircle turns. Every loop starts at a numbered tab on the far left, runs right along its own bottom lane, turns round the right end, runs back along the top and down its left turn, ending in an arrowhead square to the band; all heads stop on one opening line just above the tabs, which run out through the opening. The bands are thin plates with lit walls, ramped in one hue from the deep inner loop to the pale outer one. Each loop's one-line note sits beside its tab and the shared core is named inside the innermost loop.",
-   "usageNote": "Use for two to five feedback loops of widening scope around one shared purpose: operating cadences from daily stand-ups to quarterly planning, learning loops from code review to strategy, customer feedback rings, escalation and control loops. Loop lengths and spacing are schematic and show nesting only, never duration or frequency. Not for one-way processes, independent categories, dated timelines or quantities."
+   "usageNote": "Use for two to five feedback loops of widening scope around one shared purpose: operating cadences from daily stand-ups to quarterly planning, learning loops from code review to strategy, customer feedback rings, escalation and control loops. Loop lengths and spacing are schematic and show nesting only, never duration or frequency. Not for one-way processes, independent categories, dated timelines or quantities.",
+   "width": 1156,
+   "height": 557,
+   "bytes": 203841,
+   "sha256": "ac17b731a09ce8f1aa3bc35b05c35735623432034be8047b5a55b848350bd533",
+   "thumbWidth": 1200,
+   "thumbHeight": 578,
+   "svg": "svg/cycle-nested-racetrack-loops.svg",
+   "thumb": "thumbs/cycle-nested-racetrack-loops.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-numbered-ring-side-cards",
@@ -8034,7 +8079,16 @@
     "hub-and-spoke"
    ],
    "description": "A geographic Earth positions a supplied business hub and one to four regional locations using sourced orthographic coordinates. Direct arrows retain supplied connections, with continuous land and upright role captions.",
-   "usageNote": "Office support, regional coordination and service coverage between two to five catalogued cities in the fixed 40°E equatorial orthographic hemisphere. Every supplied regional location receives one explicit directed connection from the same hub. Exact Natural Earth positions never move to fit labels. Arrows express connectivity, not travel paths, distances, amounts or flow. No arbitrary-name geocoding, unsupported locations, reverse connections or inferred links; overlapping city markers, crowded labels and connections crossing another city remain explicit layout failures."
+   "usageNote": "Office support, regional coordination and service coverage between two to five catalogued cities in the fixed 40°E equatorial orthographic hemisphere. Every supplied regional location receives one explicit directed connection from the same hub. Exact Natural Earth positions never move to fit labels. Arrows express connectivity, not travel paths, distances, amounts or flow. No arbitrary-name geocoding, unsupported locations, reverse connections or inferred links; overlapping city markers, crowded labels and connections crossing another city remain explicit layout failures.",
+   "width": 625,
+   "height": 696,
+   "bytes": 229124,
+   "sha256": "c79ef26a354c0089aee3139e941838a60a3fc297a994d21969593d589c28c5b6",
+   "thumbWidth": 1200,
+   "thumbHeight": 1336,
+   "svg": "svg/map-dimensional-globe-geographic-hub-route-callouts.svg",
+   "thumb": "thumbs/map-dimensional-globe-geographic-hub-route-callouts.webp",
+   "reviewed": true
   },
   {
    "id": "map-dot-density-unit-points-categories",
@@ -8775,7 +8829,16 @@
     "cards"
    ],
    "description": "Actual work cards belong to current state pools whose explicit capacity rails retain empty slots and visible excess work.",
-   "usageNote": "For service queues, editorial work or project delivery. Cards show supplied current work-state membership; slot counts derive from cards, explicit WIP capacity stays separate, and excess work remains visible without predicting completion."
+   "usageNote": "For service queues, editorial work or project delivery. Cards show supplied current work-state membership; slot counts derive from cards, explicit WIP capacity stays separate, and excess work remains visible without predicting completion.",
+   "width": 753,
+   "height": 474,
+   "bytes": 52289,
+   "sha256": "0f62bb868678752d61905e1622623deb31774adb98563855a7ba6ec07701ecd2",
+   "thumbWidth": 1200,
+   "thumbHeight": 755,
+   "svg": "svg/matrix-work-state-pools-capacity-rails.svg",
+   "thumb": "thumbs/matrix-work-state-pools-capacity-rails.webp",
+   "reviewed": true
   },
   {
    "id": "mind-map-fitted-triad-branch-owned-leaf-fields",
@@ -9041,7 +9104,16 @@
     "tree"
    ],
    "description": "One outer leadership enclosure contains two smaller manager arches. Each manager owns two full role rows inside the same boundary, expressing the reporting tree through nested space.",
-   "usageNote": "A programme team, a workshop operation or a small venue with one lead, two managers and two reports per manager. Every immediate enclosure means reports to its heading. No matrix reporting, functional-only grouping or numerical headcount scale."
+   "usageNote": "A programme team, a workshop operation or a small venue with one lead, two managers and two reports per manager. Every immediate enclosure means reports to its heading. No matrix reporting, functional-only grouping or numerical headcount scale.",
+   "width": 616,
+   "height": 487,
+   "bytes": 49948,
+   "sha256": "9a02641dc385037c29605dee2ea1277a2013144e7655132426fb9f63eb0cf47d",
+   "thumbWidth": 1200,
+   "thumbHeight": 949,
+   "svg": "svg/org-chart-nested-arched-scopes-owned-role-rows.svg",
+   "thumb": "thumbs/org-chart-nested-arched-scopes-owned-role-rows.webp",
+   "reviewed": true
   },
   {
    "id": "org-chart-radial-department-arcs-member-ring",
@@ -11154,7 +11226,16 @@
     "timeline"
    ],
    "description": "A collapsible spyglass lying on a ruled stand, drawn out from the eyepiece to the objective lens. Each tube section is one horizon, its length proportional to the supplied duration and its diameter widening in order toward the lens, with collars at the joints. Each horizon's name, duration and listed points sit above its section on a short leader; the stand's rail carries the cumulative time scale with a tick at every joint.",
-   "usageNote": "Use for two to five ordered horizons of unequal length, each with one to four points: a product roadmap by quarter spans, a strategy's near and long-term bets, a research programme's phases, a hiring plan's waves. Section lengths follow the supplied durations; widening diameter shows order only. Not for dated milestones, overlapping workstreams, statuses or unscheduled Now / Next / Later lists."
+   "usageNote": "Use for two to five ordered horizons of unequal length, each with one to four points: a product roadmap by quarter spans, a strategy's near and long-term bets, a research programme's phases, a hiring plan's waves. Section lengths follow the supplied durations; widening diameter shows order only. Not for dated milestones, overlapping workstreams, statuses or unscheduled Now / Next / Later lists.",
+   "width": 896,
+   "height": 367,
+   "bytes": 199077,
+   "sha256": "d8504602ff50f75c236ceb95aa115085794438e342e3c024ff7dc477933d9984",
+   "thumbWidth": 1200,
+   "thumbHeight": 492,
+   "svg": "svg/roadmap-telescope-sections-horizons.svg",
+   "thumb": "thumbs/roadmap-telescope-sections-horizons.webp",
+   "reviewed": true
   },
   {
    "id": "roadmap-version-support-handoffs",

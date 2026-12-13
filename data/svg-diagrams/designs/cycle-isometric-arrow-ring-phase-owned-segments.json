@@ -1,0 +1,37 @@
+{
+ "id": "cycle-isometric-arrow-ring-phase-owned-segments",
+ "title": "Cycle · isometric arrow ring · phase-owned segments",
+ "description": "Broad shallow arrow solids form a clockwise annular cycle. Each phase owns a readable upright caption directly on its arrow's roof, with an open center and no satellite nodes.",
+ "usageNote": "For a recurring plan-do-check-act routine, editorial cycle or customer renewal cycle. Three to five equal schematic segments preserve phase order. Segment size is not duration, effort, volume or a guarantee of improvement.",
+ "categories": [
+  "cycle",
+  "process"
+ ],
+ "width": 642,
+ "height": 499,
+ "bytes": 145793,
+ "sha256": "a974dd59b6e6d5fc111c26aa94ec5ba7197b1253febdc6cee97967c95f9b51e5",
+ "thumbWidth": 1200,
+ "thumbHeight": 933,
+ "upstream": {
+  "sha256": "3ad7fb27f1f2a545c09e49b31edd6ad4c3e67f1f27e2670cfb7911969006a2f1",
+  "bytes": 108875,
+  "renderedAt": "2026-12-13T00:49:36.155Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:33:36.189Z",
+  "summary": "Subtitle now leads with Example instead of Illustrative, and the Plan caption is rebalanced to two even lines; greys moved to the zinc ramp automatically.",
+  "changes": {
+   "textLines": 3,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 244816,
+   "docxBytes": 195601,
+   "at": "2026-12-13T14:31:31.215Z"
+  }
+ }
+}

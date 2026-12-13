@@ -1,0 +1,37 @@
+{
+ "id": "matrix-work-state-pools-capacity-rails",
+ "title": "Matrix · current work pools · task-slot capacity rails",
+ "description": "Actual work cards belong to current state pools whose explicit capacity rails retain empty slots and visible excess work.",
+ "usageNote": "For service queues, editorial work or project delivery. Cards show supplied current work-state membership; slot counts derive from cards, explicit WIP capacity stays separate, and excess work remains visible without predicting completion.",
+ "categories": [
+  "matrix",
+  "cards"
+ ],
+ "width": 753,
+ "height": 474,
+ "bytes": 52289,
+ "sha256": "0f62bb868678752d61905e1622623deb31774adb98563855a7ba6ec07701ecd2",
+ "thumbWidth": 1200,
+ "thumbHeight": 755,
+ "upstream": {
+  "sha256": "4498482eab896366aa66f3283d65a148dbc2cac8179c7a7f180bc4ba64e352a0",
+  "bytes": 19980,
+  "renderedAt": "2026-12-13T01:01:34.819Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:31:37.115Z",
+  "summary": "Reworded the first card body to Name the reader question and the useful outcome; greys moved to the zinc ramp automatically, audit stayed clean.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 216973,
+   "docxBytes": 155086,
+   "at": "2026-12-13T14:28:43.493Z"
+  }
+ }
+}

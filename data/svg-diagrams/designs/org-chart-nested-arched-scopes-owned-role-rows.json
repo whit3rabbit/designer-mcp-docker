@@ -1,0 +1,37 @@
+{
+ "id": "org-chart-nested-arched-scopes-owned-role-rows",
+ "title": "Org chart · nested arched scopes · owned role rows",
+ "description": "One outer leadership enclosure contains two smaller manager arches. Each manager owns two full role rows inside the same boundary, expressing the reporting tree through nested space.",
+ "usageNote": "A programme team, a workshop operation or a small venue with one lead, two managers and two reports per manager. Every immediate enclosure means reports to its heading. No matrix reporting, functional-only grouping or numerical headcount scale.",
+ "categories": [
+  "org-chart",
+  "tree"
+ ],
+ "width": 616,
+ "height": 487,
+ "bytes": 49948,
+ "sha256": "9a02641dc385037c29605dee2ea1277a2013144e7655132426fb9f63eb0cf47d",
+ "thumbWidth": 1200,
+ "thumbHeight": 949,
+ "upstream": {
+  "sha256": "fb47449cae5309559b2ca95f8424a0ed73c438dd3abb67eba1cb1eee7301591a",
+  "bytes": 13690,
+  "renderedAt": "2026-12-13T01:02:24.670Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:33:51.970Z",
+  "summary": "Sharper heading naming the nested scopes, Example-marked subtitle, and greys moved to the zinc ramp; text colours already passed contrast and stay as they were.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 204545,
+   "docxBytes": 142696,
+   "at": "2026-12-13T14:31:49.038Z"
+  }
+ }
+}

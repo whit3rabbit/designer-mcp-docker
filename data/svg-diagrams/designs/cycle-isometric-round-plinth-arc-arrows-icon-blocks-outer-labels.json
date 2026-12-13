@@ -1,0 +1,36 @@
+{
+ "id": "cycle-isometric-round-plinth-arc-arrows-icon-blocks-outer-labels",
+ "title": "Cycle · isometric round plinth · arc arrow channels · icon stage blocks · labels outside · optional center hub",
+ "description": "Three to six equal solid blocks, each with an icon on its roof, stand evenly around a round plinth; a raised arc channel with a painted head runs clockwise from each block to the next, an optional hub drum in the middle carries the loop's name upright on its roof, and each stage's title and optional description stand upright outside the plinth beside its block.",
+ "usageNote": "For a loop of three to six stages that repeats, such as plan-do-check-act, build-measure-learn, a sales or account cycle, quarterly planning, or a release or content cycle. Equal spacing shows order and recurrence, not duration, effort or share. Not for one-way processes with an end, branching flows, more than six stages or long stage descriptions.",
+ "categories": [
+  "cycle"
+ ],
+ "width": 848,
+ "height": 522,
+ "bytes": 139490,
+ "sha256": "60881c93f153d8c2b367569585e2723862e77c12d9324d63d6eb45165c65ba9e",
+ "thumbWidth": 1200,
+ "thumbHeight": 739,
+ "upstream": {
+  "sha256": "71323b7d57036d8635aeab559318291d43a65d75886e1e50cef977be55012241",
+  "bytes": 105111,
+  "renderedAt": "2026-12-13T00:49:39.484Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:31:43.458Z",
+  "summary": "Rebalanced the four stage descriptions so no line ends on an orphaned word, and let the automatic grey-to-zinc recolour through; audit stays clean at zero contrast, overflow and overlap findings.",
+  "changes": {
+   "textLines": 8,
+   "colors": 17
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 331655,
+   "docxBytes": 277652,
+   "at": "2026-12-13T14:29:24.332Z"
+  }
+ }
+}
