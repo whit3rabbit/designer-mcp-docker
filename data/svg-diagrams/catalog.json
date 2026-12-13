@@ -30,13 +30,13 @@
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 42
+   "baked": 43
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 126
+   "baked": 130
   },
   {
    "id": "funnel",
@@ -120,13 +120,13 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 26
+   "baked": 27
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 111
+   "baked": 114
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 117
+   "baked": 122
   }
  ],
  "total": 1073,
- "baked": 642,
+ "baked": 652,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -2836,7 +2836,16 @@
     "chart"
    ],
    "description": "Three to eight projected square prisms of equal footprint stand corner-on in one row on a shared floor plinth, each split into two to four touching segments whose heights are exactly proportional to each series value on one common scale. Every segment's exact value sits on its lit face when the segment is tall enough, otherwise beside the column with a leader and a series swatch; the column total stands above it, category names sit on the plinth's front face and a series key follows below.",
-   "usageNote": "Use for two to four additive parts of one nonnegative measure across three to eight categories, such as revenue by region split by product line, headcount by department split by level, support tickets by month split by channel or spend by quarter split by cost type, when a solid presentation look suits the slide. Not for negative amounts, parts that do not add up to a meaningful total, shares of one whole, more than four series, long category names or precise reading against gridlines."
+   "usageNote": "Use for two to four additive parts of one nonnegative measure across three to eight categories, such as revenue by region split by product line, headcount by department split by level, support tickets by month split by channel or spend by quarter split by cost type, when a solid presentation look suits the slide. Not for negative amounts, parts that do not add up to a meaningful total, shares of one whole, more than four series, long category names or precise reading against gridlines.",
+   "width": 912,
+   "height": 511,
+   "bytes": 115569,
+   "sha256": "9ade475481f40dd861732a6b4fd8b5e2f6fae516a16a4a8eea2fb390fed4253c",
+   "thumbWidth": 1200,
+   "thumbHeight": 672,
+   "svg": "svg/chart-isometric-stacked-prism-columns-segment-values.svg",
+   "thumb": "thumbs/chart-isometric-stacked-prism-columns-segment-values.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-station-platforms-floor-volume-ribbons",
@@ -2846,7 +2855,16 @@
     "process"
    ],
    "description": "Two to four stages stand as columns of projected station platforms on one plinth, left to right in supplied order. Every supplied volume between stations in neighboring stages is a flat ribbon on the floor whose width is exactly that volume on one shared scale, leaving the sending station's lit end and passing behind the receiving one. Each platform's front carries its name and its exact derived total, each ribbon its exact volume, and the plinth's front names the stages.",
-   "usageNote": "Use for one measured quantity moving through a chain of stages where every middle station passes on exactly what it receives: supply chain volumes from suppliers through plants to stores, data moving between systems in a pipeline, students moving from intake routes through programmes into destinations. Not for flows that skip a stage or run backwards, stations that keep or lose part of what they receive, more than three stations in one stage, or links that cannot be drawn without crossing."
+   "usageNote": "Use for one measured quantity moving through a chain of stages where every middle station passes on exactly what it receives: supply chain volumes from suppliers through plants to stores, data moving between systems in a pipeline, students moving from intake routes through programmes into destinations. Not for flows that skip a stage or run backwards, stations that keep or lose part of what they receive, more than three stations in one stage, or links that cannot be drawn without crossing.",
+   "width": 1002,
+   "height": 737,
+   "bytes": 87761,
+   "sha256": "2e89a6e5790259f7937f097f527bb5aa74f90bf354af2f538421b28b2daa677a",
+   "thumbWidth": 1200,
+   "thumbHeight": 883,
+   "svg": "svg/chart-isometric-station-platforms-floor-volume-ribbons.svg",
+   "thumb": "thumbs/chart-isometric-station-platforms-floor-volume-ribbons.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-treemap-group-platforms-area-exact-tiles",
@@ -2874,7 +2892,16 @@
     "chart"
    ],
    "description": "Two to six projected blocks stand corner-on along one shared floor, each built from exactly as many unit cubes as its whole-number count, five by two per layer filled from the back row up, with the exact count above its block, its name on the floor face below and a one-cube key stating the unit.",
-   "usageNote": "Use to compare small whole-number counts of discrete things across categories, where one item is one countable unit, such as new hires by team, deals signed by channel, stores by region, open roles by department or incidents by service. Not for fractions, negative or very large counts, shares of one whole, several measures per category or amounts that need a scale where one cube stands for more than one unit."
+   "usageNote": "Use to compare small whole-number counts of discrete things across categories, where one item is one countable unit, such as new hires by team, deals signed by channel, stores by region, open roles by department or incidents by service. Not for fractions, negative or very large counts, shares of one whole, several measures per category or amounts that need a scale where one cube stands for more than one unit.",
+   "width": 774,
+   "height": 387,
+   "bytes": 112933,
+   "sha256": "99f2f57908d554753ce392d29ea578cf8dc92ff866a5615f607079802ad32975",
+   "thumbWidth": 1200,
+   "thumbHeight": 600,
+   "svg": "svg/chart-isometric-unit-cube-stacks-exact-counts.svg",
+   "thumb": "thumbs/chart-isometric-unit-cube-stacks-exact-counts.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-waffle-hundred-unit-blocks-part-shares",
@@ -8272,7 +8299,16 @@
     "framework"
    ],
    "description": "Three measured icon cards surround the corners of an open triangle, with a named shared subject inside. Quiet edges connect all three corners without arrows or ranking.",
-   "usageNote": "Use for three interdependent principles, project constraints, or dimensions around a shared subject, such as people-process-technology or desirability-feasibility-viability. Exactly three concepts. Not a layered hierarchy, chronological process, measured tradeoff, ternary plot, or quantitative composition."
+   "usageNote": "Use for three interdependent principles, project constraints, or dimensions around a shared subject, such as people-process-technology or desirability-feasibility-viability. Exactly three concepts. Not a layered hierarchy, chronological process, measured tradeoff, ternary plot, or quantitative composition.",
+   "width": 570,
+   "height": 551,
+   "bytes": 51579,
+   "sha256": "afbf6d04fbd6b70ef96a2edc9867e5a158e36a4ad8e5350528bd00af45b69891",
+   "thumbWidth": 1200,
+   "thumbHeight": 1160,
+   "svg": "svg/framework-triangle-corner-cards-center-label.svg",
+   "thumb": "thumbs/framework-triangle-corner-cards-center-label.webp",
+   "reviewed": true
   },
   {
    "id": "framework-triangular-interlinked-rings-mutual-associations",
@@ -8281,7 +8317,16 @@
     "framework"
    ],
    "description": "Three captioned rings form a triangular partnership. Each ring weaves with both neighbours, preserving three mutual associations rather than a two-link chain.",
-   "usageNote": "Three mutually connected partners, disciplines or service roles. Use only for explicitly supplied all-to-all undirected associations. Ring overlap is a link motif, not set membership or measured overlap."
+   "usageNote": "Three mutually connected partners, disciplines or service roles. Use only for explicitly supplied all-to-all undirected associations. Ring overlap is a link motif, not set membership or measured overlap.",
+   "width": 646,
+   "height": 685,
+   "bytes": 48950,
+   "sha256": "1c84d8566fde637711590c941ae1b89ec8d805c70f5d78c31347cbfe30a3084e",
+   "thumbWidth": 1200,
+   "thumbHeight": 1272,
+   "svg": "svg/framework-triangular-interlinked-rings-mutual-associations.svg",
+   "thumb": "thumbs/framework-triangular-interlinked-rings-mutual-associations.webp",
+   "reviewed": true
   },
   {
    "id": "framework-triangular-prism-three-perspective-faces",
@@ -8290,7 +8335,16 @@
     "framework"
    ],
    "description": "A standing isometric triangular prism of three plates around a sunken court: the two front plates carry their perspectives on their outer walls, the back plate on its inner wall facing across the court, and the court floor names the shared subject.",
-   "usageNote": "For three peer perspectives on one subject: desirability, feasibility and viability of an idea; people, process and technology of a change; customer, team and business views of a service. Plate placement is structural, not a ranking or dependency, and plate and court sizes are schematic. Not for sequences, more than three perspectives or measured weights."
+   "usageNote": "For three peer perspectives on one subject: desirability, feasibility and viability of an idea; people, process and technology of a change; customer, team and business views of a service. Plate placement is structural, not a ranking or dependency, and plate and court sizes are schematic. Not for sequences, more than three perspectives or measured weights.",
+   "width": 510,
+   "height": 512,
+   "bytes": 60523,
+   "sha256": "3d0379385cf4599f2aad083ecddc508de640aa096d604d35e8155be4663d8e14",
+   "thumbWidth": 1200,
+   "thumbHeight": 1205,
+   "svg": "svg/framework-triangular-prism-three-perspective-faces.svg",
+   "thumb": "thumbs/framework-triangular-prism-three-perspective-faces.webp",
+   "reviewed": true
   },
   {
    "id": "framework-two-sided-goal-feedback-cascade",
@@ -8300,7 +8354,16 @@
     "process"
    ],
    "description": "Supplied hierarchy levels own goals on one descending channel and evidence on a separate ascending channel, with exact level correspondence.",
-   "usageNote": "Strategy rollout, school policy implementation and regional service standards. Supplied communication hierarchy, not inferred reporting rights or proven causal outcomes."
+   "usageNote": "Strategy rollout, school policy implementation and regional service standards. Supplied communication hierarchy, not inferred reporting rights or proven causal outcomes.",
+   "width": 752,
+   "height": 542,
+   "bytes": 52934,
+   "sha256": "8677eaff20123697677cc42057747d840f3ee81519076f84124f3f07c91a0861",
+   "thumbWidth": 1200,
+   "thumbHeight": 865,
+   "svg": "svg/framework-two-sided-goal-feedback-cascade.svg",
+   "thumb": "thumbs/framework-two-sided-goal-feedback-cascade.webp",
+   "reviewed": true
   },
   {
    "id": "framework-umbrella-covered-cards-rain-outside",
@@ -8330,7 +8393,16 @@
     "stats"
    ],
    "description": "A thick round vault door with a stepped edge and a spoked handle wheel, set in a square steel frame and seen at an oblique angle. Four to ten locking bolts radiate around the rim, one per named control: an engaged bolt is thrown across the gap into its socket in the frame, a disengaged one stays retracted and leaves its socket empty. Each bolt is labelled outside the frame with a lock or open-lock badge, and a nameplate on the frame gives the derived count of engaged and open bolts.",
-   "usageNote": "Use for the safeguards around one critical asset, each either in place or not: security controls on a crown-jewel system, approvals required before a release, conditions precedent before a deal closes, compliance checks on a regulated process, launch gates on a product. Counts are derived from the supplied states; bolt positions around the rim show order only. Not for scores, partial completion, more than ten controls, or controls spread across several assets."
+   "usageNote": "Use for the safeguards around one critical asset, each either in place or not: security controls on a crown-jewel system, approvals required before a release, conditions precedent before a deal closes, compliance checks on a regulated process, launch gates on a product. Counts are derived from the supplied states; bolt positions around the rim show order only. Not for scores, partial completion, more than ten controls, or controls spread across several assets.",
+   "width": 842,
+   "height": 585,
+   "bytes": 255563,
+   "sha256": "3f9c7a1b911f83fa353b6f6ee4632e217ec78b427154aad91836c979db1e7c85",
+   "thumbWidth": 1200,
+   "thumbHeight": 834,
+   "svg": "svg/framework-vault-door-bolts-controls.svg",
+   "thumb": "thumbs/framework-vault-door-bolts-controls.webp",
+   "reviewed": true
   },
   {
    "id": "framework-veined-leaf-regions",
@@ -13349,7 +13421,16 @@
     "roadmap"
    ],
    "description": "A rocket at the top of a rising curve whose exhaust trail runs back to the launch point, widening as it goes. The trail is a ribbon with visible thickness, cut by chevron joints into one numbered segment per step, shaded from faint at launch to the full accent at the rocket. A leader runs from each segment to the step's title and description, alternately inside and outside the curve.",
-   "usageNote": "Use for three to six ordered steps that build toward a launch or take-off: product launch plans, go-to-market steps, startup growth stages, fundraising rounds, campaign rollouts, programme ramp-ups. Equal segments show order only, never duration, effort or growth figures. Not for cycles, branching processes, dated timelines that need a time scale, or quantitative growth curves."
+   "usageNote": "Use for three to six ordered steps that build toward a launch or take-off: product launch plans, go-to-market steps, startup growth stages, fundraising rounds, campaign rollouts, programme ramp-ups. Equal segments show order only, never duration, effort or growth figures. Not for cycles, branching processes, dated timelines that need a time scale, or quantitative growth curves.",
+   "width": 694,
+   "height": 727,
+   "bytes": 62533,
+   "sha256": "f208cb8fcaa87532f96f20af2fc15c342a041b5942b226b32a299ff237cc0306",
+   "thumbWidth": 1200,
+   "thumbHeight": 1257,
+   "svg": "svg/process-rocket-trajectory-trail.svg",
+   "thumb": "thumbs/process-rocket-trajectory-trail.webp",
+   "reviewed": true
   },
   {
    "id": "process-s-curve-arrow-band-four-owned-phase-fields",
@@ -13387,7 +13468,16 @@
     "process"
    ],
    "description": "Exact earlier-stage returns occupy distinct reserved rails beneath a continuous ordered stage band, retaining each rework interval and its reason.",
-   "usageNote": "Editorial review, recruitment rework and proposal iteration. Explicit backward returns only; no inferred success conditions, elapsed time or automatic repeat count."
+   "usageNote": "Editorial review, recruitment rework and proposal iteration. Explicit backward returns only; no inferred success conditions, elapsed time or automatic repeat count.",
+   "width": 1046,
+   "height": 417,
+   "bytes": 54558,
+   "sha256": "54e76e93767af9a5be57d5231c863ea56f75a259ff6cf6ec9043b6aec8f47c64",
+   "thumbWidth": 1200,
+   "thumbHeight": 478,
+   "svg": "svg/process-stage-band-scoped-return-rails.svg",
+   "thumb": "thumbs/process-stage-band-scoped-return-rails.webp",
+   "reviewed": true
   },
   {
    "id": "process-stage-owned-input-accumulation-band",

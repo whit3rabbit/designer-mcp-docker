@@ -1,0 +1,36 @@
+{
+ "id": "framework-triangle-corner-cards-center-label",
+ "title": "Framework · triangle · corner icon cards · center label",
+ "description": "Three measured icon cards surround the corners of an open triangle, with a named shared subject inside. Quiet edges connect all three corners without arrows or ranking.",
+ "usageNote": "Use for three interdependent principles, project constraints, or dimensions around a shared subject, such as people-process-technology or desirability-feasibility-viability. Exactly three concepts. Not a layered hierarchy, chronological process, measured tradeoff, ternary plot, or quantitative composition.",
+ "categories": [
+  "framework"
+ ],
+ "width": 570,
+ "height": 551,
+ "bytes": 51579,
+ "sha256": "afbf6d04fbd6b70ef96a2edc9867e5a158e36a4ad8e5350528bd00af45b69891",
+ "thumbWidth": 1200,
+ "thumbHeight": 1160,
+ "upstream": {
+  "sha256": "6c3ceb694f3085d61088d0ce295a78e41220464753390fda6e89f6ad121b56f3",
+  "bytes": 14674,
+  "renderedAt": "2026-12-13T00:54:42.708Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:29:04.741Z",
+  "summary": "Balanced the Technology card description line wrap, centered the Operating model pill label, mapped neutral greys to zinc, and widened the embedded font.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 193373,
+   "docxBytes": 140576,
+   "at": "2026-12-13T21:28:23.958Z"
+  }
+ }
+}
