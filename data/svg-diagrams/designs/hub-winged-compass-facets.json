@@ -1,0 +1,37 @@
+{
+ "id": "hub-winged-compass-facets",
+ "title": "Hub & spoke · bilateral winged compass · folded ribbon facets · bowed label wings",
+ "description": "A sculpted central circular compass medallion flanked by four to twelve symmetrical horizontal winged arms arranged in left and right stacks. Each arm emerges from behind the central disc through a shaded back-fold neck into a two-tone faceted chevron collar holding an icon and bold two-digit index, extending into a surface label wing whose outer ends follow one continuous bowed arc.",
+ "usageNote": "Use for four to twelve capabilities, strategic pillars, operating domains, or ecosystem components organized around one central mission, platform, or core subject. Works best for balanced bilateral sets (especially 6, 8, 10, or 12 items) where numbered visual scanning and paired grouping around a single center clarify the whole. Arm widths and folds are schematic, never quantities or proportions. Not for numeric data, strict sequential timelines, branching hierarchies, or fewer than four items.",
+ "categories": [
+  "hub-and-spoke",
+  "framework"
+ ],
+ "width": 1068,
+ "height": 621,
+ "bytes": 109398,
+ "sha256": "858dbb834035f1795cbc7810f1733d805515e22901844e44f3bc15d1a30684d3",
+ "thumbWidth": 1200,
+ "thumbHeight": 698,
+ "upstream": {
+  "sha256": "4cb638fd17e781c7fd99f48b2c6f5ef8381bdb92f5e23653f0599535b7721ba7",
+  "bytes": 82778,
+  "renderedAt": "2026-12-13T00:57:14.300Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:48:52.379Z",
+  "summary": "Rewrote capability and center descriptions into parallel noun phrases with balanced line wraps, aligned terminology in item 10, and mapped greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 22,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 528513,
+   "docxBytes": 468016,
+   "at": "2026-12-13T21:47:04.809Z"
+  }
+ }
+}

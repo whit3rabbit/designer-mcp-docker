@@ -1,0 +1,37 @@
+{
+ "id": "pyramid-folded-banner-ribbon",
+ "title": "Pyramid · folded paper ribbon · shaded diagonal back-folds · numbered front bands · angled description banners",
+ "description": "A continuous folded paper ribbon zigzagging upward from a broad base to a sharp triangular apex cap. Three to six colored front trapezoid bands conform to one pyramid slope with bold two-digit tier numbers centered on each band, linked behind the gaps by darker shaded diagonal back-fold strips. Right-aligned headings step inward along the left slope while sleek angled-left description banners extend to a shared right edge.",
+ "usageNote": "Use for three to six ordered levels that build from a broad foundation to a focused apex, read bottom to top: a capability maturity model, a strategy hierarchy from mission to priorities, a customer loyalty ladder, or a skills progression. Supply the base first. Band widths and folds are schematic, never quantities or proportions. Not for numeric data, cycles, branching hierarchies, or more than six levels.",
+ "categories": [
+  "pyramid",
+  "process"
+ ],
+ "width": 980,
+ "height": 667,
+ "bytes": 62790,
+ "sha256": "720f0ba2822c5c55321aedd65c3c1682c49791520f7d4f0769a1b6970585370c",
+ "thumbWidth": 1200,
+ "thumbHeight": 817,
+ "upstream": {
+  "sha256": "06c81172ed1492cd9882866f74f569f41ad56aba1d5f9cf644602b56fe143d1b",
+  "bytes": 32243,
+  "renderedAt": "2026-12-12T22:22:16.715Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:49:05.944Z",
+  "summary": "Aligned the subtitle with stage 01 wording, made stage 05 parallel with stages 01–04 as an imperative clause, balanced line wraps to remove an orphaned word in stage 01, centered the bottom pill label, and moved greys onto the zinc ramp while keeping the blue ribbon scale.",
+  "changes": {
+   "textLines": 10,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 325034,
+   "docxBytes": 254895,
+   "at": "2026-12-13T21:47:08.640Z"
+  }
+ }
+}

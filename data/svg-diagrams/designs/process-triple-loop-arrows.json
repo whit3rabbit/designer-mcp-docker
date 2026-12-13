@@ -1,0 +1,37 @@
+{
+ "id": "process-triple-loop-arrows",
+ "title": "Process · triple braided circular arrows · central core loop · alternating captions",
+ "description": "Three connected circular arrow loops woven through a larger central ring with braided overpasses, inner icon medallions, and alternating top-bottom-top stage captions.",
+ "usageNote": "Use for a three-stage iterative process or continuous cycle where two outer loops feed into and out of a central core stage, such as discovery-build-measure, plan-execute-review, or attract-convert-retain. Not for linear timelines with more than three stages, hierarchies, or quantitative charts.",
+ "categories": [
+  "process",
+  "cycle"
+ ],
+ "width": 674,
+ "height": 545,
+ "bytes": 63758,
+ "sha256": "c9f22477f3f21ebb3d1226e2cb53673475b280df7201082fbb043b852e274d7e",
+ "thumbWidth": 1200,
+ "thumbHeight": 971,
+ "upstream": {
+  "sha256": "e376e122d39f9cf131a8914c98b84d0a9b8481874b9724f1818147827300bf15",
+  "bytes": 30860,
+  "renderedAt": "2026-12-13T01:08:24.368Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:48:35.704Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, rewrapped all three caption blocks to remove single-word orphans, and moved greys onto zinc.",
+  "changes": {
+   "textLines": 9,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 290787,
+   "docxBytes": 240993,
+   "at": "2026-12-13T21:43:12.729Z"
+  }
+ }
+}

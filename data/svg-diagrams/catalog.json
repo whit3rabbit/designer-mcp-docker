@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 137
+   "baked": 138
   },
   {
    "id": "table",
@@ -30,13 +30,13 @@
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 45
+   "baked": 46
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 153
+   "baked": 157
   },
   {
    "id": "funnel",
@@ -48,7 +48,7 @@
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 67
+   "baked": 68
   },
   {
    "id": "flowchart",
@@ -84,13 +84,13 @@
    "id": "pyramid",
    "title": "Pyramid",
    "total": 36,
-   "baked": 20
+   "baked": 22
   },
   {
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 35
+   "baked": 36
   },
   {
    "id": "matrix",
@@ -114,7 +114,7 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 53
+   "baked": 54
   },
   {
    "id": "stats",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 139
+   "baked": 141
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 139
+   "baked": 141
   }
  ],
  "total": 1073,
- "baked": 716,
+ "baked": 724,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -3319,7 +3319,16 @@
     "chart"
    ],
    "description": "Three to six translucent projected ice cubes stand corner-on along one floor, one per period in order. Each cube's volume is exactly its period's value on the first period's scale, its edges rounding as it melts, with the first cube's size outlined behind every later one. The water pooled around each cube has an area exactly proportional to the value lost since the first period. Each value stands above its cube, each period and its cumulative loss sit on the floor's front face, and a key names what ice volume and water area measure.",
-   "usageNote": "Suits one asset eroding period after period, the melting ice cube of a business: a legacy product's revenue, a cash pile being spent, an expiring patent's margin, a shrinking installed base or a customer cohort that only declines. Needs three to six ordered periods with values that never rise, in one unit. Not for values that recover or grow, for several separate assets, or for precise comparison of close values: use a line, a bar chart or a waterfall."
+   "usageNote": "Suits one asset eroding period after period, the melting ice cube of a business: a legacy product's revenue, a cash pile being spent, an expiring patent's margin, a shrinking installed base or a customer cohort that only declines. Needs three to six ordered periods with values that never rise, in one unit. Not for values that recover or grow, for several separate assets, or for precise comparison of close values: use a line, a bar chart or a waterfall.",
+   "width": 956,
+   "height": 419,
+   "bytes": 261970,
+   "sha256": "2692ab2ff6fcf1bf01d86a58e5164a5dc7c8038ba6accf0fbaf4c97a20787fa1",
+   "thumbWidth": 1200,
+   "thumbHeight": 526,
+   "svg": "svg/chart-melting-ice-cubes.svg",
+   "thumb": "thumbs/chart-melting-ice-cubes.webp",
+   "reviewed": true
   },
   {
    "id": "chart-mirrored-age-pyramid",
@@ -3339,7 +3348,16 @@
     "comparison"
    ],
    "description": "Two nonnegative series extend outward from an aligned category spine on one shared scale with exact value labels.",
-   "usageNote": "For regional channel demand, workforce profiles or measured feature comparisons. Uses supplied nonnegative values in one common unit; zero remains unpainted. Not for mixed units, signed values or qualitative ratings."
+   "usageNote": "For regional channel demand, workforce profiles or measured feature comparisons. Uses supplied nonnegative values in one common unit; zero remains unpainted. Not for mixed units, signed values or qualitative ratings.",
+   "width": 708,
+   "height": 364,
+   "bytes": 50323,
+   "sha256": "08e3e3a3b6c1ebc0959f984dfe4633b693737efe99c56d54895f93cfac554ffe",
+   "thumbWidth": 1200,
+   "thumbHeight": 617,
+   "svg": "svg/chart-mirrored-bars-shared-scale-center-categories.svg",
+   "thumb": "thumbs/chart-mirrored-bars-shared-scale-center-categories.webp",
+   "reviewed": true
   },
   {
    "id": "chart-mix-paired-half-rings",
@@ -9931,7 +9949,16 @@
     "framework"
    ],
    "description": "A sculpted central circular compass medallion flanked by four to twelve symmetrical horizontal winged arms arranged in left and right stacks. Each arm emerges from behind the central disc through a shaded back-fold neck into a two-tone faceted chevron collar holding an icon and bold two-digit index, extending into a surface label wing whose outer ends follow one continuous bowed arc.",
-   "usageNote": "Use for four to twelve capabilities, strategic pillars, operating domains, or ecosystem components organized around one central mission, platform, or core subject. Works best for balanced bilateral sets (especially 6, 8, 10, or 12 items) where numbered visual scanning and paired grouping around a single center clarify the whole. Arm widths and folds are schematic, never quantities or proportions. Not for numeric data, strict sequential timelines, branching hierarchies, or fewer than four items."
+   "usageNote": "Use for four to twelve capabilities, strategic pillars, operating domains, or ecosystem components organized around one central mission, platform, or core subject. Works best for balanced bilateral sets (especially 6, 8, 10, or 12 items) where numbered visual scanning and paired grouping around a single center clarify the whole. Arm widths and folds are schematic, never quantities or proportions. Not for numeric data, strict sequential timelines, branching hierarchies, or fewer than four items.",
+   "width": 1068,
+   "height": 621,
+   "bytes": 109398,
+   "sha256": "858dbb834035f1795cbc7810f1733d805515e22901844e44f3bc15d1a30684d3",
+   "thumbWidth": 1200,
+   "thumbHeight": 698,
+   "svg": "svg/hub-winged-compass-facets.svg",
+   "thumb": "thumbs/hub-winged-compass-facets.webp",
+   "reviewed": true
   },
   {
    "id": "infrastructure-rack-elevation",
@@ -10324,7 +10351,16 @@
     "framework"
    ],
    "description": "A low-poly mountain massif with stepped shoulders, its facets lit from the left and shaded right of a winding ridge, cut into three to five equal altitude strata whose seams run along the facet edges. The strata pale with altitude to a snow cap, each carries an icon badge and is labelled beside the mountain, alternately left and right, with a leader from its flank to its title and description. A pennant on the summit carries the goal.",
-   "usageNote": "Use for ordered levels climbed toward one goal: a maturity model from ad-hoc to optimized, a skills path from novice to expert, a growth plan from launch to market leadership, a sustainability programme from compliance to net zero. The first level is the base, the last the snow-capped peak below the goal. Strata are equal in height and the mountain's outline is schematic; neither carries a value. Not for quantities, timelines with dates, cycles or a hidden-versus-visible split."
+   "usageNote": "Use for ordered levels climbed toward one goal: a maturity model from ad-hoc to optimized, a skills path from novice to expert, a growth plan from launch to market leadership, a sustainability programme from compliance to net zero. The first level is the base, the last the snow-capped peak below the goal. Strata are equal in height and the mountain's outline is schematic; neither carries a value. Not for quantities, timelines with dates, cycles or a hidden-versus-visible split.",
+   "width": 1008,
+   "height": 595,
+   "bytes": 66530,
+   "sha256": "aa639f441d7a54c538b2625ca0c54c3972518b2a37865fb5bf788ab91e773b10",
+   "thumbWidth": 1200,
+   "thumbHeight": 708,
+   "svg": "svg/layers-faceted-mountain-strata.svg",
+   "thumb": "thumbs/layers-faceted-mountain-strata.webp",
+   "reviewed": true
   },
   {
    "id": "layers-house-of-cards-dependency-risk",
@@ -14094,7 +14130,16 @@
     "cycle"
    ],
    "description": "Three connected circular arrow loops woven through a larger central ring with braided overpasses, inner icon medallions, and alternating top-bottom-top stage captions.",
-   "usageNote": "Use for a three-stage iterative process or continuous cycle where two outer loops feed into and out of a central core stage, such as discovery-build-measure, plan-execute-review, or attract-convert-retain. Not for linear timelines with more than three stages, hierarchies, or quantitative charts."
+   "usageNote": "Use for a three-stage iterative process or continuous cycle where two outer loops feed into and out of a central core stage, such as discovery-build-measure, plan-execute-review, or attract-convert-retain. Not for linear timelines with more than three stages, hierarchies, or quantitative charts.",
+   "width": 674,
+   "height": 545,
+   "bytes": 63758,
+   "sha256": "c9f22477f3f21ebb3d1226e2cb53673475b280df7201082fbb043b852e274d7e",
+   "thumbWidth": 1200,
+   "thumbHeight": 971,
+   "svg": "svg/process-triple-loop-arrows.svg",
+   "thumb": "thumbs/process-triple-loop-arrows.webp",
+   "reviewed": true
   },
   {
    "id": "process-tube-ring-slices",
@@ -14411,7 +14456,16 @@
     "process"
    ],
    "description": "A continuous folded paper ribbon zigzagging upward from a broad base to a sharp triangular apex cap. Three to six colored front trapezoid bands conform to one pyramid slope with bold two-digit tier numbers centered on each band, linked behind the gaps by darker shaded diagonal back-fold strips. Right-aligned headings step inward along the left slope while sleek angled-left description banners extend to a shared right edge.",
-   "usageNote": "Use for three to six ordered levels that build from a broad foundation to a focused apex, read bottom to top: a capability maturity model, a strategy hierarchy from mission to priorities, a customer loyalty ladder, or a skills progression. Supply the base first. Band widths and folds are schematic, never quantities or proportions. Not for numeric data, cycles, branching hierarchies, or more than six levels."
+   "usageNote": "Use for three to six ordered levels that build from a broad foundation to a focused apex, read bottom to top: a capability maturity model, a strategy hierarchy from mission to priorities, a customer loyalty ladder, or a skills progression. Supply the base first. Band widths and folds are schematic, never quantities or proportions. Not for numeric data, cycles, branching hierarchies, or more than six levels.",
+   "width": 980,
+   "height": 667,
+   "bytes": 62790,
+   "sha256": "720f0ba2822c5c55321aedd65c3c1682c49791520f7d4f0769a1b6970585370c",
+   "thumbWidth": 1200,
+   "thumbHeight": 817,
+   "svg": "svg/pyramid-folded-banner-ribbon.svg",
+   "thumb": "thumbs/pyramid-folded-banner-ribbon.webp",
+   "reviewed": true
   },
   {
    "id": "pyramid-folded-slat-banners",
@@ -14772,7 +14826,16 @@
     "process"
    ],
    "description": "Three or five overlapping 3D cylindrical discs rising symmetrically from outer base tiers to an elevated central apex, with lit elliptical top decks carrying icons, shaded curved walls carrying step indices, shoulder-clipped cast shadows, and balanced callout cards linked to each disc.",
-   "usageNote": "Use for a three- or five-stage symmetric arc, buildup-peak-delivery progression, or tiered pyramid where outer foundations support an elevated central climax or core goal. Not for branching workflows, even-numbered lists, or quantitative charts."
+   "usageNote": "Use for a three- or five-stage symmetric arc, buildup-peak-delivery progression, or tiered pyramid where outer foundations support an elevated central climax or core goal. Not for branching workflows, even-numbered lists, or quantitative charts.",
+   "width": 908,
+   "height": 563,
+   "bytes": 62463,
+   "sha256": "22b7228cd1bacbbd03fffaa46fcad76971b617bb552d7457c16904919475b91d",
+   "thumbWidth": 1200,
+   "thumbHeight": 744,
+   "svg": "svg/pyramid-tiered-cylinder-arch.svg",
+   "thumb": "thumbs/pyramid-tiered-cylinder-arch.webp",
+   "reviewed": true
   },
   {
    "id": "pyramid-toy-brick-tiers",
@@ -14990,7 +15053,16 @@
     "process"
    ],
    "description": "Three named phase fields retain individual work records, supplied owners and exact keys. Explicit forward routes fork from shared prerequisites and join at work that requires multiple inputs, without inventing dependencies for unlinked work.",
-   "usageNote": "For compact proposed plans across three named phases, such as an event, a product launch, a system migration, a hiring onboarding or a course redesign, with three to six work records and explicit adjacent-phase prerequisites. Empty phases and unlinked records remain visible. Not for inferred dependencies, dated schedules, skipped-phase links, critical-path calculations or status dashboards."
+   "usageNote": "For compact proposed plans across three named phases, such as an event, a product launch, a system migration, a hiring onboarding or a course redesign, with three to six work records and explicit adjacent-phase prerequisites. Empty phases and unlinked records remain visible. Not for inferred dependencies, dated schedules, skipped-phase links, critical-path calculations or status dashboards.",
+   "width": 730,
+   "height": 455,
+   "bytes": 54872,
+   "sha256": "8b21649678ed14077e30bc2e0a6f2ab396c2bb1c18db7767b74ec2c547c3bf40",
+   "thumbWidth": 1200,
+   "thumbHeight": 748,
+   "svg": "svg/roadmap-phase-owned-work-prerequisite-map.svg",
+   "thumb": "thumbs/roadmap-phase-owned-work-prerequisite-map.webp",
+   "reviewed": true
   },
   {
    "id": "roadmap-project-buffer-escalation",
