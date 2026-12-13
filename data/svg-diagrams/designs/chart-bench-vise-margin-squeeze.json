@@ -1,0 +1,37 @@
+{
+ "id": "chart-bench-vise-margin-squeeze",
+ "title": "Chart · margin squeeze in a bench vise · block width to scale of the latest margin · jaw positions per period on a rule",
+ "description": "A steel bench vise squeezing a block whose width is the latest margin, to scale from the fixed jaw. A rule along the base marks where the moving jaw stood in each earlier period, so the squeeze reads as the jaw's travel, and the two jaws are labelled with the pressures closing them.",
+ "usageNote": "Use for a margin or buffer being squeezed between two pressures over time: gross margin between price pressure and rising costs, schedule slack between a fixed deadline and growing scope, headcount buffer between hiring freezes and attrition. Needs three to eight periods in time order with a supplied percentage each, and names for the two pressures. Not for values that rise, or for several series.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 740,
+ "height": 507,
+ "bytes": 81047,
+ "sha256": "ec1a835dd9c84e14fbd208f036e8059e04c1b491cc92a961ed5dae74add7ee3f",
+ "thumbWidth": 1200,
+ "thumbHeight": 822,
+ "upstream": {
+  "sha256": "fd19dc67897438150e878cf0aa9176a358625d43ddbb19ccf2285a22ed164fd4",
+  "bytes": 49979,
+  "renderedAt": "2026-12-13T00:41:39.884Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:41:55.235Z",
+  "summary": "Normalised the near-miss blue #245cd6 on the block side face to the canonical darker accent #1d4ed8 and let apply move the greys to zinc; the data labels needed no wording change and the audit was already clean.",
+  "changes": {
+   "textLines": 0,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 242514,
+   "docxBytes": 188232,
+   "at": "2026-12-13T14:38:41.934Z"
+  }
+ }
+}

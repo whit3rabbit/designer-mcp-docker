@@ -1,0 +1,37 @@
+{
+ "id": "pyramid-diagonal-slices-rows",
+ "title": "Pyramid · diagonal paper slices folded into rows · crease lips · index end blocks · optional value-scaled widths · base icons",
+ "description": "An equilateral triangle cut into four to seven parallel diagonal strips, each rising from the base parallel to the right edge. At the left edge every strip folds over a rolled crease and turns exactly horizontal, keeping its width: its folded flap lies over its own slice, tucks under the next slice, and leaves the triangle's right edge as a row carrying the level's title, description, optional value and a large index number on a darker end block. Optional icons sit in badges at the slice bases. With values, each strip's width along the base and as its row is to scale.",
+ "usageNote": "Use for four to seven levels that build on each other from a foundation to an apex, read as a pyramid and as a list at once: a data or technology capability stack, a strategy from foundations to decisions, a maturity or skills hierarchy, a needs hierarchy, or budget, effort or headcount split across dependent layers. Supplied positive values (for every level or none, each at least 10% of the total) set strip widths to scale; without them strips are equal and show order only. Not for cycles, branching hierarchies, independent categories, more than seven levels or values below a tenth of the total.",
+ "categories": [
+  "pyramid",
+  "layers"
+ ],
+ "width": 1108,
+ "height": 611,
+ "bytes": 81613,
+ "sha256": "4917013912ae03b0822be8daac24e6058f988de9a630292da77247ef553fd7b8",
+ "thumbWidth": 1200,
+ "thumbHeight": 662,
+ "upstream": {
+  "sha256": "1cb99a51c16bea719065e64cd053e1018cff88aaecf5eea57d04b9bf2b8224fc",
+  "bytes": 52569,
+  "renderedAt": "2026-12-12T22:22:15.604Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:41:35.375Z",
+  "summary": "Kept the already-parallel wording and the value-scaled blue scale intact; only the automatic grey-to-zinc move and font widening changed the diagram, with the audit still clean.",
+  "changes": {
+   "textLines": 0,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 515577,
+   "docxBytes": 418932,
+   "at": "2026-12-13T14:38:35.028Z"
+  }
+ }
+}

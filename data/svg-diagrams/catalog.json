@@ -6,31 +6,31 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 30
+   "baked": 33
   },
   {
    "id": "table",
    "title": "Table",
    "total": 16,
-   "baked": 10
+   "baked": 11
   },
   {
    "id": "pricing",
    "title": "Pricing",
    "total": 9,
-   "baked": 3
+   "baked": 4
   },
   {
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 18
+   "baked": 19
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 14
+   "baked": 15
   },
   {
    "id": "process",
@@ -42,13 +42,13 @@
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 16
+   "baked": 17
   },
   {
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 37
+   "baked": 40
   },
   {
    "id": "flowchart",
@@ -60,7 +60,7 @@
    "id": "architecture",
    "title": "Architecture",
    "total": 40,
-   "baked": 26
+   "baked": 27
   },
   {
    "id": "org-chart",
@@ -84,13 +84,13 @@
    "id": "pyramid",
    "title": "Pyramid",
    "total": 36,
-   "baked": 11
+   "baked": 12
   },
   {
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 20
+   "baked": 21
   },
   {
    "id": "matrix",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 19
+   "baked": 21
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 21
+   "baked": 22
   }
  ],
  "total": 1073,
- "baked": 263,
+ "baked": 272,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1050,7 +1050,16 @@
     "comparison"
    ],
    "description": "A steel bench vise squeezing a block whose width is the latest margin, to scale from the fixed jaw. A rule along the base marks where the moving jaw stood in each earlier period, so the squeeze reads as the jaw's travel, and the two jaws are labelled with the pressures closing them.",
-   "usageNote": "Use for a margin or buffer being squeezed between two pressures over time: gross margin between price pressure and rising costs, schedule slack between a fixed deadline and growing scope, headcount buffer between hiring freezes and attrition. Needs three to eight periods in time order with a supplied percentage each, and names for the two pressures. Not for values that rise, or for several series."
+   "usageNote": "Use for a margin or buffer being squeezed between two pressures over time: gross margin between price pressure and rising costs, schedule slack between a fixed deadline and growing scope, headcount buffer between hiring freezes and attrition. Needs three to eight periods in time order with a supplied percentage each, and names for the two pressures. Not for values that rise, or for several series.",
+   "width": 740,
+   "height": 507,
+   "bytes": 81047,
+   "sha256": "ec1a835dd9c84e14fbd208f036e8059e04c1b491cc92a961ed5dae74add7ee3f",
+   "thumbWidth": 1200,
+   "thumbHeight": 822,
+   "svg": "svg/chart-bench-vise-margin-squeeze.svg",
+   "thumb": "thumbs/chart-bench-vise-margin-squeeze.webp",
+   "reviewed": true
   },
   {
    "id": "chart-benchmark-peer-range-rows-subject-marker",
@@ -1079,7 +1088,16 @@
     "comparison"
    ],
    "description": "A projected bookcase with three to five shelves, one per area. Each shelf holds one standing book per supplied item that exists and one dashed empty slot per item still missing, closed by a bookend; the last book before a gap leans into it. A card beside each shelf names the area with its derived share and count, and a key totals both states.",
-   "usageNote": "Use for coverage gaps counted per area: documentation written against pages still missing per product area, policies in place against those required per department, training modules built against planned per team, runbooks per service. Takes whole counts, up to sixteen items per shelf. Book heights and shades are decorative. Not for amounts, trends, rankings or more than five areas."
+   "usageNote": "Use for coverage gaps counted per area: documentation written against pages still missing per product area, policies in place against those required per department, training modules built against planned per team, runbooks per service. Takes whole counts, up to sixteen items per shelf. Book heights and shades are decorative. Not for amounts, trends, rankings or more than five areas.",
+   "width": 638,
+   "height": 887,
+   "bytes": 143168,
+   "sha256": "493c172bcdb24cd591e0180983dccfb7489c50a3ebdaca505db6c1375e471659",
+   "thumbWidth": 1200,
+   "thumbHeight": 1669,
+   "svg": "svg/chart-bookshelf-written-missing-docs.svg",
+   "thumb": "thumbs/chart-bookshelf-written-missing-docs.webp",
+   "reviewed": true
   },
   {
    "id": "chart-bottle-stacked-fills",
@@ -3829,7 +3847,16 @@
     "framework"
    ],
    "description": "Three equal ring arrows centered on an equilateral triangle, each an arc band closing on itself with an arrowhead, all running clockwise. The rings form true Borromean rings: each passes over the next at both of their crossings, with a thin ground-colored gap and a quiet shade at all six crossings, so no two rings are linked yet the three cannot come apart. Each band carries its driver's icon badge, the shared aim sits with its icon in the opening inside all three rings, and each driver's note sits upright beside its arrow.",
-   "usageNote": "Use for three self-reinforcing drivers that only hold together as a set around one aim: acquisition, engagement and retention behind growth; skills, trust and process behind a resilient team; cue, routine and reward behind a habit. The weave is a motif for mutual dependence; equal rings and arrows imply no size, rank, measured effect or sequence between the drivers. Not for two or four or more parts, sequential processes or quantities."
+   "usageNote": "Use for three self-reinforcing drivers that only hold together as a set around one aim: acquisition, engagement and retention behind growth; skills, trust and process behind a resilient team; cue, routine and reward behind a habit. The weave is a motif for mutual dependence; equal rings and arrows imply no size, rank, measured effect or sequence between the drivers. Not for two or four or more parts, sequential processes or quantities.",
+   "width": 942,
+   "height": 749,
+   "bytes": 109665,
+   "sha256": "8104edd6a3fb2060608941775770cb7550abde051ef73157e63c154a8e992ea6",
+   "thumbWidth": 1200,
+   "thumbHeight": 954,
+   "svg": "svg/cycle-borromean-arrow-rings.svg",
+   "thumb": "thumbs/cycle-borromean-arrow-rings.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-causal-paired-loops-shared-variable",
@@ -4376,7 +4403,16 @@
     "architecture"
    ],
    "description": "An even ring of 4, 6, or 8 numbered circular stage nodes orbiting a central dark core medallion along a segmented clockwise track with tangent arrowheads. Each stage node connects horizontally to a mirrored left or right callout card, anchored over a full-width foundation bar listing supporting infrastructure components.",
-   "usageNote": "Suits continuous multi-stage lifecycles built around a shared core and underlying platform: AI development and knowledge lifecycles, DevSecOps loops, product feedback cycles, data platform operations, and clinical or manufacturing quality systems. Needs an even count of 4–8 ordered stages, a central core summary, and a foundation bar with 2–4 supporting components. Not for odd stage counts, branching workflows, or quantitative comparisons."
+   "usageNote": "Suits continuous multi-stage lifecycles built around a shared core and underlying platform: AI development and knowledge lifecycles, DevSecOps loops, product feedback cycles, data platform operations, and clinical or manufacturing quality systems. Needs an even count of 4–8 ordered stages, a central core summary, and a foundation bar with 2–4 supporting components. Not for odd stage counts, branching workflows, or quantitative comparisons.",
+   "width": 900,
+   "height": 587,
+   "bytes": 66000,
+   "sha256": "bb9476c7e1a0acf4e6defadc77ca81422549d192833833dfbe990cc84dd7ce68",
+   "thumbWidth": 1200,
+   "thumbHeight": 783,
+   "svg": "svg/cycle-orbital-core-foundation.svg",
+   "thumb": "thumbs/cycle-orbital-core-foundation.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-overlapping-iris-blades-shared-opening",
@@ -4385,7 +4421,16 @@
     "cycle"
    ],
    "description": "Swept overlapping stage blades form one clockwise loop around a shared purpose, retaining explicit stage order without physical optical claims.",
-   "usageNote": "Recurring service improvement, programme review and publication cycles. Schematic ordered repetition, without quantitative blade area or elapsed time."
+   "usageNote": "Recurring service improvement, programme review and publication cycles. Schematic ordered repetition, without quantitative blade area or elapsed time.",
+   "width": 465,
+   "height": 606,
+   "bytes": 50588,
+   "sha256": "2a7e4c296dbbbca938b99937e6c762b67b8ffc9db8ad59e0e4b4327abebf5f4a",
+   "thumbWidth": 1200,
+   "thumbHeight": 1564,
+   "svg": "svg/cycle-overlapping-iris-blades-shared-opening.svg",
+   "thumb": "thumbs/cycle-overlapping-iris-blades-shared-opening.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-paired-return-bands-one-shared-stage",
@@ -4972,7 +5017,16 @@
     "pricing"
    ],
    "description": "Options across the top and grouped features down the left, with check, partial, dash, or short text cells. An optional recommendation rises above the neutral table as a tinted column with a measured label pill.",
-   "usageNote": "Use to compare two to four plans, products, or tools feature by feature, with three to twelve rows in up to four labelled groups, and optionally one recommended option. Not for processes, timelines, one item's details, or lists of items with statuses."
+   "usageNote": "Use to compare two to four plans, products, or tools feature by feature, with three to twelve rows in up to four labelled groups, and optionally one recommended option. Not for processes, timelines, one item's details, or lists of items with statuses.",
+   "width": 626,
+   "height": 688,
+   "bytes": 57910,
+   "sha256": "c750fc1f5228349a10196ea205af4435162bcc3d414419c0d2f84d977646118a",
+   "thumbWidth": 1200,
+   "thumbHeight": 1319,
+   "svg": "svg/feature-table-raised-column-marks.svg",
+   "thumb": "thumbs/feature-table-raised-column-marks.webp",
+   "reviewed": true
   },
   {
    "id": "finance-break-even-frontier",
@@ -6741,7 +6795,16 @@
     "funnel"
    ],
    "description": "Four touching solid tiers narrow below a shallow open inlet. Upright titles and explanations sit directly on their owning front faces; a restrained side return carries the depth.",
-   "usageNote": "Four qualitative buying, recruiting or investment-screening stages. Taper and depth show progression, never quantities or conversion."
+   "usageNote": "Four qualitative buying, recruiting or investment-screening stages. Taper and depth show progression, never quantities or conversion.",
+   "width": 566,
+   "height": 499,
+   "bytes": 63423,
+   "sha256": "2ba1f8f6075a670ca7fdfa9ca48009d75fb2076ac93f1a004664cdee3ff8c6d0",
+   "thumbWidth": 1200,
+   "thumbHeight": 1058,
+   "svg": "svg/funnel-isometric-slotted-taper-stage-faces.svg",
+   "thumb": "thumbs/funnel-isometric-slotted-taper-stage-faces.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-isometric-stacked-slabs-proportional-widths",
@@ -10755,7 +10818,16 @@
     "layers"
    ],
    "description": "An equilateral triangle cut into four to seven parallel diagonal strips, each rising from the base parallel to the right edge. At the left edge every strip folds over a rolled crease and turns exactly horizontal, keeping its width: its folded flap lies over its own slice, tucks under the next slice, and leaves the triangle's right edge as a row carrying the level's title, description, optional value and a large index number on a darker end block. Optional icons sit in badges at the slice bases. With values, each strip's width along the base and as its row is to scale.",
-   "usageNote": "Use for four to seven levels that build on each other from a foundation to an apex, read as a pyramid and as a list at once: a data or technology capability stack, a strategy from foundations to decisions, a maturity or skills hierarchy, a needs hierarchy, or budget, effort or headcount split across dependent layers. Supplied positive values (for every level or none, each at least 10% of the total) set strip widths to scale; without them strips are equal and show order only. Not for cycles, branching hierarchies, independent categories, more than seven levels or values below a tenth of the total."
+   "usageNote": "Use for four to seven levels that build on each other from a foundation to an apex, read as a pyramid and as a list at once: a data or technology capability stack, a strategy from foundations to decisions, a maturity or skills hierarchy, a needs hierarchy, or budget, effort or headcount split across dependent layers. Supplied positive values (for every level or none, each at least 10% of the total) set strip widths to scale; without them strips are equal and show order only. Not for cycles, branching hierarchies, independent categories, more than seven levels or values below a tenth of the total.",
+   "width": 1108,
+   "height": 611,
+   "bytes": 81613,
+   "sha256": "4917013912ae03b0822be8daac24e6058f988de9a630292da77247ef553fd7b8",
+   "thumbWidth": 1200,
+   "thumbHeight": 662,
+   "svg": "svg/pyramid-diagonal-slices-rows.svg",
+   "thumb": "thumbs/pyramid-diagonal-slices-rows.webp",
+   "reviewed": true
   },
   {
    "id": "pyramid-faceted-3d-layers-callouts",
@@ -12409,7 +12481,16 @@
     "roadmap"
    ],
    "description": "Three to six phases in order on one strip of paper folded like an accordion. Each fold turns the strip, so every phase owns one panel and neighboring panels face opposite ways, one lit and one in shade, with creases between them and a shadow on the floor under the folds. Each panel has a colored band with its number and optional date, then its name and description, all lying on the slanted face.",
-   "usageNote": "Suits a short sequence of phases told as one continuous unfolding story: a product roadmap, an onboarding plan, a campaign or event schedule, a migration in stages. Needs three to six phases, each with a name and a short description, and dates for every phase or none. Not for exact durations, overlapping work, many milestones or parallel tracks: use a proportional timeline, a Gantt chart or a roadmap with lanes."
+   "usageNote": "Suits a short sequence of phases told as one continuous unfolding story: a product roadmap, an onboarding plan, a campaign or event schedule, a migration in stages. Needs three to six phases, each with a name and a short description, and dates for every phase or none. Not for exact durations, overlapping work, many milestones or parallel tracks: use a proportional timeline, a Gantt chart or a roadmap with lanes.",
+   "width": 1080,
+   "height": 349,
+   "bytes": 53200,
+   "sha256": "0c188724e843c5260d0fd4c90aadacde19cfce7187a0f6d5f5ee3614ba359d50",
+   "thumbWidth": 1200,
+   "thumbHeight": 388,
+   "svg": "svg/timeline-accordion-fold-phase-panels.svg",
+   "thumb": "thumbs/timeline-accordion-fold-phase-panels.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-advent-calendar-doors-countdown",

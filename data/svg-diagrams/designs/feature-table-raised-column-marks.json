@@ -1,0 +1,38 @@
+{
+ "id": "feature-table-raised-column-marks",
+ "title": "Feature table · raised highlighted column · check, partial, dash, and text cells",
+ "description": "Options across the top and grouped features down the left, with check, partial, dash, or short text cells. An optional recommendation rises above the neutral table as a tinted column with a measured label pill.",
+ "usageNote": "Use to compare two to four plans, products, or tools feature by feature, with three to twelve rows in up to four labelled groups, and optionally one recommended option. Not for processes, timelines, one item's details, or lists of items with statuses.",
+ "categories": [
+  "table",
+  "comparison",
+  "pricing"
+ ],
+ "width": 626,
+ "height": 688,
+ "bytes": 57910,
+ "sha256": "c750fc1f5228349a10196ea205af4435162bcc3d414419c0d2f84d977646118a",
+ "thumbWidth": 1200,
+ "thumbHeight": 1319,
+ "upstream": {
+  "sha256": "9d1d7944032fc6f02adc55daa86e4bc24dfeccecf74f3b5cc01700b5843ac465",
+  "bytes": 28067,
+  "renderedAt": "2026-12-12T22:21:42.532Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:42:04.776Z",
+  "summary": "Aligned the subtitle unit with the per-seat prices, darkened the Pro price text on the tinted column for contrast, and moved the near-miss accent pill text to the darker accent blue",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 213943,
+   "docxBytes": 146255,
+   "at": "2026-12-13T14:39:47.883Z"
+  }
+ }
+}
