@@ -1,0 +1,37 @@
+{
+ "id": "process-brick-wall-ladder-rung-steps",
+ "title": "Process · solid brick wall one course per blocker · ladder leaning on it with one numbered rung per step · step labels beside the ladder, blockers beside their courses",
+ "description": "A solid brick wall in staggered bond with toothed ends, one course per supplied blocker from the base up, named by a heading beside its top. A ladder with real rails and rungs leans on the wall's top edge, one rung per step from the bottom, each rung led to its numbered title and description on the left; each course is led to its blocker on the right.",
+ "usageNote": "Use for three to seven ordered steps that get over a barrier made of three to six named blockers: entering a regulated market, winning adoption of a new tool, getting a stalled project approved, closing a skills gap. Courses count the blockers and rungs count the steps; neither shows size, effort or duration. Not for quantities, timelines, cycles or branching paths.",
+ "categories": [
+  "process",
+  "framework"
+ ],
+ "width": 982,
+ "height": 469,
+ "bytes": 97417,
+ "sha256": "7f2c447a144e5abd039ffcc7b623cfb51a76c412e53f00b16b00c835c3702d48",
+ "thumbWidth": 1200,
+ "thumbHeight": 573,
+ "upstream": {
+  "sha256": "51a697630d93d219bf8d5a947d8ebf8b1dea73cc53022fe92e93ea0e789c55d5",
+  "bytes": 65054,
+  "renderedAt": "2026-12-13T01:04:36.549Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:13:59.776Z",
+  "summary": "Replaced the repeated wall heading with Entry blockers, fixed awkward phrasing and line balance in steps 2 and 5 and the top blocker, moved neutrals to zinc, and aligned the two near-miss blues to #1e40af and #1d4ed8.",
+  "changes": {
+   "textLines": 6,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 356950,
+   "docxBytes": 297144,
+   "at": "2026-12-13T22:13:01.231Z"
+  }
+ }
+}

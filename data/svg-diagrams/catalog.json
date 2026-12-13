@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 148
+   "baked": 149
   },
   {
    "id": "table",
@@ -24,19 +24,19 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 65
+   "baked": 70
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 52
+   "baked": 53
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 182
+   "baked": 194
   },
   {
    "id": "funnel",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 168
+   "baked": 171
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 173
+   "baked": 177
   }
  ],
  "total": 1073,
- "baked": 807,
+ "baked": 822,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -3798,7 +3798,16 @@
     "comparison"
    ],
    "description": "A projected raft floating in a water basin in cross-section. Two to five pontoon cylinders under a planked deck are each as long as one float's amount, named with their amount on the deck's front edge above them. One to five chamfered iron weights hang on chains below, each as wide as one commitment's amount on the same scale and named on its face. The water stands on the pontoons at the commitments' total as a share of the floats' total, read on a draft staff marked from 0% to 100% of the buoyancy; past 100% the deck goes under. A plate at the waterline gives the derived floats' total, commitments' total and the room left or the excess.",
-   "usageNote": "Use for what keeps something afloat against what drags it down, on one basis: a company's runway sources against committed burn, a project's funding against committed costs, a team's capacity against its commitments, a household's income against fixed obligations. Needs two to five positive floats and one to five positive commitments in the same unit, each float at least 1/8 and each commitment at least 1/6 of the floats' total, with commitments at most a quarter above the floats. Not for signed values, many small items, or flows over time."
+   "usageNote": "Use for what keeps something afloat against what drags it down, on one basis: a company's runway sources against committed burn, a project's funding against committed costs, a team's capacity against its commitments, a household's income against fixed obligations. Needs two to five positive floats and one to five positive commitments in the same unit, each float at least 1/8 and each commitment at least 1/6 of the floats' total, with commitments at most a quarter above the floats. Not for signed values, many small items, or flows over time.",
+   "width": 984,
+   "height": 423,
+   "bytes": 190776,
+   "sha256": "66873c41056087cc6b55f4784c7a14835a352d11895db6c20491587b346dbd99",
+   "thumbWidth": 1200,
+   "thumbHeight": 516,
+   "svg": "svg/chart-raft-floats-hanging-weights.svg",
+   "thumb": "thumbs/chart-raft-floats-hanging-weights.webp",
+   "reviewed": true
   },
   {
    "id": "chart-rail-yard-deploy-cars",
@@ -3892,7 +3901,16 @@
     "chart"
    ],
    "description": "A long shaded arrow runs left to right and one ribbon winds around it as a helix, one turn per milestone. Each turn's front band climbs over the shaft from its bottom tip to its top tip, both tips standing exactly as far from the shaft's center line as the milestone's value on one shared scale, and carries that value where it crosses the shaft; its back half passes behind the shaft in the ribbon's darker reverse shade, easing into the next turn. Every band thins to an edge-on tip where the ribbon turns over. Milestone titles and optional descriptions stand upright beyond each turn's tip, alternating above and below.",
-   "usageNote": "Use for one measure at three to six successive milestones when growth is the story: annual recurring revenue at each funding round, users at each product launch, customers per year, output after each plant expansion, members at each programme stage. Turn heights are to scale; the even spacing of turns shows order, not elapsed time. Not for negative or zero values, values in different units, a smallest value under an eighth of the largest, more than six milestones, or reading precise differences between close values."
+   "usageNote": "Use for one measure at three to six successive milestones when growth is the story: annual recurring revenue at each funding round, users at each product launch, customers per year, output after each plant expansion, members at each programme stage. Turn heights are to scale; the even spacing of turns shows order, not elapsed time. Not for negative or zero values, values in different units, a smallest value under an eighth of the largest, more than six milestones, or reading precise differences between close values.",
+   "width": 918,
+   "height": 547,
+   "bytes": 168843,
+   "sha256": "7018ea80ef4d86fad65363742edf80860f9a75750b1b4d08af11763b0ca3c177",
+   "thumbWidth": 1200,
+   "thumbHeight": 715,
+   "svg": "svg/chart-ribbon-wrapped-arrow-growth.svg",
+   "thumb": "thumbs/chart-ribbon-wrapped-arrow-growth.webp",
+   "reviewed": true
   },
   {
    "id": "chart-ridgeline-overlapping-rows-shared-scale",
@@ -3938,7 +3956,16 @@
     "chart"
    ],
    "description": "Six to twelve equal-angle wedges run clockwise from the top in supplied order; each wedge stacks two to four bands outward from a shared zero at the centre, every band's area exactly proportional to its value. Quiet reference rings carry their values on the clearest seam, each wedge's label and exact total sit outside the rim, band values sit inside bands that hold them, and a side key names each part with its exact total and rounded share.",
-   "usageNote": "Use when a total and its make-up both change around a cycle: incidents by cause per month, support tickets by channel per month, energy use by source per month, visitors by type per weekday. Parts share one unit and add up to a meaningful total; values may be zero. Not for negative values, a single measure (use a plain rose), more than four parts, non-cyclic categories, or precise comparison of the outer bands, whose areas are harder to judge than the inner ones."
+   "usageNote": "Use when a total and its make-up both change around a cycle: incidents by cause per month, support tickets by channel per month, energy use by source per month, visitors by type per weekday. Parts share one unit and add up to a meaningful total; values may be zero. Not for negative values, a single measure (use a plain rose), more than four parts, non-cyclic categories, or precise comparison of the outer bands, whose areas are harder to judge than the inner ones.",
+   "width": 718,
+   "height": 539,
+   "bytes": 65267,
+   "sha256": "4945575ac932286b398282444b0f74f32084fa854771f1bd4eca6a8365d79ca5",
+   "thumbWidth": 1200,
+   "thumbHeight": 901,
+   "svg": "svg/chart-rose-stacked-equal-angle-wedges-area-bands-side-key.svg",
+   "thumb": "thumbs/chart-rose-stacked-equal-angle-wedges-area-bands-side-key.webp",
+   "reviewed": true
   },
   {
    "id": "chart-round-person-unit-field",
@@ -13325,7 +13352,16 @@
     "framework"
    ],
    "description": "Two to four inputs start as solid rounded heads stacked on the left, each holding an icon badge, title and description. From each head a band of constant width converges toward a shared axis and braids with the others along phase-shifted waves, every crossing alternating over and under with a thin panel-colored gap and a soft shadow on the strand beneath. After the braid the strands settle side by side into one cable that runs straight into a single solid arrow carrying the outcome. When values are supplied, each strand's width is its exact share of the arrow's width and the heads show the share and value, the arrow the total.",
-   "usageNote": "Use for two to four separate contributors that combine into one result: teams' workstreams into a launch, data sources into one model, funding sources into a project, departments into a merged organisation, research strands into a decision. Strand widths encode supplied amounts only when values are given; otherwise all strands are equal and carry no quantity. The braid shows combination, not sequence, dependency or timing. Not for more than four inputs, branching outcomes, ordered steps or flows that split again."
+   "usageNote": "Use for two to four separate contributors that combine into one result: teams' workstreams into a launch, data sources into one model, funding sources into a project, departments into a merged organisation, research strands into a decision. Strand widths encode supplied amounts only when values are given; otherwise all strands are equal and carry no quantity. The braid shows combination, not sequence, dependency or timing. Not for more than four inputs, branching outcomes, ordered steps or flows that split again.",
+   "width": 1266,
+   "height": 405,
+   "bytes": 117455,
+   "sha256": "3946d5609c1ca6ea326d859eb128f9a82b20a2a7f3220e3fe65c87fa48996f60",
+   "thumbWidth": 1200,
+   "thumbHeight": 384,
+   "svg": "svg/process-braided-inputs-merge-arrow.svg",
+   "thumb": "thumbs/process-braided-inputs-merge-arrow.webp",
+   "reviewed": true
   },
   {
    "id": "process-braided-knot-convergence",
@@ -13371,7 +13407,16 @@
     "framework"
    ],
    "description": "A solid brick wall in staggered bond with toothed ends, one course per supplied blocker from the base up, named by a heading beside its top. A ladder with real rails and rungs leans on the wall's top edge, one rung per step from the bottom, each rung led to its numbered title and description on the left; each course is led to its blocker on the right.",
-   "usageNote": "Use for three to seven ordered steps that get over a barrier made of three to six named blockers: entering a regulated market, winning adoption of a new tool, getting a stalled project approved, closing a skills gap. Courses count the blockers and rungs count the steps; neither shows size, effort or duration. Not for quantities, timelines, cycles or branching paths."
+   "usageNote": "Use for three to seven ordered steps that get over a barrier made of three to six named blockers: entering a regulated market, winning adoption of a new tool, getting a stalled project approved, closing a skills gap. Courses count the blockers and rungs count the steps; neither shows size, effort or duration. Not for quantities, timelines, cycles or branching paths.",
+   "width": 982,
+   "height": 469,
+   "bytes": 97417,
+   "sha256": "7f2c447a144e5abd039ffcc7b623cfb51a76c412e53f00b16b00c835c3702d48",
+   "thumbWidth": 1200,
+   "thumbHeight": 573,
+   "svg": "svg/process-brick-wall-ladder-rung-steps.svg",
+   "thumb": "thumbs/process-brick-wall-ladder-rung-steps.webp",
+   "reviewed": true
   },
   {
    "id": "process-capacity-pipe-constraint-core",
@@ -13437,7 +13482,16 @@
     "framework"
    ],
    "description": "A continuous colored ribbon coiling horizontally across a dark vertical monolith pillar and wrapping behind it via alternating semicircular U-bends, with stage titles on the front straps, stage summaries on the pillar bays, icons seated in each coil turn, and paired flanking left and right step callouts.",
-   "usageNote": "Suits 3–4 phase multi-step lifecycles, operational frameworks, and end-to-end delivery processes where each phase pairs a central governance or summary narrative with two concrete execution steps (6–8 steps total). Not for branching workflows, loose unordered lists, or quantitative charts."
+   "usageNote": "Suits 3–4 phase multi-step lifecycles, operational frameworks, and end-to-end delivery processes where each phase pairs a central governance or summary narrative with two concrete execution steps (6–8 steps total). Not for branching workflows, loose unordered lists, or quantitative charts.",
+   "width": 976,
+   "height": 597,
+   "bytes": 61848,
+   "sha256": "5f7d2a8538d196ea351a12e63d034b9f1feab668d0bb7df2f102bf355fd4cf46",
+   "thumbWidth": 1200,
+   "thumbHeight": 734,
+   "svg": "svg/process-coiled-pillar-ribbon.svg",
+   "thumb": "thumbs/process-coiled-pillar-ribbon.webp",
+   "reviewed": true
   },
   {
    "id": "process-coiled-ribbon-posts",
@@ -13513,7 +13567,16 @@
     "framework"
    ],
    "description": "Three to five parallel vertical colored faceted pencil shafts fanning evenly at the top with rounded caps and centered circular icon badges, bending inward through deeply shaded 3D angled fold segments to fuse into one compact multi-faceted barrel with fluted collar scallops, tapering into a shaded cedar-wood cone and dark graphite point over a quiet flat contact shadow. Measured side callouts link from markers on each upper shaft via non-crossing leaders, with an optional goal pill anchored below the tip.",
-   "usageNote": "Use for three to five parallel inputs, workstreams, capabilities, or contributing disciplines that converge into one focused outcome—such as cross-functional launch streams, strategic planning pillars, research inputs to a decision, creative production phases, or revenue growth levers. Shaft widths are schematic and carry no quantitative size. Not for proportional funnels, numeric comparisons, repeating cycles, branching decisions, or dated timelines."
+   "usageNote": "Use for three to five parallel inputs, workstreams, capabilities, or contributing disciplines that converge into one focused outcome—such as cross-functional launch streams, strategic planning pillars, research inputs to a decision, creative production phases, or revenue growth levers. Shaft widths are schematic and carry no quantitative size. Not for proportional funnels, numeric comparisons, repeating cycles, branching decisions, or dated timelines.",
+   "width": 788,
+   "height": 621,
+   "bytes": 63533,
+   "sha256": "c378d1b6b88662148a6c5bef9c4f51d052a884f84bbc22f70f51f0b64938363e",
+   "thumbWidth": 1200,
+   "thumbHeight": 946,
+   "svg": "svg/process-converging-pencil-shafts.svg",
+   "thumb": "thumbs/process-converging-pencil-shafts.webp",
+   "reviewed": true
   },
   {
    "id": "process-conveyor-belt-stage-signs-unit-boxes",
@@ -16386,8 +16449,8 @@
    "usageNote": "Use for cumulative progressions where each level keeps what the previous ones established: maturity models, skill or career levels, service tiers, adoption stages. Step size is schematic, not measured effort or time. Not for independent options, repeating cycles or parallel tracks.",
    "width": 536,
    "height": 636,
-   "bytes": 61886,
-   "sha256": "dfbfe69e0165616526f55fd6639558ac5563830cbc4f5f84d60878c6de646f87",
+   "bytes": 61888,
+   "sha256": "eda5ed1e9fd9077433227a0d884ba093a9cbc393a36a84198fabc88c9b69a544",
    "thumbWidth": 1200,
    "thumbHeight": 1424,
    "svg": "svg/steps-isometric-block-staircase-owned-risers.svg",
@@ -16581,7 +16644,16 @@
     "process"
    ],
    "description": "A single horizontal line ending in an arrow, with a numbered marker for every step on it, and under each marker a tinted icon tile, a title, and a description.",
-   "usageNote": "Use for three to six steps of one process that read left to right, such as how a product works, a checkout flow, or a support procedure, where each step has its own icon. Not for dated milestones, steps in two parallel tracks, cycles that repeat, or items with no order."
+   "usageNote": "Use for three to six steps of one process that read left to right, such as how a product works, a checkout flow, or a support procedure, where each step has its own icon. Not for dated milestones, steps in two parallel tracks, cycles that repeat, or items with no order.",
+   "width": 792,
+   "height": 272,
+   "bytes": 52657,
+   "sha256": "1a61d48f6474e39913aba3d9b4adc34aeb95dffa446c34c13f83d4c3f21b6aac",
+   "thumbWidth": 1200,
+   "thumbHeight": 412,
+   "svg": "svg/steps-line-numbered-markers-icon-captions.svg",
+   "thumb": "thumbs/steps-line-numbered-markers-icon-captions.webp",
+   "reviewed": true
   },
   {
    "id": "steps-nested-shell-bands",
@@ -16609,7 +16681,16 @@
     "process"
    ],
    "description": "Three to six lit spheres rising from left to right above one shared floor, each sphere's height above the floor its step's value to scale (or equal rises for order only), with a dashed drop line to a floor shadow that shrinks and fades as the sphere rises. A constant-width ribbon climbs through the set: each step's segment, in that step's color, arrives over the previous sphere, wraps round the front of its own sphere and tucks behind it, so the ribbon passes in front of and behind every sphere. Each sphere carries its icon; its number, label, optional value and description sit above it or below the floor.",
-   "usageNote": "Use for three to six steps of an ascent where each step reaches a higher level: maturity levels with a score, cumulative savings or adoption at each stage, career or certification levels, growth milestones, funding rounds. Supplied non-negative values (for every step or none) set each sphere's height to scale; without them the rises are equal and show order only. Not for cycles, branching processes, dated timelines, independent categories, or more than six steps."
+   "usageNote": "Use for three to six steps of an ascent where each step reaches a higher level: maturity levels with a score, cumulative savings or adoption at each stage, career or certification levels, growth milestones, funding rounds. Supplied non-negative values (for every step or none) set each sphere's height to scale; without them the rises are equal and show order only. Not for cycles, branching processes, dated timelines, independent categories, or more than six steps.",
+   "width": 922,
+   "height": 627,
+   "bytes": 94164,
+   "sha256": "6ea8f8fdf8430bb8a397010e7347f79f4db6ca213c984387fc8d754c1ca89a2f",
+   "thumbWidth": 1200,
+   "thumbHeight": 816,
+   "svg": "svg/steps-ribbon-climbing-spheres.svg",
+   "thumb": "thumbs/steps-ribbon-climbing-spheres.webp",
+   "reviewed": true
   },
   {
    "id": "steps-rising-ribbon-inner-stops",
@@ -16655,7 +16736,16 @@
     "roadmap"
    ],
    "description": "Four to eight solid wedge-shaped treads, each a ring sector with real thickness, climbing around a hidden newel from the front of the stair to its back. Each tread carries its number on its top, and a leader runs from it to the step's numbered title and description, on the left for treads that turn left of the stair and on the right for the rest.",
-   "usageNote": "Use for four to eight ordered stages climbed one after another: maturity models, career or learning ladders, product growth stages, long implementation plans. Equal treads show order only, never duration or effort. Not for cycles, branching paths, quantities or comparisons."
+   "usageNote": "Use for four to eight ordered stages climbed one after another: maturity models, career or learning ladders, product growth stages, long implementation plans. Equal treads show order only, never duration or effort. Not for cycles, branching paths, quantities or comparisons.",
+   "width": 1016,
+   "height": 563,
+   "bytes": 106120,
+   "sha256": "5081c273d7bea7eddde8a5d180fbe9c8dae75ff38c9c796a0d1bf6fd154d1327",
+   "thumbWidth": 1200,
+   "thumbHeight": 665,
+   "svg": "svg/steps-spiral-staircase.svg",
+   "thumb": "thumbs/steps-spiral-staircase.webp",
+   "reviewed": true
   },
   {
    "id": "steps-vertical-origami-ribbon",
@@ -16674,7 +16764,16 @@
     "process"
    ],
    "description": "One constant-width paper strip folded along level creases into a zigzag that climbs to the upper right: each step is a lit rising panel that turns over a mountain crease into a shorter, shaded folded-back panel, then over a valley crease into the next rising panel, so every peak stands higher than the last. The last panel ends in an arrowhead. A large two-digit number stands above each peak and the arrow's tip, an optional date runs along each rising panel, and each step's label and description sit above its peak or below its foot, alternating.",
-   "usageNote": "Use for three to six ordered steps that build toward a goal: a sales team's path to a revenue target, a learning programme, a product rollout, a career ladder, a fundraising plan or a transformation roadmap. Optional dates (for every step or none) run along the panels. Heights are schematic and show order only. Not for cycles, branching processes, parallel tracks or numeric comparisons."
+   "usageNote": "Use for three to six ordered steps that build toward a goal: a sales team's path to a revenue target, a learning programme, a product rollout, a career ladder, a fundraising plan or a transformation roadmap. Optional dates (for every step or none) run along the panels. Heights are schematic and show order only. Not for cycles, branching processes, parallel tracks or numeric comparisons.",
+   "width": 754,
+   "height": 547,
+   "bytes": 65619,
+   "sha256": "ca98edefe9a79d8f652a840285ac50900a9881566fdbf64598f679401de47664",
+   "thumbWidth": 1200,
+   "thumbHeight": 870,
+   "svg": "svg/steps-zigzag-folded-arrow.svg",
+   "thumb": "thumbs/steps-zigzag-folded-arrow.webp",
+   "reviewed": true
   },
   {
    "id": "story-arc-crosscut",
@@ -17046,7 +17145,16 @@
     "process"
    ],
    "description": "Exact same-day intervals occupy proportional arcs on a 24-hour clock face and retain their complete event descriptions in a matched ledger.",
-   "usageNote": "For meeting agendas, event programs or training days with exact supplied local times. Requires ordered, nonoverlapping same-day intervals; does not infer current time, completion or attendance."
+   "usageNote": "For meeting agendas, event programs or training days with exact supplied local times. Requires ordered, nonoverlapping same-day intervals; does not infer current time, completion or attendance.",
+   "width": 743,
+   "height": 556,
+   "bytes": 55127,
+   "sha256": "6a0ada121f351eb59a5361ed679ad9944bd02f9d969683ee2667e5c1c97b650d",
+   "thumbWidth": 1200,
+   "thumbHeight": 898,
+   "svg": "svg/timeline-clock-face-scheduled-arcs.svg",
+   "thumb": "thumbs/timeline-clock-face-scheduled-arcs.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-clothesline-items-waiting-age",
@@ -17076,7 +17184,16 @@
     "process"
    ],
    "description": "Orders stand at their supplied readiness times. Each drop follows the first eligible cutoff to its dispatch, and records beyond the final cutoff stay visible.",
-   "usageNote": "Use for same-window order pickups, courier sweeps, or intake batches when eligibility depends only on readiness at a known cutoff."
+   "usageNote": "Use for same-window order pickups, courier sweeps, or intake batches when eligibility depends only on readiness at a known cutoff.",
+   "width": 856,
+   "height": 657,
+   "bytes": 61026,
+   "sha256": "2f9c370febcc4f0d743f32d6d9d694f3895ba108b48f271fe4f4fcad763e9076",
+   "thumbWidth": 1200,
+   "thumbHeight": 921,
+   "svg": "svg/timeline-dispatch-cutoff-sorts.svg",
+   "thumb": "thumbs/timeline-dispatch-cutoff-sorts.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-era-bands-header-strip-alternating-event-cards",
@@ -17385,7 +17502,16 @@
     "process"
    ],
    "description": "A thick projected band shaped as an S: two arcs of equal radius and width meet tangentially on the line through their centers, so the band reverses its turn without a kink. Each arc wraps a raised two-tier disc that carries its phase's icon and name, and is cut by straight radial gaps into two to four ring sectors, one per step, numbered in order on their top faces. Each step's title and note stand outside its sector on a short leader from its outer rim.",
-   "usageNote": "Use for four to eight ordered steps split into two named phases, where the second phase picks up where the first ends: product build then growth, plan then execute, discovery then delivery, onboarding then expansion, pilot then rollout. Equal sectors show order and phase membership only, never duration, effort or dates. Not for more than two phases, dated schedules, cycles that loop back, or quantities."
+   "usageNote": "Use for four to eight ordered steps split into two named phases, where the second phase picks up where the first ends: product build then growth, plan then execute, discovery then delivery, onboarding then expansion, pilot then rollout. Equal sectors show order and phase membership only, never duration, effort or dates. Not for more than two phases, dated schedules, cycles that loop back, or quantities.",
+   "width": 642,
+   "height": 647,
+   "bytes": 173965,
+   "sha256": "8b0b4f0356e3ae39522a53259c7368412dbbd27fe737e7f569114c9da6c3c1d6",
+   "thumbWidth": 1200,
+   "thumbHeight": 1209,
+   "svg": "svg/timeline-s-curve-ring-sectors.svg",
+   "thumb": "thumbs/timeline-s-curve-ring-sectors.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-threaded-pillar-sleeves",
@@ -17544,7 +17670,16 @@
     "process"
    ],
    "description": "Four to six inverted 3D conical milestone pins with machined elliptical top lids, step numerals, conical specular shading, and face icons standing on alternating high and low anchor sockets along a bold zigzag baseline, with pocket-nested alternating captions and optional value-proportional cone heights.",
-   "usageNote": "Suits sequential roadmaps, launch plans, and 4–6 milestone timelines where alternating rhythm keeps each stage visually distinct, such as product launches, quarterly rollouts, project phases, or growth milestones. Supports optional numeric values to scale cone heights proportionally. Not for branching workflows or dense calendars."
+   "usageNote": "Suits sequential roadmaps, launch plans, and 4–6 milestone timelines where alternating rhythm keeps each stage visually distinct, such as product launches, quarterly rollouts, project phases, or growth milestones. Supports optional numeric values to scale cone heights proportionally. Not for branching workflows or dense calendars.",
+   "width": 884,
+   "height": 403,
+   "bytes": 59756,
+   "sha256": "2707e860b660de5182dcb603eed0fcaea745a7243f8fa36abf88e853ab90f5c6",
+   "thumbWidth": 1200,
+   "thumbHeight": 547,
+   "svg": "svg/timeline-zigzag-milestone-cones.svg",
+   "thumb": "thumbs/timeline-zigzag-milestone-cones.webp",
+   "reviewed": true
   },
   {
    "id": "transformation-isometric-merge-lanes-spanning-successor-slabs",

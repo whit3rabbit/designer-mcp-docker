@@ -1,0 +1,37 @@
+{
+ "id": "steps-spiral-staircase",
+ "title": "Steps · spiral staircase of solid wedge treads climbing around a curve · numbered treads · titles beside the stair on the side each tread turns",
+ "description": "Four to eight solid wedge-shaped treads, each a ring sector with real thickness, climbing around a hidden newel from the front of the stair to its back. Each tread carries its number on its top, and a leader runs from it to the step's numbered title and description, on the left for treads that turn left of the stair and on the right for the rest.",
+ "usageNote": "Use for four to eight ordered stages climbed one after another: maturity models, career or learning ladders, product growth stages, long implementation plans. Equal treads show order only, never duration or effort. Not for cycles, branching paths, quantities or comparisons.",
+ "categories": [
+  "process",
+  "roadmap"
+ ],
+ "width": 1016,
+ "height": 563,
+ "bytes": 106120,
+ "sha256": "5081c273d7bea7eddde8a5d180fbe9c8dae75ff38c9c796a0d1bf6fd154d1327",
+ "thumbWidth": 1200,
+ "thumbHeight": 665,
+ "upstream": {
+  "sha256": "c88acd6d0664864b20313e3e713ebff99fb38aca43b559644adedf893aad7c2c",
+  "bytes": 75965,
+  "renderedAt": "2026-12-13T01:12:26.571Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:14:35.920Z",
+  "summary": "Made all eight stage descriptions parallel imperative phrases, balanced two-line wraps to remove the orphaned word on stage 05, mapped greys onto zinc, and darkened the stage 08 title to pass contrast.",
+  "changes": {
+   "textLines": 12,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 357055,
+   "docxBytes": 298391,
+   "at": "2026-12-13T22:13:54.302Z"
+  }
+ }
+}

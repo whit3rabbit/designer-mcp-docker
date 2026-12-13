@@ -1,0 +1,37 @@
+{
+ "id": "process-converging-pencil-shafts",
+ "title": "Process · converging faceted pencil shafts with 3D angled folds · sharpened cedar cone and graphite tip · alternating side callouts · optional goal",
+ "description": "Three to five parallel vertical colored faceted pencil shafts fanning evenly at the top with rounded caps and centered circular icon badges, bending inward through deeply shaded 3D angled fold segments to fuse into one compact multi-faceted barrel with fluted collar scallops, tapering into a shaded cedar-wood cone and dark graphite point over a quiet flat contact shadow. Measured side callouts link from markers on each upper shaft via non-crossing leaders, with an optional goal pill anchored below the tip.",
+ "usageNote": "Use for three to five parallel inputs, workstreams, capabilities, or contributing disciplines that converge into one focused outcome—such as cross-functional launch streams, strategic planning pillars, research inputs to a decision, creative production phases, or revenue growth levers. Shaft widths are schematic and carry no quantitative size. Not for proportional funnels, numeric comparisons, repeating cycles, branching decisions, or dated timelines.",
+ "categories": [
+  "process",
+  "framework"
+ ],
+ "width": 788,
+ "height": 621,
+ "bytes": 63533,
+ "sha256": "c378d1b6b88662148a6c5bef9c4f51d052a884f84bbc22f70f51f0b64938363e",
+ "thumbWidth": 1200,
+ "thumbHeight": 946,
+ "upstream": {
+  "sha256": "9687d7db3011b0c65ed059186a4f97519a2036f1d5c804d20fef66f2f01593cc",
+  "bytes": 26963,
+  "renderedAt": "2026-12-13T01:05:17.030Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:14:47.939Z",
+  "summary": "Tightened subtitle and four callout descriptions to fix awkward line breaks and parallel phrasing, and aligned the dark blue accent from #184099 to #1e40af alongside the automatic zinc grey ramp.",
+  "changes": {
+   "textLines": 9,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 299303,
+   "docxBytes": 232743,
+   "at": "2026-12-13T22:13:58.937Z"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "steps-ribbon-climbing-spheres",
+ "title": "Steps · shaded spheres climbing above a shared floor · height-encoded levels · shrinking floor shadows · ribbon wrapped round each sphere · icon on sphere · captions above or below",
+ "description": "Three to six lit spheres rising from left to right above one shared floor, each sphere's height above the floor its step's value to scale (or equal rises for order only), with a dashed drop line to a floor shadow that shrinks and fades as the sphere rises. A constant-width ribbon climbs through the set: each step's segment, in that step's color, arrives over the previous sphere, wraps round the front of its own sphere and tucks behind it, so the ribbon passes in front of and behind every sphere. Each sphere carries its icon; its number, label, optional value and description sit above it or below the floor.",
+ "usageNote": "Use for three to six steps of an ascent where each step reaches a higher level: maturity levels with a score, cumulative savings or adoption at each stage, career or certification levels, growth milestones, funding rounds. Supplied non-negative values (for every step or none) set each sphere's height to scale; without them the rises are equal and show order only. Not for cycles, branching processes, dated timelines, independent categories, or more than six steps.",
+ "categories": [
+  "process"
+ ],
+ "width": 922,
+ "height": 627,
+ "bytes": 94164,
+ "sha256": "6ea8f8fdf8430bb8a397010e7347f79f4db6ca213c984387fc8d754c1ca89a2f",
+ "thumbWidth": 1200,
+ "thumbHeight": 816,
+ "upstream": {
+  "sha256": "ee3b04b281dc45343d2bbb79ed0bd753f76b94195a1754829dcc8e971718e747",
+  "bytes": 62642,
+  "renderedAt": "2026-12-13T01:12:22.241Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:13:42.946Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, balanced three step descriptions to remove orphaned words, and moved #184099 to #1e40af with automatic zinc greys.",
+  "changes": {
+   "textLines": 9,
+   "colors": 14
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 401875,
+   "docxBytes": 337147,
+   "at": "2026-12-13T22:10:51.618Z"
+  }
+ }
+}

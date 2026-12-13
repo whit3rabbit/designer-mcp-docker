@@ -1,0 +1,36 @@
+{
+ "id": "chart-ribbon-wrapped-arrow-growth",
+ "title": "Growth chart · ribbon wrapped around an arrow · one turn per milestone · turn height to scale · values on front bands · alternating labels",
+ "description": "A long shaded arrow runs left to right and one ribbon winds around it as a helix, one turn per milestone. Each turn's front band climbs over the shaft from its bottom tip to its top tip, both tips standing exactly as far from the shaft's center line as the milestone's value on one shared scale, and carries that value where it crosses the shaft; its back half passes behind the shaft in the ribbon's darker reverse shade, easing into the next turn. Every band thins to an edge-on tip where the ribbon turns over. Milestone titles and optional descriptions stand upright beyond each turn's tip, alternating above and below.",
+ "usageNote": "Use for one measure at three to six successive milestones when growth is the story: annual recurring revenue at each funding round, users at each product launch, customers per year, output after each plant expansion, members at each programme stage. Turn heights are to scale; the even spacing of turns shows order, not elapsed time. Not for negative or zero values, values in different units, a smallest value under an eighth of the largest, more than six milestones, or reading precise differences between close values.",
+ "categories": [
+  "chart"
+ ],
+ "width": 918,
+ "height": 547,
+ "bytes": 168843,
+ "sha256": "7018ea80ef4d86fad65363742edf80860f9a75750b1b4d08af11763b0ca3c177",
+ "thumbWidth": 1200,
+ "thumbHeight": 715,
+ "upstream": {
+  "sha256": "70d493dfbbbd0d2a0cf2f4c19cf45db1869de97481a4a799a608e03a5c4c86c5",
+  "bytes": 140004,
+  "renderedAt": "2026-12-13T00:46:08.878Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:14:07.803Z",
+  "summary": "Parallelised milestone descriptions into balanced present-tense clauses without orphaned words, moved greys onto the zinc ramp, and widened the embedded font.",
+  "changes": {
+   "textLines": 8,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 431341,
+   "docxBytes": 345805,
+   "at": "2026-12-13T22:12:52.819Z"
+  }
+ }
+}

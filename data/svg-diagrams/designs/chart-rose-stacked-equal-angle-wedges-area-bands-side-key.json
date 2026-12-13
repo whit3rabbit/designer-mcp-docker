@@ -1,0 +1,36 @@
+{
+ "id": "chart-rose-stacked-equal-angle-wedges-area-bands-side-key",
+ "title": "Chart · stacked rose · equal-angle wedges · area-proportional bands from the centre · reference rings · side key",
+ "description": "Six to twelve equal-angle wedges run clockwise from the top in supplied order; each wedge stacks two to four bands outward from a shared zero at the centre, every band's area exactly proportional to its value. Quiet reference rings carry their values on the clearest seam, each wedge's label and exact total sit outside the rim, band values sit inside bands that hold them, and a side key names each part with its exact total and rounded share.",
+ "usageNote": "Use when a total and its make-up both change around a cycle: incidents by cause per month, support tickets by channel per month, energy use by source per month, visitors by type per weekday. Parts share one unit and add up to a meaningful total; values may be zero. Not for negative values, a single measure (use a plain rose), more than four parts, non-cyclic categories, or precise comparison of the outer bands, whose areas are harder to judge than the inner ones.",
+ "categories": [
+  "chart"
+ ],
+ "width": 718,
+ "height": 539,
+ "bytes": 65267,
+ "sha256": "4945575ac932286b398282444b0f74f32084fa854771f1bd4eca6a8365d79ca5",
+ "thumbWidth": 1200,
+ "thumbHeight": 901,
+ "upstream": {
+  "sha256": "01d5a4ce1836926eb90aef1da6f197c8b005fbdf01fdb7eb2c082a8e877a48ad",
+  "bytes": 35425,
+  "renderedAt": "2026-12-12T22:22:37.575Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:14:18.924Z",
+  "summary": "Replaced Fictional with plain Example phrasing in the subtitle, aligned the accent blue #366fed to #2563eb, and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 309904,
+   "docxBytes": 258664,
+   "at": "2026-12-13T22:13:09.062Z"
+  }
+ }
+}

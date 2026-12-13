@@ -1,0 +1,37 @@
+{
+ "id": "timeline-s-curve-ring-sectors",
+ "title": "Timeline · projected S-band of two tangent arcs · numbered ring-sector steps · raised phase hubs · notes on leaders",
+ "description": "A thick projected band shaped as an S: two arcs of equal radius and width meet tangentially on the line through their centers, so the band reverses its turn without a kink. Each arc wraps a raised two-tier disc that carries its phase's icon and name, and is cut by straight radial gaps into two to four ring sectors, one per step, numbered in order on their top faces. Each step's title and note stand outside its sector on a short leader from its outer rim.",
+ "usageNote": "Use for four to eight ordered steps split into two named phases, where the second phase picks up where the first ends: product build then growth, plan then execute, discovery then delivery, onboarding then expansion, pilot then rollout. Equal sectors show order and phase membership only, never duration, effort or dates. Not for more than two phases, dated schedules, cycles that loop back, or quantities.",
+ "categories": [
+  "timeline",
+  "process"
+ ],
+ "width": 642,
+ "height": 647,
+ "bytes": 173965,
+ "sha256": "8b0b4f0356e3ae39522a53259c7368412dbbd27fe737e7f569114c9da6c3c1d6",
+ "thumbWidth": 1200,
+ "thumbHeight": 1209,
+ "upstream": {
+  "sha256": "619b4bda1b225781f3195353431c09d671c94940dc32dc36556351fb7dfc88ce",
+  "bytes": 142418,
+  "renderedAt": "2026-12-13T01:13:32.077Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:13:48.949Z",
+  "summary": "Tightened phrasing and line breaks on steps 02, 03, and 06, moved greys onto zinc, and widened the embedded font.",
+  "changes": {
+   "textLines": 6,
+   "colors": 11
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 330545,
+   "docxBytes": 275343,
+   "at": "2026-12-13T22:11:42.651Z"
+  }
+ }
+}

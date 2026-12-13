@@ -8,8 +8,8 @@
  ],
  "width": 536,
  "height": 636,
- "bytes": 61886,
- "sha256": "dfbfe69e0165616526f55fd6639558ac5563830cbc4f5f84d60878c6de646f87",
+ "bytes": 61888,
+ "sha256": "eda5ed1e9fd9077433227a0d884ba093a9cbc393a36a84198fabc88c9b69a544",
  "thumbWidth": 1200,
  "thumbHeight": 1424,
  "upstream": {
@@ -19,8 +19,8 @@
  },
  "review": {
   "status": "reviewed",
-  "at": "2026-12-13T22:09:25.307Z",
-  "summary": "Reworked riser lines to a Teams-verb parallel form, softened T2 line 2 to shrink its overlap with Reactive; the riser-to-title overlaps are inherent to the isometric layout and remain.",
+  "at": "2026-12-13T22:12:23.629Z",
+  "summary": "Rewrote riser descriptions into parallel active voice without split phrases, kept chromatic faces intact while applying zinc greys, and verified the four audit overlaps are false positives from sheared isometric riser text.",
   "changes": {
    "textLines": 4,
    "colors": 4
@@ -28,9 +28,9 @@
   "import": {
    "ok": true,
    "rendered": true,
-   "pptxBytes": 320219,
-   "docxBytes": 257624,
-   "at": "2026-12-13T22:08:37.276Z"
+   "pptxBytes": 320934,
+   "docxBytes": 258544,
+   "at": "2026-12-13T22:10:04.542Z"
   }
  }
 }

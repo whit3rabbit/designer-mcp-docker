@@ -1,0 +1,36 @@
+{
+ "id": "steps-line-numbered-markers-icon-captions",
+ "title": "Steps · horizontal arrow line · numbered markers · icon tile captions below",
+ "description": "A single horizontal line ending in an arrow, with a numbered marker for every step on it, and under each marker a tinted icon tile, a title, and a description.",
+ "usageNote": "Use for three to six steps of one process that read left to right, such as how a product works, a checkout flow, or a support procedure, where each step has its own icon. Not for dated milestones, steps in two parallel tracks, cycles that repeat, or items with no order.",
+ "categories": [
+  "process"
+ ],
+ "width": 792,
+ "height": 272,
+ "bytes": 52657,
+ "sha256": "1a61d48f6474e39913aba3d9b4adc34aeb95dffa446c34c13f83d4c3f21b6aac",
+ "thumbWidth": 1200,
+ "thumbHeight": 412,
+ "upstream": {
+  "sha256": "129f58b5ffe3cd7869c3f62881b2cdd5a54868315ac81918db4938685d0ce326",
+  "bytes": 20213,
+  "renderedAt": "2026-12-13T01:12:19.922Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:14:01.859Z",
+  "summary": "Made all four step descriptions parallel imperative sentences with balanced two-line wraps and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 8,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 142791,
+   "docxBytes": 97633,
+   "at": "2026-12-13T22:10:29.281Z"
+  }
+ }
+}
