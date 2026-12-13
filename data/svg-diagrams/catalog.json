@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 6
+   "baked": 7
   },
   {
    "id": "table",
@@ -18,7 +18,7 @@
    "id": "pricing",
    "title": "Pricing",
    "total": 9,
-   "baked": 0
+   "baked": 1
   },
   {
    "id": "timeline",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 4
+   "baked": 5
   },
   {
    "id": "funnel",
@@ -48,7 +48,7 @@
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 7
+   "baked": 8
   },
   {
    "id": "flowchart",
@@ -72,7 +72,7 @@
    "id": "tree",
    "title": "Tree",
    "total": 34,
-   "baked": 5
+   "baked": 6
   },
   {
    "id": "mind-map",
@@ -84,19 +84,19 @@
    "id": "pyramid",
    "title": "Pyramid",
    "total": 36,
-   "baked": 4
+   "baked": 5
   },
   {
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 5
+   "baked": 6
   },
   {
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 4
+   "baked": 5
   },
   {
    "id": "swot",
@@ -126,13 +126,13 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 7
+   "baked": 8
   },
   {
    "id": "map",
    "title": "Map",
    "total": 24,
-   "baked": 5
+   "baked": 6
   },
   {
    "id": "list",
@@ -144,7 +144,7 @@
    "id": "cards",
    "title": "Cards",
    "total": 11,
-   "baked": 6
+   "baked": 7
   },
   {
    "id": "journey",
@@ -166,7 +166,7 @@
   }
  ],
  "total": 1073,
- "baked": 92,
+ "baked": 100,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -798,7 +798,16 @@
     "chart"
    ],
    "description": "Three to six rows drawn as the rods of one framed abacus. Each rod carries exactly as many faceted beads as the row's supplied total on one shared bead pitch: the done beads sit in the accent against the left of the frame, the remaining beads stay neutral against the right, and bare rod separates them. Every fifth bead on a rod is darker so the runs count quickly. Row names sit left of the frame, done and total counts right, with a key below.",
-   "usageNote": "Suits small whole-number progress compared across a few rows, where each unit should stay countable: sprint or quota progress by team, seats filled by course, orders picked by warehouse, checklist items completed by site. Needs a whole done count and a whole total of at most 20 per row in one unit. Not for large totals, percentages without counts, or parts of one whole: use a bar or bullet chart for large amounts and a waffle for shares of one total."
+   "usageNote": "Suits small whole-number progress compared across a few rows, where each unit should stay countable: sprint or quota progress by team, seats filled by course, orders picked by warehouse, checklist items completed by site. Needs a whole done count and a whole total of at most 20 per row in one unit. Not for large totals, percentages without counts, or parts of one whole: use a bar or bullet chart for large amounts and a waffle for shares of one total.",
+   "width": 764,
+   "height": 477,
+   "bytes": 115173,
+   "sha256": "cf084a51eb62dc020defca95bd4c7aa55d6b089f52768264c5a4e40d1fee7077",
+   "thumbWidth": 1200,
+   "thumbHeight": 749,
+   "svg": "svg/chart-abacus-bead-rows-done-remaining.svg",
+   "thumb": "thumbs/chart-abacus-bead-rows-done-remaining.webp",
+   "reviewed": true
   },
   {
    "id": "chart-acceptance-sampling-outcomes",
@@ -3178,7 +3187,16 @@
     "process"
    ],
    "description": "Aligned current and proposed states connect through a named change seam for each aspect; continuous row silhouettes retain exact correspondence across the transition.",
-   "usageNote": "For proposals explaining which specific change connects each current condition to its proposed counterpart: a business process redesign, a product onboarding fix, a policy or classroom routine change, a team operating model, or a personal workflow. Each row owns its aspect, both states and proposed intervention. Geometry implies correspondence and intended transition, never observed success, causation or measured improvement. Not for independent before/after summaries or numeric comparisons."
+   "usageNote": "For proposals explaining which specific change connects each current condition to its proposed counterpart: a business process redesign, a product onboarding fix, a policy or classroom routine change, a team operating model, or a personal workflow. Each row owns its aspect, both states and proposed intervention. Geometry implies correspondence and intended transition, never observed success, causation or measured improvement. Not for independent before/after summaries or numeric comparisons.",
+   "width": 780,
+   "height": 425,
+   "bytes": 53656,
+   "sha256": "d6a6d336574b6830be57dafe255a4b12265146ed599ab5f6aeea9d406fefe48a",
+   "thumbWidth": 1200,
+   "thumbHeight": 654,
+   "svg": "svg/comparison-paired-states-intervention-seams.svg",
+   "thumb": "thumbs/comparison-paired-states-intervention-seams.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-permuted-ribbons-keyed-counterparts",
@@ -3573,7 +3591,16 @@
     "cycle"
    ],
    "description": "Three to five clockwise arc arrows and outside driver cards form a reinforcing loop around an icon and central outcome, with spokes linking the hub to each arc.",
-   "usageNote": "Use for three to five forces that reinforce each other around one outcome, such as a growth, marketplace, content, or community flywheel. Not for one-way processes, timelines, comparisons, hierarchies, funnels, or loops without a central outcome."
+   "usageNote": "Use for three to five forces that reinforce each other around one outcome, such as a growth, marketplace, content, or community flywheel. Not for one-way processes, timelines, comparisons, hierarchies, funnels, or loops without a central outcome.",
+   "width": 734,
+   "height": 387,
+   "bytes": 51667,
+   "sha256": "07a7bf2e8bb09ca20e1e7d84e80302822a2df19cbe4eab5bc551f360fca36bdf",
+   "thumbWidth": 1200,
+   "thumbHeight": 633,
+   "svg": "svg/cycle-flywheel-center-hub-labeled-arcs.svg",
+   "thumb": "thumbs/cycle-flywheel-center-hub-labeled-arcs.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-flywheel-extruded-ring",
@@ -4204,7 +4231,16 @@
     "tree"
    ],
    "description": "Each descendant household occupies the span of its children on the terrace below. Partners share a face.",
-   "usageNote": "Use for two or three generations descending from one household, with up to six terminal households."
+   "usageNote": "Use for two or three generations descending from one household, with up to six terminal households.",
+   "width": 591,
+   "height": 388,
+   "bytes": 52494,
+   "sha256": "f152b4f1934b8e97a7446c5bd86e3a6b7cf09f1000c60aeb59fb176f3c44e63c",
+   "thumbWidth": 1200,
+   "thumbHeight": 788,
+   "svg": "svg/family-tree-descendant-terraces.svg",
+   "thumb": "thumbs/family-tree-descendant-terraces.webp",
+   "reviewed": true
   },
   {
    "id": "family-tree-direct-line-stair",
@@ -7211,7 +7247,16 @@
     "map"
    ],
    "description": "Trace an ordered itinerary, with a globe centered on each successive great-circle leg.",
-   "usageNote": "Use for a requested itinerary or sampling route across two to four stops with distinct consecutive positions."
+   "usageNote": "Use for a requested itinerary or sampling route across two to four stops with distinct consecutive positions.",
+   "width": 670,
+   "height": 377,
+   "bytes": 242117,
+   "sha256": "b4ad6df2e8ff5450dfd81a285427d6510dc8bd7f20db1f2b7778c42c3563baf1",
+   "thumbWidth": 1200,
+   "thumbHeight": 675,
+   "svg": "svg/map-itinerary-atlas.svg",
+   "thumb": "thumbs/map-itinerary-atlas.webp",
+   "reviewed": true
   },
   {
    "id": "map-latitude-register",
@@ -7495,7 +7540,16 @@
     "layers"
    ],
    "description": "Two or three concentric ring terraces, the innermost a disc standing highest, all split into the same two to four seamed sector wedges in one color per sector, named outside the terraces beside a key cube; three to twelve equal cube blocks stand on the terrace top of their ring and sector in supplied order clockwise, each labeled upright beside it, with the ring names as pills from the disc's center down the front axis and a note that areas and heights are schematic.",
-   "usageNote": "Use when entries are sorted by two categories, one of them a ring order from closest or core outward: an innovation ambition matrix (core, adjacent, transformational by business line), a technology radar by adoption ring and quadrant, stakeholders by proximity and group, partner ecosystem tiers by category, now, next and later by team. Ring widths, heights and sector sizes are schematic and carry no amount; position inside a cell carries no rank. Not for numeric scores or amounts, more than three rings, more than four sectors, more than three entries in one ring and sector or more than twelve in all."
+   "usageNote": "Use when entries are sorted by two categories, one of them a ring order from closest or core outward: an innovation ambition matrix (core, adjacent, transformational by business line), a technology radar by adoption ring and quadrant, stakeholders by proximity and group, partner ecosystem tiers by category, now, next and later by team. Ring widths, heights and sector sizes are schematic and carry no amount; position inside a cell carries no rank. Not for numeric scores or amounts, more than three rings, more than four sectors, more than three entries in one ring and sector or more than twelve in all.",
+   "width": 744,
+   "height": 560,
+   "bytes": 281652,
+   "sha256": "8115f51c941ecda8cb5eb1cbf0238034e553ed9ae3b6eb5b81804b99ef27f125",
+   "thumbWidth": 1200,
+   "thumbHeight": 903,
+   "svg": "svg/matrix-isometric-ring-terraces-sector-wedges-labeled-blocks.svg",
+   "thumb": "thumbs/matrix-isometric-ring-terraces-sector-wedges-labeled-blocks.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-low-hanging-fruit-tree-effort-heights",
@@ -8276,7 +8330,16 @@
     "cards"
    ],
    "description": "Two to four plan cards side by side with names, optional descriptions, supplied price strings and periods, included-feature checklists and optional call-to-action bands. A requested recommended tier extends above and below its neighbors and carries a label pill.",
-   "usageNote": "Use for two to four plans or packages of one product with a price (or none), a few included features each, and optionally one recommended plan. Not for feature-by-feature tables with many rows, usage rates by volume, processes, or a single product's details."
+   "usageNote": "Use for two to four plans or packages of one product with a price (or none), a few included features each, and optionally one recommended plan. Not for feature-by-feature tables with many rows, usage rates by volume, processes, or a single product's details.",
+   "width": 772,
+   "height": 488,
+   "bytes": 55414,
+   "sha256": "3879a3033a6dbe29dde4298c203ba403dcd7cd9bedbe0b48298f3921c5ad95a0",
+   "thumbWidth": 1200,
+   "thumbHeight": 758,
+   "svg": "svg/pricing-tier-cards-raised-checklist.svg",
+   "thumb": "thumbs/pricing-tier-cards-raised-checklist.webp",
+   "reviewed": true
   },
   {
    "id": "process-accordion-ribbon-hexagons",
@@ -9578,7 +9641,16 @@
     "pyramid"
    ],
    "description": "Three to six supplied hierarchy levels rise from a foundation to an apex. Each measured tapered band holds its title and description, with a numbered badge outside the left slope and a visible schematic note.",
-   "usageNote": "Use for three to six levels that build upward from a foundation, such as a hierarchy of needs, a maturity model, a data-to-wisdom pyramid, or a skills framework, when each level needs a short explanation. Not for steps in time order, cycles, comparisons, funnels of stages that lose people, or unranked lists."
+   "usageNote": "Use for three to six levels that build upward from a foundation, such as a hierarchy of needs, a maturity model, a data-to-wisdom pyramid, or a skills framework, when each level needs a short explanation. Not for steps in time order, cycles, comparisons, funnels of stages that lose people, or unranked lists.",
+   "width": 741,
+   "height": 693,
+   "bytes": 55461,
+   "sha256": "ff07039aa06ff4829179efcbaffbb1fc03a142df2c67993a14a7e46203e77498",
+   "thumbWidth": 1200,
+   "thumbHeight": 1122,
+   "svg": "svg/pyramid-numbered-levels-inner-descriptions.svg",
+   "thumb": "thumbs/pyramid-numbered-levels-inner-descriptions.webp",
+   "reviewed": true
   },
   {
    "id": "pyramid-origami-ridge-bands",

@@ -1,0 +1,37 @@
+{
+ "id": "comparison-paired-states-intervention-seams",
+ "title": "Comparison · paired states · intervention seams",
+ "description": "Aligned current and proposed states connect through a named change seam for each aspect; continuous row silhouettes retain exact correspondence across the transition.",
+ "usageNote": "For proposals explaining which specific change connects each current condition to its proposed counterpart: a business process redesign, a product onboarding fix, a policy or classroom routine change, a team operating model, or a personal workflow. Each row owns its aspect, both states and proposed intervention. Geometry implies correspondence and intended transition, never observed success, causation or measured improvement. Not for independent before/after summaries or numeric comparisons.",
+ "categories": [
+  "comparison",
+  "process"
+ ],
+ "width": 780,
+ "height": 425,
+ "bytes": 53656,
+ "sha256": "d6a6d336574b6830be57dafe255a4b12265146ed599ab5f6aeea9d406fefe48a",
+ "thumbWidth": 1200,
+ "thumbHeight": 654,
+ "upstream": {
+  "sha256": "18fc48ae352c48698af046e7f5d7de973949505e6f5ea25f1cb0601699b739a3",
+  "bytes": 18751,
+  "renderedAt": "2026-12-13T00:48:14.461Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:39:13.375Z",
+  "summary": "Subtitle now begins with Example; balanced the wrapped row cells and put the three TODAY cells in one grammatical form; greys moved to zinc; audit was already clean so no colour roles changed",
+  "changes": {
+   "textLines": 9,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 220492,
+   "docxBytes": 167653,
+   "at": "2026-12-13T13:36:36.266Z"
+  }
+ }
+}

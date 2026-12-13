@@ -1,0 +1,36 @@
+{
+ "id": "pyramid-numbered-levels-inner-descriptions",
+ "title": "Pyramid · numbered levels with inner descriptions",
+ "description": "Three to six supplied hierarchy levels rise from a foundation to an apex. Each measured tapered band holds its title and description, with a numbered badge outside the left slope and a visible schematic note.",
+ "usageNote": "Use for three to six levels that build upward from a foundation, such as a hierarchy of needs, a maturity model, a data-to-wisdom pyramid, or a skills framework, when each level needs a short explanation. Not for steps in time order, cycles, comparisons, funnels of stages that lose people, or unranked lists.",
+ "categories": [
+  "pyramid"
+ ],
+ "width": 741,
+ "height": 693,
+ "bytes": 55461,
+ "sha256": "ff07039aa06ff4829179efcbaffbb1fc03a142df2c67993a14a7e46203e77498",
+ "thumbWidth": 1200,
+ "thumbHeight": 1122,
+ "upstream": {
+  "sha256": "97a6a31b6da363526659ba8686a375c3806c01604d19ff171eddc80e4b2320cd",
+  "bytes": 22977,
+  "renderedAt": "2026-12-13T01:09:27.333Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:40:13.479Z",
+  "summary": "Rewrapped four level descriptions for balanced two-line text and moved the level numerals from near-miss #184099 to accent #1e40af; greys moved to zinc automatically, audit stays clean.",
+  "changes": {
+   "textLines": 8,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 288434,
+   "docxBytes": 217595,
+   "at": "2026-12-13T13:38:11.206Z"
+  }
+ }
+}

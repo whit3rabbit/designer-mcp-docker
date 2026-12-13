@@ -1,0 +1,37 @@
+{
+ "id": "pricing-tier-cards-raised-checklist",
+ "title": "Pricing · tier cards side by side · raised highlighted tier · feature checklist",
+ "description": "Two to four plan cards side by side with names, optional descriptions, supplied price strings and periods, included-feature checklists and optional call-to-action bands. A requested recommended tier extends above and below its neighbors and carries a label pill.",
+ "usageNote": "Use for two to four plans or packages of one product with a price (or none), a few included features each, and optionally one recommended plan. Not for feature-by-feature tables with many rows, usage rates by volume, processes, or a single product's details.",
+ "categories": [
+  "pricing",
+  "cards"
+ ],
+ "width": 772,
+ "height": 488,
+ "bytes": 55414,
+ "sha256": "3879a3033a6dbe29dde4298c203ba403dcd7cd9bedbe0b48298f3921c5ad95a0",
+ "thumbWidth": 1200,
+ "thumbHeight": 758,
+ "upstream": {
+  "sha256": "700deebdc37f4212eab7dad5c308518be7944c28083c8ae30e183fdec5340df9",
+  "bytes": 23714,
+  "renderedAt": "2026-12-13T01:03:27.312Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:40:21.391Z",
+  "summary": "Rebalanced the two-line plan descriptions so no line ends in an orphaned word; greys moved to the zinc ramp automatically, all accent and tint colours already passed contrast",
+  "changes": {
+   "textLines": 6,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 254112,
+   "docxBytes": 191587,
+   "at": "2026-12-13T13:38:19.212Z"
+  }
+ }
+}
