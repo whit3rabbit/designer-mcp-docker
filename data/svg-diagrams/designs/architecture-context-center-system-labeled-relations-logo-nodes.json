@@ -1,0 +1,37 @@
+{
+ "id": "architecture-context-center-system-labeled-relations-logo-nodes",
+ "title": "Architecture · system context · actors above, externals below · labeled relations · logo node cards",
+ "description": "One system in a wide bar, the people or clients that use it in a row above and the external systems around it in a row below, each joined to it by a straight arrow carrying a labeled relation.",
+ "usageNote": "Use for a C4 system context diagram, a \"who uses it and what it depends on\" slide, or an integration overview: one system, one to four actors that use it, and one to five external systems it calls or that call it, each link saying what it does. Not for the internal structure of the system (the other architecture designs), flows with many steps, or links between the externals themselves.",
+ "categories": [
+  "architecture",
+  "hub-and-spoke"
+ ],
+ "width": 616,
+ "height": 470,
+ "bytes": 58948,
+ "sha256": "c89809a1db460f2d9fbf5d92cf245ab53b8746f0de317d0037c3277cdadc7bdf",
+ "thumbWidth": 1200,
+ "thumbHeight": 915,
+ "upstream": {
+  "sha256": "0afaebeb491e2a0429d38185a9221537aa745e99bc58f913d34090e42bb8d3c6",
+  "bytes": 22085,
+  "renderedAt": "2026-12-12T22:22:04.403Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T12:58:49.811Z",
+  "summary": "Wording already read in parallel and passed the audit, so only the automatic changes landed: greys moved onto the zinc ramp and the embedded font widened; brand logo colours and the blue accent tints kept.",
+  "changes": {
+   "textLines": 0,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 175646,
+   "docxBytes": 125206,
+   "at": "2026-12-13T12:57:53.224Z"
+  }
+ }
+}

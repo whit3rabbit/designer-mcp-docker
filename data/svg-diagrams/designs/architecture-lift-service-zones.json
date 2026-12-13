@@ -1,0 +1,37 @@
+{
+ "id": "architecture-lift-service-zones",
+ "title": "Lift service zones · projected building decks · transfer levels",
+ "description": "Served stops appear on up to three aligned shafts. For one selected trip, shared floors identify every option using one transfer, together with any direct car.",
+ "usageNote": "Use for a small supplied building, parking structure, or venue lift zoning plan. The stop model carries no operating times or accessibility claims.",
+ "categories": [
+  "architecture",
+  "comparison"
+ ],
+ "width": 816,
+ "height": 705,
+ "bytes": 79262,
+ "sha256": "a39613a439479eec0fca76ddd23316863e087a361cc37897d76ffaee8cb4b634",
+ "thumbWidth": 1200,
+ "thumbHeight": 1037,
+ "upstream": {
+  "sha256": "6e2f0c48c23e8a1f9667ac58dbbaeef172761935ca509c7b075550b838d4c90a",
+  "bytes": 48228,
+  "renderedAt": "2026-12-12T22:21:38.203Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T12:58:42.208Z",
+  "summary": "Reworded heading to match Level 7 floor labels, marked the subtitle as example data, and rebalanced the one-transfer option wraps so no line ends on an orphaned word; greys moved onto the zinc ramp",
+  "changes": {
+   "textLines": 6,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 264070,
+   "docxBytes": 194004,
+   "at": "2026-12-13T12:57:56.791Z"
+  }
+ }
+}

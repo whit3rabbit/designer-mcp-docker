@@ -599,7 +599,13 @@ function rebuildFaces(env, chars) {
     if (run.status !== 0) throw new Error(`could not rebuild the embedded font: ${String(run.stderr).trim().slice(0, 300)}`);
     const faces = facesOf(work);
     mkdirSync(kept, { recursive: true });
-    for (const name of ["regular.woff2", "bold.woff2"]) copyFileSync(join(work, name), join(kept, name));
+    // Reviewers share this cache and may want the same build at once. A reader
+    // must never see half a face, so each one lands by rename.
+    for (const name of ["regular.woff2", "bold.woff2"]) {
+      const part = join(kept, `${name}.${process.pid}.tmp`);
+      copyFileSync(join(work, name), part);
+      renameSync(part, join(kept, name));
+    }
     return faces;
   } finally {
     rmSync(work, { recursive: true, force: true });

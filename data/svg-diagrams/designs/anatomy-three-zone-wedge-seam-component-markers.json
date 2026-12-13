@@ -1,0 +1,37 @@
+{
+ "id": "anatomy-three-zone-wedge-seam-component-markers",
+ "title": "Anatomy · crowned subject · three zones on a wedge seam · component markers",
+ "description": "One subject heading crowns an integrated field partitioned into three named zones: an emphasized primary zone above, a supporting zone below it, and a spanning zone that meets both along a wedge seam. Directly attached markers list the optional components each zone owns.",
+ "usageNote": "For explaining what one thing is made of as a primary part, the part that carries it out and a part that spans both: a service offer (scope, delivery, assurance), a product (core function, how it ships, support), a course (content, format, learner support), an event (program, logistics, hosting) or a team charter (mission, ways of working, backing). Adjacent zones partition one subject; their size measures nothing and components stay in their own zone. Not for more or fewer than three parts, package tiers, process timing, rankings or verified guarantees.",
+ "categories": [
+  "anatomy",
+  "framework"
+ ],
+ "width": 776,
+ "height": 496,
+ "bytes": 56417,
+ "sha256": "8cfde589d9748b2f3f6318d3e1d37c2b314697a87bf4961ea6bf81c518d71909",
+ "thumbWidth": 1200,
+ "thumbHeight": 767,
+ "upstream": {
+  "sha256": "0e8ee60c0ebf457e52cd27042b61fe77641f8113156b96b6af9b5dfcec5a8c7c",
+  "bytes": 22548,
+  "renderedAt": "2026-12-13T00:41:07.847Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T12:58:26.696Z",
+  "summary": "Reworded the heading to a sentence-case statement, marked the subtitle as example data, and rebalanced the two assurance blocks so no line ends in a single orphaned word; greys moved to zinc automatically, colours otherwise unchanged.",
+  "changes": {
+   "textLines": 6,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 269879,
+   "docxBytes": 203028,
+   "at": "2026-12-13T12:57:40.901Z"
+  }
+ }
+}

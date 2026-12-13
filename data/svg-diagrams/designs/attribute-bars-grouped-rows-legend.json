@@ -1,0 +1,37 @@
+{
+ "id": "attribute-bars-grouped-rows-legend",
+ "title": "Attribute bars · one row per attribute · a bar per option · color legend · scores or low, medium, high levels",
+ "description": "A panel with a color legend above grouped horizontal bars. Each attribute has one labeled bar per option, showing either scores against a shared maximum or the ordered levels low, medium, and high.",
+ "usageNote": "Use to compare two or three options across three to six attributes that can be scored or rated low, medium, or high, such as cost, speed, and effort. Not for yes-or-no feature lists, one option's details, processes, or timelines.",
+ "categories": [
+  "comparison",
+  "chart"
+ ],
+ "width": 522,
+ "height": 661,
+ "bytes": 57674,
+ "sha256": "52c5114fd3e95b16eb62eceeba4d8071b0c0ccb23ce68b83138636f35e70504a",
+ "thumbWidth": 1200,
+ "thumbHeight": 1520,
+ "upstream": {
+  "sha256": "00caf27768df77a3f6fbbb09bf4fcf9818767932701e3c5f3305990b7ca80f41",
+  "bytes": 22726,
+  "renderedAt": "2026-12-12T22:21:39.102Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T12:59:05.712Z",
+  "summary": "Rebalanced the two-line title so no line is a single orphaned word; greys moved to the zinc ramp, accent blue and teal kept as they pass contrast.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 199900,
+   "docxBytes": 136251,
+   "at": "2026-12-13T12:58:51.061Z"
+  }
+ }
+}

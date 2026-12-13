@@ -3212,9 +3212,9 @@ section("11. Docs and skills stay in sync with the server");
   const skillsDir = join(ROOT, "plugins", "designer-mcp", "skills");
   const toolsDoc = join(skillsDir, "designer-mcp", "references", "mcp-tools.md");
 
-  toolNames.length === 18
+  toolNames.length === 19
     ? ok(`found ${toolNames.length} registered default design_* tools in mcp-server.mjs`)
-    : bad(`expected 18 default tools in CORE_TOOLS, found ${toolNames.length}`);
+    : bad(`expected 19 default tools in CORE_TOOLS, found ${toolNames.length}`);
 
   // 1. Every registered tool is documented in the full reference.
   const reference = existsSync(toolsDoc) ? readFileSync(toolsDoc, "utf8") : "";
@@ -3891,9 +3891,9 @@ section("15. Consolidated v2 MCP surface (default 17 tools)");
     const listResp = await v2Call("tools/list", {});
     const v2Tools = listResp.result?.tools || [];
     const v2Bytes = Buffer.byteLength(JSON.stringify(v2Tools));
-    v2Tools.length === 18 && v2Bytes <= 18_000
-      ? ok(`default tools/list exposes 18 consolidated tools (${v2Bytes} bytes, budget 18000)`)
-      : bad(`expected 18 default tools <= 18000 bytes, got ${v2Tools.length} tools (${v2Bytes} bytes)`);
+    v2Tools.length === 19 && v2Bytes <= 18_000
+      ? ok(`default tools/list exposes 19 consolidated tools (${v2Bytes} bytes, budget 18000)`)
+      : bad(`expected 19 default tools <= 18000 bytes, got ${v2Tools.length} tools (${v2Bytes} bytes)`);
 
     const facets = toolJson(await v2Call("tools/call", { name: "design_facets", arguments: {} }));
     Array.isArray(facets.hues) && Array.isArray(facets.grounds)

@@ -1,0 +1,37 @@
+{
+ "id": "calendar-grid-period-columns-slot-rows",
+ "title": "Calendar grid · period columns · time slot rows · event blocks filling their slots",
+ "description": "A calendar grid of two to seven period columns and up to twelve slot rows, with each supplied event drawn as a block that fills exactly the slots it occupies in its column. Slots without events stay empty. Equal-height rows encode slot membership rather than elapsed duration.",
+ "usageNote": "Use for a schedule laid out by period and time slot, such as a week timetable, a conference day plan, a content calendar by week, or a weekly meal or workout plan, with events that occupy one or more consecutive slots. Rows represent supplied slots, not proportional elapsed time. Not for undated steps, project bars spanning periods, milestones along a line, or events that overlap in the same period.",
+ "categories": [
+  "timeline",
+  "table"
+ ],
+ "width": 868,
+ "height": 565,
+ "bytes": 53020,
+ "sha256": "c1473729b5c3da3768cfae50310f2a064be1a5b07578dbf4e39ef2675fbb59eb",
+ "thumbWidth": 1200,
+ "thumbHeight": 781,
+ "upstream": {
+  "sha256": "5dac1462a571aa65ff43559762628204c772289a529abcf8352b634a07586560",
+  "bytes": 22084,
+  "renderedAt": "2026-12-12T22:21:40.353Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T12:58:10.787Z",
+  "summary": "Data-driven calendar grid that already read well: kept every label, let apply move the greys onto the zinc ramp and widen the embedded font; audit was clean before and after.",
+  "changes": {
+   "textLines": 0,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 183594,
+   "docxBytes": 120012,
+   "at": "2026-12-13T12:57:38.450Z"
+  }
+ }
+}

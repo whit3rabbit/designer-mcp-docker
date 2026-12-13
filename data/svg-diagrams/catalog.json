@@ -6,13 +6,13 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 0
+   "baked": 2
   },
   {
    "id": "table",
    "title": "Table",
    "total": 16,
-   "baked": 0
+   "baked": 1
   },
   {
    "id": "pricing",
@@ -24,19 +24,19 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 1
+   "baked": 2
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 0
+   "baked": 1
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 0
+   "baked": 1
   },
   {
    "id": "funnel",
@@ -48,7 +48,7 @@
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 0
+   "baked": 1
   },
   {
    "id": "flowchart",
@@ -60,7 +60,7 @@
    "id": "architecture",
    "title": "Architecture",
    "total": 40,
-   "baked": 1
+   "baked": 6
   },
   {
    "id": "org-chart",
@@ -90,13 +90,13 @@
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 0
+   "baked": 1
   },
   {
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 0
+   "baked": 1
   },
   {
    "id": "swot",
@@ -114,7 +114,7 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 0
+   "baked": 2
   },
   {
    "id": "stats",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 3
+   "baked": 4
   },
   {
    "id": "map",
@@ -156,17 +156,17 @@
    "id": "anatomy",
    "title": "Anatomy",
    "total": 11,
-   "baked": 0
+   "baked": 1
   },
   {
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 2
+   "baked": 3
   }
  ],
  "total": 1073,
- "baked": 8,
+ "baked": 18,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -203,7 +203,16 @@
     "framework"
    ],
    "description": "One subject heading crowns an integrated field partitioned into three named zones: an emphasized primary zone above, a supporting zone below it, and a spanning zone that meets both along a wedge seam. Directly attached markers list the optional components each zone owns.",
-   "usageNote": "For explaining what one thing is made of as a primary part, the part that carries it out and a part that spans both: a service offer (scope, delivery, assurance), a product (core function, how it ships, support), a course (content, format, learner support), an event (program, logistics, hosting) or a team charter (mission, ways of working, backing). Adjacent zones partition one subject; their size measures nothing and components stay in their own zone. Not for more or fewer than three parts, package tiers, process timing, rankings or verified guarantees."
+   "usageNote": "For explaining what one thing is made of as a primary part, the part that carries it out and a part that spans both: a service offer (scope, delivery, assurance), a product (core function, how it ships, support), a course (content, format, learner support), an event (program, logistics, hosting) or a team charter (mission, ways of working, backing). Adjacent zones partition one subject; their size measures nothing and components stay in their own zone. Not for more or fewer than three parts, package tiers, process timing, rankings or verified guarantees.",
+   "width": 776,
+   "height": 496,
+   "bytes": 56417,
+   "sha256": "8cfde589d9748b2f3f6318d3e1d37c2b314697a87bf4961ea6bf81c518d71909",
+   "thumbWidth": 1200,
+   "thumbHeight": 767,
+   "svg": "svg/anatomy-three-zone-wedge-seam-component-markers.svg",
+   "thumb": "thumbs/anatomy-three-zone-wedge-seam-component-markers.webp",
+   "reviewed": true
   },
   {
    "id": "architecture-cloud-jigsaw-pieces-missing",
@@ -242,7 +251,16 @@
     "hub-and-spoke"
    ],
    "description": "One system in a wide bar, the people or clients that use it in a row above and the external systems around it in a row below, each joined to it by a straight arrow carrying a labeled relation.",
-   "usageNote": "Use for a C4 system context diagram, a \"who uses it and what it depends on\" slide, or an integration overview: one system, one to four actors that use it, and one to five external systems it calls or that call it, each link saying what it does. Not for the internal structure of the system (the other architecture designs), flows with many steps, or links between the externals themselves."
+   "usageNote": "Use for a C4 system context diagram, a \"who uses it and what it depends on\" slide, or an integration overview: one system, one to four actors that use it, and one to five external systems it calls or that call it, each link saying what it does. Not for the internal structure of the system (the other architecture designs), flows with many steps, or links between the externals themselves.",
+   "width": 616,
+   "height": 470,
+   "bytes": 58948,
+   "sha256": "c89809a1db460f2d9fbf5d92cf245ab53b8746f0de317d0037c3277cdadc7bdf",
+   "thumbWidth": 1200,
+   "thumbHeight": 915,
+   "svg": "svg/architecture-context-center-system-labeled-relations-logo-nodes.svg",
+   "thumb": "thumbs/architecture-context-center-system-labeled-relations-logo-nodes.webp",
+   "reviewed": true
   },
   {
    "id": "architecture-dependency-graph-labeled-links-logo-nodes",
@@ -289,7 +307,16 @@
     "layers"
    ],
    "description": "Two to four thin isometric plates float one above another, each named on its front edge face and carrying one row of solid tablets with an icon, label and optional description on the upright front face; every dependency is a thin pillar dropping straight down from under a tablet onto the roof of the tablet it relies on in the next plate down.",
-   "usageNote": "Use for a layered system where components rely on specific components in the layer directly below: software layers from experience through services to data, an operating model from strategy through operations to delivery teams, or a data stack from reports through warehouse and pipelines to sources. Each component depends on and supports at most two neighbors. Tablet and plate sizes are schematic. Not for dependencies inside one layer, skipping a layer or pointing upward, flows between zones on one level, layer stacks without dependencies, more than four components per layer, or long descriptions."
+   "usageNote": "Use for a layered system where components rely on specific components in the layer directly below: software layers from experience through services to data, an operating model from strategy through operations to delivery teams, or a data stack from reports through warehouse and pipelines to sources. Each component depends on and supports at most two neighbors. Tablet and plate sizes are schematic. Not for dependencies inside one layer, skipping a layer or pointing upward, flows between zones on one level, layer stacks without dependencies, more than four components per layer, or long descriptions.",
+   "width": 918,
+   "height": 514,
+   "bytes": 151850,
+   "sha256": "1545281096c605f87f4bdde92c5d429953d266f83c1f3b5c87deedc9b631cb1b",
+   "thumbWidth": 1200,
+   "thumbHeight": 672,
+   "svg": "svg/architecture-isometric-stacked-plates-dependency-pillars-tablets.svg",
+   "thumb": "thumbs/architecture-isometric-stacked-plates-dependency-pillars-tablets.webp",
+   "reviewed": true
   },
   {
    "id": "architecture-isometric-studded-layer-stack-components",
@@ -328,7 +355,16 @@
     "comparison"
    ],
    "description": "Served stops appear on up to three aligned shafts. For one selected trip, shared floors identify every option using one transfer, together with any direct car.",
-   "usageNote": "Use for a small supplied building, parking structure, or venue lift zoning plan. The stop model carries no operating times or accessibility claims."
+   "usageNote": "Use for a small supplied building, parking structure, or venue lift zoning plan. The stop model carries no operating times or accessibility claims.",
+   "width": 816,
+   "height": 705,
+   "bytes": 79262,
+   "sha256": "a39613a439479eec0fca76ddd23316863e087a361cc37897d76ffaee8cb4b634",
+   "thumbWidth": 1200,
+   "thumbHeight": 1037,
+   "svg": "svg/architecture-lift-service-zones.svg",
+   "thumb": "thumbs/architecture-lift-service-zones.webp",
+   "reviewed": true
   },
   {
    "id": "architecture-nested-containers-routed-links-logo-nodes",
@@ -347,7 +383,16 @@
     "process"
    ],
    "description": "A modular circuit splits into interchangeable routes within each bay and rejoins at each required handoff. Availability is derived for every bay and the whole chain.",
-   "usageNote": "Use for a service chain, fulfillment channel, or approval circuit with all stages required and one functioning route sufficient per stage. Supply component availabilities for one comparable period under an explicitly independent failure model."
+   "usageNote": "Use for a service chain, fulfillment channel, or approval circuit with all stages required and one functioning route sufficient per stage. Supply component availabilities for one comparable period under an explicitly independent failure model.",
+   "width": 806,
+   "height": 505,
+   "bytes": 74080,
+   "sha256": "72ee5e65e34f3ce8596ab010a94ca98a80854afb240efedafb61e5cad8e57598",
+   "thumbWidth": 1200,
+   "thumbHeight": 752,
+   "svg": "svg/architecture-parallel-backup-bays.svg",
+   "thumb": "thumbs/architecture-parallel-backup-bays.webp",
+   "reviewed": true
   },
   {
    "id": "architecture-patch-panels-point-to-point-cables",
@@ -386,7 +431,16 @@
     "matrix"
    ],
    "description": "Each runtime has the same client-by-adapter grid. A vertical marker follows one selected pair through compatible and unsupported layers.",
-   "usageNote": "Use for three small version axes with a complete allowlist of supported exact combinations."
+   "usageNote": "Use for three small version axes with a complete allowlist of supported exact combinations.",
+   "width": 604,
+   "height": 751,
+   "bytes": 114691,
+   "sha256": "f3fec4545d33c97b18a0eb618ae83a8f340604bb95b699743c3d4358b5636f4c",
+   "thumbWidth": 1200,
+   "thumbHeight": 1492,
+   "svg": "svg/architecture-runtime-compatibility-layers.svg",
+   "thumb": "thumbs/architecture-runtime-compatibility-layers.webp",
+   "reviewed": true
   },
   {
    "id": "architecture-series-light-string-single-failure",
@@ -415,7 +469,16 @@
     "chart"
    ],
    "description": "A panel with a color legend above grouped horizontal bars. Each attribute has one labeled bar per option, showing either scores against a shared maximum or the ordered levels low, medium, and high.",
-   "usageNote": "Use to compare two or three options across three to six attributes that can be scored or rated low, medium, or high, such as cost, speed, and effort. Not for yes-or-no feature lists, one option's details, processes, or timelines."
+   "usageNote": "Use to compare two or three options across three to six attributes that can be scored or rated low, medium, or high, such as cost, speed, and effort. Not for yes-or-no feature lists, one option's details, processes, or timelines.",
+   "width": 522,
+   "height": 661,
+   "bytes": 57674,
+   "sha256": "52c5114fd3e95b16eb62eceeba4d8071b0c0ccb23ce68b83138636f35e70504a",
+   "thumbWidth": 1200,
+   "thumbHeight": 1520,
+   "svg": "svg/attribute-bars-grouped-rows-legend.svg",
+   "thumb": "thumbs/attribute-bars-grouped-rows-legend.webp",
+   "reviewed": true
   },
   {
    "id": "bar-chart-horizontal-left-labels-end-values",
@@ -453,7 +516,16 @@
     "table"
    ],
    "description": "A calendar grid of two to seven period columns and up to twelve slot rows, with each supplied event drawn as a block that fills exactly the slots it occupies in its column. Slots without events stay empty. Equal-height rows encode slot membership rather than elapsed duration.",
-   "usageNote": "Use for a schedule laid out by period and time slot, such as a week timetable, a conference day plan, a content calendar by week, or a weekly meal or workout plan, with events that occupy one or more consecutive slots. Rows represent supplied slots, not proportional elapsed time. Not for undated steps, project bars spanning periods, milestones along a line, or events that overlap in the same period."
+   "usageNote": "Use for a schedule laid out by period and time slot, such as a week timetable, a conference day plan, a content calendar by week, or a weekly meal or workout plan, with events that occupy one or more consecutive slots. Rows represent supplied slots, not proportional elapsed time. Not for undated steps, project bars spanning periods, milestones along a line, or events that overlap in the same period.",
+   "width": 868,
+   "height": 565,
+   "bytes": 53020,
+   "sha256": "c1473729b5c3da3768cfae50310f2a064be1a5b07578dbf4e39ef2675fbb59eb",
+   "thumbWidth": 1200,
+   "thumbHeight": 781,
+   "svg": "svg/calendar-grid-period-columns-slot-rows.svg",
+   "thumb": "thumbs/calendar-grid-period-columns-slot-rows.webp",
+   "reviewed": true
   },
   {
    "id": "cards-grid-top-icon-features",
@@ -3099,7 +3171,16 @@
     "hub-and-spoke"
    ],
    "description": "Four to six sculpted asymmetric curved boomerang wedges arranged in rotational symmetry around a central hub medallion to form a spinning star ring, each boomerang carrying an elbow icon and a subtle aerodynamic ridge highlight, linked to balanced outer callout cards.",
-   "usageNote": "Use for a four-to-six stage recurring cycle, strategic flywheel, or balanced core-and-pillars loop centered on one unifying objective. Not for linear timelines, branching flows, or quantitative charts."
+   "usageNote": "Use for a four-to-six stage recurring cycle, strategic flywheel, or balanced core-and-pillars loop centered on one unifying objective. Not for linear timelines, branching flows, or quantitative charts.",
+   "width": 924,
+   "height": 581,
+   "bytes": 59765,
+   "sha256": "6ded9cb3fdbd4b72f1cb4a2fc2dbf7de6ca6014b934150a9e9f4eddc14eae157",
+   "thumbWidth": 1200,
+   "thumbHeight": 755,
+   "svg": "svg/cycle-boomerang-star-ring.svg",
+   "thumb": "thumbs/cycle-boomerang-star-ring.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-borromean-arrow-rings",
@@ -9183,7 +9264,16 @@
     "roadmap"
    ],
    "description": "Three to five square floor tiles, one per period, touch corner to corner in one row on a shared plinth with the period names on its front face; each period's initiatives stand on its tile as equal projected blocks stacked in one column in supplied order, colored by their stream, with each title upright beside its block and a key of streams under the plinth.",
-   "usageNote": "Use to show how much work each period of a plan carries and which streams it comes from: a product roadmap by quarter and team, a Now / Next / Later plan by theme, a marketing calendar by half-year and channel or an operations plan by phase and site. Every initiative counts as one equal block; height shows the number of initiatives, not effort, budget or duration. Not for work that spans several periods, exact dates, dependencies between initiatives, more than five periods or more than five initiatives in one period."
+   "usageNote": "Use to show how much work each period of a plan carries and which streams it comes from: a product roadmap by quarter and team, a Now / Next / Later plan by theme, a marketing calendar by half-year and channel or an operations plan by phase and site. Every initiative counts as one equal block; height shows the number of initiatives, not effort, budget or duration. Not for work that spans several periods, exact dates, dependencies between initiatives, more than five periods or more than five initiatives in one period.",
+   "width": 856,
+   "height": 471,
+   "bytes": 122758,
+   "sha256": "a53c53f19632d33c3bc6208e4ba2b783335f35a655faf2028e8064b5fc0a6405",
+   "thumbWidth": 1200,
+   "thumbHeight": 660,
+   "svg": "svg/roadmap-isometric-period-tiles-stacked-stream-blocks.svg",
+   "thumb": "thumbs/roadmap-isometric-period-tiles-stacked-stream-blocks.webp",
+   "reviewed": true
   },
   {
    "id": "roadmap-now-next-later-card-columns",

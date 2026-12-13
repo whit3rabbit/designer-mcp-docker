@@ -1,0 +1,37 @@
+{
+ "id": "architecture-isometric-stacked-plates-dependency-pillars-tablets",
+ "title": "Architecture · isometric floating layer plates stacked with a clear gap · vertical dependency pillars · icon tablets",
+ "description": "Two to four thin isometric plates float one above another, each named on its front edge face and carrying one row of solid tablets with an icon, label and optional description on the upright front face; every dependency is a thin pillar dropping straight down from under a tablet onto the roof of the tablet it relies on in the next plate down.",
+ "usageNote": "Use for a layered system where components rely on specific components in the layer directly below: software layers from experience through services to data, an operating model from strategy through operations to delivery teams, or a data stack from reports through warehouse and pipelines to sources. Each component depends on and supports at most two neighbors. Tablet and plate sizes are schematic. Not for dependencies inside one layer, skipping a layer or pointing upward, flows between zones on one level, layer stacks without dependencies, more than four components per layer, or long descriptions.",
+ "categories": [
+  "architecture",
+  "layers"
+ ],
+ "width": 918,
+ "height": 514,
+ "bytes": 151850,
+ "sha256": "1545281096c605f87f4bdde92c5d429953d266f83c1f3b5c87deedc9b631cb1b",
+ "thumbWidth": 1200,
+ "thumbHeight": 672,
+ "upstream": {
+  "sha256": "b125b9802fa174d31c9badaa1a486072087a4e78dd3a41a646fcbef5926c8aa1",
+  "bytes": 118422,
+  "renderedAt": "2026-12-13T00:41:13.515Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T12:59:05.730Z",
+  "summary": "Made the three Services tablet descriptions share one comma-list style (Products, prices / Cart, payments / Sign-in, profiles); greys moved to the zinc ramp, audit stays clean.",
+  "changes": {
+   "textLines": 2,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 269668,
+   "docxBytes": 201786,
+   "at": "2026-12-13T12:58:47.002Z"
+  }
+ }
+}
