@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 140
+   "baked": 141
   },
   {
    "id": "table",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 160
+   "baked": 161
   },
   {
    "id": "funnel",
@@ -90,7 +90,7 @@
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 36
+   "baked": 40
   },
   {
    "id": "matrix",
@@ -114,19 +114,19 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 55
+   "baked": 57
   },
   {
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 30
+   "baked": 31
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 145
+   "baked": 148
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 142
+   "baked": 147
   }
  ],
  "total": 1073,
- "baked": 732,
+ "baked": 741,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -3441,7 +3441,16 @@
     "stats"
    ],
    "description": "Eleven touching-pitch columns show the exact response count for every score from 0 to 10 on one zero baseline. Under them, three tinted bands group scores 0–6, 7–8 and 9–10 as detractors, passives and promoters, each with its derived count and rounded share. Above, the derived score sits as a large figure beside a short -100 to 100 scale with its marker.",
-   "usageNote": "Use for a Net Promoter Score survey supplied as response counts per score: customer NPS, employee eNPS, post-support or post-purchase surveys, product or feature NPS. The classes and score follow Reichheld's definition (Harvard Business Review, 2003) as maintained by Bain & Company: detractors score 0–6, passives 7–8, promoters 9–10, and the score is the promoter share minus the detractor share, from -100 to 100. Not for other rating scales, averages without per-score counts, trends over time, several segments compared side by side or scores supplied without their response counts."
+   "usageNote": "Use for a Net Promoter Score survey supplied as response counts per score: customer NPS, employee eNPS, post-support or post-purchase surveys, product or feature NPS. The classes and score follow Reichheld's definition (Harvard Business Review, 2003) as maintained by Bain & Company: detractors score 0–6, passives 7–8, promoters 9–10, and the score is the promoter share minus the detractor share, from -100 to 100. Not for other rating scales, averages without per-score counts, trends over time, several segments compared side by side or scores supplied without their response counts.",
+   "width": 590,
+   "height": 603,
+   "bytes": 55686,
+   "sha256": "0bb8eceed7f75c3b06fe485636e238ddaeec4211f0dba90ac6a613312546cb31",
+   "thumbWidth": 1200,
+   "thumbHeight": 1227,
+   "svg": "svg/chart-net-promoter-score-columns-class-bands-headline-scale.svg",
+   "thumb": "thumbs/chart-net-promoter-score-columns-class-bands-headline-scale.webp",
+   "reviewed": true
   },
   {
    "id": "chart-paired-beeswarm-threshold",
@@ -3479,7 +3488,16 @@
     "chart"
    ],
    "description": "Inner and outer composition rings retain the same category keys across two snapshots, with paired exact values and separately derived totals.",
-   "usageNote": "Revenue mix, service demand mix and budget composition. Within-snapshot shares; separate totals are not forced equal."
+   "usageNote": "Revenue mix, service demand mix and budget composition. Within-snapshot shares; separate totals are not forced equal.",
+   "width": 738,
+   "height": 472,
+   "bytes": 52562,
+   "sha256": "6342ecb33565e906dd9437b9138fc8e148a0bb932b95a96d2433839f5ce58aad",
+   "thumbWidth": 1200,
+   "thumbHeight": 767,
+   "svg": "svg/chart-paired-donut-rings-shared-category-ledger.svg",
+   "thumb": "thumbs/chart-paired-donut-rings-shared-category-ledger.webp",
+   "reviewed": true
   },
   {
    "id": "chart-pallet-rack-bays-loaded-positions",
@@ -3499,7 +3517,16 @@
     "comparison"
    ],
    "description": "A projected desk with three to six named stacks of paper standing along it. Each stack is built from banded paper bundles, one per stated unit of its count, with a thinner loose bundle on top for any remainder, so stack height is the count to scale; bundles sit slightly turned and shifted so each stack reads as a hand-made pile. A note stuck to the top of each stack gives the exact count, a dashed line at the supplied limit height runs across the stacks, and notes on stacks above the limit turn to the over-limit colour with a warning mark, keyed above the desk.",
-   "usageNote": "Use to show a pile-up of countable work waiting in a few named places against a stated limit: documents pending approval by department, open tickets by support team, unprocessed invoices by region, applications waiting by programme, unread reports by desk. Every count must be a whole number of items with one stated bundle size. Not for amounts that are not counts, more than twelve bundles in one stack, negative or zero counts, or time series."
+   "usageNote": "Use to show a pile-up of countable work waiting in a few named places against a stated limit: documents pending approval by department, open tickets by support team, unprocessed invoices by region, applications waiting by programme, unread reports by desk. Every count must be a whole number of items with one stated bundle size. Not for amounts that are not counts, more than twelve bundles in one stack, negative or zero counts, or time series.",
+   "width": 730,
+   "height": 369,
+   "bytes": 99324,
+   "sha256": "bbdd67e3bd41ae59ea16721c5e0f8148d5e93b22c7fa5fcb086bd1d4bd80c839",
+   "thumbWidth": 1200,
+   "thumbHeight": 606,
+   "svg": "svg/chart-paper-stacks-pending-documents.svg",
+   "thumb": "thumbs/chart-paper-stacks-pending-documents.webp",
+   "reviewed": true
   },
   {
    "id": "chart-pareto-addressable-terraces",
@@ -9703,7 +9730,16 @@
     "framework"
    ],
    "description": "Four thick elliptical halo bands interwoven in a cyclic over-and-under pattern around a raised central hub medallion, with curved labels along each outer arc, crossing cast shadows, and four aligned detail cards connected by horizontal leaders.",
-   "usageNote": "Suits four interdependent pillars, capabilities, or domains that reinforce a central theme or platform: operating models, product capability architectures, go-to-market ecosystems, organizational principles, and platform frameworks. All four loops carry equal structural weight. Not for sequential step-by-step processes, hierarchies, or quantitative proportions."
+   "usageNote": "Suits four interdependent pillars, capabilities, or domains that reinforce a central theme or platform: operating models, product capability architectures, go-to-market ecosystems, organizational principles, and platform frameworks. All four loops carry equal structural weight. Not for sequential step-by-step processes, hierarchies, or quantitative proportions.",
+   "width": 1058,
+   "height": 415,
+   "bytes": 62294,
+   "sha256": "cdb6c031d00b496b3e5b4fa4a7407e5db270fe0d1940732fda3a841a7548093f",
+   "thumbWidth": 1200,
+   "thumbHeight": 471,
+   "svg": "svg/hub-interwoven-halo-loops.svg",
+   "thumb": "thumbs/hub-interwoven-halo-loops.webp",
+   "reviewed": true
   },
   {
    "id": "hub-isometric-drum-channel-spokes-labeled-tablets",
@@ -9984,7 +10020,16 @@
     "framework"
    ],
    "description": "An open umbrella seen slightly from above: a domed canopy of three to eight curved panels between ribs that meet at a ferrule tip, each panel lit from the upper left so the dome reads round, with a scalloped lower edge rising between bead-tipped rib ends. Each panel holds one item's icon badge; a leader drops from it through the rim and steps outward to the item's title and description in two columns beneath the canopy, outermost panels on the top rows. A shaft runs down between the columns to a curved J handle, with an optional sheltered subject on a plate on the shaft.",
-   "usageNote": "Use for three to eight peer parts covered by one umbrella: brands under an umbrella brand, insurance coverages in one policy, services under one contract, programs under one initiative, teams under one function, protections over one group of people. Panels run left to right in supplied order; a panel's width or position implies no rank or size. Not for processes, quantities, hierarchies with more than one level or comparisons."
+   "usageNote": "Use for three to eight peer parts covered by one umbrella: brands under an umbrella brand, insurance coverages in one policy, services under one contract, programs under one initiative, teams under one function, protections over one group of people. Panels run left to right in supplied order; a panel's width or position implies no rank or size. Not for processes, quantities, hierarchies with more than one level or comparisons.",
+   "width": 948,
+   "height": 733,
+   "bytes": 72311,
+   "sha256": "a34c7a9be0ab4d299b8b7b26feffc48e2527913e254c329682838a1cd520798f",
+   "thumbWidth": 1200,
+   "thumbHeight": 928,
+   "svg": "svg/hub-umbrella-canopy-panels.svg",
+   "thumb": "thumbs/hub-umbrella-canopy-panels.webp",
+   "reviewed": true
   },
   {
    "id": "hub-winged-compass-facets",
@@ -10320,7 +10365,16 @@
     "framework"
    ],
    "description": "Three to five nested concentric semicircular arch bands rising from a shared baseline, framed by an outer concentric structural rail carrying color-coded anchor markers linked to surrounding detail cards. When numeric values are supplied, each band's 2D area scales strictly proportionally to its value.",
-   "usageNote": "Suits 3–5 nested scopes, concentric market tiers (TAM/SAM/SOM), defense-in-depth security layers, rings of influence, or cumulative expansion horizons rising from a core to an outer boundary. Supports optional all-or-none numeric values for area-proportional bands, or schematic equal-width bands when omitted. Not for linear timelines, branching flows, or multi-series trend charts."
+   "usageNote": "Suits 3–5 nested scopes, concentric market tiers (TAM/SAM/SOM), defense-in-depth security layers, rings of influence, or cumulative expansion horizons rising from a core to an outer boundary. Supports optional all-or-none numeric values for area-proportional bands, or schematic equal-width bands when omitted. Not for linear timelines, branching flows, or multi-series trend charts.",
+   "width": 1004,
+   "height": 491,
+   "bytes": 54861,
+   "sha256": "9d9fa482893e545f3ebc60cd98c7f51c7a061340ce5f886a5a95da5cda105c4c",
+   "thumbWidth": 1200,
+   "thumbHeight": 587,
+   "svg": "svg/layers-concentric-rainbow-arc.svg",
+   "thumb": "thumbs/layers-concentric-rainbow-arc.webp",
+   "reviewed": true
   },
   {
    "id": "layers-concentric-rings-labeled-legend",
@@ -10434,7 +10488,16 @@
     "framework"
    ],
    "description": "A sculpted 35-facet low-poly glacial iceberg pierces a calm waterline horizon, pairing two visible-surface callout cards above the water with four tapered below-surface callout cards inside a depth-tinted ocean field.",
-   "usageNote": "Use for contrasting visible surface outcomes, symptoms, or customer-facing features (two items above the waterline) against the larger hidden drivers, root causes, infrastructure, or operational costs beneath (two or four items below the waterline). Surface and underwater labels are supplied in the request's own terms. Not for quantitative proportions, timelines, or processes."
+   "usageNote": "Use for contrasting visible surface outcomes, symptoms, or customer-facing features (two items above the waterline) against the larger hidden drivers, root causes, infrastructure, or operational costs beneath (two or four items below the waterline). Surface and underwater labels are supplied in the request's own terms. Not for quantitative proportions, timelines, or processes.",
+   "width": 872,
+   "height": 540,
+   "bytes": 63046,
+   "sha256": "0129fca147a1ad0ca1fba36191c9c5e453254e759770652e76886e4034d16c97",
+   "thumbWidth": 1200,
+   "thumbHeight": 743,
+   "svg": "svg/layers-iceberg-surface-subsurface.svg",
+   "thumb": "thumbs/layers-iceberg-surface-subsurface.webp",
+   "reviewed": true
   },
   {
    "id": "layers-iceberg-visible-hidden",
@@ -10492,7 +10555,16 @@
     "framework"
    ],
    "description": "A wooden block tower built from three named blocks per layer, each layer turned across the one below. Blocks cut from a layer leave a gap and lie on the floor in front, blocks under review slide halfway out in the accent color, and each layer's label lists what still holds it and what was pulled.",
-   "usageNote": "Use to show how removing supports weakens a layered system: cost cuts across functions, controls dropped from a security stack, roles cut from teams, checks skipped in a release process. Needs three to six layers of exactly three named blocks, each kept, removed or at risk; every layer below the top must keep its middle block or both side blocks. Not for values or trends."
+   "usageNote": "Use to show how removing supports weakens a layered system: cost cuts across functions, controls dropped from a security stack, roles cut from teams, checks skipped in a release process. Needs three to six layers of exactly three named blocks, each kept, removed or at risk; every layer below the top must keep its middle block or both side blocks. Not for values or trends.",
+   "width": 754,
+   "height": 487,
+   "bytes": 113414,
+   "sha256": "21befbf77590b14734d67614bdbdae8380c3435f7df2a06298ddf28e51059cf1",
+   "thumbWidth": 1200,
+   "thumbHeight": 775,
+   "svg": "svg/layers-jenga-tower-pulled-blocks.svg",
+   "thumb": "thumbs/layers-jenga-tower-pulled-blocks.webp",
+   "reviewed": true
   },
   {
    "id": "layers-keyhole-concentric-levels",
@@ -15704,7 +15776,16 @@
     "layers"
    ],
    "description": "Three to six 3D cylindrical discs climbing diagonally from bottom-left to top-right, each resting on the right shoulder of the tier below with a lit elliptical top face holding an icon badge, a shaded curved wall holding its step index, cast contact shadows, optional value-proportional wall heights, and stair-stepped right-hand callout cards.",
-   "usageNote": "Use for three to six progressive stages, maturity tiers, revenue expansion ladders, or capability milestones that build upward step by step. Optionally scale cylinder heights proportionally to supplied positive values. Works across SaaS account expansion, organizational maturity, phased implementation roadmaps, and cumulative funding tiers. Not for branching decisions, cyclical loops, or datasets with extreme value ratios where a tier wall becomes too thin to read."
+   "usageNote": "Use for three to six progressive stages, maturity tiers, revenue expansion ladders, or capability milestones that build upward step by step. Optionally scale cylinder heights proportionally to supplied positive values. Works across SaaS account expansion, organizational maturity, phased implementation roadmaps, and cumulative funding tiers. Not for branching decisions, cyclical loops, or datasets with extreme value ratios where a tier wall becomes too thin to read.",
+   "width": 870,
+   "height": 622,
+   "bytes": 64650,
+   "sha256": "32a9dd4f4820a41431badd120841e897e12bc3e8fb2cb24cdb81ed373be2e5b3",
+   "thumbWidth": 1200,
+   "thumbHeight": 858,
+   "svg": "svg/steps-ascending-cylinder-tiers.svg",
+   "thumb": "thumbs/steps-ascending-cylinder-tiers.webp",
+   "reviewed": true
   },
   {
    "id": "steps-ascending-staircase-icon-captions",

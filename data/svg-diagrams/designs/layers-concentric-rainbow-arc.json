@@ -1,0 +1,37 @@
+{
+ "id": "layers-concentric-rainbow-arc",
+ "title": "Layers · concentric semicircular arch bands · outer marker rail · radial detail cards",
+ "description": "Three to five nested concentric semicircular arch bands rising from a shared baseline, framed by an outer concentric structural rail carrying color-coded anchor markers linked to surrounding detail cards. When numeric values are supplied, each band's 2D area scales strictly proportionally to its value.",
+ "usageNote": "Suits 3–5 nested scopes, concentric market tiers (TAM/SAM/SOM), defense-in-depth security layers, rings of influence, or cumulative expansion horizons rising from a core to an outer boundary. Supports optional all-or-none numeric values for area-proportional bands, or schematic equal-width bands when omitted. Not for linear timelines, branching flows, or multi-series trend charts.",
+ "categories": [
+  "layers",
+  "framework"
+ ],
+ "width": 1004,
+ "height": 491,
+ "bytes": 54861,
+ "sha256": "9d9fa482893e545f3ebc60cd98c7f51c7a061340ce5f886a5a95da5cda105c4c",
+ "thumbWidth": 1200,
+ "thumbHeight": 587,
+ "upstream": {
+  "sha256": "8118c9460c5d590a586b20a2d84592ed13026f9ff858a5002481fcdb18686a9d",
+  "bytes": 26057,
+  "renderedAt": "2026-12-13T00:57:36.228Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:52:24.230Z",
+  "summary": "Removed parenthetical hedge from heading, framed subtitle as example, unified Partner Ecosystem label with Partners band, balanced card copy to remove orphaned words, moved greys to zinc and #184099 to #1e40af, and darkened Mid-Market band text to #09090b for contrast.",
+  "changes": {
+   "textLines": 11,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 316357,
+   "docxBytes": 258929,
+   "at": "2026-12-13T21:47:14.481Z"
+  }
+ }
+}

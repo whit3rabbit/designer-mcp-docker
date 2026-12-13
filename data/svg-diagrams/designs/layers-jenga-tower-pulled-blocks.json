@@ -1,0 +1,37 @@
+{
+ "id": "layers-jenga-tower-pulled-blocks",
+ "title": "Layers · Jenga tower · named blocks per layer · pulled blocks dropped in front · at-risk blocks sliding out",
+ "description": "A wooden block tower built from three named blocks per layer, each layer turned across the one below. Blocks cut from a layer leave a gap and lie on the floor in front, blocks under review slide halfway out in the accent color, and each layer's label lists what still holds it and what was pulled.",
+ "usageNote": "Use to show how removing supports weakens a layered system: cost cuts across functions, controls dropped from a security stack, roles cut from teams, checks skipped in a release process. Needs three to six layers of exactly three named blocks, each kept, removed or at risk; every layer below the top must keep its middle block or both side blocks. Not for values or trends.",
+ "categories": [
+  "layers",
+  "framework"
+ ],
+ "width": 754,
+ "height": 487,
+ "bytes": 113414,
+ "sha256": "21befbf77590b14734d67614bdbdae8380c3435f7df2a06298ddf28e51059cf1",
+ "thumbWidth": 1200,
+ "thumbHeight": 775,
+ "upstream": {
+  "sha256": "09880d472cb5d413dcf94f9dd95dc28c490c07e5c261dbc12b94273ce78c771c",
+  "bytes": 81524,
+  "renderedAt": "2026-12-13T00:58:10.166Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:51:21.065Z",
+  "summary": "Rewrapped Infrastructure and Code quality block lists at item boundaries, mapped greys onto the zinc ramp, and aligned near-miss accent blues to #1e40af and #1d4ed8.",
+  "changes": {
+   "textLines": 4,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 320227,
+   "docxBytes": 268426,
+   "at": "2026-12-13T21:50:28.591Z"
+  }
+ }
+}

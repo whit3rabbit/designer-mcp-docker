@@ -1,0 +1,37 @@
+{
+ "id": "chart-paper-stacks-pending-documents",
+ "title": "Chart · projected desk · one stack of paper per category, one banded bundle per stated unit with a loose top bundle for the remainder · count note on each stack · limit line with over-limit notes keyed",
+ "description": "A projected desk with three to six named stacks of paper standing along it. Each stack is built from banded paper bundles, one per stated unit of its count, with a thinner loose bundle on top for any remainder, so stack height is the count to scale; bundles sit slightly turned and shifted so each stack reads as a hand-made pile. A note stuck to the top of each stack gives the exact count, a dashed line at the supplied limit height runs across the stacks, and notes on stacks above the limit turn to the over-limit colour with a warning mark, keyed above the desk.",
+ "usageNote": "Use to show a pile-up of countable work waiting in a few named places against a stated limit: documents pending approval by department, open tickets by support team, unprocessed invoices by region, applications waiting by programme, unread reports by desk. Every count must be a whole number of items with one stated bundle size. Not for amounts that are not counts, more than twelve bundles in one stack, negative or zero counts, or time series.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 730,
+ "height": 369,
+ "bytes": 99324,
+ "sha256": "bbdd67e3bd41ae59ea16721c5e0f8148d5e93b22c7fa5fcb086bd1d4bd80c839",
+ "thumbWidth": 1200,
+ "thumbHeight": 606,
+ "upstream": {
+  "sha256": "5284770648348263b1200ef736cd5e0c6c16c62e17523e508158fa081d264484",
+  "bytes": 69360,
+  "renderedAt": "2026-12-13T00:45:32.920Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:53:22.800Z",
+  "summary": "Moved greys onto the zinc ramp, shifted the dark accent blue text from #184099 to #1e40af, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 0,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 275224,
+   "docxBytes": 224462,
+   "at": "2026-12-13T21:52:06.857Z"
+  }
+ }
+}

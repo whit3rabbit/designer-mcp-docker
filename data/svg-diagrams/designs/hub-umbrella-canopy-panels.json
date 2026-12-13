@@ -1,0 +1,37 @@
+{
+ "id": "hub-umbrella-canopy-panels",
+ "title": "Hub · open umbrella in front view · shaded canopy panels holding icon badges · scalloped rim · stepped leaders to labels beneath · optional sheltered plate on the shaft",
+ "description": "An open umbrella seen slightly from above: a domed canopy of three to eight curved panels between ribs that meet at a ferrule tip, each panel lit from the upper left so the dome reads round, with a scalloped lower edge rising between bead-tipped rib ends. Each panel holds one item's icon badge; a leader drops from it through the rim and steps outward to the item's title and description in two columns beneath the canopy, outermost panels on the top rows. A shaft runs down between the columns to a curved J handle, with an optional sheltered subject on a plate on the shaft.",
+ "usageNote": "Use for three to eight peer parts covered by one umbrella: brands under an umbrella brand, insurance coverages in one policy, services under one contract, programs under one initiative, teams under one function, protections over one group of people. Panels run left to right in supplied order; a panel's width or position implies no rank or size. Not for processes, quantities, hierarchies with more than one level or comparisons.",
+ "categories": [
+  "hub-and-spoke",
+  "framework"
+ ],
+ "width": 948,
+ "height": 733,
+ "bytes": 72311,
+ "sha256": "a34c7a9be0ab4d299b8b7b26feffc48e2527913e254c329682838a1cd520798f",
+ "thumbWidth": 1200,
+ "thumbHeight": 928,
+ "upstream": {
+  "sha256": "7f1f6c1508464c80f1b79649bbbbb4ed944469a7681c7a68096df2adb435ab68",
+  "bytes": 38797,
+  "renderedAt": "2026-12-13T00:57:13.006Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:51:47.037Z",
+  "summary": "Rebalanced two three-line descriptions to remove orphaned words and darkened Cloud hosting and Licensing titles to pass contrast.",
+  "changes": {
+   "textLines": 5,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 437064,
+   "docxBytes": 358646,
+   "at": "2026-12-13T21:48:53.758Z"
+  }
+ }
+}
