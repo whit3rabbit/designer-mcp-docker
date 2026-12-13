@@ -1,0 +1,37 @@
+{
+ "id": "timeline-clothesline-items-waiting-age",
+ "title": "Timeline · clothesline sagging under its load between two solid posts · garments pegged at their days waiting · bleached past a supplied limit · tags with owner",
+ "description": "Four to eight entries hang as pegged garments on a clothesline strung between two solid wooden posts, each at its supplied days waiting on a day axis printed on a lawn strip below. The line sags more the more entries it carries. Entries waiting longer than a supplied limit hang bleached over a dried stretch of the strip, and each garment trails a tag naming the entry and who it waits on, with its exact days on the tag's eyelet.",
+ "usageNote": "Use for four to eight open items left waiting on someone else, placed by how long they have waited against one follow-up limit: approvals stuck with other teams, vendor replies, customer sign-offs, unanswered support escalations, pull requests awaiting review. Garment shapes vary only by order and mean nothing. Not for items without a waiting time, completed work, schedules with dates, or many items close together in age.",
+ "categories": [
+  "timeline",
+  "chart"
+ ],
+ "width": 1002,
+ "height": 494,
+ "bytes": 88748,
+ "sha256": "78c1054a8a375989f81912f3542378d223c2d072922d5037be4946b187e9ec73",
+ "thumbWidth": 1200,
+ "thumbHeight": 592,
+ "upstream": {
+  "sha256": "353206eb2291e3ef9d8acf0b3f0c501ef6e00b6f7916a8034581c4a2791f43b4",
+  "bytes": 59284,
+  "renderedAt": "2026-12-13T01:13:09.960Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:05:45.892Z",
+  "summary": "Rewrapped the Partner sandbox API key card to remove the orphaned word, aligned #184099 text onto #1e40af, and applied the zinc neutral ramp and widened font.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 309572,
+   "docxBytes": 245235,
+   "at": "2026-12-13T23:04:36.362Z"
+  }
+ }
+}

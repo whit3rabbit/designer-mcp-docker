@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 83
+   "baked": 85
   },
   {
    "id": "roadmap",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 234
+   "baked": 235
   },
   {
    "id": "funnel",
@@ -120,13 +120,13 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 51
+   "baked": 52
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 357
+   "baked": 361
   },
   {
    "id": "map",
@@ -166,7 +166,7 @@
   }
  ],
  "total": 1073,
- "baked": 1055,
+ "baked": 1059,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -15026,7 +15026,16 @@
     "chart"
    ],
    "description": "Three to six stages in order as zones of one conveyor belt with its drums, rollers and legs, seen from the front and slightly above. Each stage holds exactly as many cartons as its supplied count, queued against the end of its zone and stacked in rows of six, so where work piles up is seen before a number is read. A sign on a post over each zone gives the stage name and its count, an arrow marks the direction of flow, and a note gives the derived total.",
-   "usageNote": "Suits work in progress across the stages of one flow, where the pile-up matters: orders by fulfilment stage, tickets by support step, candidates by hiring stage, claims or invoices by processing step. Needs three to six stages with a whole count from 0 to 18 each. Not for large counts, durations, rates between stages or branching flows: use a funnel, a process timing chart or a flowchart."
+   "usageNote": "Suits work in progress across the stages of one flow, where the pile-up matters: orders by fulfilment stage, tickets by support step, candidates by hiring stage, claims or invoices by processing step. Needs three to six stages with a whole count from 0 to 18 each. Not for large counts, durations, rates between stages or branching flows: use a funnel, a process timing chart or a flowchart.",
+   "width": 1248,
+   "height": 437,
+   "bytes": 74883,
+   "sha256": "22f0ad373702a0e66d7a8248fe97c72d3ef07bf5d7ebabdc1413afab8f56b175",
+   "thumbWidth": 1200,
+   "thumbHeight": 420,
+   "svg": "svg/process-conveyor-belt-stage-signs-unit-boxes.svg",
+   "thumb": "thumbs/process-conveyor-belt-stage-signs-unit-boxes.webp",
+   "reviewed": true
   },
   {
    "id": "process-dimensional-three-flight-serpentine-caption-band",
@@ -18056,7 +18065,16 @@
     "chart"
    ],
    "description": "Three to seven solid signal housings with real depth stand in one row, each holding five glass lenses under curved hoods. Lamps light from the bottom up to the item's whole-number score, in the color of its supplied red, amber or green status, and the rest stay dark; an optional pointer on each housing's rim marks its target level. Under each housing sit its name, a status chip with the score, and a short note, with a key for the score and the target.",
-   "usageNote": "Use for a RAG status board of three to seven items scored on a five-level scale: project or workstream health in a portfolio review, supplier risk, OKR confidence, launch or service readiness. Status color is supplied, never derived from the score. Not for continuous values, more than five levels, trends over time or long explanations."
+   "usageNote": "Use for a RAG status board of three to seven items scored on a five-level scale: project or workstream health in a portfolio review, supplier risk, OKR confidence, launch or service readiness. Status color is supplied, never derived from the score. Not for continuous values, more than five levels, trends over time or long explanations.",
+   "width": 892,
+   "height": 597,
+   "bytes": 156190,
+   "sha256": "c985380a65428821d84f2e8464a5b55ebfa803574919e640def8941dea2d53e6",
+   "thumbWidth": 1200,
+   "thumbHeight": 803,
+   "svg": "svg/stats-signal-housings-lamp-score-rag.svg",
+   "thumb": "thumbs/stats-signal-housings-lamp-score-rag.webp",
+   "reviewed": true
   },
   {
    "id": "stats-solar-array-rows-capacity",
@@ -19198,7 +19216,16 @@
     "chart"
    ],
    "description": "Four to eight entries hang as pegged garments on a clothesline strung between two solid wooden posts, each at its supplied days waiting on a day axis printed on a lawn strip below. The line sags more the more entries it carries. Entries waiting longer than a supplied limit hang bleached over a dried stretch of the strip, and each garment trails a tag naming the entry and who it waits on, with its exact days on the tag's eyelet.",
-   "usageNote": "Use for four to eight open items left waiting on someone else, placed by how long they have waited against one follow-up limit: approvals stuck with other teams, vendor replies, customer sign-offs, unanswered support escalations, pull requests awaiting review. Garment shapes vary only by order and mean nothing. Not for items without a waiting time, completed work, schedules with dates, or many items close together in age."
+   "usageNote": "Use for four to eight open items left waiting on someone else, placed by how long they have waited against one follow-up limit: approvals stuck with other teams, vendor replies, customer sign-offs, unanswered support escalations, pull requests awaiting review. Garment shapes vary only by order and mean nothing. Not for items without a waiting time, completed work, schedules with dates, or many items close together in age.",
+   "width": 1002,
+   "height": 494,
+   "bytes": 88748,
+   "sha256": "78c1054a8a375989f81912f3542378d223c2d072922d5037be4946b187e9ec73",
+   "thumbWidth": 1200,
+   "thumbHeight": 592,
+   "svg": "svg/timeline-clothesline-items-waiting-age.svg",
+   "thumb": "thumbs/timeline-clothesline-items-waiting-age.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-dated-value-stems-proportional-axis-label-cards",
@@ -19208,7 +19235,16 @@
     "chart"
    ],
    "description": "Three to ten dated events stand as vertical stems on a proportional calendar axis with year bands: each stem sits at its exact date and rises exactly to its amount above one shared zero, read against quiet value gridlines. Each head carries a measured card with the exact amount, label, optional description and date, placed above or beside it clear of every stem and card, or raised on a dotted leader. An optional pill shows the derived total.",
-   "usageNote": "Use when both when and how much matter: funding rounds over a company's history, product launches with first-year revenue, major contracts won, grants or donations received. Spacing reflects elapsed time and height reflects size, so clusters and big jumps read at a glance. Not for negative amounts, dates known only to the month or year, amounts of different measures, or events without amounts (use a plain timeline)."
+   "usageNote": "Use when both when and how much matter: funding rounds over a company's history, product launches with first-year revenue, major contracts won, grants or donations received. Spacing reflects elapsed time and height reflects size, so clusters and big jumps read at a glance. Not for negative amounts, dates known only to the month or year, amounts of different measures, or events without amounts (use a plain timeline).",
+   "width": 744,
+   "height": 509,
+   "bytes": 58126,
+   "sha256": "21d81d0c44bddd3860e3fdac994adf0f13e8ce2d770da3e62a4f65aadd0493a3",
+   "thumbWidth": 1200,
+   "thumbHeight": 821,
+   "svg": "svg/timeline-dated-value-stems-proportional-axis-label-cards.svg",
+   "thumb": "thumbs/timeline-dated-value-stems-proportional-axis-label-cards.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-dispatch-cutoff-sorts",

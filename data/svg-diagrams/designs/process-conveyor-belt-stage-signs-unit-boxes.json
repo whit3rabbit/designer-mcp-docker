@@ -1,0 +1,37 @@
+{
+ "id": "process-conveyor-belt-stage-signs-unit-boxes",
+ "title": "Process · conveyor belt · one zone per stage · one carton per unit in progress · stage signs with counts · flow arrow",
+ "description": "Three to six stages in order as zones of one conveyor belt with its drums, rollers and legs, seen from the front and slightly above. Each stage holds exactly as many cartons as its supplied count, queued against the end of its zone and stacked in rows of six, so where work piles up is seen before a number is read. A sign on a post over each zone gives the stage name and its count, an arrow marks the direction of flow, and a note gives the derived total.",
+ "usageNote": "Suits work in progress across the stages of one flow, where the pile-up matters: orders by fulfilment stage, tickets by support step, candidates by hiring stage, claims or invoices by processing step. Needs three to six stages with a whole count from 0 to 18 each. Not for large counts, durations, rates between stages or branching flows: use a funnel, a process timing chart or a flowchart.",
+ "categories": [
+  "process",
+  "chart"
+ ],
+ "width": 1248,
+ "height": 437,
+ "bytes": 74883,
+ "sha256": "22f0ad373702a0e66d7a8248fe97c72d3ef07bf5d7ebabdc1413afab8f56b175",
+ "thumbWidth": 1200,
+ "thumbHeight": 420,
+ "upstream": {
+  "sha256": "284eaed89a32a42de8ddde98c224826fff0796e180db31e9824efdacc77a7eab",
+  "bytes": 43964,
+  "renderedAt": "2026-12-13T01:05:18.256Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:05:50.236Z",
+  "summary": "Reworded the subtitle to begin with Example, made the five stage names parallel verbs, tightened the order count labels and footnote, and shifted neutral greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 11,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 190855,
+   "docxBytes": 131879,
+   "at": "2026-12-13T23:04:23.642Z"
+  }
+ }
+}

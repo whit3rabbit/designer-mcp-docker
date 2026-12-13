@@ -1,0 +1,37 @@
+{
+ "id": "stats-signal-housings-lamp-score-rag",
+ "title": "Stats · row of solid signal housings · hooded glass lamps lit from the bottom to each score in its red, amber or green status · optional target pointers on the rim · name, status, score and note under each",
+ "description": "Three to seven solid signal housings with real depth stand in one row, each holding five glass lenses under curved hoods. Lamps light from the bottom up to the item's whole-number score, in the color of its supplied red, amber or green status, and the rest stay dark; an optional pointer on each housing's rim marks its target level. Under each housing sit its name, a status chip with the score, and a short note, with a key for the score and the target.",
+ "usageNote": "Use for a RAG status board of three to seven items scored on a five-level scale: project or workstream health in a portfolio review, supplier risk, OKR confidence, launch or service readiness. Status color is supplied, never derived from the score. Not for continuous values, more than five levels, trends over time or long explanations.",
+ "categories": [
+  "stats",
+  "chart"
+ ],
+ "width": 892,
+ "height": 597,
+ "bytes": 156190,
+ "sha256": "c985380a65428821d84f2e8464a5b55ebfa803574919e640def8941dea2d53e6",
+ "thumbWidth": 1200,
+ "thumbHeight": 803,
+ "upstream": {
+  "sha256": "e93a417d4696292484085d2640531f11877cacbe0968bf0500fdaddb4758a937",
+  "bytes": 127021,
+  "renderedAt": "2026-12-13T01:11:18.044Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:05:46.790Z",
+  "summary": "Rewrapped the Pricing pilot note to remove an orphaned line and add a comma, mapped grey neutrals onto the zinc ramp, and widened the embedded font.",
+  "changes": {
+   "textLines": 3,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 373243,
+   "docxBytes": 307564,
+   "at": "2026-12-13T23:04:51.175Z"
+  }
+ }
+}
