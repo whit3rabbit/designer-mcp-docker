@@ -1,0 +1,36 @@
+{
+ "id": "chart-isometric-extruded-donut-share-slices",
+ "title": "Donut chart · isometric extruded ring on a round plinth · slice angles exactly proportional · upright outside labels with leaders · optional total in the hole",
+ "description": "A shallow projected ring of two to six slices on a low round plinth, each slice's angle exactly proportional to its supplied positive amount, clockwise from the back with even seams; every slice carries an upright outside label with its name, exact value and rounded share on a leader to its marker, and an optional derived total with its label stands in the hole.",
+ "usageNote": "Use for one meaningful whole split into two to six supplied positive amounts in one common unit, or a complete percentage distribution, when a solid presentation look suits the slide, such as revenue mix by product, budget allocation, traffic sources or market share. The ring's height and width are uniform and carry no data. Not for unrelated rates, partial percentage totals, zero or negative parts, mixed quantities, trends over time, more than six parts or precise comparison of near-equal parts. Very small parts keep their exact values in their labels even when their slice is imperceptible.",
+ "categories": [
+  "chart"
+ ],
+ "width": 678,
+ "height": 395,
+ "bytes": 116215,
+ "sha256": "f8da6ec03d33eb2b467ed51c11635d351edc6104b111ec5a0984820acb46d870",
+ "thumbWidth": 1200,
+ "thumbHeight": 699,
+ "upstream": {
+  "sha256": "909cd167a3711d414ecae8e7148417d92a16fe1b191dd8b6448f4489b4669742",
+  "bytes": 87591,
+  "renderedAt": "2026-12-13T00:44:06.571Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:13:47.274Z",
+  "summary": "Moved neutral greys onto the zinc ramp and widened the embedded font; kept existing data labels and colour scale intact.",
+  "changes": {
+   "textLines": 0,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 219117,
+   "docxBytes": 171746,
+   "at": "2026-12-13T21:11:35.148Z"
+  }
+ }
+}

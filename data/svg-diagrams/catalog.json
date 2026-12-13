@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 114
+   "baked": 116
   },
   {
    "id": "table",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 107
+   "baked": 110
   },
   {
    "id": "funnel",
@@ -90,7 +90,7 @@
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 32
+   "baked": 33
   },
   {
    "id": "matrix",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 94
+   "baked": 99
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 99
+   "baked": 100
   }
  ],
  "total": 1073,
- "baked": 590,
+ "baked": 599,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -2322,7 +2322,16 @@
     "comparison"
    ],
    "description": "Six to eighteen consecutive one-hour columns stand on one projected plinth seen front-on, each hour's start time on the plinth's front face. Every column stacks one solid person token per person on duty inside a clear glass box exactly as tall as that hour's required headcount, on one shared headcount scale. Where fewer are on duty, the empty glass above the stack is tinted in the negative tone and holds a dashed ghost token per missing person; where more are on duty, the extra tokens rise above the lid in a warning tone. A signed difference sits above every column that misses its requirement, and the key derives the total person-hours short and above and how many hours each spans.",
-   "usageNote": "Use for one day's or one shift's hourly headcount against the headcount each hour needs: contact-center agents by hour, nurses on a ward, store staff through opening hours, warehouse pickers through a shift, security guards across a venue's event day. Needs whole counts of people on duty and required per consecutive hour. Not for multi-day rosters, named individual schedules, fractional FTE, hours or money amounts, or more than twelve people in an hour."
+   "usageNote": "Use for one day's or one shift's hourly headcount against the headcount each hour needs: contact-center agents by hour, nurses on a ward, store staff through opening hours, warehouse pickers through a shift, security guards across a venue's event day. Needs whole counts of people on duty and required per consecutive hour. Not for multi-day rosters, named individual schedules, fractional FTE, hours or money amounts, or more than twelve people in an hour.",
+   "width": 924,
+   "height": 477,
+   "bytes": 115886,
+   "sha256": "179945239c9f06f23a06e469db9d4e8e8c58e75fc02998aec442abc7901e40e1",
+   "thumbWidth": 1200,
+   "thumbHeight": 619,
+   "svg": "svg/chart-hourly-headcount-glass-levels.svg",
+   "thumb": "thumbs/chart-hourly-headcount-glass-levels.webp",
+   "reviewed": true
   },
   {
    "id": "chart-ice-sheet-margin-load-cracks",
@@ -2350,7 +2359,16 @@
     "chart"
    ],
    "description": "A three-level icicle (partition) chart drawn as a projected stair on a neutral plinth: the whole is one tall block across the back, its groups a lower row in front of it and their parts the lowest row at the front. Every block's width is exactly proportional to its amount and each group's parts exactly span their group, separated by fine seams. Each block's name, amount and share sit on its exposed front; narrow parts turn their label to read upward, and blocks too narrow for text take a key number. Zero amounts are keyed, not drawn. Heights only step the levels and carry no data.",
-   "usageNote": "Use to show how one whole breaks down two levels deep, with every level readable at once: cloud spend by service and resource, revenue by region and product, a budget by department and program, headcount by function and team, or emissions by scope and source. Suits 2–6 groups and 3–16 nonnegative parts in one unit. Not for deeper or uneven hierarchies, negative values, change over time, or amounts that do not add up to one whole."
+   "usageNote": "Use to show how one whole breaks down two levels deep, with every level readable at once: cloud spend by service and resource, revenue by region and product, a budget by department and program, headcount by function and team, or emissions by scope and source. Suits 2–6 groups and 3–16 nonnegative parts in one unit. Not for deeper or uneven hierarchies, negative values, change over time, or amounts that do not add up to one whole.",
+   "width": 926,
+   "height": 463,
+   "bytes": 106635,
+   "sha256": "66943f738c6f26d509c34f576a91b166d86dfd12da29cf1e7eeaaf28e2a65632",
+   "thumbWidth": 1200,
+   "thumbHeight": 600,
+   "svg": "svg/chart-icicle-stepped-partition.svg",
+   "thumb": "thumbs/chart-icicle-stepped-partition.webp",
+   "reviewed": true
   },
   {
    "id": "chart-inbox-trays",
@@ -2454,7 +2472,16 @@
     "chart"
    ],
    "description": "One to three thin projected walls stand one behind another in their own lanes on one shared plinth, the period axis running straight across the page: each wall's square-on front face rises straight between a series' exact values at four to ten period stations from a common zero floor, its lit top strip and shaded end wall show its depth, faint station lines run back across the plinth from the period labels on its front face, and each series' name and last exact value stand beside the foot of its end wall; lanes are ordered and spaced so no wall hides another's top.",
-   "usageNote": "Use for the trend of one nonnegative measure for up to three series over four to ten equally spaced periods when a solid presentation look suits the slide, such as monthly recurring revenue by plan, active users by platform over quarters, pipeline value by region over weeks or support tickets by channel over months. Not for negative values, more than three series, stacked totals or shares, unequal time spacing or reading exact intermediate values; use a line or area chart for precise reading. Very sudden jumps between neighbouring periods widen the chart."
+   "usageNote": "Use for the trend of one nonnegative measure for up to three series over four to ten equally spaced periods when a solid presentation look suits the slide, such as monthly recurring revenue by plan, active users by platform over quarters, pipeline value by region over weeks or support tickets by channel over months. Not for negative values, more than three series, stacked totals or shares, unequal time spacing or reading exact intermediate values; use a line or area chart for precise reading. Very sudden jumps between neighbouring periods widen the chart.",
+   "width": 808,
+   "height": 423,
+   "bytes": 72657,
+   "sha256": "0e369677428db1bbc7c90e41009556e6eb4099e3c99c39239a51bbfac3d832bd",
+   "thumbWidth": 1200,
+   "thumbHeight": 628,
+   "svg": "svg/chart-isometric-area-ribbons-depth-lanes-end-values.svg",
+   "thumb": "thumbs/chart-isometric-area-ribbons-depth-lanes-end-values.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-bubble-floor-numeric-positions-area-discs",
@@ -2530,7 +2557,16 @@
     "chart"
    ],
    "description": "A shallow projected ring of two to six slices on a low round plinth, each slice's angle exactly proportional to its supplied positive amount, clockwise from the back with even seams; every slice carries an upright outside label with its name, exact value and rounded share on a leader to its marker, and an optional derived total with its label stands in the hole.",
-   "usageNote": "Use for one meaningful whole split into two to six supplied positive amounts in one common unit, or a complete percentage distribution, when a solid presentation look suits the slide, such as revenue mix by product, budget allocation, traffic sources or market share. The ring's height and width are uniform and carry no data. Not for unrelated rates, partial percentage totals, zero or negative parts, mixed quantities, trends over time, more than six parts or precise comparison of near-equal parts. Very small parts keep their exact values in their labels even when their slice is imperceptible."
+   "usageNote": "Use for one meaningful whole split into two to six supplied positive amounts in one common unit, or a complete percentage distribution, when a solid presentation look suits the slide, such as revenue mix by product, budget allocation, traffic sources or market share. The ring's height and width are uniform and carry no data. Not for unrelated rates, partial percentage totals, zero or negative parts, mixed quantities, trends over time, more than six parts or precise comparison of near-equal parts. Very small parts keep their exact values in their labels even when their slice is imperceptible.",
+   "width": 678,
+   "height": 395,
+   "bytes": 116215,
+   "sha256": "f8da6ec03d33eb2b467ed51c11635d351edc6104b111ec5a0984820acb46d870",
+   "thumbWidth": 1200,
+   "thumbHeight": 699,
+   "svg": "svg/chart-isometric-extruded-donut-share-slices.svg",
+   "thumb": "thumbs/chart-isometric-extruded-donut-share-slices.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-fill-level-cylinders-percent-of-target",
@@ -2569,7 +2605,16 @@
     "comparison"
    ],
    "description": "Equal-length segmented solid bars lie in parallel depth lanes on one compact plinth. Exact supplied percentages determine every segment length; a shared 0–100% ruler and one component key make compositions comparable.",
-   "usageNote": "Use to compare two or three complete percentage compositions with two or three shared parts, such as regional revenue mix, budget allocation or workforce mix. Not for absolute totals, incomplete shares, independent rates or observations with missing components."
+   "usageNote": "Use to compare two or three complete percentage compositions with two or three shared parts, such as regional revenue mix, budget allocation or workforce mix. Not for absolute totals, incomplete shares, independent rates or observations with missing components.",
+   "width": 848,
+   "height": 617,
+   "bytes": 91508,
+   "sha256": "34c53198fc01b5c54890945115bf9a98461dd7e95719d4d8fef95d83242477cd",
+   "thumbWidth": 1200,
+   "thumbHeight": 873,
+   "svg": "svg/chart-isometric-hundred-percent-bars-shared-share-ruler.svg",
+   "thumb": "thumbs/chart-isometric-hundred-percent-bars-shared-share-ruler.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-jigsaw-pie-valued-heights",
@@ -7697,7 +7742,16 @@
     "layers"
    ],
    "description": "A front-on heater shield drawn as a solid: a beveled metal rim, a side wall showing its thickness and a cast shadow. Its field is a recessed tray split by a cross-shaped channel into four raised plates, one per pillar, each in its own color. Each plate is filled from its base so the filled area is exactly that pillar's percentage of the plate, with an icon badge and the value on the plate, and a leader from the plate to a callout with its title and description, two on each side.",
-   "usageNote": "Use for four parallel pillars of one protection or readiness model, each with a supplied percentage: security program functions by control coverage, compliance domains by audit readiness, business continuity areas by plan completion, brand safeguards by rollout. Pillars read top left, top right, bottom left, bottom right; position implies no rank or sequence. Each plate's fill area equals its own percentage; plate sizes and the shield outline are schematic. Not for more or fewer than four parts, amounts that are not percentages, or layered defenses in depth."
+   "usageNote": "Use for four parallel pillars of one protection or readiness model, each with a supplied percentage: security program functions by control coverage, compliance domains by audit readiness, business continuity areas by plan completion, brand safeguards by rollout. Pillars read top left, top right, bottom left, bottom right; position implies no rank or sequence. Each plate's fill area equals its own percentage; plate sizes and the shield outline are schematic. Not for more or fewer than four parts, amounts that are not percentages, or layered defenses in depth.",
+   "width": 872,
+   "height": 613,
+   "bytes": 101339,
+   "sha256": "377f2a44f17f550d8375e6af53ad7c53eafbd994f1f0d7c9c56c78fd799141a6",
+   "thumbWidth": 1200,
+   "thumbHeight": 844,
+   "svg": "svg/framework-quartered-shield-plates.svg",
+   "thumb": "thumbs/framework-quartered-shield-plates.webp",
+   "reviewed": true
   },
   {
    "id": "framework-radar-ring-quadrants-numbered-blips",
@@ -12513,7 +12567,16 @@
     "process"
    ],
    "description": "Three to six tall stadium-shaped links of one constant band width stand in a row, each overlapping the next like chain links. Every pair weaves: the earlier link passes over its neighbour at the top crossing and under it at the bottom crossing, the under band cut by a clean gap with a soft contact shade on each side. Each band keeps one palette colour unbroken through its crossings and has a shaded inner and outer edge with a quiet highlight along its middle. A numbered badge sits on each link's apex, and the step's title and description sit in a tinted capsule panel inside the link's open interior, clear of the neighbouring legs.",
-   "usageNote": "Use for three to six sequential steps where each step locks into the next and cannot be skipped: a customer onboarding hand-off, a hiring pipeline, a release train, a supply chain from sourcing to delivery, a data pipeline from capture to reporting. Links are equal and schematic: they show order and that neighbours depend on each other, never duration, size, effort or measured results. Not for cycles, branching flows, independent categories or more than six steps."
+   "usageNote": "Use for three to six sequential steps where each step locks into the next and cannot be skipped: a customer onboarding hand-off, a hiring pipeline, a release train, a supply chain from sourcing to delivery, a data pipeline from capture to reporting. Links are equal and schematic: they show order and that neighbours depend on each other, never duration, size, effort or measured results. Not for cycles, branching flows, independent categories or more than six steps.",
+   "width": 980,
+   "height": 457,
+   "bytes": 61834,
+   "sha256": "a861a103845c70f13be4e73b063b695bab28b2ba0fe98092d60ee4ea8bd0c1c0",
+   "thumbWidth": 1200,
+   "thumbHeight": 560,
+   "svg": "svg/process-interlinked-chain-capsules.svg",
+   "thumb": "thumbs/process-interlinked-chain-capsules.webp",
+   "reviewed": true
   },
   {
    "id": "process-interlocked-chain-steps",
@@ -12715,7 +12778,16 @@
     "process"
    ],
    "description": "Three to five interlocking horizontal chevron banners with rolled left spines, folded triangular pennant tails, chamfered 3D chevron tips, bold step numbers, icons, and hollow-marker drop stems above centered captions.",
-   "usageNote": "Use for a linear three-to-five step process, launch sequence, or operational workflow where each phase hands off directly to the next. Not for branching flows, cycles, or quantitative charts."
+   "usageNote": "Use for a linear three-to-five step process, launch sequence, or operational workflow where each phase hands off directly to the next. Not for branching flows, cycles, or quantitative charts.",
+   "width": 856,
+   "height": 377,
+   "bytes": 55949,
+   "sha256": "264a22db4be6e77c166545c39cea2a9ce67e090986f11608c7bb2217a86b9e85",
+   "thumbWidth": 1200,
+   "thumbHeight": 528,
+   "svg": "svg/process-origami-chevron-path.svg",
+   "thumb": "thumbs/process-origami-chevron-path.webp",
+   "reviewed": true
   },
   {
    "id": "process-paired-v-descending-return-bands",
@@ -12734,7 +12806,16 @@
     "process"
    ],
    "description": "Two continuous named streams exchange sides through shared phases, with both streams owning exactly one supplied work item at every phase.",
-   "usageNote": "Research and delivery work, exhibition content and operations, or learner practice and coaching. Paired work at every phase, not alternating single-party contributions or measured concurrency."
+   "usageNote": "Research and delivery work, exhibition content and operations, or learner practice and coaching. Paired work at every phase, not alternating single-party contributions or measured concurrency.",
+   "width": 654,
+   "height": 501,
+   "bytes": 52852,
+   "sha256": "757d10663bfc2a6a69904a5d7186e57bdffeba6bbcf56ef7a85774878f6b6274",
+   "thumbWidth": 1200,
+   "thumbHeight": 919,
+   "svg": "svg/process-paired-work-helix-shared-phase-fields.svg",
+   "thumb": "thumbs/process-paired-work-helix-shared-phase-fields.webp",
+   "reviewed": true
   },
   {
    "id": "process-parallel-track-ribbons-shared-convergence",

@@ -1,0 +1,36 @@
+{
+ "id": "chart-icicle-stepped-partition",
+ "title": "Icicle chart · three projected rows stepping down toward the viewer · width-exact blocks · parts span their group · labels on exposed fronts",
+ "description": "A three-level icicle (partition) chart drawn as a projected stair on a neutral plinth: the whole is one tall block across the back, its groups a lower row in front of it and their parts the lowest row at the front. Every block's width is exactly proportional to its amount and each group's parts exactly span their group, separated by fine seams. Each block's name, amount and share sit on its exposed front; narrow parts turn their label to read upward, and blocks too narrow for text take a key number. Zero amounts are keyed, not drawn. Heights only step the levels and carry no data.",
+ "usageNote": "Use to show how one whole breaks down two levels deep, with every level readable at once: cloud spend by service and resource, revenue by region and product, a budget by department and program, headcount by function and team, or emissions by scope and source. Suits 2–6 groups and 3–16 nonnegative parts in one unit. Not for deeper or uneven hierarchies, negative values, change over time, or amounts that do not add up to one whole.",
+ "categories": [
+  "chart"
+ ],
+ "width": 926,
+ "height": 463,
+ "bytes": 106635,
+ "sha256": "66943f738c6f26d509c34f576a91b166d86dfd12da29cf1e7eeaaf28e2a65632",
+ "thumbWidth": 1200,
+ "thumbHeight": 600,
+ "upstream": {
+  "sha256": "a12c4f5bafa9243d6c148a275601e22e4802a198b051c4939a1a4272150f334a",
+  "bytes": 79091,
+  "renderedAt": "2026-12-13T00:43:36.798Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:16:45.809Z",
+  "summary": "Reworded subtitle to lead with Example, matched singular KEYED AMOUNT heading, balanced the footer note, and kept #e2e8f0 front fills at zinc #e4e4e7 so the root block and plinth stay distinct from #f4f4f5 top faces.",
+  "changes": {
+   "textLines": 5,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 327814,
+   "docxBytes": 260169,
+   "at": "2026-12-13T21:15:25.421Z"
+  }
+ }
+}
