@@ -1,0 +1,37 @@
+{
+ "id": "framework-rug-lumps-hidden-issues",
+ "title": "Framework · rug on an isometric floor with one shaded lump per hidden issue · height by size, footprint by age · folded corner · leader labels",
+ "description": "An isometric floor carries a rug with a woven border, fringed ends and one corner folded back. Three to eight hidden issues each raise a lump in one continuous shaded surface: lump height is the supplied size on one linear scale and footprint area is the supplied age in months, so old issues spread wide. A leader runs from each crest to the issue's name, size and age.",
+ "usageNote": "Use for problems kept out of sight that grow with time: technical debt, open audit findings, deferred maintenance, unresolved customer complaints, postponed compliance work. Every issue needs a numeric size in one common unit and an age in whole months. Placement shows list order only, never priority, location or relationship. Not for flows, timelines, rankings or signed values.",
+ "categories": [
+  "framework",
+  "chart"
+ ],
+ "width": 992,
+ "height": 479,
+ "bytes": 123535,
+ "sha256": "4c909059ac4cd7e995465e1c26af87bbbca72c12edb5dc10e0d692f902c32f7c",
+ "thumbWidth": 1200,
+ "thumbHeight": 580,
+ "upstream": {
+  "sha256": "01a18df1ba7653bea260269310838ede6b1a7ed882c7f72da5afd6c7e4df1ad4",
+  "bytes": 94688,
+  "renderedAt": "2026-12-13T00:54:20.867Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:56:09.340Z",
+  "summary": "Rebalanced four two-line issue labels to keep compound nouns together, standardized footnote capitalisation and terminology to match the subtitle, moved greys onto the zinc ramp while keeping the floor slab front bevel distinct at #e4e4e7, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 9,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 319652,
+   "docxBytes": 261364,
+   "at": "2026-12-13T22:55:41.597Z"
+  }
+ }
+}

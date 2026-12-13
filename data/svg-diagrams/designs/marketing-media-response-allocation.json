@@ -1,0 +1,37 @@
+{
+ "id": "marketing-media-response-allocation",
+ "title": "Media planning · budget allocation on response curves",
+ "description": "Move a fixed media budget across concave channel-response curves. Hollow points show current spend, solid points show the modeled allocation that equalizes marginal response on active channels.",
+ "usageNote": "Supply a common spend unit, current channel spend and fitted response parameters. Response equals ceiling times one minus exp(negative spend divided by scale). The model assumes independent channels and freely movable budget.",
+ "categories": [
+  "chart",
+  "framework"
+ ],
+ "width": 596,
+ "height": 409,
+ "bytes": 54873,
+ "sha256": "63c1b5af0bf261ff8294a90623c8cf7f7acfa71e92b0c9c1ef0a20cff3979076",
+ "thumbWidth": 1200,
+ "thumbHeight": 824,
+ "upstream": {
+  "sha256": "8d794b8138a5276ab8b0eb60788204ab20740eab33eb9320634cd1dad6c29f21",
+  "bytes": 28952,
+  "renderedAt": "2026-12-13T01:00:19.486Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:55:49.874Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, formatted fixed budget as fixed $150k budget, rewrapped the heading and footnote to remove orphaned words, and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 6,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 204021,
+   "docxBytes": 154286,
+   "at": "2026-12-13T22:54:15.351Z"
+  }
+ }
+}

@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 187
+   "baked": 189
   },
   {
    "id": "table",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 221
+   "baked": 222
   },
   {
    "id": "funnel",
@@ -90,13 +90,13 @@
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 54
+   "baked": 55
   },
   {
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 54
+   "baked": 56
   },
   {
    "id": "swot",
@@ -126,13 +126,13 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 303
+   "baked": 314
   },
   {
    "id": "map",
    "title": "Map",
    "total": 24,
-   "baked": 20
+   "baked": 21
   },
   {
    "id": "list",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 240
+   "baked": 242
   }
  ],
  "total": 1073,
- "baked": 1001,
+ "baked": 1012,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -9349,7 +9349,16 @@
     "chart"
    ],
    "description": "An isometric floor carries a rug with a woven border, fringed ends and one corner folded back. Three to eight hidden issues each raise a lump in one continuous shaded surface: lump height is the supplied size on one linear scale and footprint area is the supplied age in months, so old issues spread wide. A leader runs from each crest to the issue's name, size and age.",
-   "usageNote": "Use for problems kept out of sight that grow with time: technical debt, open audit findings, deferred maintenance, unresolved customer complaints, postponed compliance work. Every issue needs a numeric size in one common unit and an age in whole months. Placement shows list order only, never priority, location or relationship. Not for flows, timelines, rankings or signed values."
+   "usageNote": "Use for problems kept out of sight that grow with time: technical debt, open audit findings, deferred maintenance, unresolved customer complaints, postponed compliance work. Every issue needs a numeric size in one common unit and an age in whole months. Placement shows list order only, never priority, location or relationship. Not for flows, timelines, rankings or signed values.",
+   "width": 992,
+   "height": 479,
+   "bytes": 123535,
+   "sha256": "4c909059ac4cd7e995465e1c26af87bbbca72c12edb5dc10e0d692f902c32f7c",
+   "thumbWidth": 1200,
+   "thumbHeight": 580,
+   "svg": "svg/framework-rug-lumps-hidden-issues.svg",
+   "thumb": "thumbs/framework-rug-lumps-hidden-issues.webp",
+   "reviewed": true
   },
   {
    "id": "framework-safety-net-holes-caught-missed",
@@ -10754,7 +10763,16 @@
     "chart"
    ],
    "description": "Two to six rows by two to seven columns of equal-footprint projected square prisms standing close together on one shared plinth: every crossing's height is exactly proportional to its value from a common zero and its shade deepens with the value in one hue, each exact value sits upright on its prism's roof, row and column names stand along the plinth's two front edges, and a scale bar keys the shades.",
-   "usageNote": "Use to show where one nonnegative measure peaks and dips across two short ordered lists, when the ridge and the valley matter more than reading every number, such as support tickets by weekday and time of day, store visits by day and hour, energy use by month and daypart or defects by line and shift. Needs a value for every crossing. Not for negative values, missing crossings, more than six rows or seven columns, or grids where a tall front prism would hide most of what stands behind it; use the flat heatmap for larger or sparse grids."
+   "usageNote": "Use to show where one nonnegative measure peaks and dips across two short ordered lists, when the ridge and the valley matter more than reading every number, such as support tickets by weekday and time of day, store visits by day and hour, energy use by month and daypart or defects by line and shift. Needs a value for every crossing. Not for negative values, missing crossings, more than six rows or seven columns, or grids where a tall front prism would hide most of what stands behind it; use the flat heatmap for larger or sparse grids.",
+   "width": 688,
+   "height": 511,
+   "bytes": 169276,
+   "sha256": "c3531acd3037142d487d775ac8b64656d1f5c5d8fa7b4972b4771286e8adb688",
+   "thumbWidth": 1200,
+   "thumbHeight": 891,
+   "svg": "svg/heatmap-isometric-skyline.svg",
+   "thumb": "thumbs/heatmap-isometric-skyline.webp",
+   "reviewed": true
   },
   {
    "id": "histogram-equal-intervals-touching-bars-counts",
@@ -12160,7 +12178,16 @@
     "chart"
    ],
    "description": "Four to eight rounded flat stones with real thickness stand stacked on a boulder, the first layer at the bottom. Each stone's footprint area is to scale with its supplied amount, and each stone above the first sits shifted sideways from the stone beneath by its supplied lean, a percentage of that stone's half-width. A plumb line hangs from the derived weighted centre of every stone above the base down to a gauge between the base stone's edges, reading how far the load has drifted toward one named side and warning when it passes the edge. Each stone leads to its label, amount and lean.",
-   "usageNote": "Use to show how a stack of dependent layers balances: platform layers leaning toward vendors or in-house builds, a product portfolio stacked on one core offer leaning toward new or existing customers, commitments on a funding base leaning toward short or long term. Amounts must be positive and share one unit; leans are supplied, never estimated. Not for time series, flat lists without dependency, negative amounts, or more than eight layers."
+   "usageNote": "Use to show how a stack of dependent layers balances: platform layers leaning toward vendors or in-house builds, a product portfolio stacked on one core offer leaning toward new or existing customers, commitments on a funding base leaning toward short or long term. Amounts must be positive and share one unit; leans are supplied, never estimated. Not for time series, flat lists without dependency, negative amounts, or more than eight layers.",
+   "width": 672,
+   "height": 589,
+   "bytes": 201230,
+   "sha256": "4c549f7f218f009b20f445c884fe5bf4fcbd5611deb4eb5786bc127186de15ac",
+   "thumbWidth": 1200,
+   "thumbHeight": 1052,
+   "svg": "svg/layers-stone-cairn-balance-stack.svg",
+   "thumb": "thumbs/layers-stone-cairn-balance-stack.webp",
+   "reviewed": true
   },
   {
    "id": "layers-tiered-cake-cherry",
@@ -12472,7 +12499,16 @@
     "chart"
    ],
    "description": "The fifty states and the District of Columbia in the Albers USA projection, each supplied state filled with exactly as many small dots as its count divided by the stated unit, spread evenly inside the state's outline and colored by up to three categories interleaved through the state. A key gives what one dot stands for, each category with its derived total and the fill of states without a value, and a ledger lists the five states with the largest totals.",
-   "usageNote": "Use for one counted population per US state, optionally split into up to three categories: customers by plan, installed devices by model, stores by format, members, patients or visits. Every count must divide exactly by the unit one dot stands for, and small states such as Rhode Island, Delaware and the District of Columbia hold only a few dots. Not for rates, percentages or averages (use a shaded state map), exact point locations, or other countries."
+   "usageNote": "Use for one counted population per US state, optionally split into up to three categories: customers by plan, installed devices by model, stores by format, members, patients or visits. Every count must divide exactly by the unit one dot stands for, and small states such as Rhode Island, Delaware and the District of Columbia hold only a few dots. Not for rates, percentages or averages (use a shaded state map), exact point locations, or other countries.",
+   "width": 1040,
+   "height": 561,
+   "bytes": 283101,
+   "sha256": "adf4eef4dc4bd908507073180210313c66d2ce175a054da6b4eaaebd338fb0a2",
+   "thumbWidth": 1200,
+   "thumbHeight": 647,
+   "svg": "svg/map-dot-density-unit-points-categories.svg",
+   "thumb": "thumbs/map-dot-density-unit-points-categories.webp",
+   "reviewed": true
   },
   {
    "id": "map-facility-reach-overlap",
@@ -12728,7 +12764,16 @@
     "framework"
    ],
    "description": "Move a fixed media budget across concave channel-response curves. Hollow points show current spend, solid points show the modeled allocation that equalizes marginal response on active channels.",
-   "usageNote": "Supply a common spend unit, current channel spend and fitted response parameters. Response equals ceiling times one minus exp(negative spend divided by scale). The model assumes independent channels and freely movable budget."
+   "usageNote": "Supply a common spend unit, current channel spend and fitted response parameters. Response equals ceiling times one minus exp(negative spend divided by scale). The model assumes independent channels and freely movable budget.",
+   "width": 596,
+   "height": 409,
+   "bytes": 54873,
+   "sha256": "63c1b5af0bf261ff8294a90623c8cf7f7acfa71e92b0c9c1ef0a20cff3979076",
+   "thumbWidth": 1200,
+   "thumbHeight": 824,
+   "svg": "svg/marketing-media-response-allocation.svg",
+   "thumb": "thumbs/marketing-media-response-allocation.webp",
+   "reviewed": true
   },
   {
    "id": "marketing-page-click-density",
@@ -12758,7 +12803,16 @@
     "chart"
    ],
    "description": "A two-by-two grid with Accurate and Inaccurate columns and Precise and Imprecise rows. Each group is a target in the quadrant its derived average miss and spread place it in, with ringed bands at one shared scale, the accuracy limit as a deeper bullseye zone, a torn shot hole at each observation's signed miss on two measures, an arrow from the centre to the average miss, and a dashed circle whose radius is the root-mean-square distance of the shots from that average. The column and row headers draw the two supplied limits at the targets' scale, and a key gives the axis directions and the marks.",
-   "usageNote": "Use to compare two to four forecasting methods, estimation techniques, measurement instruments or teams on bias and consistency, when each has three to twelve signed misses on two measures sharing one unit and zero is a perfect result. Each quadrant holds one group, so the groups must differ in accuracy or precision against the supplied limits. Not for a single set of misses, measures in different units, or more than four groups."
+   "usageNote": "Use to compare two to four forecasting methods, estimation techniques, measurement instruments or teams on bias and consistency, when each has three to twelve signed misses on two measures sharing one unit and zero is a perfect result. Each quadrant holds one group, so the groups must differ in accuracy or precision against the supplied limits. Not for a single set of misses, measures in different units, or more than four groups.",
+   "width": 768,
+   "height": 883,
+   "bytes": 73586,
+   "sha256": "1cc9307908e69245f1958d7ee2c7c967cfe2ed396123fe119b6eb49fb6a08f09",
+   "thumbWidth": 1200,
+   "thumbHeight": 1380,
+   "svg": "svg/matrix-accuracy-precision-targets.svg",
+   "thumb": "thumbs/matrix-accuracy-precision-targets.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-benefit-horizon-grid-listed-entries",
@@ -13668,7 +13722,16 @@
     "chart"
    ],
    "description": "Compare the direction and strength of every pairwise Pearson correlation. The upper triangle uses covariance ellipses, the lower triangle reports coefficients and the diagonal traces the original metric series on its own scale.",
-   "usageNote": "Supply two to six nonconstant measures observed at the same ordered periods. Each metric/period pair must have one value. Correlation describes co-movement over the supplied sample."
+   "usageNote": "Supply two to six nonconstant measures observed at the same ordered periods. Each metric/period pair must have one value. Correlation describes co-movement over the supplied sample.",
+   "width": 450,
+   "height": 431,
+   "bytes": 53095,
+   "sha256": "5d3590a3cc0b35cc73bbe9a9014e6d0a49cfe485b7dd782b3b30ef3c39c5b260",
+   "thumbWidth": 1200,
+   "thumbHeight": 1149,
+   "svg": "svg/operations-kpi-correlogram.svg",
+   "thumb": "thumbs/operations-kpi-correlogram.webp",
+   "reviewed": true
   },
   {
    "id": "operations-outage-overlap-cutaway",
@@ -13707,7 +13770,16 @@
     "process"
    ],
    "description": "Align the on-hand inventory profile with outstanding purchase orders and the delivery events that replenish stock. The order threshold includes lead-time demand and safety stock.",
-   "usageNote": "Use a continuous-review model with constant demand, instantaneous replenishment in fixed quantities and a lead time shorter than one order cycle. All time values are in days."
+   "usageNote": "Use a continuous-review model with constant demand, instantaneous replenishment in fixed quantities and a lead time shorter than one order cycle. All time values are in days.",
+   "width": 562,
+   "height": 437,
+   "bytes": 52405,
+   "sha256": "77b96e80609e7977d7183e215e6d6a16da961b1f5f805d98732bf1041ec7dfd2",
+   "thumbWidth": 1200,
+   "thumbHeight": 933,
+   "svg": "svg/operations-reorder-policy.svg",
+   "thumb": "thumbs/operations-reorder-policy.webp",
+   "reviewed": true
   },
   {
    "id": "operations-single-server-queue-profile",
@@ -13913,7 +13985,16 @@
     "chart"
    ],
    "description": "Ordered vertical numeric axes with exact profile values and a separate scale for each dimension.",
-   "usageNote": "Use to compare profiles across differently scaled or differently unit-bearing dimensions with explicit bounds. Unlike radar, axes need not share a unit or maximum; shape does not imply an aggregate score."
+   "usageNote": "Use to compare profiles across differently scaled or differently unit-bearing dimensions with explicit bounds. Unlike radar, axes need not share a unit or maximum; shape does not imply an aggregate score.",
+   "width": 542,
+   "height": 636,
+   "bytes": 54067,
+   "sha256": "0536299d30fcacc50019e39dd36bba75fd96a52ba1ef9528163a971976fcea9d",
+   "thumbWidth": 1200,
+   "thumbHeight": 1408,
+   "svg": "svg/parallel-coordinates-independent-axis-profiles.svg",
+   "thumb": "thumbs/parallel-coordinates-independent-axis-profiles.webp",
+   "reviewed": true
   },
   {
    "id": "pareto-descending-count-bars-cumulative-line",
@@ -13922,7 +14003,16 @@
     "chart"
    ],
    "description": "Descending exact-count columns with a separate cumulative-percent line and complete category details.",
-   "usageNote": "Use to rank a supplied complete set of category counts and inspect their cumulative share. Sorting is intrinsic and ties preserve source order. Unlike ordinary category bars, this derives a cumulative whole; it does not assert an 80/20 law."
+   "usageNote": "Use to rank a supplied complete set of category counts and inspect their cumulative share. Sorting is intrinsic and ties preserve source order. Unlike ordinary category bars, this derives a cumulative whole; it does not assert an 80/20 law.",
+   "width": 554,
+   "height": 508,
+   "bytes": 52080,
+   "sha256": "ca6fe6e435f129179483cc81c694df4e4b7252ec374a2b29cb52f821f6de756a",
+   "thumbWidth": 1200,
+   "thumbHeight": 1101,
+   "svg": "svg/pareto-descending-count-bars-cumulative-line.svg",
+   "thumb": "thumbs/pareto-descending-count-bars-cumulative-line.webp",
+   "reviewed": true
   },
   {
    "id": "people-compensation-band-architecture",
@@ -13932,7 +14022,16 @@
     "comparison"
    ],
    "description": "Build a salary-range staircase across job grades and place every incumbent at their observed salary. A midpoint notch and out-of-band markers reveal where pay policy and actual pay diverge.",
-   "usageNote": "Supply grades in policy order with band minimum, midpoint and maximum. Supply salaries on the same full-time annual currency basis; each anonymous observation belongs to one grade."
+   "usageNote": "Supply grades in policy order with band minimum, midpoint and maximum. Supply salaries on the same full-time annual currency basis; each anonymous observation belongs to one grade.",
+   "width": 383,
+   "height": 421,
+   "bytes": 52004,
+   "sha256": "9039e16f495bbd6a0023b0ff9e851017e3af69e534c3e2914295237550b8564f",
+   "thumbWidth": 1021,
+   "thumbHeight": 1123,
+   "svg": "svg/people-compensation-band-architecture.svg",
+   "thumb": "thumbs/people-compensation-band-architecture.webp",
+   "reviewed": true
   },
   {
    "id": "people-succession-cover",

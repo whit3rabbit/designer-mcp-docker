@@ -1,0 +1,36 @@
+{
+ "id": "parallel-coordinates-independent-axis-profiles",
+ "title": "Parallel coordinates · independent axes · numeric profiles",
+ "description": "Ordered vertical numeric axes with exact profile values and a separate scale for each dimension.",
+ "usageNote": "Use to compare profiles across differently scaled or differently unit-bearing dimensions with explicit bounds. Unlike radar, axes need not share a unit or maximum; shape does not imply an aggregate score.",
+ "categories": [
+  "chart"
+ ],
+ "width": 542,
+ "height": 636,
+ "bytes": 54067,
+ "sha256": "0536299d30fcacc50019e39dd36bba75fd96a52ba1ef9528163a971976fcea9d",
+ "thumbWidth": 1200,
+ "thumbHeight": 1408,
+ "upstream": {
+  "sha256": "c6ab0c760cc9130d20164cf712d75ff32c6a931d791a439822373116797aefad",
+  "bytes": 24705,
+  "renderedAt": "2026-12-13T01:03:01.020Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:55:02.320Z",
+  "summary": "Reworded the heading to Example service profiles on independent scales with a balanced two-line wrap and trimmed the footnote padding; greys moved to the zinc ramp, no colour edits needed",
+  "changes": {
+   "textLines": 3,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 241679,
+   "docxBytes": 176964,
+   "at": "2026-12-13T22:54:33.508Z"
+  }
+ }
+}

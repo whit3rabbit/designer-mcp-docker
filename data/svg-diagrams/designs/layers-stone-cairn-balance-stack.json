@@ -1,0 +1,37 @@
+{
+ "id": "layers-stone-cairn-balance-stack",
+ "title": "Layers · cairn of rounded solid stones on a rock · stone area to scale with each layer's amount · each stone shifted by its supplied lean · plumb line from the derived load centre to a base-edge gauge",
+ "description": "Four to eight rounded flat stones with real thickness stand stacked on a boulder, the first layer at the bottom. Each stone's footprint area is to scale with its supplied amount, and each stone above the first sits shifted sideways from the stone beneath by its supplied lean, a percentage of that stone's half-width. A plumb line hangs from the derived weighted centre of every stone above the base down to a gauge between the base stone's edges, reading how far the load has drifted toward one named side and warning when it passes the edge. Each stone leads to its label, amount and lean.",
+ "usageNote": "Use to show how a stack of dependent layers balances: platform layers leaning toward vendors or in-house builds, a product portfolio stacked on one core offer leaning toward new or existing customers, commitments on a funding base leaning toward short or long term. Amounts must be positive and share one unit; leans are supplied, never estimated. Not for time series, flat lists without dependency, negative amounts, or more than eight layers.",
+ "categories": [
+  "layers",
+  "chart"
+ ],
+ "width": 672,
+ "height": 589,
+ "bytes": 201230,
+ "sha256": "4c549f7f218f009b20f445c884fe5bf4fcbd5611deb4eb5786bc127186de15ac",
+ "thumbWidth": 1200,
+ "thumbHeight": 1052,
+ "upstream": {
+  "sha256": "6af28cae38623b227f320138f3982ca6a03bd808ecb74c81f9a514a6f0219843",
+  "bytes": 171241,
+  "renderedAt": "2026-12-13T00:58:23.524Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:54:26.443Z",
+  "summary": "Tightened subtitle and load-centre caption wording, centred the status pill label horizontally, and applied automatic zinc neutrals.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 292748,
+   "docxBytes": 236305,
+   "at": "2026-12-13T22:53:24.222Z"
+  }
+ }
+}

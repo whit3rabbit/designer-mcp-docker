@@ -1,0 +1,37 @@
+{
+ "id": "map-dot-density-unit-points-categories",
+ "title": "Dot-density map · United States · one dot per stated unit spread evenly inside each state · up to three dot categories · unit key · top-five ledger",
+ "description": "The fifty states and the District of Columbia in the Albers USA projection, each supplied state filled with exactly as many small dots as its count divided by the stated unit, spread evenly inside the state's outline and colored by up to three categories interleaved through the state. A key gives what one dot stands for, each category with its derived total and the fill of states without a value, and a ledger lists the five states with the largest totals.",
+ "usageNote": "Use for one counted population per US state, optionally split into up to three categories: customers by plan, installed devices by model, stores by format, members, patients or visits. Every count must divide exactly by the unit one dot stands for, and small states such as Rhode Island, Delaware and the District of Columbia hold only a few dots. Not for rates, percentages or averages (use a shaded state map), exact point locations, or other countries.",
+ "categories": [
+  "map",
+  "chart"
+ ],
+ "width": 1040,
+ "height": 561,
+ "bytes": 283101,
+ "sha256": "adf4eef4dc4bd908507073180210313c66d2ce175a054da6b4eaaebd338fb0a2",
+ "thumbWidth": 1200,
+ "thumbHeight": 647,
+ "upstream": {
+  "sha256": "fcb214a192351985ef3e1ad6e3f589d3ad7feb656c27a855b3b6930785d50125",
+  "bytes": 255047,
+  "renderedAt": "2026-12-13T00:59:11.537Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:55:45.084Z",
+  "summary": "Replaced 'Illustrative' with 'Example' in the subtitle and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 1,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 418159,
+   "docxBytes": 361542,
+   "at": "2026-12-13T22:55:24.640Z"
+  }
+ }
+}
