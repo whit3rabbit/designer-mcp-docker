@@ -1,0 +1,37 @@
+{
+ "id": "journey-chevron-lanes-emotion-wave",
+ "title": "Customer journey · interlocking chevron stages · ordinal emotion wave · touchpoint and opportunity lanes",
+ "description": "A columnar journey map headed by numbered, interlocking directional stage chevrons and short stage summaries, above a three-lane matrix pairing an ordinal emotional journey wave (named feeling medallions linked by smooth gradient S-curves) with icon-grid touchpoints and bulleted opportunities per stage.",
+ "usageNote": "Suits end-to-end experience maps of 3–5 sequential stages where each stage combines an observed ordinal feeling, 1–3 touchpoint channels with icons, and 1–3 actionable opportunities: customer journeys, patient care pathways, employee onboarding experiences, B2B buyer journeys, and support escalation journeys. Emotional levels are named ordinal categories (never numeric scores); stages without an observed feeling stay visibly unrecorded. Not for branching flows or quantitative charts.",
+ "categories": [
+  "journey",
+  "process"
+ ],
+ "width": 1208,
+ "height": 567,
+ "bytes": 76558,
+ "sha256": "5a2edee716d702424a3915fafbc673b603e39a3322d8dc9444492baf2498e532",
+ "thumbWidth": 1200,
+ "thumbHeight": 563,
+ "upstream": {
+  "sha256": "0903decb9ceaa90cbbb14bf8a7b9c0b9360c82391d797ad253ddc87ee1184307",
+  "bytes": 46431,
+  "renderedAt": "2026-12-13T00:57:20.706Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:43:45.402Z",
+  "summary": "Dropped the illustrative hedge from the heading, marked the subtitle as an example journey, rebalanced the two-line Publish clear comparison guides label, and darkened the Consideration chevron gradient so its white label meets contrast.",
+  "changes": {
+   "textLines": 4,
+   "colors": 12
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 394274,
+   "docxBytes": 332854,
+   "at": "2026-12-13T15:42:00.963Z"
+  }
+ }
+}

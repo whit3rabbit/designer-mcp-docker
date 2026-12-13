@@ -1,0 +1,37 @@
+{
+ "id": "framework-framed-isometric-cube",
+ "title": "Framework · open-frame 3D isometric cube · recessed coffer faces · linked pillar cards",
+ "description": "A three-face architectural isometric cube separated by crisp Y-miter gaps, where each face is rendered as a 3D extruded open frame with recessed inner bevel walls, tinted inner deck, and isometric-projected step numeral (01–03), paired with three linked outer pillar cards.",
+ "usageNote": "Use for three-pillar strategic frameworks, architectural triads, operating models, or balanced three-dimensional concepts where three equal planes form one unified whole. Works across cloud security triads, iron triangles, people-process-technology models, and three-horizon strategies. Not for linear multi-step workflows beyond three items, branching decisions, or quantitative comparisons.",
+ "categories": [
+  "framework",
+  "layers"
+ ],
+ "width": 885,
+ "height": 434,
+ "bytes": 55494,
+ "sha256": "ebe982e8d1b7e175668ebe553b10235ffa5acd49b075d6b02a43d973f40f4ad5",
+ "thumbWidth": 1200,
+ "thumbHeight": 588,
+ "upstream": {
+  "sha256": "0b8bd69a2986d9a37d561d67f75871944ca3567760f9fbfb78dcddd728e8950b",
+  "bytes": 22524,
+  "renderedAt": "2026-12-13T00:52:35.899Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:44:29.285Z",
+  "summary": "Subtitle now names the three planes (identity, runtime, and data) instead of the vague phrase architectural planes; greys moved onto the zinc ramp automatically; no colour edits needed since the blue scale is data and all text passed contrast.",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 290325,
+   "docxBytes": 234480,
+   "at": "2026-12-13T15:42:56.961Z"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "pricing-stepped-inclusion-bands-aligned-tier-headings",
+ "title": "Pricing · stepped inclusion bands · aligned tier headings",
+ "description": "Three connected inclusion layers form a stepped solid. Each benefit band begins at the tier that introduces it and continues under every higher tier; plan names and exact prices sit above their own exposed step.",
+ "usageNote": "Compare three cumulative software plans, membership packages or support subscriptions. Each tier adds one named benefit bundle and retains every earlier bundle. Prices are supplied display text, not charted quantities.",
+ "categories": [
+  "pricing",
+  "comparison"
+ ],
+ "width": 614,
+ "height": 590,
+ "bytes": 59277,
+ "sha256": "d8c330b5c0015ebcbee06e4a85baa09b90d63eafeba5ec842ee00c9e3efc65f7",
+ "thumbWidth": 1200,
+ "thumbHeight": 1153,
+ "upstream": {
+  "sha256": "2fe36f4663e1f4602578bd4c9a2332bc9adec2cfcdec46848e652472d7c00c0e",
+  "bytes": 26431,
+  "renderedAt": "2026-12-13T01:03:26.218Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:44:23.257Z",
+  "summary": "Sharpened the heading to describe the stacking, rebalanced two band descriptions to drop orphaned words, and moved greys onto the zinc ramp",
+  "changes": {
+   "textLines": 5,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 196108,
+   "docxBytes": 134536,
+   "at": "2026-12-13T15:43:34.838Z"
+  }
+ }
+}

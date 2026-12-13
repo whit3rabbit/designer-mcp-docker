@@ -1,0 +1,37 @@
+{
+ "id": "journey-footprint-trail",
+ "title": "Journey · footprint pairs walking a rising S-curve · one numbered pair per step, shaded from faint to full accent · labels on alternate sides of the trail",
+ "description": "A trail of drawn footprints walking a rising S-curve from the bottom left to the top right. Each step is one pair of left and right prints, each with sole, arch, heel and toe pads, turned along the direction of travel and shaded from faint at the start to the full accent at the goal. A numbered badge beside each pair leads to the step's title and description, alternately above and below the trail.",
+ "usageNote": "Use for four to six ordered steps that someone walks toward a goal: customer onboarding journeys, change programmes, career or learning paths, product adoption stages, recovery or wellness plans. Equal strides show order only, never duration, effort or progress figures. Not for cycles, branching journeys, dated timelines that need a time scale, or journeys with emotions or touchpoints per stage.",
+ "categories": [
+  "journey",
+  "process"
+ ],
+ "width": 788,
+ "height": 713,
+ "bytes": 62094,
+ "sha256": "42491daf80eb61de1866d3f3be166e1aaa9fd3de6c396fb46a11a2f973dc9027",
+ "thumbWidth": 1200,
+ "thumbHeight": 1086,
+ "upstream": {
+  "sha256": "5878b68b0bf95f20a098877bcd1f55a7e641bed59849cec7cf47cc84165cce64",
+  "bytes": 31770,
+  "renderedAt": "2026-12-13T00:57:21.942Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:44:26.286Z",
+  "summary": "Wording, accent scale and layout were already clean, so only the automatic grey move onto the zinc ramp and the widened embedded font were applied.",
+  "changes": {
+   "textLines": 0,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 311449,
+   "docxBytes": 250553,
+   "at": "2026-12-13T15:43:36.637Z"
+  }
+ }
+}
