@@ -1,0 +1,37 @@
+{
+ "id": "chart-complete-graph-disc-platforms",
+ "title": "Chart · complete graphs on projected disc platforms in a row · platform area to scale with node count · every pair linked on the top · node and derived link counts below",
+ "description": "Two to four networks of growing size stand side by side as low projected disc platforms whose top areas are exactly proportional to their node counts. Each platform carries its nodes as small upright pegs evenly spaced around a ring, and every pair of pegs is joined by a thin straight link on the platform's top, so the drawn links are exactly n(n-1)/2. Under each platform sit its name, the supplied node count and the derived link count, and a note under the row states the pairing rule and the area scale.",
+ "usageNote": "Use to show how possible pairwise connections grow much faster than the number of participants: network effects and Metcalfe's law (users and possible connections), communication paths as a team grows, point-to-point integrations between systems, partner or marketplace ecosystems. Needs two to four groups of increasing whole counts from 2 to 12. Not for actual measured traffic or a sparse real network with specific edges, more than twelve nodes in a group, or values that are not counts.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 644,
+ "height": 407,
+ "bytes": 144114,
+ "sha256": "303ea49f4550f6880b9cb45a32bede4cb67d97d1e7bb4752afa88e01a8d0387b",
+ "thumbWidth": 1200,
+ "thumbHeight": 759,
+ "upstream": {
+  "sha256": "e4f7dcf9d468fa7a254acca3396d12ed5b8f7d4f27a4f2e53f04e1196e7c6910",
+  "bytes": 113206,
+  "renderedAt": "2026-12-13T00:42:36.669Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:53:22.425Z",
+  "summary": "Moved the near-miss channel-count numbers to the accent dark step #1e40af and let apply settle the greys on zinc; link tints and all wording kept after a darker-link experiment read as too heavy.",
+  "changes": {
+   "textLines": 0,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 299584,
+   "docxBytes": 251053,
+   "at": "2026-12-13T15:51:42.289Z"
+  }
+ }
+}

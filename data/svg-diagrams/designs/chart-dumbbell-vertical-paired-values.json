@@ -1,0 +1,37 @@
+{
+ "id": "chart-dumbbell-vertical-paired-values",
+ "title": "Dumbbell · vertical paired values",
+ "description": "Compare 2–8 paired signed finite before and after amounts as linked vertical points on one common axis. Changes contain distinct aspect labels up to 28 characters and before/after amounts. Required distinct beforeLabel and afterLabel up to 16 characters identify the two states. Preserve equality and direction without inferring improvement.",
+ "usageNote": "Compare 2–8 paired signed finite before and after amounts as linked vertical points on one common axis. Changes contain distinct aspect labels up to 28 characters and before/after amounts. Required distinct beforeLabel and afterLabel up to 16 characters identify the two states. Preserve equality and direction without inferring improvement.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 668,
+ "height": 461,
+ "bytes": 51350,
+ "sha256": "a8b13d246baf3508f033ac8354a9fe65d44e3b3a6b50f6608737f46e0eb7539c",
+ "thumbWidth": 1200,
+ "thumbHeight": 828,
+ "upstream": {
+  "sha256": "954ca7e23ae376618f71f8d445821f9eade2959b58571db12b97dc40a9ef4af0",
+  "bytes": 19574,
+  "renderedAt": "2026-12-13T00:43:07.981Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:51:54.993Z",
+  "summary": "Clarified the subtitle to name the before and after values; greys moved to the zinc ramp, all contrast already passed",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 142315,
+   "docxBytes": 89041,
+   "at": "2026-12-13T15:51:06.778Z"
+  }
+ }
+}

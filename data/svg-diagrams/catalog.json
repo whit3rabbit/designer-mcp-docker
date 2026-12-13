@@ -6,13 +6,13 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 82
+   "baked": 90
   },
   {
    "id": "table",
    "title": "Table",
    "total": 16,
-   "baked": 13
+   "baked": 15
   },
   {
    "id": "pricing",
@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 46
+   "baked": 47
   },
   {
    "id": "roadmap",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 57
+   "baked": 62
   },
   {
    "id": "funnel",
@@ -84,13 +84,13 @@
    "id": "pyramid",
    "title": "Pyramid",
    "total": 36,
-   "baked": 17
+   "baked": 18
   },
   {
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 31
+   "baked": 32
   },
   {
    "id": "matrix",
@@ -114,19 +114,19 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 29
+   "baked": 30
   },
   {
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 16
+   "baked": 17
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 52
+   "baked": 59
   },
   {
    "id": "map",
@@ -138,7 +138,7 @@
    "id": "list",
    "title": "List",
    "total": 32,
-   "baked": 19
+   "baked": 21
   },
   {
    "id": "cards",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 56
+   "baked": 59
   }
  ],
  "total": 1073,
- "baked": 449,
+ "baked": 467,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1498,7 +1498,16 @@
     "comparison"
    ],
    "description": "Two to four networks of growing size stand side by side as low projected disc platforms whose top areas are exactly proportional to their node counts. Each platform carries its nodes as small upright pegs evenly spaced around a ring, and every pair of pegs is joined by a thin straight link on the platform's top, so the drawn links are exactly n(n-1)/2. Under each platform sit its name, the supplied node count and the derived link count, and a note under the row states the pairing rule and the area scale.",
-   "usageNote": "Use to show how possible pairwise connections grow much faster than the number of participants: network effects and Metcalfe's law (users and possible connections), communication paths as a team grows, point-to-point integrations between systems, partner or marketplace ecosystems. Needs two to four groups of increasing whole counts from 2 to 12. Not for actual measured traffic or a sparse real network with specific edges, more than twelve nodes in a group, or values that are not counts."
+   "usageNote": "Use to show how possible pairwise connections grow much faster than the number of participants: network effects and Metcalfe's law (users and possible connections), communication paths as a team grows, point-to-point integrations between systems, partner or marketplace ecosystems. Needs two to four groups of increasing whole counts from 2 to 12. Not for actual measured traffic or a sparse real network with specific edges, more than twelve nodes in a group, or values that are not counts.",
+   "width": 644,
+   "height": 407,
+   "bytes": 144114,
+   "sha256": "303ea49f4550f6880b9cb45a32bede4cb67d97d1e7bb4752afa88e01a8d0387b",
+   "thumbWidth": 1200,
+   "thumbHeight": 759,
+   "svg": "svg/chart-complete-graph-disc-platforms.svg",
+   "thumb": "thumbs/chart-complete-graph-disc-platforms.webp",
+   "reviewed": true
   },
   {
    "id": "chart-cone-of-uncertainty-log-envelope-phases",
@@ -1668,7 +1677,16 @@
     "comparison"
    ],
    "description": "One solid staircase climbs into the depth from front left to back right. Every step has the same run, one equal spend increment, and a cap slab as tall as the outcome that increment added, so the caps visibly thin as returns diminish; the pale body under each cap carries the earlier gains. A dashed rim marks the rise each step needs to meet the supplied minimum return; steps that fall short show the missing volume as a dashed ghost and a neutral cap. Each riser carries its gain and derived return, the right floor edge carries cumulative spend, and a post stands at the derived stop point after the last step that meets the minimum.",
-   "usageNote": "Use for equal increments of money spent and the cumulative outcome they bought, in the same monetary unit: added media spend against incremental revenue, sales hires against gross margin, rounds of discounting against profit, capacity added against contribution. The outcome starts at zero before the first increment and never falls. Not for unequal increments, outcomes in a different unit from the spend, or series that decline."
+   "usageNote": "Use for equal increments of money spent and the cumulative outcome they bought, in the same monetary unit: added media spend against incremental revenue, sales hires against gross margin, rounds of discounting against profit, capacity added against contribution. The outcome starts at zero before the first increment and never falls. Not for unequal increments, outcomes in a different unit from the spend, or series that decline.",
+   "width": 566,
+   "height": 755,
+   "bytes": 104203,
+   "sha256": "f6df05c7efccafea14a707507985e6f3659486b2aa6daa2b86e5e76e67231e17",
+   "thumbWidth": 1200,
+   "thumbHeight": 1601,
+   "svg": "svg/chart-diminishing-returns-stair.svg",
+   "thumb": "thumbs/chart-diminishing-returns-stair.webp",
+   "reviewed": true
   },
   {
    "id": "chart-directed-transfer-balance-ring",
@@ -1716,7 +1734,16 @@
     "comparison"
    ],
    "description": "Two or three rows split their supplied counts across one five-class ordered scale: lower classes extend left, higher classes right and the neutral class straddles the center. Lettered class keys, whole-count ledgers and a shared share ruler preserve each row's exact composition.",
-   "usageNote": "For complete supplied counts on one five-class ordered scale compared across two or three groups: survey agreement by segment, review star ratings by product, risk ratings by business unit, performance grades by team or difficulty ratings by release. The neutral class is centered geometrically while its full count stays in the ledger; empty rows keep zero counts without invented proportions. Not for scales with other than five classes, unordered categories, signed values, averages or an inferred score, favorability, significance or verdict."
+   "usageNote": "For complete supplied counts on one five-class ordered scale compared across two or three groups: survey agreement by segment, review star ratings by product, risk ratings by business unit, performance grades by team or difficulty ratings by release. The neutral class is centered geometrically while its full count stays in the ledger; empty rows keep zero counts without invented proportions. Not for scales with other than five classes, unordered categories, signed values, averages or an inferred score, favorability, significance or verdict.",
+   "width": 800,
+   "height": 423,
+   "bytes": 58723,
+   "sha256": "8953fb887171384fadd72965088476f2a525f3a7e7a5218a6e9e9c0a244ad5c3",
+   "thumbWidth": 1200,
+   "thumbHeight": 635,
+   "svg": "svg/chart-diverging-scale-neutral-centered-rows.svg",
+   "thumb": "thumbs/chart-diverging-scale-neutral-centered-rows.webp",
+   "reviewed": true
   },
   {
    "id": "chart-donut-broken-out-slice-linked-breakdown-bar",
@@ -1725,7 +1752,16 @@
     "chart"
    ],
    "description": "A flat donut of three to six arcs sized exactly by supplied amounts, keyed by a side legend with values and rounded shares. One supplied part slides out toward a stacked bar beside the ring; two quiet lines run from the slice's edges to the bar's top and bottom, and the bar splits only that part into two to six exact sub-parts labelled with their values and shares of the whole.",
-   "usageNote": "Use for one whole whose single part needs its own composition: revenue by region with one region by country, a budget with one department by line item, traffic by channel with paid split by network, time spent with meetings broken down. The broken-out part must be less than half of the whole and its sub-parts must add up exactly to it. Not for two or more parts broken down at once, parts of different wholes, unrelated rates, zero or negative amounts, trends over time or requests that give no numbers."
+   "usageNote": "Use for one whole whose single part needs its own composition: revenue by region with one region by country, a budget with one department by line item, traffic by channel with paid split by network, time spent with meetings broken down. The broken-out part must be less than half of the whole and its sub-parts must add up exactly to it. Not for two or more parts broken down at once, parts of different wholes, unrelated rates, zero or negative amounts, trends over time or requests that give no numbers.",
+   "width": 942,
+   "height": 377,
+   "bytes": 56095,
+   "sha256": "081b09d8217e1d86bb89a3c4fd4a784c588af49cd9c8d703160f0dc7a7030932",
+   "thumbWidth": 1200,
+   "thumbHeight": 480,
+   "svg": "svg/chart-donut-broken-out-slice-linked-breakdown-bar.svg",
+   "thumb": "thumbs/chart-donut-broken-out-slice-linked-breakdown-bar.webp",
+   "reviewed": true
   },
   {
    "id": "chart-donut-center-total-side-legend",
@@ -1734,7 +1770,16 @@
     "chart"
    ],
    "description": "A flat ring of two to six arcs sized exactly by supplied positive amounts, clockwise from the top, an optional derived total with its label in the hole, and a legend beside it keying every arc with its exact value and its rounded share of the whole.",
-   "usageNote": "Use for one meaningful whole split into two to six supplied positive amounts in one common unit, or a complete percentage distribution, such as a budget by category, revenue by source or traffic by channel. Not for unrelated rates, partial percentage totals, zero or negative parts, mixed quantities, trends over time, more than six parts or requests that give no numbers. Very small parts keep their exact values in the legend even when their arc is imperceptible."
+   "usageNote": "Use for one meaningful whole split into two to six supplied positive amounts in one common unit, or a complete percentage distribution, such as a budget by category, revenue by source or traffic by channel. Not for unrelated rates, partial percentage totals, zero or negative parts, mixed quantities, trends over time, more than six parts or requests that give no numbers. Very small parts keep their exact values in the legend even when their arc is imperceptible.",
+   "width": 526,
+   "height": 315,
+   "bytes": 51519,
+   "sha256": "e4988eec31b2872cf7d70fb6ce824ef309996db71a41d58e157af626c1f9faf2",
+   "thumbWidth": 1200,
+   "thumbHeight": 718,
+   "svg": "svg/chart-donut-center-total-side-legend.svg",
+   "thumb": "thumbs/chart-donut-center-total-side-legend.webp",
+   "reviewed": true
   },
   {
    "id": "chart-dripping-tap-bucket-cumulative-loss",
@@ -1744,7 +1789,16 @@
     "stats"
    ],
    "description": "A standpipe tap drips into a tapered bucket cut open down its axis. The bucket's inside depth is one value scale from zero at its floor to the supplied capacity at its rim. Each period's supplied loss is a layer of water in the cut section, as thick as that loss, stacked in time order so every layer's top is the running total; the water surface is the latest total, struck by the falling drops. Each layer is labeled with its period, running total and added loss, and the rim label derives how many periods remain until the bucket is full if the latest loss repeats.",
-   "usageNote": "Use for small recurring losses that add up toward a limit: revenue leakage against a write-off tolerance, churned seats against a retention allowance, unplanned downtime hours against a service budget, scrap against a waste allowance, cost overruns against a contingency. Needs three to eight positive losses at equal periods in one unit, totaling less than the capacity. Not for stocks that fall or recover, several series, losses split by cause (use a leaky bucket) or unequal period spacing."
+   "usageNote": "Use for small recurring losses that add up toward a limit: revenue leakage against a write-off tolerance, churned seats against a retention allowance, unplanned downtime hours against a service budget, scrap against a waste allowance, cost overruns against a contingency. Needs three to eight positive losses at equal periods in one unit, totaling less than the capacity. Not for stocks that fall or recover, several series, losses split by cause (use a leaky bucket) or unequal period spacing.",
+   "width": 576,
+   "height": 539,
+   "bytes": 173375,
+   "sha256": "bcd92ba694329d6aec1917f28f0c81b4d16f867d30c278df5de79e064b3adb0b",
+   "thumbWidth": 1200,
+   "thumbHeight": 1123,
+   "svg": "svg/chart-dripping-tap-bucket-cumulative-loss.svg",
+   "thumb": "thumbs/chart-dripping-tap-bucket-cumulative-loss.webp",
+   "reviewed": true
   },
   {
    "id": "chart-dumbbell-vertical-paired-values",
@@ -1754,7 +1808,16 @@
     "comparison"
    ],
    "description": "Compare 2–8 paired signed finite before and after amounts as linked vertical points on one common axis. Changes contain distinct aspect labels up to 28 characters and before/after amounts. Required distinct beforeLabel and afterLabel up to 16 characters identify the two states. Preserve equality and direction without inferring improvement.",
-   "usageNote": "Compare 2–8 paired signed finite before and after amounts as linked vertical points on one common axis. Changes contain distinct aspect labels up to 28 characters and before/after amounts. Required distinct beforeLabel and afterLabel up to 16 characters identify the two states. Preserve equality and direction without inferring improvement."
+   "usageNote": "Compare 2–8 paired signed finite before and after amounts as linked vertical points on one common axis. Changes contain distinct aspect labels up to 28 characters and before/after amounts. Required distinct beforeLabel and afterLabel up to 16 characters identify the two states. Preserve equality and direction without inferring improvement.",
+   "width": 668,
+   "height": 461,
+   "bytes": 51350,
+   "sha256": "a8b13d246baf3508f033ac8354a9fe65d44e3b3a6b50f6608737f46e0eb7539c",
+   "thumbWidth": 1200,
+   "thumbHeight": 828,
+   "svg": "svg/chart-dumbbell-vertical-paired-values.svg",
+   "thumb": "thumbs/chart-dumbbell-vertical-paired-values.webp",
+   "reviewed": true
   },
   {
    "id": "chart-eggs-baskets-unit-shares",
@@ -6509,7 +6572,16 @@
     "framework"
    ],
    "description": "A brilliant-cut gemstone seen from slightly above, built as a true faceted solid: a table on top, star, crown and upper-girdle facets, a thin girdle band, and pavilion facets converging to the culet, every facet shaded by one light. Three to six qualities each own one front crown facet and the sector of the stone below it; a marker on that facet leads to a numbered entry with title and description, half the entries on each side. An optional heading sits on the table.",
-   "usageNote": "Use for three to six peer qualities that together make one valuable whole: a value proposition, what makes a product premium, core values, the hallmarks of a great service, the qualities of an ideal hire. Order runs left to right across the stone; facets are cut equal, so size and position imply no weight or rank. Not for processes, hierarchies, quantities, comparisons or more than six items."
+   "usageNote": "Use for three to six peer qualities that together make one valuable whole: a value proposition, what makes a product premium, core values, the hallmarks of a great service, the qualities of an ideal hire. Order runs left to right across the stone; facets are cut equal, so size and position imply no weight or rank. Not for processes, hierarchies, quantities, comparisons or more than six items.",
+   "width": 1020,
+   "height": 407,
+   "bytes": 61434,
+   "sha256": "c5b203f2eb21e25202dedb4cfb8dc365dd37ab287b57facf2b35cf1e0bee1ea3",
+   "thumbWidth": 1200,
+   "thumbHeight": 479,
+   "svg": "svg/framework-gemstone-crown-facets.svg",
+   "thumb": "thumbs/framework-gemstone-crown-facets.webp",
+   "reviewed": true
   },
   {
    "id": "framework-hexagonal-interlock-triad",
@@ -6538,7 +6610,16 @@
     "hub-and-spoke"
    ],
    "description": "Short solid hexagonal prisms touch edge to edge on a projected honeycomb around one raised hub prism; each tile carries its label on its lit top face, and touching tiles mark related parts.",
-   "usageNote": "Use for capabilities around a core offer, skills around a team's purpose, services around a platform or workstreams around a programme goal, where which parts sit next to each other matters. Touching shows relatedness only; it does not show order, sequence, size, importance or measured dependency."
+   "usageNote": "Use for capabilities around a core offer, skills around a team's purpose, services around a platform or workstreams around a programme goal, where which parts sit next to each other matters. Touching shows relatedness only; it does not show order, sequence, size, importance or measured dependency.",
+   "width": 646,
+   "height": 490,
+   "bytes": 84814,
+   "sha256": "272b781da000db25611d01a0fe537c4da72122d2fdb2c0f3a801d0491e5f3dce",
+   "thumbWidth": 1200,
+   "thumbHeight": 910,
+   "svg": "svg/framework-hexagonal-prism-cluster-adjacent-capabilities.svg",
+   "thumb": "thumbs/framework-hexagonal-prism-cluster-adjacent-capabilities.webp",
+   "reviewed": true
   },
   {
    "id": "framework-hype-cycle-phase-bands-positioned-entries",
@@ -6567,7 +6648,16 @@
     "process"
    ],
    "description": "Four contiguous trapezoidal perspective fields form one shared frame around an inset question; each perspective retains its own text.",
-   "usageNote": "Product review, venue choice and service policy. Four supplied perspectives, without scores, overlap membership or implied consensus."
+   "usageNote": "Product review, venue choice and service policy. Four supplied perspectives, without scores, overlap membership or implied consensus.",
+   "width": 708,
+   "height": 555,
+   "bytes": 52241,
+   "sha256": "de38a182c76a5e647fe8788ea656e8c180da2bae7e5202288b5fd16dc39e4dd8",
+   "thumbWidth": 1200,
+   "thumbHeight": 941,
+   "svg": "svg/framework-inset-center-four-perspective-fields.svg",
+   "thumb": "thumbs/framework-inset-center-four-perspective-fields.webp",
+   "reviewed": true
   },
   {
    "id": "framework-interlocked-chain-links",
@@ -8977,7 +9067,16 @@
     "process"
    ],
    "description": "An upright rocket drawn as a solid of revolution lit from the upper left: a dark nose cap, a pale cabin with a porthole, then three to six colored body bands whose seams curve around the hull, a dark skirt ring, swept fins with visible thickness and a flared nozzle. A layered flame and smoke puffs drawn from overlapping shapes sit below. Each band carries its stage's icon badge and a numbered marker on the hull's edge, with a leader to the stage's title and description, alternately right and left; stage 1 is the lowest band.",
-   "usageNote": "Use for three to six stages that build up to a launch or take-off, read from the bottom band upward: launch readiness checks, the components of a product launch, a go-to-market sequence, a fundraising build-up, an onboarding ramp to go-live. Equal bands show order only, never size, effort or duration; the hull's shape is schematic. Not for quantities, rankings by score, cycles, branching processes or dated timelines."
+   "usageNote": "Use for three to six stages that build up to a launch or take-off, read from the bottom band upward: launch readiness checks, the components of a product launch, a go-to-market sequence, a fundraising build-up, an onboarding ramp to go-live. Equal bands show order only, never size, effort or duration; the hull's shape is schematic. Not for quantities, rankings by score, cycles, branching processes or dated timelines.",
+   "width": 768,
+   "height": 887,
+   "bytes": 77845,
+   "sha256": "5e6a71a9099dd7f5d6b6fce63807bf6eaccabe22170ad1c6d33267a51b32e6c1",
+   "thumbWidth": 1200,
+   "thumbHeight": 1386,
+   "svg": "svg/layers-rocket-body-bands.svg",
+   "thumb": "thumbs/layers-rocket-body-bands.webp",
+   "reviewed": true
   },
   {
    "id": "layers-shield-horizontal-bands",
@@ -9186,7 +9285,16 @@
     "process"
    ],
    "description": "A lightbulb whose glass is cut into three to six horizontal colored bands from the top of the globe down to the neck, each band numbered inside the glass. A narrow channel follows the glass's right outline, and past it every band continues as a row holding its point's title and description. Below the neck sits a screw base with a collar, threaded shell, insulator ring and contact tip.",
-   "usageNote": "Use for three to six short ordered points about ideas and bringing them to life: idea-to-launch steps, the ingredients of a good idea, innovation principles, workshop stages, creative briefs. Order runs from the top of the bulb down; equal bands imply no size, weight or duration. Not for quantities, hierarchies, cycles or long titles."
+   "usageNote": "Use for three to six short ordered points about ideas and bringing them to life: idea-to-launch steps, the ingredients of a good idea, innovation principles, workshop stages, creative briefs. Order runs from the top of the bulb down; equal bands imply no size, weight or duration. Not for quantities, hierarchies, cycles or long titles.",
+   "width": 726,
+   "height": 641,
+   "bytes": 59423,
+   "sha256": "23f7919dadd897f095210832854eb0fdbf278f1a1e2572e7c8997d68774e0220",
+   "thumbWidth": 1200,
+   "thumbHeight": 1060,
+   "svg": "svg/list-lightbulb-band-rows.svg",
+   "thumb": "thumbs/list-lightbulb-band-rows.webp",
+   "reviewed": true
   },
   {
    "id": "list-numbered-blocks-floor-runways",
@@ -9196,7 +9304,16 @@
     "process"
    ],
    "description": "Three to six numbered solid blocks stand side by side in one descending diagonal, each at the back end of its own solid runway lying on the floor. The runways run toward the viewer in parallel, and each carries its item's title and description set flat along it; the number sits on the block's front face.",
-   "usageNote": "Use for three to six ordered points that each need a short explanation: strategic priorities, rollout steps, onboarding stages, method principles, quarterly goals. The diagonal and equal spacing show order only, never size, effort, duration or rank by value. Not for quantities, cycles, branching paths or comparisons."
+   "usageNote": "Use for three to six ordered points that each need a short explanation: strategic priorities, rollout steps, onboarding stages, method principles, quarterly goals. The diagonal and equal spacing show order only, never size, effort, duration or rank by value. Not for quantities, cycles, branching paths or comparisons.",
+   "width": 1190,
+   "height": 625,
+   "bytes": 88163,
+   "sha256": "928d7d34741f55a397b33dcfa1eeed894e416d80d32925c23a1f4918a4cbcaf2",
+   "thumbWidth": 1200,
+   "thumbHeight": 630,
+   "svg": "svg/list-numbered-blocks-floor-runways.svg",
+   "thumb": "thumbs/list-numbered-blocks-floor-runways.webp",
+   "reviewed": true
   },
   {
    "id": "list-segmented-pencil",
@@ -10367,7 +10484,16 @@
     "process"
    ],
    "description": "Read a disruption against backup checkpoints and staged service restoration. The two dimensions measure actual data loss exposure and recovery time against separately supplied objectives.",
-   "usageNote": "Give all times in hours relative to the incident at zero. Backups are recoverable checkpoints at or before zero. Restoration steps occur at positive times, with service increasing to 100%. RPO and RTO are targets in hours."
+   "usageNote": "Give all times in hours relative to the incident at zero. Backups are recoverable checkpoints at or before zero. Restoration steps occur at positive times, with service increasing to 100%. RPO and RTO are targets in hours.",
+   "width": 620,
+   "height": 373,
+   "bytes": 53028,
+   "sha256": "8d14a251bde6a5965bfb48c770ec84e4a434d65936f057b3fde6ab2760ddff68",
+   "thumbWidth": 1200,
+   "thumbHeight": 722,
+   "svg": "svg/operations-recovery-objectives.svg",
+   "thumb": "thumbs/operations-recovery-objectives.webp",
+   "reviewed": true
   },
   {
    "id": "operations-reorder-policy",
@@ -12448,7 +12574,16 @@
     "comparison"
    ],
    "description": "Three to six labeled pyramid bands share one base-to-apex hierarchy. Two named sides have corresponding callout cards at every level, joined by quiet leaders. Taper and areas are schematic.",
-   "usageNote": "Compare two supplied systems at the same ordered levels, such as two learning programs from foundations to advanced practice or two operating models from execution to strategy. Each level holds both sides' content. Not for unrelated lists, numeric population pyramids, conversion funnels, timelines or hierarchies with different levels."
+   "usageNote": "Compare two supplied systems at the same ordered levels, such as two learning programs from foundations to advanced practice or two operating models from execution to strategy. Each level holds both sides' content. Not for unrelated lists, numeric population pyramids, conversion funnels, timelines or hierarchies with different levels.",
+   "width": 892,
+   "height": 471,
+   "bytes": 54764,
+   "sha256": "87d11333ef0305e48db474f0f85eecbbe7b182ae01a2f2b4fcd139168fe93991",
+   "thumbWidth": 1200,
+   "thumbHeight": 634,
+   "svg": "svg/pyramid-tapered-levels-paired-callouts.svg",
+   "thumb": "thumbs/pyramid-tapered-levels-paired-callouts.webp",
+   "reviewed": true
   },
   {
    "id": "pyramid-tapered-levels-right-callouts",
@@ -12965,7 +13100,16 @@
     "comparison"
    ],
    "description": "A measured table of named candidates with optional notes, three to five rating dots per criterion, and optional equal-weight totals. All highest totals share the same filled chip.",
-   "usageNote": "Use for two to eight options, vendors, candidates, or ideas rated on the same two to five criteria with whole-number scores out of three to five. Not for yes-or-no feature comparisons, items with statuses, processes, timelines, or requests that give no ratings."
+   "usageNote": "Use for two to eight options, vendors, candidates, or ideas rated on the same two to five criteria with whole-number scores out of three to five. Not for yes-or-no feature comparisons, items with statuses, processes, timelines, or requests that give no ratings.",
+   "width": 690,
+   "height": 442,
+   "bytes": 56776,
+   "sha256": "f5e299b5b562bb3e8301a6dcc7a6ab3dd24bb4cb4db30ed38e5ebcef9497a8b5",
+   "thumbWidth": 1200,
+   "thumbHeight": 769,
+   "svg": "svg/scorecard-table-rating-dots-total-chips.svg",
+   "thumb": "thumbs/scorecard-table-rating-dots-total-chips.webp",
+   "reviewed": true
   },
   {
    "id": "sequence-lifelines-ordered-labeled-messages",
@@ -13764,7 +13908,16 @@
     "comparison"
    ],
    "description": "Two column-group headers span four option columns. Each row is a complete partition of explicitly supplied contiguous cells, so shared terms visibly bridge the precise options they apply to.",
-   "usageNote": "Compare service packages by delivery mode, learning formats by provider group, or equipment variants by product family. Shared cells must be supplied as exact contiguous column memberships. Not inferred equivalence, automatic text merging, numeric ranking or a generic spreadsheet."
+   "usageNote": "Compare service packages by delivery mode, learning formats by provider group, or equipment variants by product family. Shared cells must be supplied as exact contiguous column memberships. Not inferred equivalence, automatic text merging, numeric ranking or a generic spreadsheet.",
+   "width": 648,
+   "height": 485,
+   "bytes": 52107,
+   "sha256": "d24a9935c2f244be65232d903ea052a352599eb83b54bc30426a4db14d9d1812",
+   "thumbWidth": 1200,
+   "thumbHeight": 898,
+   "svg": "svg/table-grouped-option-headers-explicit-shared-cell-bands.svg",
+   "thumb": "thumbs/table-grouped-option-headers-explicit-shared-cell-bands.webp",
+   "reviewed": true
   },
   {
    "id": "table-raci-tasks-roles-assignment-codes",
@@ -13830,7 +13983,16 @@
     "comparison"
    ],
    "description": "One panel split along an angled seam, with a centered VS badge. Each half holds an icon badge, a name, and two or three descriptive tag pills.",
-   "usageNote": "Use for a quick, punchy either-or between exactly two options, such as cats or dogs, tea or coffee, or two products, each summed up by a few one- or two-word tags. Not for detailed point-by-point contrasts, three or more options, pros and cons, processes, or timelines."
+   "usageNote": "Use for a quick, punchy either-or between exactly two options, such as cats or dogs, tea or coffee, or two products, each summed up by a few one- or two-word tags. Not for detailed point-by-point contrasts, three or more options, pros and cons, processes, or timelines.",
+   "width": 720,
+   "height": 271,
+   "bytes": 51087,
+   "sha256": "6853af9bcc593f9fcd106f3b7b520d1ba7af67f67779b40cf611a65d5b4ab9c3",
+   "thumbWidth": 1200,
+   "thumbHeight": 452,
+   "svg": "svg/this-or-that-angled-halves-icon-tags.svg",
+   "thumb": "thumbs/this-or-that-angled-halves-icon-tags.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-accordion-fold-phase-panels",
