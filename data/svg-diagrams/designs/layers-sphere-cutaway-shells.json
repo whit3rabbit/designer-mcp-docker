@@ -1,0 +1,36 @@
+{
+ "id": "layers-sphere-cutaway-shells",
+ "title": "Layers · cutaway sphere · concentric shells on three cut faces around a core ball · leader-linked titles and descriptions in one column",
+ "description": "Three to six nested layers drawn as one shaded ball with an eighth cut out. The three flat cut faces, two upright and one floor, meet at the centre and show every layer as a concentric band under one projection, deepening from the pale outer skin to the core, which stays whole as a small ball in the corner. Each layer's title and description sit upright in one column beside the ball, outermost at the top, joined to its shell by a leader. Shells have equal thickness by rule, stated in a note.",
+ "usageNote": "Suits a subject whose parts wrap one another around a core: a product's core benefit out to its augmented offer, a brand from purpose to expression, security in depth, a platform from kernel to ecosystem, a culture from values to visible behaviour. Needs an order from innermost to outermost. Thickness carries no value, so it is not for layers with sizes or shares, and not for stacked levels that sit on one another without enclosing: use a stack or pyramid for those.",
+ "categories": [
+  "layers"
+ ],
+ "width": 682,
+ "height": 521,
+ "bytes": 68299,
+ "sha256": "fa0ceba889f4da25d878770bd9db0b35bf517dd56f6322f4de48932613aa02df",
+ "thumbWidth": 1200,
+ "thumbHeight": 917,
+ "upstream": {
+  "sha256": "293c8c3ae1a40e4e8bcaf7245568d2cafbb5228808ed8ec0c0c3cb1b72532940",
+  "bytes": 32657,
+  "renderedAt": "2026-12-13T00:58:21.301Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:23:31.515Z",
+  "summary": "Subtitle now starts with Example in plain words; greys moved onto the zinc ramp; no contrast, canvas or overlap issues remained.",
+  "changes": {
+   "textLines": 1,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 329976,
+   "docxBytes": 277758,
+   "at": "2026-12-13T14:21:57.812Z"
+  }
+ }
+}

@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 22
+   "baked": 24
   },
   {
    "id": "table",
@@ -24,19 +24,19 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 13
+   "baked": 15
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 9
+   "baked": 11
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 12
+   "baked": 13
   },
   {
    "id": "funnel",
@@ -48,7 +48,7 @@
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 22
+   "baked": 24
   },
   {
    "id": "flowchart",
@@ -90,13 +90,13 @@
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 14
+   "baked": 15
   },
   {
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 11
+   "baked": 12
   },
   {
    "id": "swot",
@@ -166,7 +166,7 @@
   }
  ],
  "total": 1073,
- "baked": 210,
+ "baked": 218,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -3444,7 +3444,16 @@
     "comparison"
    ],
    "description": "A projected seesaw: a long plank with real thickness rests on a wedge fulcrum and tilts toward the heavier side by an angle derived from the two whole counts, each end carrying that side's count as stacked cubes, one per unit, with a level line and angle mark at the raised end. Each side's name, count and description sit beneath its end, and a note states how the tilt is derived.",
-   "usageNote": "Use when two sides of one decision have whole-number counts in one unit, up to 12 each: votes for two proposals, open risks against mitigations, arguments for and against, headcount requests of two teams, defects found in two releases. One block is one unit; the tilt is the difference as a share of the heavier side, and the plank and block sizes are schematic. Not for more than two sides, fractional or large amounts, or values in different units."
+   "usageNote": "Use when two sides of one decision have whole-number counts in one unit, up to 12 each: votes for two proposals, open risks against mitigations, arguments for and against, headcount requests of two teams, defects found in two releases. One block is one unit; the tilt is the difference as a share of the heavier side, and the plank and block sizes are schematic. Not for more than two sides, fractional or large amounts, or values in different units.",
+   "width": 786,
+   "height": 491,
+   "bytes": 66295,
+   "sha256": "a1874410b96733f9d6e56825a370cd96e05e6e12fd309e86ad2de1ff167bbde6",
+   "thumbWidth": 1200,
+   "thumbHeight": 750,
+   "svg": "svg/comparison-seesaw-weighted-blocks.svg",
+   "thumb": "thumbs/comparison-seesaw-weighted-blocks.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-split-oval-wings-aligned-criterion-spine",
@@ -3453,7 +3462,16 @@
     "comparison"
    ],
    "description": "Two broad curved wings are divided into two to five matched horizontal fields. A narrow central spine names the criterion shared by each left and right caption, while separate headings identify the alternatives.",
-   "usageNote": "Compare two service formats, policy choices or working methods on two to five qualitative criteria. Matching rows establish correspondence; colour and field area do not imply a winner, score or quantity."
+   "usageNote": "Compare two service formats, policy choices or working methods on two to five qualitative criteria. Matching rows establish correspondence; colour and field area do not imply a winner, score or quantity.",
+   "width": 760,
+   "height": 422,
+   "bytes": 142523,
+   "sha256": "64dd24b6e06471c802e465dbaeba2baf7f00fd3c115268b0f4e7451caa61f20b",
+   "thumbWidth": 1200,
+   "thumbHeight": 666,
+   "svg": "svg/comparison-split-oval-wings-aligned-criterion-spine.svg",
+   "thumb": "thumbs/comparison-split-oval-wings-aligned-criterion-spine.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-suitcase-packed-overflow-scope",
@@ -3992,7 +4010,16 @@
     "process"
    ],
    "description": "A continuous four-quadrant figure-8 infinity ribbon with centerline flow arrows, outer numbered shoulder medallions, a central crossover hub, and four aligned summary cards below.",
-   "usageNote": "Explaining a continuous four-stage repeating loop across two connected halves (such as Plan-Build-Observe-Calibrate, Acquire-Activate-Retain-Expand, or Research-Design-Ship-Learn). Fixed four-stage schematic loop; not for branching workflows, variable counts, or quantitative shares."
+   "usageNote": "Explaining a continuous four-stage repeating loop across two connected halves (such as Plan-Build-Observe-Calibrate, Acquire-Activate-Retain-Expand, or Research-Design-Ship-Learn). Fixed four-stage schematic loop; not for branching workflows, variable counts, or quantitative shares.",
+   "width": 874,
+   "height": 561,
+   "bytes": 66341,
+   "sha256": "fc137f4825928ac8e0c627676d83c2e8527dfbdaa508f2bbfc21f702b07c84ba",
+   "thumbWidth": 1200,
+   "thumbHeight": 770,
+   "svg": "svg/cycle-four-step-infinity-loop.svg",
+   "thumb": "thumbs/cycle-four-step-infinity-loop.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-head-profile-ring",
@@ -4074,7 +4101,16 @@
     "cycle"
    ],
    "description": "Six to eight thick rounded-square frames rotate tangentially around a central core hub, interlocking like chain links where each frame passes over its clockwise neighbor on the inner crossing and under it on the outer crossing with clipped cast-shadow creases. Each open square window carries an upright icon badge and bold two-digit stage numeral, flanked left and right by aligned color-matched callout columns.",
-   "usageNote": "Use for a six- to eight-stage continuous cycle anchored around one shared core: a customer lifecycle, a continuous product engineering loop, an annual planning cadence, a quality assurance cycle or an operational readiness rhythm. Equal chain links show cyclic sequence and interdependence only, never duration, weight or volume. Not for fewer than six or more than eight stages, one-way linear timelines, branching flows or quantitative comparisons."
+   "usageNote": "Use for a six- to eight-stage continuous cycle anchored around one shared core: a customer lifecycle, a continuous product engineering loop, an annual planning cadence, a quality assurance cycle or an operational readiness rhythm. Equal chain links show cyclic sequence and interdependence only, never duration, weight or volume. Not for fewer than six or more than eight stages, one-way linear timelines, branching flows or quantitative comparisons.",
+   "width": 954,
+   "height": 523,
+   "bytes": 86849,
+   "sha256": "86e809585cbe5c56fd8e8f2a10f6943532e7b1d8687859b5423a9667dfc9bd67",
+   "thumbWidth": 1200,
+   "thumbHeight": 658,
+   "svg": "svg/cycle-interlinked-rounded-squares.svg",
+   "thumb": "thumbs/cycle-interlinked-rounded-squares.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-interlocking-fraction-pies",
@@ -7656,7 +7692,16 @@
     "layers"
    ],
    "description": "Three to six nested layers drawn as one shaded ball with an eighth cut out. The three flat cut faces, two upright and one floor, meet at the centre and show every layer as a concentric band under one projection, deepening from the pale outer skin to the core, which stays whole as a small ball in the corner. Each layer's title and description sit upright in one column beside the ball, outermost at the top, joined to its shell by a leader. Shells have equal thickness by rule, stated in a note.",
-   "usageNote": "Suits a subject whose parts wrap one another around a core: a product's core benefit out to its augmented offer, a brand from purpose to expression, security in depth, a platform from kernel to ecosystem, a culture from values to visible behaviour. Needs an order from innermost to outermost. Thickness carries no value, so it is not for layers with sizes or shares, and not for stacked levels that sit on one another without enclosing: use a stack or pyramid for those."
+   "usageNote": "Suits a subject whose parts wrap one another around a core: a product's core benefit out to its augmented offer, a brand from purpose to expression, security in depth, a platform from kernel to ecosystem, a culture from values to visible behaviour. Needs an order from innermost to outermost. Thickness carries no value, so it is not for layers with sizes or shares, and not for stacked levels that sit on one another without enclosing: use a stack or pyramid for those.",
+   "width": 682,
+   "height": 521,
+   "bytes": 68299,
+   "sha256": "fa0ceba889f4da25d878770bd9db0b35bf517dd56f6322f4de48932613aa02df",
+   "thumbWidth": 1200,
+   "thumbHeight": 917,
+   "svg": "svg/layers-sphere-cutaway-shells.svg",
+   "thumb": "thumbs/layers-sphere-cutaway-shells.webp",
+   "reviewed": true
   },
   {
    "id": "layers-stacked-globe-discs",
@@ -8556,7 +8601,16 @@
     "matrix"
    ],
    "description": "Upright labeled placements occupy exact categorical intersections on a compact tilted board.",
-   "usageNote": "Portfolio ownership; Channel planning; Service coverage. Exact category membership only, not numeric positions, scores or bubble areas."
+   "usageNote": "Portfolio ownership; Channel planning; Service coverage. Exact category membership only, not numeric positions, scores or bubble areas.",
+   "width": 809,
+   "height": 406,
+   "bytes": 51406,
+   "sha256": "f3049c31ae1855c30d2e65d5bc06c7a715ba8801bb9023c80776965a6e1224a6",
+   "thumbWidth": 1200,
+   "thumbHeight": 602,
+   "svg": "svg/matrix-tilted-plane-categorical-placements.svg",
+   "thumb": "thumbs/matrix-tilted-plane-categorical-placements.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-triangular-adjacency-diamonds",
@@ -10908,7 +10962,16 @@
     "timeline"
    ],
    "description": "A projected river runs between two solid banks, the near bank naming the starting state and the far bank the goal with its deadline. Three to six milestones stand in the water as projected stepping stones on a gently rising diagonal: each stone's top area is exactly proportional to its supplied value, and its position across the river follows its supplied elapsed time on one scale, so the gaps between stones are the time jumps. Reached stones are filled in the accent and stones ahead in stone gray; a flagged stone carries a crack. Hop arcs join bank, stones and bank, each marked with the elapsed time it spans, and each milestone is named below the river with its time and value.",
-   "usageNote": "Suits a plan that crosses from a current state to a goal through a few milestones, each with a confidence, funding or readiness value: a market entry, a platform migration, a fundraising path, a certification programme or a hiring plan. Needs three to six milestones with elapsed times in one unit before a goal deadline, values in one unit, and which milestones are already reached. Not for many tasks, parallel workstreams, dependencies or a plan without dates: use a Gantt chart, a swimlane roadmap or a process diagram."
+   "usageNote": "Suits a plan that crosses from a current state to a goal through a few milestones, each with a confidence, funding or readiness value: a market entry, a platform migration, a fundraising path, a certification programme or a hiring plan. Needs three to six milestones with elapsed times in one unit before a goal deadline, values in one unit, and which milestones are already reached. Not for many tasks, parallel workstreams, dependencies or a plan without dates: use a Gantt chart, a swimlane roadmap or a process diagram.",
+   "width": 1054,
+   "height": 473,
+   "bytes": 144509,
+   "sha256": "5f4c8d23181c03a03c778e390fc5cbf89094f9d07df9d07a94db87be1fa45849",
+   "thumbWidth": 1200,
+   "thumbHeight": 538,
+   "svg": "svg/roadmap-stepping-stones-crossing.svg",
+   "thumb": "thumbs/roadmap-stepping-stones-crossing.webp",
+   "reviewed": true
   },
   {
    "id": "roadmap-summit-mountain",
@@ -10918,7 +10981,16 @@
     "timeline"
    ],
    "description": "A low-poly mountain, lit from the left in facets of one hue, with paler ranges behind it. A dashed route zigzags from its foot through three to five milestone markers to a flag on the summit. Each milestone is called out on its side of the mountain with a dashed leader, an icon disc, an optional date pill, its title and description, and an optional progress bar.",
-   "usageNote": "Use for a staged ascent to one goal: growth targets, product or strategy roadmaps, transformation or certification journeys. The last milestone is the goal at the summit; heights and route segments are schematic and show order only, never time or effort. Progress, when given, is drawn to scale. Not for cycles, parallel tracks, or dated timelines needing a time axis."
+   "usageNote": "Use for a staged ascent to one goal: growth targets, product or strategy roadmaps, transformation or certification journeys. The last milestone is the goal at the summit; heights and route segments are schematic and show order only, never time or effort. Progress, when given, is drawn to scale. Not for cycles, parallel tracks, or dated timelines needing a time axis.",
+   "width": 1108,
+   "height": 559,
+   "bytes": 57404,
+   "sha256": "14c80c9720772e2c14f54a8c6d779280b73c95453c44a25e80c52d345d5caec7",
+   "thumbWidth": 1200,
+   "thumbHeight": 605,
+   "svg": "svg/roadmap-summit-mountain.svg",
+   "thumb": "thumbs/roadmap-summit-mountain.webp",
+   "reviewed": true
   },
   {
    "id": "roadmap-swimlanes-period-columns-bars",

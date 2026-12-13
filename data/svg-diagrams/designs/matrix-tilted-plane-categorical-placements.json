@@ -1,0 +1,36 @@
+{
+ "id": "matrix-tilted-plane-categorical-placements",
+ "title": "Matrix · tilted plane · categorical placements",
+ "description": "Upright labeled placements occupy exact categorical intersections on a compact tilted board.",
+ "usageNote": "Portfolio ownership; Channel planning; Service coverage. Exact category membership only, not numeric positions, scores or bubble areas.",
+ "categories": [
+  "matrix"
+ ],
+ "width": 809,
+ "height": 406,
+ "bytes": 51406,
+ "sha256": "f3049c31ae1855c30d2e65d5bc06c7a715ba8801bb9023c80776965a6e1224a6",
+ "thumbWidth": 1200,
+ "thumbHeight": 602,
+ "upstream": {
+  "sha256": "2020132a22145fd5cc4eb9dddd29f3b988fb578466afde2d323adf18fa872b55",
+  "bytes": 14350,
+  "renderedAt": "2026-12-13T01:01:31.462Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:23:31.897Z",
+  "summary": "Normalised the two off-palette dark blues onto the accent family: axis pill text to #1e40af and cell pill text to #1d4ed8, kept distinct; wording already parallel and factual so left unchanged.",
+  "changes": {
+   "textLines": 0,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 157533,
+   "docxBytes": 105219,
+   "at": "2026-12-13T14:22:12.774Z"
+  }
+ }
+}
