@@ -1,0 +1,37 @@
+{
+ "id": "concept-map-predicate-crossing",
+ "title": "Concept map · relationship lookup matrix",
+ "description": "Place source concepts down the left and destination concepts across the top. Each occupied crossing carries its verb.",
+ "usageNote": "Use for a connected bipartite map of two to four sources and two to four destinations. All links run from sources to destinations.",
+ "categories": [
+  "mind-map",
+  "framework"
+ ],
+ "width": 566,
+ "height": 334,
+ "bytes": 50581,
+ "sha256": "36dfe602b52640f12d1124522b446e16f7bcd19d61c0bfd974c09acf4c749037",
+ "thumbWidth": 1200,
+ "thumbHeight": 708,
+ "upstream": {
+  "sha256": "e96716c6874ac53b869894c7d05e3242911ceb299ad0585bb0bf071484a1bcaa",
+  "bytes": 13867,
+  "renderedAt": "2026-12-13T00:48:30.919Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:22:42.311Z",
+  "summary": "Reworded the subtitle to name the reading order (source, verb, destination) instead of the vague from left to top; greys moved to the zinc ramp, no colour edits needed.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 164671,
+   "docxBytes": 110492,
+   "at": "2026-12-13T14:20:13.448Z"
+  }
+ }
+}

@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 21
+   "baked": 22
   },
   {
    "id": "table",
@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 12
+   "baked": 13
   },
   {
    "id": "roadmap",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 11
+   "baked": 12
   },
   {
    "id": "funnel",
@@ -48,7 +48,7 @@
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 21
+   "baked": 22
   },
   {
    "id": "flowchart",
@@ -72,13 +72,13 @@
    "id": "tree",
    "title": "Tree",
    "total": 34,
-   "baked": 15
+   "baked": 17
   },
   {
    "id": "mind-map",
    "title": "Mind map",
    "total": 16,
-   "baked": 9
+   "baked": 12
   },
   {
    "id": "pyramid",
@@ -90,7 +90,7 @@
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 13
+   "baked": 14
   },
   {
    "id": "matrix",
@@ -114,19 +114,19 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 15
+   "baked": 16
   },
   {
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 9
+   "baked": 10
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 13
+   "baked": 14
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 14
+   "baked": 16
   }
  ],
  "total": 1073,
- "baked": 201,
+ "baked": 210,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -966,7 +966,16 @@
     "comparison"
    ],
    "description": "A projected toy-brick baseplate holds exactly one stud per unit of the derived capacity, the sum of the parts' targets. Each part owns a consecutive zone of studs, washed in its color and ringed by a dashed outline, as large as its target. Real one- and two-stud-deep bricks in the part's color cover exactly its allocated units inside the zone; open washed studs are target left unallocated, and allocation beyond the target stands as a second course over the zone. Callouts at the right name each part with its target, target share, allocation and gap, under a capacity summary, with a three-glyph key below.",
-   "usageNote": "Use to compare an allocation of a fixed capacity with its target mix: sprint points across features, tech debt and bugs, quarterly engineering hours across workstreams, investment units across a portfolio's themes, budget units across programs. Targets must be whole units adding up to the capacity. Not for continuous amounts, more than five parts, allocations above twice a target, or shares without a whole-unit capacity."
+   "usageNote": "Use to compare an allocation of a fixed capacity with its target mix: sprint points across features, tech debt and bugs, quarterly engineering hours across workstreams, investment units across a portfolio's themes, budget units across programs. Targets must be whole units adding up to the capacity. Not for continuous amounts, more than five parts, allocations above twice a target, or shares without a whole-unit capacity.",
+   "width": 650,
+   "height": 559,
+   "bytes": 251237,
+   "sha256": "29992f7fa9dd1f8efb33ef88f2f5032028026392cc4342716252cb261bfca123",
+   "thumbWidth": 1200,
+   "thumbHeight": 1032,
+   "svg": "svg/chart-baseplate-target-zones-bricks.svg",
+   "thumb": "thumbs/chart-baseplate-target-zones-bricks.webp",
+   "reviewed": true
   },
   {
    "id": "chart-bathtub-section-hazard-regimes",
@@ -3606,7 +3615,16 @@
     "framework"
    ],
    "description": "Place source concepts down the left and destination concepts across the top. Each occupied crossing carries its verb.",
-   "usageNote": "Use for a connected bipartite map of two to four sources and two to four destinations. All links run from sources to destinations."
+   "usageNote": "Use for a connected bipartite map of two to four sources and two to four destinations. All links run from sources to destinations.",
+   "width": 566,
+   "height": 334,
+   "bytes": 50581,
+   "sha256": "36dfe602b52640f12d1124522b446e16f7bcd19d61c0bfd974c09acf4c749037",
+   "thumbWidth": 1200,
+   "thumbHeight": 708,
+   "svg": "svg/concept-map-predicate-crossing.svg",
+   "thumb": "thumbs/concept-map-predicate-crossing.webp",
+   "reviewed": true
   },
   {
    "id": "concept-map-spine-arc-propositions",
@@ -3616,7 +3634,16 @@
     "framework"
    ],
    "description": "Concepts stacked on one spine from the most general at the top to the most specific at the bottom, shaded deeper the more general they are. Every proposition is an arc on the right from one concept down to another with its linking phrase at the arc's crest, nested so longer-range links wrap shorter ones; links that climb back up run as dashed accent arcs on the left.",
-   "usageNote": "Use for four to eight concepts whose relationships mostly run one way, where long-range links and feedback matter as much as neighbors: a cause-and-effect chain with feedback (how rates cool inflation), a learning progression, a policy's logic, or a value chain. Not for a broad hierarchy with many siblings (use the tiered concept map), a central topic with branches, quantities, or dated sequences."
+   "usageNote": "Use for four to eight concepts whose relationships mostly run one way, where long-range links and feedback matter as much as neighbors: a cause-and-effect chain with feedback (how rates cool inflation), a learning progression, a policy's logic, or a value chain. Not for a broad hierarchy with many siblings (use the tiered concept map), a central topic with branches, quantities, or dated sequences.",
+   "width": 426,
+   "height": 650,
+   "bytes": 55708,
+   "sha256": "bde3d7fb1b341415798a61ca77fae86922a638666df92d87d7eb8db51cc95649",
+   "thumbWidth": 1136,
+   "thumbHeight": 1733,
+   "svg": "svg/concept-map-spine-arc-propositions.svg",
+   "thumb": "thumbs/concept-map-spine-arc-propositions.webp",
+   "reviewed": true
   },
   {
    "id": "concept-map-theme-regions-cluster-web",
@@ -3917,7 +3944,16 @@
     "process"
    ],
    "description": "Three thick folded-ribbon arrows interlocked in exact 120-degree rotational symmetry around a hollow hexagonal aperture, each with a lighter shaded inner fold facet, a bevelled 90-degree arrowhead carrying an icon badge, and a linked outer callout card.",
-   "usageNote": "Use for three-phase continuous loops, closed feedback cycles, or self-reinforcing triads where each stage feeds directly into the next around one shared core. Works across product discovery loops, build-measure-learn cycles, operational PDCA triads, and customer retention flywheels. Not for linear sequences with more than three stages, branching decisions, or quantitative comparisons."
+   "usageNote": "Use for three-phase continuous loops, closed feedback cycles, or self-reinforcing triads where each stage feeds directly into the next around one shared core. Works across product discovery loops, build-measure-learn cycles, operational PDCA triads, and customer retention flywheels. Not for linear sequences with more than three stages, branching decisions, or quantitative comparisons.",
+   "width": 881,
+   "height": 410,
+   "bytes": 56708,
+   "sha256": "931a1309dbc5b529677001d453c3a75a6e645f311811c13c986e7527437aae7d",
+   "thumbWidth": 1200,
+   "thumbHeight": 559,
+   "svg": "svg/cycle-folded-triad-arrows.svg",
+   "thumb": "thumbs/cycle-folded-triad-arrows.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-folded-windmill-blades",
@@ -4888,7 +4924,16 @@
     "tree"
    ],
    "description": "One spine running into an accent effect card, with two to six category cards on angled bones alternating above and below it and zero to four causes written on short ribs along each bone.",
-   "usageNote": "Use to organize supplied or explicitly brainstormed possible causes of one problem or outcome, such as late deliveries or a recurring defect, with two to six categories and zero to four causes per category. Empty categories remain open; supplied causes may belong to multiple categories. No cause is ranked or proven by its position. Not for multi-level chains of subcauses, hierarchies, taxonomies, processes, timelines, or comparisons."
+   "usageNote": "Use to organize supplied or explicitly brainstormed possible causes of one problem or outcome, such as late deliveries or a recurring defect, with two to six categories and zero to four causes per category. Empty categories remain open; supplied causes may belong to multiple categories. No cause is ranked or proven by its position. Not for multi-level chains of subcauses, hierarchies, taxonomies, processes, timelines, or comparisons.",
+   "width": 1036,
+   "height": 547,
+   "bytes": 55020,
+   "sha256": "a2bd1507199e9bc78ab6c55272277b38c7328d21f264e606abfc8ff379cb35ea",
+   "thumbWidth": 1200,
+   "thumbHeight": 634,
+   "svg": "svg/fishbone-spine-category-bones-cause-ribs.svg",
+   "thumb": "thumbs/fishbone-spine-category-bones-cause-ribs.webp",
+   "reviewed": true
   },
   {
    "id": "flow-band-alternating-peel-arrows",
@@ -7030,7 +7075,16 @@
     "hub-and-spoke"
    ],
    "description": "Four to eight tapered 3D cones radiate evenly from a single central vanishing apex clockwise from twelve o'clock, each shaded with cylindrical lighting and capped by a flat circular disc holding its two-digit index and icon badge, flanked on the left and right by balanced callout columns with accent-colored headings and descriptions.",
-   "usageNote": "Use for four to eight peer components, pillars, capabilities, or stages radiating from one central theme: product launch readiness pillars, platform capabilities, operating model dimensions, or customer touchpoints. Equal cone lengths are schematic and imply no size or value. Not for quantitative shares, hierarchies, or branching flows."
+   "usageNote": "Use for four to eight peer components, pillars, capabilities, or stages radiating from one central theme: product launch readiness pillars, platform capabilities, operating model dimensions, or customer touchpoints. Equal cone lengths are schematic and imply no size or value. Not for quantitative shares, hierarchies, or branching flows.",
+   "width": 924,
+   "height": 509,
+   "bytes": 71345,
+   "sha256": "05d197b8d8b26c7d5baa24b5f4adda75863c94df906c14720e9caddfca73db82",
+   "thumbWidth": 1200,
+   "thumbHeight": 661,
+   "svg": "svg/hub-starburst-cones.svg",
+   "thumb": "thumbs/hub-starburst-cones.webp",
+   "reviewed": true
   },
   {
    "id": "hub-tapered-stem-branches",
@@ -7584,7 +7638,16 @@
     "layers"
    ],
    "description": "Thick touching isometric slabs stack from foundation to top, each set back to expose its own lit top; the layer label sits on the slab's end cap and its components are blocks cut into its front face.",
-   "usageNote": "For a technology stack, an operating model from foundations to outcomes, or a layered security or service model, where each level supports the one above and owns a few named parts. Slab size and order are schematic: they show support and membership, not measured volume, importance or call dependencies. Not for more than five layers, long descriptions or links between individual components."
+   "usageNote": "For a technology stack, an operating model from foundations to outcomes, or a layered security or service model, where each level supports the one above and owns a few named parts. Slab size and order are schematic: they show support and membership, not measured volume, importance or call dependencies. Not for more than five layers, long descriptions or links between individual components.",
+   "width": 674,
+   "height": 578,
+   "bytes": 65358,
+   "sha256": "bc149ab7814a8b6ad2dcd4bf0120113a311ed6d94b71d0321508afee5e8ac3ae",
+   "thumbWidth": 1200,
+   "thumbHeight": 1029,
+   "svg": "svg/layers-solid-slab-stack-owned-top-faces.svg",
+   "thumb": "thumbs/layers-solid-slab-stack-owned-top-faces.webp",
+   "reviewed": true
   },
   {
    "id": "layers-sphere-cutaway-shells",
@@ -8598,7 +8661,16 @@
     "tree"
    ],
    "description": "A central topic connects to icon-bearing branch cards on both sides. Each branch may connect to a measured stack of marked sub-items farther outward; curved links show association without direction or quantitative scale.",
-   "usageNote": "Use for one topic broken into two to eight branches with up to five short sub-items each, such as a brainstorm, a study outline, a feature map, or the areas of a plan. Not for ordered processes, timelines, reporting hierarchies, comparison tables, or yes/no decisions."
+   "usageNote": "Use for one topic broken into two to eight branches with up to five short sub-items each, such as a brainstorm, a study outline, a feature map, or the areas of a plan. Not for ordered processes, timelines, reporting hierarchies, comparison tables, or yes/no decisions.",
+   "width": 1110,
+   "height": 391,
+   "bytes": 62976,
+   "sha256": "00f8686623600cbe36b9068371cbb53bbb8d3889f97d829e373b58ce7a4b94f5",
+   "thumbWidth": 1200,
+   "thumbHeight": 423,
+   "svg": "svg/mind-map-two-sided-curved-links-marked-subitems.svg",
+   "thumb": "thumbs/mind-map-two-sided-curved-links-marked-subitems.webp",
+   "reviewed": true
   },
   {
    "id": "network-diagram-circular-group-arcs-weighted-chord-links",
@@ -10183,7 +10255,16 @@
     "timeline"
    ],
    "description": "A stepped pill organizer with a column of compartments per period and one tier per routine. A done compartment stands open and empty with its translucent lid upright; a missed one is shut on its pills under a rose lid; an upcoming one is shut and full under a neutral lid. Each lid carries its period's short name, each tier its routine name, and the front face the share of due compartments done, derived from the statuses.",
-   "usageNote": "Use for a week of recurring check-ins and whether each was kept: medication or supplement doses, daily workouts or practice sessions, stand-ups and check-in calls, daily backups or safety checks. Needs five to seven short period names and one to three routines, each with a done, missed or upcoming status per period. Not for amounts, durations, partial completion or more than three routines a day."
+   "usageNote": "Use for a week of recurring check-ins and whether each was kept: medication or supplement doses, daily workouts or practice sessions, stand-ups and check-in calls, daily backups or safety checks. Needs five to seven short period names and one to three routines, each with a done, missed or upcoming status per period. Not for amounts, durations, partial completion or more than three routines a day.",
+   "width": 650,
+   "height": 573,
+   "bytes": 214152,
+   "sha256": "4ac3bf429847e63de34618f1d4d4f2e84972c8458989ee5f0624a1158402b913",
+   "thumbWidth": 1200,
+   "thumbHeight": 1058,
+   "svg": "svg/progress-pill-organizer-weekly-adherence.svg",
+   "thumb": "thumbs/progress-pill-organizer-weekly-adherence.webp",
+   "reviewed": true
   },
   {
    "id": "project-critical-path-network",

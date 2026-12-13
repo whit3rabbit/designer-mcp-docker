@@ -1,0 +1,36 @@
+{
+ "id": "layers-solid-slab-stack-owned-top-faces",
+ "title": "Layers · solid isometric slab stack · labeled end caps · component blocks",
+ "description": "Thick touching isometric slabs stack from foundation to top, each set back to expose its own lit top; the layer label sits on the slab's end cap and its components are blocks cut into its front face.",
+ "usageNote": "For a technology stack, an operating model from foundations to outcomes, or a layered security or service model, where each level supports the one above and owns a few named parts. Slab size and order are schematic: they show support and membership, not measured volume, importance or call dependencies. Not for more than five layers, long descriptions or links between individual components.",
+ "categories": [
+  "layers"
+ ],
+ "width": 674,
+ "height": 578,
+ "bytes": 65358,
+ "sha256": "bc149ab7814a8b6ad2dcd4bf0120113a311ed6d94b71d0321508afee5e8ac3ae",
+ "thumbWidth": 1200,
+ "thumbHeight": 1029,
+ "upstream": {
+  "sha256": "acf599f0ebcf21fca28a22812abc6b0d39968695ff646add3bd5dd03f7b782e0",
+  "bytes": 29330,
+  "renderedAt": "2026-12-13T00:58:20.194Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:22:26.906Z",
+  "summary": "Wording was already clean and parallel, so only the automatic zinc recolour and font widening applied; audit stays at zero defects.",
+  "changes": {
+   "textLines": 0,
+   "colors": 3
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 327880,
+   "docxBytes": 271806,
+   "at": "2026-12-13T14:20:58.664Z"
+  }
+ }
+}
