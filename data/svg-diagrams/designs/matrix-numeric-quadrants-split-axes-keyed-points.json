@@ -1,0 +1,37 @@
+{
+ "id": "matrix-numeric-quadrants-split-axes-keyed-points",
+ "title": "Numeric quadrant matrix · supplied split axes · keyed points",
+ "description": "Exact numeric observations separated by two supplied dividers, with named quadrant membership in the key.",
+ "usageNote": "Use for supplied numeric axes, thresholds and quadrant meanings. Unlike the published task buckets and ordinal 3×3 draft, positions are quantitative. No inferred priority labels or median thresholds.",
+ "categories": [
+  "matrix",
+  "chart"
+ ],
+ "width": 698,
+ "height": 600,
+ "bytes": 53612,
+ "sha256": "8ba35529b0ea4a0dcf1eeb2a436477d193ed77beff65999ee572d2795168d1b7",
+ "thumbWidth": 1200,
+ "thumbHeight": 1032,
+ "upstream": {
+  "sha256": "49176882d62bce5c21404a53eafa54a11b947b16cab78efc2dc29c4f0e2e3c19",
+  "bytes": 26983,
+  "renderedAt": "2026-12-13T01:01:15.057Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:57:17.873Z",
+  "summary": "Replaced Illustrative with Example in the heading, paired each quadrant name directly with its label in the footnote, nudged the footnote up for bottom padding, and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 4,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 218384,
+   "docxBytes": 154489,
+   "at": "2026-12-13T22:56:07.872Z"
+  }
+ }
+}

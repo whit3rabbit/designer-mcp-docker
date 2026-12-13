@@ -1,0 +1,36 @@
+{
+ "id": "pie-coin-hundredths-of-one-unit",
+ "title": "Pie chart · minted coin · slices in hundredths of one unit · face value at the hub · side callouts",
+ "description": "A coin seen from above, with a reeded edge and raised rim, divided into slices that add up to its one hundred hundredths. Each slice carries its number, the hub carries the coin's face value, and callouts beside the coin name each slice.",
+ "usageNote": "Use to show where each unit of money goes or comes from, in hundredths that total 100: cents of each revenue dollar by cost line, pence of each pound of tax by service, where each budget euro is spent. It takes two to seven parts. It does not suit amounts that are not shares of one unit.",
+ "categories": [
+  "chart"
+ ],
+ "width": 636,
+ "height": 371,
+ "bytes": 62741,
+ "sha256": "87538d420f2de1a825b0aaf55795b21ee5e99b8f2dd3c7261f857215c88a3307",
+ "thumbWidth": 1200,
+ "thumbHeight": 700,
+ "upstream": {
+  "sha256": "e6403a7cf8a43b8fc0e25010e37fdbe828433e9da7f2290b1341b094ce8e65f3",
+  "bytes": 30209,
+  "renderedAt": "2026-12-13T01:03:05.278Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:56:55.677Z",
+  "summary": "Reworded subtitle to start with Example and tighten phrasing, moved greys onto the zinc ramp, and kept the blue value scale intact.",
+  "changes": {
+   "textLines": 1,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 258845,
+   "docxBytes": 212381,
+   "at": "2026-12-13T22:56:03.385Z"
+  }
+ }
+}

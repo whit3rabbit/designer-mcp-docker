@@ -1,0 +1,36 @@
+{
+ "id": "pie-isometric-lifted-wedge-strata",
+ "title": "Pie chart · isometric disc · one wedge drawn out and raised · breakdown strata on its wall · side callouts",
+ "description": "A pie as a low projected disc with one wedge drawn out toward the viewer and raised into a column. The column is cut into layers, one per sub-part of that wedge, each as thick as its share of the wedge, and callouts name every slice and layer.",
+ "usageNote": "Use for three to six parts of one whole when one part needs its own breakdown into two to five sub-parts: revenue by region with one region by country, hours by team with one team by task, spend by category with one category by line. The broken-out part is between 10% and 45% of the whole.",
+ "categories": [
+  "chart"
+ ],
+ "width": 686,
+ "height": 443,
+ "bytes": 103359,
+ "sha256": "f727f0ce90f73c8e4168d49d17cf770390e0ee8685a4fb2333cfb2a3e1cb7c3b",
+ "thumbWidth": 1200,
+ "thumbHeight": 775,
+ "upstream": {
+  "sha256": "689e216e179fa88bd0a55f3a36b781cbcddfe7234e7151240bfb4a5ce27eefa1",
+  "bytes": 74449,
+  "renderedAt": "2026-12-13T01:03:07.542Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:57:23.231Z",
+  "summary": "Changed the subtitle to start with Example, moved greys onto the zinc ramp, and aligned near-miss accent blue #245cd6 to #1d4ed8.",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 270781,
+   "docxBytes": 219602,
+   "at": "2026-12-13T22:56:10.558Z"
+  }
+ }
+}

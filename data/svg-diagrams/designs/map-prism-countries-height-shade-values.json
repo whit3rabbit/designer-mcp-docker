@@ -1,0 +1,37 @@
+{
+ "id": "map-prism-countries-height-shade-values",
+ "title": "Prism map · focused region seen from the south · countries raised to their values · shaded tops · direct labels",
+ "description": "A map framed on the supplied countries and tilted away from the viewer, where each supplied country is a solid raised straight up from its own outline to a height proportional to its value, its top shaded on the same sequential ramp and its south-facing walls in shadow. Neighboring countries without a value lie flat as context. Each raised country is named beside a dot on its top with its value, and a key gives the ramp's two ends.",
+ "usageNote": "Use for one amount in each of two to twelve neighboring countries, when the differences should be seen at a glance on a slide: sales, users, capacity or spending by country in Europe, Southeast Asia, South America or any one region. Not for countries scattered across continents, US states, exact cities (use a point map), rates where a tall block would mislead, or more than twelve countries.",
+ "categories": [
+  "map",
+  "chart"
+ ],
+ "width": 708,
+ "height": 695,
+ "bytes": 74175,
+ "sha256": "aa180f0fcbe2e78ecf4439ffc0db851ea2ff0063c586411e7b03448d3600ed1d",
+ "thumbWidth": 1200,
+ "thumbHeight": 1178,
+ "upstream": {
+  "sha256": "9d2b140c4711df2cc517ccc6a11604be801409e2eb4d6e26d2929516f94b0e51",
+  "bytes": 45589,
+  "renderedAt": "2026-12-13T00:59:20.759Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:57:56.244Z",
+  "summary": "Capitalized Western Europe in the heading, rephrased the subtitle to start with Example, and moved neutrals onto the zinc ramp.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 353862,
+   "docxBytes": 296197,
+   "at": "2026-12-13T22:55:17.240Z"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "process-holding-stack-runway",
+ "title": "Process · stacked isometric holding racetracks, one queued item per altitude level · plane silhouettes with one trail tile per unit waited · runway below with its throughput and the item landing now",
+ "description": "Two to six oval racetrack rings with real thickness hang one above another on a mast over a ground beacon, one ring per queued item, the lowest holding the item served next. A plane silhouette flies at the same point of every ring, trailed by one tile per whole unit of time it has waited; a numbered label beside each ring gives the item and its wait. A dashed descent leads from the lowest plane to a projected runway slab with threshold and centerline markings, where an optional plane is touching down. The runway's name, its throughput as written and the item landing now sit below it.",
+ "usageNote": "Use for a queue of items waiting on one constrained resource that takes them one at a time: projects waiting for an architecture review board, features waiting for a launch slot, requests waiting on a data team, patients waiting for a theatre slot. The altitude order is the queue order and the trail tiles count the wait exactly; equal spacing between rings shows order only. Not for several parallel resources, for priorities without an order, or for waits above 24 units.",
+ "categories": [
+  "process",
+  "chart"
+ ],
+ "width": 542,
+ "height": 643,
+ "bytes": 226361,
+ "sha256": "8f493efdd7005ba709d0ee8b06576ae4122dc1fbcd780aeb01670159bcc81a0f",
+ "thumbWidth": 1200,
+ "thumbHeight": 1424,
+ "upstream": {
+  "sha256": "c8757fe1076728dc1213fde2069158a3516e7a712dca14f73ffe92c84a0e8e99",
+  "bytes": 197407,
+  "renderedAt": "2026-12-13T01:06:08.025Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:58:01.257Z",
+  "summary": "Rebalanced the heading wrap so no line ends on an orphaned word and reworded the subtitle to lead with Example; colours kept as the audit was clean and the blue ramp is data.",
+  "changes": {
+   "textLines": 3,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 380778,
+   "docxBytes": 325973,
+   "at": "2026-12-13T22:56:30.083Z"
+  }
+ }
+}
