@@ -1,0 +1,37 @@
+{
+ "id": "framework-quarter-ring-opposed-group-brackets",
+ "title": "Framework · quarter ring · opposed group brackets",
+ "description": "Four integrated quarter-ring fields retain two exact group memberships, keyed by opposed spanning brackets around one shared subject.",
+ "usageNote": "Offer design with demand and delivery; Programme inputs and outcomes; Partnership contribution and support. Categorical grouping, not a measured pie.",
+ "categories": [
+  "framework",
+  "hub-and-spoke"
+ ],
+ "width": 731,
+ "height": 557,
+ "bytes": 50213,
+ "sha256": "da8b027ab5d0942845fd9f0715042219a0e28c3148bb2fc2759050b16c2c56ed",
+ "thumbWidth": 1200,
+ "thumbHeight": 915,
+ "upstream": {
+  "sha256": "1e7c726d3bb90ad89a0b4b180634a611f9848305b5c824c38770904e465c57bc",
+  "bytes": 13609,
+  "renderedAt": "2026-12-13T00:53:41.865Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:09:15.202Z",
+  "summary": "Aligned near-miss accent blue #184099 to #1e40af, mapped greys to zinc, and widened the embedded font.",
+  "changes": {
+   "textLines": 0,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 205261,
+   "docxBytes": 150049,
+   "at": "2026-12-13T21:08:23.046Z"
+  }
+ }
+}

@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 111
+   "baked": 112
   },
   {
    "id": "table",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 92
+   "baked": 97
   },
   {
    "id": "funnel",
@@ -54,13 +54,13 @@
    "id": "flowchart",
    "title": "Flowchart",
    "total": 11,
-   "baked": 9
+   "baked": 10
   },
   {
    "id": "architecture",
    "title": "Architecture",
    "total": 40,
-   "baked": 33
+   "baked": 34
   },
   {
    "id": "org-chart",
@@ -114,19 +114,19 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 35
+   "baked": 36
   },
   {
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 22
+   "baked": 23
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 88
+   "baked": 90
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 89
+   "baked": 91
   }
  ],
  "total": 1073,
- "baked": 561,
+ "baked": 570,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -2351,7 +2351,16 @@
     "comparison"
    ],
    "description": "Each tray holds one visible sheet per waiting item, on the same pitch in every tray.",
-   "usageNote": "Use for three to five queues of production proofs, approval requests, or other waiting items. Each queue can show zero to twelve items."
+   "usageNote": "Use for three to five queues of production proofs, approval requests, or other waiting items. Each queue can show zero to twelve items.",
+   "width": 496,
+   "height": 307,
+   "bytes": 50720,
+   "sha256": "67eea2f2fb8f4fd44f6b5529048220ec0f76c26a11f93ffb7a2ef6c991ee4a0b",
+   "thumbWidth": 1200,
+   "thumbHeight": 743,
+   "svg": "svg/chart-inbox-trays.svg",
+   "thumb": "thumbs/chart-inbox-trays.webp",
+   "reviewed": true
   },
   {
    "id": "chart-intervention-comparator-gap",
@@ -2380,7 +2389,16 @@
     "stats"
    ],
    "description": "On-hand stock derived from an opening balance, per-period demand and supplied order receipts, drawn as one projected solid whose front face is the exact sawtooth profile, with lit top strips per period and a shaded end face, standing on a floor plinth. Safety stock is a translucent slab through the solid; the reorder point is a dashed datum wrapping the end face. Orders are marked on the profile and bracketed from order to receipt under the period axis, receipts are labelled at each jump, and stockout spans are shaded on the floor with the derived unmet demand.",
-   "usageNote": "Use for a stock that is drawn down by demand and replenished by discrete deliveries over equal periods: retail or warehouse SKUs, spare parts, raw materials, blood or vaccine supplies, cash floats refilled by transfers. Demand is consumed evenly within each period, receipts arrive at the start of their period, and demand that finds no stock is unmet and not carried forward. Not for a policy model without actual data, for several items at once, or for backordered demand."
+   "usageNote": "Use for a stock that is drawn down by demand and replenished by discrete deliveries over equal periods: retail or warehouse SKUs, spare parts, raw materials, blood or vaccine supplies, cash floats refilled by transfers. Demand is consumed evenly within each period, receipts arrive at the start of their period, and demand that finds no stock is unmet and not carried forward. Not for a policy model without actual data, for several items at once, or for backordered demand.",
+   "width": 966,
+   "height": 523,
+   "bytes": 76380,
+   "sha256": "c9770fd938e92fb8d511af490a2fcff5a130c4dca5b1b4270fed41c67ceb13e7",
+   "thumbWidth": 1200,
+   "thumbHeight": 650,
+   "svg": "svg/chart-inventory-sawtooth-solid.svg",
+   "thumb": "thumbs/chart-inventory-sawtooth-solid.webp",
+   "reviewed": true
   },
   {
    "id": "chart-investment-voronoi-portfolio",
@@ -7495,7 +7513,16 @@
     "framework"
    ],
    "description": "Equal peer contribution lobes meet at one shared subject, retaining short descriptions inside each full lobe.",
-   "usageNote": "Use for service contributions, shared programme principles or brand promises. Petals are peer fields with no cycle, chronology, parent-child hierarchy or measured share."
+   "usageNote": "Use for service contributions, shared programme principles or brand promises. Petals are peer fields with no cycle, chronology, parent-child hierarchy or measured share.",
+   "width": 462,
+   "height": 538,
+   "bytes": 49411,
+   "sha256": "bec5707a500d98ada4429210c59b88ed4eb4a07d8bb27682b8248a234e3177b7",
+   "thumbWidth": 1200,
+   "thumbHeight": 1397,
+   "svg": "svg/framework-petal-lobes-owned-note-fields.svg",
+   "thumb": "thumbs/framework-petal-lobes-owned-note-fields.webp",
+   "reviewed": true
   },
   {
    "id": "framework-pillars-roof-foundation-icon-points",
@@ -7561,7 +7588,16 @@
     "hub-and-spoke"
    ],
    "description": "Four integrated quarter-ring fields retain two exact group memberships, keyed by opposed spanning brackets around one shared subject.",
-   "usageNote": "Offer design with demand and delivery; Programme inputs and outcomes; Partnership contribution and support. Categorical grouping, not a measured pie."
+   "usageNote": "Offer design with demand and delivery; Programme inputs and outcomes; Partnership contribution and support. Categorical grouping, not a measured pie.",
+   "width": 731,
+   "height": 557,
+   "bytes": 50213,
+   "sha256": "da8b027ab5d0942845fd9f0715042219a0e28c3148bb2fc2759050b16c2c56ed",
+   "thumbWidth": 1200,
+   "thumbHeight": 915,
+   "svg": "svg/framework-quarter-ring-opposed-group-brackets.svg",
+   "thumb": "thumbs/framework-quarter-ring-opposed-group-brackets.webp",
+   "reviewed": true
   },
   {
    "id": "framework-quartered-shield-plates",
@@ -12151,7 +12187,16 @@
     "process"
    ],
    "description": "One thick ribbon of real material in projected depth: its lit face sweeps back from a smooth front edge that dips into a curve and climbs steeply into an extruded arrowhead, with a front lip showing its thickness. The ribbon is cut into one piece per step, numbered on its face and shaded on a one-hue ramp from faint to deep, each cut showing its end where it faces the viewer. Each step's icon badge sits above its piece and its title and description below.",
-   "usageNote": "Use for three to seven ordered steps that build toward an outcome: customer onboarding journeys, product launch plans, hiring pipelines, transformation programmes, sales cycles. Equal pieces and the dip and climb show order only, never duration, effort or growth figures. Not for cycles, branching processes, dated timelines or quantitative trends."
+   "usageNote": "Use for three to seven ordered steps that build toward an outcome: customer onboarding journeys, product launch plans, hiring pipelines, transformation programmes, sales cycles. Equal pieces and the dip and climb show order only, never duration, effort or growth figures. Not for cycles, branching processes, dated timelines or quantitative trends.",
+   "width": 1012,
+   "height": 585,
+   "bytes": 164233,
+   "sha256": "e9fc3b6c961fd2da2cdc36dec41850742203a84326205ee766b57fc04199d457",
+   "thumbWidth": 1200,
+   "thumbHeight": 694,
+   "svg": "svg/process-extruded-rising-arrow.svg",
+   "thumb": "thumbs/process-extruded-rising-arrow.webp",
+   "reviewed": true
   },
   {
    "id": "process-falling-domino-slabs",
@@ -12209,7 +12254,16 @@
     "process"
    ],
    "description": "Four to seven boards of one folding screen standing on the floor in a projected view, folding alternately toward and away from the viewer so they take the light in turn: boards facing left are lit, boards facing right in shade, each with real thickness, a lit top edge and a contact shadow following the zigzag base. One coloured strip stands proud of the boards at a constant height and wraps across every fold, changing colour at each crease and shading with its board. Each strip panel holds the step number and title, the board above it the step's icon and the board below it the description, all upright and measured to the foreshortened board width.",
-   "usageNote": "Use for four to seven sequential steps read left to right: delivery methodologies, onboarding sequences, phased rollouts, sales or hiring pipelines, customer journeys, manufacturing stages. Not for cycles, branching flows, dated timelines, quantities, or more than seven steps."
+   "usageNote": "Use for four to seven sequential steps read left to right: delivery methodologies, onboarding sequences, phased rollouts, sales or hiring pipelines, customer journeys, manufacturing stages. Not for cycles, branching flows, dated timelines, quantities, or more than seven steps.",
+   "width": 1012,
+   "height": 523,
+   "bytes": 79782,
+   "sha256": "a05c7cc71ef3ec709cff411efd011c36288b59bfd8706117ae6792e16e16d03a",
+   "thumbWidth": 1200,
+   "thumbHeight": 620,
+   "svg": "svg/process-folded-strip-columns.svg",
+   "thumb": "thumbs/process-folded-strip-columns.webp",
+   "reviewed": true
   },
   {
    "id": "process-gear-train-broken-stage-fragments",
@@ -12219,7 +12273,16 @@
     "flowchart"
    ],
    "description": "Three to five equal solid gears with involute teeth and hub collars mesh in one row, one gear per stage in order. One stage is broken: its axle stands empty, leaving a gap in the train, and its gear lies shattered into four fragments on the floor in front, with the failure reason beneath them. Each gear's numbered title and description stand above it.",
-   "usageNote": "Use for three to five stages that work as one linked mechanism where a single stage failed: an incident post-mortem, a supply chain break, a stalled approval chain, a broken onboarding funnel step or a failed release pipeline. Equal gears show order only, never load, capacity or duration. Not for processes without a failure, several failures, quantities or branching flows."
+   "usageNote": "Use for three to five stages that work as one linked mechanism where a single stage failed: an incident post-mortem, a supply chain break, a stalled approval chain, a broken onboarding funnel step or a failed release pipeline. Equal gears show order only, never load, capacity or duration. Not for processes without a failure, several failures, quantities or branching flows.",
+   "width": 900,
+   "height": 577,
+   "bytes": 306154,
+   "sha256": "df5d1efa0d6be652ce8319a3fb4ed7bd24cae4ea6587ca14f49da254d3572caa",
+   "thumbWidth": 1200,
+   "thumbHeight": 769,
+   "svg": "svg/process-gear-train-broken-stage-fragments.svg",
+   "thumb": "thumbs/process-gear-train-broken-stage-fragments.webp",
+   "reviewed": true
   },
   {
    "id": "process-handoff-seams-falling-unit-cubes",
@@ -12270,7 +12333,16 @@
     "architecture"
    ],
    "description": "A central process or transformation panel flanked by grouped input resources on the left and output results on the right, connected by collective flow arrows.",
-   "usageNote": "Suits showing how inputs (raw materials, data, requests, ingredients, or factors) are transformed by a central process, engine, or system into outputs (products, insights, deliverables, or results). Does not suit multi-step sequential step chains, paired before/after lists, or item-to-item causal networks."
+   "usageNote": "Suits showing how inputs (raw materials, data, requests, ingredients, or factors) are transformed by a central process, engine, or system into outputs (products, insights, deliverables, or results). Does not suit multi-step sequential step chains, paired before/after lists, or item-to-item causal networks.",
+   "width": 1114,
+   "height": 467,
+   "bytes": 57245,
+   "sha256": "2276228f6cd91bd502d2912b606f354472c49bb2f3976f4474aaafc402c8290c",
+   "thumbWidth": 1200,
+   "thumbHeight": 503,
+   "svg": "svg/process-input-output-center-transformation.svg",
+   "thumb": "thumbs/process-input-output-center-transformation.webp",
+   "reviewed": true
   },
   {
    "id": "process-interlaced-chevron-frames",
@@ -12325,7 +12397,16 @@
     "process"
    ],
    "description": "Three to five true 30-degree isometric 3D square pedestal blocks aligned in a horizontal row, each with three lit faces, floor cast and contact shadows, an isometric-projected step numeral on its diamond top face, and a vertical tinted gradient light column rising above it to frame an icon badge, title, and concise description.",
-   "usageNote": "Use for a three-to-five step sequential process, blueprint, or phased rollout where each stage stands on its own architectural milestone pedestal (optionally scaling pedestal heights proportionally to numeric values). Not for branching workflows, cycles, or dense text tables."
+   "usageNote": "Use for a three-to-five step sequential process, blueprint, or phased rollout where each stage stands on its own architectural milestone pedestal (optionally scaling pedestal heights proportionally to numeric values). Not for branching workflows, cycles, or dense text tables.",
+   "width": 908,
+   "height": 423,
+   "bytes": 77663,
+   "sha256": "7bd0519bd5147f6e54cbfa018251c68ffd7eb99a0c721a1d13b66c5074a6c89a",
+   "thumbWidth": 1200,
+   "thumbHeight": 559,
+   "svg": "svg/process-isometric-pedestal-columns.svg",
+   "thumb": "thumbs/process-isometric-pedestal-columns.webp",
+   "reviewed": true
   },
   {
    "id": "process-isometric-spiral-wall-rising-segments",

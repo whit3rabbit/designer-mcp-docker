@@ -1,0 +1,37 @@
+{
+ "id": "process-gear-train-broken-stage-fragments",
+ "title": "Process · meshed solid gear train in a row · one broken stage shattered into fallen fragments below its empty axle · stage titles above each gear",
+ "description": "Three to five equal solid gears with involute teeth and hub collars mesh in one row, one gear per stage in order. One stage is broken: its axle stands empty, leaving a gap in the train, and its gear lies shattered into four fragments on the floor in front, with the failure reason beneath them. Each gear's numbered title and description stand above it.",
+ "usageNote": "Use for three to five stages that work as one linked mechanism where a single stage failed: an incident post-mortem, a supply chain break, a stalled approval chain, a broken onboarding funnel step or a failed release pipeline. Equal gears show order only, never load, capacity or duration. Not for processes without a failure, several failures, quantities or branching flows.",
+ "categories": [
+  "process",
+  "flowchart"
+ ],
+ "width": 900,
+ "height": 577,
+ "bytes": 306154,
+ "sha256": "df5d1efa0d6be652ce8319a3fb4ed7bd24cae4ea6587ca14f49da254d3572caa",
+ "thumbWidth": 1200,
+ "thumbHeight": 769,
+ "upstream": {
+  "sha256": "2a401bd3d06ecb9306d9cef88502b449917fe0dc436da31cac3a5d3da5d1f5b8",
+  "bytes": 275069,
+  "renderedAt": "2026-12-13T01:05:33.754Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:09:11.757Z",
+  "summary": "Rewrapped three stage descriptions to eliminate orphaned final words, added the missing article in Canary rollout, and moved neutral greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 9,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 309058,
+   "docxBytes": 251581,
+   "at": "2026-12-13T21:07:31.655Z"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "chart-inventory-sawtooth-solid",
+ "title": "Inventory sawtooth · extruded on-hand solid on an exact period axis · translucent safety-stock slab · reorder datum · order-to-receipt brackets · stockout floor",
+ "description": "On-hand stock derived from an opening balance, per-period demand and supplied order receipts, drawn as one projected solid whose front face is the exact sawtooth profile, with lit top strips per period and a shaded end face, standing on a floor plinth. Safety stock is a translucent slab through the solid; the reorder point is a dashed datum wrapping the end face. Orders are marked on the profile and bracketed from order to receipt under the period axis, receipts are labelled at each jump, and stockout spans are shaded on the floor with the derived unmet demand.",
+ "usageNote": "Use for a stock that is drawn down by demand and replenished by discrete deliveries over equal periods: retail or warehouse SKUs, spare parts, raw materials, blood or vaccine supplies, cash floats refilled by transfers. Demand is consumed evenly within each period, receipts arrive at the start of their period, and demand that finds no stock is unmet and not carried forward. Not for a policy model without actual data, for several items at once, or for backordered demand.",
+ "categories": [
+  "chart",
+  "stats"
+ ],
+ "width": 966,
+ "height": 523,
+ "bytes": 76380,
+ "sha256": "c9770fd938e92fb8d511af490a2fcff5a130c4dca5b1b4270fed41c67ceb13e7",
+ "thumbWidth": 1200,
+ "thumbHeight": 650,
+ "upstream": {
+  "sha256": "e4f6e11179a77ef4b9186df46a0d9313e619cfe12e459158a21f16814500ae4a",
+  "bytes": 46976,
+  "renderedAt": "2026-12-13T00:43:40.077Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:09:11.137Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, moved greys onto the zinc ramp, and snapped near-miss accent blues (#245cd6, #184099) to #1d4ed8 and #1e40af.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 244858,
+   "docxBytes": 183871,
+   "at": "2026-12-13T21:08:04.168Z"
+  }
+ }
+}

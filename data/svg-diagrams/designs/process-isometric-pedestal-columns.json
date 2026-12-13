@@ -1,0 +1,36 @@
+{
+ "id": "process-isometric-pedestal-columns",
+ "title": "Process · isometric 3D pedestal columns · projected top numerals · tinted light risers",
+ "description": "Three to five true 30-degree isometric 3D square pedestal blocks aligned in a horizontal row, each with three lit faces, floor cast and contact shadows, an isometric-projected step numeral on its diamond top face, and a vertical tinted gradient light column rising above it to frame an icon badge, title, and concise description.",
+ "usageNote": "Use for a three-to-five step sequential process, blueprint, or phased rollout where each stage stands on its own architectural milestone pedestal (optionally scaling pedestal heights proportionally to numeric values). Not for branching workflows, cycles, or dense text tables.",
+ "categories": [
+  "process"
+ ],
+ "width": 908,
+ "height": 423,
+ "bytes": 77663,
+ "sha256": "7bd0519bd5147f6e54cbfa018251c68ffd7eb99a0c721a1d13b66c5074a6c89a",
+ "thumbWidth": 1200,
+ "thumbHeight": 559,
+ "upstream": {
+  "sha256": "4eeed3c9d33fea1a1dab857a9a84abf7367ddfa0f9353307350d96677d1ccdb4",
+  "bytes": 44993,
+  "renderedAt": "2026-12-13T01:06:15.445Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:09:19.593Z",
+  "summary": "Reworded the subtitle to begin with Example, balanced the three-line step descriptions to remove single-word orphans, and moved neutral greys onto the zinc ramp while preserving the 23-step blue scale.",
+  "changes": {
+   "textLines": 10,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 312984,
+   "docxBytes": 255483,
+   "at": "2026-12-13T21:07:41.853Z"
+  }
+ }
+}
