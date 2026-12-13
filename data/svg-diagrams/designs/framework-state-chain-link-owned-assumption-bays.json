@@ -1,0 +1,37 @@
+{
+ "id": "framework-state-chain-link-owned-assumption-bays",
+ "title": "Framework · ordered state chain · link-owned assumption bays",
+ "description": "One continuous band keeps two to four states in supplied order. Routed adjacent transitions each own a measured assumption bay directly beneath their link interval, with a raised attachment and clear leader retaining exact transition ownership.",
+ "usageNote": "For theories of change, product or growth hypotheses, onboarding and engagement plans, policy or programme logic and process improvement proposals that explain which supplied assumption must hold for each step from one state to the next. Two to four exact states form one ordered chain; every adjacent pair has one explicitly supplied assumption. Links express proposed logic rather than proven causality, observed outcomes, probabilities, timing or approval gates. Not for peer reasons supporting one claim, independent assumption lists, branching causal networks or guaranteed results.",
+ "categories": [
+  "framework",
+  "process"
+ ],
+ "width": 776,
+ "height": 379,
+ "bytes": 52647,
+ "sha256": "bbfbd8f6f153f275ceebf0861888f948399bb333039d9500306e9bcefd1acce6",
+ "thumbWidth": 1200,
+ "thumbHeight": 586,
+ "upstream": {
+  "sha256": "291301a5c9caebcfb6c504608ff81db8b8fc7fe4fe4c3148de7a03d9feea4236",
+  "bytes": 16700,
+  "renderedAt": "2026-12-13T00:54:31.683Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:23:08.580Z",
+  "summary": "Replaced the illustrative subtitle with Example wording, aligned state labels into parallel balanced lines, trimmed redundant wording, moved the blue band to #dbeafe, and darkened state body text to #52525b for contrast.",
+  "changes": {
+   "textLines": 11,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 187299,
+   "docxBytes": 128228,
+   "at": "2026-12-13T21:21:07.796Z"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "chart-isometric-mirrored-lying-bars-label-spine-exact-lengths",
+ "title": "Mirrored bar chart · isometric bars lying on a plinth in opposite directions · category names on a central spine · one shared length scale · exact values at bar ends",
+ "description": "Three to seven category rows cross a long low spine standing on a projected plinth, each name upright on the spine's front face. Every row has two equal-section bars lying flat along one floor axis: the first side's toward the viewer, the second side's away on a deck raised so its bar tops meet the spine's top. Both sides share one zero-based length scale, with the exact value beyond each bar's end and a dotted heading pill per side along the plinth's back edge.",
+ "usageNote": "Use to compare two nonnegative series of one unit category by category, such as this year against last year by product, two regions by sales channel, two customer segments by survey answer or two teams by ticket type, when a solid presentation look suits the slide. Not for signed changes, more than two sides, mixed units, shares of one whole, long category names or precise reading against gridlines.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 850,
+ "height": 647,
+ "bytes": 101605,
+ "sha256": "8810a9034bac7386a047726c32514205a3da4216a679e4b64e9d7b0f86a1c4a5",
+ "thumbWidth": 1200,
+ "thumbHeight": 913,
+ "upstream": {
+  "sha256": "8eb50590c59bec405cb510751e8f6c28d7762c71e401dbfd980624483c66f44e",
+  "bytes": 71367,
+  "renderedAt": "2026-12-13T00:44:13.014Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:24:28.538Z",
+  "summary": "Clarified the subtitle to note the regional comparison, moved the North America pill accent blue from #184099 to #1e40af, and applied automatic zinc greys and font widening.",
+  "changes": {
+   "textLines": 1,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 341654,
+   "docxBytes": 277313,
+   "at": "2026-12-13T21:19:51.514Z"
+  }
+ }
+}

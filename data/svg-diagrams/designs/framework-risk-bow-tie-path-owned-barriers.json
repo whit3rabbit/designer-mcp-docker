@@ -1,0 +1,37 @@
+{
+ "id": "framework-risk-bow-tie-path-owned-barriers",
+ "title": "Risk bow-tie · distinct hazard and event · path-owned barriers",
+ "description": "An explicit hazard sits above its distinct loss-of-control event. Threat paths converge from the left through their prevention controls; consequence paths diverge right through their recovery controls, preserving exact path ownership.",
+ "usageNote": "For a compact qualitative bow-tie discussion of operational risks such as event crowding, supply interruption or missed service commitments. Distinguishes hazard, loss of control and potential outcomes. Shows supplied proposed controls without inferring effectiveness, probability, severity or approval. Not an acquisition/growth bow-tie or risk-score matrix.",
+ "categories": [
+  "framework",
+  "flowchart"
+ ],
+ "width": 856,
+ "height": 449,
+ "bytes": 54527,
+ "sha256": "5da907827f7035b594f94439abb5aff9011648c7079d11f7b0a00a6ef01eb810",
+ "thumbWidth": 1200,
+ "thumbHeight": 629,
+ "upstream": {
+  "sha256": "ac2014bd71e277b589a90012ae3b73d89b76b12db9214499359755ac528a1125",
+  "bytes": 21833,
+  "renderedAt": "2026-12-13T00:54:19.580Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:24:06.892Z",
+  "summary": "Reworded the subtitle to start with Example and balanced the rewrapped control labels; greys moved to the zinc ramp, with the connector fill kept one step light so the arrowheads read.",
+  "changes": {
+   "textLines": 7,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 247138,
+   "docxBytes": 191040,
+   "at": "2026-12-13T21:19:34.541Z"
+  }
+ }
+}

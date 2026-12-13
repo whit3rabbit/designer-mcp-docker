@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 119
+   "baked": 122
   },
   {
    "id": "table",
@@ -36,13 +36,13 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 116
+   "baked": 119
   },
   {
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 33
+   "baked": 34
   },
   {
    "id": "cycle",
@@ -54,7 +54,7 @@
    "id": "flowchart",
    "title": "Flowchart",
    "total": 11,
-   "baked": 10
+   "baked": 11
   },
   {
    "id": "architecture",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 103
+   "baked": 107
   },
   {
    "id": "map",
@@ -138,7 +138,7 @@
    "id": "list",
    "title": "List",
    "total": 32,
-   "baked": 28
+   "baked": 29
   },
   {
    "id": "cards",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 106
+   "baked": 109
   }
  ],
  "total": 1073,
- "baked": 615,
+ "baked": 624,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -2491,7 +2491,16 @@
     "comparison"
    ],
    "description": "Two numeric scales position the visible roof centers of shallow solid discs on a fitted gridded plinth. Their top areas encode a third supplied amount, direct callouts retain exact metrics, and one reference disc identifies the size scale.",
-   "usageNote": "Use for acquisition channels by cost and conversion with spend, stores by traffic and sales with staffing, or products by growth and margin with revenue. Disc thickness is uniform and carries no data. Zero sizes retain their numeric position as open markers. Coordinates and areas are exact; overlapping observations that cannot fit remain explicit layout failures. Not for categorical quadrants, inferred priorities, trends or mixed size units."
+   "usageNote": "Use for acquisition channels by cost and conversion with spend, stores by traffic and sales with staffing, or products by growth and margin with revenue. Disc thickness is uniform and carries no data. Zero sizes retain their numeric position as open markers. Coordinates and areas are exact; overlapping observations that cannot fit remain explicit layout failures. Not for categorical quadrants, inferred priorities, trends or mixed size units.",
+   "width": 636,
+   "height": 597,
+   "bytes": 122231,
+   "sha256": "adb10556d80c3a9e5de83e8cb666b53e985c98cd95a99ae759209571b6d90253",
+   "thumbWidth": 1200,
+   "thumbHeight": 1126,
+   "svg": "svg/chart-isometric-bubble-floor-numeric-positions-area-discs.svg",
+   "thumb": "thumbs/chart-isometric-bubble-floor-numeric-positions-area-discs.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-chip-stacks-bet-zones",
@@ -2595,7 +2604,16 @@
     "comparison"
    ],
    "description": "Two or three projected solid pies side by side, one per period in time order, standing on a shared front line. Each pie's top area is exactly proportional to its supplied whole, so the radius scales with the square root. The singled-out part is a wedge pulled out toward the viewer in the accent color, its angle exactly the supplied percentage share; the rest of the pie stays neutral. Under each pie sit the period, the whole and the part's share with its derived absolute amount, and an arrow between neighbouring periods carries the derived change in that amount.",
-   "usageNote": "Use when a part's share of a growing or shrinking whole needs to be read as an absolute amount: market share against market size, a region's slice of a growing tax base, a partner's revenue split as the program grows, a product's slice of a category over years. Every whole shares one unit and the smallest is at least 15% of the largest; shares run from 1% to 60%. Not for more than three periods, several parts per period, or wholes in different units."
+   "usageNote": "Use when a part's share of a growing or shrinking whole needs to be read as an absolute amount: market share against market size, a region's slice of a growing tax base, a partner's revenue split as the program grows, a product's slice of a category over years. Every whole shares one unit and the smallest is at least 15% of the largest; shares run from 1% to 60%. Not for more than three periods, several parts per period, or wholes in different units.",
+   "width": 924,
+   "height": 463,
+   "bytes": 118396,
+   "sha256": "fb5d7d03f1fcf415224e0278da35dacaae235e4b55b6d241af498b6393c7f455",
+   "thumbWidth": 1200,
+   "thumbHeight": 601,
+   "svg": "svg/chart-isometric-growing-pies-lifted-share-wedge.svg",
+   "thumb": "thumbs/chart-isometric-growing-pies-lifted-share-wedge.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-histogram-touching-interval-steps",
@@ -2604,7 +2622,16 @@
     "chart"
    ],
    "description": "Contiguous equal-width numeric bins form one dominant stepped solid, with a continuous front face, shared depth and exact count heights. Supplied boundaries run along the common zero edge and counts remain directly visible.",
-   "usageNote": "Use for supplied fulfillment-time, order-value or employee-tenure distributions with contiguous equal-width intervals and nonnegative whole counts. The front top edge reads count height from zero; depth carries no data. Keep empty bins and all-zero distributions empty. Not for unequal intervals, inferred samples, rebinned data or inferred endpoint inclusion."
+   "usageNote": "Use for supplied fulfillment-time, order-value or employee-tenure distributions with contiguous equal-width intervals and nonnegative whole counts. The front top edge reads count height from zero; depth carries no data. Keep empty bins and all-zero distributions empty. Not for unequal intervals, inferred samples, rebinned data or inferred endpoint inclusion.",
+   "width": 508,
+   "height": 453,
+   "bytes": 61064,
+   "sha256": "4482b8a433a841000fafef8e163718d7c3401637495cf9225b9778839a16458f",
+   "thumbWidth": 1200,
+   "thumbHeight": 1070,
+   "svg": "svg/chart-isometric-histogram-touching-interval-steps.svg",
+   "thumb": "thumbs/chart-isometric-histogram-touching-interval-steps.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-hundred-percent-bars-shared-share-ruler",
@@ -2651,7 +2678,16 @@
     "comparison"
    ],
    "description": "Three to seven category rows cross a long low spine standing on a projected plinth, each name upright on the spine's front face. Every row has two equal-section bars lying flat along one floor axis: the first side's toward the viewer, the second side's away on a deck raised so its bar tops meet the spine's top. Both sides share one zero-based length scale, with the exact value beyond each bar's end and a dotted heading pill per side along the plinth's back edge.",
-   "usageNote": "Use to compare two nonnegative series of one unit category by category, such as this year against last year by product, two regions by sales channel, two customer segments by survey answer or two teams by ticket type, when a solid presentation look suits the slide. Not for signed changes, more than two sides, mixed units, shares of one whole, long category names or precise reading against gridlines."
+   "usageNote": "Use to compare two nonnegative series of one unit category by category, such as this year against last year by product, two regions by sales channel, two customer segments by survey answer or two teams by ticket type, when a solid presentation look suits the slide. Not for signed changes, more than two sides, mixed units, shares of one whole, long category names or precise reading against gridlines.",
+   "width": 850,
+   "height": 647,
+   "bytes": 101605,
+   "sha256": "8810a9034bac7386a047726c32514205a3da4216a679e4b64e9d7b0f86a1c4a5",
+   "thumbWidth": 1200,
+   "thumbHeight": 913,
+   "svg": "svg/chart-isometric-mirrored-lying-bars-label-spine-exact-lengths.svg",
+   "thumb": "thumbs/chart-isometric-mirrored-lying-bars-label-spine-exact-lengths.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-plate-weights-centroid-drift",
@@ -7863,7 +7899,16 @@
     "flowchart"
    ],
    "description": "An explicit hazard sits above its distinct loss-of-control event. Threat paths converge from the left through their prevention controls; consequence paths diverge right through their recovery controls, preserving exact path ownership.",
-   "usageNote": "For a compact qualitative bow-tie discussion of operational risks such as event crowding, supply interruption or missed service commitments. Distinguishes hazard, loss of control and potential outcomes. Shows supplied proposed controls without inferring effectiveness, probability, severity or approval. Not an acquisition/growth bow-tie or risk-score matrix."
+   "usageNote": "For a compact qualitative bow-tie discussion of operational risks such as event crowding, supply interruption or missed service commitments. Distinguishes hazard, loss of control and potential outcomes. Shows supplied proposed controls without inferring effectiveness, probability, severity or approval. Not an acquisition/growth bow-tie or risk-score matrix.",
+   "width": 856,
+   "height": 449,
+   "bytes": 54527,
+   "sha256": "5da907827f7035b594f94439abb5aff9011648c7079d11f7b0a00a6ef01eb810",
+   "thumbWidth": 1200,
+   "thumbHeight": 629,
+   "svg": "svg/framework-risk-bow-tie-path-owned-barriers.svg",
+   "thumb": "thumbs/framework-risk-bow-tie-path-owned-barriers.webp",
+   "reviewed": true
   },
   {
    "id": "framework-rug-lumps-hidden-issues",
@@ -7893,7 +7938,16 @@
     "list"
    ],
    "description": "Three to six parts that move an effort forward drawn as equal-area cloth panels across a sailboat's mainsail and jib: the first half fill the mainsail from head to foot with callouts to the left, and the rest fill the jib with callouts to the right. Each panel carries cylindrical cloth shading, stitched curved seams and a centered icon badge, over a shaded hull with coachroof, waterline reflection and calm waves. An optional wind pill labels the outside force filling the sails.",
-   "usageNote": "Use for three to six capabilities, teams, habits or levers that together propel one initiative forward: what drives a product launch, the pillars of a growth engine, the functions behind a delivery team, or the elements powering a transformation. Panel sizes are schematic and carry no numeric weight. Not for quantities, timelines, rankings, hierarchies or cycles."
+   "usageNote": "Use for three to six capabilities, teams, habits or levers that together propel one initiative forward: what drives a product launch, the pillars of a growth engine, the functions behind a delivery team, or the elements powering a transformation. Panel sizes are schematic and carry no numeric weight. Not for quantities, timelines, rankings, hierarchies or cycles.",
+   "width": 998,
+   "height": 653,
+   "bytes": 70283,
+   "sha256": "bda861d7a78852c4af0777e58bfff9ac2738be3d347ca1eb453c94a508964b61",
+   "thumbWidth": 1200,
+   "thumbHeight": 785,
+   "svg": "svg/framework-sailboat-sail-panels.svg",
+   "thumb": "thumbs/framework-sailboat-sail-panels.webp",
+   "reviewed": true
   },
   {
    "id": "framework-sandcastle-towers-tech-debt",
@@ -8007,7 +8061,16 @@
     "process"
    ],
    "description": "One continuous band keeps two to four states in supplied order. Routed adjacent transitions each own a measured assumption bay directly beneath their link interval, with a raised attachment and clear leader retaining exact transition ownership.",
-   "usageNote": "For theories of change, product or growth hypotheses, onboarding and engagement plans, policy or programme logic and process improvement proposals that explain which supplied assumption must hold for each step from one state to the next. Two to four exact states form one ordered chain; every adjacent pair has one explicitly supplied assumption. Links express proposed logic rather than proven causality, observed outcomes, probabilities, timing or approval gates. Not for peer reasons supporting one claim, independent assumption lists, branching causal networks or guaranteed results."
+   "usageNote": "For theories of change, product or growth hypotheses, onboarding and engagement plans, policy or programme logic and process improvement proposals that explain which supplied assumption must hold for each step from one state to the next. Two to four exact states form one ordered chain; every adjacent pair has one explicitly supplied assumption. Links express proposed logic rather than proven causality, observed outcomes, probabilities, timing or approval gates. Not for peer reasons supporting one claim, independent assumption lists, branching causal networks or guaranteed results.",
+   "width": 776,
+   "height": 379,
+   "bytes": 52647,
+   "sha256": "bbfbd8f6f153f275ceebf0861888f948399bb333039d9500306e9bcefd1acce6",
+   "thumbWidth": 1200,
+   "thumbHeight": 586,
+   "svg": "svg/framework-state-chain-link-owned-assumption-bays.svg",
+   "thumb": "thumbs/framework-state-chain-link-owned-assumption-bays.webp",
+   "reviewed": true
   },
   {
    "id": "framework-stool-pillar-legs-tilted-seat",
@@ -12970,7 +13033,16 @@
     "funnel"
    ],
    "description": "Three to five stacked horizontal input lanes that fold sharply inward via angle-shaded perspective trapezoids into a single unified multi-stripe arrow with a beveled chevron tip. Optional numeric values scale each arrow stripe's thickness proportionally and derive the combined outcome total. Process and note cards frame the narrow shaft above and below, with an outcome card anchored at the arrow tip.",
-   "usageNote": "Suits multi-stream convergence, synthesis, consolidation, or attribution flows of 3–5 inputs feeding into one unified outcome: multi-channel pipeline consolidation, customer feedback synthesis, revenue stream aggregation, or security signal convergence. When numeric values are supplied, arrow stripe thicknesses are proportional to share; otherwise lanes are schematic. Not for branching fan-outs or cyclic loops."
+   "usageNote": "Suits multi-stream convergence, synthesis, consolidation, or attribution flows of 3–5 inputs feeding into one unified outcome: multi-channel pipeline consolidation, customer feedback synthesis, revenue stream aggregation, or security signal convergence. When numeric values are supplied, arrow stripe thicknesses are proportional to share; otherwise lanes are schematic. Not for branching fan-outs or cyclic loops.",
+   "width": 1012,
+   "height": 477,
+   "bytes": 59367,
+   "sha256": "62d17b381fab46d7733f8e2e43b6aa7b0890d64e660765b8ad612162f36e627f",
+   "thumbWidth": 1200,
+   "thumbHeight": 566,
+   "svg": "svg/process-perspective-converging-lanes.svg",
+   "thumb": "thumbs/process-perspective-converging-lanes.webp",
+   "reviewed": true
   },
   {
    "id": "process-pipeline-valve-checkpoints",
@@ -13007,7 +13079,16 @@
     "process"
    ],
    "description": "Three to five sculpted 3D faceted wedge peaks stand in a horizontal row on one shared baseline, forming a seamless sawtooth ridge. Each peak comprises a bright lit top roof trapezoid, a mid-lit vertical front trapezoid carrying the stage's icon badge, and a dark shaded two-facet right-hand tail tapering cleanly to the baseline where the next peak rises. Directly beneath each peak sits its left-aligned numbered heading and concise description.",
-   "usageNote": "Use for a three-to-five-stage sequential process where each step builds cleanly into the next: product launch rollouts, customer onboarding milestones, compliance audit phases, or manufacturing stages. Peak widths and heights are equal and schematic; not for measured durations, quantitative charts, timelines with uneven dates, or branching flows."
+   "usageNote": "Use for a three-to-five-stage sequential process where each step builds cleanly into the next: product launch rollouts, customer onboarding milestones, compliance audit phases, or manufacturing stages. Peak widths and heights are equal and schematic; not for measured durations, quantitative charts, timelines with uneven dates, or branching flows.",
+   "width": 932,
+   "height": 391,
+   "bytes": 55749,
+   "sha256": "dbfec9bb0ca72aed372f3ab559e660507f7f2e0015c4acf80f7c4bcaeefd3510",
+   "thumbWidth": 1200,
+   "thumbHeight": 504,
+   "svg": "svg/process-projected-prism-peaks.svg",
+   "thumb": "thumbs/process-projected-prism-peaks.webp",
+   "reviewed": true
   },
   {
    "id": "process-quarter-pie-serpentine",
