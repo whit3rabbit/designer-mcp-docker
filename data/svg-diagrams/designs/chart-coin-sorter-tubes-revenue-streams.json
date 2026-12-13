@@ -1,0 +1,37 @@
+{
+ "id": "chart-coin-sorter-tubes-revenue-streams",
+ "title": "Chart · coin sorter with one clear tube per part · stacked coins, one per stated unit · cut top coin for a remainder · counter strip on a shared scale · name, amount and share on the base",
+ "description": "A coin sorter seen from the front and slightly above: a base holding three to six clear tubes, one per part of a total. Each tube holds a stack of coins, one per stated unit of the part's amount, and a remainder becomes a top coin cut to that fraction of its disc, so stack height is the amount to one shared scale. A counter strip beside the tubes marks every coin and labels every fifth in amount, and the base's front names each part under its tube with its amount and derived share, beside the unit and the derived total.",
+ "usageNote": "Use to show how one amount of money divides into a few named parts on one unit: revenue by stream, spending by department, funding by source, savings by account, donations by campaign. It takes three to six parts; a unit must make the largest part 5 to 24 coins and leave any remainder at least a tenth of a coin. Not for negative amounts, more than six parts, amounts with no common unit, or trends over time.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 784,
+ "height": 401,
+ "bytes": 121469,
+ "sha256": "0233cec86c4acb31415a3688e680d386172bf5f5c627735ddf3bee9163f44926",
+ "thumbWidth": 1200,
+ "thumbHeight": 614,
+ "upstream": {
+  "sha256": "8407517c1dd16434b568e24818374795714fa67ac9ceaf7f79e46e1f8d0b51dd",
+  "bytes": 92011,
+  "renderedAt": "2026-12-13T00:42:34.383Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:24:40.524Z",
+  "summary": "Subtitle now marks the fictional data as an example; greys moved onto the zinc ramp, all other wording and the coin colours kept as audited.",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 330407,
+   "docxBytes": 272888,
+   "at": "2026-12-13T15:23:02.265Z"
+  }
+ }
+}

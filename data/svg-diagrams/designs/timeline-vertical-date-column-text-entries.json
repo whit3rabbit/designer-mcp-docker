@@ -1,0 +1,36 @@
+{
+ "id": "timeline-vertical-date-column-text-entries",
+ "title": "Timeline · vertical left rail · date column · marker per entry · text entries",
+ "description": "A vertical rail on the left with a marker per entry; each entry's date sits right-aligned in a column before the rail, and its bold title and muted description read to the right of it, within one shared panel.",
+ "usageNote": "Use for three to eight dated or undated events in time order that carry some text, such as a changelog, a company history, an incident log, a project schedule, or a career path. Not for comparisons, hierarchies, cycles that repeat, or items with no order in time.",
+ "categories": [
+  "timeline"
+ ],
+ "width": 554,
+ "height": 493,
+ "bytes": 51233,
+ "sha256": "40f11886acb7149b515da438b4bab072758a6d6bd1a3a51dcfc0675277d5e7ba",
+ "thumbWidth": 1200,
+ "thumbHeight": 1068,
+ "upstream": {
+  "sha256": "d18b98f78b35f465e182f6cd97d0f67a76eb829985a54e892e5338a690360e18",
+  "bytes": 20961,
+  "renderedAt": "2026-12-13T01:14:07.188Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:24:37.003Z",
+  "summary": "Rebalanced the five entry descriptions onto two even lines so none ends in an orphaned word, and moved the date labels from near-miss blue #184099 to the accent family step #1e40af.",
+  "changes": {
+   "textLines": 10,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 258449,
+   "docxBytes": 201006,
+   "at": "2026-12-13T15:23:00.036Z"
+  }
+ }
+}

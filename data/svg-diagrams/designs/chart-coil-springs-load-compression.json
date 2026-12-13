@@ -1,0 +1,37 @@
+{
+ "id": "chart-coil-springs-load-compression",
+ "title": "Chart · springs under load · coil compression to scale of load over capacity · bottomed-out springs over capacity",
+ "description": "A row of steel coil springs between round plates, each carrying a weight. Each spring is pressed down in proportion to its load as a share of its capacity, from its free length at no load to fully closed coils at capacity; springs loaded past capacity bottom out under a warning-colored weight.",
+ "usageNote": "Use to show how close teams, systems or budgets are to their limit: team workload against capacity, server load against limits, support queues against staffing. Needs three to six items, each with a supplied load and capacity in one unit. Compression is linear in load up to capacity; past it the spring stays closed and the percentage tells how far over it is. Not for trends over time.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 664,
+ "height": 461,
+ "bytes": 226148,
+ "sha256": "f09983d4998a827c0e153fbf94e12b90b4c0f309f8b6a128335ba61ed883ab28",
+ "thumbWidth": 1200,
+ "thumbHeight": 833,
+ "upstream": {
+  "sha256": "2f3628335ba3fd9a1016bafb4e133449741bda2f80166322d622f5574283f093",
+  "bytes": 194125,
+  "renderedAt": "2026-12-13T00:42:33.504Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:24:00.716Z",
+  "summary": "Moved the blue cube side faces from near-miss #245cd6 to #1d4ed8 and darkened the overloaded 116% label to #de254d for contrast; wording was already clean data labels and stayed as is.",
+  "changes": {
+   "textLines": 0,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 332889,
+   "docxBytes": 283741,
+   "at": "2026-12-13T15:22:44.222Z"
+  }
+ }
+}

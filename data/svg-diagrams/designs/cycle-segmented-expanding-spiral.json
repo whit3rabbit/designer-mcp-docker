@@ -1,0 +1,37 @@
+{
+ "id": "cycle-segmented-expanding-spiral",
+ "title": "Cycle · expanding segmented Archimedean spiral · central swirl core · flanking icon callouts",
+ "description": "A multi-turn expanding Archimedean spiral divided into six to ten radially segmented arc bands spiraling outward from a pinched central teardrop swirl, separated by uniform parallel spiral and radial gutters. Each curved segment carries directional bevel shading, an icon, and a stage numeral, paired with symmetrically flanked left and right callout columns using matching color-coded icon badges.",
+ "usageNote": "Use to show six to ten progressive, iterative, or expanding stages that build outward from a core foundation—such as product maturity journeys, market expansion phases, capability evolution, or iterative growth cycles. Segment arc lengths and widths are schematic and represent order, not quantitative amounts. Not for branching workflows, parallel tracks, or numeric comparisons.",
+ "categories": [
+  "cycle",
+  "process"
+ ],
+ "width": 936,
+ "height": 501,
+ "bytes": 92700,
+ "sha256": "12221cfc686a2066fa428efa334fd4657695881ffc3b4a6d6d84c05accc03cf0",
+ "thumbWidth": 1200,
+ "thumbHeight": 642,
+ "upstream": {
+  "sha256": "73371b4946dab2078e61d6f5310a33ce871104b69af318da0eda3f56c872295d",
+  "bytes": 65907,
+  "renderedAt": "2026-12-13T00:50:13.301Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:24:04.359Z",
+  "summary": "Dropped the illustrative hedge from the heading, marked the subtitle as example data, rebalanced three ragged callout wraps, and lifted the ten spiral numerals and badge 7 onto readable contrast fixes",
+  "changes": {
+   "textLines": 10,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 542686,
+   "docxBytes": 481676,
+   "at": "2026-12-13T15:19:00.788Z"
+  }
+ }
+}
