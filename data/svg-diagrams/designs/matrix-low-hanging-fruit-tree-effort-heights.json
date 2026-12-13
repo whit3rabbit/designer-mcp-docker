@@ -1,0 +1,37 @@
+{
+ "id": "matrix-low-hanging-fruit-tree-effort-heights",
+ "title": "Low-hanging fruit · tree · fruit hung at its effort on a shared scale · fruit area as payoff · reach line",
+ "description": "A tree whose fruits hang from the canopy on stems, each fruit's center exactly at its supplied effort on a vertical scale that starts at the ground, so the easiest options hang lowest, and each fruit's area proportional to its payoff. An optional reach line at a supplied effort shades what is within reach and fills those fruits, while fruits above it stay outlined. Each fruit is named with its payoff and effort, beside an effort axis and a size key.",
+ "usageNote": "Use for three to ten options weighed by effort against payoff when the point is which to pick first: backlog ideas, cost-saving measures, sales opportunities, process fixes or research bets, with an optional line for the effort available now. Not for options without a numeric effort and payoff (use a two-by-two matrix), more than ten options, schedules, or negative values.",
+ "categories": [
+  "matrix",
+  "chart"
+ ],
+ "width": 1500,
+ "height": 733,
+ "bytes": 61473,
+ "sha256": "6ccadc750d3326d0bbe7ab0203c6ec4c542df2bb7b38010ae46b934e5062ff47",
+ "thumbWidth": 1200,
+ "thumbHeight": 586,
+ "upstream": {
+  "sha256": "e544b2c72389cd4bd5eb479451ce9f558f73e4ecf8769defd7ef9cb8a20f4ffc",
+  "bytes": 35033,
+  "renderedAt": "2026-12-13T01:00:37.101Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:54:08.670Z",
+  "summary": "Changed subtitle to start with Example, replaced weeks: N notation with natural week/weeks phrasing, aligned legend terms to Out of reach and revenue, and mapped slate greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 11,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 273557,
+   "docxBytes": 206691,
+   "at": "2026-12-13T22:53:09.229Z"
+  }
+ }
+}

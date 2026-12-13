@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 81
+   "baked": 82
   },
   {
    "id": "roadmap",
@@ -90,13 +90,13 @@
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 53
+   "baked": 54
   },
   {
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 49
+   "baked": 54
   },
   {
    "id": "swot",
@@ -126,13 +126,13 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 293
+   "baked": 303
   },
   {
    "id": "map",
    "title": "Map",
    "total": 24,
-   "baked": 19
+   "baked": 20
   },
   {
    "id": "list",
@@ -150,7 +150,7 @@
    "id": "journey",
    "title": "Journey",
    "total": 16,
-   "baked": 15
+   "baked": 16
   },
   {
    "id": "anatomy",
@@ -166,7 +166,7 @@
   }
  ],
  "total": 1073,
- "baked": 991,
+ "baked": 1001,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -10681,7 +10681,16 @@
     "chart"
    ],
    "description": "Progress toward one goal drawn as a glass thermometer. The column rises from the bulb to the supplied value on a ticked scale that runs past the goal, the goal and up to four supplied milestones are marked on the left at their own levels, and the amount reached is the headline on the right, level with the top of the column, with its derived share of the goal.",
-   "usageNote": "Suits one running total against one goal, the classic fundraising thermometer: donations raised, signatures collected, sales against quota, sign-ups before a launch, savings toward a purchase. Needs a value and a goal in one unit, with optional milestones on the way. Not for several measures, a value that can be negative, or change over time: use a bullet chart, fill-level cylinders or a line chart. Milestones must be far enough apart on the scale to draw distinct marks."
+   "usageNote": "Suits one running total against one goal, the classic fundraising thermometer: donations raised, signatures collected, sales against quota, sign-ups before a launch, savings toward a purchase. Needs a value and a goal in one unit, with optional milestones on the way. Not for several measures, a value that can be negative, or change over time: use a bullet chart, fill-level cylinders or a line chart. Milestones must be far enough apart on the scale to draw distinct marks.",
+   "width": 552,
+   "height": 547,
+   "bytes": 52827,
+   "sha256": "71abca3ad23e6ef30951b87e3ee61dc9594887be0ca2cdbd2a9716a15aad7a09",
+   "thumbWidth": 1200,
+   "thumbHeight": 1189,
+   "svg": "svg/gauge-thermometer-goal-level-milestone-callouts.svg",
+   "thumb": "thumbs/gauge-thermometer-goal-level-milestone-callouts.webp",
+   "reviewed": true
   },
   {
    "id": "heatmap-calendar-month-week-columns",
@@ -10709,7 +10718,16 @@
     "chart"
    ],
    "description": "A staircase grid of four to twelve cohorts by four to twelve periods since start, each cell the rounded share of the cohort's starting members still retained, shaded over the observed range, with a scale naming the lowest and highest observed shares. Shares derive from supplied starting and retained counts, shown beside the rows with an optional count-weighted average row, or are supplied percentages without counts. Periods a cohort has not reached stay blank.",
-   "usageNote": "Suits retention and repeat behaviour of groups that started together: customers by signup month, employees by hiring class, buyers by first-order week, students by intake year, app users by install week. Takes whole-number starting and retained counts, or reported retention percentages when counts are not known. Not for revenue retention above 100%, unrelated metrics in one grid, or values that are not shares of the starting members; use the general heatmap for those."
+   "usageNote": "Suits retention and repeat behaviour of groups that started together: customers by signup month, employees by hiring class, buyers by first-order week, students by intake year, app users by install week. Takes whole-number starting and retained counts, or reported retention percentages when counts are not known. Not for revenue retention above 100%, unrelated metrics in one grid, or values that are not shares of the starting members; use the general heatmap for those.",
+   "width": 812,
+   "height": 567,
+   "bytes": 66942,
+   "sha256": "437cd5ba184c6375c81d7fff7075805d4fdc754e69299252b105513d3bc68d1a",
+   "thumbWidth": 1200,
+   "thumbHeight": 838,
+   "svg": "svg/heatmap-cohort-triangle-retention-shares.svg",
+   "thumb": "thumbs/heatmap-cohort-triangle-retention-shares.webp",
+   "reviewed": true
   },
   {
    "id": "heatmap-grid-intensity-cells",
@@ -11444,7 +11462,16 @@
     "chart"
    ],
    "description": "A rollercoaster seen in a gentle three-quarter view: twin rails on sleepers follow a smooth curve through four to seven evenly spaced stages, each stage standing at the height of its supplied intensity above the ground line on one stated scale. A lattice truss of verticals and cross-bracing, front and back, carries the track down to a ground slab. A small coaster train sits on the current stage under its caption, and each stage has a marker on the rail with its intensity, title and description above it.",
-   "usageNote": "Use for four to seven stages of a story whose felt intensity rises and falls on one scale starting at zero: a product launch's momentum, a quarter's team morale, a change programme's energy, a customer's emotion through onboarding. Even spacing shows order only, never elapsed time. Not for measures that go negative, mixed units, many periods (use a line chart) or comparing several journeys."
+   "usageNote": "Use for four to seven stages of a story whose felt intensity rises and falls on one scale starting at zero: a product launch's momentum, a quarter's team morale, a change programme's energy, a customer's emotion through onboarding. Even spacing shows order only, never elapsed time. Not for measures that go negative, mixed units, many periods (use a line chart) or comparing several journeys.",
+   "width": 994,
+   "height": 493,
+   "bytes": 150800,
+   "sha256": "410137f268b77bf354c6c5bd4c138964014c63a4cb49370fee0fde0c1c1a5f5d",
+   "thumbWidth": 1200,
+   "thumbHeight": 595,
+   "svg": "svg/journey-rollercoaster-track-truss-beats.svg",
+   "thumb": "thumbs/journey-rollercoaster-track-truss-beats.webp",
+   "reviewed": true
   },
   {
    "id": "journey-service-blueprint-linked-visibility-bays",
@@ -12003,7 +12030,16 @@
     "chart"
    ],
    "description": "A solid half-dome on a floor with a wedge cut out of its front, so its two flat cut faces show three to six horizontal strata from the base up, each as tall as its share of the whole. The total and its label sit upright on the skin, and a leader from each stratum on the broad cut face runs to a callout with its label, amount and share.",
-   "usageNote": "Use for three to six additive parts of one whole that build up from a base: revenue by layer from core subscriptions up, a cost stack from infrastructure up, a portfolio from its core holdings up, headcount from the founding team up. Each part is at least 6% of the whole. Not for nested market sizes (TAM, SAM, SOM), rankings or processes."
+   "usageNote": "Use for three to six additive parts of one whole that build up from a base: revenue by layer from core subscriptions up, a cost stack from infrastructure up, a portfolio from its core holdings up, headcount from the founding team up. Each part is at least 6% of the whole. Not for nested market sizes (TAM, SAM, SOM), rankings or processes.",
+   "width": 636,
+   "height": 443,
+   "bytes": 87945,
+   "sha256": "1a8f316220970f8aa3a228f62db189da0fbc62a74dd85f15f6250fdef3dfc33c",
+   "thumbWidth": 1200,
+   "thumbHeight": 836,
+   "svg": "svg/layers-sliced-dome.svg",
+   "thumb": "thumbs/layers-sliced-dome.webp",
+   "reviewed": true
   },
   {
    "id": "layers-snail-unrolled-bands",
@@ -12475,7 +12511,16 @@
     "chart"
    ],
    "description": "An orthographic globe turned so every supplied place is in view, with shaded ocean, land and a faint graticule. At each place's exact position stands a slim upright spike whose height is proportional to the supplied value, all on one page scale so heights compare directly, each labeled at its tip with the place and its value. A key shows the tallest and shortest spikes with their amounts.",
-   "usageNote": "Use for two to nine places on one side of the world with one amount each, when a few values tower over the rest: capacity by site, revenue by city, users by metro, emissions by plant. Not for places on opposite sides of the globe, values by whole country (use a choropleth), flows between places, or many similar values that need exact comparison (use a bar chart)."
+   "usageNote": "Use for two to nine places on one side of the world with one amount each, when a few values tower over the rest: capacity by site, revenue by city, users by metro, emissions by plant. Not for places on opposite sides of the globe, values by whole country (use a choropleth), flows between places, or many similar values that need exact comparison (use a bar chart).",
+   "width": 722,
+   "height": 603,
+   "bytes": 183353,
+   "sha256": "534f1ac78edfa5360f5ab0b6d8c6bdf5c3778d90e35fc905b3e0d7d3a3c7ad4b",
+   "thumbWidth": 1200,
+   "thumbHeight": 1002,
+   "svg": "svg/map-globe-value-spikes.svg",
+   "thumb": "thumbs/map-globe-value-spikes.webp",
+   "reviewed": true
   },
   {
    "id": "map-hemisphere-pair",
@@ -12854,7 +12899,16 @@
     "chart"
    ],
    "description": "Two to eight entries placed on two numeric axes split by supplied thresholds into four named quadrants, each drawn as a translucent bubble whose area shows a third nonnegative amount, labeled inside or beside it, with a ledger of exact amounts and quadrant membership and a reference size key. The horizontal axis can run high-to-low, as in the classic growth-share matrix.",
-   "usageNote": "Portfolio and prioritization views where position and size both matter: a growth-share product portfolio sized by revenue, projects by value and effort sized by budget, customer segments by frequency and spend sized by customer count, markets by attractiveness and strength sized by market size. Not for points without a size amount (use a scatter or numeric quadrant matrix), for categorical or ordinal positions (use a nine-box or categorical matrix), or for more than eight entries."
+   "usageNote": "Portfolio and prioritization views where position and size both matter: a growth-share product portfolio sized by revenue, projects by value and effort sized by budget, customer segments by frequency and spend sized by customer count, markets by attractiveness and strength sized by market size. Not for points without a size amount (use a scatter or numeric quadrant matrix), for categorical or ordinal positions (use a nine-box or categorical matrix), or for more than eight entries.",
+   "width": 872,
+   "height": 719,
+   "bytes": 59455,
+   "sha256": "b94e570de304e92e4be97c4b4a64d256e7a3b8903a96fe7c8a453d4935a46f25",
+   "thumbWidth": 1200,
+   "thumbHeight": 990,
+   "svg": "svg/matrix-growth-share-bubbles-split-axes-area-values.svg",
+   "thumb": "thumbs/matrix-growth-share-bubbles-split-axes-area-values.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-heatmap-marginal-total-bars",
@@ -12864,7 +12918,16 @@
     "chart"
    ],
    "description": "A grid of rows by columns of cells shaded and labeled by their values, with a bar above every column for its computed total and a bar to the right of every row for its computed total, both flush with their exact column or row on one shared scale from zero, and the grand total where the two margins meet.",
-   "usageNote": "Use to show how one additive measure splits across two lists and which rows and columns carry the most, such as revenue by product line and region, support tickets by channel and weekday, headcount by department and office, or defects by component and release. Needs a value for every crossing so the totals are exact. Not for negative values, rates or averages that do not add up, values in different units, missing crossings, or good-or-bad ratings."
+   "usageNote": "Use to show how one additive measure splits across two lists and which rows and columns carry the most, such as revenue by product line and region, support tickets by channel and weekday, headcount by department and office, or defects by component and release. Needs a value for every crossing so the totals are exact. Not for negative values, rates or averages that do not add up, values in different units, missing crossings, or good-or-bad ratings.",
+   "width": 612,
+   "height": 481,
+   "bytes": 56901,
+   "sha256": "65369d95eddd2cdff83fa431a9a078131344f30c7e592b7f1d3a1fafd3bfbc05",
+   "thumbWidth": 1200,
+   "thumbHeight": 943,
+   "svg": "svg/matrix-heatmap-marginal-total-bars.svg",
+   "thumb": "thumbs/matrix-heatmap-marginal-total-bars.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-isometric-current-target-floor-linked-markers",
@@ -12874,7 +12937,16 @@
     "chart"
    ],
    "description": "A shallow four-quadrant floor retains exact current and target coordinates on fixed zero-to-one-hundred axes. Direct arrows and matching letter keys connect positions to a complete coordinate ledger.",
-   "usageNote": "Three capability shifts, service priorities or portfolio moves on supplied zero-to-one-hundred scores. Thresholds and destinations must be supplied. Sparse positions are required; collisions fail visibly instead of moving data."
+   "usageNote": "Three capability shifts, service priorities or portfolio moves on supplied zero-to-one-hundred scores. Thresholds and destinations must be supplied. Sparse positions are required; collisions fail visibly instead of moving data.",
+   "width": 946,
+   "height": 583,
+   "bytes": 60068,
+   "sha256": "609deb36d427a8e4986f3ffba57d692042eb8f34bfbd049b78347dd1e31b1d9f",
+   "thumbWidth": 1200,
+   "thumbHeight": 739,
+   "svg": "svg/matrix-isometric-current-target-floor-linked-markers.svg",
+   "thumb": "thumbs/matrix-isometric-current-target-floor-linked-markers.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-isometric-group-platforms-level-slab-towers-targets",
@@ -12903,7 +12975,16 @@
     "chart"
    ],
    "description": "A 2×2 matrix laid flat as an isometric plinth split into four pale quadrant tiles, each named in front of its blocks, with the two axes and their low and high ends along the plinth's front faces; three to ten equal-footprint blocks stand in corner-on rows on their quadrant's tile, each block's height exactly proportional to its amount on one common scale, with its name and exact value above it and a key naming what height shows.",
-   "usageNote": "Use when entries sorted into four quadrants also carry one comparable amount: initiatives by impact and effort sized by cost, a product portfolio by growth and margin sized by revenue, accounts by fit and intent sized by ARR, markets by attractiveness and readiness sized by market size. Positions inside a quadrant carry no meaning. Not for numeric x and y coordinates (use a numeric quadrant or bubble matrix), entries without a shared amount, negative amounts, more than five entries in one quadrant or more than ten in all."
+   "usageNote": "Use when entries sorted into four quadrants also carry one comparable amount: initiatives by impact and effort sized by cost, a product portfolio by growth and margin sized by revenue, accounts by fit and intent sized by ARR, markets by attractiveness and readiness sized by market size. Positions inside a quadrant carry no meaning. Not for numeric x and y coordinates (use a numeric quadrant or bubble matrix), entries without a shared amount, negative amounts, more than five entries in one quadrant or more than ten in all.",
+   "width": 972,
+   "height": 707,
+   "bytes": 104627,
+   "sha256": "3c0d70476b8b3b349b1a7803bc44912e4bd0df0cc378db690021cccfb57a852c",
+   "thumbWidth": 1200,
+   "thumbHeight": 873,
+   "svg": "svg/matrix-isometric-quadrant-tiles-exact-height-blocks.svg",
+   "thumb": "thumbs/matrix-isometric-quadrant-tiles-exact-height-blocks.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-isometric-ring-terraces-sector-wedges-labeled-blocks",
@@ -12932,7 +13013,16 @@
     "chart"
    ],
    "description": "A tree whose fruits hang from the canopy on stems, each fruit's center exactly at its supplied effort on a vertical scale that starts at the ground, so the easiest options hang lowest, and each fruit's area proportional to its payoff. An optional reach line at a supplied effort shades what is within reach and fills those fruits, while fruits above it stay outlined. Each fruit is named with its payoff and effort, beside an effort axis and a size key.",
-   "usageNote": "Use for three to ten options weighed by effort against payoff when the point is which to pick first: backlog ideas, cost-saving measures, sales opportunities, process fixes or research bets, with an optional line for the effort available now. Not for options without a numeric effort and payoff (use a two-by-two matrix), more than ten options, schedules, or negative values."
+   "usageNote": "Use for three to ten options weighed by effort against payoff when the point is which to pick first: backlog ideas, cost-saving measures, sales opportunities, process fixes or research bets, with an optional line for the effort available now. Not for options without a numeric effort and payoff (use a two-by-two matrix), more than ten options, schedules, or negative values.",
+   "width": 1500,
+   "height": 733,
+   "bytes": 61473,
+   "sha256": "6ccadc750d3326d0bbe7ab0203c6ec4c542df2bb7b38010ae46b934e5062ff47",
+   "thumbWidth": 1200,
+   "thumbHeight": 586,
+   "svg": "svg/matrix-low-hanging-fruit-tree-effort-heights.svg",
+   "thumb": "thumbs/matrix-low-hanging-fruit-tree-effort-heights.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-maturity-elevator-shafts-current-target-floors",

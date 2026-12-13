@@ -1,0 +1,37 @@
+{
+ "id": "matrix-isometric-quadrant-tiles-exact-height-blocks",
+ "title": "Matrix · isometric plinth · four tinted quadrant tiles · axes on the front faces · equal-footprint blocks · exact heights",
+ "description": "A 2×2 matrix laid flat as an isometric plinth split into four pale quadrant tiles, each named in front of its blocks, with the two axes and their low and high ends along the plinth's front faces; three to ten equal-footprint blocks stand in corner-on rows on their quadrant's tile, each block's height exactly proportional to its amount on one common scale, with its name and exact value above it and a key naming what height shows.",
+ "usageNote": "Use when entries sorted into four quadrants also carry one comparable amount: initiatives by impact and effort sized by cost, a product portfolio by growth and margin sized by revenue, accounts by fit and intent sized by ARR, markets by attractiveness and readiness sized by market size. Positions inside a quadrant carry no meaning. Not for numeric x and y coordinates (use a numeric quadrant or bubble matrix), entries without a shared amount, negative amounts, more than five entries in one quadrant or more than ten in all.",
+ "categories": [
+  "matrix",
+  "chart"
+ ],
+ "width": 972,
+ "height": 707,
+ "bytes": 104627,
+ "sha256": "3c0d70476b8b3b349b1a7803bc44912e4bd0df0cc378db690021cccfb57a852c",
+ "thumbWidth": 1200,
+ "thumbHeight": 873,
+ "upstream": {
+  "sha256": "f477367aa9d611f7de3f40dc6aca7ac6849dfda5300ae8d4dc48c523ae597d2a",
+  "bytes": 77875,
+  "renderedAt": "2026-12-13T01:00:34.915Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:52:44.506Z",
+  "summary": "Moved greys onto the zinc neutral ramp and widened the embedded Inter font; text and accent colours needed no changes.",
+  "changes": {
+   "textLines": 0,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 503914,
+   "docxBytes": 424533,
+   "at": "2026-12-13T22:52:08.697Z"
+  }
+ }
+}

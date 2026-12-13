@@ -1,0 +1,38 @@
+{
+ "id": "journey-rollercoaster-track-truss-beats",
+ "title": "Journey · rollercoaster track on a lattice truss · track height on an intensity scale · coaster car at the current stage · labels above each beat",
+ "description": "A rollercoaster seen in a gentle three-quarter view: twin rails on sleepers follow a smooth curve through four to seven evenly spaced stages, each stage standing at the height of its supplied intensity above the ground line on one stated scale. A lattice truss of verticals and cross-bracing, front and back, carries the track down to a ground slab. A small coaster train sits on the current stage under its caption, and each stage has a marker on the rail with its intensity, title and description above it.",
+ "usageNote": "Use for four to seven stages of a story whose felt intensity rises and falls on one scale starting at zero: a product launch's momentum, a quarter's team morale, a change programme's energy, a customer's emotion through onboarding. Even spacing shows order only, never elapsed time. Not for measures that go negative, mixed units, many periods (use a line chart) or comparing several journeys.",
+ "categories": [
+  "journey",
+  "timeline",
+  "chart"
+ ],
+ "width": 994,
+ "height": 493,
+ "bytes": 150800,
+ "sha256": "410137f268b77bf354c6c5bd4c138964014c63a4cb49370fee0fde0c1c1a5f5d",
+ "thumbWidth": 1200,
+ "thumbHeight": 595,
+ "upstream": {
+  "sha256": "7c9529ed39b2e0d0048d5cbdcbb9eace5ba73cbc2f17a75c0ed0cc27ca03e0a2",
+  "bytes": 122505,
+  "renderedAt": "2026-12-13T00:57:24.186Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:52:12.797Z",
+  "summary": "Aligned stage descriptions in tense, balanced the Recovery caption to remove an orphaned word, trimmed the redundant Plan prefix on the final stage, moved accent-blue labels to #1e40af while keeping the track shading scale intact, and mapped greys onto zinc.",
+  "changes": {
+   "textLines": 10,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 395495,
+   "docxBytes": 327164,
+   "at": "2026-12-13T22:50:01.624Z"
+  }
+ }
+}
