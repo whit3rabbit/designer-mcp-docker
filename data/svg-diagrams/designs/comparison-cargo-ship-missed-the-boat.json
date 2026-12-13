@@ -1,0 +1,37 @@
+{
+ "id": "comparison-cargo-ship-missed-the-boat",
+ "title": "Comparison · missed the boat · cargo ship leaving with one container per shipped item · the rest left on the quay · counts by group",
+ "description": "A cargo ship pulling away from the quay, its deck stacked with one container per item that made it aboard, colored by group, while the items that missed it stand as containers on the quay behind a cast-off mooring line. A key counts each group on board and left behind.",
+ "usageNote": "Use for what made a cut-off and what missed it: features in a release against those that slipped, orders shipped before a deadline against those left over, applications accepted in a round against those deferred. Needs two to five groups with supplied whole counts on board and left behind, and names for the two states. Not for values that are not counts.",
+ "categories": [
+  "comparison",
+  "chart"
+ ],
+ "width": 696,
+ "height": 563,
+ "bytes": 168261,
+ "sha256": "89637107a1233b41d4e7a48ed2397c87717346c373ef208e7dc8ddf320d69fe3",
+ "thumbWidth": 1200,
+ "thumbHeight": 971,
+ "upstream": {
+  "sha256": "31a9ad33ae923fa3d68f1080a9d7c4391167f409ce8b6195fc4f6bde4c31fb77",
+  "bytes": 135107,
+  "renderedAt": "2026-12-13T00:47:42.016Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:38:01.699Z",
+  "summary": "Nudged the top callout labels up 12px so Missed the boat clears the cyan water corner, with automatic zinc greys and widened Inter font.",
+  "changes": {
+   "textLines": 0,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 249423,
+   "docxBytes": 197315,
+   "at": "2026-12-13T22:37:21.915Z"
+  }
+ }
+}

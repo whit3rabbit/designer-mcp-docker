@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 168
+   "baked": 173
   },
   {
    "id": "table",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 216
+   "baked": 217
   },
   {
    "id": "funnel",
@@ -60,7 +60,7 @@
    "id": "architecture",
    "title": "Architecture",
    "total": 40,
-   "baked": 37
+   "baked": 38
   },
   {
    "id": "org-chart",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 220
+   "baked": 228
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 219
+   "baked": 220
   }
  ],
  "total": 1073,
- "baked": 916,
+ "baked": 925,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -4564,7 +4564,16 @@
     "process"
    ],
    "description": "Two independent sets of proportional pairwise transfers meet opposite faces of a neutral intermediate total rail. Complete adjacent ledgers, exact middle conservation and one cohort scale preserve supplied aggregates without constructing individual paths.",
-   "usageNote": "For an explicitly closed conserved cohort classified into two categories at each of three ordered stages, with all eight adjacent pair counts including known zeros: enquiries by origin, route and offer; students by entry track, course and outcome; patients by referral, pathway and setting; or orders by channel, warehouse and carrier. Missing pairs are unsupported, not zero. This shows adjacent aggregates only; no individual end-to-end trajectory, within-stage timing, cause, probability or recommendation is inferred."
+   "usageNote": "For an explicitly closed conserved cohort classified into two categories at each of three ordered stages, with all eight adjacent pair counts including known zeros: enquiries by origin, route and offer; students by entry track, course and outcome; patients by referral, pathway and setting; or orders by channel, warehouse and carrier. Missing pairs are unsupported, not zero. This shows adjacent aggregates only; no individual end-to-end trajectory, within-stage timing, cause, probability or recommendation is inferred.",
+   "width": 812,
+   "height": 499,
+   "bytes": 57835,
+   "sha256": "8b883a5f4814bde31081bf7b36127953f5706474ff3a683bce76b7f83fad4f5b",
+   "thumbWidth": 1200,
+   "thumbHeight": 738,
+   "svg": "svg/chart-three-stage-aggregate-transfer-node-balance-bands.svg",
+   "thumb": "thumbs/chart-three-stage-aggregate-transfer-node-balance-bands.webp",
+   "reviewed": true
   },
   {
    "id": "chart-tile-grid-map-positioned-codes-shaded-values",
@@ -4921,7 +4930,16 @@
     "chart"
    ],
    "description": "A two-level whole drawn as circles packed inside circles: each group is a pale ring holding its parts as touching circles whose areas are exactly proportional to their amounts on one scale across the whole diagram, shaded by rank in the group's color. The rings are packed into one compact cluster, each named outside with its derived total and share. Circles large enough carry their name and amount; smaller ones are numbered into a side key, beside nested reference circles that key area to amount.",
-   "usageNote": "Use to compare parts across groups as well as within them: a budget by department and team, revenue by region and product, headcount by function and squad, emissions by sector and source, or a portfolio by asset class and holding. Suits 3 to 30 positive amounts in one unit across 2 to 6 groups. Not for precise ranking (use bars), amounts that do not add up to one whole, negative or zero values, changes over time, or deeper hierarchies; a treemap uses space more fully when every part needs a long label."
+   "usageNote": "Use to compare parts across groups as well as within them: a budget by department and team, revenue by region and product, headcount by function and squad, emissions by sector and source, or a portfolio by asset class and holding. Suits 3 to 30 positive amounts in one unit across 2 to 6 groups. Not for precise ranking (use bars), amounts that do not add up to one whole, negative or zero values, changes over time, or deeper hierarchies; a treemap uses space more fully when every part needs a long label.",
+   "width": 1120,
+   "height": 887,
+   "bytes": 64102,
+   "sha256": "0b55a423f28f6b4539e7620fb68c309881602015c8362f2a40aa495b769250f8",
+   "thumbWidth": 1200,
+   "thumbHeight": 950,
+   "svg": "svg/circle-packing-nested-group-rings.svg",
+   "thumb": "thumbs/circle-packing-nested-group-rings.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-balance-equal-tradeoffs",
@@ -4967,7 +4985,16 @@
     "chart"
    ],
    "description": "A cargo ship pulling away from the quay, its deck stacked with one container per item that made it aboard, colored by group, while the items that missed it stand as containers on the quay behind a cast-off mooring line. A key counts each group on board and left behind.",
-   "usageNote": "Use for what made a cut-off and what missed it: features in a release against those that slipped, orders shipped before a deadline against those left over, applications accepted in a round against those deferred. Needs two to five groups with supplied whole counts on board and left behind, and names for the two states. Not for values that are not counts."
+   "usageNote": "Use for what made a cut-off and what missed it: features in a release against those that slipped, orders shipped before a deadline against those left over, applications accepted in a round against those deferred. Needs two to five groups with supplied whole counts on board and left behind, and names for the two states. Not for values that are not counts.",
+   "width": 696,
+   "height": 563,
+   "bytes": 168261,
+   "sha256": "89637107a1233b41d4e7a48ed2397c87717346c373ef208e7dc8ddf320d69fe3",
+   "thumbWidth": 1200,
+   "thumbHeight": 971,
+   "svg": "svg/comparison-cargo-ship-missed-the-boat.svg",
+   "thumb": "thumbs/comparison-cargo-ship-missed-the-boat.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-converging-origami-ribbons",
@@ -5014,7 +5041,16 @@
     "chart"
    ],
    "description": "Two or three options share one plinth with a printed floor grid. Each option spreads the same total over its own allocations, drawn as solid slabs of equal footprint whose thickness is the amount, so every option holds the same volume: few allocations stand as thick blocks and many become thin films. A supplied minimum effective amount is drawn as a dashed waterline on slabs that reach it and as a dashed ghost of the missing thickness on slabs below it. The plinth's front edge names each option with its derived count, average and how many allocations fall below the minimum.",
-   "usageNote": "Use to argue focus versus spreading: an investment budget across few or many bets, a team's attention across projects, marketing spend across channels, a grant pool across recipients, R&D hours across prototypes. Every option must spread the same supplied total, and a minimum effective amount per allocation must be supplied. Slabs are sorted thickest to the back within each option, so it does not identify individual allocations; not for different totals, time series or named line items."
+   "usageNote": "Use to argue focus versus spreading: an investment budget across few or many bets, a team's attention across projects, marketing spend across channels, a grant pool across recipients, R&D hours across prototypes. Every option must spread the same supplied total, and a minimum effective amount per allocation must be supplied. Slabs are sorted thickest to the back within each option, so it does not identify individual allocations; not for different totals, time series or named line items.",
+   "width": 956,
+   "height": 411,
+   "bytes": 156645,
+   "sha256": "5057feb971e6c2b7d1ff1adf3f2e2eb5b25f2c69a0a9f3accca3a291fe9093d2",
+   "thumbWidth": 1200,
+   "thumbHeight": 516,
+   "svg": "svg/comparison-equal-volume-slabs-spread-thin.svg",
+   "thumb": "thumbs/comparison-equal-volume-slabs-spread-thin.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-extruded-opposing-arrows",
@@ -6757,7 +6793,16 @@
     "chart"
    ],
    "description": "Two to five groups of observations on two numeric axes, drawn as a topographic map of where the observations sit: smooth nested contour bands traced from the summed density of the groups, tinted in one hue from pale lowland to deep summit. Each contour encloses a stated share of all observations, so hills that merge, stand apart or rise higher are read directly. Every group's center carries a marker with its name, derived share and count, and a stepped key gives the share enclosed by each band.",
-   "usageNote": "Suits many observations that cluster on two measures: customers by visits and spend, deals by size and cycle length, sessions by duration and pages, employees by tenure and pay. Needs each group's center, spread on both axes and count; the density is modelled from those summaries, not from raw points, and says so. It shows how many clusters there are, how big, how concentrated and how far apart; use a scatter plot for a handful of named observations, and a histogram or ridgeline for one measure."
+   "usageNote": "Suits many observations that cluster on two measures: customers by visits and spend, deals by size and cycle length, sessions by duration and pages, employees by tenure and pay. Needs each group's center, spread on both axes and count; the density is modelled from those summaries, not from raw points, and says so. It shows how many clusters there are, how big, how concentrated and how far apart; use a scatter plot for a handful of named observations, and a histogram or ridgeline for one measure.",
+   "width": 830,
+   "height": 616,
+   "bytes": 81442,
+   "sha256": "e07e06329a8f429543decaa13a79ed825e1e08756ec9d10f50aa11b5a4dc69fd",
+   "thumbWidth": 1200,
+   "thumbHeight": 891,
+   "svg": "svg/density-plot-contour-hills-named-peaks.svg",
+   "thumb": "thumbs/density-plot-contour-hills-named-peaks.webp",
+   "reviewed": true
   },
   {
    "id": "dependency-matrix-same-order-rows-columns",
@@ -6804,7 +6849,16 @@
     "comparison"
    ],
    "description": "Three to ten rows, each with two dots for its two supplied values joined by a line on one shared numeric axis with quiet gridlines, the exact values beside the dots, and a two-color legend naming the two sides.",
-   "usageNote": "Use to compare the same measure on two sides for several items, such as before and after, last year and this year, or actual and target, where the gap per item matters, such as page speed by flow before and after a release. Not for one value per item (use the bar chart), more than two values per item, series over ordered categories (use the line chart), shares of one whole, or requests that give no numbers."
+   "usageNote": "Use to compare the same measure on two sides for several items, such as before and after, last year and this year, or actual and target, where the gap per item matters, such as page speed by flow before and after a release. Not for one value per item (use the bar chart), more than two values per item, series over ordered categories (use the line chart), shares of one whole, or requests that give no numbers.",
+   "width": 658,
+   "height": 339,
+   "bytes": 54060,
+   "sha256": "179b0a6122e0303df92a4a978e843150d7574f7da9df1dee2676a694b9965f00",
+   "thumbWidth": 1200,
+   "thumbHeight": 618,
+   "svg": "svg/dumbbell-paired-values-connecting-line.svg",
+   "thumb": "thumbs/dumbbell-paired-values-connecting-line.webp",
+   "reviewed": true
   },
   {
    "id": "entity-relationship-field-boxes-cardinality-links",
@@ -7044,7 +7098,16 @@
     "comparison"
    ],
    "description": "Compare two competing projects over a discount-rate range and reconcile their ranking to the underlying investment and annual cash flows. The crossover is the rate where their NPVs coincide.",
-   "usageNote": "Use two projects with outflows at inception, nonnegative annual inflows on a common schedule and a single crossing inside the supplied rate range. Later cash flows are received at year end."
+   "usageNote": "Use two projects with outflows at inception, nonnegative annual inflows on a common schedule and a single crossing inside the supplied rate range. Later cash flows are received at year end.",
+   "width": 512,
+   "height": 459,
+   "bytes": 55428,
+   "sha256": "575ce95e88f3635b85ed8810c64e1fb13863289eb8d8be797a1dbae5cb23e9e2",
+   "thumbWidth": 1200,
+   "thumbHeight": 1076,
+   "svg": "svg/finance-capex-npv-crossover.svg",
+   "thumb": "thumbs/finance-capex-npv-crossover.webp",
+   "reviewed": true
   },
   {
    "id": "finance-cash-conversion-clock",
@@ -7114,7 +7177,16 @@
     "comparison"
    ],
    "description": "Revenue determines each segment's width, contribution margin its signed height. Aligned faces compare total contribution while a common datum separates profit and loss.",
-   "usageNote": "Use for product lines, channels, or regions with additive revenue and contribution for one reporting period. All figures share the same currency, unit, and accounting basis."
+   "usageNote": "Use for product lines, channels, or regions with additive revenue and contribution for one reporting period. All figures share the same currency, unit, and accounting basis.",
+   "width": 992,
+   "height": 475,
+   "bytes": 67359,
+   "sha256": "3876a33c29297ae224adc1451d1868aee8468d323e9d7f7a4fc77f343260961c",
+   "thumbWidth": 1200,
+   "thumbHeight": 575,
+   "svg": "svg/finance-margin-mix-relief.svg",
+   "thumb": "thumbs/finance-margin-mix-relief.webp",
+   "reviewed": true
   },
   {
    "id": "finance-preferred-exit-participation",
@@ -17629,7 +17701,16 @@
     "architecture"
    ],
    "description": "Position a service and its dependencies by visibility to the user and stage of evolution. Arrows point from a need to the component it depends on.",
-   "usageNote": "Supply one anchored user need, component positions on 0–100 axes (evolution and visibility), and directed dependencies. The four equal evolution bands are genesis, custom-built, product and commodity."
+   "usageNote": "Supply one anchored user need, component positions on 0–100 axes (evolution and visibility), and directed dependencies. The four equal evolution bands are genesis, custom-built, product and commodity.",
+   "width": 622,
+   "height": 461,
+   "bytes": 52571,
+   "sha256": "15cef0ad89c0ca4c0e00b098908e643a9c63ad9c6e4050fed61805bfaa7d8797",
+   "thumbWidth": 1200,
+   "thumbHeight": 889,
+   "svg": "svg/strategy-wardley-landscape.svg",
+   "thumb": "thumbs/strategy-wardley-landscape.webp",
+   "reviewed": true
   },
   {
    "id": "swot-columns-icon-headers-grouped-points",
