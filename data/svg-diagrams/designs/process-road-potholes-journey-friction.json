@@ -1,0 +1,37 @@
+{
+ "id": "process-road-potholes-journey-friction",
+ "title": "Process · solid asphalt road through ordered stages · signposts on the far verge · potholes cut in at friction points, area to scale of drop-off · square patches for fixed points",
+ "description": "A thick asphalt road with lane markings bends gently from left to right through four to seven evenly spaced stages, each named on a signpost standing on the far verge. At each supplied friction point a pothole is cut into the near lane, its area proportional to the share of arrivals lost there, with crumbled edges, a sunken floor and standing water; a friction point already fixed is a darker square patch of the same area. Under each one its drop-off and what causes it.",
+ "usageNote": "Use to show where a sequence of stages loses people or work and which losses are already fixed: customer journeys with drop-off points, onboarding funnels with friction, checkout flows, hiring pipelines with candidate withdrawal, support journeys with abandonment. Two to six friction points, at most one per stage. Stage spacing shows order only. Not for stage volumes or counts (use a funnel), durations, branching routes or more than seven stages.",
+ "categories": [
+  "process",
+  "journey"
+ ],
+ "width": 936,
+ "height": 491,
+ "bytes": 211132,
+ "sha256": "3a96ec3b5bbc126dc8c1b43ad6c19142fad3d7749fba7771c52d09c765f62c83",
+ "thumbWidth": 1200,
+ "thumbHeight": 629,
+ "upstream": {
+  "sha256": "b8790393a2d66a625bc2abf441a81f7c23a8edcde4b37f5b274ab55ac5c35644",
+  "bytes": 181644,
+  "renderedAt": "2026-12-13T01:07:17.600Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:32:22.546Z",
+  "summary": "Tightened the subtitle and footnote, unified drop-off hyphenation on the pills, rewrapped and refined the friction descriptions to eliminate orphaned words and split phrases, and mapped neutral greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 14,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 344672,
+   "docxBytes": 280033,
+   "at": "2026-12-13T21:31:11.286Z"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "chart-isometric-ring-sector-crown-exact-heights-round-plinth",
+ "title": "Chart · isometric crown of ring sectors · exact heights from one zero · round plinth · rim labels",
+ "description": "Six to twelve equal-angle ring sectors stand edge to edge as one crown on a round plinth, the first at the back and the rest clockwise in supplied order, each sector's height exactly proportional to its value from the plinth's shared zero. Every sector's exact value and category label sit upright just outside the rim in front of it, and a caption in the ring's hole names the measure and the height encoding.",
+ "usageNote": "Use for one nonnegative measure across a repeating cycle when the shape of the whole cycle matters and a solid presentation look suits the slide: monthly bookings or sales, footfall by hour band, support tickets or orders by weekday. Values share one unit and may be zero. Not for negative values, shares of one total, fewer than six or more than twelve categories, non-cyclic categories, or precise comparison of close values.",
+ "categories": [
+  "chart"
+ ],
+ "width": 810,
+ "height": 679,
+ "bytes": 138903,
+ "sha256": "c88b7fdb3f8f680121bfac35f3a96ea63f633dba226f5b593b20af0b5f1bcf00",
+ "thumbWidth": 1200,
+ "thumbHeight": 1006,
+ "upstream": {
+  "sha256": "972e39359290d32ccefc3ed29a638f2ed2604e089ee3cb1a7fb70136613ae296",
+  "bytes": 107359,
+  "renderedAt": "2026-12-13T00:44:19.709Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:32:12.595Z",
+  "summary": "Updated the subtitle to plain Example wording, balanced the two-line center caption to remove the orphaned word, harmonised neutrals onto zinc while keeping the plinth rim distinct on #e4e4e7, and widened the embedded font.",
+  "changes": {
+   "textLines": 3,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 327816,
+   "docxBytes": 267639,
+   "at": "2026-12-13T21:31:18.514Z"
+  }
+ }
+}

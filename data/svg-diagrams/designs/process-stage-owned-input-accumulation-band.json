@@ -1,0 +1,36 @@
+{
+ "id": "process-stage-owned-input-accumulation-band",
+ "title": "Process · stage-owned inputs · developing workstream",
+ "description": "One input joins each exact stage from above while the developed state continues through a common constant-width workstream.",
+ "usageNote": "For proposal development, onboarding plans or service assembly. Shows supplied stage-owned resources consumed during sequential development, not numeric accumulation, completion or guaranteed results.",
+ "categories": [
+  "process"
+ ],
+ "width": 656,
+ "height": 369,
+ "bytes": 51080,
+ "sha256": "2b6fb315656ec215dc9eb31520b20af96ab66ed3be7b8dc749af5b7f48f73dfa",
+ "thumbWidth": 1200,
+ "thumbHeight": 675,
+ "upstream": {
+  "sha256": "3bfae4d0889a6a82cf5b57135c2cbb98c08f661b2c82d59ff4d68f30f97555cf",
+  "bytes": 15588,
+  "renderedAt": "2026-12-13T01:07:22.907Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:32:47.767Z",
+  "summary": "Clarified the subtitle, aligned sibling descriptions and balanced two-line wraps to remove single-word orphans, and mapped neutrals onto the zinc ramp.",
+  "changes": {
+   "textLines": 11,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 204192,
+   "docxBytes": 148156,
+   "at": "2026-12-13T21:31:14.025Z"
+  }
+ }
+}

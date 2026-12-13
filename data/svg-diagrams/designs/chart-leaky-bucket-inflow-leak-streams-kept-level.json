@@ -1,0 +1,37 @@
+{
+ "id": "chart-leaky-bucket-inflow-leak-streams-kept-level",
+ "title": "Leaky bucket · one inflow stream · leak streams from the base, width by amount · kept amount as the water level · callouts and fanned leak labels",
+ "description": "One amount flowing in and where it is lost, drawn as a leaky bucket. A stream as wide as the supplied inflow pours into a clear bucket; two to four leaks fall from holes in its base, each stream as wide as its supplied loss on the same scale; and the water left in the bucket is the derived amount kept, its level set by area. Callouts name the inflow and the kept amount, and each leak is named below its stream with its amount and share.",
+ "usageNote": "Suits showing how much of something coming in is lost and where: customers gained and churned by reason, leads lost by stage, budget lost to waste, revenue leakage, energy or water losses. Needs one inflow and two to four losses in the same unit that do not exceed it, with each loss and any positive retained amount large enough relative to the inflow to draw visibly. Not for a multi-stage funnel, flows between several sources and uses, or change over time: use a funnel, a Sankey diagram or a line chart.",
+ "categories": [
+  "chart",
+  "funnel"
+ ],
+ "width": 640,
+ "height": 609,
+ "bytes": 52928,
+ "sha256": "9354b1fdeebf74d806733c2a98299407f64c6c5afe36da936f3b2b2ef4983b1a",
+ "thumbWidth": 1200,
+ "thumbHeight": 1142,
+ "upstream": {
+  "sha256": "5aa43ce14eaef48445af2dcac78738369754fbae48f79395618969af88d277dc",
+  "bytes": 23134,
+  "renderedAt": "2026-12-13T00:44:35.359Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:33:57.853Z",
+  "summary": "Updated subtitle to begin with Example, moved greys onto zinc ramp, and aligned accent blue stop to #2563eb.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 222409,
+   "docxBytes": 164432,
+   "at": "2026-12-13T21:33:05.977Z"
+  }
+ }
+}

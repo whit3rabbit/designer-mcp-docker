@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 57
+   "baked": 58
   },
   {
    "id": "roadmap",
@@ -36,13 +36,13 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 130
+   "baked": 134
   },
   {
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 34
+   "baked": 35
   },
   {
    "id": "cycle",
@@ -96,7 +96,7 @@
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 29
+   "baked": 30
   },
   {
    "id": "swot",
@@ -114,7 +114,7 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 40
+   "baked": 41
   },
   {
    "id": "stats",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 114
+   "baked": 116
   },
   {
    "id": "map",
@@ -150,7 +150,7 @@
    "id": "journey",
    "title": "Journey",
    "total": 16,
-   "baked": 11
+   "baked": 12
   },
   {
    "id": "anatomy",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 122
+   "baked": 125
   }
  ],
  "total": 1073,
- "baked": 652,
+ "baked": 661,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -2790,7 +2790,16 @@
     "chart"
    ],
    "description": "Six to twelve equal-angle ring sectors stand edge to edge as one crown on a round plinth, the first at the back and the rest clockwise in supplied order, each sector's height exactly proportional to its value from the plinth's shared zero. Every sector's exact value and category label sit upright just outside the rim in front of it, and a caption in the ring's hole names the measure and the height encoding.",
-   "usageNote": "Use for one nonnegative measure across a repeating cycle when the shape of the whole cycle matters and a solid presentation look suits the slide: monthly bookings or sales, footfall by hour band, support tickets or orders by weekday. Values share one unit and may be zero. Not for negative values, shares of one total, fewer than six or more than twelve categories, non-cyclic categories, or precise comparison of close values."
+   "usageNote": "Use for one nonnegative measure across a repeating cycle when the shape of the whole cycle matters and a solid presentation look suits the slide: monthly bookings or sales, footfall by hour band, support tickets or orders by weekday. Values share one unit and may be zero. Not for negative values, shares of one total, fewer than six or more than twelve categories, non-cyclic categories, or precise comparison of close values.",
+   "width": 810,
+   "height": 679,
+   "bytes": 138903,
+   "sha256": "c88b7fdb3f8f680121bfac35f3a96ea63f633dba226f5b593b20af0b5f1bcf00",
+   "thumbWidth": 1200,
+   "thumbHeight": 1006,
+   "svg": "svg/chart-isometric-ring-sector-crown-exact-heights-round-plinth.svg",
+   "thumb": "thumbs/chart-isometric-ring-sector-crown-exact-heights-round-plinth.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-semicircle-gauge-target-post",
@@ -2979,7 +2988,16 @@
     "funnel"
    ],
    "description": "One amount flowing in and where it is lost, drawn as a leaky bucket. A stream as wide as the supplied inflow pours into a clear bucket; two to four leaks fall from holes in its base, each stream as wide as its supplied loss on the same scale; and the water left in the bucket is the derived amount kept, its level set by area. Callouts name the inflow and the kept amount, and each leak is named below its stream with its amount and share.",
-   "usageNote": "Suits showing how much of something coming in is lost and where: customers gained and churned by reason, leads lost by stage, budget lost to waste, revenue leakage, energy or water losses. Needs one inflow and two to four losses in the same unit that do not exceed it, with each loss and any positive retained amount large enough relative to the inflow to draw visibly. Not for a multi-stage funnel, flows between several sources and uses, or change over time: use a funnel, a Sankey diagram or a line chart."
+   "usageNote": "Suits showing how much of something coming in is lost and where: customers gained and churned by reason, leads lost by stage, budget lost to waste, revenue leakage, energy or water losses. Needs one inflow and two to four losses in the same unit that do not exceed it, with each loss and any positive retained amount large enough relative to the inflow to draw visibly. Not for a multi-stage funnel, flows between several sources and uses, or change over time: use a funnel, a Sankey diagram or a line chart.",
+   "width": 640,
+   "height": 609,
+   "bytes": 52928,
+   "sha256": "9354b1fdeebf74d806733c2a98299407f64c6c5afe36da936f3b2b2ef4983b1a",
+   "thumbWidth": 1200,
+   "thumbHeight": 1142,
+   "svg": "svg/chart-leaky-bucket-inflow-leak-streams-kept-level.svg",
+   "thumb": "thumbs/chart-leaky-bucket-inflow-leak-streams-kept-level.webp",
+   "reviewed": true
   },
   {
    "id": "chart-line-points-common-axis",
@@ -8253,7 +8271,16 @@
     "framework"
    ],
    "description": "Three integrated facets tile one triangular whole around a shared seam and explicit common focus.",
-   "usageNote": "Use for service principles, programme contributions or product foundations. Three peer facets support a common subject; their areas do not encode shares or rank."
+   "usageNote": "Use for service principles, programme contributions or product foundations. Three peer facets support a common subject; their areas do not encode shares or rank.",
+   "width": 644,
+   "height": 543,
+   "bytes": 50821,
+   "sha256": "9529b8f3a0d43b87e2eff41cc350a4bcafb9126d8819539abeb2df6b66e2f819",
+   "thumbWidth": 1200,
+   "thumbHeight": 1012,
+   "svg": "svg/framework-tessellated-triangle-shared-focus.svg",
+   "thumb": "thumbs/framework-tessellated-triangle-shared-focus.webp",
+   "reviewed": true
   },
   {
    "id": "framework-three-horizons-overlapping-curves-initiatives",
@@ -8373,7 +8400,16 @@
     "hub-and-spoke"
    ],
    "description": "An open umbrella seen from the front whose canopy carries the umbrella's name and has exactly one panel, between two ribs, for each covered item, so it is only as wide as what it covers. The covered items stand as cards in the dry space beneath, one under each panel, around the shaft and its hooked handle. Items that are not covered stand outside the canopy as dashed cards under a supplied heading, where the rain that the canopy keeps off the others falls.",
-   "usageNote": "Use for two to seven things gathered under one name and, optionally, up to three that are left outside it: an umbrella brand and its sub-brands, what an insurance policy or a contract covers and excludes, the initiatives of a programme, or the teams under one function. Not for a hierarchy deeper than one level, steps in order, quantities, or a comparison of two options."
+   "usageNote": "Use for two to seven things gathered under one name and, optionally, up to three that are left outside it: an umbrella brand and its sub-brands, what an insurance policy or a contract covers and excludes, the initiatives of a programme, or the teams under one function. Not for a hierarchy deeper than one level, steps in order, quantities, or a comparison of two options.",
+   "width": 946,
+   "height": 501,
+   "bytes": 60575,
+   "sha256": "0819a965ec9df5521f58942cc9ebbc0adabeb0faefb606a54668d0bd89f8a0e0",
+   "thumbWidth": 1200,
+   "thumbHeight": 635,
+   "svg": "svg/framework-umbrella-covered-cards-rain-outside.svg",
+   "thumb": "thumbs/framework-umbrella-covered-cards-rain-outside.webp",
+   "reviewed": true
   },
   {
    "id": "framework-value-chain-extruded-chevron-margin",
@@ -8432,7 +8468,16 @@
     "matrix"
    ],
    "description": "Four diagonal folded ribbons woven in a true alternating over-and-under basketweave inside a rounded square with mid-side V-notches. Each ribbon folds from a shaded corner pocket carrying a centered icon, crosses over one neighboring strand with cast shadows and a rotated diagonal label, and pairs with an aligned outer detail card linked by a short leader.",
-   "usageNote": "Suits four-part interdependent frameworks where four pillars reinforce one another rather than forming a linear sequence: operating models, growth engines, platform capabilities, brand pillars, or balanced scorecards. All four strands are equal schematic areas. Not for sequential timelines, hierarchies, or quantitative comparisons."
+   "usageNote": "Suits four-part interdependent frameworks where four pillars reinforce one another rather than forming a linear sequence: operating models, growth engines, platform capabilities, brand pillars, or balanced scorecards. All four strands are equal schematic areas. Not for sequential timelines, hierarchies, or quantitative comparisons.",
+   "width": 1020,
+   "height": 477,
+   "bytes": 60954,
+   "sha256": "3775469cbb4123c0d5f781d560b8018ac1f54a890e62b6e0d216e8b80edf490c",
+   "thumbWidth": 1200,
+   "thumbHeight": 561,
+   "svg": "svg/framework-woven-ribbon-square.svg",
+   "thumb": "thumbs/framework-woven-ribbon-square.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-bow-tie-shared-threshold-stages",
@@ -13411,7 +13456,16 @@
     "journey"
    ],
    "description": "A thick asphalt road with lane markings bends gently from left to right through four to seven evenly spaced stages, each named on a signpost standing on the far verge. At each supplied friction point a pothole is cut into the near lane, its area proportional to the share of arrivals lost there, with crumbled edges, a sunken floor and standing water; a friction point already fixed is a darker square patch of the same area. Under each one its drop-off and what causes it.",
-   "usageNote": "Use to show where a sequence of stages loses people or work and which losses are already fixed: customer journeys with drop-off points, onboarding funnels with friction, checkout flows, hiring pipelines with candidate withdrawal, support journeys with abandonment. Two to six friction points, at most one per stage. Stage spacing shows order only. Not for stage volumes or counts (use a funnel), durations, branching routes or more than seven stages."
+   "usageNote": "Use to show where a sequence of stages loses people or work and which losses are already fixed: customer journeys with drop-off points, onboarding funnels with friction, checkout flows, hiring pipelines with candidate withdrawal, support journeys with abandonment. Two to six friction points, at most one per stage. Stage spacing shows order only. Not for stage volumes or counts (use a funnel), durations, branching routes or more than seven stages.",
+   "width": 936,
+   "height": 491,
+   "bytes": 211132,
+   "sha256": "3a96ec3b5bbc126dc8c1b43ad6c19142fad3d7749fba7771c52d09c765f62c83",
+   "thumbWidth": 1200,
+   "thumbHeight": 629,
+   "svg": "svg/process-road-potholes-journey-friction.svg",
+   "thumb": "thumbs/process-road-potholes-journey-friction.webp",
+   "reviewed": true
   },
   {
    "id": "process-rocket-trajectory-trail",
@@ -13439,7 +13493,16 @@
     "process"
    ],
    "description": "Four fitted arrow phases form one open S-shaped ribbon. Each curved field owns an upright title and description, with distinct start and finish.",
-   "usageNote": "Four-stage onboarding, editorial production or product delivery. A single ordered process without recurrence, branches or quantitative duration."
+   "usageNote": "Four-stage onboarding, editorial production or product delivery. A single ordered process without recurrence, branches or quantitative duration.",
+   "width": 844,
+   "height": 584,
+   "bytes": 153581,
+   "sha256": "019d777dbadd33ba1b65c682a760e8fc8c322486cafa2f6095d3f20986952307",
+   "thumbWidth": 1200,
+   "thumbHeight": 830,
+   "svg": "svg/process-s-curve-arrow-band-four-owned-phase-fields.svg",
+   "thumb": "thumbs/process-s-curve-arrow-band-four-owned-phase-fields.webp",
+   "reviewed": true
   },
   {
    "id": "process-serpentine-arch-pins",
@@ -13449,7 +13512,16 @@
     "timeline"
    ],
    "description": "Three to five alternating upper and lower semicircular donut arches linked seamlessly into a continuous sinusoidal serpentine ribbon, each paired with a quiet neutral counter-arch, a sculpted semicircular icon cap sprouting a filleted vertical pin stem to its title card, and a concise description card opposite the pin.",
-   "usageNote": "Use for three to five sequential workflow stages, product lifecycles, or phased delivery steps where alternating upper and lower arches create a rhythmic sinusoidal flow with crisp separation between stage headings and supporting descriptions. Works across product release lifecycles, customer journeys, research pipelines, and project phases. Not for branching workflows, hierarchical trees, or quantitative comparisons."
+   "usageNote": "Use for three to five sequential workflow stages, product lifecycles, or phased delivery steps where alternating upper and lower arches create a rhythmic sinusoidal flow with crisp separation between stage headings and supporting descriptions. Works across product release lifecycles, customer journeys, research pipelines, and project phases. Not for branching workflows, hierarchical trees, or quantitative comparisons.",
+   "width": 796,
+   "height": 575,
+   "bytes": 58106,
+   "sha256": "7927ee15950c7590287cca3eff603efc124e88e313b7f060bf25058d9671e589",
+   "thumbWidth": 1200,
+   "thumbHeight": 867,
+   "svg": "svg/process-serpentine-arch-pins.svg",
+   "thumb": "thumbs/process-serpentine-arch-pins.webp",
+   "reviewed": true
   },
   {
    "id": "process-shared-stage-trunk-split-output-ribbons",
@@ -13486,7 +13558,16 @@
     "process"
    ],
    "description": "One input joins each exact stage from above while the developed state continues through a common constant-width workstream.",
-   "usageNote": "For proposal development, onboarding plans or service assembly. Shows supplied stage-owned resources consumed during sequential development, not numeric accumulation, completion or guaranteed results."
+   "usageNote": "For proposal development, onboarding plans or service assembly. Shows supplied stage-owned resources consumed during sequential development, not numeric accumulation, completion or guaranteed results.",
+   "width": 656,
+   "height": 369,
+   "bytes": 51080,
+   "sha256": "2b6fb315656ec215dc9eb31520b20af96ab66ed3be7b8dc749af5b7f48f73dfa",
+   "thumbWidth": 1200,
+   "thumbHeight": 675,
+   "svg": "svg/process-stage-owned-input-accumulation-band.svg",
+   "thumb": "thumbs/process-stage-owned-input-accumulation-band.webp",
+   "reviewed": true
   },
   {
    "id": "process-staircase-ribbon-steps",
