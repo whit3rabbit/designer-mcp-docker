@@ -12,7 +12,7 @@
    "id": "table",
    "title": "Table",
    "total": 16,
-   "baked": 8
+   "baked": 9
   },
   {
    "id": "pricing",
@@ -24,19 +24,19 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 15
+   "baked": 16
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 11
+   "baked": 12
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 13
+   "baked": 15
   },
   {
    "id": "funnel",
@@ -48,7 +48,7 @@
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 24
+   "baked": 26
   },
   {
    "id": "flowchart",
@@ -90,13 +90,13 @@
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 15
+   "baked": 16
   },
   {
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 12
+   "baked": 14
   },
   {
    "id": "swot",
@@ -114,7 +114,7 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 16
+   "baked": 17
   },
   {
    "id": "stats",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 14
+   "baked": 16
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 16
+   "baked": 17
   }
  ],
  "total": 1073,
- "baked": 218,
+ "baked": 226,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -956,7 +956,16 @@
     "framework"
    ],
    "description": "A projected barrel with real stave thickness and iron hoops. Four to eight staves across its front each stand exactly as tall as one factor's score on a shared scale; the staves around the back stand at full scale. The water inside sits exactly at the lowest score and spills over the shortest stave into a puddle, and that stave is marked the limiting factor in the accent. Leaders tie every stave top to its label, score and description, and a heading names the scale.",
-   "usageNote": "Use to show that an outcome is held to its weakest factor, Liebig's barrel: team capability by skill, supply chain readiness by link, product launch readiness by workstream, security posture by control, growth by constraint. Scores share one scale from zero to a stated maximum. Not for factors on different scales, additive parts of a total, rankings without a weakest-link argument, or trends over time."
+   "usageNote": "Use to show that an outcome is held to its weakest factor, Liebig's barrel: team capability by skill, supply chain readiness by link, product launch readiness by workstream, security posture by control, growth by constraint. Scores share one scale from zero to a stated maximum. Not for factors on different scales, additive parts of a total, rankings without a weakest-link argument, or trends over time.",
+   "width": 924,
+   "height": 629,
+   "bytes": 166920,
+   "sha256": "b91c0b9cbec02563ad206a8156377b681f9a140e274af6714be324a16d0e1386",
+   "thumbWidth": 1200,
+   "thumbHeight": 817,
+   "svg": "svg/chart-barrel-staves-minimum-water-level.svg",
+   "thumb": "thumbs/chart-barrel-staves-minimum-water-level.webp",
+   "reviewed": true
   },
   {
    "id": "chart-baseplate-target-zones-bricks",
@@ -984,7 +993,16 @@
     "chart"
    ],
    "description": "A bathtub cut along its length and seen square to the cut, with real wall thickness, rolled rims, a back wall and claw feet standing on the period axis. The inner floor of the cut is a smooth no-overshoot curve through each period's rate on a value scale from zero at the left; the interior behind the cut is tinted in three bands, one per supplied phase, bracketed and captioned above. Period labels and their exact values run in two rows under the feet.",
-   "usageNote": "Use for a rate that falls, settles and then rises with age or tenure, the bathtub curve: equipment failure rate by years in service, customer churn by months since signup, employee attrition by tenure, warranty claims by product age. Needs 6 to 20 consecutive equal-length periods and three phases with supplied boundaries. Not for cumulative totals, unordered categories, several series, or a rate without a falling, flat and rising phase."
+   "usageNote": "Use for a rate that falls, settles and then rises with age or tenure, the bathtub curve: equipment failure rate by years in service, customer churn by months since signup, employee attrition by tenure, warranty claims by product age. Needs 6 to 20 consecutive equal-length periods and three phases with supplied boundaries. Not for cumulative totals, unordered categories, several series, or a rate without a falling, flat and rising phase.",
+   "width": 754,
+   "height": 559,
+   "bytes": 207449,
+   "sha256": "ec45058e13af7f887e069a213f309d30b407de2b235b40f72af1c47a35a78120",
+   "thumbWidth": 1200,
+   "thumbHeight": 890,
+   "svg": "svg/chart-bathtub-section-hazard-regimes.svg",
+   "thumb": "thumbs/chart-bathtub-section-hazard-regimes.webp",
+   "reviewed": true
   },
   {
    "id": "chart-battery-cell-charge",
@@ -3804,7 +3822,16 @@
     "process"
    ],
    "description": "One substantial continuous figure-eight carries four upright stage captions in two named phases. The return physically recedes behind the crossing, preserving a single route without a junction or extra state.",
-   "usageNote": "Use for one ordered four-stage process repeating through two phases, two stages per phase. Source order remains the closed recurrence through all four stages. Quiet phase names sit in the openings; the crossing is a true overpass, not a handoff or independently recurring loop. All lengths, areas and depth are schematic and imply no quantities, durations or observed completion."
+   "usageNote": "Use for one ordered four-stage process repeating through two phases, two stages per phase. Source order remains the closed recurrence through all four stages. Quiet phase names sit in the openings; the crossing is a true overpass, not a handoff or independently recurring loop. All lengths, areas and depth are schematic and imply no quantities, durations or observed completion.",
+   "width": 664,
+   "height": 419,
+   "bytes": 134450,
+   "sha256": "3e0897cc5e2e933b8bbf052808130f3dec741b80730621a4bb5e11dbd01dd9b4",
+   "thumbWidth": 1200,
+   "thumbHeight": 757,
+   "svg": "svg/cycle-dimensional-infinity-single-overpass-owned-phases.svg",
+   "thumb": "thumbs/cycle-dimensional-infinity-single-overpass-owned-phases.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-donut-arrow-segments-outer-labels",
@@ -4000,7 +4027,16 @@
     "process"
    ],
    "description": "Four interlocking 270-degree circular annular lobes arranged in a 2x2 clover ring with a true cyclic over-under weave and curved cast shadows at each underlap seam. Each lobe frames a recessed circular icon well and step numeral around a central cross-shaped negative space, paired with four aligned callout cards flanking left and right.",
-   "usageNote": "Suits continuous four-stage cycles, iterative loops, and recurring operating cadences where each stage feeds into the next: PDCA continuous improvement, product discovery loops, quarterly business reviews, or customer lifecycle management. Not for linear step lists with more or fewer than four stages, branching workflows, or quantitative charts."
+   "usageNote": "Suits continuous four-stage cycles, iterative loops, and recurring operating cadences where each stage feeds into the next: PDCA continuous improvement, product discovery loops, quarterly business reviews, or customer lifecycle management. Not for linear step lists with more or fewer than four stages, branching workflows, or quantitative charts.",
+   "width": 918,
+   "height": 461,
+   "bytes": 59429,
+   "sha256": "368ec9c48893ad96c291447f26f1f590eb16a41b01c84378913b2083e886e83a",
+   "thumbWidth": 1200,
+   "thumbHeight": 603,
+   "svg": "svg/cycle-four-link-clover-loop.svg",
+   "thumb": "thumbs/cycle-four-link-clover-loop.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-four-step-infinity-loop",
@@ -7568,7 +7604,16 @@
     "hub-and-spoke"
    ],
    "description": "Three to five nested ring slabs around a raised cylindrical hub, drawn as one projected solid: each level steps down from the one inside it, so its riser shows all round the front. A wedge-shaped slot is cut from the front edge to the hub through every level, and its two walls show each level's cross-section as a stepped stratum, lit on one wall and shaded on the other. The hub's front, framed by the slot, holds the core's icon badge. Each level's label and description sit on a leader from a marker on its own section, alternating left and right, and the core's label leads from the hub's top.",
-   "usageNote": "Use for a core surrounded by three to five ordered layers that each wrap the ones inside: defence-in-depth security layers around protected data, a brand onion from essence to visible attributes, product levels from core benefit to augmented service, stakeholder circles around a team, or the rings of an onion architecture. Ring widths and the height steps are equal and show order only. Not for quantities, shares, sequences in time, or independent categories with no nesting."
+   "usageNote": "Use for a core surrounded by three to five ordered layers that each wrap the ones inside: defence-in-depth security layers around protected data, a brand onion from essence to visible attributes, product levels from core benefit to augmented service, stakeholder circles around a team, or the rings of an onion architecture. Ring widths and the height steps are equal and show order only. Not for quantities, shares, sequences in time, or independent categories with no nesting.",
+   "width": 1058,
+   "height": 431,
+   "bytes": 181168,
+   "sha256": "c12dccaa4a4824944a2b2fa30d885b8346ae6242a87aaeda6766c15ee9a271e9",
+   "thumbWidth": 1200,
+   "thumbHeight": 489,
+   "svg": "svg/layers-keyhole-concentric-levels.svg",
+   "thumb": "thumbs/layers-keyhole-concentric-levels.webp",
+   "reviewed": true
   },
   {
    "id": "layers-laminate-peeling-sheets-valued-thickness",
@@ -8514,7 +8559,16 @@
     "matrix"
    ],
    "description": "Four explicitly positioned quadrant cards with supplied qualitative axis meanings, icons, optional descriptions and one to four points.",
-   "usageNote": "Use for four groups defined by two axes, such as a portfolio matrix, a skill/will grid, or a positioning map, where each quadrant needs a short explanation. Not for plotting individual items, SWOT analyses, processes, or comparisons of named options."
+   "usageNote": "Use for four groups defined by two axes, such as a portfolio matrix, a skill/will grid, or a positioning map, where each quadrant needs a short explanation. Not for plotting individual items, SWOT analyses, processes, or comparisons of named options.",
+   "width": 844,
+   "height": 506,
+   "bytes": 55598,
+   "sha256": "613e26949a9597d1ad92ceb10611f1bd5114bc3c33ab53053af252f351bc7f24",
+   "thumbWidth": 1200,
+   "thumbHeight": 719,
+   "svg": "svg/matrix-quadrant-tinted-cards-bullets.svg",
+   "thumb": "thumbs/matrix-quadrant-tinted-cards-bullets.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-quadrant-trumpet-petals",
@@ -8620,7 +8674,16 @@
     "table"
    ],
    "description": "Four to nine items listed as pointed tabs down the left; each tab's point opens into two 45-degree diagonals of diamond cells running up-right and down-right, so every pair of items meets in exactly one diamond to the right of and halfway between them, the whole lattice tiling a triangle like a mileage chart. A related pair's cell is a shallow faceted stud carrying a dot in its relation kind's color, sized by an optional three-level strength; unrelated pairs stay flat, quiet tiles. An optional focus item's tab and both diagonals are tinted and outlined as one chevron ribbon. A key beside the apex names every declared kind and the strength levels.",
-   "usageNote": "Use for undirected pairwise relationships among four to nine items with two to five kinds of relation: initiative or project interactions, risk correlations, team or stakeholder collaboration, feature or system dependencies without direction, ingredient or drug interactions, supplier overlaps. Strength is ordinal (three named levels), never a measured value. Not for directed dependencies (use a square dependency matrix), more than nine items, numeric correlation coefficients or weighted networks."
+   "usageNote": "Use for undirected pairwise relationships among four to nine items with two to five kinds of relation: initiative or project interactions, risk correlations, team or stakeholder collaboration, feature or system dependencies without direction, ingredient or drug interactions, supplier overlaps. Strength is ordinal (three named levels), never a measured value. Not for directed dependencies (use a square dependency matrix), more than nine items, numeric correlation coefficients or weighted networks.",
+   "width": 636,
+   "height": 451,
+   "bytes": 76346,
+   "sha256": "92710a9bd74fab97205046befec220998fe8c953ef5cbc9487ab3b733bd53328",
+   "thumbWidth": 1200,
+   "thumbHeight": 851,
+   "svg": "svg/matrix-triangular-adjacency-diamonds.svg",
+   "thumb": "thumbs/matrix-triangular-adjacency-diamonds.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-wave-arc-bands-scored-vendors",
@@ -11000,7 +11063,16 @@
     "timeline"
    ],
    "description": "A swimlane roadmap with measured lane icons and names, equal-width period columns, and labeled initiative bars spanning inclusive start and end periods exactly. Touching or overlapping initiatives stack into separate tracks within their lane.",
-   "usageNote": "Use for two to four teams, products or workstreams with two to sixteen scheduled initiatives across two to six supplied periods. Every lane has one to six initiatives. This shows period membership, not partial-period dates or exact elapsed-day durations. Undated work belongs in a different planning layout."
+   "usageNote": "Use for two to four teams, products or workstreams with two to sixteen scheduled initiatives across two to six supplied periods. Every lane has one to six initiatives. This shows period membership, not partial-period dates or exact elapsed-day durations. Undated work belongs in a different planning layout.",
+   "width": 860,
+   "height": 529,
+   "bytes": 55206,
+   "sha256": "3b9125507b9e9c2a85fa8424c8ea9f77dfebb81b004ba492efa655ca391feaed",
+   "thumbWidth": 1200,
+   "thumbHeight": 738,
+   "svg": "svg/roadmap-swimlanes-period-columns-bars.svg",
+   "thumb": "thumbs/roadmap-swimlanes-period-columns-bars.webp",
+   "reviewed": true
   },
   {
    "id": "roadmap-telescope-sections-horizons",

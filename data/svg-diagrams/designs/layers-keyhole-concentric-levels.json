@@ -1,0 +1,37 @@
+{
+ "id": "layers-keyhole-concentric-levels",
+ "title": "Layers · projected concentric ring slabs stepping down from a raised hub · keyhole wedge cut to the hub exposing each level's lit and shaded section · alternating leader labels from the sections",
+ "description": "Three to five nested ring slabs around a raised cylindrical hub, drawn as one projected solid: each level steps down from the one inside it, so its riser shows all round the front. A wedge-shaped slot is cut from the front edge to the hub through every level, and its two walls show each level's cross-section as a stepped stratum, lit on one wall and shaded on the other. The hub's front, framed by the slot, holds the core's icon badge. Each level's label and description sit on a leader from a marker on its own section, alternating left and right, and the core's label leads from the hub's top.",
+ "usageNote": "Use for a core surrounded by three to five ordered layers that each wrap the ones inside: defence-in-depth security layers around protected data, a brand onion from essence to visible attributes, product levels from core benefit to augmented service, stakeholder circles around a team, or the rings of an onion architecture. Ring widths and the height steps are equal and show order only. Not for quantities, shares, sequences in time, or independent categories with no nesting.",
+ "categories": [
+  "layers",
+  "hub-and-spoke"
+ ],
+ "width": 1058,
+ "height": 431,
+ "bytes": 181168,
+ "sha256": "c12dccaa4a4824944a2b2fa30d885b8346ae6242a87aaeda6766c15ee9a271e9",
+ "thumbWidth": 1200,
+ "thumbHeight": 489,
+ "upstream": {
+  "sha256": "269ffaed0c4f0be323e230d1b281330209aacfb4a5cccb9234040596b7886004",
+  "bytes": 146536,
+  "renderedAt": "2026-12-13T00:58:11.231Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:27:42.464Z",
+  "summary": "Rewrapped four descriptions so no line ends in an orphaned word; greys moved to the zinc ramp automatically; no wording or colour changes otherwise.",
+  "changes": {
+   "textLines": 8,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 353156,
+   "docxBytes": 300863,
+   "at": "2026-12-13T14:26:02.318Z"
+  }
+ }
+}
