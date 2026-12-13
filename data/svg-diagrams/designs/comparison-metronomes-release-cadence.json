@@ -1,0 +1,37 @@
+{
+ "id": "comparison-metronomes-release-cadence",
+ "title": "Comparison · pyramid metronomes in a row · sliding weight set to each item's rate on one shared tempo scale · ghost swing · optional target mark",
+ "description": "Three to five wooden pyramid metronomes stand side by side on plinths, each with a nameplate on its front and a printed scale plate behind its pendulum rod. The weight on each rod sits at the item's rate on one shared scale, higher for slower, as on a real metronome; the rod's swing shows as faint ghost positions at both extremes. An optional target draws a line across the scale, a dashed gap to the weight when they differ, and a pill above the case with the target and the difference.",
+ "usageNote": "Use to compare the pace of three to five teams, products or processes in one rate unit against optional targets: release cadence per team, deploys per week, publishing frequency per channel, sprint throughput, inspection rounds per month. Not for amounts that are not rates, mixed units, more than five items, or time series.",
+ "categories": [
+  "comparison",
+  "chart"
+ ],
+ "width": 1236,
+ "height": 545,
+ "bytes": 108536,
+ "sha256": "3c4aabb926f65cb9ab4bb4949ff2a24d7598cd7065398b9e10f1fbfae71089ac",
+ "thumbWidth": 1200,
+ "thumbHeight": 529,
+ "upstream": {
+  "sha256": "34a79ba73913bceeea70d33d193e6f6eedc8618f71f620ce0bee0e0b1793f79e",
+  "bytes": 79742,
+  "renderedAt": "2026-12-13T00:48:09.256Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:40:13.591Z",
+  "summary": "Reworded the subtitle to begin with Example, aligned the near-miss accent blues and target pill tint to the blue ramp, and darkened muted scale and rate labels to zinc #52525b to resolve both low-contrast warnings.",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 354047,
+   "docxBytes": 295742,
+   "at": "2026-12-13T22:39:44.624Z"
+  }
+ }
+}

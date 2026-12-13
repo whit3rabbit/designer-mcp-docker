@@ -1,0 +1,37 @@
+{
+ "id": "finance-dupont-factor-bridge",
+ "title": "DuPont · return on equity attribution",
+ "description": "Decompose the change in return on equity into net margin, asset turnover and equity multiplier. The chart substitutes each new-period factor in that order and reconciles the two returns.",
+ "usageNote": "Supply exactly two periods on a common currency and accounting basis. Revenue, average assets and average equity must be positive. Effects depend on the stated substitution order.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 490,
+ "height": 446,
+ "bytes": 53248,
+ "sha256": "cc8d34a2d73875702fb5a8835e730db67f2348f5cc64d2918205bfcc0bfee175",
+ "thumbWidth": 1200,
+ "thumbHeight": 1092,
+ "upstream": {
+  "sha256": "085ba7af21c5d1f17be34f0b59ca7ec26e6290343c231380e4b855b54f948b98",
+  "bytes": 24566,
+  "renderedAt": "2026-12-13T00:51:05.958Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:40:10.428Z",
+  "summary": "Changed subtitle from Illustrative to Example, moved greys onto the zinc ramp, and widened the embedded font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 214531,
+   "docxBytes": 161314,
+   "at": "2026-12-13T22:39:18.900Z"
+  }
+ }
+}

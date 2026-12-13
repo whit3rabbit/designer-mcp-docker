@@ -1,0 +1,37 @@
+{
+ "id": "cycle-platform-nested-return-channels",
+ "title": "Cycle · thick round platform · straight inlet-to-outlet channel crossing nested return-loop channels cut into its top · channel widths to scale · labels on leaders",
+ "description": "A thick round platform with real volume, crossed by one straight channel that enters from a left arm and leaves through a right arm, and cut by three to five concentric recessed loop channels with visible inner walls that branch off the straight channel and return to its inlet side, innermost the tightest. Every channel's width is drawn to one shared scale from its amount, flow chevrons on each floor show the direction, and each loop, the inlet and the outlet lead on a leader to a label with its name, amount and description.",
+ "usageNote": "Use for a linear flow with nested loops that send part of it back: circular economy material loops (share, repair, refurbish, recycle) between extraction and disposal, customer retention loops between acquisition and churn, capital recycled through a fund, or water reused in a plant. All amounts share one unit and scale. Not for ordered stages without amounts, a single cycle without inflow and outflow, or more than five loops.",
+ "categories": [
+  "cycle",
+  "chart"
+ ],
+ "width": 1018,
+ "height": 439,
+ "bytes": 91574,
+ "sha256": "8d68448e3832561cc1295f71983296da8e88560e41009ad0c7050656ab50cd3c",
+ "thumbWidth": 1200,
+ "thumbHeight": 517,
+ "upstream": {
+  "sha256": "cddf837eb94f04ca2e59e3158ed39845226769c877791184bcc404d9e74cdcc6",
+  "bytes": 60064,
+  "renderedAt": "2026-12-13T00:50:05.493Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:39:32.248Z",
+  "summary": "Reworded the subtitle to start with Example, unified device and flow terminology with a parallel balanced Dispose description, and aligned both accent blues to the standard blue ramp alongside automatic zinc greys.",
+  "changes": {
+   "textLines": 5,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 345263,
+   "docxBytes": 291530,
+   "at": "2026-12-13T22:38:35.120Z"
+  }
+ }
+}

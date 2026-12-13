@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 173
+   "baked": 177
   },
   {
    "id": "table",
@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 78
+   "baked": 79
   },
   {
    "id": "roadmap",
@@ -48,7 +48,7 @@
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 71
+   "baked": 72
   },
   {
    "id": "flowchart",
@@ -72,7 +72,7 @@
    "id": "tree",
    "title": "Tree",
    "total": 34,
-   "baked": 32
+   "baked": 33
   },
   {
    "id": "mind-map",
@@ -114,19 +114,19 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 58
+   "baked": 59
   },
   {
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 43
+   "baked": 45
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 228
+   "baked": 240
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 220
+   "baked": 224
   }
  ],
  "total": 1073,
- "baked": 925,
+ "baked": 938,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -4874,7 +4874,16 @@
     "timeline"
    ],
    "description": "Three to six projected lane plates, one per route, stacked down the page on one shared hour-gridded clock axis. On each plate a translucent glass box spans the route's promised window exactly, and one small solid parcel with tape stands at each supplied arrival time, tinted early, in window or late against that window; close arrivals step to a back or front row without leaving their time. Beside each lane its name and window, and to its right the derived share and counts of arrivals in the window, with a network total under the axis and a key.",
-   "usageNote": "Use for timed arrivals against a promised window on one same-day clock: parcel or grocery deliveries per route, field-service visits against booked slots, inbound trucks against dock appointments, patient arrivals against clinic slots, shuttle arrivals against scheduled bands. Not for dates across several days, windows that cross midnight, more than eight arrivals per lane, more than three arrivals within sixteen minutes on one lane, or spans longer than twelve hours."
+   "usageNote": "Use for timed arrivals against a promised window on one same-day clock: parcel or grocery deliveries per route, field-service visits against booked slots, inbound trucks against dock appointments, patient arrivals against clinic slots, shuttle arrivals against scheduled bands. Not for dates across several days, windows that cross midnight, more than eight arrivals per lane, more than three arrivals within sixteen minutes on one lane, or spans longer than twelve hours.",
+   "width": 926,
+   "height": 527,
+   "bytes": 205609,
+   "sha256": "7ed8bc5bc76aa51c7aa2e5fa16f346d512f73ea43b6c85a520c794c8c4c73d10",
+   "thumbWidth": 1200,
+   "thumbHeight": 683,
+   "svg": "svg/chart-window-slot-parcel-lanes.svg",
+   "thumb": "thumbs/chart-window-slot-parcel-lanes.webp",
+   "reviewed": true
   },
   {
    "id": "chart-wtp-tier-price-gates",
@@ -5155,7 +5164,16 @@
     "chart"
    ],
    "description": "Three to five wooden pyramid metronomes stand side by side on plinths, each with a nameplate on its front and a printed scale plate behind its pendulum rod. The weight on each rod sits at the item's rate on one shared scale, higher for slower, as on a real metronome; the rod's swing shows as faint ghost positions at both extremes. An optional target draws a line across the scale, a dashed gap to the weight when they differ, and a pill above the case with the target and the difference.",
-   "usageNote": "Use to compare the pace of three to five teams, products or processes in one rate unit against optional targets: release cadence per team, deploys per week, publishing frequency per channel, sprint throughput, inspection rounds per month. Not for amounts that are not rates, mixed units, more than five items, or time series."
+   "usageNote": "Use to compare the pace of three to five teams, products or processes in one rate unit against optional targets: release cadence per team, deploys per week, publishing frequency per channel, sprint throughput, inspection rounds per month. Not for amounts that are not rates, mixed units, more than five items, or time series.",
+   "width": 1236,
+   "height": 545,
+   "bytes": 108536,
+   "sha256": "3c4aabb926f65cb9ab4bb4949ff2a24d7598cd7065398b9e10f1fbfae71089ac",
+   "thumbWidth": 1200,
+   "thumbHeight": 529,
+   "svg": "svg/comparison-metronomes-release-cadence.svg",
+   "thumb": "thumbs/comparison-metronomes-release-cadence.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-mirrored-criteria-ribbon-flags",
@@ -5371,7 +5389,16 @@
     "chart"
    ],
    "description": "An open hard-shell suitcase whose interior length is the supplied capacity. Every work item is a block of the same depth and height whose length is its supplied effort on that scale. Blocks are packed into the case in the supplied priority order until the next one no longer fits; it and every later item stand stacked beside the case. Packed items are named with their effort on the open lid's lining, items left out on callouts beside the stack. The case front states the capacity and the derived room left; the stack's heading states the effort left out and the derived amount by which the whole scope exceeds the capacity.",
-   "usageNote": "Use for scope that exceeds a fixed capacity, taken in priority order: features against a release's engineering days, projects against a year's budget, campaign tasks against a quarter's hours, course topics against term weeks. Needs three to eight items with supplied efforts on one basis, a capacity no smaller than any single item, more total effort than capacity, and the first item fitting. Not for capacities spread over several periods or resources, or for items that can be split."
+   "usageNote": "Use for scope that exceeds a fixed capacity, taken in priority order: features against a release's engineering days, projects against a year's budget, campaign tasks against a quarter's hours, course topics against term weeks. Needs three to eight items with supplied efforts on one basis, a capacity no smaller than any single item, more total effort than capacity, and the first item fitting. Not for capacities spread over several periods or resources, or for items that can be split.",
+   "width": 920,
+   "height": 595,
+   "bytes": 130529,
+   "sha256": "c76abdf1a129e32ab74ad0d7e864a7878b9c37007282f0375eb29f20d9ac4f50",
+   "thumbWidth": 1200,
+   "thumbHeight": 776,
+   "svg": "svg/comparison-suitcase-packed-overflow-scope.svg",
+   "thumb": "thumbs/comparison-suitcase-packed-overflow-scope.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-tug-of-war-member-figures-offset-flag",
@@ -6342,7 +6369,16 @@
     "chart"
    ],
    "description": "A thick round platform with real volume, crossed by one straight channel that enters from a left arm and leaves through a right arm, and cut by three to five concentric recessed loop channels with visible inner walls that branch off the straight channel and return to its inlet side, innermost the tightest. Every channel's width is drawn to one shared scale from its amount, flow chevrons on each floor show the direction, and each loop, the inlet and the outlet lead on a leader to a label with its name, amount and description.",
-   "usageNote": "Use for a linear flow with nested loops that send part of it back: circular economy material loops (share, repair, refurbish, recycle) between extraction and disposal, customer retention loops between acquisition and churn, capital recycled through a fund, or water reused in a plant. All amounts share one unit and scale. Not for ordered stages without amounts, a single cycle without inflow and outflow, or more than five loops."
+   "usageNote": "Use for a linear flow with nested loops that send part of it back: circular economy material loops (share, repair, refurbish, recycle) between extraction and disposal, customer retention loops between acquisition and churn, capital recycled through a fund, or water reused in a plant. All amounts share one unit and scale. Not for ordered stages without amounts, a single cycle without inflow and outflow, or more than five loops.",
+   "width": 1018,
+   "height": 439,
+   "bytes": 91574,
+   "sha256": "8d68448e3832561cc1295f71983296da8e88560e41009ad0c7050656ab50cd3c",
+   "thumbWidth": 1200,
+   "thumbHeight": 517,
+   "svg": "svg/cycle-platform-nested-return-channels.svg",
+   "thumb": "thumbs/cycle-platform-nested-return-channels.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-puzzle-ring-stages",
@@ -7088,7 +7124,16 @@
     "framework"
    ],
    "description": "Sales and total cost share a volume axis. Their crossing separates the loss-making and profitable ranges, while the side calculation identifies the contribution per unit.",
-   "usageNote": "Supply fixed cost, variable cost and price in the same monetary unit, plus the maximum units to examine. The linear model assumes a constant selling price and variable cost per unit. Show an in-range crossing."
+   "usageNote": "Supply fixed cost, variable cost and price in the same monetary unit, plus the maximum units to examine. The linear model assumes a constant selling price and variable cost per unit. Show an in-range crossing.",
+   "width": 552,
+   "height": 369,
+   "bytes": 50925,
+   "sha256": "f0a323ab432b9dba4dfac8689778a7dd949f8046cbbd8f91f117c601e7975a6f",
+   "thumbWidth": 1200,
+   "thumbHeight": 802,
+   "svg": "svg/finance-break-even-frontier.svg",
+   "thumb": "thumbs/finance-break-even-frontier.webp",
+   "reviewed": true
   },
   {
    "id": "finance-capex-npv-crossover",
@@ -7147,7 +7192,16 @@
     "comparison"
    ],
    "description": "Decompose the change in return on equity into net margin, asset turnover and equity multiplier. The chart substitutes each new-period factor in that order and reconciles the two returns.",
-   "usageNote": "Supply exactly two periods on a common currency and accounting basis. Revenue, average assets and average equity must be positive. Effects depend on the stated substitution order."
+   "usageNote": "Supply exactly two periods on a common currency and accounting basis. Revenue, average assets and average equity must be positive. Effects depend on the stated substitution order.",
+   "width": 490,
+   "height": 446,
+   "bytes": 53248,
+   "sha256": "cc8d34a2d73875702fb5a8835e730db67f2348f5cc64d2918205bfcc0bfee175",
+   "thumbWidth": 1200,
+   "thumbHeight": 1092,
+   "svg": "svg/finance-dupont-factor-bridge.svg",
+   "thumb": "thumbs/finance-dupont-factor-bridge.webp",
+   "reviewed": true
   },
   {
    "id": "finance-fund-cash-realization",
@@ -7157,7 +7211,16 @@
     "stats"
    ],
    "description": "Pair capital calls and distributions with cumulative net cash to investors. Residual NAV separates value already returned from value still held by the fund.",
-   "usageNote": "Supply chronological periods with paid-in contributions, cash distributions and closing residual net asset value. Use the same investor scope and currency unit throughout. Multiples use total paid-in capital; they are not annualized returns."
+   "usageNote": "Supply chronological periods with paid-in contributions, cash distributions and closing residual net asset value. Use the same investor scope and currency unit throughout. Multiples use total paid-in capital; they are not annualized returns.",
+   "width": 610,
+   "height": 407,
+   "bytes": 56408,
+   "sha256": "3a12bfa4d1a1ead8f63d76dce51265a10aa51fda8e546770063a6274d7a09764",
+   "thumbWidth": 1200,
+   "thumbHeight": 800,
+   "svg": "svg/finance-fund-cash-realization.svg",
+   "thumb": "thumbs/finance-fund-cash-realization.webp",
+   "reviewed": true
   },
   {
    "id": "finance-hedged-settlement-fan",
@@ -7196,7 +7259,16 @@
     "framework"
    ],
    "description": "Allocate exit proceeds between common and one non-participating preferred class. The preferred holder receives the greater of its capped preference payout and its as-converted equity share.",
-   "usageNote": "Supply net distributable exit proceeds after debt, the contractual preference amount and fully diluted preferred ownership. The exit range must include both preference exhaustion and conversion."
+   "usageNote": "Supply net distributable exit proceeds after debt, the contractual preference amount and fully diluted preferred ownership. The exit range must include both preference exhaustion and conversion.",
+   "width": 614,
+   "height": 387,
+   "bytes": 50979,
+   "sha256": "e75d512e0fa49131593276a96848136f9f82cbcc2df9ae1b6dd791fde3a08d5b",
+   "thumbWidth": 1200,
+   "thumbHeight": 757,
+   "svg": "svg/finance-preferred-exit-participation.svg",
+   "thumb": "thumbs/finance-preferred-exit-participation.webp",
+   "reviewed": true
   },
   {
    "id": "finance-recurring-revenue-bridge",
@@ -7206,7 +7278,16 @@
     "stats"
    ],
    "description": "Read signed drivers against a cumulative revenue scale, with the closing balance and net change derived from the ledger.",
-   "usageNote": "Use for an opening recurring-revenue balance and ordered, mutually exclusive movements over one period. All figures use the same currency and magnitude."
+   "usageNote": "Use for an opening recurring-revenue balance and ordered, mutually exclusive movements over one period. All figures use the same currency and magnitude.",
+   "width": 516,
+   "height": 437,
+   "bytes": 50880,
+   "sha256": "3ff9e8ff4aae91c73dcf2c623bf94f11d850248a4f0b4ca354d1ff8cb7a4408d",
+   "thumbWidth": 1200,
+   "thumbHeight": 1016,
+   "svg": "svg/finance-recurring-revenue-bridge.svg",
+   "thumb": "thumbs/finance-recurring-revenue-bridge.webp",
+   "reviewed": true
   },
   {
    "id": "finance-share-issuance-dilution",
@@ -7216,7 +7297,16 @@
     "comparison"
    ],
    "description": "Two ownership discs use one absolute area scale. Original sectors retain the same area and lose angle when new shares enlarge the total.",
-   "usageNote": "Use for one illustrative same-class share issuance, partnership unit admission, or cooperative membership expansion with no change in the original counts."
+   "usageNote": "Use for one illustrative same-class share issuance, partnership unit admission, or cooperative membership expansion with no change in the original counts.",
+   "width": 732,
+   "height": 719,
+   "bytes": 92238,
+   "sha256": "d2f91b2bd88a15a8de1a8af7ae60e185a9826c02db0c06acae589745fe3ae45a",
+   "thumbWidth": 1200,
+   "thumbHeight": 1179,
+   "svg": "svg/finance-share-issuance-dilution.svg",
+   "thumb": "thumbs/finance-share-issuance-dilution.webp",
+   "reviewed": true
   },
   {
    "id": "finance-two-asset-frontier",
@@ -7226,7 +7316,16 @@
     "framework"
    ],
    "description": "Trace every long-only blend of two assets on the volatility–return plane. Locate the minimum-variance mix and distinguish the efficient branch from blends offering less return at the same risk.",
-   "usageNote": "Supply two assets with different expected returns, positive volatilities and their correlation. Expected returns and volatilities are percentages on the same horizon. Use an interior minimum-variance portfolio."
+   "usageNote": "Supply two assets with different expected returns, positive volatilities and their correlation. Expected returns and volatilities are percentages on the same horizon. Use an interior minimum-variance portfolio.",
+   "width": 604,
+   "height": 377,
+   "bytes": 55449,
+   "sha256": "6e9c0b6f9a63d9723f8b12e55602cc15a0d1bd29e200b3d6c63dee44c529dd66",
+   "thumbWidth": 1200,
+   "thumbHeight": 749,
+   "svg": "svg/finance-two-asset-frontier.svg",
+   "thumb": "thumbs/finance-two-asset-frontier.webp",
+   "reviewed": true
   },
   {
    "id": "finance-uniform-price-book",
@@ -7246,7 +7345,16 @@
     "chart"
    ],
    "description": "A fishbone of leaning, tapering blades: one per category, standing above or below the spine, each with an area proportional to its total and divided into organic cells whose areas are its causes' counts. Each cause's label and count sit in a column beside its blade with a leader to its cell; each blade carries its category name and total, and the pointed head the effect and the overall total.",
-   "usageNote": "Use when every record of one outcome has been attributed to exactly one cause in two to six categories of one to five causes each, and the reader should see both which category and which cause carries the most: returned orders, defects, complaints, ticket reasons, incident causes. The smallest category total is at least an eighth of the largest. Not for brainstormed or unweighted hypotheses, records counted under several causes, zero counts, or rates that do not add up."
+   "usageNote": "Use when every record of one outcome has been attributed to exactly one cause in two to six categories of one to five causes each, and the reader should see both which category and which cause carries the most: returned orders, defects, complaints, ticket reasons, incident causes. The smallest category total is at least an eighth of the largest. Not for brainstormed or unweighted hypotheses, records counted under several causes, zero counts, or rates that do not add up.",
+   "width": 860,
+   "height": 541,
+   "bytes": 58078,
+   "sha256": "b3a3e97455664a48875a85a9ce9af621835170a389f56ddc3d6660ce0e711d96",
+   "thumbWidth": 1200,
+   "thumbHeight": 755,
+   "svg": "svg/fishbone-cell-blades.svg",
+   "thumb": "thumbs/fishbone-cell-blades.webp",
+   "reviewed": true
   },
   {
    "id": "fishbone-fin-wedge-causes",
@@ -18887,7 +18995,16 @@
     "hub-and-spoke"
    ],
    "description": "Three to eight equal annular sectors carry measured upright labels around a named center. Visible gaps separate peer dimensions; a schematic-area note makes clear that sizes do not encode quantities.",
-   "usageNote": "Use for dimensions, capabilities, values, or pillars around a shared subject: a wellbeing wheel, leadership competencies, service capabilities, or brand values. Peer segments have no direction, ranking or measured share. Not a cycle, percentage donut, radial hierarchy, or assessment with scores. Labels only; choose a card-based framework for explanations."
+   "usageNote": "Use for dimensions, capabilities, values, or pillars around a shared subject: a wellbeing wheel, leadership competencies, service capabilities, or brand values. Peer segments have no direction, ranking or measured share. Not a cycle, percentage donut, radial hierarchy, or assessment with scores. Labels only; choose a card-based framework for explanations.",
+   "width": 460,
+   "height": 565,
+   "bytes": 48368,
+   "sha256": "704b797dfe13f1cd603fe3f04de1da1af9f9ef1858a415eade3d4e0f31e83360",
+   "thumbWidth": 1200,
+   "thumbHeight": 1474,
+   "svg": "svg/wheel-equal-segments-inner-labels-center-hub.svg",
+   "thumb": "thumbs/wheel-equal-segments-inner-labels-center-hub.webp",
+   "reviewed": true
   },
   {
    "id": "workplace-desk-test-fit",

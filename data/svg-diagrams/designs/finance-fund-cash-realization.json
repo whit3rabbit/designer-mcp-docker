@@ -1,0 +1,37 @@
+{
+ "id": "finance-fund-cash-realization",
+ "title": "Private markets · fund cash realization and remaining value",
+ "description": "Pair capital calls and distributions with cumulative net cash to investors. Residual NAV separates value already returned from value still held by the fund.",
+ "usageNote": "Supply chronological periods with paid-in contributions, cash distributions and closing residual net asset value. Use the same investor scope and currency unit throughout. Multiples use total paid-in capital; they are not annualized returns.",
+ "categories": [
+  "chart",
+  "stats"
+ ],
+ "width": 610,
+ "height": 407,
+ "bytes": 56408,
+ "sha256": "3a12bfa4d1a1ead8f63d76dce51265a10aa51fda8e546770063a6274d7a09764",
+ "thumbWidth": 1200,
+ "thumbHeight": 800,
+ "upstream": {
+  "sha256": "897a226828f017e9775758cf434a5bb63d14b98cb9248925427574ad2f81bde9",
+  "bytes": 29394,
+  "renderedAt": "2026-12-13T00:51:07.087Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:40:32.488Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, mapped slate greys to the zinc ramp, and widened the embedded font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 179332,
+   "docxBytes": 130232,
+   "at": "2026-12-13T22:40:01.150Z"
+  }
+ }
+}
