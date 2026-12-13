@@ -1,0 +1,37 @@
+{
+ "id": "roadmap-rolling-ribbon-curl-crests",
+ "title": "Roadmap · one solid ribbon rolling forward in curled crests · crest height on one value scale · level arrowhead at the last milestone · dated labels above each crest",
+ "description": "One continuous solid ribbon with real width and thickness rolls forward over a floor in waves, its lit outer face rising into each crest and its darker inner face showing where the crest curls over and tucks under. Each crest is a milestone whose top stands as high as its supplied value on one shared scale from the floor; the last milestone levels out into an arrowhead. Above each crest a leader rises to the milestone's date, title, value and description, with a note naming the scale.",
+ "usageNote": "Use for three to six milestones in order, each with one value on the same scale: a product roadmap with revenue targets, a growth plan with customer counts, campaign phases with reach, a hiring plan with headcount. Even spacing shows order only, never time. Not for unvalued lists, mixed units, negative values, branching plans or many milestones.",
+ "categories": [
+  "roadmap",
+  "chart"
+ ],
+ "width": 1096,
+ "height": 569,
+ "bytes": 146454,
+ "sha256": "d795a3bc39ac87f9afdb07d41ac9c67132df971b2b3c941d63d81518ccbeb39f",
+ "thumbWidth": 1200,
+ "thumbHeight": 623,
+ "upstream": {
+  "sha256": "6bedd57a203461bc85b6327dc89ca3a55c053f0b33c518f79107a6b585c15cfc",
+  "bytes": 117638,
+  "renderedAt": "2026-12-13T01:10:28.810Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:02:52.089Z",
+  "summary": "Tightened subtitle and scale note, balanced milestone descriptions into parallel noun phrases without orphans, and moved accent text from #184099 to #1e40af with zinc neutrals.",
+  "changes": {
+   "textLines": 8,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 331448,
+   "docxBytes": 263259,
+   "at": "2026-12-13T23:02:13.283Z"
+  }
+ }
+}

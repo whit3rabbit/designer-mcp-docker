@@ -1,0 +1,36 @@
+{
+ "id": "spiral-plot-seasonal-turns",
+ "title": "Spiral plot · one turn per series · curved value bars on shared spokes · end scale · totals and peaks ledger",
+ "description": "Two to four ordered series of one repeating cycle wound onto a single Archimedean spiral, one turn per series, so the same category of every series sits on the same spoke. Each value is a curved bar growing outward from the spiral line, its radial length exact on one scale drawn as parallel guide spirals and read off an axis at the spiral's open end. Series labels sit at the turn starts, category labels ring the outer turn, and a ledger gives each series' derived total and peak.",
+ "usageNote": "Suits a quantity that repeats over a cycle and is compared across a few cycles: monthly orders, visitors, bookings, energy use or rainfall over two to four years, or weekday traffic over a few weeks. Needs one nonnegative value for every category of every series, in one unit. It shows where in the cycle the peak recurs and whether later cycles are larger; use a line chart for precise comparisons of neighbouring values, for more than four cycles, or for values that can be negative.",
+ "categories": [
+  "chart"
+ ],
+ "width": 879,
+ "height": 778,
+ "bytes": 94014,
+ "sha256": "fdd17129f98c5e91f3c73229d98015d4a2c465771e2bc83187b00fc4c9c2a8e7",
+ "thumbWidth": 1200,
+ "thumbHeight": 1062,
+ "upstream": {
+  "sha256": "833a114616b72bc7e6cf0925fb9407dc3c0e8cbe092af73b39d752328d6ba7c0",
+  "bytes": 64604,
+  "renderedAt": "2026-12-13T00:41:05.808Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:02:28.081Z",
+  "summary": "Updated subtitle to start with Example, normalized ledger caption capitalization, aligned 2025 blue to #2563eb, and moved greys onto zinc.",
+  "changes": {
+   "textLines": 2,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 446313,
+   "docxBytes": 386841,
+   "at": "2026-12-13T23:01:50.915Z"
+  }
+ }
+}

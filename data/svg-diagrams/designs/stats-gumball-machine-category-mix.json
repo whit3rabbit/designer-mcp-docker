@@ -1,0 +1,37 @@
+{
+ "id": "stats-gumball-machine-category-mix",
+ "title": "Unit mix · gumball machine · one ball per counted unit packed in a glass globe · balls colored by category · newest unit waiting in the chute · counts and shares beside it",
+ "description": "A front view of a gumball machine: a glass globe on a cast base with a coin plate, a crank and a dispensing chute. The globe holds exactly one shaded ball per supplied unit, packed from the globe's floor in a hexagonal stack clipped to the round glass and mixed in a fixed shuffle, each ball colored by its category. An optional newest unit sits apart in the chute, counted in its category, with a leader to its label. Beside the machine a key lists every category with its ball, derived count and share of the total, under the derived total.",
+ "usageNote": "Use to show what one counted pool is made of while every unit stays a visible ball: support tickets by category, an investment portfolio by position count, a hiring pipeline by source, survey responses by answer, orders by channel. Takes 2 to 6 categories and 20 to 90 whole units in total, one ball each, with an optional newest unit to single out. Not for amounts that are not whole counts, totals above 90, comparing several pools, or trends over time.",
+ "categories": [
+  "stats",
+  "chart"
+ ],
+ "width": 594,
+ "height": 625,
+ "bytes": 77733,
+ "sha256": "41fa3e8da07b80782d96c153ed23e97c8f067790450d1297c863d4746933f669",
+ "thumbWidth": 1200,
+ "thumbHeight": 1263,
+ "upstream": {
+  "sha256": "3907fe5cf9f89ff339a2ca8b3c6e77a03d61d2896bc8cde19135599ddbb8887e",
+  "bytes": 48865,
+  "renderedAt": "2026-12-13T01:11:14.641Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:02:52.777Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, rewrapped the footnote into three complete sentences, balanced the newest-ticket label to remove an orphaned word, and aligned neutral greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 6,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 653005,
+   "docxBytes": 596546,
+   "at": "2026-12-13T23:02:10.026Z"
+  }
+ }
+}

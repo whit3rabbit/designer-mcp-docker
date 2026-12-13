@@ -1,0 +1,37 @@
+{
+ "id": "pyramid-isometric-ziggurat-tiers-valued-heights",
+ "title": "Pyramid · stepped square ziggurat seen corner-on · solid tiers as tall as their values · ledge leaders to alternating side notes",
+ "description": "Four to eight solid square tiers stacked from the base up in true isometric, seen corner-on so two lit faces show, each tier set back from the one below so a ledge runs along both faces. Every tier is exactly as tall as its supplied value on one shared scale, while the footprints narrow evenly. Each level's title, value and description stand beside the pyramid, alternating left and right, on a leader from a marker on its own ledge, with a note stating the height scale.",
+ "usageNote": "Use for a hierarchy whose levels also carry an amount: spend or effort per maturity level, weights in a hierarchy of needs, headcount per layer of a capability stack, budget per layer of a strategy. Taller tiers mean larger values; the narrowing footprint shows order only. Not for unordered categories, parts that must add to a whole read as areas, or levels without a value.",
+ "categories": [
+  "pyramid",
+  "chart"
+ ],
+ "width": 982,
+ "height": 633,
+ "bytes": 74484,
+ "sha256": "205be05badfcb631dead92ff37a6b2de6b73e7dd8f7fdb46bae151646d44f904",
+ "thumbWidth": 1200,
+ "thumbHeight": 773,
+ "upstream": {
+  "sha256": "49481533f7b1b36ab25355bbc5288d09afb99bbf0ac542ff5e6563c100a7c577",
+  "bytes": 45310,
+  "renderedAt": "2026-12-13T01:09:23.738Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:01:34.770Z",
+  "summary": "Changed the subtitle to begin with Example, balanced the Predictive models description to remove an orphaned word, moved greys onto zinc, and widened the embedded font.",
+  "changes": {
+   "textLines": 4,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 420954,
+   "docxBytes": 352813,
+   "at": "2026-12-13T23:00:49.849Z"
+  }
+ }
+}

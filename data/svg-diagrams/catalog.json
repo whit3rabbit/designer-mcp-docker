@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 189
+   "baked": 191
   },
   {
    "id": "table",
@@ -30,13 +30,13 @@
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 57
+   "baked": 58
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 228
+   "baked": 229
   },
   {
    "id": "funnel",
@@ -84,7 +84,7 @@
    "id": "pyramid",
    "title": "Pyramid",
    "total": 36,
-   "baked": 34
+   "baked": 35
   },
   {
    "id": "layers",
@@ -120,13 +120,13 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 48
+   "baked": 49
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 336
+   "baked": 346
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 242
+   "baked": 243
   }
  ],
  "total": 1073,
- "baked": 1034,
+ "baked": 1044,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -14212,7 +14212,16 @@
     "chart"
    ],
    "description": "A pie whose run of small slices is bracketed and enlarged in a lens beside it at a stated magnification, with each small slice labelled from the lens. The larger slices carry their shares and a key below the pie.",
-   "usageNote": "Use for four to ten parts of one whole when a few adjacent parts are each under 8% and would be unreadable slivers: revenue with a long tail of products, spend with minor lines, traffic with small sources. The small parts must be adjacent, at least two, and together no more than 18% of the whole."
+   "usageNote": "Use for four to ten parts of one whole when a few adjacent parts are each under 8% and would be unreadable slivers: revenue with a long tail of products, spend with minor lines, traffic with small sources. The small parts must be adjacent, at least two, and together no more than 18% of the whole.",
+   "width": 742,
+   "height": 503,
+   "bytes": 54923,
+   "sha256": "72abe06904a6746b9e50185bf10a10306c4ab5c921364157729a4aa113efe64c",
+   "thumbWidth": 1200,
+   "thumbHeight": 813,
+   "svg": "svg/pie-small-slices-magnifier-lens.svg",
+   "thumb": "thumbs/pie-small-slices-magnifier-lens.webp",
+   "reviewed": true
   },
   {
    "id": "plan-adjustable-shelf-fit",
@@ -15929,7 +15938,16 @@
     "chart"
    ],
    "description": "Three to six solid hurdle beams stand in one row on the floor, each as tall as its supplied score on one stated scale. One continuous thick ribbon with lit top and shaded edge climbs over the front of every hurdle, lies across its top and drops behind it, then runs on to an arrowhead that points at the named goal. Each hurdle's title, score and description stand upright beside its end, with a note naming the scale.",
-   "usageNote": "Use for three to six obstacles met in order on the way to one goal, each scored on the same scale: product launch risks by severity, transformation obstacles by effort, hiring blockers by impact, adoption barriers by difficulty. Even spacing shows order only, never time. Not for unscored lists, mixed scales, branching plans or many obstacles."
+   "usageNote": "Use for three to six obstacles met in order on the way to one goal, each scored on the same scale: product launch risks by severity, transformation obstacles by effort, hiring blockers by impact, adoption barriers by difficulty. Even spacing shows order only, never time. Not for unscored lists, mixed scales, branching plans or many obstacles.",
+   "width": 826,
+   "height": 619,
+   "bytes": 231216,
+   "sha256": "93dee3108d5891c13d65d7844dd710e7bc5901441ae507b4a3e15c78b4c71cb2",
+   "thumbWidth": 1200,
+   "thumbHeight": 899,
+   "svg": "svg/process-ribbon-over-valued-hurdles.svg",
+   "thumb": "thumbs/process-ribbon-over-valued-hurdles.webp",
+   "reviewed": true
   },
   {
    "id": "process-rising-arch-ribbons",
@@ -16452,7 +16470,16 @@
     "framework"
    ],
    "description": "Nest supplier spending inside category territories. The footprint of each cell approximates its fraction of total spend, while consolidated supplier shares expose dependence across categories.",
-   "usageNote": "Supply one positive spend amount per category and supplier pair in one currency basis. Reuse the exact supplier name across categories to consolidate it."
+   "usageNote": "Supply one positive spend amount per category and supplier pair in one currency basis. Reuse the exact supplier name across categories to consolidate it.",
+   "width": 612,
+   "height": 375,
+   "bytes": 54719,
+   "sha256": "3ca901172c89d295c973a5aedcff58ee211380c9a09d05490b44f5b39f809889",
+   "thumbWidth": 1200,
+   "thumbHeight": 735,
+   "svg": "svg/procurement-supplier-concentration.svg",
+   "thumb": "thumbs/procurement-supplier-concentration.webp",
+   "reviewed": true
   },
   {
    "id": "procurement-tender-weight-regions",
@@ -16801,7 +16828,16 @@
     "chart"
    ],
    "description": "Four to eight solid square tiers stacked from the base up in true isometric, seen corner-on so two lit faces show, each tier set back from the one below so a ledge runs along both faces. Every tier is exactly as tall as its supplied value on one shared scale, while the footprints narrow evenly. Each level's title, value and description stand beside the pyramid, alternating left and right, on a leader from a marker on its own ledge, with a note stating the height scale.",
-   "usageNote": "Use for a hierarchy whose levels also carry an amount: spend or effort per maturity level, weights in a hierarchy of needs, headcount per layer of a capability stack, budget per layer of a strategy. Taller tiers mean larger values; the narrowing footprint shows order only. Not for unordered categories, parts that must add to a whole read as areas, or levels without a value."
+   "usageNote": "Use for a hierarchy whose levels also carry an amount: spend or effort per maturity level, weights in a hierarchy of needs, headcount per layer of a capability stack, budget per layer of a strategy. Taller tiers mean larger values; the narrowing footprint shows order only. Not for unordered categories, parts that must add to a whole read as areas, or levels without a value.",
+   "width": 982,
+   "height": 633,
+   "bytes": 74484,
+   "sha256": "205be05badfcb631dead92ff37a6b2de6b73e7dd8f7fdb46bae151646d44f904",
+   "thumbWidth": 1200,
+   "thumbHeight": 773,
+   "svg": "svg/pyramid-isometric-ziggurat-tiers-valued-heights.svg",
+   "thumb": "thumbs/pyramid-isometric-ziggurat-tiers-valued-heights.webp",
+   "reviewed": true
   },
   {
    "id": "pyramid-jigsaw-tiers-pending-pieces-lifted",
@@ -17423,7 +17459,16 @@
     "chart"
    ],
    "description": "One continuous solid ribbon with real width and thickness rolls forward over a floor in waves, its lit outer face rising into each crest and its darker inner face showing where the crest curls over and tucks under. Each crest is a milestone whose top stands as high as its supplied value on one shared scale from the floor; the last milestone levels out into an arrowhead. Above each crest a leader rises to the milestone's date, title, value and description, with a note naming the scale.",
-   "usageNote": "Use for three to six milestones in order, each with one value on the same scale: a product roadmap with revenue targets, a growth plan with customer counts, campaign phases with reach, a hiring plan with headcount. Even spacing shows order only, never time. Not for unvalued lists, mixed units, negative values, branching plans or many milestones."
+   "usageNote": "Use for three to six milestones in order, each with one value on the same scale: a product roadmap with revenue targets, a growth plan with customer counts, campaign phases with reach, a hiring plan with headcount. Even spacing shows order only, never time. Not for unvalued lists, mixed units, negative values, branching plans or many milestones.",
+   "width": 1096,
+   "height": 569,
+   "bytes": 146454,
+   "sha256": "d795a3bc39ac87f9afdb07d41ac9c67132df971b2b3c941d63d81518ccbeb39f",
+   "thumbWidth": 1200,
+   "thumbHeight": 623,
+   "svg": "svg/roadmap-rolling-ribbon-curl-crests.svg",
+   "thumb": "thumbs/roadmap-rolling-ribbon-curl-crests.webp",
+   "reviewed": true
   },
   {
    "id": "roadmap-stepping-stones-crossing",
@@ -17575,7 +17620,16 @@
     "comparison"
    ],
    "description": "Show signed bookings and additional commitments by quarter on one quota scale. The open distance to target distinguishes the forecast shortfall from the volume already won.",
-   "usageNote": "Use for two to four periods on the same monetary basis. Give booked, committed additional pipeline and quota; commitments exclude booked business."
+   "usageNote": "Use for two to four periods on the same monetary basis. Give booked, committed additional pipeline and quota; commitments exclude booked business.",
+   "width": 504,
+   "height": 421,
+   "bytes": 51300,
+   "sha256": "7b5f5e816dafdc9fe1dc0bb9956d4c5c362c797d4baa158771e2d9cec4513a4f",
+   "thumbWidth": 1200,
+   "thumbHeight": 1002,
+   "svg": "svg/sales-quarter-coverage.svg",
+   "thumb": "thumbs/sales-quarter-coverage.webp",
+   "reviewed": true
   },
   {
    "id": "sankey-branch-allocation",
@@ -17691,7 +17745,16 @@
     "comparison"
    ],
    "description": "Two numeric columns joined by category lines; measured end labels retain category names and exact values with leaders when needed.",
-   "usageNote": "Use to compare supplied observations for the same categories at two periods with a common unit. Unlike a dumbbell row chart, shared vertical positions reveal relative ordering changes. Not a time series with intermediate observations, a causal diagram or mixed-unit comparison."
+   "usageNote": "Use to compare supplied observations for the same categories at two periods with a common unit. Unlike a dumbbell row chart, shared vertical positions reveal relative ordering changes. Not a time series with intermediate observations, a causal diagram or mixed-unit comparison.",
+   "width": 532,
+   "height": 566,
+   "bytes": 54407,
+   "sha256": "a0f8a3bae96ab3a04aa05ccc8cc3a228dd8b304f170342cefc9e81d5c5238c0e",
+   "thumbWidth": 1200,
+   "thumbHeight": 1276,
+   "svg": "svg/slope-two-periods-direct-value-labels.svg",
+   "thumb": "thumbs/slope-two-periods-direct-value-labels.webp",
+   "reviewed": true
   },
   {
    "id": "spectrum-mixer-faders-value-target-gap",
@@ -17700,7 +17763,16 @@
     "chart"
    ],
    "description": "Three to seven rows drawn as the fader channels of one console panel. Each channel has a name plate, its high pole above and its low pole below a recessed slot with an engraved 0 to 10 scale. A raised fader cap in the accent rests at the row's value and a neutral flag with a needle marks its target on the same scale; the stretch of slot between them is lit, so each gap is a visible length. A readout under each channel shows both numbers, with a key along the bottom of the panel.",
-   "usageNote": "Suits a profile of several traits, each scored between two named opposites and compared with a second profile: product positioning today against a target, a team's working style against the role it needs, a current against a target operating model, a brand's personality against a competitor's. Needs a value and a target from 0 to 10 for every row. Not for one scale holding many items, for more than two profiles, or for traits without opposite poles: use a spectrum, a radar or a bullet chart there."
+   "usageNote": "Suits a profile of several traits, each scored between two named opposites and compared with a second profile: product positioning today against a target, a team's working style against the role it needs, a current against a target operating model, a brand's personality against a competitor's. Needs a value and a target from 0 to 10 for every row. Not for one scale holding many items, for more than two profiles, or for traits without opposite poles: use a spectrum, a radar or a bullet chart there.",
+   "width": 922,
+   "height": 598,
+   "bytes": 100473,
+   "sha256": "455d40d9a29558f1b5a63c03156f6e87e5a71296ec6212cf73b94136a15e79b9",
+   "thumbWidth": 1200,
+   "thumbHeight": 778,
+   "svg": "svg/spectrum-mixer-faders-value-target-gap.svg",
+   "thumb": "thumbs/spectrum-mixer-faders-value-target-gap.webp",
+   "reviewed": true
   },
   {
    "id": "spectrum-pole-labels-positioned-markers",
@@ -17719,7 +17791,16 @@
     "chart"
    ],
    "description": "Two to four ordered series of one repeating cycle wound onto a single Archimedean spiral, one turn per series, so the same category of every series sits on the same spoke. Each value is a curved bar growing outward from the spiral line, its radial length exact on one scale drawn as parallel guide spirals and read off an axis at the spiral's open end. Series labels sit at the turn starts, category labels ring the outer turn, and a ledger gives each series' derived total and peak.",
-   "usageNote": "Suits a quantity that repeats over a cycle and is compared across a few cycles: monthly orders, visitors, bookings, energy use or rainfall over two to four years, or weekday traffic over a few weeks. Needs one nonnegative value for every category of every series, in one unit. It shows where in the cycle the peak recurs and whether later cycles are larger; use a line chart for precise comparisons of neighbouring values, for more than four cycles, or for values that can be negative."
+   "usageNote": "Suits a quantity that repeats over a cycle and is compared across a few cycles: monthly orders, visitors, bookings, energy use or rainfall over two to four years, or weekday traffic over a few weeks. Needs one nonnegative value for every category of every series, in one unit. It shows where in the cycle the peak recurs and whether later cycles are larger; use a line chart for precise comparisons of neighbouring values, for more than four cycles, or for values that can be negative.",
+   "width": 879,
+   "height": 778,
+   "bytes": 94014,
+   "sha256": "fdd17129f98c5e91f3c73229d98015d4a2c465771e2bc83187b00fc4c9c2a8e7",
+   "thumbWidth": 1200,
+   "thumbHeight": 1062,
+   "svg": "svg/spiral-plot-seasonal-turns.svg",
+   "thumb": "thumbs/spiral-plot-seasonal-turns.webp",
+   "reviewed": true
   },
   {
    "id": "state-machine-rounded-states-labeled-transitions",
@@ -17821,7 +17902,16 @@
     "chart"
    ],
    "description": "A front view of a gumball machine: a glass globe on a cast base with a coin plate, a crank and a dispensing chute. The globe holds exactly one shaded ball per supplied unit, packed from the globe's floor in a hexagonal stack clipped to the round glass and mixed in a fixed shuffle, each ball colored by its category. An optional newest unit sits apart in the chute, counted in its category, with a leader to its label. Beside the machine a key lists every category with its ball, derived count and share of the total, under the derived total.",
-   "usageNote": "Use to show what one counted pool is made of while every unit stays a visible ball: support tickets by category, an investment portfolio by position count, a hiring pipeline by source, survey responses by answer, orders by channel. Takes 2 to 6 categories and 20 to 90 whole units in total, one ball each, with an optional newest unit to single out. Not for amounts that are not whole counts, totals above 90, comparing several pools, or trends over time."
+   "usageNote": "Use to show what one counted pool is made of while every unit stays a visible ball: support tickets by category, an investment portfolio by position count, a hiring pipeline by source, survey responses by answer, orders by channel. Takes 2 to 6 categories and 20 to 90 whole units in total, one ball each, with an optional newest unit to single out. Not for amounts that are not whole counts, totals above 90, comparing several pools, or trends over time.",
+   "width": 594,
+   "height": 625,
+   "bytes": 77733,
+   "sha256": "41fa3e8da07b80782d96c153ed23e97c8f067790450d1297c863d4746933f669",
+   "thumbWidth": 1200,
+   "thumbHeight": 1263,
+   "svg": "svg/stats-gumball-machine-category-mix.svg",
+   "thumb": "thumbs/stats-gumball-machine-category-mix.webp",
+   "reviewed": true
   },
   {
    "id": "stats-headline-panel-divided-side-values",
