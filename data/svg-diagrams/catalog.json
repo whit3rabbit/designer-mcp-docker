@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 61
+   "baked": 66
   },
   {
    "id": "table",
@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 39
+   "baked": 40
   },
   {
    "id": "roadmap",
@@ -36,13 +36,13 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 39
+   "baked": 41
   },
   {
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 24
+   "baked": 26
   },
   {
    "id": "cycle",
@@ -96,7 +96,7 @@
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 24
+   "baked": 25
   },
   {
    "id": "swot",
@@ -114,7 +114,7 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 24
+   "baked": 25
   },
   {
    "id": "stats",
@@ -132,7 +132,7 @@
    "id": "map",
    "title": "Map",
    "total": 24,
-   "baked": 15
+   "baked": 17
   },
   {
    "id": "list",
@@ -144,7 +144,7 @@
    "id": "cards",
    "title": "Cards",
    "total": 11,
-   "baked": 9
+   "baked": 10
   },
   {
    "id": "journey",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 39
+   "baked": 42
   }
  ],
  "total": 1073,
- "baked": 385,
+ "baked": 396,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -5705,7 +5705,16 @@
     "hub-and-spoke"
    ],
    "description": "Two flows of one to three constant-width arrow lanes each, wound in an S round a hub badge in a central hole. One flow rises up the left of the hole, turns over the top and runs right; the other drops down the right, turns under the bottom and runs left. Within each flow the lanes are nested: every turn is an exact concentric arc about the shared center, one pitch from its neighbour, and the arrowheads step out one pitch per lane. Each lane's straight tail slips under the other flow's innermost lane, with a quiet contact shade, so the two flows interlock. The lanes are plates with lit tops and shaded sides; each carries its label along its run, an icon badge by its head and its number on its turn. Each flow's name and numbered descriptions sit in a text column in the free corner beside its heads.",
-   "usageNote": "Use for two opposing or reciprocal flows exchanged through one shared center, each with one to three parallel lanes: the supply and demand sides of a marketplace, inbound and outbound logistics, what a team gives and takes, data ingested and served by a platform, requests and responses, sales and service motions. Lane order carries no rank. Not for sequences of steps, a single one-directional flow, more than two parties, or quantities to scale."
+   "usageNote": "Use for two opposing or reciprocal flows exchanged through one shared center, each with one to three parallel lanes: the supply and demand sides of a marketplace, inbound and outbound logistics, what a team gives and takes, data ingested and served by a platform, requests and responses, sales and service motions. Lane order carries no rank. Not for sequences of steps, a single one-directional flow, more than two parties, or quantities to scale.",
+   "width": 884,
+   "height": 453,
+   "bytes": 130706,
+   "sha256": "b6e05622ca287816ad0f0d682ad7c6d67a4f199f374df16b25dddf641d60a31e",
+   "thumbWidth": 1200,
+   "thumbHeight": 615,
+   "svg": "svg/flow-nested-s-arrow-lanes.svg",
+   "thumb": "thumbs/flow-nested-s-arrow-lanes.webp",
+   "reviewed": true
   },
   {
    "id": "flow-root-split-curved-faceted-arrows",
@@ -6091,7 +6100,16 @@
     "framework"
    ],
    "description": "One isometric cube stands for the whole, with its near top corner block cut away to the cube's half edge. The cut exposes three darker inside walls under the shared light, and a smaller core cube sits in the inner corner of the notch, its three visible faces carrying the numbers of three components. A leader runs from each core face to an icon label in a column on either side, and the whole's label sits on a leader from the outer shell.",
-   "usageNote": "Use for one whole and the three components inside it that make it work: a product and the capabilities behind it, a service and what powers it, a brand and its core values, a strategy and its three foundations. Exactly three components, one per visible core face. Proportions are schematic and carry no share or value; the drawing says so in a note. Not for quantities, sequences, rankings or more than three parts."
+   "usageNote": "Use for one whole and the three components inside it that make it work: a product and the capabilities behind it, a service and what powers it, a brand and its core values, a strategy and its three foundations. Exactly three components, one per visible core face. Proportions are schematic and carry no share or value; the drawing says so in a note. Not for quantities, sequences, rankings or more than three parts.",
+   "width": 1054,
+   "height": 617,
+   "bytes": 64095,
+   "sha256": "f7c7e25d1a4602a3470fd4bc14f4267b690a9fcaca0b8664cfcccbab4fac6b68",
+   "thumbWidth": 1200,
+   "thumbHeight": 702,
+   "svg": "svg/framework-cube-cutaway-core.svg",
+   "thumb": "thumbs/framework-cube-cutaway-core.webp",
+   "reviewed": true
   },
   {
    "id": "framework-cube-lattice-nodes",
@@ -6100,7 +6118,16 @@
     "framework"
    ],
    "description": "Eight small solid cubes stand at the corners of a cube frame seen from a raised three-quarter view, four in a top layer and four in a bottom layer, each layer in its own color. Every supplied link is a square rod along a frame edge, running between two neighbouring cubes of one layer in the layer's color or between a cube and the cube directly under it in a neutral color, painted in true depth order so rods pass behind and in front of cubes. Each cube carries its number on the nearest face no rod or nearer cube covers, and a leader runs to its numbered label in a column on either side, top layer above bottom layer; a key names the two layers.",
-   "usageNote": "Use for two layers of four parts each, where each part works with its neighbours in its layer and with its counterpart in the other layer: four strategic capabilities over the four operational ones that deliver them, four leadership roles over their delivery teams, four product services over the data stores behind them, four regional hubs over their local partners. Only supplied links are drawn, and every link joins neighbours on the frame. Cube positions are schematic and carry no value or rank. Not for more or fewer than eight parts, links between non-neighbours, quantities, sequences or hierarchies."
+   "usageNote": "Use for two layers of four parts each, where each part works with its neighbours in its layer and with its counterpart in the other layer: four strategic capabilities over the four operational ones that deliver them, four leadership roles over their delivery teams, four product services over the data stores behind them, four regional hubs over their local partners. Only supplied links are drawn, and every link joins neighbours on the frame. Cube positions are schematic and carry no value or rank. Not for more or fewer than eight parts, links between non-neighbours, quantities, sequences or hierarchies.",
+   "width": 1082,
+   "height": 610,
+   "bytes": 137884,
+   "sha256": "d4e872e00ca2606f6e496648614701e44e87a17ba4309e397c6b3c74c23cfb19",
+   "thumbWidth": 1200,
+   "thumbHeight": 677,
+   "svg": "svg/framework-cube-lattice-nodes.svg",
+   "thumb": "thumbs/framework-cube-lattice-nodes.webp",
+   "reviewed": true
   },
   {
    "id": "framework-cynefin-curved-domains-confusion-center-cliff-fold",
@@ -6129,7 +6156,16 @@
     "framework"
    ],
    "description": "Four broad diamond facets surround one central premise with complete peer-perspective text integrated in the facets.",
-   "usageNote": "For program plans, career development or partnership design. Four facets show peer perspectives around a common premise, not numerical weights, assessed alignment or a chronological process."
+   "usageNote": "For program plans, career development or partnership design. Four facets show peer perspectives around a common premise, not numerical weights, assessed alignment or a chronological process.",
+   "width": 652,
+   "height": 698,
+   "bytes": 50204,
+   "sha256": "d0beaa01e3d61a44931e53858fda1f17f5ef3d28af8537bc109b1941fb4081b5",
+   "thumbWidth": 1200,
+   "thumbHeight": 1284,
+   "svg": "svg/framework-diamond-perspectives-shared-core.svg",
+   "thumb": "thumbs/framework-diamond-perspectives-shared-core.webp",
+   "reviewed": true
   },
   {
    "id": "framework-double-diamond-shared-definition",
@@ -7353,7 +7389,16 @@
     "process"
    ],
    "description": "A continuous solid cone narrows through three or four touching frustum tiers, each with a readable stage title, an optional supplied display value and an independently optional explanatory callout.",
-   "usageNote": "Use for a compact overview of ordered narrowing stages: sales, hiring or idea screening. The cone is schematic, and supplied value strings do not determine its geometry. Not for quantitatively proportional cohort areas, exact retention rates or branching routes."
+   "usageNote": "Use for a compact overview of ordered narrowing stages: sales, hiring or idea screening. The cone is schematic, and supplied value strings do not determine its geometry. Not for quantitatively proportional cohort areas, exact retention rates or branching routes.",
+   "width": 636,
+   "height": 679,
+   "bytes": 111411,
+   "sha256": "534b092b58a30ce64fcb53b5aba010bdd4c060e506593c4dd464c95c1b85c0b2",
+   "thumbWidth": 1200,
+   "thumbHeight": 1281,
+   "svg": "svg/funnel-isometric-conical-frustum-tiers-stage-callouts.svg",
+   "thumb": "thumbs/funnel-isometric-conical-frustum-tiers-stage-callouts.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-isometric-cube-stack",
@@ -7417,7 +7462,16 @@
     "process"
    ],
    "description": "A modular 3–5 tier V-shaped funnel built from true 3D isometric studded building blocks narrowing from wide outer pairs down to a single bottom output block. Each tier carries three lit faces, exposed cylindrical top studs, a face-aligned icon on its front-right wall, and a stepped left-side callout card linked by a color-matched connector over a descending vertical guide arrow.",
-   "usageNote": "Suits 3–5 stage qualitative or structural funnels where broad inputs narrow into a single focused outcome: B2B sales pipelines, hiring funnels, product discovery filtering, or customer conversion stages. Not for quantitative area-proportional charts or branching workflows."
+   "usageNote": "Suits 3–5 stage qualitative or structural funnels where broad inputs narrow into a single focused outcome: B2B sales pipelines, hiring funnels, product discovery filtering, or customer conversion stages. Not for quantitative area-proportional charts or branching workflows.",
+   "width": 886,
+   "height": 677,
+   "bytes": 137482,
+   "sha256": "e78016a12827d4e3ae9106d894468d08fe5c47e1d19051fbdd1cfdf3d15d953d",
+   "thumbWidth": 1200,
+   "thumbHeight": 917,
+   "svg": "svg/funnel-isometric-studded-bricks.svg",
+   "thumb": "thumbs/funnel-isometric-studded-bricks.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-layered-chevron-cut-sheets",
@@ -9104,7 +9158,16 @@
     "comparison"
    ],
    "description": "Matched maps compare direct shipping with a shared hub. Line widths follow shipment counts, and a ledger compares the total distance weighted by those counts.",
-   "usageNote": "Use for two to four origin sites, one transfer hub and one shared receiving site in the contiguous U.S. map frame. Supply distances for the routes being compared."
+   "usageNote": "Use for two to four origin sites, one transfer hub and one shared receiving site in the contiguous U.S. map frame. Supply distances for the routes being compared.",
+   "width": 908,
+   "height": 665,
+   "bytes": 268446,
+   "sha256": "7c49a6b9be7ba937d42ac6743c6d7c2c99ff1e069a83516682f698e7947656f8",
+   "thumbWidth": 1200,
+   "thumbHeight": 879,
+   "svg": "svg/map-shipment-hub-consolidation.svg",
+   "thumb": "thumbs/map-shipment-hub-consolidation.webp",
+   "reviewed": true
   },
   {
    "id": "map-site-plan-variance-discs",
@@ -9287,7 +9350,16 @@
     "comparison"
    ],
    "description": "A projected grid raises one prism per origin–destination pair. The retained diagonal and the exact transition ledger expose both stability and movement.",
-   "usageNote": "Use for satisfaction bands, training levels, service statuses, or risk classes measured on the same closed cohort at two times. Every origin–destination combination is supplied, including zeros."
+   "usageNote": "Use for satisfaction bands, training levels, service statuses, or risk classes measured on the same closed cohort at two times. Every origin–destination combination is supplied, including zeros.",
+   "width": 820,
+   "height": 539,
+   "bytes": 92253,
+   "sha256": "f5f62b9e8008e0065077a7f1e301b1afcbdbce0b08a91b66b9816f49ccd8d7cb",
+   "thumbWidth": 1200,
+   "thumbHeight": 789,
+   "svg": "svg/matrix-cohort-transition-relief.svg",
+   "thumb": "thumbs/matrix-cohort-transition-relief.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-concentric-sector-ring-owned-fields",
@@ -9923,7 +9995,16 @@
     "comparison"
    ],
    "description": "Partition a square operating district by the nearest branch and assign each service location to that branch. The companion register totals the weekly stops in each territory.",
-   "usageNote": "Supply planar coordinates in kilometers on a common square district, its side length, branch sites and distinct service points with weekly stop counts. Use straight-line distance; each location must have a unique nearest branch."
+   "usageNote": "Supply planar coordinates in kilometers on a common square district, its side length, branch sites and distinct service points with weekly stop counts. Use straight-line distance; each location must have a unique nearest branch.",
+   "width": 496,
+   "height": 455,
+   "bytes": 54024,
+   "sha256": "529e3a57d69a8c5e967ba44e1e27acb54ac7c1d2c11310272cfe6ab6e1ab1249",
+   "thumbWidth": 1200,
+   "thumbHeight": 1101,
+   "svg": "svg/operations-branch-catchments.svg",
+   "thumb": "thumbs/operations-branch-catchments.webp",
+   "reviewed": true
   },
   {
    "id": "operations-kpi-correlogram",
@@ -9983,7 +10064,16 @@
     "cards"
    ],
    "description": "Two to four equal cards in one row, with icon badges, names and taglines, checked strengths below a shared divider line, and optional best-for pills aligned along the bottom.",
-   "usageNote": "Use for choosing between approaches, tools, plans, or vendors with independent strengths and optional audience guidance. Not for corresponding feature rows, ratings, processes, or timelines."
+   "usageNote": "Use for choosing between approaches, tools, plans, or vendors with independent strengths and optional audience guidance. Not for corresponding feature rows, ratings, processes, or timelines.",
+   "width": 814,
+   "height": 431,
+   "bytes": 55537,
+   "sha256": "bbf09cc107fea1626e43b2ca73286c9a040ec483a48a0710cbef4b2b1623ffdf",
+   "thumbWidth": 1200,
+   "thumbHeight": 635,
+   "svg": "svg/option-cards-row-icon-points.svg",
+   "thumb": "thumbs/option-cards-row-icon-points.webp",
+   "reviewed": true
   },
   {
    "id": "org-chart-department-portraits",
@@ -13733,7 +13823,16 @@
     "timeline"
    ],
    "description": "A vertical rail down the middle with milestone cards alternating left and right; each card has an icon badge beside its title and description and joins its rail marker by a neutral connector, with an optional date beside the marker on the far side of the rail.",
-   "usageNote": "Use for three to eight milestones or phases in time order that read top to bottom, such as a project rollout, a product launch, a company history, or a migration plan, with or without dates. Not for comparisons, hierarchies, cycles that repeat, or items with no order in time."
+   "usageNote": "Use for three to eight milestones or phases in time order that read top to bottom, such as a project rollout, a product launch, a company history, or a migration plan, with or without dates. Not for comparisons, hierarchies, cycles that repeat, or items with no order in time.",
+   "width": 812,
+   "height": 439,
+   "bytes": 57159,
+   "sha256": "691f93f52983bb29bf565f810887934775c7130d8a339939f3457d6f8b30e839",
+   "thumbWidth": 1200,
+   "thumbHeight": 649,
+   "svg": "svg/timeline-vertical-center-rail-icon-cards.svg",
+   "thumb": "thumbs/timeline-vertical-center-rail-icon-cards.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-vertical-date-column-text-entries",

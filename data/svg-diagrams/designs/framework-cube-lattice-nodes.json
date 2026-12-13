@@ -1,0 +1,36 @@
+{
+ "id": "framework-cube-lattice-nodes",
+ "title": "Framework · cube lattice of eight node cubes joined by edge rods · two layers colored by group · number on a free cube face · leadered labels in two columns",
+ "description": "Eight small solid cubes stand at the corners of a cube frame seen from a raised three-quarter view, four in a top layer and four in a bottom layer, each layer in its own color. Every supplied link is a square rod along a frame edge, running between two neighbouring cubes of one layer in the layer's color or between a cube and the cube directly under it in a neutral color, painted in true depth order so rods pass behind and in front of cubes. Each cube carries its number on the nearest face no rod or nearer cube covers, and a leader runs to its numbered label in a column on either side, top layer above bottom layer; a key names the two layers.",
+ "usageNote": "Use for two layers of four parts each, where each part works with its neighbours in its layer and with its counterpart in the other layer: four strategic capabilities over the four operational ones that deliver them, four leadership roles over their delivery teams, four product services over the data stores behind them, four regional hubs over their local partners. Only supplied links are drawn, and every link joins neighbours on the frame. Cube positions are schematic and carry no value or rank. Not for more or fewer than eight parts, links between non-neighbours, quantities, sequences or hierarchies.",
+ "categories": [
+  "framework"
+ ],
+ "width": 1082,
+ "height": 610,
+ "bytes": 137884,
+ "sha256": "d4e872e00ca2606f6e496648614701e44e87a17ba4309e397c6b3c74c23cfb19",
+ "thumbWidth": 1200,
+ "thumbHeight": 677,
+ "upstream": {
+  "sha256": "c9cf83b0d4fdeabb8e34d1e0ecb8292a1cbb30b5e914999d104c7209753a8814",
+  "bytes": 108776,
+  "renderedAt": "2026-12-12T22:22:55.263Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:29:22.451Z",
+  "summary": "Rebalanced six two-line label descriptions to break at natural points and remove the orphaned word, and snapped the near-miss accent blue 245cd6 on the cube side faces to the accent-family step 1d4ed8.",
+  "changes": {
+   "textLines": 12,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 426755,
+   "docxBytes": 364411,
+   "at": "2026-12-13T15:26:39.929Z"
+  }
+ }
+}

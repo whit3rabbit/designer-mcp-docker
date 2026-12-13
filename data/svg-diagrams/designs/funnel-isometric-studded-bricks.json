@@ -1,0 +1,37 @@
+{
+ "id": "funnel-isometric-studded-bricks",
+ "title": "Funnel · isometric studded building blocks · stepped callouts · descending guide arrow",
+ "description": "A modular 3–5 tier V-shaped funnel built from true 3D isometric studded building blocks narrowing from wide outer pairs down to a single bottom output block. Each tier carries three lit faces, exposed cylindrical top studs, a face-aligned icon on its front-right wall, and a stepped left-side callout card linked by a color-matched connector over a descending vertical guide arrow.",
+ "usageNote": "Suits 3–5 stage qualitative or structural funnels where broad inputs narrow into a single focused outcome: B2B sales pipelines, hiring funnels, product discovery filtering, or customer conversion stages. Not for quantitative area-proportional charts or branching workflows.",
+ "categories": [
+  "funnel",
+  "process"
+ ],
+ "width": 886,
+ "height": 677,
+ "bytes": 137482,
+ "sha256": "e78016a12827d4e3ae9106d894468d08fe5c47e1d19051fbdd1cfdf3d15d953d",
+ "thumbWidth": 1200,
+ "thumbHeight": 917,
+ "upstream": {
+  "sha256": "2325bce36996462879af395e56188ee0998599560e8ffd78cf4c6154c542e1a8",
+  "bytes": 107325,
+  "renderedAt": "2026-12-13T00:55:29.188Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:26:50.449Z",
+  "summary": "Removed the (illustrative) heading hedge, marked the subtitle as example data, rebalanced three callout line breaks and renamed the vague caption to Not to scale; greys moved to zinc and no colour edits were needed since every text already met contrast and the blue scale is data.",
+  "changes": {
+   "textLines": 9,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 384186,
+   "docxBytes": 312695,
+   "at": "2026-12-13T15:23:56.040Z"
+  }
+ }
+}

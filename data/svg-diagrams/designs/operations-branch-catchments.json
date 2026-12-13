@@ -1,0 +1,37 @@
+{
+ "id": "operations-branch-catchments",
+ "title": "Branch catchments · nearest-site service demand",
+ "description": "Partition a square operating district by the nearest branch and assign each service location to that branch. The companion register totals the weekly stops in each territory.",
+ "usageNote": "Supply planar coordinates in kilometers on a common square district, its side length, branch sites and distinct service points with weekly stop counts. Use straight-line distance; each location must have a unique nearest branch.",
+ "categories": [
+  "map",
+  "comparison"
+ ],
+ "width": 496,
+ "height": 455,
+ "bytes": 54024,
+ "sha256": "529e3a57d69a8c5e967ba44e1e27acb54ac7c1d2c11310272cfe6ab6e1ab1249",
+ "thumbWidth": 1200,
+ "thumbHeight": 1101,
+ "upstream": {
+  "sha256": "1882a692e66f980562f93699d88f7636d0dcba84fc92bc77a0d4ff52643dbc9b",
+  "bytes": 22742,
+  "renderedAt": "2026-12-13T01:02:15.787Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:26:51.778Z",
+  "summary": "Heading and subtitle reworded: heading now says service location to match the legend with balanced lines, subtitle leads with Example and no orphaned word; greys moved to zinc by apply, audit stayed clean.",
+  "changes": {
+   "textLines": 4,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 216759,
+   "docxBytes": 159697,
+   "at": "2026-12-13T15:23:54.298Z"
+  }
+ }
+}

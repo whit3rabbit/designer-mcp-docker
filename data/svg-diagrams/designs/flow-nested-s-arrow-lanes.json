@@ -1,0 +1,37 @@
+{
+ "id": "flow-nested-s-arrow-lanes",
+ "title": "Flow · two opposing flows wound into an S round a shared hub · nested concentric arrow lanes with thickness · tails tucked under the other flow · numbered turns · icon badges at the heads · side text columns",
+ "description": "Two flows of one to three constant-width arrow lanes each, wound in an S round a hub badge in a central hole. One flow rises up the left of the hole, turns over the top and runs right; the other drops down the right, turns under the bottom and runs left. Within each flow the lanes are nested: every turn is an exact concentric arc about the shared center, one pitch from its neighbour, and the arrowheads step out one pitch per lane. Each lane's straight tail slips under the other flow's innermost lane, with a quiet contact shade, so the two flows interlock. The lanes are plates with lit tops and shaded sides; each carries its label along its run, an icon badge by its head and its number on its turn. Each flow's name and numbered descriptions sit in a text column in the free corner beside its heads.",
+ "usageNote": "Use for two opposing or reciprocal flows exchanged through one shared center, each with one to three parallel lanes: the supply and demand sides of a marketplace, inbound and outbound logistics, what a team gives and takes, data ingested and served by a platform, requests and responses, sales and service motions. Lane order carries no rank. Not for sequences of steps, a single one-directional flow, more than two parties, or quantities to scale.",
+ "categories": [
+  "comparison",
+  "hub-and-spoke"
+ ],
+ "width": 884,
+ "height": 453,
+ "bytes": 130706,
+ "sha256": "b6e05622ca287816ad0f0d682ad7c6d67a4f199f374df16b25dddf641d60a31e",
+ "thumbWidth": 1200,
+ "thumbHeight": 615,
+ "upstream": {
+  "sha256": "33af280f2cb33a2605dc8a2c37222db8425a368f4141846d662a9fc13ec933d4",
+  "bytes": 98502,
+  "renderedAt": "2026-12-12T22:21:36.924Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:28:12.012Z",
+  "summary": "Completed the heading sentence, marked the subtitle as an example, rebalanced the buyer 01 description to drop its orphaned word, and darkened the outer seller lane plate so its white label and turn number meet contrast; greys moved to the zinc ramp.",
+  "changes": {
+   "textLines": 5,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 300586,
+   "docxBytes": 243424,
+   "at": "2026-12-13T15:21:51.027Z"
+  }
+ }
+}

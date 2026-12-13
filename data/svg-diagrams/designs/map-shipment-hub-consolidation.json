@@ -1,0 +1,37 @@
+{
+ "id": "map-shipment-hub-consolidation",
+ "title": "Shipment consolidation · paired route maps · distance ledger",
+ "description": "Matched maps compare direct shipping with a shared hub. Line widths follow shipment counts, and a ledger compares the total distance weighted by those counts.",
+ "usageNote": "Use for two to four origin sites, one transfer hub and one shared receiving site in the contiguous U.S. map frame. Supply distances for the routes being compared.",
+ "categories": [
+  "map",
+  "comparison"
+ ],
+ "width": 908,
+ "height": 665,
+ "bytes": 268446,
+ "sha256": "7c49a6b9be7ba937d42ac6743c6d7c2c99ff1e069a83516682f698e7947656f8",
+ "thumbWidth": 1200,
+ "thumbHeight": 879,
+ "upstream": {
+  "sha256": "7f9d8db2b608ddd6d5b492f0c9d8e031f9c69d6e8ff046c351e76b55a0a9aba9",
+  "bytes": 240838,
+  "renderedAt": "2026-12-13T00:59:22.249Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:29:30.086Z",
+  "summary": "Reworded the heading to state the direct-versus-hub comparison, marked the subtitle as example data, capitalised the Parcels column header to match its siblings, and unified the near-miss route colours onto the accent blue and the Denver teal so each line matches its legend dot",
+  "changes": {
+   "textLines": 3,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 357350,
+   "docxBytes": 294478,
+   "at": "2026-12-13T15:23:29.857Z"
+  }
+ }
+}

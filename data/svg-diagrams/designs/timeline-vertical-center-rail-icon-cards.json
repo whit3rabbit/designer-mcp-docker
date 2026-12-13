@@ -1,0 +1,36 @@
+{
+ "id": "timeline-vertical-center-rail-icon-cards",
+ "title": "Timeline · vertical center rail · cards alternating left and right · icon badges · dates on the rail",
+ "description": "A vertical rail down the middle with milestone cards alternating left and right; each card has an icon badge beside its title and description and joins its rail marker by a neutral connector, with an optional date beside the marker on the far side of the rail.",
+ "usageNote": "Use for three to eight milestones or phases in time order that read top to bottom, such as a project rollout, a product launch, a company history, or a migration plan, with or without dates. Not for comparisons, hierarchies, cycles that repeat, or items with no order in time.",
+ "categories": [
+  "timeline"
+ ],
+ "width": 812,
+ "height": 439,
+ "bytes": 57159,
+ "sha256": "691f93f52983bb29bf565f810887934775c7130d8a339939f3457d6f8b30e839",
+ "thumbWidth": 1200,
+ "thumbHeight": 649,
+ "upstream": {
+  "sha256": "57db60b92a61b0cffb4838613ac970335dc59455961d97338603334878950a7e",
+  "bytes": 24734,
+  "renderedAt": "2026-12-13T01:14:06.078Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:26:41.958Z",
+  "summary": "Reworded the design sprint description to the natural Offline sync prototype tested with five customers; greys moved to zinc automatically, no colour changes needed",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 263248,
+   "docxBytes": 209545,
+   "at": "2026-12-13T15:23:50.258Z"
+  }
+ }
+}

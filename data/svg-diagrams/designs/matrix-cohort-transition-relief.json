@@ -1,0 +1,37 @@
+{
+ "id": "matrix-cohort-transition-relief",
+ "title": "Cohort transitions · count relief · retained diagonal",
+ "description": "A projected grid raises one prism per origin–destination pair. The retained diagonal and the exact transition ledger expose both stability and movement.",
+ "usageNote": "Use for satisfaction bands, training levels, service statuses, or risk classes measured on the same closed cohort at two times. Every origin–destination combination is supplied, including zeros.",
+ "categories": [
+  "matrix",
+  "comparison"
+ ],
+ "width": 820,
+ "height": 539,
+ "bytes": 92253,
+ "sha256": "f5f62b9e8008e0065077a7f1e301b1afcbdbce0b08a91b66b9816f49ccd8d7cb",
+ "thumbWidth": 1200,
+ "thumbHeight": 789,
+ "upstream": {
+  "sha256": "eba9c1d33fc7d1856801f306c900bd1a121fc953cb0b8fefc0cd8aee75c174a2",
+  "bytes": 63182,
+  "renderedAt": "2026-12-13T01:00:26.204Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:26:36.766Z",
+  "summary": "Marked the subtitle as example data and unified the state and band wording to band, and moved the near-miss prism side blue onto the accent family.",
+  "changes": {
+   "textLines": 4,
+   "colors": 11
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 267404,
+   "docxBytes": 212414,
+   "at": "2026-12-13T15:12:46.488Z"
+  }
+ }
+}
