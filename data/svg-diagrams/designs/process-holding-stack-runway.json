@@ -9,8 +9,8 @@
  ],
  "width": 542,
  "height": 643,
- "bytes": 226361,
- "sha256": "8f493efdd7005ba709d0ee8b06576ae4122dc1fbcd780aeb01670159bcc81a0f",
+ "bytes": 226360,
+ "sha256": "dc8c4461cb9ff2cf2bdf99cc06a6e9df538d3154a332465cffa38e824b779723",
  "thumbWidth": 1200,
  "thumbHeight": 1424,
  "upstream": {
@@ -20,18 +20,18 @@
  },
  "review": {
   "status": "reviewed",
-  "at": "2026-12-13T22:58:01.257Z",
-  "summary": "Rebalanced the heading wrap so no line ends on an orphaned word and reworded the subtitle to lead with Example; colours kept as the audit was clean and the blue ramp is data.",
+  "at": "2026-12-13T22:59:49.083Z",
+  "summary": "Rebalanced the heading wrap, changed the subtitle to lead with Example, and fixed the legend grammar from '1 Weeks holding' to '1 week holding'.",
   "changes": {
-   "textLines": 3,
+   "textLines": 4,
    "colors": 6
   },
   "import": {
    "ok": true,
    "rendered": true,
-   "pptxBytes": 380778,
-   "docxBytes": 325973,
-   "at": "2026-12-13T22:56:30.083Z"
+   "pptxBytes": 380150,
+   "docxBytes": 325529,
+   "at": "2026-12-13T22:59:02.662Z"
   }
  }
 }

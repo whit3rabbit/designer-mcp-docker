@@ -1,0 +1,36 @@
+{
+ "id": "pie-exploded-sphere-wedges",
+ "title": "Pie chart · solid sphere cut into share-angle wedges · wedges pulled apart showing cut faces · side callouts",
+ "description": "A pie drawn as a solid sphere cut through its vertical axis into three to six wedges, each wedge's angle exactly its share of the whole. The wedges are pulled out from the axis so their flat cut faces show, shaded under one light over a floor shadow, and a callout with a leader names each wedge with its value and share.",
+ "usageNote": "Use for three to six parts of one whole, each between 5% and 50%: budget by department, revenue by region, time by activity, market share by competitor. Wedge angles are exact shares; the projection foreshortens them, so read the values in the callouts. Not for many small parts, parts under 5%, one part over half the whole, changes over time or values that do not add up to one whole.",
+ "categories": [
+  "chart"
+ ],
+ "width": 826,
+ "height": 533,
+ "bytes": 111281,
+ "sha256": "0afd03fc91f827b5f42de207ef4a2a8ab21e4d45ad4223c1a7e664a94a0c9475",
+ "thumbWidth": 1200,
+ "thumbHeight": 774,
+ "upstream": {
+  "sha256": "5fddb7a73414e1c1701d5244872860b56e8f5fa2f74ee186e3a7fea925c35c9b",
+  "bytes": 83149,
+  "renderedAt": "2026-12-13T01:03:06.417Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:59:26.689Z",
+  "summary": "Moved slate greys to zinc, aligned the blue wedge cut-face shade #245cd6 to #1d4ed8, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 0,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 298776,
+   "docxBytes": 244516,
+   "at": "2026-12-13T22:57:52.775Z"
+  }
+ }
+}

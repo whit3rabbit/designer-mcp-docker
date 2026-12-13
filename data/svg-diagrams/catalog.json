@@ -24,19 +24,19 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 82
+   "baked": 83
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 55
+   "baked": 57
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 225
+   "baked": 228
   },
   {
    "id": "funnel",
@@ -84,7 +84,7 @@
    "id": "pyramid",
    "title": "Pyramid",
    "total": 36,
-   "baked": 33
+   "baked": 34
   },
   {
    "id": "layers",
@@ -96,7 +96,7 @@
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 57
+   "baked": 59
   },
   {
    "id": "swot",
@@ -120,19 +120,19 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 47
+   "baked": 48
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 324
+   "baked": 336
   },
   {
    "id": "map",
    "title": "Map",
    "total": 24,
-   "baked": 23
+   "baked": 24
   },
   {
    "id": "list",
@@ -166,7 +166,7 @@
   }
  ],
  "total": 1073,
- "baked": 1022,
+ "baked": 1034,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -12546,7 +12546,16 @@
     "chart"
    ],
    "description": "A world map in the Equal Earth projection, turned so the hub sits clear of the map's edges. From the hub, one translucent band follows the great circle to each destination, exactly as wide as the supplied amount and ending in an arrowhead at the destination's marker, so overlapping bands deepen where they share the first stretch. Each destination is named beside its marker with its amount, and a key shows the widest and narrowest bands.",
-   "usageNote": "Use for two to eight amounts sent from one origin to places around the world: exports from a port, shipments from a plant, flights from a hub, remittances or traffic from one country's capital. Not for flows between many origins, amounts per country without direction (use a choropleth), places without amounts (use a point map), or routes within one city."
+   "usageNote": "Use for two to eight amounts sent from one origin to places around the world: exports from a port, shipments from a plant, flights from a hub, remittances or traffic from one country's capital. Not for flows between many origins, amounts per country without direction (use a choropleth), places without amounts (use a point map), or routes within one city.",
+   "width": 788,
+   "height": 555,
+   "bytes": 226217,
+   "sha256": "06bb1b3ce6dbee7ca94106b34355c7039c08f3693eb57fad1801ecd19272a18e",
+   "thumbWidth": 1200,
+   "thumbHeight": 845,
+   "svg": "svg/map-flow-hub-width-scaled-great-circle-bands.svg",
+   "thumb": "thumbs/map-flow-hub-width-scaled-great-circle-bands.webp",
+   "reviewed": true
   },
   {
    "id": "map-globe-value-spikes",
@@ -12781,7 +12790,16 @@
     "matrix"
    ],
    "description": "Read the size of each exclusive audience combination and the total reach of each channel from a single aligned intersection plot.",
-   "usageNote": "Supply named audiences, mutually exclusive combinations with whole-person counts and membership edges from a combination id to each included audience id. Omit the outside-all-audiences population."
+   "usageNote": "Supply named audiences, mutually exclusive combinations with whole-person counts and membership edges from a combination id to each included audience id. Omit the outside-all-audiences population.",
+   "width": 520,
+   "height": 475,
+   "bytes": 53083,
+   "sha256": "f0480dd3d83f91c2e4d9b7ce081387923636f90b91d30e2eb254788e7479495c",
+   "thumbWidth": 1200,
+   "thumbHeight": 1096,
+   "svg": "svg/market-audience-intersections.svg",
+   "thumb": "thumbs/market-audience-intersections.webp",
+   "reviewed": true
   },
   {
    "id": "marketing-media-response-allocation",
@@ -13562,7 +13580,16 @@
     "chart"
    ],
    "description": "Two to twelve entries placed by two scores on one shared scale, inside three or four schematic quarter-arc bands that widen from the bottom-left origin, with optional marker area for a third amount and a ledger grouping the exact scores by band.",
-   "usageNote": "Analyst-style evaluations where two scores on one scale decide standing: vendor or product evaluations (strategy against current offering), supplier and partner assessments, shortlisted solutions in a procurement review, agencies or candidates rated on two criteria. Not for axes with different units or ranges (use a scatter or numeric quadrant matrix), for categorical positions, or for thresholds that split the plot into four named quadrants."
+   "usageNote": "Analyst-style evaluations where two scores on one scale decide standing: vendor or product evaluations (strategy against current offering), supplier and partner assessments, shortlisted solutions in a procurement review, agencies or candidates rated on two criteria. Not for axes with different units or ranges (use a scatter or numeric quadrant matrix), for categorical positions, or for thresholds that split the plot into four named quadrants.",
+   "width": 936,
+   "height": 673,
+   "bytes": 64558,
+   "sha256": "e0d3d4c3919b0bb49c6e0a0a13e2eea111fdccbc1b2fba8097ed604213d3f7c9",
+   "thumbWidth": 1200,
+   "thumbHeight": 863,
+   "svg": "svg/matrix-wave-arc-bands-scored-vendors.svg",
+   "thumb": "thumbs/matrix-wave-arc-bands-scored-vendors.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-work-state-pools-capacity-rails",
@@ -13777,7 +13804,16 @@
     "chart"
    ],
    "description": "Aligned outage intervals feed a stepped profile showing concurrent outages and an exact union of affected time.",
-   "usageNote": "Use for overlapping component outages, regional service disruptions, or downtime across production stations. The combined figure measures time with at least one listed service down."
+   "usageNote": "Use for overlapping component outages, regional service disruptions, or downtime across production stations. The combined figure measures time with at least one listed service down.",
+   "width": 764,
+   "height": 407,
+   "bytes": 53353,
+   "sha256": "3db599af0350f665a5168779a11f318be4870349e7b43defc724324e39fe9b20",
+   "thumbWidth": 1200,
+   "thumbHeight": 639,
+   "svg": "svg/operations-outage-overlap-cutaway.svg",
+   "thumb": "thumbs/operations-outage-overlap-cutaway.webp",
+   "reviewed": true
   },
   {
    "id": "operations-recovery-objectives",
@@ -13825,7 +13861,16 @@
     "chart"
    ],
    "description": "Exact waiting and service intervals share their clock with a live-count profile derived from arrivals and service starts.",
-   "usageNote": "Use to explain a first-come-first-served queue at one processor, desk, or machine. The system opens empty, jobs are never interrupted, and service begins as soon as the processor is free."
+   "usageNote": "Use to explain a first-come-first-served queue at one processor, desk, or machine. The system opens empty, jobs are never interrupted, and service begins as soon as the processor is free.",
+   "width": 822,
+   "height": 539,
+   "bytes": 59774,
+   "sha256": "4c1925a56542ef70184f1125bf770edb9d56fd3a1f879720b5680ce16d4ee8ee",
+   "thumbWidth": 1200,
+   "thumbHeight": 787,
+   "svg": "svg/operations-single-server-queue-profile.svg",
+   "thumb": "thumbs/operations-single-server-queue-profile.webp",
+   "reviewed": true
   },
   {
    "id": "option-cards-row-icon-points",
@@ -14113,7 +14158,16 @@
     "chart"
    ],
    "description": "A pie drawn as a solid sphere cut through its vertical axis into three to six wedges, each wedge's angle exactly its share of the whole. The wedges are pulled out from the axis so their flat cut faces show, shaded under one light over a floor shadow, and a callout with a leader names each wedge with its value and share.",
-   "usageNote": "Use for three to six parts of one whole, each between 5% and 50%: budget by department, revenue by region, time by activity, market share by competitor. Wedge angles are exact shares; the projection foreshortens them, so read the values in the callouts. Not for many small parts, parts under 5%, one part over half the whole, changes over time or values that do not add up to one whole."
+   "usageNote": "Use for three to six parts of one whole, each between 5% and 50%: budget by department, revenue by region, time by activity, market share by competitor. Wedge angles are exact shares; the projection foreshortens them, so read the values in the callouts. Not for many small parts, parts under 5%, one part over half the whole, changes over time or values that do not add up to one whole.",
+   "width": 826,
+   "height": 533,
+   "bytes": 111281,
+   "sha256": "0afd03fc91f827b5f42de207ef4a2a8ab21e4d45ad4223c1a7e664a94a0c9475",
+   "thumbWidth": 1200,
+   "thumbHeight": 774,
+   "svg": "svg/pie-exploded-sphere-wedges.svg",
+   "thumb": "thumbs/pie-exploded-sphere-wedges.webp",
+   "reviewed": true
   },
   {
    "id": "pie-isometric-lifted-wedge-strata",
@@ -15259,8 +15313,8 @@
    "usageNote": "Use for a queue of items waiting on one constrained resource that takes them one at a time: projects waiting for an architecture review board, features waiting for a launch slot, requests waiting on a data team, patients waiting for a theatre slot. The altitude order is the queue order and the trail tiles count the wait exactly; equal spacing between rings shows order only. Not for several parallel resources, for priorities without an order, or for waits above 24 units.",
    "width": 542,
    "height": 643,
-   "bytes": 226361,
-   "sha256": "8f493efdd7005ba709d0ee8b06576ae4122dc1fbcd780aeb01670159bcc81a0f",
+   "bytes": 226360,
+   "sha256": "dc8c4461cb9ff2cf2bdf99cc06a6e9df538d3154a332465cffa38e824b779723",
    "thumbWidth": 1200,
    "thumbHeight": 1424,
    "svg": "svg/process-holding-stack-runway.svg",
@@ -15275,7 +15329,16 @@
     "chart"
    ],
    "description": "Three to six stages in order along one conveyor belt that climbs to the upper right in projection, with its drums, roller hubs, side rail and legs. Each stage has one crate on the belt, built of one layer per stage so far: earlier stages' layers carried in a pale tint and the stage's own addition on top in the accent, every layer's thickness on one exact scale, so the crates grow as value accumulates. A card on a leader above each crate gives the stage name, the amount it adds and the running total; a key names the two layer kinds.",
-   "usageNote": "Suits an amount built up step by step through an ordered process, where each step only adds: a product's cost or price build-up from materials to shelf, landed cost of an import, cost to serve an order, value added along a supply chain, effort accumulated through delivery phases. Needs three to six stages with an amount of zero or more each, in one common unit, and a positive total. Not for decreases, signed bridges or counts of items in progress: use a waterfall or a work-in-progress conveyor."
+   "usageNote": "Suits an amount built up step by step through an ordered process, where each step only adds: a product's cost or price build-up from materials to shelf, landed cost of an import, cost to serve an order, value added along a supply chain, effort accumulated through delivery phases. Needs three to six stages with an amount of zero or more each, in one common unit, and a positive total. Not for decreases, signed bridges or counts of items in progress: use a waterfall or a work-in-progress conveyor.",
+   "width": 630,
+   "height": 723,
+   "bytes": 151618,
+   "sha256": "5ed830a2262c3b147dfe4775be5507ae479d13e98876c55cdda11e9d8906f853",
+   "thumbWidth": 1200,
+   "thumbHeight": 1377,
+   "svg": "svg/process-incline-conveyor-value-layer-crates.svg",
+   "thumb": "thumbs/process-incline-conveyor-value-layer-crates.webp",
+   "reviewed": true
   },
   {
    "id": "process-input-output-center-transformation",
@@ -16265,7 +16328,16 @@
     "chart"
    ],
    "description": "An extruded stepped strip runs left to right on one time scale: for each of three to six ordered stages, a raised step exactly as long as the wait before the stage, carrying one stacked crate per item in its queue and the wait and queue on its front face, then a low step exactly as long as the stage's processing time, with an equally long process block standing on it under the stage's name and the processing time beneath the strip. A totals panel at the right end gives the derived lead time, process time and flow efficiency, and a key under the strip names the encodings.",
-   "usageNote": "For value stream maps and any ordered process where each stage has a known processing time, a known wait before it and a count of items queued there, all times in one unit: order fulfilment, manufacturing lines, loan or claim processing, hiring pipelines, software delivery. Step lengths share one time scale, so waiting and processing compare directly. Not for branching or parallel flows, missing durations, very uneven durations that cannot be labelled at one scale, or more than six stages."
+   "usageNote": "For value stream maps and any ordered process where each stage has a known processing time, a known wait before it and a count of items queued there, all times in one unit: order fulfilment, manufacturing lines, loan or claim processing, hiring pipelines, software delivery. Step lengths share one time scale, so waiting and processing compare directly. Not for branching or parallel flows, missing durations, very uneven durations that cannot be labelled at one scale, or more than six stages.",
+   "width": 968,
+   "height": 349,
+   "bytes": 111683,
+   "sha256": "da0a3788cd9802cd3aaf9658a797c74a450aad51bce195d24ee339814c46dd1d",
+   "thumbWidth": 1200,
+   "thumbHeight": 433,
+   "svg": "svg/process-value-stream-ladder.svg",
+   "thumb": "thumbs/process-value-stream-ladder.webp",
+   "reviewed": true
   },
   {
    "id": "process-weakest-link-chain",
@@ -16428,7 +16500,16 @@
     "stats"
    ],
    "description": "Two to five solid towers stand on one shared plinth, one storey per counted unit at one shared storey height. Built storeys are solid with a glazed window band on each face; the storeys still planned rise above them as an open lattice frame outlining the full planned height. A tower crane with mast, jib, counter-jib and hook stands beside the least complete tower. Each tower's name, built and planned count, and a short note sit on the plinth's front face below it.",
-   "usageNote": "Use for two to five efforts measured in whole units against a plan, where the reader compares how far each has come: product build-outs counted in features, hiring plans counted in hires, migration programmes counted in services, store openings, training cohorts. Heights share one scale, so towers compare exactly. Not for amounts that are not whole counts, for more than forty planned units, for timelines or for ordered stages."
+   "usageNote": "Use for two to five efforts measured in whole units against a plan, where the reader compares how far each has come: product build-outs counted in features, hiring plans counted in hires, migration programmes counted in services, store openings, training cohorts. Heights share one scale, so towers compare exactly. Not for amounts that are not whole counts, for more than forty planned units, for timelines or for ordered stages.",
+   "width": 824,
+   "height": 655,
+   "bytes": 116590,
+   "sha256": "076e61b7ddbe01ace9ad0f99720531f48dc2ca9786fc5820b7db2ea7942f2857",
+   "thumbWidth": 1200,
+   "thumbHeight": 954,
+   "svg": "svg/progress-isometric-towers-built-floors-scaffold.svg",
+   "thumb": "thumbs/progress-isometric-towers-built-floors-scaffold.webp",
+   "reviewed": true
   },
   {
    "id": "progress-pill-organizer-weekly-adherence",
@@ -16701,7 +16782,16 @@
     "chart"
    ],
    "description": "A stepped isometric pyramid whose levels float slightly apart, each a single layer of identical unit cubes: the level holds exactly its count divided by the cube value, laid out as a near-square grid that fills from the front, so footprints grow with frequency toward the base. Leaders run from each level to a row with its ratio to the top level, its name, count and a short description; a key gives the cube value.",
-   "usageNote": "Use to show a severity or frequency ratio with real counts, rarest and most severe on top: safety incidents from lost-time injuries down to unsafe acts, software defects from outages to cosmetic bugs, support tickets from escalations to how-to questions, security alerts from breaches to blocked probes. Cube counts are to scale; the square-ish grid shape is schematic. Not for counts that shrink toward the base, unrelated categories, more than five levels, or levels that would need more than 100 cubes."
+   "usageNote": "Use to show a severity or frequency ratio with real counts, rarest and most severe on top: safety incidents from lost-time injuries down to unsafe acts, software defects from outages to cosmetic bugs, support tickets from escalations to how-to questions, security alerts from breaches to blocked probes. Cube counts are to scale; the square-ish grid shape is schematic. Not for counts that shrink toward the base, unrelated categories, more than five levels, or levels that would need more than 100 cubes.",
+   "width": 802,
+   "height": 507,
+   "bytes": 81176,
+   "sha256": "7d2d0a4c7b706278dc443295a351ee0be6c0d36d7efe3068bbd48110b3a99166",
+   "thumbWidth": 1200,
+   "thumbHeight": 758,
+   "svg": "svg/pyramid-isometric-unit-cube-severity-ratio.svg",
+   "thumb": "thumbs/pyramid-isometric-unit-cube-severity-ratio.webp",
+   "reviewed": true
   },
   {
    "id": "pyramid-isometric-ziggurat-tiers-valued-heights",
@@ -17155,7 +17245,16 @@
     "chart"
    ],
    "description": "Dated review gates show both ends of the latest delivery window. Connected boundaries reveal where the range narrowed or moved and which parts fell after the supplied target.",
-   "usageNote": "Use for one milestone assessed at three to five dated reviews, with an explicit earliest and latest estimate at each and one independently supplied target date."
+   "usageNote": "Use for one milestone assessed at three to five dated reviews, with an explicit earliest and latest estimate at each and one independently supplied target date.",
+   "width": 930,
+   "height": 541,
+   "bytes": 58010,
+   "sha256": "690aa7ab56a9b22bcf3fc3268b924ee733b9cbc79c9315477cd2fdb2c4a8adf6",
+   "thumbWidth": 1200,
+   "thumbHeight": 698,
+   "svg": "svg/roadmap-forecast-window-tightening.svg",
+   "thumb": "thumbs/roadmap-forecast-window-tightening.webp",
+   "reviewed": true
   },
   {
    "id": "roadmap-gantt-shared-axis-load-histogram",
@@ -17165,7 +17264,16 @@
     "chart"
    ],
    "description": "Task bars on equal-width period columns carry an exact amount in every covered period; directly below, on the same columns, each period's load stacks those amounts against a supplied capacity line, and periods above capacity are banded from header to caption.",
-   "usageNote": "For effort or hours planned per period across overlapping work: a team's weekly person-days across a campaign launch, a crew's daily hours on a site fit-out, an agency's monthly billable days by client project, or support shift hours across a migration. Each amount applies to its whole period and loads add across active tasks. Not for exact-date durations, dependencies, multiple resources with separate capacities, or schedules without supplied amounts."
+   "usageNote": "For effort or hours planned per period across overlapping work: a team's weekly person-days across a campaign launch, a crew's daily hours on a site fit-out, an agency's monthly billable days by client project, or support shift hours across a migration. Each amount applies to its whole period and loads add across active tasks. Not for exact-date durations, dependencies, multiple resources with separate capacities, or schedules without supplied amounts.",
+   "width": 778,
+   "height": 562,
+   "bytes": 57730,
+   "sha256": "b798109d173ad4a4a3153ae5ad225f71aa5b38c7bd08ff0b1186bcfa511a1992",
+   "thumbWidth": 1200,
+   "thumbHeight": 867,
+   "svg": "svg/roadmap-gantt-shared-axis-load-histogram.svg",
+   "thumb": "thumbs/roadmap-gantt-shared-axis-load-histogram.webp",
+   "reviewed": true
   },
   {
    "id": "roadmap-isometric-period-grid-raised-duration-bars",

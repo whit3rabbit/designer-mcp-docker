@@ -1,0 +1,37 @@
+{
+ "id": "process-value-stream-ladder",
+ "title": "Process · value stream on an extruded lead-time ladder · raised steps exactly waiting time with stacked unit crates for the queue · low steps exactly processing time with a process block standing on each · one shared time axis · derived lead time, process time and flow efficiency",
+ "description": "An extruded stepped strip runs left to right on one time scale: for each of three to six ordered stages, a raised step exactly as long as the wait before the stage, carrying one stacked crate per item in its queue and the wait and queue on its front face, then a low step exactly as long as the stage's processing time, with an equally long process block standing on it under the stage's name and the processing time beneath the strip. A totals panel at the right end gives the derived lead time, process time and flow efficiency, and a key under the strip names the encodings.",
+ "usageNote": "For value stream maps and any ordered process where each stage has a known processing time, a known wait before it and a count of items queued there, all times in one unit: order fulfilment, manufacturing lines, loan or claim processing, hiring pipelines, software delivery. Step lengths share one time scale, so waiting and processing compare directly. Not for branching or parallel flows, missing durations, very uneven durations that cannot be labelled at one scale, or more than six stages.",
+ "categories": [
+  "process",
+  "chart"
+ ],
+ "width": 968,
+ "height": 349,
+ "bytes": 111683,
+ "sha256": "da0a3788cd9802cd3aaf9658a797c74a450aad51bce195d24ee339814c46dd1d",
+ "thumbWidth": 1200,
+ "thumbHeight": 433,
+ "upstream": {
+  "sha256": "4587d69c4f8c1cf46beac332b28a5ed66f457ba441ec2a91e8a6180d809f4b10",
+  "bytes": 81869,
+  "renderedAt": "2026-12-13T01:08:27.665Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:59:24.022Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, moved greys onto the zinc ramp, and widened the embedded font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 227270,
+   "docxBytes": 171177,
+   "at": "2026-12-13T22:57:45.290Z"
+  }
+ }
+}
