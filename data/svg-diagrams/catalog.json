@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 77
+   "baked": 78
   },
   {
    "id": "roadmap",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 214
+   "baked": 216
   },
   {
    "id": "funnel",
@@ -48,7 +48,7 @@
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 70
+   "baked": 71
   },
   {
    "id": "flowchart",
@@ -102,7 +102,7 @@
    "id": "swot",
    "title": "SWOT",
    "total": 7,
-   "baked": 5
+   "baked": 6
   },
   {
    "id": "venn",
@@ -120,13 +120,13 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 41
+   "baked": 43
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 210
+   "baked": 216
   },
   {
    "id": "map",
@@ -150,7 +150,7 @@
    "id": "journey",
    "title": "Journey",
    "total": 16,
-   "baked": 13
+   "baked": 14
   },
   {
    "id": "anatomy",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 213
+   "baked": 215
   }
  ],
  "total": 1073,
- "baked": 900,
+ "baked": 908,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -4725,7 +4725,16 @@
     "process"
    ],
    "description": "A stepped mass of projected terraces, the seed users on the highest terrace at the back and each later invitation generation one step lower in front of it, all starting from one shared left edge. Each generation's terrace top is laid with one inset tile per markValue of invites sent to it, and every accepted unit stands on its tile as a raised cube, filled column by column from the shared edge, so the cube run is a bar of the users who joined and the bare tiles are the invites that were not taken up. The seed terrace carries only cubes. Cubes are in the accent while a generation is at least as large as the one before it and amber once it shrinks. Each terrace is labeled on its left with its generation, the derived k (users joined over the previous generation's users), the users joined, the invites and the derived acceptance share; a key row gives the derived total and what a cube and a tile stand for.",
-   "usageNote": "Use for an invitation or referral loop measured generation by generation from supplied counts: users inviting users after a launch, customers referring customers, members recruiting members, a shared document spreading to new editors. Cubes and tiles are to scale; terrace heights are schematic steps. Not for single-step funnels, rates without counts, or counts that no whole cube value divides."
+   "usageNote": "Use for an invitation or referral loop measured generation by generation from supplied counts: users inviting users after a launch, customers referring customers, members recruiting members, a shared document spreading to new editors. Cubes and tiles are to scale; terrace heights are schematic steps. Not for single-step funnels, rates without counts, or counts that no whole cube value divides.",
+   "width": 714,
+   "height": 597,
+   "bytes": 99370,
+   "sha256": "3069173c82a3b72b712b486cfa031cfb31c3c2dd30a52953449702856c15ecc0",
+   "thumbWidth": 1200,
+   "thumbHeight": 1003,
+   "svg": "svg/chart-viral-invite-terraces.svg",
+   "thumb": "thumbs/chart-viral-invite-terraces.webp",
+   "reviewed": true
   },
   {
    "id": "chart-waffle-small-multiples-grid",
@@ -4735,7 +4744,16 @@
     "stats"
    ],
    "description": "Three or four side-by-side 100-cell waffle panels, each displaying an exact integer percentage (0–100) as beveled unit tiles filled bottom-to-top, left-to-right inside a recessed 10×10 tray with 50% midline reference ticks, a bold percentage header, an exact out-of-100 pill, and an aligned title and description below.",
-   "usageNote": "Suits comparing 3–4 independent integer percentage metrics out of 100 side by side: workflow self-service rates, survey agreement across questions, regional adoption shares, compliance pass rates, or capacity utilization. Each panel encodes an exact integer 0–100 (1 cell = 1%) with explicit unit key and reading-order note. Not for fractional percentages, values outside 0–100, or parts of a single shared whole."
+   "usageNote": "Suits comparing 3–4 independent integer percentage metrics out of 100 side by side: workflow self-service rates, survey agreement across questions, regional adoption shares, compliance pass rates, or capacity utilization. Each panel encodes an exact integer 0–100 (1 cell = 1%) with explicit unit key and reading-order note. Not for fractional percentages, values outside 0–100, or parts of a single shared whole.",
+   "width": 936,
+   "height": 485,
+   "bytes": 114475,
+   "sha256": "6ed4682cebeedbbcea04910f477267d52f17a9d99d0552bef9e51993265be61c",
+   "thumbWidth": 1200,
+   "thumbHeight": 622,
+   "svg": "svg/chart-waffle-small-multiples-grid.svg",
+   "thumb": "thumbs/chart-waffle-small-multiples-grid.webp",
+   "reviewed": true
   },
   {
    "id": "chart-waterfall-running-total",
@@ -4744,7 +4762,16 @@
     "chart"
    ],
    "description": "Show how one supplied finite signed opening value and 1–8 ordered changes produce a closing total. Changes have distinct labels up to 24 characters and finite signed values. The renderer computes the running totals; never invent balancing changes. Optional beforeLabel and afterLabel up to 16 characters name the opening and closing totals; omit both for Opening and Closing.",
-   "usageNote": "Show how one supplied finite signed opening value and 1–8 ordered changes produce a closing total. Changes have distinct labels up to 24 characters and finite signed values. The renderer computes the running totals; never invent balancing changes. Optional beforeLabel and afterLabel up to 16 characters name the opening and closing totals; omit both for Opening and Closing."
+   "usageNote": "Show how one supplied finite signed opening value and 1–8 ordered changes produce a closing total. Changes have distinct labels up to 24 characters and finite signed values. The renderer computes the running totals; never invent balancing changes. Optional beforeLabel and afterLabel up to 16 characters name the opening and closing totals; omit both for Opening and Closing.",
+   "width": 640,
+   "height": 440,
+   "bytes": 51507,
+   "sha256": "ec045c6d551a0fdbab22bd9cc342347c77167a81593233d29720479bc8132a29",
+   "thumbWidth": 1200,
+   "thumbHeight": 825,
+   "svg": "svg/chart-waterfall-running-total.svg",
+   "thumb": "thumbs/chart-waterfall-running-total.webp",
+   "reviewed": true
   },
   {
    "id": "chart-weekly-demand-density",
@@ -4754,7 +4781,16 @@
     "timeline"
    ],
    "description": "A smoothed seven-day demand field keeps observed batches at their exact times. Time bands above and weekday totals beside it show the underlying count distribution.",
-   "usageNote": "Use for support requests, arrivals, bookings, or orders recorded on a single local clock. Pass observed timestamp batches and counts, with each weekday represented on the same measurement basis."
+   "usageNote": "Use for support requests, arrivals, bookings, or orders recorded on a single local clock. Pass observed timestamp batches and counts, with each weekday represented on the same measurement basis.",
+   "width": 692,
+   "height": 635,
+   "bytes": 74761,
+   "sha256": "300f4b914e38434c0febaf57b4c7bcc0288afdbe17458f8b25ebc217cd8958cb",
+   "thumbWidth": 1200,
+   "thumbHeight": 1101,
+   "svg": "svg/chart-weekly-demand-density.svg",
+   "thumb": "thumbs/chart-weekly-demand-density.webp",
+   "reviewed": true
   },
   {
    "id": "chart-well-cutaway-water-marks-drawdown",
@@ -4764,7 +4800,16 @@
     "stats"
    ],
    "description": "A stone well cut open down its axis: an earth block in section with a stone-lined shaft, a coursed stone rim, a roofed windlass frame and a bucket on its rope. The shaft depth is one value scale from zero at the floor to the top tick at the ground. Four to ten chronological levels are dated marks etched on the shaft wall at their exact heights, the latest is the water surface itself, and the drained span between the first mark and the water is stained. A red line crosses the section at the supplied minimum, and a label derives how many periods remain until it if the latest drop repeats.",
-   "usageNote": "Use to show a stock running down period by period toward a floor: cash reserve against a minimum balance, a talent bench against the hiring floor, a lead pool against the pipeline target, inventory against safety stock, budget left against a contingency line. Levels share one unit and fall at every period. Not for stocks that rise or recover, flows rather than levels, several series, or unequal period spacing."
+   "usageNote": "Use to show a stock running down period by period toward a floor: cash reserve against a minimum balance, a talent bench against the hiring floor, a lead pool against the pipeline target, inventory against safety stock, budget left against a contingency line. Levels share one unit and fall at every period. Not for stocks that rise or recover, flows rather than levels, several series, or unequal period spacing.",
+   "width": 674,
+   "height": 643,
+   "bytes": 235819,
+   "sha256": "65fc40e3d4b1172131bf54483ebe97938ac2033061ac2328da25ef975292f573",
+   "thumbWidth": 1200,
+   "thumbHeight": 1145,
+   "svg": "svg/chart-well-cutaway-water-marks-drawdown.svg",
+   "thumb": "thumbs/chart-well-cutaway-water-marks-drawdown.webp",
+   "reviewed": true
   },
   {
    "id": "chart-wheel-sector-ring-cells-scores-targets",
@@ -4804,7 +4849,16 @@
     "process"
    ],
    "description": "Three to six projected block columns stand face-on in one row on a shared floor plinth, each stacked from its task elements in the order they are done, every block's height exactly proportional to its duration on one common scale and colored by class (value-adding, necessary non-value-adding, waste). A thin translucent plane crosses every column at the exact height of the target cycle time, so blocks above it pass through it; the longest column over it carries a solid Bottleneck flag with its excess, other columns over it their excess, and columns under it a dashed ghost block up to the plane with the remaining gap. Each block carries its task name and exact duration on its front face, or beside the column on a leader when too short; station names and derived totals sit on the plinth's front face and the class key below.",
-   "usageNote": "Use to balance work content across stations, roles or stages against one target cycle time: assembly line balancing against takt, hospital admission steps per role against a patient arrival rate, warehouse pick-pack-ship stations, release stages against a sprint cadence or call-centre steps per role against a service target. Not for durations in different units, more than six stations or six task elements per station, values without a target, or work that runs in parallel inside one station."
+   "usageNote": "Use to balance work content across stations, roles or stages against one target cycle time: assembly line balancing against takt, hospital admission steps per role against a patient arrival rate, warehouse pick-pack-ship stations, release stages against a sprint cadence or call-centre steps per role against a service target. Not for durations in different units, more than six stations or six task elements per station, values without a target, or work that runs in parallel inside one station.",
+   "width": 1128,
+   "height": 599,
+   "bytes": 136497,
+   "sha256": "03d624c39c131725c96fc00b17a3f2fbe5ef0461c4c51c7001c688f118a1f7cd",
+   "thumbWidth": 1200,
+   "thumbHeight": 637,
+   "svg": "svg/chart-yamazumi-takt-plane.svg",
+   "thumb": "thumbs/chart-yamazumi-takt-plane.webp",
+   "reviewed": true
   },
   {
    "id": "checklist-card-completion-markers-titled-tasks",
@@ -17444,7 +17498,16 @@
     "framework"
    ],
    "description": "A circular narrative journey bisected by a horizontal threshold horizon into upper and lower worlds, with directional segmented ring arcs, crossing seams, a central hub, and numbered outer callouts arranged along both flanks.",
-   "usageNote": "Use for a circular narrative arc such as the Hero's Journey (monomyth), Dan Harmon's Story Circle, a customer transformation loop crossing from familiar to unfamiliar territory, or any cyclical story split between two worlds. Not for a linear timeline (use a timeline or Freytag ridge) or quantitative shares (use a donut chart)."
+   "usageNote": "Use for a circular narrative arc such as the Hero's Journey (monomyth), Dan Harmon's Story Circle, a customer transformation loop crossing from familiar to unfamiliar territory, or any cyclical story split between two worlds. Not for a linear timeline (use a timeline or Freytag ridge) or quantitative shares (use a donut chart).",
+   "width": 922,
+   "height": 515,
+   "bytes": 57406,
+   "sha256": "84c55ef57062ae8186f0e5e496d211e70a412f3b205b23e8bf9d96105320d510",
+   "thumbWidth": 1200,
+   "thumbHeight": 670,
+   "svg": "svg/story-arc-heros-journey-threshold-ring.svg",
+   "thumb": "thumbs/story-arc-heros-journey-threshold-ring.webp",
+   "reviewed": true
   },
   {
    "id": "story-arc-setup-payoff",
@@ -17587,7 +17650,16 @@
     "framework"
    ],
    "description": "Four SWOT fields form one fitted composition around a shared hexagonal classification core, with readable owned points.",
-   "usageNote": "Service positioning; Product launch assessment; Partnership planning. Fixed SWOT roles, not arbitrary four-way classification."
+   "usageNote": "Service positioning; Product launch assessment; Partnership planning. Fixed SWOT roles, not arbitrary four-way classification.",
+   "width": 784,
+   "height": 352,
+   "bytes": 53171,
+   "sha256": "93ce9c55719d39bda19ae27aac0d642c4b190e9447657a6e784bfc2d827faff5",
+   "thumbWidth": 1200,
+   "thumbHeight": 539,
+   "svg": "svg/swot-notched-fields-shared-hexagon.svg",
+   "thumb": "thumbs/swot-notched-fields-shared-hexagon.webp",
+   "reviewed": true
   },
   {
    "id": "swot-quadrant-letter-badges-bullets",
