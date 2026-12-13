@@ -6,13 +6,13 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 4
+   "baked": 6
   },
   {
    "id": "table",
    "title": "Table",
    "total": 16,
-   "baked": 3
+   "baked": 4
   },
   {
    "id": "pricing",
@@ -24,31 +24,31 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 4
+   "baked": 5
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 3
+   "baked": 4
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 3
+   "baked": 4
   },
   {
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 3
+   "baked": 4
   },
   {
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 5
+   "baked": 7
   },
   {
    "id": "flowchart",
@@ -60,7 +60,7 @@
    "id": "architecture",
    "title": "Architecture",
    "total": 40,
-   "baked": 16
+   "baked": 17
   },
   {
    "id": "org-chart",
@@ -72,7 +72,7 @@
    "id": "tree",
    "title": "Tree",
    "total": 34,
-   "baked": 3
+   "baked": 5
   },
   {
    "id": "mind-map",
@@ -90,13 +90,13 @@
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 4
+   "baked": 5
   },
   {
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 3
+   "baked": 4
   },
   {
    "id": "swot",
@@ -120,31 +120,31 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 4
+   "baked": 5
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 6
+   "baked": 7
   },
   {
    "id": "map",
    "title": "Map",
    "total": 24,
-   "baked": 4
+   "baked": 5
   },
   {
    "id": "list",
    "title": "List",
    "total": 32,
-   "baked": 2
+   "baked": 4
   },
   {
    "id": "cards",
    "title": "Cards",
    "total": 11,
-   "baked": 4
+   "baked": 6
   },
   {
    "id": "journey",
@@ -156,17 +156,17 @@
    "id": "anatomy",
    "title": "Anatomy",
    "total": 11,
-   "baked": 3
+   "baked": 4
   },
   {
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 4
+   "baked": 5
   }
  ],
  "total": 1073,
- "baked": 74,
+ "baked": 92,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -211,7 +211,16 @@
     "anatomy"
    ],
    "description": "An exact selected section in a compact overview opens into an attached enlarged detail field; measured edges retain the visible source of the expansion.",
-   "usageNote": "Contract section review, onboarding guide explanation and product brief review. Supplied section details, not a before/after transformation or inferred missing content."
+   "usageNote": "Contract section review, onboarding guide explanation and product brief review. Supplied section details, not a before/after transformation or inferred missing content.",
+   "width": 718,
+   "height": 568,
+   "bytes": 51032,
+   "sha256": "aaef20cb530774d3a8e447671ef788f811f7403a515cd57f851f741bf7d790c7",
+   "thumbWidth": 1200,
+   "thumbHeight": 949,
+   "svg": "svg/anatomy-linked-context-window-expanded-detail.svg",
+   "thumb": "thumbs/anatomy-linked-context-window-expanded-detail.webp",
+   "reviewed": true
   },
   {
    "id": "anatomy-three-zone-wedge-seam-component-markers",
@@ -407,7 +416,16 @@
     "architecture"
    ],
    "description": "Thin touching isometric platforms, one per zone and named on its end cap, form one floor rising from front to back; each service is a solid block standing on its zone's platform with its icon on the roof and its name and description on the front face, and directed links run orthogonally along the floor into the next zone's blocks.",
-   "usageNote": "Use for two to four tiers, environments or network zones that a request or data flow crosses in order, each holding one to three services: a cloud web stack from edge to data, an IoT path from devices through gateways to analytics, a payments flow from channels through processing to ledgers. Block and platform sizes are schematic. Not for calls inside one zone or back toward an earlier zone, more than ten services, layer stacks without links, or process steps."
+   "usageNote": "Use for two to four tiers, environments or network zones that a request or data flow crosses in order, each holding one to three services: a cloud web stack from edge to data, an IoT path from devices through gateways to analytics, a payments flow from channels through processing to ledgers. Block and platform sizes are schematic. Not for calls inside one zone or back toward an earlier zone, more than ten services, layer stacks without links, or process steps.",
+   "width": 974,
+   "height": 680,
+   "bytes": 142590,
+   "sha256": "0214cff95b291d90a8e5b56ae9702243d70a37f0d0a14d79118b120e8c17278f",
+   "thumbWidth": 1200,
+   "thumbHeight": 838,
+   "svg": "svg/architecture-isometric-zone-platforms-service-blocks.svg",
+   "thumb": "thumbs/architecture-isometric-zone-platforms-service-blocks.webp",
+   "reviewed": true
   },
   {
    "id": "architecture-layered-bands-logo-service-cards",
@@ -632,7 +650,16 @@
     "stats"
    ],
    "description": "Thin actual bars against supplied neutral range bands, with perpendicular target markers and exact comparison labels.",
-   "usageNote": "Use for actual-versus-target values sharing one nonnegative scale and explicitly supplied range boundaries. Published progress rings require percentages; horizontal bars lack target and range semantics. Not for invented goals, unrelated measures, negative ranges or an inferred good/bad rating."
+   "usageNote": "Use for actual-versus-target values sharing one nonnegative scale and explicitly supplied range boundaries. Published progress rings require percentages; horizontal bars lack target and range semantics. Not for invented goals, unrelated measures, negative ranges or an inferred good/bad rating.",
+   "width": 606,
+   "height": 406,
+   "bytes": 50413,
+   "sha256": "d88a32c074f1b75aff328dcc32512a7fd5128a23ce52adecd4aecae20955834f",
+   "thumbWidth": 1200,
+   "thumbHeight": 804,
+   "svg": "svg/bullet-rows-range-bands-target-markers.svg",
+   "thumb": "thumbs/bullet-rows-range-bands-target-markers.webp",
+   "reviewed": true
   },
   {
    "id": "calendar-grid-period-columns-slot-rows",
@@ -697,7 +724,16 @@
     "process"
    ],
    "description": "Three to six parallel takeaways with structural reading-order labels, explanations and independently optional supplied contextual notes.",
-   "usageNote": "Use for parallel principles or takeaways. Numbers identify source order, not quantities, rankings or dependencies. Preserve supplied footnotes without inventing missing notes."
+   "usageNote": "Use for parallel principles or takeaways. Numbers identify source order, not quantities, rankings or dependencies. Preserve supplied footnotes without inventing missing notes.",
+   "width": 1176,
+   "height": 324,
+   "bytes": 50912,
+   "sha256": "d1849199c297d4647e3248e245809d1d8bd3ba88daa8d4e1680bf2873f7ad3bb",
+   "thumbWidth": 1200,
+   "thumbHeight": 331,
+   "svg": "svg/cards-numbered-takeaways-footnotes.svg",
+   "thumb": "thumbs/cards-numbered-takeaways-footnotes.webp",
+   "reviewed": true
   },
   {
    "id": "cards-profile-overlap-initials-tags",
@@ -706,7 +742,16 @@
     "cards"
    ],
    "description": "Two to eight measured profile cards with avatars overlapping their top edges, supplied roles, independent optional bios and tags.",
-   "usageNote": "Use for supplied team members, speakers, advisors or project participants. Preserve known names and use role icons for unnamed participants; do not infer roles, backgrounds or reporting relationships."
+   "usageNote": "Use for supplied team members, speakers, advisors or project participants. Preserve known names and use role icons for unnamed participants; do not infer roles, backgrounds or reporting relationships.",
+   "width": 1056,
+   "height": 327,
+   "bytes": 53535,
+   "sha256": "814dc1d9dabe3fe18456a24e835de9f9f0642a10ba84210726dbdf9bf3414514",
+   "thumbWidth": 1200,
+   "thumbHeight": 372,
+   "svg": "svg/cards-profile-overlap-initials-tags.svg",
+   "thumb": "thumbs/cards-profile-overlap-initials-tags.webp",
+   "reviewed": true
   },
   {
    "id": "cards-service-header-icon-checklist",
@@ -2914,7 +2959,16 @@
     "list"
    ],
    "description": "Three to ten titled tasks with explicitly supplied confirmation states, independently optional details and optional contiguous sections in one measured card.",
-   "usageNote": "Use for tasks to check or confirm. A check marks explicitly confirmed completion; an empty circle identifies a task still to check. Preserve supplied task order and section membership. Use a process diagram when sequence conveys dependencies."
+   "usageNote": "Use for tasks to check or confirm. A check marks explicitly confirmed completion; an empty circle identifies a task still to check. Preserve supplied task order and section membership. Use a process diagram when sequence conveys dependencies.",
+   "width": 544,
+   "height": 440,
+   "bytes": 51575,
+   "sha256": "8e5225a90686a4876de53e558ef90632a2995de2f85dc8056db55f5776a9b0df",
+   "thumbWidth": 1200,
+   "thumbHeight": 970,
+   "svg": "svg/checklist-card-completion-markers-titled-tasks.svg",
+   "thumb": "thumbs/checklist-card-completion-markers-titled-tasks.webp",
+   "reviewed": true
   },
   {
    "id": "circle-packing-nested-group-rings",
@@ -2950,7 +3004,16 @@
     "comparison"
    ],
    "description": "A balance scale on a stepped plinth: a beam pivots on its column and tilts toward the heavier option by an angle derived from the two values, two pans hang level from its ends with each option's icon disc resting in them, and each side carries the option's name, value and description.",
-   "usageNote": "Use when two options of one decision have measured weights in one unit: weighted vendor scores, cost against benefit, votes for two proposals, risk against reward. The tilt shows the difference as a share of the heavier side, not a gauge of its own. Not for more than two options, unmeasured pros and cons, or values in different units."
+   "usageNote": "Use when two options of one decision have measured weights in one unit: weighted vendor scores, cost against benefit, votes for two proposals, risk against reward. The tilt shows the difference as a share of the heavier side, not a gauge of its own. Not for more than two options, unmeasured pros and cons, or values in different units.",
+   "width": 1042,
+   "height": 491,
+   "bytes": 52149,
+   "sha256": "c15c4881a669107acd41a4750c0c82db6170a1579c5650c0e3d4ee66c4d86f2f",
+   "thumbWidth": 1200,
+   "thumbHeight": 565,
+   "svg": "svg/comparison-balance-scale.svg",
+   "thumb": "thumbs/comparison-balance-scale.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-cargo-ship-missed-the-boat",
@@ -2979,7 +3042,16 @@
     "framework"
    ],
    "description": "Two 180-degree symmetric diagonal-split L-brackets with stepped inner bevel collars frame a shared central hub, linked by horizontal leaders to two structured comparison cards on the left and right.",
-   "usageNote": "Use for contrasting two complementary approaches, strategic modes, or paired options united by one shared goal, platform, or core theme (such as self-serve vs enterprise sales, build vs buy, or offensive vs defensive priorities). Each side holds a title, short summary, icon, and two to four neutral bullet points. Not for more than two options, timelines, or quantitative comparisons."
+   "usageNote": "Use for contrasting two complementary approaches, strategic modes, or paired options united by one shared goal, platform, or core theme (such as self-serve vs enterprise sales, build vs buy, or offensive vs defensive priorities). Each side holds a title, short summary, icon, and two to four neutral bullet points. Not for more than two options, timelines, or quantitative comparisons.",
+   "width": 900,
+   "height": 382,
+   "bytes": 58677,
+   "sha256": "490fc10f2b87cd3eb3c909ecd157b1bcf2c761c7061d4b89d19a4d0a005eb559",
+   "thumbWidth": 1200,
+   "thumbHeight": 509,
+   "svg": "svg/comparison-diagonal-split-frame.svg",
+   "thumb": "thumbs/comparison-diagonal-split-frame.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-equal-volume-slabs-spread-thin",
@@ -3444,7 +3516,16 @@
     "cycle"
    ],
    "description": "Three to six equal clockwise arrow bands form a closed cycle, with an icon badge per band, measured outer label cards, and an optional loop-name pill in the center.",
-   "usageNote": "Use for three to six phases that repeat in a loop, such as plan-do-check-act, a software or product lifecycle, a customer or sales cycle, or a data lifecycle. Not for one-way processes with an end, timelines, comparisons, hierarchies, funnels, or more than six phases. Equal segments encode sequence and recurrence, never duration or quantitative shares."
+   "usageNote": "Use for three to six phases that repeat in a loop, such as plan-do-check-act, a software or product lifecycle, a customer or sales cycle, or a data lifecycle. Not for one-way processes with an end, timelines, comparisons, hierarchies, funnels, or more than six phases. Equal segments encode sequence and recurrence, never duration or quantitative shares.",
+   "width": 812,
+   "height": 423,
+   "bytes": 52008,
+   "sha256": "ed8b822bf6241a9c2135bbaaf8f2eb447b6586294d530c0072818ae4ccf5ac2d",
+   "thumbWidth": 1200,
+   "thumbHeight": 625,
+   "svg": "svg/cycle-donut-arrow-segments-outer-labels.svg",
+   "thumb": "thumbs/cycle-donut-arrow-segments-outer-labels.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-dual-ring-serpentine-eight",
@@ -3790,7 +3871,16 @@
     "timeline"
    ],
    "description": "Independent work cadences occupy concentric tracks on one time ruler. Spokes reveal precisely which due times coincide and how many tasks are due together.",
-   "usageNote": "Use for preventive maintenance, reporting, renewals or recurring inspections with exact first due times and repeat intervals. The wheel covers one supplied window."
+   "usageNote": "Use for preventive maintenance, reporting, renewals or recurring inspections with exact first due times and repeat intervals. The wheel covers one supplied window.",
+   "width": 686,
+   "height": 585,
+   "bytes": 58537,
+   "sha256": "f21f02c286c2469a6cfd691f89482cf1ff478f5b73c048faec5744e77009e31e",
+   "thumbWidth": 1200,
+   "thumbHeight": 1024,
+   "svg": "svg/cycle-recurring-work-rendezvous.svg",
+   "thumb": "thumbs/cycle-recurring-work-rendezvous.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-revolving-door-period-inflow-outflow",
@@ -4069,7 +4159,16 @@
     "tree"
    ],
    "description": "One person's ancestry as a half-circle fan: the person in a half disc at the hinge, and one ring per generation above them, each ancestor a wedge that halves their child's. Inner rings set name and lifespan across their wedge, the outermost ring of eight sets them along the radius. Missing ancestors are empty dashed wedges. Supplied living or deceased status is shown independently of any unknown year.",
-   "usageNote": "Use for the ancestors of one person over one to three generations, such as a genealogy summary, a heritage or school family project, or a biography's background. Not for descendants, siblings and cousins, a whole extended family, or organisations."
+   "usageNote": "Use for the ancestors of one person over one to three generations, such as a genealogy summary, a heritage or school family project, or a biography's background. Not for descendants, siblings and cousins, a whole extended family, or organisations.",
+   "width": 980,
+   "height": 581,
+   "bytes": 56389,
+   "sha256": "7ffc3a6cc80eace12578cbed083744596fdc686f684791f808c210be678254e6",
+   "thumbWidth": 1200,
+   "thumbHeight": 712,
+   "svg": "svg/family-tree-ancestor-fan.svg",
+   "thumb": "thumbs/family-tree-ancestor-fan.webp",
+   "reviewed": true
   },
   {
    "id": "family-tree-couple-rails",
@@ -4078,7 +4177,16 @@
     "tree"
    ],
    "description": "A descendant family tree in numbered generation bands. Each household shows its known parent or a pair of round initials avatars joined by a partnership line, with name and lifespan captions; a knot on the line drops to a rail over the children in supplied order. People born into the family take their branch color, partners who married in stay neutral. Supplied living or deceased status is shown independently of any unknown year.",
-   "usageNote": "Use for a family's descendants over two to four generations from one founding parent or couple, such as a family history, a reunion handout or a biography's lineage. Not for ancestors of one person, several unrelated family lines, remarriages, or org charts."
+   "usageNote": "Use for a family's descendants over two to four generations from one founding parent or couple, such as a family history, a reunion handout or a biography's lineage. Not for ancestors of one person, several unrelated family lines, remarriages, or org charts.",
+   "width": 800,
+   "height": 541,
+   "bytes": 62054,
+   "sha256": "3e833a9a58639d83fccd26498694e245e4413cb1b05cfab276d2348c65b9ceab",
+   "thumbWidth": 1200,
+   "thumbHeight": 812,
+   "svg": "svg/family-tree-couple-rails.svg",
+   "thumb": "thumbs/family-tree-couple-rails.webp",
+   "reviewed": true
   },
   {
    "id": "family-tree-cousin-arch",
@@ -5663,7 +5771,16 @@
     "funnel"
    ],
    "description": "A continuous narrowing folded ribbon alternates front faces and dark return folds. Each face owns its stage title and description, with a restrained single-color progression.",
-   "usageNote": "Use for three to five qualitative narrowing stages in enrolment, recruitment or sales. Shape shows sequence, not quantitative proportions."
+   "usageNote": "Use for three to five qualitative narrowing stages in enrolment, recruitment or sales. Shape shows sequence, not quantitative proportions.",
+   "width": 492,
+   "height": 539,
+   "bytes": 54116,
+   "sha256": "31c55c412ee569601f3b86fea01b940c841ed2f1fd258aacf036ca6c2f6dacfa",
+   "thumbWidth": 1200,
+   "thumbHeight": 1315,
+   "svg": "svg/funnel-folded-ribbon-narrowing-turns.svg",
+   "thumb": "thumbs/funnel-folded-ribbon-narrowing-turns.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-glass-bands-stepped-panel",
@@ -6529,7 +6646,16 @@
     "list"
    ],
    "description": "Three to six stacked ingredient layers of a burger drawn as projected solids under one light: a domed top bun with sesame seeds, a ruffled lettuce leaf, tomato slices poking out at the edge, a cheese slice whose front corner drapes over the patty, a textured patty and a bottom bun. Each layer leads out to an icon badge with its title and description, alternating left and right; fewer items drop middle layers.",
-   "usageNote": "Use for the layers that together make one whole: the parts of an offer or product bundle, the ingredients of a successful launch, a technology stack from infrastructure up to the customer-facing layer, the components of a service package. Buns hold the top and bottom items; layer thickness and ingredient shapes are schematic and carry no value. Not for quantities, rankings, processes over time or cycles."
+   "usageNote": "Use for the layers that together make one whole: the parts of an offer or product bundle, the ingredients of a successful launch, a technology stack from infrastructure up to the customer-facing layer, the components of a service package. Buns hold the top and bottom items; layer thickness and ingredient shapes are schematic and carry no value. Not for quantities, rankings, processes over time or cycles.",
+   "width": 1040,
+   "height": 391,
+   "bytes": 239454,
+   "sha256": "b6f63a82fffe4cb5fbb9951d10d15b69a4131619142c48e4f602b111e1ea49b1",
+   "thumbWidth": 1200,
+   "thumbHeight": 451,
+   "svg": "svg/layers-burger-stack.svg",
+   "thumb": "thumbs/layers-burger-stack.webp",
+   "reviewed": true
   },
   {
    "id": "layers-cake-slice-strata",
@@ -7057,7 +7183,16 @@
     "map"
    ],
    "description": "A pair of opposing globes covers the world. Locate each measured site by its numbered pin, then read its reported amount in the key.",
-   "usageNote": "Use for dispersed sites on multiple continents."
+   "usageNote": "Use for dispersed sites on multiple continents.",
+   "width": 564,
+   "height": 527,
+   "bytes": 260700,
+   "sha256": "d1f08efb4ac96ab123f32bbbc97ddcfafea3a5ba4ccf21e4b8e940217bd913fc",
+   "thumbWidth": 1200,
+   "thumbHeight": 1121,
+   "svg": "svg/map-hemisphere-pair.svg",
+   "thumb": "thumbs/map-hemisphere-pair.webp",
+   "reviewed": true
   },
   {
    "id": "map-isometric-north-america-territories-direct-callouts",
@@ -7271,7 +7406,16 @@
     "matrix"
    ],
    "description": "Equal categorical sectors cross named concentric rings; every intersection holds its own label.",
-   "usageNote": "Use for service offers by delivery layer, brand pillars by evidence level, or skills by practice context. Equal schematic cells do not encode amounts or hierarchy."
+   "usageNote": "Use for service offers by delivery layer, brand pillars by evidence level, or skills by practice context. Equal schematic cells do not encode amounts or hierarchy.",
+   "width": 954,
+   "height": 888,
+   "bytes": 51752,
+   "sha256": "22fa094a7235fb693c586ed338580a7e1e05b1bc07c860ebe41078c63e8deb66",
+   "thumbWidth": 1200,
+   "thumbHeight": 1117,
+   "svg": "svg/matrix-concentric-sector-ring-owned-fields.svg",
+   "thumb": "thumbs/matrix-concentric-sector-ring-owned-fields.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-crossing-category-ribbons-owned-intersection-fields",
@@ -9833,7 +9977,16 @@
     "roadmap"
    ],
    "description": "One continuous road slab with real thickness lying on a ground plane seen by one perspective camera: a far run to the right, a hairpin turn toward the viewer, a slanted run back to the left, a second hairpin and a near run to the right, so the band widens steadily as it comes closer and its lit front wall shows most where it is nearest. A neutral lead-in is followed by five to nine equal phase segments in palette colors, each starting at a clean seam that carries a stud and a vertical leader to its milestone's date pill, title and note, placed above the far run, below the near run and in the two open corners of the Z.",
-   "usageNote": "Use for five to nine dated milestones along one plan that winds from where it starts to where it is heading: product roadmaps, transformation and migration programmes, multi-year strategies, hiring or expansion plans, certification and learning paths. Equal segments show order only, never elapsed time or effort. Not for parallel workstreams, Gantt-style overlaps or durations, branching plans, or fewer than five steps."
+   "usageNote": "Use for five to nine dated milestones along one plan that winds from where it starts to where it is heading: product roadmaps, transformation and migration programmes, multi-year strategies, hiring or expansion plans, certification and learning paths. Equal segments show order only, never elapsed time or effort. Not for parallel workstreams, Gantt-style overlaps or durations, branching plans, or fewer than five steps.",
+   "width": 762,
+   "height": 853,
+   "bytes": 298603,
+   "sha256": "82ff43d6704c547f520f32d1091138e1e17100cfe04e5fa6abf65235865f1f2d",
+   "thumbWidth": 1200,
+   "thumbHeight": 1343,
+   "svg": "svg/roadmap-z-switchback-band.svg",
+   "thumb": "thumbs/roadmap-z-switchback-band.webp",
+   "reviewed": true
   },
   {
    "id": "sales-opportunity-age-distribution",
@@ -10649,7 +10802,16 @@
     "table"
    ],
    "description": "A table panel with an uppercase header row, up to six columns and twelve rows of supplied values, the first column naming each row, text columns left-aligned, number columns right-aligned, and an optional closing row such as totals under its own rule.",
-   "usageNote": "Use for plain tabular data of two to twelve rows and two to six columns, such as regional sales by quarter, a price list, specifications, or test results, with an optional supplied totals row. Not for comparing options feature by feature, items that each carry an icon and a status, timelines, hierarchies, or anything that needs a chart."
+   "usageNote": "Use for plain tabular data of two to twelve rows and two to six columns, such as regional sales by quarter, a price list, specifications, or test results, with an optional supplied totals row. Not for comparing options feature by feature, items that each carry an icon and a status, timelines, hierarchies, or anything that needs a chart.",
+   "width": 524,
+   "height": 341,
+   "bytes": 53658,
+   "sha256": "4574496cbd59ff2b05e38963f1c020c2b5f56c78cf7023f18667d03c47a0f71b",
+   "thumbWidth": 1200,
+   "thumbHeight": 781,
+   "svg": "svg/table-data-header-aligned-columns.svg",
+   "thumb": "thumbs/table-data-header-aligned-columns.webp",
+   "reviewed": true
   },
   {
    "id": "table-grouped-option-headers-explicit-shared-cell-bands",

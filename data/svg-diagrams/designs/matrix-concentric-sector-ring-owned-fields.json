@@ -1,0 +1,36 @@
+{
+ "id": "matrix-concentric-sector-ring-owned-fields",
+ "title": "Matrix · concentric sectors and rings · owned intersection labels",
+ "description": "Equal categorical sectors cross named concentric rings; every intersection holds its own label.",
+ "usageNote": "Use for service offers by delivery layer, brand pillars by evidence level, or skills by practice context. Equal schematic cells do not encode amounts or hierarchy.",
+ "categories": [
+  "matrix"
+ ],
+ "width": 954,
+ "height": 888,
+ "bytes": 51752,
+ "sha256": "22fa094a7235fb693c586ed338580a7e1e05b1bc07c860ebe41078c63e8deb66",
+ "thumbWidth": 1200,
+ "thumbHeight": 1117,
+ "upstream": {
+  "sha256": "8f0f1106e5e26321e7cbdc2364306f2ac21343151da74ababbada976d0921dcf",
+  "bytes": 18378,
+  "renderedAt": "2026-12-13T01:00:27.150Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:30:09.494Z",
+  "summary": "Heading now names the care domain, and the near-miss accent blue text moved to the standard darker accent step; greys landed on zinc automatically.",
+  "changes": {
+   "textLines": 1,
+   "colors": 3
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 290135,
+   "docxBytes": 227232,
+   "at": "2026-12-13T13:29:30.983Z"
+  }
+ }
+}

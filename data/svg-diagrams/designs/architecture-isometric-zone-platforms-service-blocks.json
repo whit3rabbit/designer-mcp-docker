@@ -1,0 +1,36 @@
+{
+ "id": "architecture-isometric-zone-platforms-service-blocks",
+ "title": "Architecture · isometric zone platforms on one floor · solid service blocks · floor-routed directed links",
+ "description": "Thin touching isometric platforms, one per zone and named on its end cap, form one floor rising from front to back; each service is a solid block standing on its zone's platform with its icon on the roof and its name and description on the front face, and directed links run orthogonally along the floor into the next zone's blocks.",
+ "usageNote": "Use for two to four tiers, environments or network zones that a request or data flow crosses in order, each holding one to three services: a cloud web stack from edge to data, an IoT path from devices through gateways to analytics, a payments flow from channels through processing to ledgers. Block and platform sizes are schematic. Not for calls inside one zone or back toward an earlier zone, more than ten services, layer stacks without links, or process steps.",
+ "categories": [
+  "architecture"
+ ],
+ "width": 974,
+ "height": 680,
+ "bytes": 142590,
+ "sha256": "0214cff95b291d90a8e5b56ae9702243d70a37f0d0a14d79118b120e8c17278f",
+ "thumbWidth": 1200,
+ "thumbHeight": 838,
+ "upstream": {
+  "sha256": "01cb3eb51357ca9906c4c537c29ba471739f832b91ee61b3f65b379f353eeb81",
+  "bytes": 107668,
+  "renderedAt": "2026-12-13T00:41:15.728Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:30:13.804Z",
+  "summary": "No wording or colour edits were needed: the audit was already clean (0 low contrast, 0 past canvas, 0 overlaps) and every non-grey colour is a data scale or a zone tint, so the apply only moved the greys onto the zinc ramp and widened the embedded font.",
+  "changes": {
+   "textLines": 0,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 548680,
+   "docxBytes": 477891,
+   "at": "2026-12-13T13:29:31.244Z"
+  }
+ }
+}

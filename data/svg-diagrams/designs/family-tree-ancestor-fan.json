@@ -1,0 +1,36 @@
+{
+ "id": "family-tree-ancestor-fan",
+ "title": "Family tree · ancestor fan chart · half circle · one ring per generation · names along wedges",
+ "description": "One person's ancestry as a half-circle fan: the person in a half disc at the hinge, and one ring per generation above them, each ancestor a wedge that halves their child's. Inner rings set name and lifespan across their wedge, the outermost ring of eight sets them along the radius. Missing ancestors are empty dashed wedges. Supplied living or deceased status is shown independently of any unknown year.",
+ "usageNote": "Use for the ancestors of one person over one to three generations, such as a genealogy summary, a heritage or school family project, or a biography's background. Not for descendants, siblings and cousins, a whole extended family, or organisations.",
+ "categories": [
+  "tree"
+ ],
+ "width": 980,
+ "height": 581,
+ "bytes": 56389,
+ "sha256": "7ffc3a6cc80eace12578cbed083744596fdc686f684791f808c210be678254e6",
+ "thumbWidth": 1200,
+ "thumbHeight": 712,
+ "upstream": {
+  "sha256": "d44cd8413059ee31674bc4be86bd433f48b8237c653b05390592862bb9c3a041",
+  "bytes": 26475,
+  "renderedAt": "2026-12-13T00:50:35.986Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:29:11.830Z",
+  "summary": "Subtitle now begins with Example and the CL badge blue moves to the accent ramp; the four audit overlaps are box-model false positives on near-vertical rotated labels whose glyphs are clear at high zoom.",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 369871,
+   "docxBytes": 309472,
+   "at": "2026-12-13T13:26:45.803Z"
+  }
+ }
+}

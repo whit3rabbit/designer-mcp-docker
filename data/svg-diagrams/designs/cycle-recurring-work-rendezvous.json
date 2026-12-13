@@ -1,0 +1,37 @@
+{
+ "id": "cycle-recurring-work-rendezvous",
+ "title": "Recurring work · concentric due-date tracks · shared appointment spokes",
+ "description": "Independent work cadences occupy concentric tracks on one time ruler. Spokes reveal precisely which due times coincide and how many tasks are due together.",
+ "usageNote": "Use for preventive maintenance, reporting, renewals or recurring inspections with exact first due times and repeat intervals. The wheel covers one supplied window.",
+ "categories": [
+  "cycle",
+  "timeline"
+ ],
+ "width": 686,
+ "height": 585,
+ "bytes": 58537,
+ "sha256": "f21f02c286c2469a6cfd691f89482cf1ff478f5b73c048faec5744e77009e31e",
+ "thumbWidth": 1200,
+ "thumbHeight": 1024,
+ "upstream": {
+  "sha256": "ef0431f9d25c3b9928b3922488f7ae5ea497019c0acb81cd09bb51eab2777c9e",
+  "bytes": 27936,
+  "renderedAt": "2026-12-13T00:50:08.797Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:30:15.123Z",
+  "summary": "Subtitle now leads with Example instead of Illustrative and the stat line drops the padded word supplied; greys moved onto the zinc ramp, audit stays clean at 0/0/0",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 295512,
+   "docxBytes": 244438,
+   "at": "2026-12-13T13:29:41.734Z"
+  }
+ }
+}

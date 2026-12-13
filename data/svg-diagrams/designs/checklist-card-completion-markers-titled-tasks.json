@@ -1,0 +1,36 @@
+{
+ "id": "checklist-card-completion-markers-titled-tasks",
+ "title": "Checklist · supplied completion markers · titled tasks",
+ "description": "Three to ten titled tasks with explicitly supplied confirmation states, independently optional details and optional contiguous sections in one measured card.",
+ "usageNote": "Use for tasks to check or confirm. A check marks explicitly confirmed completion; an empty circle identifies a task still to check. Preserve supplied task order and section membership. Use a process diagram when sequence conveys dependencies.",
+ "categories": [
+  "list"
+ ],
+ "width": 544,
+ "height": 440,
+ "bytes": 51575,
+ "sha256": "8e5225a90686a4876de53e558ef90632a2995de2f85dc8056db55f5776a9b0df",
+ "thumbWidth": 1200,
+ "thumbHeight": 970,
+ "upstream": {
+  "sha256": "1145701eb10166cb0efdc84e133d6385bdeb0d75f1ac7aba958a5580a64f3a63",
+  "bytes": 14439,
+  "renderedAt": "2026-12-13T00:47:37.317Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:30:14.138Z",
+  "summary": "Subtitle now marked as example data, and the Confirmed pill outline moved to the canonical positive green; greys moved to zinc.",
+  "changes": {
+   "textLines": 1,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 212832,
+   "docxBytes": 159323,
+   "at": "2026-12-13T13:29:12.367Z"
+  }
+ }
+}

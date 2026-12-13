@@ -1,0 +1,36 @@
+{
+ "id": "cards-profile-overlap-initials-tags",
+ "title": "Profiles · overlapping avatars · supplied roles and tags",
+ "description": "Two to eight measured profile cards with avatars overlapping their top edges, supplied roles, independent optional bios and tags.",
+ "usageNote": "Use for supplied team members, speakers, advisors or project participants. Preserve known names and use role icons for unnamed participants; do not infer roles, backgrounds or reporting relationships.",
+ "categories": [
+  "cards"
+ ],
+ "width": 1056,
+ "height": 327,
+ "bytes": 53535,
+ "sha256": "814dc1d9dabe3fe18456a24e835de9f9f0642a10ba84210726dbdf9bf3414514",
+ "thumbWidth": 1200,
+ "thumbHeight": 372,
+ "upstream": {
+  "sha256": "aec865f62cf8ca9418f66d1ce79364fcc00370c07007102cb1f70bc3b0fdf7e4",
+  "bytes": 19731,
+  "renderedAt": "2026-12-13T00:41:27.603Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:30:02.993Z",
+  "summary": "Canonicalised the blues: initials and tag text to accent-dark #1e40af and avatar tint to #dbeafe, with text wording left as authored; audit stayed clean.",
+  "changes": {
+   "textLines": 0,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 224316,
+   "docxBytes": 171708,
+   "at": "2026-12-13T13:29:04.081Z"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "cycle-donut-arrow-segments-outer-labels",
+ "title": "Cycle · donut of arrow segments · icon on each segment · labels outside · optional center",
+ "description": "Three to six equal clockwise arrow bands form a closed cycle, with an icon badge per band, measured outer label cards, and an optional loop-name pill in the center.",
+ "usageNote": "Use for three to six phases that repeat in a loop, such as plan-do-check-act, a software or product lifecycle, a customer or sales cycle, or a data lifecycle. Not for one-way processes with an end, timelines, comparisons, hierarchies, funnels, or more than six phases. Equal segments encode sequence and recurrence, never duration or quantitative shares.",
+ "categories": [
+  "cycle"
+ ],
+ "width": 812,
+ "height": 423,
+ "bytes": 52008,
+ "sha256": "ed8b822bf6241a9c2135bbaaf8f2eb447b6586294d530c0072818ae4ccf5ac2d",
+ "thumbWidth": 1200,
+ "thumbHeight": 625,
+ "upstream": {
+  "sha256": "11d733018f1d624f31527bca710112999dccef4c616a6fd8f326ec5b341d3ef1",
+  "bytes": 16032,
+  "renderedAt": "2026-12-13T00:49:15.849Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:29:23.701Z",
+  "summary": "Rewrapped the Plan description into three balanced lines to remove the orphaned word, no colour changes needed",
+  "changes": {
+   "textLines": 3,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 211656,
+   "docxBytes": 161464,
+   "at": "2026-12-13T13:27:55.847Z"
+  }
+ }
+}

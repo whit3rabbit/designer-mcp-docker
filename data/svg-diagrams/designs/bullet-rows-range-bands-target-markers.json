@@ -1,0 +1,37 @@
+{
+ "id": "bullet-rows-range-bands-target-markers",
+ "title": "Bullet · measured rows · common range bands · actual bars and target ticks",
+ "description": "Thin actual bars against supplied neutral range bands, with perpendicular target markers and exact comparison labels.",
+ "usageNote": "Use for actual-versus-target values sharing one nonnegative scale and explicitly supplied range boundaries. Published progress rings require percentages; horizontal bars lack target and range semantics. Not for invented goals, unrelated measures, negative ranges or an inferred good/bad rating.",
+ "categories": [
+  "chart",
+  "stats"
+ ],
+ "width": 606,
+ "height": 406,
+ "bytes": 50413,
+ "sha256": "d88a32c074f1b75aff328dcc32512a7fd5128a23ce52adecd4aecae20955834f",
+ "thumbWidth": 1200,
+ "thumbHeight": 804,
+ "upstream": {
+  "sha256": "2ebccc50b3c430605023e9b3f24969b2c21fea78a79e47e0cbc6ed07cde1ac76",
+  "bytes": 20043,
+  "renderedAt": "2026-12-12T22:22:33.167Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:30:22.814Z",
+  "summary": "Reworded heading to Example weekly dispatch targets, trimmed the padded axis title to Dispatched (orders), and rebalanced the footnote wrap so Extended capacity starts its own line; greys moved to zinc, no contrast or layout defects remained.",
+  "changes": {
+   "textLines": 4,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 155338,
+   "docxBytes": 102002,
+   "at": "2026-12-13T13:29:50.468Z"
+  }
+ }
+}

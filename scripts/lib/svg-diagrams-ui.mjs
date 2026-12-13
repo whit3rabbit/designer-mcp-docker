@@ -306,9 +306,9 @@ ${svgDiagramsSubnav("svg-diagrams", { total: facets.total })}
 <main id="main-content" class="wrap">
   <div class="hero">
     <h1>SVG Diagrams</h1>
-    <span class="btn" aria-hidden="true">${rendered.length} rendered &middot; ${designs.length} published</span>
+    <span class="btn" aria-hidden="true">${rendered.length === designs.length ? `${rendered.length} rendered diagrams` : `${rendered.length} of ${designs.length} rendered`}</span>
   </div>
-  <p class="lead">Vector diagrams for timelines, flowcharts, architecture, org charts, SWOT, funnels and more. Pick a layout by the shape of your content, then fill it. Rendered output is free for commercial use with no credit line; the templates belong to svgdiagram.ai and are not redistributed here.</p>
+  <p class="lead">Vector diagrams for timelines, flowcharts, architecture, org charts, SWOT, funnels and more. Pick a layout by the shape of your content, then fill it. Rendered output is free for commercial use with no credit line. The templates belong to svgdiagram.ai and are not redistributed here.</p>
 
   <div class="toolbar">
     <div class="search-row">

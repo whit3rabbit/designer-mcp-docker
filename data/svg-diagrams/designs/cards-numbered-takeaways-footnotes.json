@@ -1,0 +1,37 @@
+{
+ "id": "cards-numbered-takeaways-footnotes",
+ "title": "Numbered takeaways with optional footnotes",
+ "description": "Three to six parallel takeaways with structural reading-order labels, explanations and independently optional supplied contextual notes.",
+ "usageNote": "Use for parallel principles or takeaways. Numbers identify source order, not quantities, rankings or dependencies. Preserve supplied footnotes without inventing missing notes.",
+ "categories": [
+  "cards",
+  "process"
+ ],
+ "width": 1176,
+ "height": 324,
+ "bytes": 50912,
+ "sha256": "d1849199c297d4647e3248e245809d1d8bd3ba88daa8d4e1680bf2873f7ad3bb",
+ "thumbWidth": 1200,
+ "thumbHeight": 331,
+ "upstream": {
+  "sha256": "8f566c3c74fcc980f7419588e9d062a54439d46707ea89fa63edb25c391a853b",
+  "bytes": 18438,
+  "renderedAt": "2026-12-12T22:22:47.362Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:30:35.163Z",
+  "summary": "Tightened the subtitle to Four principles for platform teams and rebalanced the last line of cards 02, 03 and 04; greys moved to zinc automatically. Mixed grammatical forms across the four card titles stay because every title is at its width cap.",
+  "changes": {
+   "textLines": 7,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 208979,
+   "docxBytes": 157160,
+   "at": "2026-12-13T13:30:17.447Z"
+  }
+ }
+}

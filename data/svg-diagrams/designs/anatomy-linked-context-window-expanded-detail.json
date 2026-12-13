@@ -1,0 +1,36 @@
+{
+ "id": "anatomy-linked-context-window-expanded-detail",
+ "title": "Anatomy · linked context window · expanded detail field",
+ "description": "An exact selected section in a compact overview opens into an attached enlarged detail field; measured edges retain the visible source of the expansion.",
+ "usageNote": "Contract section review, onboarding guide explanation and product brief review. Supplied section details, not a before/after transformation or inferred missing content.",
+ "categories": [
+  "anatomy"
+ ],
+ "width": 718,
+ "height": 568,
+ "bytes": 51032,
+ "sha256": "aaef20cb530774d3a8e447671ef788f811f7403a515cd57f851f741bf7d790c7",
+ "thumbWidth": 1200,
+ "thumbHeight": 949,
+ "upstream": {
+  "sha256": "1c860f6e564c5d8ef3f05b1d95a083245a9652c7d11d39cf4fca7f31522f0bc4",
+  "bytes": 15821,
+  "renderedAt": "2026-12-12T22:22:53.969Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:30:17.626Z",
+  "summary": "Balanced the two-line heading to remove the orphaned word, marked the subtitle as example data, and made the first detail description parallel with its siblings; greys moved to zinc automatically with no colour edits needed.",
+  "changes": {
+   "textLines": 4,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 234716,
+   "docxBytes": 173881,
+   "at": "2026-12-13T13:29:15.909Z"
+  }
+ }
+}
