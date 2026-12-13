@@ -36,13 +36,13 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 232
+   "baked": 234
   },
   {
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 43
+   "baked": 44
   },
   {
    "id": "cycle",
@@ -90,13 +90,13 @@
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 56
+   "baked": 57
   },
   {
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 59
+   "baked": 60
   },
   {
    "id": "swot",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 353
+   "baked": 357
   },
   {
    "id": "map",
@@ -166,7 +166,7 @@
   }
  ],
  "total": 1073,
- "baked": 1051,
+ "baked": 1055,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -11593,7 +11593,16 @@
     "chart"
    ],
    "description": "A cabinet-projected cutaway building with solid floor slabs, back walls and side walls with a door on every floor, one floor per level from the entry level at the bottom to the most senior at the top. Between consecutive floors an up escalator with truss, step teeth, glass balustrade and handrail rises through an opening in the slab above, carrying one standing figure per unit moved up. Outside each floor's left door a queue of figures walks in for units that came in from outside, and from its right door a queue walks out for units that left, each with its count over an arrow. A ledger beside every floor gives its name, count, the derived share of fills that moved up from inside and a split bar of inside and outside fills, with a figure key below.",
-   "usageNote": "Use for how each level of an ordered ladder was filled over one period, from inside versus from outside: promotions versus external hires by job level, plan upgrades versus direct sign-ups by pricing tier, members moving up versus joining at each membership level, students advancing versus enrolling at each course level. Figure counts are to scale; storey height is schematic. Not for unordered categories, moves that skip levels or go down, more than five levels, or flows that would need more than eight figures."
+   "usageNote": "Use for how each level of an ordered ladder was filled over one period, from inside versus from outside: promotions versus external hires by job level, plan upgrades versus direct sign-ups by pricing tier, members moving up versus joining at each membership level, students advancing versus enrolling at each course level. Figure counts are to scale; storey height is schematic. Not for unordered categories, moves that skip levels or go down, more than five levels, or flows that would need more than eight figures.",
+   "width": 850,
+   "height": 553,
+   "bytes": 139238,
+   "sha256": "070949ca93b351a7494e34eff8d6669c02d13c17281c5e39a73614b091adfd4d",
+   "thumbWidth": 1200,
+   "thumbHeight": 781,
+   "svg": "svg/layers-atrium-escalator-promotions.svg",
+   "thumb": "thumbs/layers-atrium-escalator-promotions.webp",
+   "reviewed": true
   },
   {
    "id": "layers-building-levels-unit-tokens-glass-ceiling",
@@ -15290,7 +15299,16 @@
     "chart"
    ],
    "description": "Three to five projected stage pedestals stand in a row on a shared floor slab with an open seam between each pair. Unit cubes stacked on each pedestal's platform stand for the items the stage handles, and the items lost at each handoff lie as a pile of the same unit cubes on the floor inside the seam they fell through. Every cube stands for the same supplied number of items; stage counts are derived from the supplied starting total and handoff losses. Stage names and counts sit above the pedestals, handoff names and losses below the seams, with a key for the cube.",
-   "usageNote": "Use to show where items slip between teams or stages at each handoff, with supplied counts: marketing leads lost on the way to sales, support tickets dropped at escalation, patient referrals lost between clinics, candidates lost between recruiter and hiring manager. Cube counts are to scale; pedestal height, platform size and seam width are schematic. Not for losses inside one stage, growing counts, rates without counts, or volumes that no whole cube value divides."
+   "usageNote": "Use to show where items slip between teams or stages at each handoff, with supplied counts: marketing leads lost on the way to sales, support tickets dropped at escalation, patient referrals lost between clinics, candidates lost between recruiter and hiring manager. Cube counts are to scale; pedestal height, platform size and seam width are schematic. Not for losses inside one stage, growing counts, rates without counts, or volumes that no whole cube value divides.",
+   "width": 796,
+   "height": 661,
+   "bytes": 117983,
+   "sha256": "03dfc85d2a5cf4d5991a3c4eb2bc28fcb0e258e53985de36a4af9dac162932a4",
+   "thumbWidth": 1200,
+   "thumbHeight": 996,
+   "svg": "svg/process-handoff-seams-falling-unit-cubes.svg",
+   "thumb": "thumbs/process-handoff-seams-falling-unit-cubes.webp",
+   "reviewed": true
   },
   {
    "id": "process-hinged-slab-fan",
@@ -17704,7 +17722,16 @@
     "process"
    ],
    "description": "A trunk narrows after each recorded exit. Every exit has a name and an exact count. The final branch carries all remaining units.",
-   "usageNote": "Supply an opening count, two to four sequential exits with positive integer counts, and the name of the retained outcome. The remaining count must be positive."
+   "usageNote": "Supply an opening count, two to four sequential exits with positive integer counts, and the name of the retained outcome. The remaining count must be positive.",
+   "width": 652,
+   "height": 380,
+   "bytes": 50137,
+   "sha256": "30a5b2ab542b106342efa40f9dd05f7fa356b89d52704e2ea5c232121e1ead48",
+   "thumbWidth": 1200,
+   "thumbHeight": 699,
+   "svg": "svg/sankey-retention-branches.svg",
+   "thumb": "thumbs/sankey-retention-branches.webp",
+   "reviewed": true
   },
   {
    "id": "sankey-two-columns-proportional-flow-bands",
@@ -17724,7 +17751,16 @@
     "matrix"
    ],
    "description": "Equal-sized observed points on two measured numeric axes, with numbered references and exact coordinate values beside the plot.",
-   "usageNote": "Use for two-variable observations, including signed, zero and coincident measurements. The bubble matrix encodes a third amount by area; this design has no size variable. Unlike horizontal bars it compares two measures. Not for inferred correlations, raw time trends or dense unlabelled datasets."
+   "usageNote": "Use for two-variable observations, including signed, zero and coincident measurements. The bubble matrix encodes a third amount by area; this design has no size variable. Unlike horizontal bars it compares two measures. Not for inferred correlations, raw time trends or dense unlabelled datasets.",
+   "width": 620,
+   "height": 559,
+   "bytes": 52666,
+   "sha256": "69816baf2e131cea76ca2a50b229f09ec9f0625349abeadc0a1e654a50bf1b77",
+   "thumbWidth": 1200,
+   "thumbHeight": 1082,
+   "svg": "svg/scatter-shared-axes-keyed-points.svg",
+   "thumb": "thumbs/scatter-shared-axes-keyed-points.webp",
+   "reviewed": true
   },
   {
    "id": "scorecard-column-cards-dot-ratings",

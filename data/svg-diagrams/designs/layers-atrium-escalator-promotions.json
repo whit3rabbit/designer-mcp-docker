@@ -1,0 +1,37 @@
+{
+ "id": "layers-atrium-escalator-promotions",
+ "title": "Layers · cutaway atrium · one floor per level · up escalators carrying moved-up figures · door queues for arrivals and leavers · inside-fill share ledger",
+ "description": "A cabinet-projected cutaway building with solid floor slabs, back walls and side walls with a door on every floor, one floor per level from the entry level at the bottom to the most senior at the top. Between consecutive floors an up escalator with truss, step teeth, glass balustrade and handrail rises through an opening in the slab above, carrying one standing figure per unit moved up. Outside each floor's left door a queue of figures walks in for units that came in from outside, and from its right door a queue walks out for units that left, each with its count over an arrow. A ledger beside every floor gives its name, count, the derived share of fills that moved up from inside and a split bar of inside and outside fills, with a figure key below.",
+ "usageNote": "Use for how each level of an ordered ladder was filled over one period, from inside versus from outside: promotions versus external hires by job level, plan upgrades versus direct sign-ups by pricing tier, members moving up versus joining at each membership level, students advancing versus enrolling at each course level. Figure counts are to scale; storey height is schematic. Not for unordered categories, moves that skip levels or go down, more than five levels, or flows that would need more than eight figures.",
+ "categories": [
+  "layers",
+  "chart"
+ ],
+ "width": 850,
+ "height": 553,
+ "bytes": 139238,
+ "sha256": "070949ca93b351a7494e34eff8d6669c02d13c17281c5e39a73614b091adfd4d",
+ "thumbWidth": 1200,
+ "thumbHeight": 781,
+ "upstream": {
+  "sha256": "faecb3851ca44238a3900f278577296612103df6fbd16ce8f2f03ebba7993299",
+  "bytes": 109106,
+  "renderedAt": "2026-12-13T00:57:30.790Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:05:29.170Z",
+  "summary": "Reworded the subtitle to start with Example and tightened the legend scale label, moved the deep accent blue to #1e40af, harmonised slate greys to zinc while keeping slab front bevels distinct at #e4e4e7, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 2,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 301143,
+   "docxBytes": 241721,
+   "at": "2026-12-13T23:04:05.684Z"
+  }
+ }
+}

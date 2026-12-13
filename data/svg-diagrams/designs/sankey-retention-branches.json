@@ -1,0 +1,37 @@
+{
+ "id": "sankey-retention-branches",
+ "title": "Sankey · retention trunk with explicit exits",
+ "description": "A trunk narrows after each recorded exit. Every exit has a name and an exact count. The final branch carries all remaining units.",
+ "usageNote": "Supply an opening count, two to four sequential exits with positive integer counts, and the name of the retained outcome. The remaining count must be positive.",
+ "categories": [
+  "chart",
+  "process"
+ ],
+ "width": 652,
+ "height": 380,
+ "bytes": 50137,
+ "sha256": "30a5b2ab542b106342efa40f9dd05f7fa356b89d52704e2ea5c232121e1ead48",
+ "thumbWidth": 1200,
+ "thumbHeight": 699,
+ "upstream": {
+  "sha256": "a43d240a26ea7b345916064a79de2c4979793ae41ee5269354ad6d99154227e4",
+  "bytes": 15273,
+  "renderedAt": "2026-12-13T01:10:42.474Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:04:38.563Z",
+  "summary": "Reworded the subtitle from Illustrative to plain Example phrasing, mapped greys onto the zinc ramp, and widened the embedded font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 153090,
+   "docxBytes": 97911,
+   "at": "2026-12-13T23:03:23.758Z"
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "process-handoff-seams-falling-unit-cubes",
+ "title": "Process · stage pedestals in a row · open seams between them · unit cubes stacked on each stage · lost cubes piled in each seam",
+ "description": "Three to five projected stage pedestals stand in a row on a shared floor slab with an open seam between each pair. Unit cubes stacked on each pedestal's platform stand for the items the stage handles, and the items lost at each handoff lie as a pile of the same unit cubes on the floor inside the seam they fell through. Every cube stands for the same supplied number of items; stage counts are derived from the supplied starting total and handoff losses. Stage names and counts sit above the pedestals, handoff names and losses below the seams, with a key for the cube.",
+ "usageNote": "Use to show where items slip between teams or stages at each handoff, with supplied counts: marketing leads lost on the way to sales, support tickets dropped at escalation, patient referrals lost between clinics, candidates lost between recruiter and hiring manager. Cube counts are to scale; pedestal height, platform size and seam width are schematic. Not for losses inside one stage, growing counts, rates without counts, or volumes that no whole cube value divides.",
+ "categories": [
+  "process",
+  "funnel",
+  "chart"
+ ],
+ "width": 796,
+ "height": 661,
+ "bytes": 117983,
+ "sha256": "03dfc85d2a5cf4d5991a3c4eb2bc28fcb0e258e53985de36a4af9dac162932a4",
+ "thumbWidth": 1200,
+ "thumbHeight": 996,
+ "upstream": {
+  "sha256": "9b28326270d8ec0e8d3c706e9cb4081352a3a82432bd21befd0ce24ec0e4d61f",
+  "bytes": 87623,
+  "renderedAt": "2026-12-13T01:05:34.833Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:04:20.613Z",
+  "summary": "Moved slate greys to zinc, aligned accent-blue near-misses #184099 and #245cd6 to #1e40af and #1d4ed8, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 0,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 357978,
+   "docxBytes": 284263,
+   "at": "2026-12-13T23:02:33.516Z"
+  }
+ }
+}
