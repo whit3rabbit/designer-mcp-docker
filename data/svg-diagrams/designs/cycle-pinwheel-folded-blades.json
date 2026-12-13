@@ -1,0 +1,37 @@
+{
+ "id": "cycle-pinwheel-folded-blades",
+ "title": "Cycle · folded pinwheel blades · flanking cards",
+ "description": "Interlocking folded pinwheel blades radiate clockwise from a central hub, with each numbered three-facet vane linked to a flanking detail card.",
+ "usageNote": "Recurring four- to six-stage cycles, product loops, operating cadences, and growth flywheels across product, operations, or strategy. Schematic equal-area blades without quantitative sizing or elapsed time.",
+ "categories": [
+  "cycle",
+  "process"
+ ],
+ "width": 1046,
+ "height": 525,
+ "bytes": 59303,
+ "sha256": "5e35e241bb9d3f94e564e729fbb3364e01fba6812228f3309fa64c42a4b73c3b",
+ "thumbWidth": 1200,
+ "thumbHeight": 602,
+ "upstream": {
+  "sha256": "3f3168f5400a0dc8c7095aac7fc7079175f4a9abc5b928e43292dad697cf0836",
+  "bytes": 27910,
+  "renderedAt": "2026-12-13T00:50:04.401Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:55:06.128Z",
+  "summary": "Subtitle now leads with Example, and the three card bodies were rewrapped so no line ends on a lone word; greys moved to zinc and the blue scale is untouched.",
+  "changes": {
+   "textLines": 10,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 380300,
+   "docxBytes": 318712,
+   "at": "2026-12-13T14:43:35.146Z"
+  }
+ }
+}

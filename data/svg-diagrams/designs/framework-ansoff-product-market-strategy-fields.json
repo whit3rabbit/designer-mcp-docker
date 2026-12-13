@@ -1,0 +1,37 @@
+{
+ "id": "framework-ansoff-product-market-strategy-fields",
+ "title": "Ansoff matrix · fixed product and market alternatives · owned initiatives",
+ "description": "A shared product/market board fixes each of Ansoff’s four growth alternatives at its exact existing/new intersection and keeps unspecified initiatives visible.",
+ "usageNote": "For a product, service or retail offer’s proposed growth choices using explicitly classified initiatives. Market penetration, product development, market development and diversification retain their fixed identities. This adds a named business framework to the generic matrix family; it does not infer classifications, choose a strategy, score risk, forecast revenue or imply completed growth.",
+ "categories": [
+  "framework",
+  "matrix"
+ ],
+ "width": 728,
+ "height": 509,
+ "bytes": 51890,
+ "sha256": "7cdea40a3225d4396505c9142d87de046954ded7138c4efccfc99f84d35c7007",
+ "thumbWidth": 1200,
+ "thumbHeight": 839,
+ "upstream": {
+  "sha256": "c13196aed50fe8f5eacaf443dcbec5e20aa0858f95575974e0f808b300f84308",
+  "bytes": 15416,
+  "renderedAt": "2026-12-13T00:51:34.293Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:56:19.009Z",
+  "summary": "Subtitle now opens with Example, and the two two-line bullets were rewrapped so neither ends on an orphaned word; colours untouched beyond the automatic zinc grey move.",
+  "changes": {
+   "textLines": 5,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 202584,
+   "docxBytes": 135305,
+   "at": "2026-12-13T14:55:26.385Z"
+  }
+ }
+}

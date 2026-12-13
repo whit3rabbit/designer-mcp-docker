@@ -1,0 +1,37 @@
+{
+ "id": "infrastructure-rack-row-device-fronts",
+ "title": "Infrastructure capacity · row of projected rack cabinets · numbered rails · device fronts at exact rack units · blanking plates per free unit · power against budget",
+ "description": "Two to four equipment cabinets stand side by side as projected solids with frame, side panel, top cap and plinth. Each cabinet's numbered front rails carry its installed devices at their exact rack units, every device a protruding front panel crafted for its kind (drive bays, disk carriers, port rows, keystones, outlets) and coloured by kind, while every free unit holds its own flush blanking plate. Under each cabinet sit its derived free units, its largest contiguous gap and its summed planning load against its power budget on one shared scale.",
+ "usageNote": "Use to compare where new equipment fits across a row of server cabinets, network closets, lab racks or edge sites: free rack units, contiguous space and power headroom side by side. Needs two to four racks with usable height (12 to 48 U) and a power budget in watts, and devices with kind, lowest rack unit, height in whole units and declared watts. Not for a single rack's equipment list, floor plans, cabling or anything other than rack-mounted equipment.",
+ "categories": [
+  "architecture",
+  "comparison"
+ ],
+ "width": 616,
+ "height": 719,
+ "bytes": 198324,
+ "sha256": "e67f0490b3afa6316eb959fa6f2b5383af308f846a8ce6da91bca53b4a185af4",
+ "thumbWidth": 1200,
+ "thumbHeight": 1400,
+ "upstream": {
+  "sha256": "dfc32a1d514e64689ad81289468813e04685f6db0258d1173eb1104585ce4b12",
+  "bytes": 168615,
+  "renderedAt": "2026-12-13T00:57:16.552Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:53:57.583Z",
+  "summary": "Reworded subtitle to lead with Example and rewrapped subtitle and footer so no line ends in an orphaned word; greys moved onto the zinc ramp automatically, scale blues and status reds kept as they passed contrast.",
+  "changes": {
+   "textLines": 4,
+   "colors": 11
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 557309,
+   "docxBytes": 480720,
+   "at": "2026-12-13T14:53:08.652Z"
+  }
+ }
+}

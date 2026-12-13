@@ -1,0 +1,36 @@
+{
+ "id": "chart-bullwhip-extruded-wave-ribbons",
+ "title": "Chart · stacked extruded wave ribbons · one shared period axis and value scale · row height grows with each series' swing · range brackets with derived ratio to the first series",
+ "description": "Three to five series over eight to twenty ordered periods, each drawn as a solid ribbon with real thickness whose front top edge passes through its exact values on one shared value scale, extruded back in shallow oblique projection so its lit top and shaded walls show every rise and fall. The ribbons stack down the page in supplied order over one shared period axis, each row as tall as its own swing, so rows that vary more take more height. Markers sit on each series' highest and lowest periods, dashed guides run to a square bracket spanning that range, and beside each bracket the derived range ratio to the first series, the range and its lowest and highest values.",
+ "usageNote": "Suits showing how variability grows or shrinks along a chain of linked series measured in one unit: weekly orders from consumer demand up to the manufacturer (the bullwhip effect), daily load from a front end through services to the database, monthly price swings from spot to futures to retail, or forecast error from item to region to plant. Needs one finite nonnegative amount per series and period, every series varying. It compares swing, not totals or exact period values: use a line chart to read individual periods, and a ridgeline to compare when series peak.",
+ "categories": [
+  "chart"
+ ],
+ "width": 966,
+ "height": 631,
+ "bytes": 91834,
+ "sha256": "3e6b6266a41bae70ccd361a7ac17d530d92ec133d9b18c8d734069c212695e49",
+ "thumbWidth": 1200,
+ "thumbHeight": 784,
+ "upstream": {
+  "sha256": "2e8c6b8a33c0fd0ab956372e212b8738994cff593d2a825a70080c4baaa9db2d",
+  "bytes": 62644,
+  "renderedAt": "2026-12-13T00:42:20.162Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:54:41.747Z",
+  "summary": "Subtitle now leads with Example, footnote rewraps at the sentence boundary instead of mid-phrase, and the four range-ratio labels move from #184099 to the accent-ramp #1e40af while the ribbon scale keeps every step",
+  "changes": {
+   "textLines": 3,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 447684,
+   "docxBytes": 364197,
+   "at": "2026-12-13T14:52:53.570Z"
+  }
+ }
+}

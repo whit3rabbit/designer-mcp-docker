@@ -1,0 +1,36 @@
+{
+ "id": "timeline-horizontal-icon-dots-short-labels",
+ "title": "Timeline · horizontal icon nodes · short labels · optional dates",
+ "description": "A compact horizontal timeline of equal event columns joined along their icon centers. Each surface holds a short label below its icon and an optional readable date above it, fitting three to ten events in one row.",
+ "usageNote": "Use for three to ten events in time order that each need only a few words, such as a release train, a trip itinerary, a customer's first week, an incident log, or a year of launches, with or without dates. Not for events that need descriptions, comparisons, hierarchies, or cycles that repeat.",
+ "categories": [
+  "timeline"
+ ],
+ "width": 1378,
+ "height": 236,
+ "bytes": 57133,
+ "sha256": "269da3b002243b2216160129763b23bf5c9bf5cd5b42bd7ca21eb6536b0cbf51",
+ "thumbWidth": 1200,
+ "thumbHeight": 205,
+ "upstream": {
+  "sha256": "d66e2695268feb7dc7ed2a5583d62ad62a76f9da123155c6720017628200f43f",
+  "bytes": 25225,
+  "renderedAt": "2026-12-13T01:13:19.871Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:56:58.541Z",
+  "summary": "No wording or colour edits needed: the timeline is pure data and already met contrast, so only the automatic grey-to-zinc move and the widened embedded font were applied.",
+  "changes": {
+   "textLines": 0,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 132556,
+   "docxBytes": 87102,
+   "at": "2026-12-13T14:56:15.438Z"
+  }
+ }
+}

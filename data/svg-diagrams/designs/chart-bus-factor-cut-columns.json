@@ -1,0 +1,37 @@
+{
+ "id": "chart-bus-factor-cut-columns",
+ "title": "Chart · isometric hundred-percent prisms · holders stacked largest first · exploded at the derived majority cut · shared fifty-percent wire · one color and key per holder across columns",
+ "description": "Four to six projected square prisms of equal height stand corner-on on a shared floor plinth, one per category, each split into touching segments whose heights are exactly each holder's share of that category's whole, stacked largest first. Each prism is split apart at its derived majority cut, the fewest largest holders whose combined share exceeds half, leaving those holders on the plinth and lifting the rest by a gap that carries no data. A level wire at exactly 50% runs through every prism, a pill above each prism names the derived count and flags a single majority holder, and every holder keeps one color and display key in every prism, with names on the plinth and a holder key below.",
+ "usageNote": "Use to show how concentrated ownership of each whole is among the same set of holders: changes per code module by contributor (bus factor), revenue per product line by customer, spend per category by supplier, on-call incidents per service by engineer. Not for negative amounts, values that do not add up to a whole, more than six holders, or comparing absolute totals across categories.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 986,
+ "height": 637,
+ "bytes": 136005,
+ "sha256": "bc28f72c64ee009b41f452dfc29306f6887131ded4a6d7d3dd0e10caa7d722e9",
+ "thumbWidth": 1200,
+ "thumbHeight": 775,
+ "upstream": {
+  "sha256": "2c6aa060577642992cc243688b32c346b65d330ad5e1725a846c6e34f136f6cd",
+  "bytes": 110749,
+  "renderedAt": "2026-12-13T00:42:22.351Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:56:51.266Z",
+  "summary": "Marked the subtitle as example data and let apply move the UI greys onto the zinc ramp; holder colours and all data labels are unchanged.",
+  "changes": {
+   "textLines": 1,
+   "colors": 12
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 388184,
+   "docxBytes": 303126,
+   "at": "2026-12-13T14:56:06.586Z"
+  }
+ }
+}

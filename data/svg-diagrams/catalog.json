@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 39
+   "baked": 43
   },
   {
    "id": "table",
@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 25
+   "baked": 27
   },
   {
    "id": "roadmap",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 23
+   "baked": 25
   },
   {
    "id": "funnel",
@@ -48,19 +48,19 @@
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 50
+   "baked": 55
   },
   {
    "id": "flowchart",
    "title": "Flowchart",
    "total": 11,
-   "baked": 5
+   "baked": 6
   },
   {
    "id": "architecture",
    "title": "Architecture",
    "total": 40,
-   "baked": 28
+   "baked": 29
   },
   {
    "id": "org-chart",
@@ -96,7 +96,7 @@
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 17
+   "baked": 18
   },
   {
    "id": "swot",
@@ -114,7 +114,7 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 21
+   "baked": 22
   },
   {
    "id": "stats",
@@ -126,19 +126,19 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 25
+   "baked": 28
   },
   {
    "id": "map",
    "title": "Map",
    "total": 24,
-   "baked": 9
+   "baked": 10
   },
   {
    "id": "list",
    "title": "List",
    "total": 32,
-   "baked": 15
+   "baked": 16
   },
   {
    "id": "cards",
@@ -150,7 +150,7 @@
    "id": "journey",
    "title": "Journey",
    "total": 16,
-   "baked": 3
+   "baked": 4
   },
   {
    "id": "anatomy",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 24
+   "baked": 29
   }
  ],
  "total": 1073,
- "baked": 307,
+ "baked": 323,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1182,7 +1182,16 @@
     "chart"
    ],
    "description": "Eight to thirty periods of one measure as a trail of discs, one per period in order, packed tangent to each other along a curve that leaves the lower left almost level and bends up into a steep climb, ending in an arrowhead that caps the last disc. Each disc's area is proportional to its value, so the trail swells as the measure grows; the discs deepen in one accent from first to last. Two to four supplied milestones get a broken ring round their disc, a numbered badge on the ring and a callout with the event, value and period on the inside of the bend; the first and last values sit on the outside, with the measure's name and the area note under the bend.",
-   "usageNote": "Suits a measure that grows over many periods where the swelling build-up and a few turning points are the story: monthly active users with launches, recurring revenue with funding rounds, subscribers with campaigns, installed base with releases, members with programme stages. Needs eight to thirty positive values in time order, the last above the first, each large enough relative to the largest to stay visible. Not for exact reading of close values, a measure that ends lower than it started, several series, or a few periods: use a line or column chart."
+   "usageNote": "Suits a measure that grows over many periods where the swelling build-up and a few turning points are the story: monthly active users with launches, recurring revenue with funding rounds, subscribers with campaigns, installed base with releases, members with programme stages. Needs eight to thirty positive values in time order, the last above the first, each large enough relative to the largest to stay visible. Not for exact reading of close values, a measure that ends lower than it started, several series, or a few periods: use a line or column chart.",
+   "width": 970,
+   "height": 869,
+   "bytes": 63260,
+   "sha256": "54371572f306a48d595664dd3468112eb0e7c4fda13098c76ee406df7b12b52a",
+   "thumbWidth": 1200,
+   "thumbHeight": 1075,
+   "svg": "svg/chart-bubble-trail-growth-arrow.svg",
+   "thumb": "thumbs/chart-bubble-trail-growth-arrow.webp",
+   "reviewed": true
   },
   {
    "id": "chart-bullwhip-extruded-wave-ribbons",
@@ -1191,7 +1200,16 @@
     "chart"
    ],
    "description": "Three to five series over eight to twenty ordered periods, each drawn as a solid ribbon with real thickness whose front top edge passes through its exact values on one shared value scale, extruded back in shallow oblique projection so its lit top and shaded walls show every rise and fall. The ribbons stack down the page in supplied order over one shared period axis, each row as tall as its own swing, so rows that vary more take more height. Markers sit on each series' highest and lowest periods, dashed guides run to a square bracket spanning that range, and beside each bracket the derived range ratio to the first series, the range and its lowest and highest values.",
-   "usageNote": "Suits showing how variability grows or shrinks along a chain of linked series measured in one unit: weekly orders from consumer demand up to the manufacturer (the bullwhip effect), daily load from a front end through services to the database, monthly price swings from spot to futures to retail, or forecast error from item to region to plant. Needs one finite nonnegative amount per series and period, every series varying. It compares swing, not totals or exact period values: use a line chart to read individual periods, and a ridgeline to compare when series peak."
+   "usageNote": "Suits showing how variability grows or shrinks along a chain of linked series measured in one unit: weekly orders from consumer demand up to the manufacturer (the bullwhip effect), daily load from a front end through services to the database, monthly price swings from spot to futures to retail, or forecast error from item to region to plant. Needs one finite nonnegative amount per series and period, every series varying. It compares swing, not totals or exact period values: use a line chart to read individual periods, and a ridgeline to compare when series peak.",
+   "width": 966,
+   "height": 631,
+   "bytes": 91834,
+   "sha256": "3e6b6266a41bae70ccd361a7ac17d530d92ec133d9b18c8d734069c212695e49",
+   "thumbWidth": 1200,
+   "thumbHeight": 784,
+   "svg": "svg/chart-bullwhip-extruded-wave-ribbons.svg",
+   "thumb": "thumbs/chart-bullwhip-extruded-wave-ribbons.webp",
+   "reviewed": true
   },
   {
    "id": "chart-bump-race-braided-lanes",
@@ -1211,7 +1229,16 @@
     "comparison"
    ],
    "description": "Four to six projected square prisms of equal height stand corner-on on a shared floor plinth, one per category, each split into touching segments whose heights are exactly each holder's share of that category's whole, stacked largest first. Each prism is split apart at its derived majority cut, the fewest largest holders whose combined share exceeds half, leaving those holders on the plinth and lifting the rest by a gap that carries no data. A level wire at exactly 50% runs through every prism, a pill above each prism names the derived count and flags a single majority holder, and every holder keeps one color and display key in every prism, with names on the plinth and a holder key below.",
-   "usageNote": "Use to show how concentrated ownership of each whole is among the same set of holders: changes per code module by contributor (bus factor), revenue per product line by customer, spend per category by supplier, on-call incidents per service by engineer. Not for negative amounts, values that do not add up to a whole, more than six holders, or comparing absolute totals across categories."
+   "usageNote": "Use to show how concentrated ownership of each whole is among the same set of holders: changes per code module by contributor (bus factor), revenue per product line by customer, spend per category by supplier, on-call incidents per service by engineer. Not for negative amounts, values that do not add up to a whole, more than six holders, or comparing absolute totals across categories.",
+   "width": 986,
+   "height": 637,
+   "bytes": 136005,
+   "sha256": "bc28f72c64ee009b41f452dfc29306f6887131ded4a6d7d3dd0e10caa7d722e9",
+   "thumbWidth": 1200,
+   "thumbHeight": 775,
+   "svg": "svg/chart-bus-factor-cut-columns.svg",
+   "thumb": "thumbs/chart-bus-factor-cut-columns.webp",
+   "reviewed": true
   },
   {
    "id": "chart-candle-two-flames-depletion",
@@ -4532,7 +4559,16 @@
     "process"
    ],
    "description": "Interlocking folded pinwheel blades radiate clockwise from a central hub, with each numbered three-facet vane linked to a flanking detail card.",
-   "usageNote": "Recurring four- to six-stage cycles, product loops, operating cadences, and growth flywheels across product, operations, or strategy. Schematic equal-area blades without quantitative sizing or elapsed time."
+   "usageNote": "Recurring four- to six-stage cycles, product loops, operating cadences, and growth flywheels across product, operations, or strategy. Schematic equal-area blades without quantitative sizing or elapsed time.",
+   "width": 1046,
+   "height": 525,
+   "bytes": 59303,
+   "sha256": "5e35e241bb9d3f94e564e729fbb3364e01fba6812228f3309fa64c42a4b73c3b",
+   "thumbWidth": 1200,
+   "thumbHeight": 602,
+   "svg": "svg/cycle-pinwheel-folded-blades.svg",
+   "thumb": "thumbs/cycle-pinwheel-folded-blades.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-platform-nested-return-channels",
@@ -4684,7 +4720,16 @@
     "cycle"
    ],
    "description": "One thick spur gear seen from above at a tilt, its ring cut by hairline gaps into six to twelve equal segments around a raised central hub that carries the cycle's name. Every segment is a rim sector with the same whole number of equal trapezoidal stub teeth computed from the gear's module, lit on its top face with shaded tooth flanks, cut faces and walls, and an icon on its rim. Each segment's number, optional date and title stand outside its teeth on a ring of positions running clockwise from the top.",
-   "usageNote": "Use for six to twelve recurring parts of one turning cycle: the months or periods of an annual operating calendar, the stages of a planning or budgeting cycle, the parts of an operating system that must mesh to keep it running, a recurring release or maintenance rhythm. Equal segments show order and recurrence only, never share, duration or effort. Not for fewer than six stages, one-way processes, branching flows or quantitative parts of a whole."
+   "usageNote": "Use for six to twelve recurring parts of one turning cycle: the months or periods of an annual operating calendar, the stages of a planning or budgeting cycle, the parts of an operating system that must mesh to keep it running, a recurring release or maintenance rhythm. Equal segments show order and recurrence only, never share, duration or effort. Not for fewer than six stages, one-way processes, branching flows or quantitative parts of a whole.",
+   "width": 732,
+   "height": 573,
+   "bytes": 254931,
+   "sha256": "a49fd58395a2cbb60d47b6eb33de8693d0816e3b69afa5a0ec08074dfbc7f908",
+   "thumbWidth": 1200,
+   "thumbHeight": 939,
+   "svg": "svg/cycle-segmented-gear-ring.svg",
+   "thumb": "thumbs/cycle-segmented-gear-ring.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-spiral-ribbon-rounds-aligned-stage-spokes",
@@ -4712,7 +4757,16 @@
     "cycle"
    ],
    "description": "Four broad corner ribbons form a continuing square loop around a shared center with phase-owned text inside each corner.",
-   "usageNote": "For planning rhythms, service improvement or editorial operating cycles. Four corners show a fixed recurring sequence, not four independent lists or measured durations."
+   "usageNote": "For planning rhythms, service improvement or editorial operating cycles. Four corners show a fixed recurring sequence, not four independent lists or measured durations.",
+   "width": 561,
+   "height": 607,
+   "bytes": 50737,
+   "sha256": "2978bb2bdc37b0fefa2159b42d942537d4167c546a993103957e51e4959da901",
+   "thumbWidth": 1200,
+   "thumbHeight": 1298,
+   "svg": "svg/cycle-square-hooked-corner-phase-ribbons.svg",
+   "thumb": "thumbs/cycle-square-hooked-corner-phase-ribbons.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-stage-ledger-output-owner-rows-feedback-rail",
@@ -4723,7 +4777,16 @@
     "framework"
    ],
    "description": "A labeled shared goal spans an ordered stage ledger with activity, exact produced work and accountable owner rows; the final stage's output returns to the first stage on a separate feedback rail.",
-   "usageNote": "For 3–5 stage recurring loops with named owners, produced work and an explicit final-to-first feedback artifact: customer learning loops, hiring or onboarding routines, editorial cycles, release reviews and continuous-improvement rounds. Stage spacing is schematic; evidence must be supplied or visibly illustrative. Not for one-off linear processes, invented observed findings, measured rates or guaranteed outcomes."
+   "usageNote": "For 3–5 stage recurring loops with named owners, produced work and an explicit final-to-first feedback artifact: customer learning loops, hiring or onboarding routines, editorial cycles, release reviews and continuous-improvement rounds. Stage spacing is schematic; evidence must be supplied or visibly illustrative. Not for one-off linear processes, invented observed findings, measured rates or guaranteed outcomes.",
+   "width": 730,
+   "height": 537,
+   "bytes": 54735,
+   "sha256": "b2e1d5d33278fc1808d342d446b13e99868c54b3d77a2221b1b6d6d99e2a44ce",
+   "thumbWidth": 1200,
+   "thumbHeight": 883,
+   "svg": "svg/cycle-stage-ledger-output-owner-rows-feedback-rail.svg",
+   "thumb": "thumbs/cycle-stage-ledger-output-owner-rows-feedback-rail.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-swirl-hub-nodes",
@@ -4818,7 +4881,16 @@
     "process"
    ],
    "description": "A 5–7 stage cyclic twisted ribbon ring forming a sculptural polygonal aperture at the center, where each curved strap sweeps over the preceding strap and tucks crisply beneath the next with dark fold-crease shadows, bold step indices on each shoulder, and balanced left/right detail cards linked by non-crossing leaders.",
-   "usageNote": "Suits 5–7 recurring phases in a closed continuous loop where each stage feeds smoothly into the next: continuous delivery cycles, quality management loops, customer lifecycle flywheels, operational improvement cycles, and recurring planning cadences. Not for linear timelines with an end state, hierarchies, or quantitative proportions."
+   "usageNote": "Suits 5–7 recurring phases in a closed continuous loop where each stage feeds smoothly into the next: continuous delivery cycles, quality management loops, customer lifecycle flywheels, operational improvement cycles, and recurring planning cadences. Not for linear timelines with an end state, hierarchies, or quantitative proportions.",
+   "width": 974,
+   "height": 489,
+   "bytes": 69087,
+   "sha256": "3746b7ea50b8be0a79411a4b4316de80a4367cf2dc63a136f016d8c4322b6814",
+   "thumbWidth": 1200,
+   "thumbHeight": 603,
+   "svg": "svg/cycle-twisted-aperture-ring.svg",
+   "thumb": "thumbs/cycle-twisted-aperture-ring.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-twisted-petal-flow",
@@ -5377,7 +5449,16 @@
     "hub-and-spoke"
    ],
    "description": "A continuous central S-curve double-ended spine that fans out with 180-degree rotational symmetry into six to ten curved, tapering ribbon arrows with nested arrowhead icons and outer labels, framing two central summary blocks nestled in the upper and lower bays of the S-bridge.",
-   "usageNote": "Suits strategic frameworks, omnichannel expansion maps, platform-to-market models, and capability-to-outcome overviews where two overarching themes frame six to ten diverging pathways radiating left and right. Not for linear step-by-step processes, strict hierarchies, or quantitative proportional flows."
+   "usageNote": "Suits strategic frameworks, omnichannel expansion maps, platform-to-market models, and capability-to-outcome overviews where two overarching themes frame six to ten diverging pathways radiating left and right. Not for linear step-by-step processes, strict hierarchies, or quantitative proportional flows.",
+   "width": 924,
+   "height": 599,
+   "bytes": 68093,
+   "sha256": "0583c91d2859c291f17a2656a7f34dcb6552beec79fb6358f69f1209f5ee9ad7",
+   "thumbWidth": 1200,
+   "thumbHeight": 778,
+   "svg": "svg/flow-diverging-s-curve-branches.svg",
+   "thumb": "thumbs/flow-diverging-s-curve-branches.webp",
+   "reviewed": true
   },
   {
    "id": "flow-fountain-jet-arrows",
@@ -5521,7 +5602,16 @@
     "list"
    ],
    "description": "Three to six terms of an acronym framework, each drawn as its initial letter: the letter's real outline from the diagram's font, raised as a solid column with lit top, shaded walls and open counters, standing in one row that spells the acronym. Each term's name and description stand above its own letter.",
-   "usageNote": "Use for frameworks named by an acronym whose letters are the initials of their parts: PESTLE or PESTEL, SWOT read as four terms, AIDA, SMART goals, VRIO, the 4Ps or a team's own values acronym. Equal columns show membership and spelling order only, never weight, rank or sequence. Not for words whose letters are not initials of the parts, quantities, or more than six terms."
+   "usageNote": "Use for frameworks named by an acronym whose letters are the initials of their parts: PESTLE or PESTEL, SWOT read as four terms, AIDA, SMART goals, VRIO, the 4Ps or a team's own values acronym. Equal columns show membership and spelling order only, never weight, rank or sequence. Not for words whose letters are not initials of the parts, quantities, or more than six terms.",
+   "width": 1070,
+   "height": 395,
+   "bytes": 206883,
+   "sha256": "eb3c8486db5bef2feb3ef7821e8fb79d4a361f027ceb505d92f027e0466cd2eb",
+   "thumbWidth": 1200,
+   "thumbHeight": 443,
+   "svg": "svg/framework-acronym-extruded-letters.svg",
+   "thumb": "thumbs/framework-acronym-extruded-letters.webp",
+   "reviewed": true
   },
   {
    "id": "framework-adoption-lifecycle-bell-segments-chasm-gap",
@@ -5541,7 +5631,16 @@
     "matrix"
    ],
    "description": "A shared product/market board fixes each of Ansoff’s four growth alternatives at its exact existing/new intersection and keeps unspecified initiatives visible.",
-   "usageNote": "For a product, service or retail offer’s proposed growth choices using explicitly classified initiatives. Market penetration, product development, market development and diversification retain their fixed identities. This adds a named business framework to the generic matrix family; it does not infer classifications, choose a strategy, score risk, forecast revenue or imply completed growth."
+   "usageNote": "For a product, service or retail offer’s proposed growth choices using explicitly classified initiatives. Market penetration, product development, market development and diversification retain their fixed identities. This adds a named business framework to the generic matrix family; it does not infer classifications, choose a strategy, score risk, forecast revenue or imply completed growth.",
+   "width": 728,
+   "height": 509,
+   "bytes": 51890,
+   "sha256": "7cdea40a3225d4396505c9142d87de046954ded7138c4efccfc99f84d35c7007",
+   "thumbWidth": 1200,
+   "thumbHeight": 839,
+   "svg": "svg/framework-ansoff-product-market-strategy-fields.svg",
+   "thumb": "thumbs/framework-ansoff-product-market-strategy-fields.webp",
+   "reviewed": true
   },
   {
    "id": "framework-approval-authority-sweeps",
@@ -5551,7 +5650,16 @@
     "comparison"
    ],
    "description": "Concentric sweeps show what each role can individually approve on one amount scale. An open sector beyond the furthest limit gives unlisted authority its own space.",
-   "usageNote": "Use for spending, reimbursement, or discount policies stated as inclusive amount ceilings for individual roles."
+   "usageNote": "Use for spending, reimbursement, or discount policies stated as inclusive amount ceilings for individual roles.",
+   "width": 772,
+   "height": 501,
+   "bytes": 54528,
+   "sha256": "f0b830b65d5e241d3d33dd3644623e7229faef7f2d7872336c77aadfead4ddb6",
+   "thumbWidth": 1200,
+   "thumbHeight": 779,
+   "svg": "svg/framework-approval-authority-sweeps.svg",
+   "thumb": "thumbs/framework-approval-authority-sweeps.webp",
+   "reviewed": true
   },
   {
    "id": "framework-approval-quorum-stacks",
@@ -7647,7 +7755,16 @@
     "comparison"
    ],
    "description": "Two to four equipment cabinets stand side by side as projected solids with frame, side panel, top cap and plinth. Each cabinet's numbered front rails carry its installed devices at their exact rack units, every device a protruding front panel crafted for its kind (drive bays, disk carriers, port rows, keystones, outlets) and coloured by kind, while every free unit holds its own flush blanking plate. Under each cabinet sit its derived free units, its largest contiguous gap and its summed planning load against its power budget on one shared scale.",
-   "usageNote": "Use to compare where new equipment fits across a row of server cabinets, network closets, lab racks or edge sites: free rack units, contiguous space and power headroom side by side. Needs two to four racks with usable height (12 to 48 U) and a power budget in watts, and devices with kind, lowest rack unit, height in whole units and declared watts. Not for a single rack's equipment list, floor plans, cabling or anything other than rack-mounted equipment."
+   "usageNote": "Use to compare where new equipment fits across a row of server cabinets, network closets, lab racks or edge sites: free rack units, contiguous space and power headroom side by side. Needs two to four racks with usable height (12 to 48 U) and a power budget in watts, and devices with kind, lowest rack unit, height in whole units and declared watts. Not for a single rack's equipment list, floor plans, cabling or anything other than rack-mounted equipment.",
+   "width": 616,
+   "height": 719,
+   "bytes": 198324,
+   "sha256": "e67f0490b3afa6316eb959fa6f2b5383af308f846a8ce6da91bca53b4a185af4",
+   "thumbWidth": 1200,
+   "thumbHeight": 1400,
+   "svg": "svg/infrastructure-rack-row-device-fronts.svg",
+   "thumb": "thumbs/infrastructure-rack-row-device-fronts.webp",
+   "reviewed": true
   },
   {
    "id": "insurance-claims-development",
@@ -8401,7 +8518,16 @@
     "comparison"
    ],
    "description": "Eight fixed, complete country outlines use a common numeric color scale and interior correspondence keys. An aligned ledger retains every supplied value, including zero and explicit unknowns.",
-   "usageNote": "Country-level market amounts, recruitment figures or programme observations for the eight supported Central European countries. Exact Natural Earth identifiers AUT, CHE, CZE, DEU, HUN, POL, SVK and SVN only. Fixed geography is not territory sized by the metric; no missing observation becomes zero and no country total is inferred from area."
+   "usageNote": "Country-level market amounts, recruitment figures or programme observations for the eight supported Central European countries. Exact Natural Earth identifiers AUT, CHE, CZE, DEU, HUN, POL, SVK and SVN only. Fixed geography is not territory sized by the metric; no missing observation becomes zero and no country total is inferred from area.",
+   "width": 874,
+   "height": 587,
+   "bytes": 72630,
+   "sha256": "35bd1b84b2c4d24b599cc2cd7f4734ea0de189e49b6d11294cdde8bb6525aa62",
+   "thumbWidth": 1200,
+   "thumbHeight": 806,
+   "svg": "svg/map-central-europe-country-shading-keyed-value-ledger.svg",
+   "thumb": "thumbs/map-central-europe-country-shading-keyed-value-ledger.webp",
+   "reviewed": true
   },
   {
    "id": "map-country-context",
@@ -12905,7 +13031,16 @@
     "timeline"
    ],
    "description": "A dated history in balanced rows of two to four entries, with large year labels above connected markers and measured titles and descriptions below.",
-   "usageNote": "Use for three to eight dated moments in a history where the years matter most, such as a company's founding story, the history of a technology, a brand's heritage, or an organization's anniversaries. Not for undated steps, plans without years, comparisons, hierarchies, or cycles that repeat."
+   "usageNote": "Use for three to eight dated moments in a history where the years matter most, such as a company's founding story, the history of a technology, a brand's heritage, or an organization's anniversaries. Not for undated steps, plans without years, comparisons, hierarchies, or cycles that repeat.",
+   "width": 680,
+   "height": 458,
+   "bytes": 52022,
+   "sha256": "ceac045e8ed6c3c380bd5e5b3aad813a170742876fb2d8fc3c27158e59ed176b",
+   "thumbWidth": 1200,
+   "thumbHeight": 808,
+   "svg": "svg/timeline-history-large-years-grid.svg",
+   "thumb": "thumbs/timeline-history-large-years-grid.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-horizontal-icon-dots-short-labels",
@@ -12914,7 +13049,16 @@
     "timeline"
    ],
    "description": "A compact horizontal timeline of equal event columns joined along their icon centers. Each surface holds a short label below its icon and an optional readable date above it, fitting three to ten events in one row.",
-   "usageNote": "Use for three to ten events in time order that each need only a few words, such as a release train, a trip itinerary, a customer's first week, an incident log, or a year of launches, with or without dates. Not for events that need descriptions, comparisons, hierarchies, or cycles that repeat."
+   "usageNote": "Use for three to ten events in time order that each need only a few words, such as a release train, a trip itinerary, a customer's first week, an incident log, or a year of launches, with or without dates. Not for events that need descriptions, comparisons, hierarchies, or cycles that repeat.",
+   "width": 1378,
+   "height": 236,
+   "bytes": 57133,
+   "sha256": "269da3b002243b2216160129763b23bf5c9bf5cd5b42bd7ca21eb6536b0cbf51",
+   "thumbWidth": 1200,
+   "thumbHeight": 205,
+   "svg": "svg/timeline-horizontal-icon-dots-short-labels.svg",
+   "thumb": "thumbs/timeline-horizontal-icon-dots-short-labels.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-horizontal-minimal-markers-text-labels",

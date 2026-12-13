@@ -1,0 +1,38 @@
+{
+ "id": "cycle-stage-ledger-output-owner-rows-feedback-rail",
+ "title": "Cycle · stage ledger · activity, output and owner rows · feedback rail",
+ "description": "A labeled shared goal spans an ordered stage ledger with activity, exact produced work and accountable owner rows; the final stage's output returns to the first stage on a separate feedback rail.",
+ "usageNote": "For 3–5 stage recurring loops with named owners, produced work and an explicit final-to-first feedback artifact: customer learning loops, hiring or onboarding routines, editorial cycles, release reviews and continuous-improvement rounds. Stage spacing is schematic; evidence must be supplied or visibly illustrative. Not for one-off linear processes, invented observed findings, measured rates or guaranteed outcomes.",
+ "categories": [
+  "cycle",
+  "journey",
+  "framework"
+ ],
+ "width": 730,
+ "height": 537,
+ "bytes": 54735,
+ "sha256": "b2e1d5d33278fc1808d342d446b13e99868c54b3d77a2221b1b6d6d99e2a44ce",
+ "thumbWidth": 1200,
+ "thumbHeight": 883,
+ "upstream": {
+  "sha256": "1cd6e1c926e5817a8da468f8c764216d2ff72f40e652f0000a999327c57ebea0",
+  "bytes": 24058,
+  "renderedAt": "2026-12-12T22:22:49.685Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:53:47.499Z",
+  "summary": "Marked the subtitle as an example, rebalanced four wrapped cell labels so no line ends on an orphan word, moved the stage number blue to the accent family, and darkened the output-row text on the blue tint to meet contrast",
+  "changes": {
+   "textLines": 9,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 237125,
+   "docxBytes": 173805,
+   "at": "2026-12-13T14:52:50.571Z"
+  }
+ }
+}

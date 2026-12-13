@@ -1,0 +1,38 @@
+{
+ "id": "flow-diverging-s-curve-branches",
+ "title": "Flow · central S-curve spine · diverging tapered arrow branches · dual bay summaries",
+ "description": "A continuous central S-curve double-ended spine that fans out with 180-degree rotational symmetry into six to ten curved, tapering ribbon arrows with nested arrowhead icons and outer labels, framing two central summary blocks nestled in the upper and lower bays of the S-bridge.",
+ "usageNote": "Suits strategic frameworks, omnichannel expansion maps, platform-to-market models, and capability-to-outcome overviews where two overarching themes frame six to ten diverging pathways radiating left and right. Not for linear step-by-step processes, strict hierarchies, or quantitative proportional flows.",
+ "categories": [
+  "flowchart",
+  "framework",
+  "hub-and-spoke"
+ ],
+ "width": 924,
+ "height": 599,
+ "bytes": 68093,
+ "sha256": "0583c91d2859c291f17a2656a7f34dcb6552beec79fb6358f69f1209f5ee9ad7",
+ "thumbWidth": 1200,
+ "thumbHeight": 778,
+ "upstream": {
+  "sha256": "600109bf4aca0d3c196b326cd360212138fadc68864e80d05bba74a0a2d42acd",
+  "bytes": 36098,
+  "renderedAt": "2026-12-12T22:22:00.154Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:53:46.501Z",
+  "summary": "Dropped the illustrative hedge from the heading, marked the subtitle as example data, and lifted the two low-contrast grey branch labels onto zinc #71717a; greys moved to the zinc ramp automatically and the audit is clean.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 374640,
+   "docxBytes": 318226,
+   "at": "2026-12-13T14:52:24.641Z"
+  }
+ }
+}
