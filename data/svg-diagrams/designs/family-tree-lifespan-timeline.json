@@ -1,0 +1,37 @@
+{
+ "id": "family-tree-lifespan-timeline",
+ "title": "Family tree · lifespan bars on a shared year scale · indented family rows · birth drop lines",
+ "description": "A descendant family tree on one year scale: one row per person in family order, generations indented, and a bar from birth to death or to the last confirmed year alive. A birth with no known later year is a point. Partners are joined in the gutter, and a line drops from a documented parent interval at each child’s birth year. Supplied living or deceased status is shown independently of any unknown year.",
+ "usageNote": "Use when birth years and documented lifespan intervals matter, such as family histories, biographies and genealogy reports. Each child’s birth must fall within at least one recorded parent interval. Not for families without birth years, ancestors of one person, remarriages, or project schedules.",
+ "categories": [
+  "tree",
+  "timeline"
+ ],
+ "width": 864,
+ "height": 605,
+ "bytes": 63164,
+ "sha256": "05afe380cdbc6b1f8ee70be1007f51f3744371830d18e081ff0e79ff9f07878c",
+ "thumbWidth": 1200,
+ "thumbHeight": 840,
+ "upstream": {
+  "sha256": "e73fa86a7b9fe471cb9dcc2172e0bdc2e7682993647cd5091fb7b1079c415ad2",
+  "bytes": 34730,
+  "renderedAt": "2026-12-13T00:50:42.592Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:46:11.162Z",
+  "summary": "Subtitle now opens with Example and the footnote wraps at its sentence break, removing the orphaned word alive; greys moved onto the zinc ramp.",
+  "changes": {
+   "textLines": 3,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 276877,
+   "docxBytes": 204760,
+   "at": "2026-12-13T13:39:56.913Z"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "do-dont-side-cards-check-cross-points",
+ "title": "Do and don't · two side-by-side cards · tinted header bands · check and cross bullets",
+ "description": "Two measured cards separate independent actions to take and avoid, with fixed checks and crosses, optional localized headings and readable point text.",
+ "usageNote": "Use for prescriptive guidance with 2–6 actions per side. Unequal list lengths are valid; rows do not imply matched pairs. Not for pros and cons or product comparisons.",
+ "categories": [
+  "list"
+ ],
+ "width": 700,
+ "height": 240,
+ "bytes": 50572,
+ "sha256": "cc3dab0d367db1ecd31f535027f94433b84c03e8159863bc43b3f5abfe6f508a",
+ "thumbWidth": 1200,
+ "thumbHeight": 411,
+ "upstream": {
+  "sha256": "829b4539c49dcaf12e86d6a9bb93a8e529b6adb317e2caad68ae841f6b7020c0",
+  "bytes": 14600,
+  "renderedAt": "2026-12-13T00:50:30.352Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:44:49.768Z",
+  "summary": "No wording or colour edits were needed: the audit was already clean, so this pass only moved the greys onto the zinc ramp and widened the embedded font.",
+  "changes": {
+   "textLines": 0,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 148593,
+   "docxBytes": 102150,
+   "at": "2026-12-13T13:40:12.931Z"
+  }
+ }
+}

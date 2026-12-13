@@ -6,13 +6,13 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 7
+   "baked": 9
   },
   {
    "id": "table",
    "title": "Table",
    "total": 16,
-   "baked": 4
+   "baked": 5
   },
   {
    "id": "pricing",
@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 5
+   "baked": 6
   },
   {
    "id": "roadmap",
@@ -42,13 +42,13 @@
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 4
+   "baked": 5
   },
   {
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 8
+   "baked": 9
   },
   {
    "id": "flowchart",
@@ -60,7 +60,7 @@
    "id": "architecture",
    "title": "Architecture",
    "total": 40,
-   "baked": 17
+   "baked": 18
   },
   {
    "id": "org-chart",
@@ -72,7 +72,7 @@
    "id": "tree",
    "title": "Tree",
    "total": 34,
-   "baked": 6
+   "baked": 8
   },
   {
    "id": "mind-map",
@@ -114,19 +114,19 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 5
+   "baked": 6
   },
   {
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 5
+   "baked": 7
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 8
+   "baked": 9
   },
   {
    "id": "map",
@@ -138,7 +138,7 @@
    "id": "list",
    "title": "List",
    "total": 32,
-   "baked": 4
+   "baked": 6
   },
   {
    "id": "cards",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 5
+   "baked": 7
   }
  ],
  "total": 1073,
- "baked": 100,
+ "baked": 114,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -472,7 +472,16 @@
     "architecture"
    ],
    "description": "Measured component cards inside containers that nest up to three levels deep, joined by directed links routed around the boxes, with optional link labels.",
-   "usageNote": "Use for two to fourteen components inside containers that hold other containers, such as an AWS account with a VPC and its subnets, a GCP project with a VPC, or a Kubernetes cluster with its namespaces. Not for flat columns of networks side by side (use the grouped panels design), plain layer stacks, data pipelines from sources to dashboards, process flows, org charts, or comparisons."
+   "usageNote": "Use for two to fourteen components inside containers that hold other containers, such as an AWS account with a VPC and its subnets, a GCP project with a VPC, or a Kubernetes cluster with its namespaces. Not for flat columns of networks side by side (use the grouped panels design), plain layer stacks, data pipelines from sources to dashboards, process flows, org charts, or comparisons.",
+   "width": 1278,
+   "height": 443,
+   "bytes": 63272,
+   "sha256": "85622090049fb73311514003fb19ca0b05e3e7f0e4025a87a722421efaac2433",
+   "thumbWidth": 1200,
+   "thumbHeight": 416,
+   "svg": "svg/architecture-nested-containers-routed-links-logo-nodes.svg",
+   "thumb": "thumbs/architecture-nested-containers-routed-links-logo-nodes.webp",
+   "reviewed": true
   },
   {
    "id": "architecture-parallel-backup-bays",
@@ -817,7 +826,16 @@
     "framework"
    ],
    "description": "The acceptance-probability curve connects to discrete defect-count distributions for supplied quality levels. The same cutoff separates passing and failing samples.",
-   "usageNote": "Use to explain an existing batch inspection, transaction audit, or application screening rule under independent trials with one fixed defect probability. Values are model outputs for the supplied rule."
+   "usageNote": "Use to explain an existing batch inspection, transaction audit, or application screening rule under independent trials with one fixed defect probability. Values are model outputs for the supplied rule.",
+   "width": 774,
+   "height": 537,
+   "bytes": 63114,
+   "sha256": "25d0a46e5ec46cb2faccbba25b084870d63eaa0edeaf290bc4f218acec6d6d42",
+   "thumbWidth": 1200,
+   "thumbHeight": 833,
+   "svg": "svg/chart-acceptance-sampling-outcomes.svg",
+   "thumb": "thumbs/chart-acceptance-sampling-outcomes.webp",
+   "reviewed": true
   },
   {
    "id": "chart-annotated-line-numbered-event-markers-callouts",
@@ -3041,7 +3059,16 @@
     "comparison"
    ],
    "description": "Two folded-paper accordion zigzag ribbons converging from left and right toward a slanted central subject parallelogram. Alternating bright front diagonal panels and darker shaded back-fold strips give origami crease depth, terminating in opposing curved arrowheads above and below the center block, each carrying a topic icon. One or two structured callout blocks sit above and below each ribbon in matching side accent colors.",
-   "usageNote": "Use to compare two opposing sides, options, or forces converging on one central decision, subject, or trade-off: build versus buy, pros versus cons, two architecture choices, or competing market pressures. Each side takes one icon and one or two titled callout blocks. Not for multi-option matrices, numeric data charts, or long checklists."
+   "usageNote": "Use to compare two opposing sides, options, or forces converging on one central decision, subject, or trade-off: build versus buy, pros versus cons, two architecture choices, or competing market pressures. Each side takes one icon and one or two titled callout blocks. Not for multi-option matrices, numeric data charts, or long checklists.",
+   "width": 810,
+   "height": 455,
+   "bytes": 63435,
+   "sha256": "d2d6280f943c2dfe42d53f70803efe4fd021b3773ac81aa8025dd61f5e700042",
+   "thumbWidth": 1200,
+   "thumbHeight": 674,
+   "svg": "svg/comparison-converging-origami-ribbons.svg",
+   "thumb": "thumbs/comparison-converging-origami-ribbons.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-diagonal-split-frame",
@@ -3129,7 +3156,16 @@
     "framework"
    ],
    "description": "Two raised eyelet stays, one per side, each holding a column of extruded eyelet rings with their inner walls showing. One solid lace runs straight across the bottom row, then criss-crosses up through every eyelet, its two strands passing over and under each other alternately between rows and leaving the top as two free ends with tips. Each row pairs a left item, right-aligned beside the left eyelet, with a right item, left-aligned beside the right eyelet, under two column headings.",
-   "usageNote": "Use for three to six matched pairs that tie two sides together row by row: a client's needs and the partner's responses, one team's asks and another team's commitments, business goals and the IT capabilities behind them, problems and solutions. Rows run top to bottom in the supplied order; equal spacing shows order only and the lace's crossings carry no meaning. Not for unpaired lists, quantities, scores, more than two sides or sequences of steps."
+   "usageNote": "Use for three to six matched pairs that tie two sides together row by row: a client's needs and the partner's responses, one team's asks and another team's commitments, business goals and the IT capabilities behind them, problems and solutions. Rows run top to bottom in the supplied order; equal spacing shows order only and the lace's crossings carry no meaning. Not for unpaired lists, quantities, scores, more than two sides or sequences of steps.",
+   "width": 760,
+   "height": 565,
+   "bytes": 188275,
+   "sha256": "7a38d51c82a6c3e14f29ac65e54e47902525cb921e382a166e19ca508c3b2b93",
+   "thumbWidth": 1200,
+   "thumbHeight": 892,
+   "svg": "svg/comparison-laced-eyelet-pairs.svg",
+   "thumb": "thumbs/comparison-laced-eyelet-pairs.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-metronomes-release-cadence",
@@ -3609,7 +3645,16 @@
     "cycle"
    ],
    "description": "A thick projected ring seen from above, its outer wall shown below the front half and its inner wall at the back of the hole, cut into three to six equal segments whose joints are chevrons: each segment's head points clockwise into the next one's notch, with the cut faces drawn where they face the viewer. Each segment carries its name upright on its top face, a neutral hub in the hole carries the loop's name, and each segment's one-line note stands beside the ring on a leader to its outer rim.",
-   "usageNote": "Use for three to six stages that feed each other in a self-reinforcing loop, where finishing the last stage drives the first again: growth and marketing flywheels, customer success loops, content and community engines, product-led growth loops, continuous improvement cycles. Equal segments show order and recurrence only, never share, duration or effort. Not for one-way processes, dated timelines, branching flows or quantitative parts of a whole."
+   "usageNote": "Use for three to six stages that feed each other in a self-reinforcing loop, where finishing the last stage drives the first again: growth and marketing flywheels, customer success loops, content and community engines, product-led growth loops, continuous improvement cycles. Equal segments show order and recurrence only, never share, duration or effort. Not for one-way processes, dated timelines, branching flows or quantitative parts of a whole.",
+   "width": 800,
+   "height": 359,
+   "bytes": 109010,
+   "sha256": "309836f0cfeeb73c3de14dc2a4b1f9936134379824e7b89634293b255f5c48cc",
+   "thumbWidth": 1200,
+   "thumbHeight": 539,
+   "svg": "svg/cycle-flywheel-extruded-ring.svg",
+   "thumb": "thumbs/cycle-flywheel-extruded-ring.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-folded-aperture-square",
@@ -4139,7 +4184,16 @@
     "list"
    ],
    "description": "Two measured cards separate independent actions to take and avoid, with fixed checks and crosses, optional localized headings and readable point text.",
-   "usageNote": "Use for prescriptive guidance with 2–6 actions per side. Unequal list lengths are valid; rows do not imply matched pairs. Not for pros and cons or product comparisons."
+   "usageNote": "Use for prescriptive guidance with 2–6 actions per side. Unequal list lengths are valid; rows do not imply matched pairs. Not for pros and cons or product comparisons.",
+   "width": 700,
+   "height": 240,
+   "bytes": 50572,
+   "sha256": "cc3dab0d367db1ecd31f535027f94433b84c03e8159863bc43b3f5abfe6f508a",
+   "thumbWidth": 1200,
+   "thumbHeight": 411,
+   "svg": "svg/do-dont-side-cards-check-cross-points.svg",
+   "thumb": "thumbs/do-dont-side-cards-check-cross-points.webp",
+   "reviewed": true
   },
   {
    "id": "dumbbell-paired-values-connecting-line",
@@ -4167,7 +4221,16 @@
     "list"
    ],
    "description": "Two to four neutral term cards in a row, each with an icon, a label, and an optional description, joined by plus, minus, times, or divide badges and ending after an equals badge in an emphasized accent result card.",
-   "usageNote": "Use for a flat relationship with two to four named terms and a result, such as opening stock plus returns minus loans equals closing stock, or campaign spend divided by leads equals cost per lead. Also suits an explicitly requested conceptual metaphor identified as such. Supplied operator order follows ordinary arithmetic precedence; no values are calculated. Not for formulas requiring parentheses, fractions with grouped numerators or denominators, powers, ordered steps, cycles, comparisons of options, or independent lists."
+   "usageNote": "Use for a flat relationship with two to four named terms and a result, such as opening stock plus returns minus loans equals closing stock, or campaign spend divided by leads equals cost per lead. Also suits an explicitly requested conceptual metaphor identified as such. Supplied operator order follows ordinary arithmetic precedence; no values are calculated. Not for formulas requiring parentheses, fractions with grouped numerators or denominators, powers, ordered steps, cycles, comparisons of options, or independent lists.",
+   "width": 952,
+   "height": 277,
+   "bytes": 53266,
+   "sha256": "7cd316b52294a94d643bd10e0451904fc9b414402073cf6c4ab9a106c33a4f51",
+   "thumbWidth": 1200,
+   "thumbHeight": 349,
+   "svg": "svg/equation-terms-operators-result.svg",
+   "thumb": "thumbs/equation-terms-operators-result.webp",
+   "reviewed": true
   },
   {
    "id": "events-ticketed-auditorium",
@@ -4222,7 +4285,16 @@
     "tree"
    ],
    "description": "Two descent paths meet at a common grandparent or couple at the crown of an arch.",
-   "usageNote": "Use for two first cousins. Show the common grandparents, their two children, and one cousin below each child. Include only people on those paths."
+   "usageNote": "Use for two first cousins. Show the common grandparents, their two children, and one cousin below each child. Include only people on those paths.",
+   "width": 580,
+   "height": 432,
+   "bytes": 51586,
+   "sha256": "c595b29b3776a3d52104cd0e8e386caae3ce58f3e9d4459254ee20b767e83bf7",
+   "thumbWidth": 1200,
+   "thumbHeight": 894,
+   "svg": "svg/family-tree-cousin-arch.svg",
+   "thumb": "thumbs/family-tree-cousin-arch.webp",
+   "reviewed": true
   },
   {
    "id": "family-tree-descendant-terraces",
@@ -4268,7 +4340,16 @@
     "timeline"
    ],
    "description": "A descendant family tree on one year scale: one row per person in family order, generations indented, and a bar from birth to death or to the last confirmed year alive. A birth with no known later year is a point. Partners are joined in the gutter, and a line drops from a documented parent interval at each child’s birth year. Supplied living or deceased status is shown independently of any unknown year.",
-   "usageNote": "Use when birth years and documented lifespan intervals matter, such as family histories, biographies and genealogy reports. Each child’s birth must fall within at least one recorded parent interval. Not for families without birth years, ancestors of one person, remarriages, or project schedules."
+   "usageNote": "Use when birth years and documented lifespan intervals matter, such as family histories, biographies and genealogy reports. Each child’s birth must fall within at least one recorded parent interval. Not for families without birth years, ancestors of one person, remarriages, or project schedules.",
+   "width": 864,
+   "height": 605,
+   "bytes": 63164,
+   "sha256": "05afe380cdbc6b1f8ee70be1007f51f3744371830d18e081ff0e79ff9f07878c",
+   "thumbWidth": 1200,
+   "thumbHeight": 840,
+   "svg": "svg/family-tree-lifespan-timeline.svg",
+   "thumb": "thumbs/family-tree-lifespan-timeline.webp",
+   "reviewed": true
   },
   {
    "id": "family-tree-parentage-matrix",
@@ -5835,7 +5916,16 @@
     "funnel"
    ],
    "description": "Three to six colored bowl-shaped filter tiers stacked inside a sculpted curved-wall 3D funnel housing with concave inner-wall shading. Tier 01 opens with a deep elliptical mouth under a downward entry arrow; each bowl conforms to the curved funnel profile, carries a centered two-digit numeral, and protrudes a downward arrow-tab into the next tier until the final spout exits the base. Odd and even stages pair with aligned left and right callout columns.",
-   "usageNote": "Use for three to six sequential filtering or qualification stages read top to bottom: a hiring and screening pipeline, a B2B sales qualification funnel, an idea-to-launch product filter, or a support triage workflow. Funnel width is schematic and carries no quantitative scale. Not for measured conversion counts, proportional volumes, cycles, or unordered lists."
+   "usageNote": "Use for three to six sequential filtering or qualification stages read top to bottom: a hiring and screening pipeline, a B2B sales qualification funnel, an idea-to-launch product filter, or a support triage workflow. Funnel width is schematic and carries no quantitative scale. Not for measured conversion counts, proportional volumes, cycles, or unordered lists.",
+   "width": 932,
+   "height": 587,
+   "bytes": 62556,
+   "sha256": "44c3a3d11fcfd318b7af2dc2acf4e5ae8a1f945884480423833c88b5adcd9ef4",
+   "thumbWidth": 1200,
+   "thumbHeight": 756,
+   "svg": "svg/funnel-glass-cone-filtering-stages.svg",
+   "thumb": "thumbs/funnel-glass-cone-filtering-stages.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-glass-sieve-units-reject-bin",
@@ -6237,7 +6327,16 @@
     "hub-and-spoke"
    ],
    "description": "A measured circular hub with an icon and title connects to three to eight radial icon cards, each with a title and independently optional description. Clear straight spokes express direct association without direction, sequence or quantitative scale.",
-   "usageNote": "Use for one center with three to eight parts that each tie directly to it, such as platform modules, strategy pillars, supporting teams, marketing channels, or product benefits. Not for ordered steps, timelines, loops, comparisons, multi-level hierarchies, or funnels."
+   "usageNote": "Use for one center with three to eight parts that each tie directly to it, such as platform modules, strategy pillars, supporting teams, marketing channels, or product benefits. Not for ordered steps, timelines, loops, comparisons, multi-level hierarchies, or funnels.",
+   "width": 790,
+   "height": 649,
+   "bytes": 56069,
+   "sha256": "39d14e7c524966948357b880114601b3bbd31c2d7720e9abb8ba4210bd6226d8",
+   "thumbWidth": 1200,
+   "thumbHeight": 986,
+   "svg": "svg/hub-center-disc-radial-icon-cards.svg",
+   "thumb": "thumbs/hub-center-disc-radial-icon-cards.webp",
+   "reviewed": true
   },
   {
    "id": "hub-cone-core-sector-ring",
@@ -10297,7 +10396,16 @@
     "stats"
    ],
    "description": "One explicitly designated headline metric beside two to four supporting values, with measured labels, optional supplied context and aligned divided rows.",
-   "usageNote": "Use for a supplied headline figure with supporting metrics. Values retain their exact supplied formatting and units. Headline designation controls emphasis, never comparisons across unrelated quantities. Use trend or share charts when quantitative geometry is required."
+   "usageNote": "Use for a supplied headline figure with supporting metrics. Values retain their exact supplied formatting and units. Headline designation controls emphasis, never comparisons across unrelated quantities. Use trend or share charts when quantitative geometry is required.",
+   "width": 686,
+   "height": 341,
+   "bytes": 48328,
+   "sha256": "1111c5ffc5ef8423bcb6cfeb73b24b6b6fa29865aae12549b070b1ff507860ff",
+   "thumbWidth": 1200,
+   "thumbHeight": 597,
+   "svg": "svg/stats-headline-panel-divided-side-values.svg",
+   "thumb": "thumbs/stats-headline-panel-divided-side-values.webp",
+   "reviewed": true
   },
   {
    "id": "stats-progress-rings-percentages",
@@ -10306,7 +10414,16 @@
     "stats"
    ],
    "description": "Two to four independently supplied percentages, drawn exactly out of 100 with measured centered values, titles and optional context.",
-   "usageNote": "Use for independent supplied completion, adoption, satisfaction or capacity percentages. Do not derive percentages from counts or treat shares of one whole as independent rates."
+   "usageNote": "Use for independent supplied completion, adoption, satisfaction or capacity percentages. Do not derive percentages from counts or treat shares of one whole as independent rates.",
+   "width": 676,
+   "height": 258,
+   "bytes": 49567,
+   "sha256": "379a60041d4ef77c68e17d498dc94a1823ede8e946403f420d9c0fd585e38c3c",
+   "thumbWidth": 1200,
+   "thumbHeight": 458,
+   "svg": "svg/stats-progress-rings-percentages.svg",
+   "thumb": "thumbs/stats-progress-rings-percentages.webp",
+   "reviewed": true
   },
   {
    "id": "stats-signal-housings-lamp-score-rag",
@@ -10912,7 +11029,16 @@
     "table"
    ],
    "description": "A structured specification sheet for one subject: a subject header with name, optional icon, and description across the top, above measured key-value specification rows with optional section group headers.",
-   "usageNote": "Use for technical specifications, product data sheets, server configurations, vehicle attributes, device features, or model parameters for a single subject. Not for multi-record data tables, item-by-item comparison tables, or lists of items with per-row status pills."
+   "usageNote": "Use for technical specifications, product data sheets, server configurations, vehicle attributes, device features, or model parameters for a single subject. Not for multi-record data tables, item-by-item comparison tables, or lists of items with per-row status pills.",
+   "width": 488,
+   "height": 494,
+   "bytes": 51430,
+   "sha256": "172204f41c1975f882ab6d95f7171437ce83705865c8b5dd68b377368b7d8c41",
+   "thumbWidth": 1200,
+   "thumbHeight": 1215,
+   "svg": "svg/table-subject-header-key-value-specifications.svg",
+   "thumb": "thumbs/table-subject-header-key-value-specifications.webp",
+   "reviewed": true
   },
   {
    "id": "target-bullseye-area-rings",

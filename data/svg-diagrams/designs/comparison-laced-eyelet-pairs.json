@@ -1,0 +1,37 @@
+{
+ "id": "comparison-laced-eyelet-pairs",
+ "title": "Comparison · two columns of solid eyelet rings on raised stays · one lace criss-crossing through every row with alternating over/under crossings · paired titles and descriptions beside each row",
+ "description": "Two raised eyelet stays, one per side, each holding a column of extruded eyelet rings with their inner walls showing. One solid lace runs straight across the bottom row, then criss-crosses up through every eyelet, its two strands passing over and under each other alternately between rows and leaving the top as two free ends with tips. Each row pairs a left item, right-aligned beside the left eyelet, with a right item, left-aligned beside the right eyelet, under two column headings.",
+ "usageNote": "Use for three to six matched pairs that tie two sides together row by row: a client's needs and the partner's responses, one team's asks and another team's commitments, business goals and the IT capabilities behind them, problems and solutions. Rows run top to bottom in the supplied order; equal spacing shows order only and the lace's crossings carry no meaning. Not for unpaired lists, quantities, scores, more than two sides or sequences of steps.",
+ "categories": [
+  "comparison",
+  "framework"
+ ],
+ "width": 760,
+ "height": 565,
+ "bytes": 188275,
+ "sha256": "7a38d51c82a6c3e14f29ac65e54e47902525cb921e382a166e19ca508c3b2b93",
+ "thumbWidth": 1200,
+ "thumbHeight": 892,
+ "upstream": {
+  "sha256": "9521f70eeb7b0fb1845c9d13c38b312d97a428cf0c1212f590a289ce9a895118",
+  "bytes": 155099,
+  "renderedAt": "2026-12-13T00:48:08.079Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:42:52.269Z",
+  "summary": "Rewrapped eight two-line descriptions so no line ends in an orphan and numbers stay with their units, and moved the two near-miss blues onto the accent ramp (#224aa0 to #1e40af, #245cd6 to #1d4ed8).",
+  "changes": {
+   "textLines": 16,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 420385,
+   "docxBytes": 362460,
+   "at": "2026-12-13T13:38:52.794Z"
+  }
+ }
+}
