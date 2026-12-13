@@ -1,0 +1,37 @@
+{
+ "id": "map-facility-reach-overlap",
+ "title": "Facility reach · clipped overlap lens · named coverage checks",
+ "description": "Two straight-line reach limits map onto one scaled floor plan. An exact overlap lens and an uncovered symbol show whether each listed location falls in one, both, or neither reach area.",
+ "usageNote": "Use for placement planning for signs, pickup points, lighting models, or workstations when the declared reach is a simple planar distance.",
+ "categories": [
+  "map",
+  "comparison"
+ ],
+ "width": 872,
+ "height": 693,
+ "bytes": 57300,
+ "sha256": "2ad277bcf6fd3e888f3842b6f5319fc8104b32444b4f486ba6e2e2cd771e287f",
+ "thumbWidth": 1200,
+ "thumbHeight": 954,
+ "upstream": {
+  "sha256": "751d0b2da00f7182cc82ccd6a28c992b6b110bd6c4b9ba7246a52e158639bb01",
+  "bytes": 28442,
+  "renderedAt": "2026-12-13T00:59:12.302Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:08:53.359Z",
+  "summary": "Subtitle now opens with Example instead of Illustrative and greys moved to the zinc ramp; no contrast, canvas or overlap issues existed, so all other wording and the accent blue and teal hues stay as they were.",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 319261,
+   "docxBytes": 248678,
+   "at": "2026-12-13T15:07:42.588Z"
+  }
+ }
+}

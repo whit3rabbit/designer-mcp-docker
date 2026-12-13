@@ -1,0 +1,37 @@
+{
+ "id": "chart-capacity-glass-load-grid",
+ "title": "Chart · resource load grid · one projected glass capacity box per resource and period · solid fill to the booked amount · overload rising above the lid in a warning tone · derived period totals on a front plinth",
+ "description": "Three to six resource rows by six to twelve period columns, each row a projected shelf seen front-on with shallow depth. At every crossing a translucent box stands as tall as that period's supplied capacity, and a solid column inside it rises exactly to the booked amount on one common scale from zero; any amount above capacity continues past the lid in a warning tone with the derived excess above it. Booked amounts sit on each shelf's front face under their boxes, row names carry the derived booked and available totals, and a front plinth gives each period's derived total against its capacity, tinted where the total exceeds it.",
+ "usageNote": "Use for planned load against available capacity across a few resources and equal periods: team hours by week in a launch plan, machine hours by shift on a production line, nurse hours by ward and day, or consultant days by practice and month. Every resource and period needs a booked amount and a positive capacity in one shared unit. Not for more than six resources or twelve periods, for task-level schedules with dates, for shares of a whole, or for negative amounts.",
+ "categories": [
+  "chart",
+  "roadmap"
+ ],
+ "width": 692,
+ "height": 877,
+ "bytes": 169308,
+ "sha256": "8cd1a50b2d48f03ac117fe6a395ebf7f51730d8b8a407b2c56d9c8a7dc5c1d73",
+ "thumbWidth": 1200,
+ "thumbHeight": 1521,
+ "upstream": {
+  "sha256": "c028c59e4444ce09ece1741a784d75c30df05a77d9515283692c5131f2e04d83",
+  "bytes": 141449,
+  "renderedAt": "2026-12-12T22:21:51.448Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:08:48.129Z",
+  "summary": "Moved the near-miss column side blue to the accent family step #1d4ed8 and renamed the legend key Over capacity to Excess hours to match the other legend entries",
+  "changes": {
+   "textLines": 1,
+   "colors": 11
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 338645,
+   "docxBytes": 264545,
+   "at": "2026-12-13T15:07:37.908Z"
+  }
+ }
+}

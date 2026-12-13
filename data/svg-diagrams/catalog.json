@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 49
+   "baked": 50
   },
   {
    "id": "table",
@@ -24,13 +24,13 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 31
+   "baked": 32
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 21
+   "baked": 22
   },
   {
    "id": "process",
@@ -48,7 +48,7 @@
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 58
+   "baked": 60
   },
   {
    "id": "flowchart",
@@ -120,19 +120,19 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 11
+   "baked": 12
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 32
+   "baked": 34
   },
   {
    "id": "map",
    "title": "Map",
    "total": 24,
-   "baked": 13
+   "baked": 14
   },
   {
    "id": "list",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 32
+   "baked": 34
   }
  ],
  "total": 1073,
- "baked": 345,
+ "baked": 353,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1274,7 +1274,16 @@
     "chart"
    ],
    "description": "Exact OHLC candles sit above matching traded-volume marks. The largest close-to-next-open jump has its own band between the two candles.",
-   "usageNote": "Use for 8 to 13 consecutive market sessions with supplied nonnegative prices and traded unit counts on one consistent basis."
+   "usageNote": "Use for 8 to 13 consecutive market sessions with supplied nonnegative prices and traded unit counts on one consistent basis.",
+   "width": 640,
+   "height": 655,
+   "bytes": 57748,
+   "sha256": "b509a1a22418fadb1e34a55ce1ead1bca60aeb13b6b907d8d41e6dd89192e75a",
+   "thumbWidth": 1200,
+   "thumbHeight": 1228,
+   "svg": "svg/chart-candlestick-opening-gap-volume.svg",
+   "thumb": "thumbs/chart-candlestick-opening-gap-volume.webp",
+   "reviewed": true
   },
   {
    "id": "chart-capacity-glass-load-grid",
@@ -1284,7 +1293,16 @@
     "roadmap"
    ],
    "description": "Three to six resource rows by six to twelve period columns, each row a projected shelf seen front-on with shallow depth. At every crossing a translucent box stands as tall as that period's supplied capacity, and a solid column inside it rises exactly to the booked amount on one common scale from zero; any amount above capacity continues past the lid in a warning tone with the derived excess above it. Booked amounts sit on each shelf's front face under their boxes, row names carry the derived booked and available totals, and a front plinth gives each period's derived total against its capacity, tinted where the total exceeds it.",
-   "usageNote": "Use for planned load against available capacity across a few resources and equal periods: team hours by week in a launch plan, machine hours by shift on a production line, nurse hours by ward and day, or consultant days by practice and month. Every resource and period needs a booked amount and a positive capacity in one shared unit. Not for more than six resources or twelve periods, for task-level schedules with dates, for shares of a whole, or for negative amounts."
+   "usageNote": "Use for planned load against available capacity across a few resources and equal periods: team hours by week in a launch plan, machine hours by shift on a production line, nurse hours by ward and day, or consultant days by practice and month. Every resource and period needs a booked amount and a positive capacity in one shared unit. Not for more than six resources or twelve periods, for task-level schedules with dates, for shares of a whole, or for negative amounts.",
+   "width": 692,
+   "height": 877,
+   "bytes": 169308,
+   "sha256": "8cd1a50b2d48f03ac117fe6a395ebf7f51730d8b8a407b2c56d9c8a7dc5c1d73",
+   "thumbWidth": 1200,
+   "thumbHeight": 1521,
+   "svg": "svg/chart-capacity-glass-load-grid.svg",
+   "thumb": "thumbs/chart-capacity-glass-load-grid.webp",
+   "reviewed": true
   },
   {
    "id": "chart-carrot-stick-levers",
@@ -4869,7 +4887,16 @@
     "cycle"
    ],
    "description": "Two independently named cyclic tracks cross exactly the same phase seams, retaining one activity at every track-phase intersection.",
-   "usageNote": "Use for aligned customer and delivery routines, planning and execution reviews or supplier and store replenishment. Both tracks repeat clockwise through the same three to five phase names. Equal sectors and bands are schematic, not durations or volumes."
+   "usageNote": "Use for aligned customer and delivery routines, planning and execution reviews or supplier and store replenishment. Both tracks repeat clockwise through the same three to five phase names. Equal sectors and bands are schematic, not durations or volumes.",
+   "width": 607,
+   "height": 694,
+   "bytes": 51901,
+   "sha256": "364a4413829f69ab434fba0a94ca1ecc00aa024e8d37fab9e4d66b352b95ac42",
+   "thumbWidth": 1200,
+   "thumbHeight": 1372,
+   "svg": "svg/cycle-synchronized-rings-shared-phase-seams.svg",
+   "thumb": "thumbs/cycle-synchronized-rings-shared-phase-seams.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-time-of-use-energy-clocks",
@@ -4916,7 +4943,16 @@
     "cycle"
    ],
    "description": "Two rings of thick beveled material seen in plan oblique, each cut into two to four numbered arc segments with a sloped inner bevel and visible walls, the loop's name and icon on a hub coin inside. Two extruded bridges leave one ring tangentially and enter the other with a pointed end, crossing between the loops in a figure eight: the forward bridge rises over the return bridge and casts its shadow on it. Each bridge carries its handoff label along its face; stage labels sit outside the rings.",
-   "usageNote": "Use for two linked loops that feed each other through one handoff in each direction: product discovery and delivery, build and learn, sales and customer success, research and operations, plan and review. Equal segments show order only, never duration or effort. Not for one loop, more than two loops, more than four stages per loop, several handoffs between the same loops or quantities."
+   "usageNote": "Use for two linked loops that feed each other through one handoff in each direction: product discovery and delivery, build and learn, sales and customer success, research and operations, plan and review. Equal segments show order only, never duration or effort. Not for one loop, more than two loops, more than four stages per loop, several handoffs between the same loops or quantities.",
+   "width": 944,
+   "height": 433,
+   "bytes": 234777,
+   "sha256": "d3d4d5f6824f0ff073bf4dd5582fc2802e8e972e1522d2b9019d334fc309f789",
+   "thumbWidth": 1200,
+   "thumbHeight": 550,
+   "svg": "svg/cycle-twin-loops-bridged.svg",
+   "thumb": "thumbs/cycle-twin-loops-bridged.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-twisted-aperture-ring",
@@ -5131,7 +5167,16 @@
     "stats"
    ],
    "description": "Build an auditorium from the supplied seating rows, two side blocks and a center block. The seating plan, inventory by class and gross sellout value reconcile seat for seat.",
-   "usageNote": "Supply ticket classes and seating rows in front-to-back order. Each row has equal left/right side blocks and a center block. State face value per seat on a common currency basis. Gross capacity excludes discounts and fees."
+   "usageNote": "Supply ticket classes and seating rows in front-to-back order. Each row has equal left/right side blocks and a center block. State face value per seat on a common currency basis. Gross capacity excludes discounts and fees.",
+   "width": 532,
+   "height": 363,
+   "bytes": 70051,
+   "sha256": "ce314335f7ab2cf3076d6356e190df7ba1919dfe1e8563908c5c3f2f5e4cfb08",
+   "thumbWidth": 1200,
+   "thumbHeight": 819,
+   "svg": "svg/events-ticketed-auditorium.svg",
+   "thumb": "thumbs/events-ticketed-auditorium.webp",
+   "reviewed": true
   },
   {
    "id": "family-tree-ancestor-fan",
@@ -5815,7 +5860,16 @@
     "framework"
    ],
    "description": "Nine canonical Osterwalder Business Model Canvas blocks arranged in five upper operating columns around an elevated Value Propositions keystone, linked by paired structural brackets to a two-column Cost Structure and Revenue Streams financial base.",
-   "usageNote": "Mapping, reviewing, or comparing a business model across Alexander Osterwalder's nine building blocks: Key Partners, Key Activities, Key Resources, Value Propositions, Customer Relationships, Channels, Customer Segments, Cost Structure, and Revenue Streams. Not for quantitative financial statements, process sequences, or arbitrary custom block grids."
+   "usageNote": "Mapping, reviewing, or comparing a business model across Alexander Osterwalder's nine building blocks: Key Partners, Key Activities, Key Resources, Value Propositions, Customer Relationships, Channels, Customer Segments, Cost Structure, and Revenue Streams. Not for quantitative financial statements, process sequences, or arbitrary custom block grids.",
+   "width": 982,
+   "height": 675,
+   "bytes": 71283,
+   "sha256": "75f701f64820522f92a324c587aca632a26a949efe542bda105040af7e8db3bb",
+   "thumbWidth": 1200,
+   "thumbHeight": 825,
+   "svg": "svg/framework-business-model-canvas.svg",
+   "thumb": "thumbs/framework-business-model-canvas.webp",
+   "reviewed": true
   },
   {
    "id": "framework-capability-map-domain-columns-graded-tiles",
@@ -8738,7 +8792,16 @@
     "comparison"
    ],
    "description": "Two straight-line reach limits map onto one scaled floor plan. An exact overlap lens and an uncovered symbol show whether each listed location falls in one, both, or neither reach area.",
-   "usageNote": "Use for placement planning for signs, pickup points, lighting models, or workstations when the declared reach is a simple planar distance."
+   "usageNote": "Use for placement planning for signs, pickup points, lighting models, or workstations when the declared reach is a simple planar distance.",
+   "width": 872,
+   "height": 693,
+   "bytes": 57300,
+   "sha256": "2ad277bcf6fd3e888f3842b6f5319fc8104b32444b4f486ba6e2e2cd771e287f",
+   "thumbWidth": 1200,
+   "thumbHeight": 954,
+   "svg": "svg/map-facility-reach-overlap.svg",
+   "thumb": "thumbs/map-facility-reach-overlap.webp",
+   "reviewed": true
   },
   {
    "id": "map-flow-hub-width-scaled-great-circle-bands",
@@ -13304,7 +13367,16 @@
     "timeline"
    ],
    "description": "Dated triangular pennants share a baseline and anchor a measured milestone ledger above and below each face.",
-   "usageNote": "Use for a product release calendar, a school programme or a hiring plan. Pennant spacing is schematic and does not measure elapsed time."
+   "usageNote": "Use for a product release calendar, a school programme or a hiring plan. Pennant spacing is schematic and does not measure elapsed time.",
+   "width": 696,
+   "height": 311,
+   "bytes": 49503,
+   "sha256": "e8aff8efd27363dc5c3493df028065a0fdeeac1b07fc6252202ad422a2a2a639",
+   "thumbWidth": 1200,
+   "thumbHeight": 536,
+   "svg": "svg/timeline-pennant-faces-date-owned-notes.svg",
+   "thumb": "thumbs/timeline-pennant-faces-date-owned-notes.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-phase-bars-period-axis",

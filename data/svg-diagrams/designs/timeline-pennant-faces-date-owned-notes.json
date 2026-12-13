@@ -1,0 +1,36 @@
+{
+ "id": "timeline-pennant-faces-date-owned-notes",
+ "title": "Timeline · pennant faces · dates and owned milestone notes",
+ "description": "Dated triangular pennants share a baseline and anchor a measured milestone ledger above and below each face.",
+ "usageNote": "Use for a product release calendar, a school programme or a hiring plan. Pennant spacing is schematic and does not measure elapsed time.",
+ "categories": [
+  "timeline"
+ ],
+ "width": 696,
+ "height": 311,
+ "bytes": 49503,
+ "sha256": "e8aff8efd27363dc5c3493df028065a0fdeeac1b07fc6252202ad422a2a2a639",
+ "thumbWidth": 1200,
+ "thumbHeight": 536,
+ "upstream": {
+  "sha256": "d46991abcbef5e673efc04c41877eab0d7111a8889d27b0db6c8cefa0e74867d",
+  "bytes": 12360,
+  "renderedAt": "2026-12-13T01:13:26.339Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:07:57.552Z",
+  "summary": "Reworded the vague heading to Milestone calendar from May to August and rebalanced three notes so no line is a single orphaned word; greys moved to zinc automatically and the audit stayed clean.",
+  "changes": {
+   "textLines": 7,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 128514,
+   "docxBytes": 81391,
+   "at": "2026-12-13T15:05:48.001Z"
+  }
+ }
+}
