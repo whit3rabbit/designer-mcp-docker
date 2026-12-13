@@ -1,0 +1,37 @@
+{
+ "id": "chart-value-curves-factor-axis-ordinal-offers",
+ "title": "Value curves · factors along a categorical axis · ordered levels · direct offering labels",
+ "description": "Two to four offerings drawn as value curves across three to ten ordered factors, each point at one of three to five equally spaced ordered levels. Coincident points sit side by side at their level, curve ends carry direct offering labels, marker kinds and line dashes tell offerings apart without color, and one optional highlighted offering stands out in the accent while the others stay quiet.",
+ "usageNote": "Suits strategy canvases and offer positioning: a new product against incumbents, service tiers against competitors, a proposed operating model against today's, vendors on buying criteria, or locations on visitor experience. Levels are ordinal judgments, not measurements; for numeric values use a line or bar chart, and for more than four offerings or a single offering use a scorecard or attribute bars.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 1040,
+ "height": 377,
+ "bytes": 60808,
+ "sha256": "d2eaaa5c9a22f5f9f835adabd0967eac34bfae1f6982e9a665fbe4579b6470f2",
+ "thumbWidth": 1200,
+ "thumbHeight": 435,
+ "upstream": {
+  "sha256": "26c16e2f19bd61d2b7e16f73de21ca31e0f9d2d5647b54ead1ba4fff123ab080",
+  "bytes": 25433,
+  "renderedAt": "2026-12-13T00:47:25.334Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:29:54.416Z",
+  "summary": "Replaced Fictional with Example in the subtitle, changed Room quiet to Quietness, moved greys onto the zinc ramp, and widened the embedded font.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 222892,
+   "docxBytes": 169606,
+   "at": "2026-12-13T22:29:16.657Z"
+  }
+ }
+}

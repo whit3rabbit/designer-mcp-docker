@@ -1,0 +1,36 @@
+{
+ "id": "chart-treemap-grouped-squarified-tiles-values",
+ "title": "Treemap · grouped regions with name-and-total bands · area-exact tiles · keyed small amounts",
+ "description": "Two-level treemap: ordered groups fill rows of a landscape plot, each headed by a band with its name, total and share, and split into tiles whose areas are exactly proportional to their amounts, shaded by value rank in the group's color. Tiles show label, amount and share when they fit; smaller tiles are numbered into a side key, and zero amounts are listed there without area.",
+ "usageNote": "Use to show how one whole divides into groups and parts at once: an operating budget by department and line item, revenue by region and product, headcount by function and team, or a portfolio by asset class and holding. Suits 3–24 nonnegative amounts in one unit across 2–6 groups. Not for amounts that do not add up to one whole, negative values, changes over time, or deeper hierarchies.",
+ "categories": [
+  "chart"
+ ],
+ "width": 1038,
+ "height": 573,
+ "bytes": 57818,
+ "sha256": "21ece63b18e7b01e8d2e660236d60ac809c1825276891547a3f60656c408ac59",
+ "thumbWidth": 1200,
+ "thumbHeight": 662,
+ "upstream": {
+  "sha256": "25d438c1031b91fdc83c1c5d78f96aeafd74c3aa126690529e2715ec30c76708",
+  "bytes": 30690,
+  "renderedAt": "2026-12-13T00:47:21.062Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:28:38.555Z",
+  "summary": "Moved slate greys onto the zinc neutral ramp and widened the embedded Inter font to 242 characters; wording and blue value scale required no changes.",
+  "changes": {
+   "textLines": 0,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 321403,
+   "docxBytes": 230290,
+   "at": "2026-12-13T22:27:40.385Z"
+  }
+ }
+}

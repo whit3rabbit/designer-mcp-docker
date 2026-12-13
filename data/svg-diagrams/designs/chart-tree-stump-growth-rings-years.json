@@ -1,0 +1,37 @@
+{
+ "id": "chart-tree-stump-growth-rings-years",
+ "title": "Chart · projected sawn stump · one growth ring per consecutive year · ring width to scale of that year's growth · leader labels for marked years · year axis from pith to bark",
+ "description": "One sawn tree stump drawn as a true projected solid with a bark wall, its cut face showing one slightly irregular growth ring per consecutive year from the pith outward. Every ring's width is exactly that year's share of the total growth, measured along any radius, so lean years show as thin rings. A year axis runs across the cut face from the pith to the bark with a tick on every ring, and each marked year gets a deeper ring, a marker and a leader to its year, value and note.",
+ "usageNote": "Use for four to twelve consecutive years of positive growth in one unit, where the story is how the whole was built year by year and which years were lean: customers added per year, revenue added per year, new hires per year, funds raised per year, trees planted per season. Only ring width carries data; the irregular outline is shared by every ring. Not for declines, zero or negative years, unordered categories, gaps between years, or years below 3% of the total.",
+ "categories": [
+  "chart",
+  "timeline"
+ ],
+ "width": 710,
+ "height": 455,
+ "bytes": 84418,
+ "sha256": "eaf11e180269669ac02f71a40a3760473fbf68394adfbfeb54e5ef40a41b1eea",
+ "thumbWidth": 1200,
+ "thumbHeight": 769,
+ "upstream": {
+  "sha256": "a2054064d9476f9957649cfb9cd64136a3c1313ed2c4bdc0932e95e30290449b",
+  "bytes": 54394,
+  "renderedAt": "2026-12-13T00:47:19.853Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:29:32.781Z",
+  "summary": "Reworded the subtitle to open with Example data, balanced the two-line callout notes into parallel clauses, fixed footer capitalization, and aligned the blue pill tokens to the zinc and accent palette.",
+  "changes": {
+   "textLines": 6,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 317382,
+   "docxBytes": 267772,
+   "at": "2026-12-13T22:28:32.513Z"
+  }
+ }
+}

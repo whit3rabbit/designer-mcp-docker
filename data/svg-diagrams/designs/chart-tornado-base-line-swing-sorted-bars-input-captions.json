@@ -1,0 +1,37 @@
+{
+ "id": "chart-tornado-base-line-swing-sorted-bars-input-captions",
+ "title": "Chart · tornado · base-case line · bars sorted by swing · outcome and input setting at each end",
+ "description": "One vertical line marks the supplied base-case outcome. Each uncertain input is a horizontal bar from its low-setting outcome to its high-setting outcome on one shared scale, ordered widest swing first so the bars narrow downward; each end carries its exact outcome and the input setting that produced it.",
+ "usageNote": "Use for a one-at-a-time sensitivity analysis of four to ten inputs against one outcome: a business case's net present value, a project's finish date, a price scenario's margin, a forecast's revenue, a budget's total cost. Shows which inputs move the outcome most and in which direction. Not for inputs whose two outcomes fall on the same side of the base, combined scenarios, probability distributions, unrelated metrics, or requests without supplied outcomes.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 604,
+ "height": 519,
+ "bytes": 55801,
+ "sha256": "c5f49c713d0c7744caf99fc884cd4c909d9307c09deca212564c783d14da2126",
+ "thumbWidth": 1200,
+ "thumbHeight": 1031,
+ "upstream": {
+  "sha256": "0eac683720736059de4c63e7b134c7f8b60063520f9d54bab6f0010d3abaf897",
+  "bytes": 28367,
+  "renderedAt": "2026-12-13T00:47:18.805Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:29:10.306Z",
+  "summary": "Reworded the subtitle from Illustrative to Example, moved slate greys onto the zinc ramp, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 202999,
+   "docxBytes": 143272,
+   "at": "2026-12-13T22:28:00.071Z"
+  }
+ }
+}

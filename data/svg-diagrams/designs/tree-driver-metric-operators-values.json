@@ -1,0 +1,37 @@
+{
+ "id": "tree-driver-metric-operators-values",
+ "title": "Driver tree · left to right · operator badges on elbow brackets · metric cards with values and change pills",
+ "description": "A headline metric card on the left branches by elbow brackets into two to four driver cards per level, over two to four levels. Operator badges (times, plus, minus, divide) sit on each bracket between consecutive drivers, so each branch reads as an expression top to bottom. Every card shows the metric's name, an optional displayed value and an optional change pill colored only by a supplied favorability.",
+ "usageNote": "Use for metrics that decompose into factors or parts: a profit tree (revenue minus costs), revenue as traffic times conversion times basket, unit economics, sales capacity as reps times quota times attainment, cost-to-serve breakdowns, or a productivity metric. Values are shown as supplied, not recomputed. Not for org charts, taxonomies without arithmetic, OKR progress, or causal hypotheses without a combining operation.",
+ "categories": [
+  "tree",
+  "framework"
+ ],
+ "width": 918,
+ "height": 737,
+ "bytes": 60044,
+ "sha256": "82ddd51e131605f6f9619030c61d9d82dbabc3cd7490244c8b359e3e9072ee6b",
+ "thumbWidth": 1200,
+ "thumbHeight": 963,
+ "upstream": {
+  "sha256": "b251623b68ab2b7b2ad4b5943afb57369cb9cdcec9adf448f8f040dc83a0c1a6",
+  "bytes": 31350,
+  "renderedAt": "2026-12-13T01:14:17.073Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:29:38.994Z",
+  "summary": "Updated subtitle to plain Example wording, mapped greys to zinc ramp, and widened embedded font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 282513,
+   "docxBytes": 210968,
+   "at": "2026-12-13T22:29:15.133Z"
+  }
+ }
+}

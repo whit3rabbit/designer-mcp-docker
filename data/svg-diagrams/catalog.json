@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 160
+   "baked": 164
   },
   {
    "id": "table",
@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 74
+   "baked": 75
   },
   {
    "id": "roadmap",
@@ -72,7 +72,7 @@
    "id": "tree",
    "title": "Tree",
    "total": 34,
-   "baked": 29
+   "baked": 31
   },
   {
    "id": "mind-map",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 199
+   "baked": 205
   },
   {
    "id": "map",
@@ -150,7 +150,7 @@
    "id": "journey",
    "title": "Journey",
    "total": 16,
-   "baked": 12
+   "baked": 13
   },
   {
    "id": "anatomy",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 207
+   "baked": 210
   }
  ],
  "total": 1073,
- "baked": 883,
+ "baked": 892,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -4461,7 +4461,16 @@
     "journey"
    ],
    "description": "One smooth monotone curve through four to seven stages placed by two supplied 0–100 scores, extruded into a solid terrain with a slope-shaded ridge, a front face and an end cap, standing on a plinth divided into two to four colored phase bands with their titles. A flag on the ridge's front edge marks each stage exactly, its pole rising to the stage's title and description in a row above; dashed gridlines, ticks and axis labels give both scales.",
-   "usageNote": "Use for a journey whose level rises and falls as progress grows, with named stages and phases: the confidence curve of learning a skill, new-hire ramp-up, tool or change adoption, morale through a reorganisation, entering a new market. The curve between stages is interpolated, never measured. Not for several series, unscored steps, dates on a time axis or values outside 0–100."
+   "usageNote": "Use for a journey whose level rises and falls as progress grows, with named stages and phases: the confidence curve of learning a skill, new-hire ramp-up, tool or change adoption, morale through a reorganisation, entering a new market. The curve between stages is interpolated, never measured. Not for several series, unscored steps, dates on a time axis or values outside 0–100.",
+   "width": 930,
+   "height": 551,
+   "bytes": 130725,
+   "sha256": "4c135afebf85ffdf4d154b493b4918c8f04dcb23dde89c5c6adc69ac70e7c257",
+   "thumbWidth": 1200,
+   "thumbHeight": 711,
+   "svg": "svg/chart-terrain-ridge-curve-stage-flags.svg",
+   "thumb": "thumbs/chart-terrain-ridge-curve-stage-flags.webp",
+   "reviewed": true
   },
   {
    "id": "chart-theater-raked-seat-sales",
@@ -4509,7 +4518,16 @@
     "comparison"
    ],
    "description": "Named identities follow exact supplied ranks through three period fields. Endpoint names stay at their rank slots, and literal identity keys join paired ports within one measured middle-period band.",
-   "usageNote": "For two to five named identities with explicit integer ranks from one to six at three supplied reviews: supplier shortlists, league or poll standings, candidate evaluations, feature priorities or product rankings. Retains rank gaps and crossing identity paths without deriving ranks from amounts. Tied ranks, missing observations, numeric trends and inferred winners require another composition."
+   "usageNote": "For two to five named identities with explicit integer ranks from one to six at three supplied reviews: supplier shortlists, league or poll standings, candidate evaluations, feature priorities or product rankings. Retains rank gaps and crossing identity paths without deriving ranks from amounts. Tied ranks, missing observations, numeric trends and inferred winners require another composition.",
+   "width": 760,
+   "height": 441,
+   "bytes": 54125,
+   "sha256": "aa73af3dfaba45e6baf64646546a1b676fec546feadfbd9d52a001e0b9cbe57a",
+   "thumbWidth": 1200,
+   "thumbHeight": 696,
+   "svg": "svg/chart-three-period-keyed-rank-paths.svg",
+   "thumb": "thumbs/chart-three-period-keyed-rank-paths.webp",
+   "reviewed": true
   },
   {
    "id": "chart-three-stage-aggregate-transfer-node-balance-bands",
@@ -4548,7 +4566,16 @@
     "comparison"
    ],
    "description": "One vertical line marks the supplied base-case outcome. Each uncertain input is a horizontal bar from its low-setting outcome to its high-setting outcome on one shared scale, ordered widest swing first so the bars narrow downward; each end carries its exact outcome and the input setting that produced it.",
-   "usageNote": "Use for a one-at-a-time sensitivity analysis of four to ten inputs against one outcome: a business case's net present value, a project's finish date, a price scenario's margin, a forecast's revenue, a budget's total cost. Shows which inputs move the outcome most and in which direction. Not for inputs whose two outcomes fall on the same side of the base, combined scenarios, probability distributions, unrelated metrics, or requests without supplied outcomes."
+   "usageNote": "Use for a one-at-a-time sensitivity analysis of four to ten inputs against one outcome: a business case's net present value, a project's finish date, a price scenario's margin, a forecast's revenue, a budget's total cost. Shows which inputs move the outcome most and in which direction. Not for inputs whose two outcomes fall on the same side of the base, combined scenarios, probability distributions, unrelated metrics, or requests without supplied outcomes.",
+   "width": 604,
+   "height": 519,
+   "bytes": 55801,
+   "sha256": "c5f49c713d0c7744caf99fc884cd4c909d9307c09deca212564c783d14da2126",
+   "thumbWidth": 1200,
+   "thumbHeight": 1031,
+   "svg": "svg/chart-tornado-base-line-swing-sorted-bars-input-captions.svg",
+   "thumb": "thumbs/chart-tornado-base-line-swing-sorted-bars-input-captions.webp",
+   "reviewed": true
   },
   {
    "id": "chart-tree-stump-growth-rings-years",
@@ -4558,7 +4585,16 @@
     "timeline"
    ],
    "description": "One sawn tree stump drawn as a true projected solid with a bark wall, its cut face showing one slightly irregular growth ring per consecutive year from the pith outward. Every ring's width is exactly that year's share of the total growth, measured along any radius, so lean years show as thin rings. A year axis runs across the cut face from the pith to the bark with a tick on every ring, and each marked year gets a deeper ring, a marker and a leader to its year, value and note.",
-   "usageNote": "Use for four to twelve consecutive years of positive growth in one unit, where the story is how the whole was built year by year and which years were lean: customers added per year, revenue added per year, new hires per year, funds raised per year, trees planted per season. Only ring width carries data; the irregular outline is shared by every ring. Not for declines, zero or negative years, unordered categories, gaps between years, or years below 3% of the total."
+   "usageNote": "Use for four to twelve consecutive years of positive growth in one unit, where the story is how the whole was built year by year and which years were lean: customers added per year, revenue added per year, new hires per year, funds raised per year, trees planted per season. Only ring width carries data; the irregular outline is shared by every ring. Not for declines, zero or negative years, unordered categories, gaps between years, or years below 3% of the total.",
+   "width": 710,
+   "height": 455,
+   "bytes": 84418,
+   "sha256": "eaf11e180269669ac02f71a40a3760473fbf68394adfbfeb54e5ef40a41b1eea",
+   "thumbWidth": 1200,
+   "thumbHeight": 769,
+   "svg": "svg/chart-tree-stump-growth-rings-years.svg",
+   "thumb": "thumbs/chart-tree-stump-growth-rings-years.webp",
+   "reviewed": true
   },
   {
    "id": "chart-treemap-grouped-squarified-tiles-values",
@@ -4567,7 +4603,16 @@
     "chart"
    ],
    "description": "Two-level treemap: ordered groups fill rows of a landscape plot, each headed by a band with its name, total and share, and split into tiles whose areas are exactly proportional to their amounts, shaded by value rank in the group's color. Tiles show label, amount and share when they fit; smaller tiles are numbered into a side key, and zero amounts are listed there without area.",
-   "usageNote": "Use to show how one whole divides into groups and parts at once: an operating budget by department and line item, revenue by region and product, headcount by function and team, or a portfolio by asset class and holding. Suits 3–24 nonnegative amounts in one unit across 2–6 groups. Not for amounts that do not add up to one whole, negative values, changes over time, or deeper hierarchies."
+   "usageNote": "Use to show how one whole divides into groups and parts at once: an operating budget by department and line item, revenue by region and product, headcount by function and team, or a portfolio by asset class and holding. Suits 3–24 nonnegative amounts in one unit across 2–6 groups. Not for amounts that do not add up to one whole, negative values, changes over time, or deeper hierarchies.",
+   "width": 1038,
+   "height": 573,
+   "bytes": 57818,
+   "sha256": "21ece63b18e7b01e8d2e660236d60ac809c1825276891547a3f60656c408ac59",
+   "thumbWidth": 1200,
+   "thumbHeight": 662,
+   "svg": "svg/chart-treemap-grouped-squarified-tiles-values.svg",
+   "thumb": "thumbs/chart-treemap-grouped-squarified-tiles-values.webp",
+   "reviewed": true
   },
   {
    "id": "chart-trend-directional-slope",
@@ -4606,7 +4651,16 @@
     "comparison"
    ],
    "description": "Two to four offerings drawn as value curves across three to ten ordered factors, each point at one of three to five equally spaced ordered levels. Coincident points sit side by side at their level, curve ends carry direct offering labels, marker kinds and line dashes tell offerings apart without color, and one optional highlighted offering stands out in the accent while the others stay quiet.",
-   "usageNote": "Suits strategy canvases and offer positioning: a new product against incumbents, service tiers against competitors, a proposed operating model against today's, vendors on buying criteria, or locations on visitor experience. Levels are ordinal judgments, not measurements; for numeric values use a line or bar chart, and for more than four offerings or a single offering use a scorecard or attribute bars."
+   "usageNote": "Suits strategy canvases and offer positioning: a new product against incumbents, service tiers against competitors, a proposed operating model against today's, vendors on buying criteria, or locations on visitor experience. Levels are ordinal judgments, not measurements; for numeric values use a line or bar chart, and for more than four offerings or a single offering use a scorecard or attribute bars.",
+   "width": 1040,
+   "height": 377,
+   "bytes": 60808,
+   "sha256": "d2eaaa5c9a22f5f9f835adabd0967eac34bfae1f6982e9a665fbe4579b6470f2",
+   "thumbWidth": 1200,
+   "thumbHeight": 435,
+   "svg": "svg/chart-value-curves-factor-axis-ordinal-offers.svg",
+   "thumb": "thumbs/chart-value-curves-factor-axis-ordinal-offers.webp",
+   "reviewed": true
   },
   {
    "id": "chart-violin-turned-solids",
@@ -17375,7 +17429,16 @@
     "framework"
    ],
    "description": "Fold mutually exclusive outcomes back into a probability-weighted value for each option. The split at a chance node matches the probabilities on its terminal branches.",
-   "usageNote": "Supply decision alternatives, outcome labels, their probabilities in percent and net payoffs using one monetary unit. All branches of an option must be exhaustive. The highlighted choice maximizes expected monetary value."
+   "usageNote": "Supply decision alternatives, outcome labels, their probabilities in percent and net payoffs using one monetary unit. All branches of an option must be exhaustive. The highlighted choice maximizes expected monetary value.",
+   "width": 496,
+   "height": 398,
+   "bytes": 53343,
+   "sha256": "cde8cbb064509b0f07de77f6314e88447387816366b3f77c4737b3eab582fc03",
+   "thumbWidth": 1200,
+   "thumbHeight": 963,
+   "svg": "svg/strategy-investment-rollback.svg",
+   "thumb": "thumbs/strategy-investment-rollback.webp",
+   "reviewed": true
   },
   {
    "id": "strategy-value-proposition-fit",
@@ -17385,7 +17448,16 @@
     "comparison"
    ],
    "description": "Put the offer beside the customer profile. The two split forms show how products support the job, relieve pains and create gains for one customer segment.",
-   "usageNote": "Provide a short concrete entry for each of the six named blocks: products, relievers, creators, jobs, pains and gains. Use the offer and segment names as the side headings."
+   "usageNote": "Provide a short concrete entry for each of the six named blocks: products, relievers, creators, jobs, pains and gains. Use the offer and segment names as the side headings.",
+   "width": 729,
+   "height": 484,
+   "bytes": 50368,
+   "sha256": "828dbd4fc1c601c83b4364bfa2f6322ede4e4e566a9b4c55c859e5f3f8abfe9d",
+   "thumbWidth": 1200,
+   "thumbHeight": 797,
+   "svg": "svg/strategy-value-proposition-fit.svg",
+   "thumb": "thumbs/strategy-value-proposition-fit.webp",
+   "reviewed": true
   },
   {
    "id": "strategy-wardley-landscape",
@@ -18275,7 +18347,16 @@
     "framework"
    ],
    "description": "A headline metric card on the left branches by elbow brackets into two to four driver cards per level, over two to four levels. Operator badges (times, plus, minus, divide) sit on each bracket between consecutive drivers, so each branch reads as an expression top to bottom. Every card shows the metric's name, an optional displayed value and an optional change pill colored only by a supplied favorability.",
-   "usageNote": "Use for metrics that decompose into factors or parts: a profit tree (revenue minus costs), revenue as traffic times conversion times basket, unit economics, sales capacity as reps times quota times attainment, cost-to-serve breakdowns, or a productivity metric. Values are shown as supplied, not recomputed. Not for org charts, taxonomies without arithmetic, OKR progress, or causal hypotheses without a combining operation."
+   "usageNote": "Use for metrics that decompose into factors or parts: a profit tree (revenue minus costs), revenue as traffic times conversion times basket, unit economics, sales capacity as reps times quota times attainment, cost-to-serve breakdowns, or a productivity metric. Values are shown as supplied, not recomputed. Not for org charts, taxonomies without arithmetic, OKR progress, or causal hypotheses without a combining operation.",
+   "width": 918,
+   "height": 737,
+   "bytes": 60044,
+   "sha256": "82ddd51e131605f6f9619030c61d9d82dbabc3cd7490244c8b359e3e9072ee6b",
+   "thumbWidth": 1200,
+   "thumbHeight": 963,
+   "svg": "svg/tree-driver-metric-operators-values.svg",
+   "thumb": "thumbs/tree-driver-metric-operators-values.webp",
+   "reviewed": true
   },
   {
    "id": "tree-indented-outline-guide-lines",
