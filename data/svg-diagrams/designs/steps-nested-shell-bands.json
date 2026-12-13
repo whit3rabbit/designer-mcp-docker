@@ -1,0 +1,37 @@
+{
+ "id": "steps-nested-shell-bands",
+ "title": "Steps · nested concentric shell bands from a hexagon root · thick plates with lit ledges · numbered tabs · optional value-scaled reach · side labels",
+ "description": "Three to six bands of one constant width nested like the ridges of a shell: each rises from a shared baseline, leans out to a rounded corner, climbs over a rounded shoulder and runs level to a rounded tab holding a large stage number. Every band is the exact outward offset of the one inside it, its corners concentric arcs, so the set fans out from a hexagon root badge in the innermost pocket. The bands are plates with real thickness: lit ledges along their upper edges tuck behind the next band, shaded sides show along the legs and tab ends. Each stage's label, optional value and description sit beside its tab; with values, each level run's length from the shoulder line is to scale.",
+ "usageNote": "Use for three to six stages that each build on the ones before: data or capability maturity levels, product-led growth stages, customer adoption tiers, career levels, security maturity, sustainability programmes. Supplied positive values (for every stage or none) set each band's level run to scale; without them lengths step evenly and show order only. Not for cycles, branching processes, dated timelines, independent categories, or values whose smallest is under about a quarter of the largest.",
+ "categories": [
+  "process",
+  "layers"
+ ],
+ "width": 1058,
+ "height": 613,
+ "bytes": 287796,
+ "sha256": "6975bb09e45fab561da5a3759d85c3c37467eda324c913543bd2d14e74dea3d7",
+ "thumbWidth": 1200,
+ "thumbHeight": 695,
+ "upstream": {
+  "sha256": "38e6c3ccc0b7dae7d6e5b051d4b94d511120f5426aff42a72569f09745f8cc59",
+  "bytes": 258502,
+  "renderedAt": "2026-12-13T01:12:21.291Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:06:33.635Z",
+  "summary": "Replaced Illustrative with Example in the subtitle and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 381574,
+   "docxBytes": 307829,
+   "at": "2026-12-13T22:05:46.273Z"
+  }
+ }
+}

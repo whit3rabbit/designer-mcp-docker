@@ -1,0 +1,36 @@
+{
+ "id": "chart-pie-solid-slices-legend",
+ "title": "Pie chart · solid slices and side legend",
+ "description": "Show 2–6 positive supplied finite amounts as solid pie slices with a keyed side legend. Segments contain distinct labels up to 28 characters and value. All amounts must share one unit and partition one total. The renderer derives rounded shares and preserves exact amounts. If suffix is %, values must total 100 and prefix must be absent. Do not invent shares.",
+ "usageNote": "Show 2–6 positive supplied finite amounts as solid pie slices with a keyed side legend. Segments contain distinct labels up to 28 characters and value. All amounts must share one unit and partition one total. The renderer derives rounded shares and preserves exact amounts. If suffix is %, values must total 100 and prefix must be absent. Do not invent shares.",
+ "categories": [
+  "chart"
+ ],
+ "width": 503,
+ "height": 395,
+ "bytes": 47720,
+ "sha256": "8b0bceb2a5ffbba0de181cf0cde6e573885ab5886edd2fc65a3290cf6075b5e5",
+ "thumbWidth": 1200,
+ "thumbHeight": 943,
+ "upstream": {
+  "sha256": "cb098054f65ce4dea82f61b98a2eeb29eb04ed3e0ac5d336de2f97ef0d161204",
+  "bytes": 15107,
+  "renderedAt": "2026-12-13T00:45:38.257Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:07:24.462Z",
+  "summary": "Replaced spec jargon in subtitle, removed unnecessary tildes from exact percentage shares, and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 4,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 151857,
+   "docxBytes": 103286,
+   "at": "2026-12-13T22:06:13.099Z"
+  }
+ }
+}

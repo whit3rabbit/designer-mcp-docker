@@ -1,0 +1,37 @@
+{
+ "id": "chart-plan-actual-signed-variance-rows",
+ "title": "Chart · plan and actual ledger · signed variance rows",
+ "description": "Exact planned and actual amounts align with signed difference bars on one shared zero spine. Each measured row retains its source amounts and the calculated actual-minus-plan displacement.",
+ "usageNote": "For two to five categories of one comparable quantity and unit compared against a plan: budget against spend, staffing plan against headcount, stock orders against receipts, study hours planned against logged, or sales targets against results. Shows where actual amounts differ from plan, preserving the original pair beside the common variance scale. Not for mixed units, inferred performance judgments, percentages, running totals or unsupported forecasts.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 796,
+ "height": 407,
+ "bytes": 52011,
+ "sha256": "0358b29719cf45da65cf4f0166ea0d262f3bc98f971c202561953e264f5eb134",
+ "thumbWidth": 1200,
+ "thumbHeight": 613,
+ "upstream": {
+  "sha256": "c6b688f2c407cf557c3bacd2de06c03409190712cf9dca25aefbf4062ad4480a",
+  "bytes": 21379,
+  "renderedAt": "2026-12-13T00:45:41.716Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:06:06.076Z",
+  "summary": "Subtitle reworded to lead with Example, and greys moved onto the gallery zinc ramp; layout and palette were already sound.",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 144268,
+   "docxBytes": 89935,
+   "at": "2026-12-13T22:03:07.552Z"
+  }
+ }
+}

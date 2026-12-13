@@ -1,0 +1,37 @@
+{
+ "id": "mind-map-fitted-triad-branch-owned-leaf-fields",
+ "title": "Mind map · fitted triad · branch-owned leaf fields",
+ "description": "Three broad fitted wings form a compact three-wing board around a triangular topic. Each wing keeps one branch heading above its two leaf phrases, so ownership stays visible without crossing links.",
+ "usageNote": "Organize a launch plan, a learning curriculum or a venue programme into three peer branches with two ideas each. Fitted boundaries express topic and branch membership, not a sequence, quantity, priority or pairwise relationship.",
+ "categories": [
+  "mind-map",
+  "framework"
+ ],
+ "width": 628,
+ "height": 450,
+ "bytes": 66513,
+ "sha256": "e6fff745bc5b9186357a7a5646a4a8fe492cd71e9fc2f2b92243f47b0ee21a2b",
+ "thumbWidth": 1200,
+ "thumbHeight": 860,
+ "upstream": {
+  "sha256": "1dc3879919effc118340bd1235643577f4bf3ebfc834a319b6f1d956543df3fb",
+  "bytes": 29563,
+  "renderedAt": "2026-12-13T01:02:06.921Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:07:37.719Z",
+  "summary": "Tightened the heading to Three work areas of a launch plan, replaced Useful promise with Core promise, and shifted greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 2,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 193582,
+   "docxBytes": 140232,
+   "at": "2026-12-13T22:06:18.430Z"
+  }
+ }
+}

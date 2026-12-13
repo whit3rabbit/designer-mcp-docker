@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 146
+   "baked": 148
   },
   {
    "id": "table",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 175
+   "baked": 176
   },
   {
    "id": "funnel",
@@ -78,7 +78,7 @@
    "id": "mind-map",
    "title": "Mind map",
    "total": 16,
-   "baked": 15
+   "baked": 16
   },
   {
    "id": "pyramid",
@@ -90,13 +90,13 @@
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 45
+   "baked": 46
   },
   {
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 40
+   "baked": 43
   },
   {
    "id": "swot",
@@ -120,13 +120,13 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 34
+   "baked": 35
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 159
+   "baked": 163
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 162
+   "baked": 167
   }
  ],
  "total": 1073,
- "baked": 781,
+ "baked": 791,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -3647,7 +3647,16 @@
     "chart"
    ],
    "description": "Show 2–6 positive supplied finite amounts as solid pie slices with a keyed side legend. Segments contain distinct labels up to 28 characters and value. All amounts must share one unit and partition one total. The renderer derives rounded shares and preserves exact amounts. If suffix is %, values must total 100 and prefix must be absent. Do not invent shares.",
-   "usageNote": "Show 2–6 positive supplied finite amounts as solid pie slices with a keyed side legend. Segments contain distinct labels up to 28 characters and value. All amounts must share one unit and partition one total. The renderer derives rounded shares and preserves exact amounts. If suffix is %, values must total 100 and prefix must be absent. Do not invent shares."
+   "usageNote": "Show 2–6 positive supplied finite amounts as solid pie slices with a keyed side legend. Segments contain distinct labels up to 28 characters and value. All amounts must share one unit and partition one total. The renderer derives rounded shares and preserves exact amounts. If suffix is %, values must total 100 and prefix must be absent. Do not invent shares.",
+   "width": 503,
+   "height": 395,
+   "bytes": 47720,
+   "sha256": "8b0bceb2a5ffbba0de181cf0cde6e573885ab5886edd2fc65a3290cf6075b5e5",
+   "thumbWidth": 1200,
+   "thumbHeight": 943,
+   "svg": "svg/chart-pie-solid-slices-legend.svg",
+   "thumb": "thumbs/chart-pie-solid-slices-legend.webp",
+   "reviewed": true
   },
   {
    "id": "chart-pipe-manifold-proportional-feeds",
@@ -3686,7 +3695,16 @@
     "comparison"
    ],
    "description": "Exact planned and actual amounts align with signed difference bars on one shared zero spine. Each measured row retains its source amounts and the calculated actual-minus-plan displacement.",
-   "usageNote": "For two to five categories of one comparable quantity and unit compared against a plan: budget against spend, staffing plan against headcount, stock orders against receipts, study hours planned against logged, or sales targets against results. Shows where actual amounts differ from plan, preserving the original pair beside the common variance scale. Not for mixed units, inferred performance judgments, percentages, running totals or unsupported forecasts."
+   "usageNote": "For two to five categories of one comparable quantity and unit compared against a plan: budget against spend, staffing plan against headcount, stock orders against receipts, study hours planned against logged, or sales targets against results. Shows where actual amounts differ from plan, preserving the original pair beside the common variance scale. Not for mixed units, inferred performance judgments, percentages, running totals or unsupported forecasts.",
+   "width": 796,
+   "height": 407,
+   "bytes": 52011,
+   "sha256": "0358b29719cf45da65cf4f0166ea0d262f3bc98f971c202561953e264f5eb134",
+   "thumbWidth": 1200,
+   "thumbHeight": 613,
+   "svg": "svg/chart-plan-actual-signed-variance-rows.svg",
+   "thumb": "thumbs/chart-plan-actual-signed-variance-rows.webp",
+   "reviewed": true
   },
   {
    "id": "chart-price-ladder-shared-scale-brand-columns",
@@ -3743,7 +3761,16 @@
     "stats"
    ],
    "description": "Three to six metrics on a shared nonnegative scale radiate as tapered horological clock hands from a central zero hub across equal angular sectors of a circular watch dial. Each hand's radial reach encodes its exact value against concentric scale rings labeled along the hand-free 12 o'clock meridian, framed by inner and outer color-coded sector dot rings and outer rim value pills. Matching color-keyed callout blocks flank the left and right of the dial in vertical sector order.",
-   "usageNote": "Use for three to six comparable metrics that share one nonnegative scale and unit, such as regional quota attainment, service SLA compliance, product scorecard indices, survey dimension scores or department budget utilization. Not for metrics with different units, negative values, time series trends, or more than six dimensions."
+   "usageNote": "Use for three to six comparable metrics that share one nonnegative scale and unit, such as regional quota attainment, service SLA compliance, product scorecard indices, survey dimension scores or department budget utilization. Not for metrics with different units, negative values, time series trends, or more than six dimensions.",
+   "width": 970,
+   "height": 499,
+   "bytes": 65297,
+   "sha256": "b00c76d453c6cc69a2edd7a87b3f155e9ddb1ad8432bab524b654c8ac11a9e8f",
+   "thumbWidth": 1200,
+   "thumbHeight": 617,
+   "svg": "svg/chart-radial-clock-hands.svg",
+   "thumb": "thumbs/chart-radial-clock-hands.webp",
+   "reviewed": true
   },
   {
    "id": "chart-raft-floats-hanging-weights",
@@ -3773,7 +3800,16 @@
     "comparison"
    ],
    "description": "Three broad continuously named ribbons carry exact ordinal ranks at three review stations. Constant material layers keep pairwise crossings distinct without joins, detached keys or shifted observation positions.",
-   "usageNote": "Use for three named options ranked first, second and third across three explicit reviews: supplier preference, product popularity or survey priorities. Each interval supports at most one pairwise swap. Names appear once inside their own ribbon, while direct rank numerals retain all observations. Thickness, material depth, crossings and inter-period routes carry no scores, intermediate observations or causal meaning. Ties, incomplete rankings and simultaneous multi-pair reorderings are outside this compact composition."
+   "usageNote": "Use for three named options ranked first, second and third across three explicit reviews: supplier preference, product popularity or survey priorities. Each interval supports at most one pairwise swap. Names appear once inside their own ribbon, while direct rank numerals retain all observations. Thickness, material depth, crossings and inter-period routes carry no scores, intermediate observations or causal meaning. Ties, incomplete rankings and simultaneous multi-pair reorderings are outside this compact composition.",
+   "width": 764,
+   "height": 513,
+   "bytes": 284272,
+   "sha256": "4d71892e67a791fc28decd59976c51106fa37dbedc8c39cb4a31e541423b0465",
+   "thumbWidth": 1200,
+   "thumbHeight": 806,
+   "svg": "svg/chart-rank-flow-crossing-ribbons-owned-period-datums.svg",
+   "thumb": "thumbs/chart-rank-flow-crossing-ribbons-owned-period-datums.webp",
+   "reviewed": true
   },
   {
    "id": "chart-ratchet-locked-gains",
@@ -11629,7 +11665,16 @@
     "framework"
    ],
    "description": "An exploded four-quadrant 3D spherical dome matrix separated by a crisp central cross-gap, where each quarter-sphere wedge renders a radial-shaded convex outer dome carrying an icon and short label alongside two mitered, deeply shaded inner cut-plane faces, paired with four rim-linked corner detail cards.",
-   "usageNote": "Suits four-pillar frameworks, 2x2 capability matrices, strategic models, or balanced four-part systems where four distinct dimensions compose one unified whole, such as platform pillars, balanced scorecards, growth levers, or organizational capabilities. Fixed at four quadrants; not for quantitative scatter plots or sequential timelines."
+   "usageNote": "Suits four-pillar frameworks, 2x2 capability matrices, strategic models, or balanced four-part systems where four distinct dimensions compose one unified whole, such as platform pillars, balanced scorecards, growth levers, or organizational capabilities. Fixed at four quadrants; not for quantitative scatter plots or sequential timelines.",
+   "width": 824,
+   "height": 443,
+   "bytes": 59595,
+   "sha256": "8708f3c8e8604cbb7c2ac34e95da0a6d56f0287e14b408208a187f72d0d23674",
+   "thumbWidth": 1200,
+   "thumbHeight": 645,
+   "svg": "svg/matrix-exploded-sphere-quadrants.svg",
+   "thumb": "thumbs/matrix-exploded-sphere-quadrants.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-growth-share-bubbles-split-axes-area-values",
@@ -11820,7 +11865,16 @@
     "framework"
    ],
    "description": "Three to six horizontal rounded-chevron factor lanes on the left feeding seamlessly into a 45-degree triangular roof of rounded-diamond pairwise intersection cells on the right. Coded diamonds encode supplied qualitative relationships between exact factor pairs in distinct shaded colors with centered code letters, paired with a matching right-side relationship key.",
-   "usageNote": "Suits pairwise trade-off, synergy, dependency, and House-of-Quality correlation analyses across 3–6 factors, requirements, or initiatives: architecture trade-offs, product requirements, portfolio synergies, or strategic objectives. Uncoded pairs stay visibly open rather than implying neutrality. Not for directed flows, hierarchies, or numeric heatmaps."
+   "usageNote": "Suits pairwise trade-off, synergy, dependency, and House-of-Quality correlation analyses across 3–6 factors, requirements, or initiatives: architecture trade-offs, product requirements, portfolio synergies, or strategic objectives. Uncoded pairs stay visibly open rather than implying neutrality. Not for directed flows, hierarchies, or numeric heatmaps.",
+   "width": 760,
+   "height": 481,
+   "bytes": 58018,
+   "sha256": "ce124a16f060051f2ba39fd32154a4555d8366004adb33ea5137cdf389d65440",
+   "thumbWidth": 1200,
+   "thumbHeight": 759,
+   "svg": "svg/matrix-pairwise-correlation-roof.svg",
+   "thumb": "thumbs/matrix-pairwise-correlation-roof.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-pairwise-membership-lenses",
@@ -11849,7 +11903,16 @@
     "framework"
    ],
    "description": "A compact 2x2 rounded-square quadrant matrix where each tile's outer corner peels inward along a smooth S-curved shaded flap, revealing a recessed slate pocket with a bold quadrant number underneath while the front face carries an icon badge, flanked by four aligned outer callout cards.",
-   "usageNote": "Use for four-part strategic frameworks, operating models, balanced scorecards, or 2x2 thematic quadrants where each quadrant carries an equal visual weight and a concise explanation. Works across growth levers, leadership pillars, risk domains, and product strategy quadrants. Not for quantitative scatter plots, ordered multi-step flows beyond four items, or hierarchical trees."
+   "usageNote": "Use for four-part strategic frameworks, operating models, balanced scorecards, or 2x2 thematic quadrants where each quadrant carries an equal visual weight and a concise explanation. Works across growth levers, leadership pillars, risk domains, and product strategy quadrants. Not for quantitative scatter plots, ordered multi-step flows beyond four items, or hierarchical trees.",
+   "width": 962,
+   "height": 457,
+   "bytes": 63043,
+   "sha256": "6ea7deaed22416773f9d96aa66f2df2df0ea70b43aff39df662cc509639bb092",
+   "thumbWidth": 1200,
+   "thumbHeight": 570,
+   "svg": "svg/matrix-peeled-corner-quadrants.svg",
+   "thumb": "thumbs/matrix-peeled-corner-quadrants.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-perspective-burst-blocks",
@@ -12160,7 +12223,16 @@
     "framework"
    ],
    "description": "Three broad fitted wings form a compact three-wing board around a triangular topic. Each wing keeps one branch heading above its two leaf phrases, so ownership stays visible without crossing links.",
-   "usageNote": "Organize a launch plan, a learning curriculum or a venue programme into three peer branches with two ideas each. Fitted boundaries express topic and branch membership, not a sequence, quantity, priority or pairwise relationship."
+   "usageNote": "Organize a launch plan, a learning curriculum or a venue programme into three peer branches with two ideas each. Fitted boundaries express topic and branch membership, not a sequence, quantity, priority or pairwise relationship.",
+   "width": 628,
+   "height": 450,
+   "bytes": 66513,
+   "sha256": "e6fff745bc5b9186357a7a5646a4a8fe492cd71e9fc2f2b92243f47b0ee21a2b",
+   "thumbWidth": 1200,
+   "thumbHeight": 860,
+   "svg": "svg/mind-map-fitted-triad-branch-owned-leaf-fields.svg",
+   "thumb": "thumbs/mind-map-fitted-triad-branch-owned-leaf-fields.webp",
+   "reviewed": true
   },
   {
    "id": "mind-map-left-root-fan-branches-forked-leaf-fields",
@@ -12713,7 +12785,16 @@
     "framework"
    ],
    "description": "Locate a supplied number of equal holes around a circular mounting plate. Hole positions derive from a common pitch radius and an explicit starting angle.",
-   "usageNote": "Use for a circular mounting pattern. Supply plate radius, pitch radius, hole radius and count. Rotation is measured clockwise from twelve o’clock in degrees."
+   "usageNote": "Use for a circular mounting pattern. Supply plate radius, pitch radius, hole radius and count. Rotation is measured clockwise from twelve o’clock in degrees.",
+   "width": 478,
+   "height": 361,
+   "bytes": 48970,
+   "sha256": "98279e0bccb11cfc60b67a9c1af9bdccde30f923b746ba40942bbcf323ba7985",
+   "thumbWidth": 1200,
+   "thumbHeight": 906,
+   "svg": "svg/plan-fastener-circle.svg",
+   "thumb": "thumbs/plan-fastener-circle.webp",
+   "reviewed": true
   },
   {
    "id": "plan-horizontal-tank-fill",
@@ -16375,7 +16456,16 @@
     "layers"
    ],
    "description": "Three to six bands of one constant width nested like the ridges of a shell: each rises from a shared baseline, leans out to a rounded corner, climbs over a rounded shoulder and runs level to a rounded tab holding a large stage number. Every band is the exact outward offset of the one inside it, its corners concentric arcs, so the set fans out from a hexagon root badge in the innermost pocket. The bands are plates with real thickness: lit ledges along their upper edges tuck behind the next band, shaded sides show along the legs and tab ends. Each stage's label, optional value and description sit beside its tab; with values, each level run's length from the shoulder line is to scale.",
-   "usageNote": "Use for three to six stages that each build on the ones before: data or capability maturity levels, product-led growth stages, customer adoption tiers, career levels, security maturity, sustainability programmes. Supplied positive values (for every stage or none) set each band's level run to scale; without them lengths step evenly and show order only. Not for cycles, branching processes, dated timelines, independent categories, or values whose smallest is under about a quarter of the largest."
+   "usageNote": "Use for three to six stages that each build on the ones before: data or capability maturity levels, product-led growth stages, customer adoption tiers, career levels, security maturity, sustainability programmes. Supplied positive values (for every stage or none) set each band's level run to scale; without them lengths step evenly and show order only. Not for cycles, branching processes, dated timelines, independent categories, or values whose smallest is under about a quarter of the largest.",
+   "width": 1058,
+   "height": 613,
+   "bytes": 287796,
+   "sha256": "6975bb09e45fab561da5a3759d85c3c37467eda324c913543bd2d14e74dea3d7",
+   "thumbWidth": 1200,
+   "thumbHeight": 695,
+   "svg": "svg/steps-nested-shell-bands.svg",
+   "thumb": "thumbs/steps-nested-shell-bands.webp",
+   "reviewed": true
   },
   {
    "id": "steps-ribbon-climbing-spheres",
