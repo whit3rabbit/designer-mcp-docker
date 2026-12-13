@@ -1,0 +1,37 @@
+{
+ "id": "funnel-pull-tab-tiers",
+ "title": "Funnel · alternating pull-tab tiers · eyelet arms · opposed descriptions",
+ "description": "Three to five stacked tapered trapezoid funnel tiers narrowing to a rounded apex, each with an integrated C1-filleted horizontal pull-tab arm and punched eyelet alternating left and right, centered stage icons, stage titles nested beneath each pull-tab, and dotted-leader descriptions on the opposite side.",
+ "usageNote": "Suits 3–5 stage conversion funnels, qualification pipelines, recruitment filters, or decision narrowing processes where each tier needs a distinct headline and explanation. Taper is schematic and labeled as such. Not for proportional area charts or branching workflows.",
+ "categories": [
+  "funnel",
+  "process"
+ ],
+ "width": 828,
+ "height": 519,
+ "bytes": 56471,
+ "sha256": "bff09919119cb95459bbd0a1acdd2bd4d833a9f6a72c5a61b5a11d9ff0143380",
+ "thumbWidth": 1200,
+ "thumbHeight": 752,
+ "upstream": {
+  "sha256": "a64aed9ce0d3cab86356a0046eac035f4c6cf7ff652b490c85878d7f9ee7a9d3",
+  "bytes": 29516,
+  "renderedAt": "2026-12-13T00:55:34.684Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:29:35.162Z",
+  "summary": "Moved the illustrative hedge out of the heading into an Example data subtitle and rebalanced the three-line tier descriptions so no line ends in an orphan; greys moved to zinc automatically, audit stays clean.",
+  "changes": {
+   "textLines": 10,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 283031,
+   "docxBytes": 227281,
+   "at": "2026-12-13T15:27:00.812Z"
+  }
+ }
+}

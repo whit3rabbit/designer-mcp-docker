@@ -1,0 +1,37 @@
+{
+ "id": "timeline-wave-milestone-ribbon",
+ "title": "Timeline · extruded wave ribbon · alternating icon-medallion milestones",
+ "description": "Three to seven chronologically ordered milestones anchored to the alternating crests and troughs of a sculpted 3D-extruded sinusoidal ribbon with a swept directional arrowhead, vertical stems, circular icon badges, and dated callouts.",
+ "usageNote": "Use for a company history, product roadmap, programme rollout, or multi-year strategy with three to seven milestones shown in chronological order along a compact single-slide wave. Horizontal spacing is schematic and shows milestone sequence rather than proportional elapsed time. Not for exact day-scale intervals, overlapping spans, or branching schedules.",
+ "categories": [
+  "timeline",
+  "roadmap"
+ ],
+ "width": 991,
+ "height": 562,
+ "bytes": 72824,
+ "sha256": "f856d2dab953cd9dc0fce948bedaeba236c0774543084800d31c6bf8a94eebcd",
+ "thumbWidth": 1200,
+ "thumbHeight": 680,
+ "upstream": {
+  "sha256": "be9dfbdaf03095ba7e67ad0e2d821676bbbe25d14389548055e46a1b0a738fd5",
+  "bytes": 43108,
+  "renderedAt": "2026-12-13T01:14:08.265Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:30:30.996Z",
+  "summary": "Tightened the subtitle, rebalanced the 2026 and 2027 description lines to remove orphaned words, and let the greys move to zinc; the blue gradient ribbon and year-badge progression stay as data shading",
+  "changes": {
+   "textLines": 5,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 364030,
+   "docxBytes": 303055,
+   "at": "2026-12-13T15:28:40.243Z"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "chart-cone-of-uncertainty-log-envelope-phases",
+ "title": "Chart · cone of uncertainty · solid envelope on a log multiple axis · phase slices · optional estimate markers",
+ "description": "Upper and lower estimate multiples at four to seven ordered milestones, plotted on a true logarithmic axis of multiples of the final actual (ticks at powers of two), join as two smooth non-overshooting curves. The area between them is a solid slab with real thickness, sliced at each milestone so every cut shows the range there and banded in alternating tints per phase, with a lit upper edge. The 1x line marks the final actual; optional markers show the estimate made at each milestone. Milestone names and ranges head the plot and phase names sit along the bottom.",
+ "usageNote": "Use for a range that narrows (or widens) over ordered phases, given as multiples of a final or reference value: software effort and cost estimates, forecast confidence by planning stage, market sizing ranges as research matures, construction cost estimates by design stage. Phases are shown in order, not to time scale. Not for absolute values, ranges without a reference value inside them, or confidence intervals from a statistical model.",
+ "categories": [
+  "chart",
+  "roadmap"
+ ],
+ "width": 860,
+ "height": 499,
+ "bytes": 134595,
+ "sha256": "fb88fe1a14f6a90fe6e0ef72006f6739974de6949ed4b33817650db0e5331812",
+ "thumbWidth": 1200,
+ "thumbHeight": 696,
+ "upstream": {
+  "sha256": "0e00e122685b79a934dc6db8a416aa61eb224ba900391cab810e467761fda359",
+  "bytes": 105239,
+  "renderedAt": "2026-12-13T00:42:37.769Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:31:50.740Z",
+  "summary": "Subtitle now opens with Example instead of Illustrative, and the near-miss accent blue 184099 moved to the family step 1e40af across slab, markers and the Final actual label; greys moved to zinc automatically.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 235653,
+   "docxBytes": 177192,
+   "at": "2026-12-13T15:28:06.326Z"
+  }
+ }
+}

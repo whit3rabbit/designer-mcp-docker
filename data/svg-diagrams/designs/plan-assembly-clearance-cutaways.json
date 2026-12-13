@@ -1,0 +1,37 @@
+{
+ "id": "plan-assembly-clearance-cutaways",
+ "title": "Assembly tolerance · three cutaways · gap or interference",
+ "description": "A shared-scale slot is filled with the supplied parts at their tight, nominal, and loose dimensions. The visible clearance or interference follows from the same arithmetic as the ledger.",
+ "usageNote": "Use for a one-axis enclosure fit, equipment spacing, container packing, or shelving. Every part occupies one contiguous segment. The tighter and looser cases apply the supplied extremes together.",
+ "categories": [
+  "architecture",
+  "comparison"
+ ],
+ "width": 808,
+ "height": 503,
+ "bytes": 107959,
+ "sha256": "07e258f20bb3bff25595f885dcfd319350640aa26bd1ed3ffcb18e49135f3dd1",
+ "thumbWidth": 1200,
+ "thumbHeight": 747,
+ "upstream": {
+  "sha256": "a5dea7fcdec83566cc639a41b95de3a6be1d46b4a2550abb5fc5a7fc8cfe7121",
+  "bytes": 76099,
+  "renderedAt": "2026-12-13T01:03:11.938Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:30:24.814Z",
+  "summary": "Subtitle now leads with Example, and the contradictory MINIMUM CLEARANCE kicker became MINIMUM OPENING above the 5 mm interference figure; greys moved to the zinc ramp.",
+  "changes": {
+   "textLines": 2,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 218908,
+   "docxBytes": 161036,
+   "at": "2026-12-13T15:29:08.421Z"
+  }
+ }
+}

@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 66
+   "baked": 67
   },
   {
    "id": "table",
@@ -24,25 +24,25 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 40
+   "baked": 42
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 27
+   "baked": 29
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 41
+   "baked": 44
   },
   {
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 26
+   "baked": 28
   },
   {
    "id": "cycle",
@@ -60,7 +60,7 @@
    "id": "architecture",
    "title": "Architecture",
    "total": 40,
-   "baked": 30
+   "baked": 31
   },
   {
    "id": "org-chart",
@@ -96,7 +96,7 @@
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 25
+   "baked": 26
   },
   {
    "id": "swot",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 42
+   "baked": 43
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 42
+   "baked": 44
   }
  ],
  "total": 1073,
- "baked": 396,
+ "baked": 404,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1508,7 +1508,16 @@
     "roadmap"
    ],
    "description": "Upper and lower estimate multiples at four to seven ordered milestones, plotted on a true logarithmic axis of multiples of the final actual (ticks at powers of two), join as two smooth non-overshooting curves. The area between them is a solid slab with real thickness, sliced at each milestone so every cut shows the range there and banded in alternating tints per phase, with a lit upper edge. The 1x line marks the final actual; optional markers show the estimate made at each milestone. Milestone names and ranges head the plot and phase names sit along the bottom.",
-   "usageNote": "Use for a range that narrows (or widens) over ordered phases, given as multiples of a final or reference value: software effort and cost estimates, forecast confidence by planning stage, market sizing ranges as research matures, construction cost estimates by design stage. Phases are shown in order, not to time scale. Not for absolute values, ranges without a reference value inside them, or confidence intervals from a statistical model."
+   "usageNote": "Use for a range that narrows (or widens) over ordered phases, given as multiples of a final or reference value: software effort and cost estimates, forecast confidence by planning stage, market sizing ranges as research matures, construction cost estimates by design stage. Phases are shown in order, not to time scale. Not for absolute values, ranges without a reference value inside them, or confidence intervals from a statistical model.",
+   "width": 860,
+   "height": 499,
+   "bytes": 134595,
+   "sha256": "fb88fe1a14f6a90fe6e0ef72006f6739974de6949ed4b33817650db0e5331812",
+   "thumbWidth": 1200,
+   "thumbHeight": 696,
+   "svg": "svg/chart-cone-of-uncertainty-log-envelope-phases.svg",
+   "thumb": "thumbs/chart-cone-of-uncertainty-log-envelope-phases.webp",
+   "reviewed": true
   },
   {
    "id": "chart-conserved-pool-merged-sources-split-uses",
@@ -6137,7 +6146,16 @@
     "matrix"
    ],
    "description": "Snowden's four Cynefin domains share one field at their fixed positions, Complex and Chaotic on the unordered left, Complicated and Clear on the ordered right, divided by curved seams that meet under an irregular central Confusion zone. Each domain carries its practice line and the supplied situations placed in it; the boundary between Clear and Chaotic is drawn as a distinct cliff with a fold at its foot.",
-   "usageNote": "For sorting supplied situations, incidents, decisions or kinds of work by how cause and effect relate, so a team agrees how to respond: incident triage, strategy choices, portfolio or project work types, leadership coaching. Domains, positions and practices follow Snowden and Boone (HBR 2007) with the Cynefin Company's current names (Clear for Simple or Obvious, Confusion for Disorder). It does not rank situations, score complexity, or choose a response."
+   "usageNote": "For sorting supplied situations, incidents, decisions or kinds of work by how cause and effect relate, so a team agrees how to respond: incident triage, strategy choices, portfolio or project work types, leadership coaching. Domains, positions and practices follow Snowden and Boone (HBR 2007) with the Cynefin Company's current names (Clear for Simple or Obvious, Confusion for Disorder). It does not rank situations, score complexity, or choose a response.",
+   "width": 608,
+   "height": 570,
+   "bytes": 52454,
+   "sha256": "a8ddcac9b40204ccf17b749f0cbfe2a4acc737b6fc0209999be4955ae0e4902a",
+   "thumbWidth": 1200,
+   "thumbHeight": 1125,
+   "svg": "svg/framework-cynefin-curved-domains-confusion-center-cliff-fold.svg",
+   "thumb": "thumbs/framework-cynefin-curved-domains-confusion-center-cliff-fold.webp",
+   "reviewed": true
   },
   {
    "id": "framework-dam-wall-leaks-plugged",
@@ -6175,7 +6193,16 @@
     "process"
    ],
    "description": "Discover and Define occupy the expanding and narrowing halves of the first diamond; Develop and Deliver occupy the second. Exact challenge, definition and outcome anchors attach to the three shared endpoints.",
-   "usageNote": "For a Design Council Double Diamond view of one discovery effort: a booking experience, public service, classroom activity or product proposition. Distinguishes understanding the problem from exploring solutions, without implying elapsed time, effort, automatic approval or a guaranteed final solution. Not a four-step execution checklist or measured funnel."
+   "usageNote": "For a Design Council Double Diamond view of one discovery effort: a booking experience, public service, classroom activity or product proposition. Distinguishes understanding the problem from exploring solutions, without implying elapsed time, effort, automatic approval or a guaranteed final solution. Not a four-step execution checklist or measured funnel.",
+   "width": 872,
+   "height": 503,
+   "bytes": 53339,
+   "sha256": "9334ff4a23ba2a656eda96baf8c7f4cecb1ea8482df2e0658621d3d3ee20f0fa",
+   "thumbWidth": 1200,
+   "thumbHeight": 692,
+   "svg": "svg/framework-double-diamond-shared-definition.svg",
+   "thumb": "thumbs/framework-double-diamond-shared-definition.webp",
+   "reviewed": true
   },
   {
    "id": "framework-dual-wing-bowtie",
@@ -7546,7 +7573,16 @@
     "process"
    ],
    "description": "Three to five stacked tapered trapezoid funnel tiers narrowing to a rounded apex, each with an integrated C1-filleted horizontal pull-tab arm and punched eyelet alternating left and right, centered stage icons, stage titles nested beneath each pull-tab, and dotted-leader descriptions on the opposite side.",
-   "usageNote": "Suits 3–5 stage conversion funnels, qualification pipelines, recruitment filters, or decision narrowing processes where each tier needs a distinct headline and explanation. Taper is schematic and labeled as such. Not for proportional area charts or branching workflows."
+   "usageNote": "Suits 3–5 stage conversion funnels, qualification pipelines, recruitment filters, or decision narrowing processes where each tier needs a distinct headline and explanation. Taper is schematic and labeled as such. Not for proportional area charts or branching workflows.",
+   "width": 828,
+   "height": 519,
+   "bytes": 56471,
+   "sha256": "bff09919119cb95459bbd0a1acdd2bd4d833a9f6a72c5a61b5a11d9ff0143380",
+   "thumbWidth": 1200,
+   "thumbHeight": 752,
+   "svg": "svg/funnel-pull-tab-tiers.svg",
+   "thumb": "thumbs/funnel-pull-tab-tiers.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-radial-open-rings-inward-stage-path",
@@ -7620,7 +7656,16 @@
     "process"
    ],
    "description": "Three to six stages run left to right as segments of one smooth solid channel whose height at the mouth and at each gate is exactly proportional to the count entering that stage. Each segment holds one packed circle per counted unit, optionally colored by up to three series with a key. Between segments a gate of two solid posts leaves an opening as tall as the channel there; each stage shows its name and count above, and each gate its name and the derived share that passed below.",
-   "usageNote": "Use for three to six stages of a cohort screened through named gates, with supplied, non-increasing whole counts from 2 to 80 where the last keeps at least a sixteenth of the first: an R&D or innovation pipeline, startup accelerator intake, grant or proposal review, a hiring pipeline. Channel height and the circles carry the counts; segment length only makes room for the circles and labels, never time or effort. Not for stages without counts, counts that grow, very large volumes or steep funnels whose last stage is under a sixteenth of the first."
+   "usageNote": "Use for three to six stages of a cohort screened through named gates, with supplied, non-increasing whole counts from 2 to 80 where the last keeps at least a sixteenth of the first: an R&D or innovation pipeline, startup accelerator intake, grant or proposal review, a hiring pipeline. Channel height and the circles carry the counts; segment length only makes room for the circles and labels, never time or effort. Not for stages without counts, counts that grow, very large volumes or steep funnels whose last stage is under a sixteenth of the first.",
+   "width": 628,
+   "height": 619,
+   "bytes": 172401,
+   "sha256": "1cee7720bac15dc7a9373a87e7ddbc180f37230ff0022d233d91ef8663ef20d4",
+   "thumbWidth": 1200,
+   "thumbHeight": 1183,
+   "svg": "svg/funnel-stage-gate-packed-idea-units.svg",
+   "thumb": "thumbs/funnel-stage-gate-packed-idea-units.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-tube-sections-waist-volume-diameters",
@@ -10344,7 +10389,16 @@
     "comparison"
    ],
    "description": "A shared-scale slot is filled with the supplied parts at their tight, nominal, and loose dimensions. The visible clearance or interference follows from the same arithmetic as the ledger.",
-   "usageNote": "Use for a one-axis enclosure fit, equipment spacing, container packing, or shelving. Every part occupies one contiguous segment. The tighter and looser cases apply the supplied extremes together."
+   "usageNote": "Use for a one-axis enclosure fit, equipment spacing, container packing, or shelving. Every part occupies one contiguous segment. The tighter and looser cases apply the supplied extremes together.",
+   "width": 808,
+   "height": 503,
+   "bytes": 107959,
+   "sha256": "07e258f20bb3bff25595f885dcfd319350640aa26bd1ed3ffcb18e49135f3dd1",
+   "thumbWidth": 1200,
+   "thumbHeight": 747,
+   "svg": "svg/plan-assembly-clearance-cutaways.svg",
+   "thumb": "thumbs/plan-assembly-clearance-cutaways.webp",
+   "reviewed": true
   },
   {
    "id": "plan-drawer-extension-clearance",
@@ -13860,7 +13914,16 @@
     "roadmap"
    ],
    "description": "Three to seven chronologically ordered milestones anchored to the alternating crests and troughs of a sculpted 3D-extruded sinusoidal ribbon with a swept directional arrowhead, vertical stems, circular icon badges, and dated callouts.",
-   "usageNote": "Use for a company history, product roadmap, programme rollout, or multi-year strategy with three to seven milestones shown in chronological order along a compact single-slide wave. Horizontal spacing is schematic and shows milestone sequence rather than proportional elapsed time. Not for exact day-scale intervals, overlapping spans, or branching schedules."
+   "usageNote": "Use for a company history, product roadmap, programme rollout, or multi-year strategy with three to seven milestones shown in chronological order along a compact single-slide wave. Horizontal spacing is schematic and shows milestone sequence rather than proportional elapsed time. Not for exact day-scale intervals, overlapping spans, or branching schedules.",
+   "width": 991,
+   "height": 562,
+   "bytes": 72824,
+   "sha256": "f856d2dab953cd9dc0fce948bedaeba236c0774543084800d31c6bf8a94eebcd",
+   "thumbWidth": 1200,
+   "thumbHeight": 680,
+   "svg": "svg/timeline-wave-milestone-ribbon.svg",
+   "thumb": "thumbs/timeline-wave-milestone-ribbon.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-working-day-countdown-calendar",
@@ -13879,7 +13942,16 @@
     "timeline"
    ],
    "description": "Two or three ordered year arcs share twelve Gregorian month slots, with exact month-owned milestone keys and year-owned ledgers.",
-   "usageNote": "Use for multi-year product milestones, annual programme cycles or recurring reviews. Events are specified to month precision; equal month slots do not encode equal day counts or event durations."
+   "usageNote": "Use for multi-year product milestones, annual programme cycles or recurring reviews. Events are specified to month precision; equal month slots do not encode equal day counts or event durations.",
+   "width": 621,
+   "height": 506,
+   "bytes": 54259,
+   "sha256": "7fa014561e0a7274a65f45f5b5e5575643448b51212fce9375a0f4da52df2b0c",
+   "thumbWidth": 1200,
+   "thumbHeight": 978,
+   "svg": "svg/timeline-year-half-rings-month-owned-events.svg",
+   "thumb": "thumbs/timeline-year-half-rings-month-owned-events.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-zigzag-icon-cards",
