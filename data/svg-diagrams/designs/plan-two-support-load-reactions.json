@@ -1,0 +1,37 @@
+{
+ "id": "plan-two-support-load-reactions",
+ "title": "Load platform · dimensioned supports · static reactions",
+ "description": "Applied loads sit at supplied positions on one platform. Their resultant and the two idealized support reactions reconcile against the same geometry.",
+ "usageNote": "Use for an illustrative two-support model of a shelf, fixture, or loading platform with explicitly supplied vertical loads and positions. Mechanical dimensions use one position unit and all loads share one force unit.",
+ "categories": [
+  "architecture",
+  "comparison"
+ ],
+ "width": 794,
+ "height": 547,
+ "bytes": 65156,
+ "sha256": "334a9ce562fa5ea0d99c3e32778db16b686eec6101770b43c192a7a045b263b1",
+ "thumbWidth": 1200,
+ "thumbHeight": 827,
+ "upstream": {
+  "sha256": "aa7170a45b54e7451346900e19daefc65fdb08924c3b7bf221acef5a06173600",
+  "bytes": 38309,
+  "renderedAt": "2026-12-13T01:03:22.934Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:42:53.317Z",
+  "summary": "Subtitle now begins with Example, the all-caps kicker became the sentence-case Total applied load equals total supported load, and greys moved onto the zinc ramp; audit stayed clean at zero contrast, canvas, or overlap issues.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 207163,
+   "docxBytes": 147834,
+   "at": "2026-12-13T15:38:49.201Z"
+  }
+ }
+}

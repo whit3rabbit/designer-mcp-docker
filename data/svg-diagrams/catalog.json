@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 74
+   "baked": 75
   },
   {
    "id": "table",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 51
+   "baked": 52
   },
   {
    "id": "funnel",
@@ -60,7 +60,7 @@
    "id": "architecture",
    "title": "Architecture",
    "total": 40,
-   "baked": 32
+   "baked": 33
   },
   {
    "id": "org-chart",
@@ -72,7 +72,7 @@
    "id": "tree",
    "title": "Tree",
    "total": 34,
-   "baked": 25
+   "baked": 27
   },
   {
    "id": "mind-map",
@@ -90,7 +90,7 @@
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 28
+   "baked": 29
   },
   {
    "id": "matrix",
@@ -120,13 +120,13 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 14
+   "baked": 15
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 46
+   "baked": 49
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 47
+   "baked": 51
   }
  ],
  "total": 1073,
- "baked": 424,
+ "baked": 432,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1555,7 +1555,16 @@
     "chart"
    ],
    "description": "An individuals control chart in a shallow front-on projection. The process measure runs as an extruded ribbon through every sample in order on a value scale read at its front face. Three translucent shelves stand out from a back wall at the derived center line and upper and lower control limits, and the ribbon passes through them with true occlusion. The wall is banded into zones A, B and C at one, two and three sigma either side of the mean. Points that make a Western Electric signal carry beads, grouped by a bracket and a short rule label above or below the chart.",
-   "usageNote": "Use for a process measure sampled in time order where the question is whether it is stable: call handle time per day, fill weight per batch, order cycle time per week, defect rate per shift, server latency per hour. Limits and zones are derived from the data with the moving-range estimate, and signals follow the four Western Electric rules. Needs 16 to 30 samples of one measure. Not for several series, specification limits or targets, counts that need p or c charts, or data without a time order."
+   "usageNote": "Use for a process measure sampled in time order where the question is whether it is stable: call handle time per day, fill weight per batch, order cycle time per week, defect rate per shift, server latency per hour. Limits and zones are derived from the data with the moving-range estimate, and signals follow the four Western Electric rules. Needs 16 to 30 samples of one measure. Not for several series, specification limits or targets, counts that need p or c charts, or data without a time order.",
+   "width": 922,
+   "height": 561,
+   "bytes": 146905,
+   "sha256": "cfe873de47de4fd0715875f0544e12bc1f382408d4d6edfdf57ed7f325a83668",
+   "thumbWidth": 1200,
+   "thumbHeight": 730,
+   "svg": "svg/chart-control-limit-shelves-ribbon.svg",
+   "thumb": "thumbs/chart-control-limit-shelves-ribbon.webp",
+   "reviewed": true
   },
   {
    "id": "chart-cost-curve-variable-width-ascending-bars",
@@ -1602,7 +1611,16 @@
     "stats"
    ],
    "description": "Three to five 3D cylindrical glass-cased battery cells standing on a shared calibrated 0–100% vertical percentage scale. Each cell features metallic top and bottom caps, a positive terminal nub, etched quarter-scale glass graduations, an exact-height cylindrical charge column read at its lit elliptical meniscus center, a bold percentage readout above, and a caption card below.",
-   "usageNote": "Suits comparing 3–5 percentage readiness, capacity, completion, or charge metrics on a shared 0–100% scale: infrastructure readiness across regions, team capacity utilization, project completion milestones, system resilience scores, or battery/storage reserves. Percentages are supplied on a 0–100 scale (50 means 50%) and read at the center of each column's top ellipse; 0% renders a flat datum ring. Not for values outside 0–100%, multi-series breakdowns, or parts of a single whole."
+   "usageNote": "Suits comparing 3–5 percentage readiness, capacity, completion, or charge metrics on a shared 0–100% scale: infrastructure readiness across regions, team capacity utilization, project completion milestones, system resilience scores, or battery/storage reserves. Percentages are supplied on a 0–100 scale (50 means 50%) and read at the center of each column's top ellipse; 0% renders a flat datum ring. Not for values outside 0–100%, multi-series breakdowns, or parts of a single whole.",
+   "width": 792,
+   "height": 515,
+   "bytes": 60845,
+   "sha256": "2310a086dc6397dc2570b2df83cb7c91b45e8939d89673cfef0e0314141f49e2",
+   "thumbWidth": 1200,
+   "thumbHeight": 780,
+   "svg": "svg/chart-cylindrical-battery-levels.svg",
+   "thumb": "thumbs/chart-cylindrical-battery-levels.webp",
+   "reviewed": true
   },
   {
    "id": "chart-dendrogram-cluster-heat",
@@ -1612,7 +1630,16 @@
     "tree"
    ],
    "description": "A hierarchical clustering drawn as a dendrogram that grows from a root on the left to four to twelve leaves on the right, each join a rounded bracket placed at its exact distance on a shared axis that reads zero at the leaves. A shaded band marks the distance interval in which one cut gives the supplied groups; inside it the group stems change from the neutral upper tree to each group's color. Each group sits on a tinted band that runs from the cut through its leaf names and an optional strip of one to four value cells per leaf, shaded within each column, and ends at a bracket carrying the group name.",
-   "usageNote": "Use for the result of a hierarchical cluster analysis: customer or market segments grouped by behavior, products grouped by co-purchase similarity, survey respondents or features grouped by response profile, stores or regions grouped by performance. Join distances come from the analysis and never decrease toward the root, and the groups are what one cut through the tree gives. Not for org charts, decision trees, category taxonomies without join distances, or groups chosen by hand."
+   "usageNote": "Use for the result of a hierarchical cluster analysis: customer or market segments grouped by behavior, products grouped by co-purchase similarity, survey respondents or features grouped by response profile, stores or regions grouped by performance. Join distances come from the analysis and never decrease toward the root, and the groups are what one cut through the tree gives. Not for org charts, decision trees, category taxonomies without join distances, or groups chosen by hand.",
+   "width": 912,
+   "height": 647,
+   "bytes": 69934,
+   "sha256": "871d69e971c5edc68412753220960c9038c29726cee7d9a0121eb8b17fa4c3cb",
+   "thumbWidth": 1200,
+   "thumbHeight": 851,
+   "svg": "svg/chart-dendrogram-cluster-heat.svg",
+   "thumb": "thumbs/chart-dendrogram-cluster-heat.webp",
+   "reviewed": true
   },
   {
    "id": "chart-dimensional-total-branch-selected-subdivision",
@@ -6258,7 +6285,16 @@
     "tree"
    ],
    "description": "Reports trace through explicitly supplied reuses to their original artifacts. A single source sheet collects all reports that ultimately draw on the same root.",
-   "usageNote": "Use for market reports, incident narratives or feedback summaries with a complete single-parent provenance chain for each item. Distinct roots are documented artifacts."
+   "usageNote": "Use for market reports, incident narratives or feedback summaries with a complete single-parent provenance chain for each item. Distinct roots are documented artifacts.",
+   "width": 672,
+   "height": 741,
+   "bytes": 58581,
+   "sha256": "a43647fc32d0c821eeb93e7c12c4140bff0616c3b0697320c204db2ae95d5ae2",
+   "thumbWidth": 1200,
+   "thumbHeight": 1323,
+   "svg": "svg/framework-evidence-source-folds.svg",
+   "thumb": "thumbs/framework-evidence-source-folds.webp",
+   "reviewed": true
   },
   {
    "id": "framework-exploded-die-faces",
@@ -6306,7 +6342,16 @@
     "layers"
    ],
    "description": "A symmetric row of 3 or 5 tall 3D folded prism monoliths peaking at the center, where each monolith creases outward along its horizontal midline into a lit upper sloped face with a circular index badge, a shaded lower sloped face, and a deep 1-point perspective inner side wall tucking behind its taller neighbor, paired with left, right, and lower detail cards.",
-   "usageNote": "Suits symmetric 3- or 5-pillar strategic frameworks, core-and-wing architectures, or balanced capability models where one central anchor pillar is flanked by supporting domains, such as security pillars, operating principles, platform foundations, or brand architecture. Supports optional numeric values to scale monolith heights proportionally; otherwise heights are schematic."
+   "usageNote": "Suits symmetric 3- or 5-pillar strategic frameworks, core-and-wing architectures, or balanced capability models where one central anchor pillar is flanked by supporting domains, such as security pillars, operating principles, platform foundations, or brand architecture. Supports optional numeric values to scale monolith heights proportionally; otherwise heights are schematic.",
+   "width": 872,
+   "height": 533,
+   "bytes": 59721,
+   "sha256": "4411c8ebfbb99c83b2120af1dfcd4d42694bab2e50512317e06d2db940e7ce98",
+   "thumbWidth": 1200,
+   "thumbHeight": 734,
+   "svg": "svg/framework-faceted-monolith-row.svg",
+   "thumb": "thumbs/framework-faceted-monolith-row.webp",
+   "reviewed": true
   },
   {
    "id": "framework-five-point-direction-owned-action-fields",
@@ -6315,7 +6360,16 @@
     "framework"
    ],
    "description": "Five integrated pointed fields surround a common review center and retain fixed less/more/start/keep/stop roles.",
-   "usageNote": "For project retrospectives, service reviews or personal working practices. Each field names a proposed action in a fixed role, without implying priority, measured performance or completion."
+   "usageNote": "For project retrospectives, service reviews or personal working practices. Each field names a proposed action in a fixed role, without implying priority, measured performance or completion.",
+   "width": 624,
+   "height": 670,
+   "bytes": 50777,
+   "sha256": "94660140966d5d5709a56d9f561137c635c9da21ef097ea7283bba3f9a2636ab",
+   "thumbWidth": 1200,
+   "thumbHeight": 1288,
+   "svg": "svg/framework-five-point-direction-owned-action-fields.svg",
+   "thumb": "thumbs/framework-five-point-direction-owned-action-fields.webp",
+   "reviewed": true
   },
   {
    "id": "framework-folded-paper-diamond",
@@ -6325,7 +6379,16 @@
     "process"
    ],
    "description": "A four-part rounded diamond formed by two cylindrically shaded folded-paper vertical flaps wrapping over a recessed central window and two shaded side wings, with numbered circular medallions on each face, precision leaders, and four paired flanking callout blocks.",
-   "usageNote": "Suits four-pillar frameworks, operating models, balanced strategic lenses, or four-part core models around a shared center, such as product operating models, cloud governance pillars, customer lifecycle models, or capability frameworks. Not for variable-count lists, branching workflows, or quantitative comparisons."
+   "usageNote": "Suits four-pillar frameworks, operating models, balanced strategic lenses, or four-part core models around a shared center, such as product operating models, cloud governance pillars, customer lifecycle models, or capability frameworks. Not for variable-count lists, branching workflows, or quantitative comparisons.",
+   "width": 936,
+   "height": 473,
+   "bytes": 60521,
+   "sha256": "06d9b337015f15b949a0e219b5abc9387c762a17ce05d0273287c0c8448ccbef",
+   "thumbWidth": 1200,
+   "thumbHeight": 606,
+   "svg": "svg/framework-folded-paper-diamond.svg",
+   "thumb": "thumbs/framework-folded-paper-diamond.webp",
+   "reviewed": true
   },
   {
    "id": "framework-force-field-opposed-tapered-arrows",
@@ -10675,7 +10738,16 @@
     "comparison"
    ],
    "description": "Applied loads sit at supplied positions on one platform. Their resultant and the two idealized support reactions reconcile against the same geometry.",
-   "usageNote": "Use for an illustrative two-support model of a shelf, fixture, or loading platform with explicitly supplied vertical loads and positions. Mechanical dimensions use one position unit and all loads share one force unit."
+   "usageNote": "Use for an illustrative two-support model of a shelf, fixture, or loading platform with explicitly supplied vertical loads and positions. Mechanical dimensions use one position unit and all loads share one force unit.",
+   "width": 794,
+   "height": 547,
+   "bytes": 65156,
+   "sha256": "334a9ce562fa5ea0d99c3e32778db16b686eec6101770b43c192a7a045b263b1",
+   "thumbWidth": 1200,
+   "thumbHeight": 827,
+   "svg": "svg/plan-two-support-load-reactions.svg",
+   "thumb": "thumbs/plan-two-support-load-reactions.webp",
+   "reviewed": true
   },
   {
    "id": "plan-wound-roll-stock",

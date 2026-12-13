@@ -1,0 +1,37 @@
+{
+ "id": "chart-dendrogram-cluster-heat",
+ "title": "Chart · horizontal dendrogram · bracket links at exact join distances on a reversed axis · shaded gap band where one cut makes the groups · cluster bands colored per group · optional value cells per leaf · group brackets",
+ "description": "A hierarchical clustering drawn as a dendrogram that grows from a root on the left to four to twelve leaves on the right, each join a rounded bracket placed at its exact distance on a shared axis that reads zero at the leaves. A shaded band marks the distance interval in which one cut gives the supplied groups; inside it the group stems change from the neutral upper tree to each group's color. Each group sits on a tinted band that runs from the cut through its leaf names and an optional strip of one to four value cells per leaf, shaded within each column, and ends at a bracket carrying the group name.",
+ "usageNote": "Use for the result of a hierarchical cluster analysis: customer or market segments grouped by behavior, products grouped by co-purchase similarity, survey respondents or features grouped by response profile, stores or regions grouped by performance. Join distances come from the analysis and never decrease toward the root, and the groups are what one cut through the tree gives. Not for org charts, decision trees, category taxonomies without join distances, or groups chosen by hand.",
+ "categories": [
+  "chart",
+  "tree"
+ ],
+ "width": 912,
+ "height": 647,
+ "bytes": 69934,
+ "sha256": "871d69e971c5edc68412753220960c9038c29726cee7d9a0121eb8b17fa4c3cb",
+ "thumbWidth": 1200,
+ "thumbHeight": 851,
+ "upstream": {
+  "sha256": "647fa62f41ce04303b3a405d65bebd41c26948cca0e472971e292189583ba259",
+  "bytes": 42808,
+  "renderedAt": "2026-12-12T22:22:09.014Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:41:35.764Z",
+  "summary": "Subtitle now opens with Example instead of Illustrative, and the Morning ritual label moved to the accent-family #1e40af; greys landed on zinc and the audit stays clean.",
+  "changes": {
+   "textLines": 1,
+   "colors": 21
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 317691,
+   "docxBytes": 229098,
+   "at": "2026-12-13T15:38:58.411Z"
+  }
+ }
+}
