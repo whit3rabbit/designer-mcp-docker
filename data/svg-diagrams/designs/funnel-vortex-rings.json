@@ -1,0 +1,37 @@
+{
+ "id": "funnel-vortex-rings",
+ "title": "Funnel · nested 3D vortex rings · curved feed arrows · alternating callout cards",
+ "description": "Three to six vertically nested 3D flared funnel cups tapering into a central vortex column, with curved top input arrows entering the opening bowl, an exit arrow to an outcome badge, and alternating left/right callout cards linked to each tier.",
+ "usageNote": "Use for a three-to-six stage filtering, qualification, decision, or conversion funnel where multiple inputs converge through progressively narrower stages to a single outcome. Not for branching workflows, parallel tracks, or multi-series charts.",
+ "categories": [
+  "funnel",
+  "process"
+ ],
+ "width": 840,
+ "height": 543,
+ "bytes": 63968,
+ "sha256": "188f01a863814463b22c0c352b4a99ed2d7fabe3bf341754484a885a7ade0523",
+ "thumbWidth": 1200,
+ "thumbHeight": 776,
+ "upstream": {
+  "sha256": "483cd82e00c7fbeb5c1408414e94ee4abca7a87c3690f387cf04d4dc320e2b65",
+  "bytes": 33037,
+  "renderedAt": "2026-12-13T00:56:14.654Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:34:28.823Z",
+  "summary": "Marked the subtitle as example data, made stage 01 read Leads captured in line with the other stage titles, and darkened the two failing text colours for contrast",
+  "changes": {
+   "textLines": 3,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 364007,
+   "docxBytes": 304747,
+   "at": "2026-12-13T15:30:16.331Z"
+  }
+ }
+}

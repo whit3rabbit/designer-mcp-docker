@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 67
+   "baked": 70
   },
   {
    "id": "table",
@@ -24,25 +24,25 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 42
+   "baked": 43
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 29
+   "baked": 30
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 44
+   "baked": 46
   },
   {
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 28
+   "baked": 30
   },
   {
    "id": "cycle",
@@ -60,7 +60,7 @@
    "id": "architecture",
    "title": "Architecture",
    "total": 40,
-   "baked": 31
+   "baked": 32
   },
   {
    "id": "org-chart",
@@ -114,19 +114,19 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 25
+   "baked": 27
   },
   {
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 12
+   "baked": 13
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 43
+   "baked": 44
   },
   {
    "id": "map",
@@ -156,17 +156,17 @@
    "id": "anatomy",
    "title": "Anatomy",
    "total": 11,
-   "baked": 4
+   "baked": 6
   },
   {
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 44
+   "baked": 46
   }
  ],
  "total": 1073,
- "baked": 404,
+ "baked": 413,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1537,7 +1537,16 @@
     "stats"
    ],
    "description": "A container ship in parallel projection, its hull lofted from a raked bow to a transom stern with a waterline band, a forecastle and mast at the bow, and a stepped superstructure with bridge wings and funnel at the stern. The deck carries one hatch cover per bay; each bay holds twelve slots, three rows across and four tiers high. One container per supplied unit is stowed in category order bay by bay from the bridge, each bay filled from the bottom tier up, and every slot of the capacity left unused stands as a dashed open frame, so the loaded share and the empty room read along the ship. A key below gives each category's count, the unused slots, and the loaded total against capacity.",
-   "usageNote": "Use to show how one fixed capacity counted in whole units is taken up by categories, with the room still free: developer-weeks of a quarter by kind of work, seats of a programme by cohort, warehouse pallet positions by client, ad slots sold by advertiser, hospital beds by ward. Needs two to five categories with supplied whole counts and a supplied whole capacity of 24 to 96 units, at least as large as their total. Not for amounts that are not whole units, loads above capacity, comparisons of several capacities, or trends over time."
+   "usageNote": "Use to show how one fixed capacity counted in whole units is taken up by categories, with the room still free: developer-weeks of a quarter by kind of work, seats of a programme by cohort, warehouse pallet positions by client, ad slots sold by advertiser, hospital beds by ward. Needs two to five categories with supplied whole counts and a supplied whole capacity of 24 to 96 units, at least as large as their total. Not for amounts that are not whole units, loads above capacity, comparisons of several capacities, or trends over time.",
+   "width": 752,
+   "height": 573,
+   "bytes": 176353,
+   "sha256": "ad5eb0c6e0ff67412a3cb36afe49635ca8d2ddc3acd297c9c38dfe6b1cdcf464",
+   "thumbWidth": 1200,
+   "thumbHeight": 915,
+   "svg": "svg/chart-container-ship-loaded-bays.svg",
+   "thumb": "thumbs/chart-container-ship-loaded-bays.webp",
+   "reviewed": true
   },
   {
    "id": "chart-control-limit-shelves-ribbon",
@@ -6212,7 +6221,16 @@
     "hub-and-spoke"
    ],
    "description": "A concentric dual-wing bowtie built on one shared center: a dark central core medallion framed by upper and lower neutral context arcs, mirrored left and right inner wedges, and flared outer wing branches with sculpted rounded outer corners separated by constant-width gutters.",
-   "usageNote": "Suits symmetric cause-and-effect, input-to-outcome, risk-and-mitigation, or dual-sided operating frameworks centered on one focal event or core capability, framed by two overarching context bands (governance and telemetry, strategy and culture): bowtie risk models, migration cutovers, value-chain transformations, and dual-sided product engines. Not for sequential timelines, hierarchies, or quantitative proportions."
+   "usageNote": "Suits symmetric cause-and-effect, input-to-outcome, risk-and-mitigation, or dual-sided operating frameworks centered on one focal event or core capability, framed by two overarching context bands (governance and telemetry, strategy and culture): bowtie risk models, migration cutovers, value-chain transformations, and dual-sided product engines. Not for sequential timelines, hierarchies, or quantitative proportions.",
+   "width": 760,
+   "height": 571,
+   "bytes": 54642,
+   "sha256": "f89a1e24ec0e16b5af2b186747fbba47062b1fa8f53da1fb172b1715137e033d",
+   "thumbWidth": 1200,
+   "thumbHeight": 901,
+   "svg": "svg/framework-dual-wing-bowtie.svg",
+   "thumb": "thumbs/framework-dual-wing-bowtie.webp",
+   "reviewed": true
   },
   {
    "id": "framework-evidence-source-folds",
@@ -6242,7 +6260,16 @@
     "hub-and-spoke"
    ],
    "description": "A round brilliant-cut gem in true projection, seen from the front and slightly above: an octagonal table ringed by star facets holds the core's title and question, kite and upper girdle facets fall to a lit girdle line, and pavilion main and lower girdle facets converge to the culet over a soft floor shadow. Every visible facet is shaded by its own face normal under one light. Four to six elements each own one crown or pavilion facet group in its own color, with a marker and leader to its title and guiding question in columns alternating left and right of the gem.",
-   "usageNote": "Use for one central idea served by four to six elements: strategy models, value propositions, brand and positioning models, operating models, product or team principles. Not for sequences, hierarchies, quantities or more than six elements."
+   "usageNote": "Use for one central idea served by four to six elements: strategy models, value propositions, brand and positioning models, operating models, product or team principles. Not for sequences, hierarchies, quantities or more than six elements.",
+   "width": 1034,
+   "height": 487,
+   "bytes": 85412,
+   "sha256": "011d1b9fe5951f62a3ec30fb1c81766ffb9f076b6e9803f51588005fa58e13b5",
+   "thumbWidth": 1200,
+   "thumbHeight": 565,
+   "svg": "svg/framework-faceted-gem-strategy.svg",
+   "thumb": "thumbs/framework-faceted-gem-strategy.webp",
+   "reviewed": true
   },
   {
    "id": "framework-faceted-monolith-row",
@@ -7350,7 +7377,16 @@
     "process"
    ],
    "description": "A hollow surface of revolution lies along the horizontal axis: a flared cone narrows from an open left mouth, whose darker interior shows, into a throat clamped by a projected core collar carrying the core's title and description, then widens to a right mouth. Each mouth is exactly as tall as its side's lanes and the throat one lane; straight lead lines run from right-aligned input labels into the left mouth and from the right lip out to left-aligned output labels.",
-   "usageNote": "Use for many inputs converging through one shared core and fanning out to many outputs: data sources, a platform and its uses; intake channels, one service desk and its services; suppliers, one plant and its markets. Two to six items per side; mouth height counts the items exactly, and flow is collective with no input-to-output pairing. Not for ordered stages, conversion counts, quantities per item or several cores."
+   "usageNote": "Use for many inputs converging through one shared core and fanning out to many outputs: data sources, a platform and its uses; intake channels, one service desk and its services; suppliers, one plant and its markets. Two to six items per side; mouth height counts the items exactly, and flow is collective with no input-to-output pairing. Not for ordered stages, conversion counts, quantities per item or several cores.",
+   "width": 1072,
+   "height": 523,
+   "bytes": 122416,
+   "sha256": "a7b1086edf824a4a294c1caad7dec6c258b5b9f750ea651c68fc8f7b2e56f88f",
+   "thumbWidth": 1200,
+   "thumbHeight": 585,
+   "svg": "svg/funnel-hourglass-tube-core.svg",
+   "thumb": "thumbs/funnel-hourglass-tube-core.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-illustrated-hopper-screen-trays",
@@ -7696,7 +7732,16 @@
     "process"
    ],
    "description": "Three to six vertically nested 3D flared funnel cups tapering into a central vortex column, with curved top input arrows entering the opening bowl, an exit arrow to an outcome badge, and alternating left/right callout cards linked to each tier.",
-   "usageNote": "Use for a three-to-six stage filtering, qualification, decision, or conversion funnel where multiple inputs converge through progressively narrower stages to a single outcome. Not for branching workflows, parallel tracks, or multi-series charts."
+   "usageNote": "Use for a three-to-six stage filtering, qualification, decision, or conversion funnel where multiple inputs converge through progressively narrower stages to a single outcome. Not for branching workflows, parallel tracks, or multi-series charts.",
+   "width": 840,
+   "height": 543,
+   "bytes": 63968,
+   "sha256": "188f01a863814463b22c0c352b4a99ed2d7fabe3bf341754484a885a7ade0523",
+   "thumbWidth": 1200,
+   "thumbHeight": 776,
+   "svg": "svg/funnel-vortex-rings.svg",
+   "thumb": "thumbs/funnel-vortex-rings.webp",
+   "reviewed": true
   },
   {
    "id": "gantt-cutoff-flags",
@@ -10408,7 +10453,16 @@
     "anatomy"
    ],
    "description": "The same tray moves from fully stowed to its requested extension. A fixed clearance plane cuts through exactly the portion of the requested drawer that would overrun.",
-   "usageNote": "Use for sliding drawers, equipment trays or pull-out storage on a straight track in a nominal geometry study."
+   "usageNote": "Use for sliding drawers, equipment trays or pull-out storage on a straight track in a nominal geometry study.",
+   "width": 574,
+   "height": 775,
+   "bytes": 84285,
+   "sha256": "a19be4b98d1c390a6f8445ef009787511bbe620e983691b6f0e86918733eaa2c",
+   "thumbWidth": 1200,
+   "thumbHeight": 1620,
+   "svg": "svg/plan-drawer-extension-clearance.svg",
+   "thumb": "thumbs/plan-drawer-extension-clearance.webp",
+   "reviewed": true
   },
   {
    "id": "plan-equipment-service-zones",
@@ -10437,7 +10491,16 @@
     "anatomy"
    ],
    "description": "Two transparent sections show the same cylindrical tank at two measured liquid heights. The circular segment makes the difference between height fraction and volume fraction visible.",
-   "usageNote": "Use for illustrative water, liquid ingredient, or generic process tank inventory in a level, flat-ended horizontal cylinder."
+   "usageNote": "Use for illustrative water, liquid ingredient, or generic process tank inventory in a level, flat-ended horizontal cylinder.",
+   "width": 772,
+   "height": 577,
+   "bytes": 51422,
+   "sha256": "328df1ea8cbbcc35067b1334fc13658968e9255ad5b23782d1a6cf324677c401",
+   "thumbWidth": 1200,
+   "thumbHeight": 897,
+   "svg": "svg/plan-horizontal-tank-fill.svg",
+   "thumb": "thumbs/plan-horizontal-tank-fill.webp",
+   "reviewed": true
   },
   {
    "id": "plan-isometric-cutaway-rooms-shared-wall-door-openings",
@@ -10465,7 +10528,16 @@
     "comparison"
    ],
    "description": "Matched isometric floor plates compare the same room with a partition and with the full width open. Each seat corresponds to a drawn chair.",
-   "usageNote": "Use for a meeting room, training space, or event setup with two provided furniture plans. Both plans share an exact footprint. Seat totals describe the drawn furniture arrangement."
+   "usageNote": "Use for a meeting room, training space, or event setup with two provided furniture plans. Both plans share an exact footprint. Seat totals describe the drawn furniture arrangement.",
+   "width": 776,
+   "height": 479,
+   "bytes": 111587,
+   "sha256": "621db12f690f221a5b28a214d032415a29add722b657aad39d15277b0ff4abd0",
+   "thumbWidth": 1200,
+   "thumbHeight": 741,
+   "svg": "svg/plan-partitioned-meeting-room-pair.svg",
+   "thumb": "thumbs/plan-partitioned-meeting-room-pair.webp",
+   "reviewed": true
   },
   {
    "id": "plan-platform-load-center",
@@ -13961,7 +14033,16 @@
     "roadmap"
    ],
    "description": "A horizontal line ending in an arrow, with milestone cards alternating above and below it; each card has an icon badge on its top edge, a title, and a description, joined to its marker by a dashed connector, with an optional date by the marker.",
-   "usageNote": "Use for three to eight milestones or phases in time order, such as a project rollout, a product launch, a company history, an incident timeline, or a quarterly roadmap, with or without dates. Not for comparisons, hierarchies, cycles that repeat, or items with no order in time."
+   "usageNote": "Use for three to eight milestones or phases in time order, such as a project rollout, a product launch, a company history, an incident timeline, or a quarterly roadmap, with or without dates. Not for comparisons, hierarchies, cycles that repeat, or items with no order in time.",
+   "width": 809,
+   "height": 473,
+   "bytes": 57458,
+   "sha256": "8cd0b06b4a76f1188dc3202bfab490bfe9f35831de94cb081cbeaebb7ce4ac9d",
+   "thumbWidth": 1200,
+   "thumbHeight": 702,
+   "svg": "svg/timeline-zigzag-icon-cards.svg",
+   "thumb": "thumbs/timeline-zigzag-icon-cards.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-zigzag-milestone-cones",
