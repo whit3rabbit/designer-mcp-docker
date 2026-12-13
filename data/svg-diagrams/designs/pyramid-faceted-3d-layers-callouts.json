@@ -1,0 +1,37 @@
+{
+ "id": "pyramid-faceted-3d-layers-callouts",
+ "title": "Strategic pyramid · 3D faceted stacked tiers · slope-anchored leaders · numbered detail cards",
+ "description": "A stacked 3D faceted pyramid of 4–6 tiers with true extruded depth, lit top ledges, shaded right flanks, inter-tier shadows, and centered icons and labels on each front face. Slope-anchored horizontal leaders connect each tier's right flank directly to an aligned numbered detail card on the right, with a schematic-shape note beneath the base.",
+ "usageNote": "Suits hierarchical models of 4–6 ordered layers from apex to foundation where each tier needs a short face label, an icon, and a paired title and description: corporate strategy pyramids, Maslow-style priority stacks, organizational maturity levels, security defense-in-depth layers, and brand architecture hierarchies. Taper and layer areas are schematic. Not for quantitative funnels or proportional area comparisons.",
+ "categories": [
+  "pyramid",
+  "framework"
+ ],
+ "width": 1054,
+ "height": 677,
+ "bytes": 61940,
+ "sha256": "c1b4ed4a61c5802b042af570a98d29711ff1e7fba7ef280e8bef2b352a05af42",
+ "thumbWidth": 1200,
+ "thumbHeight": 771,
+ "upstream": {
+  "sha256": "5245fb41a588bb6ec17ba3041e8b090cf7b9f27f35fb509f4e58a35b2e3ea356",
+  "bytes": 33218,
+  "renderedAt": "2026-12-13T01:09:16.061Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:22:45.947Z",
+  "summary": "Removed the parenthetical hedge from the heading, marked the subtitle as an example, aligned the Vision card heading to the accent blue palette, and darkened the Culture and Governance card headings to pass contrast.",
+  "changes": {
+   "textLines": 2,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 370373,
+   "docxBytes": 301673,
+   "at": "2026-12-13T22:21:09.875Z"
+  }
+ }
+}

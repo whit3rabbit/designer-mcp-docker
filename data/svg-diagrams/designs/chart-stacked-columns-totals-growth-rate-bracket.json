@@ -1,0 +1,36 @@
+{
+ "id": "chart-stacked-columns-totals-growth-rate-bracket",
+ "title": "Stacked columns · totals on top · growth-rate bracket · optional forecast span",
+ "description": "One to five series stacked into columns over three to ten evenly spaced periods, each column topped by its total, with a bracket from the first to the last column carrying the derived compound growth rate, an optional second bracket over a sub-range, lighter forecast columns, and each series' own growth rate in the legend.",
+ "usageNote": "Suits growth stories told in consulting and investor decks: market size by segment over years, revenue by product line, active users by region, cloud spend by category, installed capacity by technology. Needs one nonnegative amount per series and evenly spaced period (normally years) in one unit, with a positive first total. Not for shares of a whole (use a 100% chart), unevenly spaced dates, or series that do not add up to a meaningful total.",
+ "categories": [
+  "chart"
+ ],
+ "width": 907,
+ "height": 549,
+ "bytes": 59416,
+ "sha256": "d708b4e1311512f698d2ddd445ce571250e28cdd11d52b69473a67bbf89a5db6",
+ "thumbWidth": 1200,
+ "thumbHeight": 726,
+ "upstream": {
+  "sha256": "1cf10648c5cdc25f8dfa4a24abab4b3d3341d2cd000d43b6c3ebd285dba01793",
+  "bytes": 32301,
+  "renderedAt": "2026-12-13T00:46:28.654Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:24:24.373Z",
+  "summary": "Replaced illustrative and per-period boilerplate with plain example and annual growth wording, centered both bracket pill labels, and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 8,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 250694,
+   "docxBytes": 173034,
+   "at": "2026-12-13T22:21:51.414Z"
+  }
+ }
+}
