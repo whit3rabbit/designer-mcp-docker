@@ -26,6 +26,8 @@ It automatically checks:
 4. **Dependency, build & test hygiene:** Flags redundant multi-engine bloat (charts, toasts, icons, maps, tables, forms, state engines `redux`+`zustand`, DnD libs, or legacy `moment`/`jquery`/`date-fns`+`dayjs`), unused installed query libraries (`@tanstack/react-query`/`swr`), warns on direct `apexcharts`/`react-apexcharts`/`vue3-apexcharts` imports outside `<ChartWrapper>`/`<LiveChart>`, committed build outputs (`dist/`, `.next/`, `build/`), and verifies ESLint (`typescript-eslint` + `jsx-a11y`) + Playwright `axe-core` (`tests/a11y.spec.ts`) run cleanly.
 5. **Secret, XSS & Auth hygiene:** Flags suspected hardcoded API keys/tokens in `src/`, `NEXT_PUBLIC_`/`VITE_` leaks on server secret names (including `NEXT_PUBLIC_GEMINI_API_KEY` / `VITE_AI_API_KEY` — AI keys must stay server-only behind `/api/ai/*`), committed `.env` or `*.db`/`*.sqlite` files, `eval()`/`new Function()` calls, unsanitized HTML sinks (`dangerouslySetInnerHTML`/`v-html`/`[innerHTML]`, e.g., raw `marked` output in AI chat bubbles without `DOMPurify` or `streamdown`), `target="_blank"` without `rel="noopener"`, verifies `.env.example`, and checks `webp`/`avif` image optimization and server-first layout boundaries.
 
+On a Tailwind v4 stack, also run the [designer-tailwindcss](../../designer-tailwindcss/SKILL.md) linter (`lint.mjs --code src/ --strict`) for v3 leftovers, missing focus rings, and default-palette leakage, which this script does not check.
+
 ## Step 2: Complete the 18-Point WCAG 2.1 AA Checklist
 
 Review and fix any gaps across:

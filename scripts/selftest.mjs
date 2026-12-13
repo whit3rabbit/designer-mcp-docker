@@ -240,7 +240,18 @@ if (!existsSync(thumbsDir)) {
 
 // ------------------------------------------------------- 4. preview
 section("4. Preview server");
-const PORT = 8799;
+// Every spawned server gets a port from the OS. Fixed ports let a gallery
+// someone else left running answer the requests, so checks tested the wrong
+// server (and wrote test picks into that server's real picks file).
+const freePort = () => new Promise((res, rej) => {
+  const probe = http.createServer();
+  probe.once("error", rej);
+  probe.listen(0, "127.0.0.1", () => {
+    const { port } = probe.address();
+    probe.close(() => res(port));
+  });
+});
+const PORT = await freePort();
 const SELFTEST_PICKS_FILE = join(tmpdir(), `designer-selftest-picks-${process.pid}.json`);
 const preview = spawn("node", [join(HERE, "preview.mjs")], {
   env: {
@@ -259,6 +270,9 @@ let galleryTheme;
 
 await new Promise((r) => setTimeout(r, 2500));
 try {
+  // An exited preview (bind failure, crash) must fail here, not be masked by
+  // whatever else answers on the port.
+  if (preview.exitCode !== null) throw new Error(`preview.mjs exited with code ${preview.exitCode}`);
   const health = await fetch(`http://127.0.0.1:${PORT}/healthz`).then((r) => r.json());
   health.ok ? ok(`healthz reports ${health.styles} designs`) : bad("healthz not ok");
 
@@ -1524,7 +1538,7 @@ if (!existsSync(heroCatPath)) {
   }
 
   // -------------------------------------- gallery endpoints, section 4 idiom
-  const HERO_PORT = 8798;
+  const HERO_PORT = await freePort();
   const heroPreview = spawn("node", [join(HERE, "preview.mjs")], {
     env: {
       ...process.env,
@@ -1764,7 +1778,7 @@ if (!existsSync(mantineCatPath)) {
   }
 
   // -------------------------------------- gallery endpoints, section 4 idiom
-  const MANT_PORT = 8799;
+  const MANT_PORT = await freePort();
   const mantPreview = spawn("node", [join(HERE, "preview.mjs")], {
     env: {
       ...process.env,
@@ -1799,7 +1813,7 @@ if (!existsSync(mantineCatPath)) {
       ? ok("mantine gallery page renders")
       : bad("mantine gallery wrong");
 
-    const mantCompHtml = await fetch(`http://127.0.0.1:8799/mantine/component/article-card`).then((r) => r.text());
+    const mantCompHtml = await fetch(`http://127.0.0.1:${MANT_PORT}/mantine/component/article-card`).then((r) => r.text());
     mantCompHtml.includes("<h1>ArticleCard</h1>") && mantCompHtml.includes("mant-panel")
       ? ok("mantine component page renders (article-card)")
       : bad("mantine component page wrong");
@@ -1964,7 +1978,7 @@ if (!existsSync(daisyuiCatPath)) {
   }
 
   // -------------------------------------- gallery endpoints, section 4 idiom
-  const DAISY_PORT = 8801;
+  const DAISY_PORT = await freePort();
   const daisyPreview = spawn("node", [join(HERE, "preview.mjs")], {
     env: {
       ...process.env,
@@ -2181,7 +2195,7 @@ if (!existsSync(baseuiCatPath)) {
     : bad("baseui docs/components/dialog.md missing — re-run: npm run baseui");
 
   // -------------------------------------- gallery endpoints, section 4 idiom
-  const BASEUI_PORT = 8802;
+  const BASEUI_PORT = await freePort();
   const basePreview = spawn("node", [join(HERE, "preview.mjs")], {
     env: {
       ...process.env,
@@ -2451,7 +2465,7 @@ if (!existsSync(uikitsIndexPath)) {
     : bad(`github pins drifted: unpinned [${unpinned.map((k) => k.kit)}], bake differs from pin [${offPin.map((k) => k.kit)}]${fetcherUsesApi ? ", fetcher calls api.github.com" : ""}`);
 
   // -------------------------------------- gallery endpoints, section 4 idiom
-  const UIKITS_PORT = 8804;
+  const UIKITS_PORT = await freePort();
   const uikPreview = spawn("node", [join(HERE, "preview.mjs")], {
     env: {
       ...process.env,
@@ -2807,7 +2821,7 @@ if (!existsSync(rsCatalogPath)) {
     : bad(`catalog totals.withDesignMd (${rsCatalog.totals?.withDesignMd}) != sweep (${rsWithMd}) — re-run: npm run refero-styles`);
 
   // -------------------------------------- gallery endpoints, section 4 idiom
-  const RS_PORT = 8805;
+  const RS_PORT = await freePort();
   const rsPreview = spawn("node", [join(HERE, "preview.mjs")], {
     env: {
       ...process.env,
@@ -3576,12 +3590,12 @@ section("13. Offline install archives (skill zip, local marketplace)");
     bad(`package-skill.mjs failed: ${(packed.stderr || packed.stdout).slice(0, 200)}`);
   } else {
     const skillEntries = list("designer-mcp-skill.zip");
-    const skillTops = ["design-system", "designer-mcp", "designer-documents", "designer-dashboards"];
+    const skillTops = ["design-system", "designer-mcp", "designer-documents", "designer-dashboards", "designer-tailwindcss"];
     // The README's install command copies skills/. out of an extracted
     // copy; this keeps that command true to the real layout.
     skillTops.every((t) => skillEntries.includes(`skills/${t}/SKILL.md`)) &&
     !skillEntries.some((e) => /^[^/]+\/SKILL\.md$/.test(e))
-      ? ok("skill zip keeps the four skills under skills/ (matches the documented copy command)")
+      ? ok("skill zip keeps the five skills under skills/ (matches the documented copy command)")
       : bad("skill zip layout changed: update the README install command");
     const mEntries = list("designer-mcp-marketplace.zip");
     const mRequired = [
@@ -3595,7 +3609,7 @@ section("13. Offline install archives (skill zip, local marketplace)");
       ? ok(`marketplace zip is a local marketplace (${mEntries.length} entries, no nested zip)`)
       : bad(`marketplace zip is missing: ${mMissing.join(", ") || "(has a nested zip)"}`);
 
-    const SKILL_PORT = 8797;
+    const SKILL_PORT = await freePort();
     const gallery = spawn("node", [join(HERE, "preview.mjs")], {
       env: {
         ...process.env,
@@ -4129,7 +4143,7 @@ section("18. UI Catalogue Mobile & Apps sweep");
       ? ok(`all ${apps.length} app records and ${checkedBakedScreens} baked screen WebPs verified on disk`)
       : bad(`ui-catalogue app sweep found ${appProblems} problem(s) across ${checkedBakedScreens} baked screens`);
 
-    const UC_PORT = 18975;
+    const UC_PORT = await freePort();
     let ucPreviewErr = "";
     const ucPreview = spawn("node", [join(HERE, "preview.mjs")], {
       env: { ...process.env, PORT: String(UC_PORT), HOST: "127.0.0.1", DESIGN_CACHE_DIR: CACHE_DIR },

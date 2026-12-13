@@ -1,14 +1,15 @@
 # designer-mcp plugin
 
-`plugins/designer-mcp/` is a marketplace plugin with four skills. It carries
+`plugins/designer-mcp/` is a marketplace plugin with five skills. It carries
 the research-first design methodology (`design-system`, which bundles the
 `frontend-design` and `design-template-authoring` sub-skills), the offline
 catalog, its component-library guides, and MCP setup (`designer-mcp`, which
 bundles heroui and ui-sdk), the document toolchains (`designer-documents`,
-which bundles docx, pptx, xlsx, pdf, and pdf-reading), and the dashboard
-builder (`designer-dashboards`). The Docker
+which bundles docx, pptx, xlsx, pdf, and pdf-reading), the dashboard
+builder (`designer-dashboards`), and the Tailwind v4 class linter
+(`designer-tailwindcss`). The Docker
 image copies the whole directory into the image, and
-`scripts/package-skill.mjs` zips the four skills into the single
+`scripts/package-skill.mjs` zips the five skills into the single
 `designer-mcp-skill.zip` served at `/skill`, so treat every file as
 distributable: no secrets, no scratch material.
 
@@ -40,7 +41,7 @@ route by trigger descriptions. The top-level skills route by path otherwise.
   then `claude plugin install designer-mcp@designer-mcp-docker`. The
   marketplace command also takes a path, so a checkout can install itself:
   `claude plugin marketplace add /path/to/this-repo`.
-- **Codex and other harnesses.** The skills CLI discovers the four skills
+- **Codex and other harnesses.** The skills CLI discovers the five skills
   and asks which to install: `npx -y skills add whit3rabbit/designer-mcp-docker`.
   Add `--all` to install everything without prompts, or `-s <skill>` for
   one. This path copies the skill directories only, so the plugin-root
