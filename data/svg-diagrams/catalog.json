@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 62
+   "baked": 63
   },
   {
    "id": "roadmap",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 170
+   "baked": 171
   },
   {
    "id": "funnel",
@@ -96,7 +96,7 @@
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 34
+   "baked": 39
   },
   {
    "id": "swot",
@@ -120,13 +120,13 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 31
+   "baked": 33
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 154
+   "baked": 156
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 156
+   "baked": 161
   }
  ],
  "total": 1073,
- "baked": 765,
+ "baked": 773,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -3601,7 +3601,16 @@
     "stats"
    ],
    "description": "Compare 2–8 supplied actual amounts with corresponding targets on one common zero scale. Metrics have distinct labels up to 28 characters and finite nonnegative value and target. Optional beforeLabel and afterLabel up to 16 characters name actual and target; omit both for Actual and Target. Do not infer favorable outcomes from an increase.",
-   "usageNote": "Compare 2–8 supplied actual amounts with corresponding targets on one common zero scale. Metrics have distinct labels up to 28 characters and finite nonnegative value and target. Optional beforeLabel and afterLabel up to 16 characters name actual and target; omit both for Actual and Target. Do not infer favorable outcomes from an increase."
+   "usageNote": "Compare 2–8 supplied actual amounts with corresponding targets on one common zero scale. Metrics have distinct labels up to 28 characters and finite nonnegative value and target. Optional beforeLabel and afterLabel up to 16 characters name actual and target; omit both for Actual and Target. Do not infer favorable outcomes from an increase.",
+   "width": 675,
+   "height": 374,
+   "bytes": 50641,
+   "sha256": "8f44865eef22bf264d0433aaa51d31c8c2b1a488de6b81d8627412b6196bb8f1",
+   "thumbWidth": 1200,
+   "thumbHeight": 665,
+   "svg": "svg/chart-performance-target-actual.svg",
+   "thumb": "thumbs/chart-performance-target-actual.webp",
+   "reviewed": true
   },
   {
    "id": "chart-perspective-progress-lanes",
@@ -3649,7 +3658,16 @@
     "stats"
    ],
    "description": "A solid turf pitch runs left to right with its yard lines as one value scale, numbered on the pitch's front wall. Each supplied target revision stands as a goal frame with posts, crossbar and net at its target value; earlier revisions are ghosted and the latest is solid. Curved arrows above the goals hop from each target to the next with the derived change, and a ball sits on the pitch at the actual value, with the stretch between it and the current goal shaded. Dated labels with the target and reason, and the actual with its derived gap, sit in a row under the pitch.",
-   "usageNote": "Use for one measure whose target was revised two to six times while results came in: a sales quota raised mid-quarter, a project's scope rebaselined, a KPI definition tightened, a fundraising goal lifted after a match pledge. Positions along the pitch are exact values; the order of revisions is supplied. Not for several measures, mixed units, targets without an actual value, or a plain plan-versus-actual series over many periods (use a line chart)."
+   "usageNote": "Use for one measure whose target was revised two to six times while results came in: a sales quota raised mid-quarter, a project's scope rebaselined, a KPI definition tightened, a fundraising goal lifted after a match pledge. Positions along the pitch are exact values; the order of revisions is supplied. Not for several measures, mixed units, targets without an actual value, or a plain plan-versus-actual series over many periods (use a line chart).",
+   "width": 864,
+   "height": 435,
+   "bytes": 96234,
+   "sha256": "ed156972d42bfa6f897d40b9b23c35c0b3e925cea7f95fa4948d97ee53a2978e",
+   "thumbWidth": 1200,
+   "thumbHeight": 604,
+   "svg": "svg/chart-pitch-moving-goalposts-target-revisions.svg",
+   "thumb": "thumbs/chart-pitch-moving-goalposts-target-revisions.webp",
+   "reviewed": true
   },
   {
    "id": "chart-plan-actual-signed-variance-rows",
@@ -11728,7 +11746,16 @@
     "framework"
    ],
    "description": "A contribution grid and triangular response-pair roof share one exact set of response columns.",
-   "usageNote": "For customer needs and product features, event objectives and program choices, or workplace needs and site provisions. Shows supplied proposed relationships without scores, importance weights or inferred absences."
+   "usageNote": "For customer needs and product features, event objectives and program choices, or workplace needs and site provisions. Shows supplied proposed relationships without scores, importance weights or inferred absences.",
+   "width": 689,
+   "height": 583,
+   "bytes": 53028,
+   "sha256": "18bfe5c59a41abd3928126debf7619993fcceb804940a96ff8f6ec3a8cbaea39",
+   "thumbWidth": 1200,
+   "thumbHeight": 1016,
+   "svg": "svg/matrix-needs-response-correlations-roof.svg",
+   "thumb": "thumbs/matrix-needs-response-correlations-roof.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-nine-box-graded-cells-placed-entries",
@@ -11862,7 +11889,16 @@
     "framework"
    ],
    "description": "A 2×2 named-axis quadrant matrix with a central crosshair compass and directional X/Y axes (supporting reversed X for classic growth-share layouts). Each quadrant is a left-accented panel with a tinted header band, numbered badge, 2×2 position mini-locator, derived axis-coordinate subtitle, circular icon badge, summary description, and a row of accent-topped metric cells.",
-   "usageNote": "Suits four-quadrant strategic portfolios and classification frameworks where each quadrant is characterized by 2–3 shared attributes and a concise playbook: BCG growth-share matrices (with xReversed true), impact-effort prioritization, risk-urgency triage, and customer segmentation matrices. Axes are named ordinal dimensions; xReversed reverses the horizontal axis without altering quadrant semantics. Not for numeric scatter plots or multi-series charts."
+   "usageNote": "Suits four-quadrant strategic portfolios and classification frameworks where each quadrant is characterized by 2–3 shared attributes and a concise playbook: BCG growth-share matrices (with xReversed true), impact-effort prioritization, risk-urgency triage, and customer segmentation matrices. Axes are named ordinal dimensions; xReversed reverses the horizontal axis without altering quadrant semantics. Not for numeric scatter plots or multi-series charts.",
+   "width": 870,
+   "height": 601,
+   "bytes": 68982,
+   "sha256": "a202622618744fe7510e734c7e810c908a935cc0b9382b001dedaa5c17280bc1",
+   "thumbWidth": 1200,
+   "thumbHeight": 829,
+   "svg": "svg/matrix-quadrant-metric-cards-axes.svg",
+   "thumb": "thumbs/matrix-quadrant-metric-cards-axes.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-quadrant-tinted-cards-bullets",
@@ -11890,7 +11926,16 @@
     "framework"
    ],
    "description": "Four-quadrant 2×2 matrix drawn as a symmetric origami blossom: four lit quarter-circle core petals meeting at a central origin pin, each folding outward along both orthogonal axes into a pair of darker shaded quarter-circle trumpet wings with clipped crease shadows, centered core icons, and ring-anchored flanking callouts.",
-   "usageNote": "Suits four-part 2×2 strategic matrices, operating pillars, balanced scorecards, or four-domain frameworks where four equal-weight categories meet around one shared center. Not for quantitative scatter plots or more than four items."
+   "usageNote": "Suits four-part 2×2 strategic matrices, operating pillars, balanced scorecards, or four-domain frameworks where four equal-weight categories meet around one shared center. Not for quantitative scatter plots or more than four items.",
+   "width": 904,
+   "height": 463,
+   "bytes": 59034,
+   "sha256": "4ade44c78f5ef5a796c7b998859d6b88f4eccd62d9fcc1fe1a3e9021d8d1f8ed",
+   "thumbWidth": 1200,
+   "thumbHeight": 615,
+   "svg": "svg/matrix-quadrant-trumpet-petals.svg",
+   "thumb": "thumbs/matrix-quadrant-trumpet-petals.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-quartered-heart-quadrants",
@@ -11900,7 +11945,16 @@
     "framework"
    ],
    "description": "Four peer quadrants forming a sculpted dimensional heart split by crisp vertical and horizontal cross-channels: two rounded upper lobes and two tapered lower halves, each drawn with an extruded thickness skirt, directional chamfered bevel rim, pillowed volume face, and centered circular icon badge over a flat contact shadow beneath the tip. Right-aligned left callouts and left-aligned right callouts connect to the exact outer heart contour with markers and leaders.",
-   "usageNote": "Use for four equal pillars, core values, loyalty drivers, brand trust dimensions, product principles, or team commitments that together form the heart of an organization, product, or customer relationship. Quadrant areas are schematic and carry no numeric weight or axis coordinates. Not for quantitative shares, 2x2 axis-plotted scores, hierarchies, timelines, or processes with more or fewer than four parts."
+   "usageNote": "Use for four equal pillars, core values, loyalty drivers, brand trust dimensions, product principles, or team commitments that together form the heart of an organization, product, or customer relationship. Quadrant areas are schematic and carry no numeric weight or axis coordinates. Not for quantitative shares, 2x2 axis-plotted scores, hierarchies, timelines, or processes with more or fewer than four parts.",
+   "width": 888,
+   "height": 497,
+   "bytes": 69547,
+   "sha256": "e07afc97b4129a86e330d0d9254159654b4120df1c24298a9bf3a2b34d1b6ad3",
+   "thumbWidth": 1200,
+   "thumbHeight": 672,
+   "svg": "svg/matrix-quartered-heart-quadrants.svg",
+   "thumb": "thumbs/matrix-quartered-heart-quadrants.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-radial-tapered-spokes-current-target-level-cells",
@@ -11929,7 +11983,16 @@
     "framework"
    ],
    "description": "A 3×3 risk assessment rubric framed by directional top and left axis rails with ascending three-bar level meters, an origin escalation compass, nine semantic-tinted rating cells with response actions, and a bottom severity key.",
-   "usageNote": "Use for an executive 3×3 risk or severity rubric (such as probability vs impact, frequency vs consequence, or exposure vs criticality) where each of the nine cells carries both its supplied rating level and a concise response or governance action. Ratings are categorical and explicitly supplied per cell; never implies numeric scores. Not for plotting individual keyed risk entries or grids larger than 3×3."
+   "usageNote": "Use for an executive 3×3 risk or severity rubric (such as probability vs impact, frequency vs consequence, or exposure vs criticality) where each of the nine cells carries both its supplied rating level and a concise response or governance action. Ratings are categorical and explicitly supplied per cell; never implies numeric scores. Not for plotting individual keyed risk entries or grids larger than 3×3.",
+   "width": 852,
+   "height": 583,
+   "bytes": 64446,
+   "sha256": "eae77251d2a616e5a7f3289cbcad53405b8faa4a11e15cb0c1f81b3d69f9222c",
+   "thumbWidth": 1200,
+   "thumbHeight": 821,
+   "svg": "svg/matrix-risk-grid-signal-axes.svg",
+   "thumb": "thumbs/matrix-risk-grid-signal-axes.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-risk-likelihood-impact-graded-cells-keyed-risks",
@@ -16068,7 +16131,16 @@
     "timeline"
    ],
    "description": "Three to five stepped vertical ribbon pillars rising from a shared baseline and creasing sharply at 90 degrees into perspective-sheared pentagon arrow banners, each carrying an icon and baseline index on its vertical column, a concise description on its lit folded banner, and a staggered title badge beside its arrow tip.",
-   "usageNote": "Use for a three-to-five step cascading process, execution playbook, or phased rollout where stages step progressively downward from left to right. Not for branching workflows, cycles, or quantitative charts."
+   "usageNote": "Use for a three-to-five step cascading process, execution playbook, or phased rollout where stages step progressively downward from left to right. Not for branching workflows, cycles, or quantitative charts.",
+   "width": 740,
+   "height": 511,
+   "bytes": 55614,
+   "sha256": "2570986bfde4ad13801c29bfda910afdc2317d2ff8b2f68c0b5ad9fcb87c002d",
+   "thumbWidth": 1200,
+   "thumbHeight": 829,
+   "svg": "svg/steps-folded-pillar-banners.svg",
+   "thumb": "thumbs/steps-folded-pillar-banners.webp",
+   "reviewed": true
   },
   {
    "id": "steps-icon-cards-arrows-chips",

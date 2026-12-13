@@ -1,0 +1,37 @@
+{
+ "id": "matrix-quadrant-trumpet-petals",
+ "title": "Matrix · 2×2 quadrant trumpet petals · folded origami wings · flanking callouts",
+ "description": "Four-quadrant 2×2 matrix drawn as a symmetric origami blossom: four lit quarter-circle core petals meeting at a central origin pin, each folding outward along both orthogonal axes into a pair of darker shaded quarter-circle trumpet wings with clipped crease shadows, centered core icons, and ring-anchored flanking callouts.",
+ "usageNote": "Suits four-part 2×2 strategic matrices, operating pillars, balanced scorecards, or four-domain frameworks where four equal-weight categories meet around one shared center. Not for quantitative scatter plots or more than four items.",
+ "categories": [
+  "matrix",
+  "framework"
+ ],
+ "width": 904,
+ "height": 463,
+ "bytes": 59034,
+ "sha256": "4ade44c78f5ef5a796c7b998859d6b88f4eccd62d9fcc1fe1a3e9021d8d1f8ed",
+ "thumbWidth": 1200,
+ "thumbHeight": 615,
+ "upstream": {
+  "sha256": "c201f26aca5963d0dd86a6dcedc2eb8bd838bbf17b30c2855e38ae988f1bebc5",
+  "bytes": 28622,
+  "renderedAt": "2026-12-13T01:01:23.938Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:02:18.937Z",
+  "summary": "Removed parenthetical hedge from heading, framed subtitle as an example, moved quadrant 01 label text from #184099 to #1e40af, and aligned neutrals onto zinc.",
+  "changes": {
+   "textLines": 2,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 321366,
+   "docxBytes": 264951,
+   "at": "2026-12-13T22:01:37.991Z"
+  }
+ }
+}
