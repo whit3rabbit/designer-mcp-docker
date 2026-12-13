@@ -1,0 +1,37 @@
+{
+ "id": "chart-perspective-progress-lanes",
+ "title": "Chart · perspective progress lanes · shared horizon goal · scaled track beacons",
+ "description": "Four to six parallel 1-point perspective track lanes converging on a shared 100% horizon goal, with true projective distance gridlines, filled lane progress ribbons, perspective-scaled beacons with percentage labels, and aligned starting-block headers, icons, and descriptions.",
+ "usageNote": "Use for four to six parallel workstreams, initiatives, or readiness tracks with supplied 0–100% completion percentages converging toward one shared milestone or goal. Not for sequential step-by-step timelines, branching flows, or multi-series time charts.",
+ "categories": [
+  "chart",
+  "roadmap"
+ ],
+ "width": 966,
+ "height": 577,
+ "bytes": 64856,
+ "sha256": "e3e36a70fafed5a7a63255acdaeac9381f479fb310f84df5c62352ec08dd9fce",
+ "thumbWidth": 1200,
+ "thumbHeight": 717,
+ "upstream": {
+  "sha256": "38a18442811b41f9712dded4113e1a592f60b5db7bb65cb6eabb06766c38d2cb",
+  "bytes": 36373,
+  "renderedAt": "2026-12-13T00:45:37.341Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:58:07.106Z",
+  "summary": "Rewrote subtitle to start with Example and match workstreams terminology, rewrapped five workstream descriptions to eliminate orphaned words and split phrases, and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 15,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 338549,
+   "docxBytes": 275886,
+   "at": "2026-12-13T21:57:06.804Z"
+  }
+ }
+}

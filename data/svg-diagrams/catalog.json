@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 144
+   "baked": 145
   },
   {
    "id": "table",
@@ -30,13 +30,13 @@
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 48
+   "baked": 49
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 167
+   "baked": 170
   },
   {
    "id": "funnel",
@@ -84,19 +84,19 @@
    "id": "pyramid",
    "title": "Pyramid",
    "total": 36,
-   "baked": 23
+   "baked": 24
   },
   {
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 43
+   "baked": 45
   },
   {
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 33
+   "baked": 34
   },
   {
    "id": "swot",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 151
+   "baked": 154
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 154
+   "baked": 156
   }
  ],
  "total": 1073,
- "baked": 757,
+ "baked": 765,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -3403,7 +3403,16 @@
     "chart"
    ],
    "description": "A histogram of identical projected unit cubes in a shallow front-on view, one touching column per consecutive finish window on a shared date plinth, each holding exactly its runs divided by the cube value. Thin translucent gates stand across the axis at the end of the first windows whose cumulative runs reach 50%, 85% and 95%, each flagged with its share and date. The plinth's front face carries the dates, a row below gives the cumulative share at each date, and an optional committed date splits the cubes into on-time and late colors with a callout of its probability.",
-   "usageNote": "Use for any simulated or sampled finish date shown as a distribution with confidence dates: a backlog's delivery forecast, a construction phase's completion, a hiring plan's fill date, a migration cutover, launch readiness. Needs five to twelve consecutive equal windows with whole run counts that divide by one cube value. Not for unequal windows, raw run lists, continuous densities or several forecasts compared side by side."
+   "usageNote": "Use for any simulated or sampled finish date shown as a distribution with confidence dates: a backlog's delivery forecast, a construction phase's completion, a hiring plan's fill date, a migration cutover, launch readiness. Needs five to twelve consecutive equal windows with whole run counts that divide by one cube value. Not for unequal windows, raw run lists, continuous densities or several forecasts compared side by side.",
+   "width": 800,
+   "height": 939,
+   "bytes": 71867,
+   "sha256": "21fc8d26e7da3b5e66bc1f9340997d1ec315e8fb46122dc59f70b90915be663d",
+   "thumbWidth": 1200,
+   "thumbHeight": 1409,
+   "svg": "svg/chart-monte-carlo-unit-cube-gates.svg",
+   "thumb": "thumbs/chart-monte-carlo-unit-cube-gates.webp",
+   "reviewed": true
   },
   {
    "id": "chart-mountain-peaks-range",
@@ -3573,7 +3582,16 @@
     "comparison"
    ],
    "description": "Two quantile profiles hold the same rank axis. Five cross-profile bridges and an aligned signed strip show the size and direction of change at matched ranks.",
-   "usageNote": "Use for paired sample distributions of service time, order value, or observed scores. Each supplied sample group is measured on the same numeric basis."
+   "usageNote": "Use for paired sample distributions of service time, order value, or observed scores. Each supplied sample group is measured on the same numeric basis.",
+   "width": 806,
+   "height": 565,
+   "bytes": 57132,
+   "sha256": "74991431ac647a26f6f322c29825dafa1efbd9c9509f1d9edc77cfc9e84f0bde",
+   "thumbWidth": 1200,
+   "thumbHeight": 841,
+   "svg": "svg/chart-percentile-shift-bridge.svg",
+   "thumb": "thumbs/chart-percentile-shift-bridge.webp",
+   "reviewed": true
   },
   {
    "id": "chart-performance-target-actual",
@@ -3593,7 +3611,16 @@
     "roadmap"
    ],
    "description": "Four to six parallel 1-point perspective track lanes converging on a shared 100% horizon goal, with true projective distance gridlines, filled lane progress ribbons, perspective-scaled beacons with percentage labels, and aligned starting-block headers, icons, and descriptions.",
-   "usageNote": "Use for four to six parallel workstreams, initiatives, or readiness tracks with supplied 0–100% completion percentages converging toward one shared milestone or goal. Not for sequential step-by-step timelines, branching flows, or multi-series time charts."
+   "usageNote": "Use for four to six parallel workstreams, initiatives, or readiness tracks with supplied 0–100% completion percentages converging toward one shared milestone or goal. Not for sequential step-by-step timelines, branching flows, or multi-series time charts.",
+   "width": 966,
+   "height": 577,
+   "bytes": 64856,
+   "sha256": "e3e36a70fafed5a7a63255acdaeac9381f479fb310f84df5c62352ec08dd9fce",
+   "thumbWidth": 1200,
+   "thumbHeight": 717,
+   "svg": "svg/chart-perspective-progress-lanes.svg",
+   "thumb": "thumbs/chart-perspective-progress-lanes.webp",
+   "reviewed": true
   },
   {
    "id": "chart-pie-solid-slices-legend",
@@ -10553,7 +10580,16 @@
     "framework"
    ],
    "description": "A low-poly iceberg in facets of one hue, its tip above a calm waterline and its submerged mass cut into two to five bands that deepen in tone with depth. The tip and every band carry an icon badge, and each is labelled beside the berg, alternately right and left, with a leader from its edge to its title and description. Two keys on the waterline name what lies above and below it.",
-   "usageNote": "Use for one visible part resting on hidden layers: a symptom over its root causes, a product over the work behind it, behaviour over beliefs and values, a cost over its hidden drivers. The first layer is the tip; the rest run from just below the surface to the deepest. Band sizes and the berg's outline are schematic and carry no value. Not for quantities, processes, cycles or rankings by score."
+   "usageNote": "Use for one visible part resting on hidden layers: a symptom over its root causes, a product over the work behind it, behaviour over beliefs and values, a cost over its hidden drivers. The first layer is the tip; the rest run from just below the surface to the deepest. Band sizes and the berg's outline are schematic and carry no value. Not for quantities, processes, cycles or rankings by score.",
+   "width": 948,
+   "height": 681,
+   "bytes": 114724,
+   "sha256": "c57af9746ac2a37198727a1ad16e2c7ae454fc03c94a5d0de65885f3d8e7df5d",
+   "thumbWidth": 1200,
+   "thumbHeight": 862,
+   "svg": "svg/layers-iceberg-waterline-bands.svg",
+   "thumb": "thumbs/layers-iceberg-waterline-bands.webp",
+   "reviewed": true
   },
   {
    "id": "layers-isometric-fortress-moat-rings",
@@ -11655,7 +11691,16 @@
     "framework"
    ],
    "description": "A grid of four or five ordered, numbered level columns with optional descriptors over three to seven rows. Each row fills separated level steps up to its current level; an optional target level carries a ring marker, dashed planned steps, an arrow across the gap and a +N gap pill. A key names the current and target marks.",
-   "usageNote": "Use to show where several capabilities, teams or practices stand on one ordered maturity scale and how far each must go: digital or data maturity, security posture, sales enablement, process or skills readiness. Levels are ordered steps, not measured scores. Not for numeric KPIs against targets, for comparing options on criteria, or for timelines and roadmaps."
+   "usageNote": "Use to show where several capabilities, teams or practices stand on one ordered maturity scale and how far each must go: digital or data maturity, security posture, sales enablement, process or skills readiness. Levels are ordered steps, not measured scores. Not for numeric KPIs against targets, for comparing options on criteria, or for timelines and roadmaps.",
+   "width": 900,
+   "height": 573,
+   "bytes": 63740,
+   "sha256": "aee037a4b0bbd70cca285e153402de2ed91508072d16e12c30e591b39aeaac84",
+   "thumbWidth": 1200,
+   "thumbHeight": 764,
+   "svg": "svg/matrix-maturity-levels-capability-rows-current-target.svg",
+   "thumb": "thumbs/matrix-maturity-levels-capability-rows-current-target.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-movement-arrows-current-target-positions",
@@ -16032,7 +16077,16 @@
     "process"
    ],
    "description": "A horizontal sequence of icon cards joined by arrows, with measured titles and optional descriptions. Optional bottom pills visibly identify supplied owners or durations.",
-   "usageNote": "Use for three to five ordered process steps with hand-offs, such as approval, fulfillment, and request workflows. Optional metadata identifies either a supplied owner or a duration for every step. Not for parallel tracks, cycles, dated histories, or unordered lists."
+   "usageNote": "Use for three to five ordered process steps with hand-offs, such as approval, fulfillment, and request workflows. Optional metadata identifies either a supplied owner or a duration for every step. Not for parallel tracks, cycles, dated histories, or unordered lists.",
+   "width": 992,
+   "height": 276,
+   "bytes": 52649,
+   "sha256": "17a3c955e49ea6840c9c33da7006f9bb225cd20bbd5b6d2c540819816d8ce814",
+   "thumbWidth": 1200,
+   "thumbHeight": 334,
+   "svg": "svg/steps-icon-cards-arrows-chips.svg",
+   "thumb": "thumbs/steps-icon-cards-arrows-chips.webp",
+   "reviewed": true
   },
   {
    "id": "steps-isometric-block-staircase-owned-risers",
@@ -16071,7 +16125,16 @@
     "layers"
    ],
    "description": "A building section of three to six solid floor slabs stacked on a ground slab, seen corner-on so every front face runs straight across and faces the viewer. Each floor is reached by a projected ladder that stands on the floor below and rises through an opening near one end of the floor above, switching side from floor to floor. The height of the gap below each floor is its supplied effort on one shared scale, measured by a dimension line with its value, and the ground slab carries the scale key. Each floor's front face holds its numbered level name and description; an optional current level deepens its floor and carries a supplied caption.",
-   "usageNote": "Use for three to six levels climbed in order where the effort to reach each one is known in a common unit: career ladders with months at each grade, certification paths with study hours, maturity models with months of work per stage, training programs with course days. Supply a current level only when the request names one. Not for levels without a supplied effort, efforts that differ more than fourfold, branching paths, cycles or unordered categories."
+   "usageNote": "Use for three to six levels climbed in order where the effort to reach each one is known in a common unit: career ladders with months at each grade, certification paths with study hours, maturity models with months of work per stage, training programs with course days. Supply a current level only when the request names one. Not for levels without a supplied effort, efforts that differ more than fourfold, branching paths, cycles or unordered categories.",
+   "width": 684,
+   "height": 891,
+   "bytes": 159887,
+   "sha256": "56fd9f7ee04fcb0d5e88cde03a36ca07904ecc5257a3be4bf9a721a04092d9c2",
+   "thumbWidth": 1200,
+   "thumbHeight": 1563,
+   "svg": "svg/steps-isometric-floors-switchback-ladders.svg",
+   "thumb": "thumbs/steps-isometric-floors-switchback-ladders.webp",
+   "reviewed": true
   },
   {
    "id": "steps-isometric-key-teeth",
@@ -16101,7 +16164,16 @@
     "pyramid"
    ],
    "description": "Four solid isometric cuboid steps arranged in a compact 2×2 pinwheel grid, climbing counter-clockwise from front (01) to left (02), right (03), and back (04). Each colored block shares one slab thickness and rises one uniform step above the last over a quiet neutral architectural pedestal and a shared floor contact shadow. Zero-padded numerals lie flat on each top diamond face, and left and right callout columns pair a numbered pill, title, and description with horizontal leaders anchored by markers to each step's outer edge.",
-   "usageNote": "Use for exactly four progressive stages, maturity levels, or ordered phases that build upward: an enterprise AI or cloud rollout, a four-level security maturity model, a four-stage customer onboarding flow, or a four-tier capability progression. Equal step rises show order only, never duration, effort, or quantities. Not for fewer or more than four steps, cycles, branching paths, parallel tracks, or quantitative comparisons."
+   "usageNote": "Use for exactly four progressive stages, maturity levels, or ordered phases that build upward: an enterprise AI or cloud rollout, a four-level security maturity model, a four-stage customer onboarding flow, or a four-tier capability progression. Equal step rises show order only, never duration, effort, or quantities. Not for fewer or more than four steps, cycles, branching paths, parallel tracks, or quantitative comparisons.",
+   "width": 992,
+   "height": 509,
+   "bytes": 75374,
+   "sha256": "27e13bdd0591072318bd7bdd098f9c11f051ee87901d52dba64eb7fa687f8602",
+   "thumbWidth": 1200,
+   "thumbHeight": 616,
+   "svg": "svg/steps-isometric-pinwheel-cuboids.svg",
+   "thumb": "thumbs/steps-isometric-pinwheel-cuboids.webp",
+   "reviewed": true
   },
   {
    "id": "steps-isometric-stair-doors-open-status",

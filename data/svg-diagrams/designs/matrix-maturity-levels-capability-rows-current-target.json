@@ -1,0 +1,37 @@
+{
+ "id": "matrix-maturity-levels-capability-rows-current-target",
+ "title": "Maturity grid · numbered level columns · stepped capability rows · target markers and gap pills",
+ "description": "A grid of four or five ordered, numbered level columns with optional descriptors over three to seven rows. Each row fills separated level steps up to its current level; an optional target level carries a ring marker, dashed planned steps, an arrow across the gap and a +N gap pill. A key names the current and target marks.",
+ "usageNote": "Use to show where several capabilities, teams or practices stand on one ordered maturity scale and how far each must go: digital or data maturity, security posture, sales enablement, process or skills readiness. Levels are ordered steps, not measured scores. Not for numeric KPIs against targets, for comparing options on criteria, or for timelines and roadmaps.",
+ "categories": [
+  "matrix",
+  "framework"
+ ],
+ "width": 900,
+ "height": 573,
+ "bytes": 63740,
+ "sha256": "aee037a4b0bbd70cca285e153402de2ed91508072d16e12c30e591b39aeaac84",
+ "thumbWidth": 1200,
+ "thumbHeight": 764,
+ "upstream": {
+  "sha256": "522177431a34f7ec2b2d1ebafc0653cb33faabfb4becde6da01cbe6e3b4da57c",
+  "bytes": 32349,
+  "renderedAt": "2026-12-13T01:01:10.669Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:56:54.837Z",
+  "summary": "Balanced two-line level descriptors in columns 1 and 2, moved greys to the zinc ramp, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 3,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 258240,
+   "docxBytes": 196603,
+   "at": "2026-12-13T21:55:44.293Z"
+  }
+ }
+}

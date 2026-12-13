@@ -1,0 +1,37 @@
+{
+ "id": "steps-isometric-floors-switchback-ladders",
+ "title": "Steps · building section of projected floor slabs · ladders through floor openings switching side each level · gap heights to scale with dimension labels · named front faces · optional current level",
+ "description": "A building section of three to six solid floor slabs stacked on a ground slab, seen corner-on so every front face runs straight across and faces the viewer. Each floor is reached by a projected ladder that stands on the floor below and rises through an opening near one end of the floor above, switching side from floor to floor. The height of the gap below each floor is its supplied effort on one shared scale, measured by a dimension line with its value, and the ground slab carries the scale key. Each floor's front face holds its numbered level name and description; an optional current level deepens its floor and carries a supplied caption.",
+ "usageNote": "Use for three to six levels climbed in order where the effort to reach each one is known in a common unit: career ladders with months at each grade, certification paths with study hours, maturity models with months of work per stage, training programs with course days. Supply a current level only when the request names one. Not for levels without a supplied effort, efforts that differ more than fourfold, branching paths, cycles or unordered categories.",
+ "categories": [
+  "process",
+  "layers"
+ ],
+ "width": 684,
+ "height": 891,
+ "bytes": 159887,
+ "sha256": "56fd9f7ee04fcb0d5e88cde03a36ca07904ecc5257a3be4bf9a721a04092d9c2",
+ "thumbWidth": 1200,
+ "thumbHeight": 1563,
+ "upstream": {
+  "sha256": "f6ddd12fa4ea00f5549e845682854f8c3b72073183196e9a356874ee6602c2f2",
+  "bytes": 130623,
+  "renderedAt": "2026-12-13T01:11:39.976Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:57:31.907Z",
+  "summary": "No wording or colour edits were needed: labels were already parallel and contrast-clean, so only the automatic grey-to-zinc ramp and font widening were applied.",
+  "changes": {
+   "textLines": 0,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 383837,
+   "docxBytes": 300625,
+   "at": "2026-12-13T21:57:18.217Z"
+  }
+ }
+}
