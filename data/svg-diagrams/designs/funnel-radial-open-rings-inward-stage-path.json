@@ -1,0 +1,36 @@
+{
+ "id": "funnel-radial-open-rings-inward-stage-path",
+ "title": "Funnel · radial open rings · inward stage path",
+ "description": "Three concentric open stage bands narrow into a final central decision. Directly owned captions and an inward arrow channel make the outside-to-center reading explicit.",
+ "usageNote": "Use for three to five qualitative narrowing stages in buying, recruitment or investment screening. The rings are ordered stages, not cycles or quantitative areas.",
+ "categories": [
+  "funnel"
+ ],
+ "width": 714,
+ "height": 558,
+ "bytes": 107175,
+ "sha256": "e1a98cc37a932ed835218dbe002d25e31a4772685894f1e98a46ca0a85f6e3eb",
+ "thumbWidth": 1200,
+ "thumbHeight": 938,
+ "upstream": {
+  "sha256": "855f1be1ea56cd8194a7a558654bd5d8bd1727522618b434566d74723b88489e",
+  "bytes": 71717,
+  "renderedAt": "2026-12-13T00:55:35.736Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:35:53.230Z",
+  "summary": "Rephrased the direction caption to Read from outside in and let apply move the greys onto the zinc ramp",
+  "changes": {
+   "textLines": 1,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 207653,
+   "docxBytes": 158239,
+   "at": "2026-12-13T14:35:03.214Z"
+  }
+ }
+}

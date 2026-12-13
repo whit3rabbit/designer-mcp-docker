@@ -1,0 +1,37 @@
+{
+ "id": "cycle-knotted-band-lobes",
+ "title": "Cycle · one closed band knotted into a lobed rosette · alternating over-under crossings · color changes per stage with clean seams · icon badge in each lobe's opening · numbered notes in two columns with leaders",
+ "description": "One continuous band follows a computed closed curve that swings out into one lobe per stage and weaves back through the middle, so every lobe crosses its own return and both neighbours. Each crossing is drawn as a true alternating knot: travelling along the band it passes over, then under, then over, with a thin ground-colored gap and a quiet contact shade on the strand beneath. The band changes color at a clean seam between stages, each lobe's opening holds the stage's icon badge, and a leader runs from each lobe to its numbered note, the notes in two upright columns read clockwise from the top.",
+ "usageNote": "Use for six to eight stages of one continuous loop where every stage feeds the next and the last feeds the first: a DevOps or product delivery loop, a customer lifecycle, a continuous improvement routine, a seasonal planning cycle, a content or research cycle. Equal lobes show order and recurrence only, never duration, effort or size. Not for a one-way process, fewer than six stages, a cycle that branches, or stages that need numbers or dates.",
+ "categories": [
+  "cycle",
+  "process"
+ ],
+ "width": 1208,
+ "height": 779,
+ "bytes": 155587,
+ "sha256": "d11a03059235760b8b2c06a6f7a2a1d85a68c448f8cc72f967c2f362f4c0461b",
+ "thumbWidth": 1200,
+ "thumbHeight": 774,
+ "upstream": {
+  "sha256": "78b6040339b862bc6e54869e730abf5a9087f8e79b0d808d7d89fbb958a2c32f",
+  "bytes": 126715,
+  "renderedAt": "2026-12-13T00:49:40.696Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:35:47.567Z",
+  "summary": "Rewrapped the Monitor note to kill the orphaned last word and lifted its title out of low contrast onto zinc #71717a, alongside the automatic grey-to-zinc moves",
+  "changes": {
+   "textLines": 2,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 485274,
+   "docxBytes": 426504,
+   "at": "2026-12-13T14:34:38.760Z"
+  }
+ }
+}

@@ -6,13 +6,13 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 25
+   "baked": 28
   },
   {
    "id": "table",
    "title": "Table",
    "total": 16,
-   "baked": 9
+   "baked": 10
   },
   {
    "id": "pricing",
@@ -36,19 +36,19 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 17
+   "baked": 19
   },
   {
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 14
+   "baked": 16
   },
   {
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 31
+   "baked": 33
   },
   {
    "id": "flowchart",
@@ -78,7 +78,7 @@
    "id": "mind-map",
    "title": "Mind map",
    "total": 16,
-   "baked": 13
+   "baked": 14
   },
   {
    "id": "pyramid",
@@ -90,13 +90,13 @@
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 18
+   "baked": 19
   },
   {
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 15
+   "baked": 16
   },
   {
    "id": "swot",
@@ -108,13 +108,13 @@
    "id": "venn",
    "title": "Venn",
    "total": 9,
-   "baked": 3
+   "baked": 4
   },
   {
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 18
+   "baked": 19
   },
   {
    "id": "stats",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 17
+   "baked": 19
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 18
+   "baked": 19
   }
  ],
  "total": 1073,
- "baked": 243,
+ "baked": 254,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1031,7 +1031,16 @@
     "comparison"
    ],
    "description": "An open wooden hive box with one frame per item lifted out above it, each frame higher and further back than the one before. Every frame holds a fixed comb of one hundred hexagonal cells; the cells capped with honey are its supplied load as a percentage of its own capacity, filled row by row from the top, and the rest stay empty wax. Each frame's name and percentage sit on its top bar, and the box front carries the derived unweighted average.",
-   "usageNote": "Use for how busy several teams or resources are against their own capacity: team utilization in a quarter, booked hours per consultant, warehouse bays in use per site, sprint capacity committed per squad. Needs three to six items, each with a whole percentage from 0 to 100. Not for loads above capacity, absolute amounts, or trends over time."
+   "usageNote": "Use for how busy several teams or resources are against their own capacity: team utilization in a quarter, booked hours per consultant, warehouse bays in use per site, sprint capacity committed per squad. Needs three to six items, each with a whole percentage from 0 to 100. Not for loads above capacity, absolute amounts, or trends over time.",
+   "width": 388,
+   "height": 763,
+   "bytes": 220207,
+   "sha256": "0417828d64790f5757b606436b9a0f46245f24c76e562d1e64ecad62a2f61382",
+   "thumbWidth": 1035,
+   "thumbHeight": 2035,
+   "svg": "svg/chart-beehive-frames-capped-cells.svg",
+   "thumb": "thumbs/chart-beehive-frames-capped-cells.webp",
+   "reviewed": true
   },
   {
    "id": "chart-bench-vise-margin-squeeze",
@@ -1051,7 +1060,16 @@
     "comparison"
    ],
    "description": "One row per metric, each on its own scale: a neutral bar spans the supplied peer minimum to maximum, an optional darker band spans the 25th to 75th percentile, a dark tick marks the peer median and an accent marker with a value pill shows the subject, inside or outside the peer range. Every peer value sits under its mark, an optional hint gives the favorable direction, and a legend names the peer group and subject.",
-   "usageNote": "Use to place one subject against a peer group's spread on two to eight metrics with different units: company or product benchmarks, a store or region against its network, salary or offer positioning against a market survey, a team or school against its organization. Rows are independently scaled, so bar lengths do not compare across metrics. Not for comparing several subjects at once, for time series, or for metrics without a supplied peer minimum, median and maximum."
+   "usageNote": "Use to place one subject against a peer group's spread on two to eight metrics with different units: company or product benchmarks, a store or region against its network, salary or offer positioning against a market survey, a team or school against its organization. Rows are independently scaled, so bar lengths do not compare across metrics. Not for comparing several subjects at once, for time series, or for metrics without a supplied peer minimum, median and maximum.",
+   "width": 684,
+   "height": 651,
+   "bytes": 62650,
+   "sha256": "88795f13bd95a22c2bb78c85a070091438e115d285a7a6838420fafe70f2faac",
+   "thumbWidth": 1200,
+   "thumbHeight": 1142,
+   "svg": "svg/chart-benchmark-peer-range-rows-subject-marker.svg",
+   "thumb": "thumbs/chart-benchmark-peer-range-rows-subject-marker.webp",
+   "reviewed": true
   },
   {
    "id": "chart-bookshelf-written-missing-docs",
@@ -3517,7 +3535,16 @@
     "comparison"
    ],
    "description": "Two teams pull one rope across a centre line: each side has exactly one leaning figure for every supplied member, named beneath it, under the side's name, description and derived headcount. A flag tied to the rope stands one ground mark away from the centre line for every member one side has more than the other, so the picture states who is on which side and how far the numbers lean.",
-   "usageNote": "Use for two opposing positions with one to six named supporters each, where who stands where matters as much as the count: stakeholders for and against a decision, teams backing two options, voters, or competing priorities and their owners. Not for more than two sides, weighted or scored arguments (use a force-field or balance diagram), pros and cons lists, or amounts."
+   "usageNote": "Use for two opposing positions with one to six named supporters each, where who stands where matters as much as the count: stakeholders for and against a decision, teams backing two options, voters, or competing priorities and their owners. Not for more than two sides, weighted or scored arguments (use a force-field or balance diagram), pros and cons lists, or amounts.",
+   "width": 836,
+   "height": 357,
+   "bytes": 56704,
+   "sha256": "679c4fa10d1cf4a0bd96b84d54fe203f4ec6d523857fb5a10b7b5d34197ff260",
+   "thumbWidth": 1200,
+   "thumbHeight": 513,
+   "svg": "svg/comparison-tug-of-war-member-figures-offset-flag.svg",
+   "thumb": "thumbs/comparison-tug-of-war-member-figures-offset-flag.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-twisted-crossover-bands",
@@ -3726,7 +3753,16 @@
     "framework"
    ],
    "description": "Concept capsules placed in tiers from the most general at the top to the most specific at the bottom, each tier on its own band and shaded deeper the more general it is. Every link is a rounded route with its linking phrase set in a gap of the line, so concept, phrase and concept read as one statement; a link that does not step down exactly one tier is drawn dashed in the accent as a cross-link.",
-   "usageNote": "Use for four to twelve concepts joined by labeled relationships with no single centre: a study topic (what plants need, how a bill becomes law), how the parts of a product, market or policy relate, or onboarding material that explains a domain. Not for a central topic with branches and no linking words (use a mind map), ordered process steps, org charts, or system architecture."
+   "usageNote": "Use for four to twelve concepts joined by labeled relationships with no single centre: a study topic (what plants need, how a bill becomes law), how the parts of a product, market or policy relate, or onboarding material that explains a domain. Not for a central topic with branches and no linking words (use a mind map), ordered process steps, org charts, or system architecture.",
+   "width": 652,
+   "height": 872,
+   "bytes": 62726,
+   "sha256": "7aca1361fcb4d596a002ab5103f706580dd415b7775b9675d8f80c3424a66f09",
+   "thumbWidth": 1200,
+   "thumbHeight": 1605,
+   "svg": "svg/concept-map-tiered-curved-phrases.svg",
+   "thumb": "thumbs/concept-map-tiered-curved-phrases.webp",
+   "reviewed": true
   },
   {
    "id": "coverage-clock-team-rings-handoff-bridges",
@@ -4239,7 +4275,16 @@
     "process"
    ],
    "description": "Three recurring phase sectors form one solid ring. A radial entry arrow touches the first phase, and a radial exit arrow leaves the second while the ring continues.",
-   "usageNote": "A material reuse cycle with new supply and disposal, reusable content with incoming briefs and retired material, or equipment use with acquisition and retirement. Exactly three recurring phases plus one entry and one exit; band widths are schematic, not measured flow."
+   "usageNote": "A material reuse cycle with new supply and disposal, reusable content with incoming briefs and retired material, or equipment use with acquisition and retirement. Exactly three recurring phases plus one entry and one exit; band widths are schematic, not measured flow.",
+   "width": 810,
+   "height": 611,
+   "bytes": 99235,
+   "sha256": "6d08a194f50cb0c5824e47a8364f872d16082ebf3739d718af145bf7a2a5c14b",
+   "thumbWidth": 1200,
+   "thumbHeight": 905,
+   "svg": "svg/cycle-isometric-phase-ring-radial-entry-exit-arrows.svg",
+   "thumb": "thumbs/cycle-isometric-phase-ring-radial-entry-exit-arrows.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-isometric-round-plinth-arc-arrows-icon-blocks-outer-labels",
@@ -4267,7 +4312,16 @@
     "process"
    ],
    "description": "One continuous band follows a computed closed curve that swings out into one lobe per stage and weaves back through the middle, so every lobe crosses its own return and both neighbours. Each crossing is drawn as a true alternating knot: travelling along the band it passes over, then under, then over, with a thin ground-colored gap and a quiet contact shade on the strand beneath. The band changes color at a clean seam between stages, each lobe's opening holds the stage's icon badge, and a leader runs from each lobe to its numbered note, the notes in two upright columns read clockwise from the top.",
-   "usageNote": "Use for six to eight stages of one continuous loop where every stage feeds the next and the last feeds the first: a DevOps or product delivery loop, a customer lifecycle, a continuous improvement routine, a seasonal planning cycle, a content or research cycle. Equal lobes show order and recurrence only, never duration, effort or size. Not for a one-way process, fewer than six stages, a cycle that branches, or stages that need numbers or dates."
+   "usageNote": "Use for six to eight stages of one continuous loop where every stage feeds the next and the last feeds the first: a DevOps or product delivery loop, a customer lifecycle, a continuous improvement routine, a seasonal planning cycle, a content or research cycle. Equal lobes show order and recurrence only, never duration, effort or size. Not for a one-way process, fewer than six stages, a cycle that branches, or stages that need numbers or dates.",
+   "width": 1208,
+   "height": 779,
+   "bytes": 155587,
+   "sha256": "d11a03059235760b8b2c06a6f7a2a1d85a68c448f8cc72f967c2f362f4c0461b",
+   "thumbWidth": 1200,
+   "thumbHeight": 774,
+   "svg": "svg/cycle-knotted-band-lobes.svg",
+   "thumb": "thumbs/cycle-knotted-band-lobes.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-nested-racetrack-loops",
@@ -6707,7 +6761,16 @@
     "funnel"
    ],
    "description": "Stacked paper strips seen from above and the front, each a constant-width band with a cut edge of real thickness. Every band runs in flat from the left, climbs over a crease into a mountain fold with a lit and a shaded face, and drops back into a flat exit strip; the folds of the later stages sit lower and nest inside the earlier ones, back to front, with a quiet gap between bands and the hollow under each fold showing. Each stage's icon is printed on its lit face; its exit strip carries the title, the supplied count and the derived share kept from the previous stage, explained by a small key.",
-   "usageNote": "Use for three to six ordered stages of one shrinking cohort with supplied counts: sales and marketing funnels, hiring pipelines, user activation, admissions, checkout flows. Fold heights are schematic and show order only; the counts and shares are read from the strips. Not for qualitative stages without counts, growing or branching flows, or comparisons of several cohorts."
+   "usageNote": "Use for three to six ordered stages of one shrinking cohort with supplied counts: sales and marketing funnels, hiring pipelines, user activation, admissions, checkout flows. Fold heights are schematic and show order only; the counts and shares are read from the strips. Not for qualitative stages without counts, growing or branching flows, or comparisons of several cohorts.",
+   "width": 1052,
+   "height": 645,
+   "bytes": 68715,
+   "sha256": "cd342dc088345e5f22f3a6ed8670dc3fc687d39683a6b4fe18cb77b753903482",
+   "thumbWidth": 1200,
+   "thumbHeight": 736,
+   "svg": "svg/funnel-origami-folded-bands.svg",
+   "thumb": "thumbs/funnel-origami-folded-bands.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-porous-cone-wall-inflows-outflows",
@@ -6736,7 +6799,16 @@
     "funnel"
    ],
    "description": "Three concentric open stage bands narrow into a final central decision. Directly owned captions and an inward arrow channel make the outside-to-center reading explicit.",
-   "usageNote": "Use for three to five qualitative narrowing stages in buying, recruitment or investment screening. The rings are ordered stages, not cycles or quantitative areas."
+   "usageNote": "Use for three to five qualitative narrowing stages in buying, recruitment or investment screening. The rings are ordered stages, not cycles or quantitative areas.",
+   "width": 714,
+   "height": 558,
+   "bytes": 107175,
+   "sha256": "e1a98cc37a932ed835218dbe002d25e31a4772685894f1e98a46ca0a85f6e3eb",
+   "thumbWidth": 1200,
+   "thumbHeight": 938,
+   "svg": "svg/funnel-radial-open-rings-inward-stage-path.svg",
+   "thumb": "thumbs/funnel-radial-open-rings-inward-stage-path.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-serpentine-shrinking-discs",
@@ -7893,7 +7965,16 @@
     "venn"
    ],
    "description": "Four to six bottom-tangent nested concentric rings stack from outermost scope to innermost core with sculpted rim highlights, crescent-anchored markers, and bilateral numbered callout cards.",
-   "usageNote": "Showing nested scopes, hierarchical containment, or progressive narrowing from broad context to core focus (such as defense-in-depth security layers, market scope tiers, or ecosystem-to-core architecture). Schematic equal-step ring areas; not for quantitative proportional areas or partial set overlaps."
+   "usageNote": "Showing nested scopes, hierarchical containment, or progressive narrowing from broad context to core focus (such as defense-in-depth security layers, market scope tiers, or ecosystem-to-core architecture). Schematic equal-step ring areas; not for quantitative proportional areas or partial set overlaps.",
+   "width": 992,
+   "height": 531,
+   "bytes": 60484,
+   "sha256": "968c44bcb3a3ea823bf697187cf906424129b00921724695653501dec16ffa6c",
+   "thumbWidth": 1200,
+   "thumbHeight": 642,
+   "svg": "svg/layers-stacked-venn-rings.svg",
+   "thumb": "thumbs/layers-stacked-venn-rings.webp",
+   "reviewed": true
   },
   {
    "id": "layers-stone-cairn-balance-stack",
@@ -8931,7 +9012,16 @@
     "hub-and-spoke"
    ],
    "description": "Six to fourteen named nodes placed on one circle in two to four named groups, each group marked by an outer arc, with undirected links drawn as curved chords through the interior whose width is a supplied whole-number value, each node disc showing its derived number of links, and a key of groups and link widths below.",
-   "usageNote": "Suits who works with whom and how strongly: stakeholder maps, partner ecosystems, collaboration between teams, dependencies between systems, trade between regions. Needs every node in one group and one whole-number value per link in a common unit. Not for hierarchies or reporting lines (use an org chart or tree), ordered flows (use a flowchart or Sankey), or one central hub with satellites (use a hub-and-spoke design)."
+   "usageNote": "Suits who works with whom and how strongly: stakeholder maps, partner ecosystems, collaboration between teams, dependencies between systems, trade between regions. Needs every node in one group and one whole-number value per link in a common unit. Not for hierarchies or reporting lines (use an org chart or tree), ordered flows (use a flowchart or Sankey), or one central hub with satellites (use a hub-and-spoke design).",
+   "width": 551,
+   "height": 605,
+   "bytes": 57688,
+   "sha256": "6d20a8eb052f42301b30b9b3de14eedd49b93f5e52e213aaa929d9cf8cf54616",
+   "thumbWidth": 1200,
+   "thumbHeight": 1318,
+   "svg": "svg/network-diagram-circular-group-arcs-weighted-chord-links.svg",
+   "thumb": "thumbs/network-diagram-circular-group-arcs-weighted-chord-links.webp",
+   "reviewed": true
   },
   {
    "id": "numbered-list-large-numerals-titled-points",
@@ -12172,7 +12262,16 @@
     "matrix"
    ],
    "description": "A responsibility matrix of two to twelve tasks, optionally in consecutive groups, against three to eight role columns headed by icons or initials. Each cell carries one code mark: solid accountable, solid inside an accent ring for responsible and accountable, tinted responsible, neutral consulted, an outlined letter for informed and a dash for not involved. Per-role accountable and responsible totals and a letter key close the card.",
-   "usageNote": "Use to show who does, owns, advises on and hears about each piece of work: product or campaign launches, process ownership, governance and approvals, onboarding plans, procurement or incident response. Every task has exactly one accountable role. Not for task schedules or dependencies, reporting lines, or rating options against criteria."
+   "usageNote": "Use to show who does, owns, advises on and hears about each piece of work: product or campaign launches, process ownership, governance and approvals, onboarding plans, procurement or incident response. Every task has exactly one accountable role. Not for task schedules or dependencies, reporting lines, or rating options against criteria.",
+   "width": 838,
+   "height": 798,
+   "bytes": 80384,
+   "sha256": "2359f0ab1d69466cc8c5d2f82ab02b62edd767db8ab42a623518eb10df9e555b",
+   "thumbWidth": 1200,
+   "thumbHeight": 1143,
+   "svg": "svg/table-raci-tasks-roles-assignment-codes.svg",
+   "thumb": "thumbs/table-raci-tasks-roles-assignment-codes.webp",
+   "reviewed": true
   },
   {
    "id": "table-subject-header-key-value-specifications",

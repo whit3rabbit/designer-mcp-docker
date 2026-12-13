@@ -1,0 +1,37 @@
+{
+ "id": "layers-stacked-venn-rings",
+ "title": "Layers · stacked Venn concentric rings · bilateral leader callouts",
+ "description": "Four to six bottom-tangent nested concentric rings stack from outermost scope to innermost core with sculpted rim highlights, crescent-anchored markers, and bilateral numbered callout cards.",
+ "usageNote": "Showing nested scopes, hierarchical containment, or progressive narrowing from broad context to core focus (such as defense-in-depth security layers, market scope tiers, or ecosystem-to-core architecture). Schematic equal-step ring areas; not for quantitative proportional areas or partial set overlaps.",
+ "categories": [
+  "layers",
+  "venn"
+ ],
+ "width": 992,
+ "height": 531,
+ "bytes": 60484,
+ "sha256": "968c44bcb3a3ea823bf697187cf906424129b00921724695653501dec16ffa6c",
+ "thumbWidth": 1200,
+ "thumbHeight": 642,
+ "upstream": {
+  "sha256": "1868923447a2283959b14ced5723f6b46f9e0bb27df33920ce95d5d8611f848d",
+  "bytes": 31910,
+  "renderedAt": "2026-12-12T22:22:28.799Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:34:35.559Z",
+  "summary": "Began the subtitle with Example and rebalanced three callout descriptions to remove orphaned last words; colours were already compliant, so only the automatic grey-to-zinc move applied.",
+  "changes": {
+   "textLines": 7,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 444164,
+   "docxBytes": 384419,
+   "at": "2026-12-13T14:31:37.598Z"
+  }
+ }
+}

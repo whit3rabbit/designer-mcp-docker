@@ -1,0 +1,37 @@
+{
+ "id": "cycle-isometric-phase-ring-radial-entry-exit-arrows",
+ "title": "Cycle · isometric phase ring · radial entry and exit arrows",
+ "description": "Three recurring phase sectors form one solid ring. A radial entry arrow touches the first phase, and a radial exit arrow leaves the second while the ring continues.",
+ "usageNote": "A material reuse cycle with new supply and disposal, reusable content with incoming briefs and retired material, or equipment use with acquisition and retirement. Exactly three recurring phases plus one entry and one exit; band widths are schematic, not measured flow.",
+ "categories": [
+  "cycle",
+  "process"
+ ],
+ "width": 810,
+ "height": 611,
+ "bytes": 99235,
+ "sha256": "6d08a194f50cb0c5824e47a8364f872d16082ebf3739d718af145bf7a2a5c14b",
+ "thumbWidth": 1200,
+ "thumbHeight": 905,
+ "upstream": {
+  "sha256": "389aba8e7924f2d06ec1b729315b0cb33fe1bcff3c8679fb5a85b013a664348d",
+  "bytes": 62945,
+  "renderedAt": "2026-12-13T00:49:38.410Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:35:47.493Z",
+  "summary": "Subtitle now leads with Example and the Use caption rewraps to Put the product / to work so no line carries an orphaned word; greys moved to zinc automatically.",
+  "changes": {
+   "textLines": 3,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 253446,
+   "docxBytes": 195000,
+   "at": "2026-12-13T14:34:31.070Z"
+  }
+ }
+}
