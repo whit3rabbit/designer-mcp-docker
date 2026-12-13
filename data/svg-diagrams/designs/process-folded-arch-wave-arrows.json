@@ -10,7 +10,7 @@
  "width": 1016,
  "height": 443,
  "bytes": 58466,
- "sha256": "591d8f518706cb54b865b9e9269e234592711648c6d4c7fd328fb02f8873383d",
+ "sha256": "b6a4eba0f97c22087478f62edc8af19d61b14f9e877d30236dc5c294fcb52581",
  "thumbWidth": 1200,
  "thumbHeight": 523,
  "upstream": {
@@ -20,8 +20,8 @@
  },
  "review": {
   "status": "reviewed",
-  "at": "2026-12-13T21:11:38.259Z",
-  "summary": "Raised contrast on step 02 (#ffffff) and Ship Winner / Validated Rollout labels (#52525b); step 02 sits on a mid-tone gradient stop at ~4.5:1.",
+  "at": "2026-12-13T23:25:14.465Z",
+  "summary": "Darkened the upper gradient stop of the second folded-arch front strip (#71717a to #5c6a7e) so white label 02 clears 4.5:1 contrast (4.95:1) while preserving the slate arch shading and existing text edits.",
   "changes": {
    "textLines": 2,
    "colors": 8
@@ -29,9 +29,9 @@
   "import": {
    "ok": true,
    "rendered": true,
-   "pptxBytes": 279814,
-   "docxBytes": 223846,
-   "at": "2026-12-13T21:10:31.833Z"
+   "pptxBytes": 279891,
+   "docxBytes": 223943,
+   "at": "2026-12-13T23:24:46.865Z"
   }
  }
 }
