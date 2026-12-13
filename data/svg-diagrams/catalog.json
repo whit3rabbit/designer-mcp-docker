@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 129
+   "baked": 133
   },
   {
    "id": "table",
@@ -30,13 +30,13 @@
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 44
+   "baked": 45
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 144
+   "baked": 147
   },
   {
    "id": "funnel",
@@ -90,7 +90,7 @@
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 33
+   "baked": 35
   },
   {
    "id": "matrix",
@@ -114,7 +114,7 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 46
+   "baked": 48
   },
   {
    "id": "stats",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 129
+   "baked": 134
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 132
+   "baked": 134
   }
  ],
  "total": 1073,
- "baked": 690,
+ "baked": 700,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -3115,7 +3115,16 @@
     "comparison"
    ],
    "description": "Three to ten named categories along the vertical axis with horizontal thin stems extending from an explicit zero baseline on a shared numeric axis to endpoint markers, formatted values placed outside the dots, and support for signed, positive, or mixed numeric observations.",
-   "usageNote": "Use for compact, low-ink comparison of 3–10 signed, positive, or zero numeric observations across named categories on a single quantitative scale. Not for progress/completion rates, paired before/after values, or multiple series."
+   "usageNote": "Use for compact, low-ink comparison of 3–10 signed, positive, or zero numeric observations across named categories on a single quantitative scale. Not for progress/completion rates, paired before/after values, or multiple series.",
+   "width": 640,
+   "height": 311,
+   "bytes": 51469,
+   "sha256": "0c34e2f06679c3c5da0f379b2938d69b74a23f11a118c25cc2a93a5790e846c2",
+   "thumbWidth": 1200,
+   "thumbHeight": 583,
+   "svg": "svg/chart-lollipop-shared-axis-end-values.svg",
+   "thumb": "thumbs/chart-lollipop-shared-axis-end-values.webp",
+   "reviewed": true
   },
   {
    "id": "chart-lorenz-steps-gini-lens",
@@ -3171,7 +3180,16 @@
     "comparison"
    ],
    "description": "Two to five identical glass jars stand side by side, each sized to hold the one supplied capacity as staggered rows of marble sockets. Each jar is one group: exactly its count of shaded marbles fills the sockets from the bottom, colored by up to four categories in category order, and the sockets left over stay as faint empty rings, so the room left is countable too. Under each jar sit its name, its derived total against the capacity, the count per category beside a small marble, and an optional description; a key names the categories and states what one marble stands for.",
-   "usageNote": "Use to compare a few whole-number counts against one shared capacity where each unit should stay countable: hires per team against a headcount cap, customer segments by region against a quota, votes per option against the seats available, seats filled per cohort by company size. Each jar holds 12 to 60 marbles, so capacity divided by the units per marble must fall in that range and every count must be a whole number of marbles. Not for fractional or negative amounts, shares that must total 100, more than five groups, or trends over time."
+   "usageNote": "Use to compare a few whole-number counts against one shared capacity where each unit should stay countable: hires per team against a headcount cap, customer segments by region against a quota, votes per option against the seats available, seats filled per cohort by company size. Each jar holds 12 to 60 marbles, so capacity divided by the units per marble must fall in that range and every count must be a whole number of marbles. Not for fractional or negative amounts, shares that must total 100, more than five groups, or trends over time.",
+   "width": 754,
+   "height": 555,
+   "bytes": 98602,
+   "sha256": "2885d7e2e26fbe1a5e1d9f672e28d3b76ee6f4a3110228dd390af5d511e3cd0e",
+   "thumbWidth": 1200,
+   "thumbHeight": 883,
+   "svg": "svg/chart-marble-jars-counted-category-mix.svg",
+   "thumb": "thumbs/chart-marble-jars-counted-category-mix.webp",
+   "reviewed": true
   },
   {
    "id": "chart-marey-timetable-rails",
@@ -3200,7 +3218,16 @@
     "layers"
    ],
    "description": "Two to four projected cylinder tiers of equal height stacked concentrically on a round board, the largest level at the bottom, each tier's top-face area exactly proportional to its supplied amount, so the ring each tier leaves exposed is the part of it outside the next level. Upright labels beside the stack hold each level's name, exact amount and optional description, with a leader to a marker on that tier's exposed ring; the board's front names the measured quantity.",
-   "usageNote": "Suits nested sizes of one quantity where each level is a subset of the one below it, when a solid presentation look suits the slide: total, serviceable and obtainable market (TAM, SAM, SOM), addressable users narrowing to reachable and converted users, a sales universe narrowing to qualified pipeline, or a total budget narrowing to allocated and spent. Amounts share one unit, are positive and never increase upward; tier height is equal and carries no data. Not for independent categories, parts of a whole side by side, overlapping sets, zero levels or precise reading of small differences; use a donut, treemap, Venn or the flat nested circles for those."
+   "usageNote": "Suits nested sizes of one quantity where each level is a subset of the one below it, when a solid presentation look suits the slide: total, serviceable and obtainable market (TAM, SAM, SOM), addressable users narrowing to reachable and converted users, a sales universe narrowing to qualified pipeline, or a total budget narrowing to allocated and spent. Amounts share one unit, are positive and never increase upward; tier height is equal and carries no data. Not for independent categories, parts of a whole side by side, overlapping sets, zero levels or precise reading of small differences; use a donut, treemap, Venn or the flat nested circles for those.",
+   "width": 616,
+   "height": 453,
+   "bytes": 99604,
+   "sha256": "1bf696afe27aa36862a5b732a4b7c677343613ff3f0eccba79606f99a3a885fb",
+   "thumbWidth": 1200,
+   "thumbHeight": 882,
+   "svg": "svg/chart-market-sizing-isometric-stacked-tiers-area-callouts.svg",
+   "thumb": "thumbs/chart-market-sizing-isometric-stacked-tiers-area-callouts.webp",
+   "reviewed": true
   },
   {
    "id": "chart-market-sizing-nested-area-circles-callouts",
@@ -3210,7 +3237,16 @@
     "layers"
    ],
    "description": "Two to four nested circles sharing one bottom point under a heading naming the measured quantity, each circle's area proportional to its supplied amount, with leaders from each ring to a callout card holding its label, amount, share of the outermost amount and an optional description. Equal amounts share one circle and zero amounts sit on the bottom point.",
-   "usageNote": "Suits nested sizes of one quantity where each level is a subset of the one before: total, serviceable and obtainable market (TAM, SAM, SOM), addressable users narrowing to a target segment, a sales universe narrowing to qualified pipeline, or a budget envelope narrowing to committed spend. Amounts share one unit and never increase inward. Not for independent categories, parts of a whole that sit side by side, or overlapping sets; use a donut, treemap or Venn for those."
+   "usageNote": "Suits nested sizes of one quantity where each level is a subset of the one before: total, serviceable and obtainable market (TAM, SAM, SOM), addressable users narrowing to a target segment, a sales universe narrowing to qualified pipeline, or a budget envelope narrowing to committed spend. Amounts share one unit and never increase inward. Not for independent categories, parts of a whole that sit side by side, or overlapping sets; use a donut, treemap or Venn for those.",
+   "width": 672,
+   "height": 509,
+   "bytes": 52566,
+   "sha256": "6a01bb72fb4da245cd35c0bb72edd8a11fc4b52f108b54100a8341e07350fe49",
+   "thumbWidth": 1200,
+   "thumbHeight": 909,
+   "svg": "svg/chart-market-sizing-nested-area-circles-callouts.svg",
+   "thumb": "thumbs/chart-market-sizing-nested-area-circles-callouts.webp",
+   "reviewed": true
   },
   {
    "id": "chart-matchbox-burn-rate-runway",
@@ -3229,7 +3265,16 @@
     "comparison"
    ],
    "description": "One column of projected bricks per period, laid flush on a shared concrete plinth with raked mortar joints, each brick exactly one stated unit and stacked from the bottom by series in a color per series, so column height is the period's total to scale. A translucent pool rises around the wall's foot to a supplied level, with a water line marked on every column that stands above it, the tallest column carries a flag with its total, period labels and totals sit on the plinth's front face, and a key of sample bricks gives each series' total and what one brick stands for.",
-   "usageNote": "Suits amounts falling due by period measured against one available level: debt maturities by year against liquidity, lease expiries against cash, contract renewals by quarter against sales capacity, capital calls against reserves. Needs four to eight periods, one to four series, values that are whole numbers of one brick unit and a tallest column of four to eighteen bricks. Not for negative amounts, values that do not divide into a common unit, or comparisons without a reference level."
+   "usageNote": "Suits amounts falling due by period measured against one available level: debt maturities by year against liquidity, lease expiries against cash, contract renewals by quarter against sales capacity, capital calls against reserves. Needs four to eight periods, one to four series, values that are whole numbers of one brick unit and a tallest column of four to eighteen bricks. Not for negative amounts, values that do not divide into a common unit, or comparisons without a reference level.",
+   "width": 816,
+   "height": 603,
+   "bytes": 119406,
+   "sha256": "a50c23f742a5ada365e11b95e9b448c3546768137e16a5a96219ab22448d1c28",
+   "thumbWidth": 1200,
+   "thumbHeight": 887,
+   "svg": "svg/chart-maturity-wall-bricks.svg",
+   "thumb": "thumbs/chart-maturity-wall-bricks.webp",
+   "reviewed": true
   },
   {
    "id": "chart-melting-ice-cubes",
@@ -9531,7 +9576,16 @@
     "framework"
    ],
    "description": "A five-point interlocking puzzle star with a central pentagon core holding the unifying hub concept and five colored triangular star-point puzzle pieces locking onto its edges via matched jigsaw tabs and recessed sockets with uniform parallel gutters. Each star point carries an icon and faceted bevel shading, paired with five color-coded flanking callouts anchored by ring markers and horizontal leaders.",
-   "usageNote": "Use to present a central concept, strategy, or platform supported by exactly five interlocking pillars, capabilities, or principles—such as customer trust architecture, core values, product pillars, or strategic priorities. Not for ordered sequences, branching flows, or quantitative comparisons."
+   "usageNote": "Use to present a central concept, strategy, or platform supported by exactly five interlocking pillars, capabilities, or principles—such as customer trust architecture, core values, product pillars, or strategic priorities. Not for ordered sequences, branching flows, or quantitative comparisons.",
+   "width": 948,
+   "height": 517,
+   "bytes": 80646,
+   "sha256": "d52dc437454a150615614e241dd4eb1a428120a00365f7b5fa0fbd6f08bc4191",
+   "thumbWidth": 1200,
+   "thumbHeight": 654,
+   "svg": "svg/hub-interlocking-puzzle-star.svg",
+   "thumb": "thumbs/hub-interlocking-puzzle-star.webp",
+   "reviewed": true
   },
   {
    "id": "hub-interwoven-halo-loops",
@@ -9682,7 +9736,16 @@
     "framework"
    ],
    "description": "Six to eight faceted 3D inward-pointing star-chevron wedges radiating symmetrically around a layered dark central hub icon. Each chevron splits along its radial spine into a lit facet and a shaded facet with a specular ridge highlight, carries a bold step index near its inner point, and cradles a circular icon badge cleanly inside its outer V-notch. Balanced left and right detail cards with numbered pills link to each chevron via non-crossing orthogonal leaders.",
-   "usageNote": "Suits multi-pillar frameworks, capability compasses, assessment dimensions, or balanced operating models with 6–8 equal-weight spokes converging on one central theme: operational excellence pillars, maturity dimensions, governance principles, or strategic competencies. Not for linear timelines, hierarchies, or quantitative charts."
+   "usageNote": "Suits multi-pillar frameworks, capability compasses, assessment dimensions, or balanced operating models with 6–8 equal-weight spokes converging on one central theme: operational excellence pillars, maturity dimensions, governance principles, or strategic competencies. Not for linear timelines, hierarchies, or quantitative charts.",
+   "width": 964,
+   "height": 463,
+   "bytes": 70596,
+   "sha256": "ee7c4f7f0a3b89b99f8a4f909039bfd01b3ad1988c47820c4ef91b2a8ac46637",
+   "thumbWidth": 1200,
+   "thumbHeight": 576,
+   "svg": "svg/hub-radial-chevron-star.svg",
+   "thumb": "thumbs/hub-radial-chevron-star.webp",
+   "reviewed": true
   },
   {
    "id": "hub-radial-cylinder-spokes",
@@ -13941,7 +14004,16 @@
     "process"
    ],
    "description": "Three to six projected 3D hollow cylindrical tube slices aligned in a horizontal overlapping chain, each with a shaded left cut-section face carrying an alternating top/bottom step index, a recessed inner bore, a lit outer cylindrical barrel holding an icon, and linked alternating above/below callout cards.",
-   "usageNote": "Use for a three-to-six step sequential process, pipeline, methodology, or lifecycle where stages form a continuous linear chain. Not for branching workflows, parallel tracks, or quantitative charts."
+   "usageNote": "Use for a three-to-six step sequential process, pipeline, methodology, or lifecycle where stages form a continuous linear chain. Not for branching workflows, parallel tracks, or quantitative charts.",
+   "width": 878,
+   "height": 515,
+   "bytes": 67134,
+   "sha256": "21ad840ee4f02f870f7b1f3f01e5bf3fe4b745465e27c829e2928ab23d5b15ef",
+   "thumbWidth": 1200,
+   "thumbHeight": 704,
+   "svg": "svg/process-tube-ring-slices.svg",
+   "thumb": "thumbs/process-tube-ring-slices.webp",
+   "reviewed": true
   },
   {
    "id": "process-twisted-helix-arrow",
@@ -13981,7 +14053,16 @@
     "roadmap"
    ],
    "description": "A broad road winding in alternating U-turns from a start stem to an arrowhead, each turn painted in its step's color with a dotted center line and the step's icon at its apex. A short stem leads from each apex to a numbered pill, the step's title and its description, alternately above and below the road.",
-   "usageNote": "Use for three to six ordered steps toward a goal: project phases, onboarding journeys, implementation or go-to-market plans, customer journeys. Equal turns show order only, never duration or effort. Not for cycles, branching processes, dated timelines that need a time scale, or comparisons."
+   "usageNote": "Use for three to six ordered steps toward a goal: project phases, onboarding journeys, implementation or go-to-market plans, customer journeys. Equal turns show order only, never duration or effort. Not for cycles, branching processes, dated timelines that need a time scale, or comparisons.",
+   "width": 998,
+   "height": 565,
+   "bytes": 73820,
+   "sha256": "2535279991238a6e41c91f2943a9d83217e9a479c4fce2bf5b3233bd655b07d3",
+   "thumbWidth": 1200,
+   "thumbHeight": 679,
+   "svg": "svg/process-winding-road.svg",
+   "thumb": "thumbs/process-winding-road.webp",
+   "reviewed": true
   },
   {
    "id": "process-yield-inspection-trays",
@@ -13991,7 +14072,16 @@
     "comparison"
    ],
    "description": "A sequence of identical trays marks individual units retained, removed at the current gate, or already absent.",
-   "usageNote": "Use for a single small cohort checked at consecutive gates, such as a production lot, a reviewed shipment, or an application shortlist. Counts refer to units, with no replacements added."
+   "usageNote": "Use for a single small cohort checked at consecutive gates, such as a production lot, a reviewed shipment, or an application shortlist. Counts refer to units, with no replacements added.",
+   "width": 826,
+   "height": 371,
+   "bytes": 90427,
+   "sha256": "865e6a2502b871fd700ff612f9c8c567049635fbf5cf1f919d54c0eee6d33d11",
+   "thumbWidth": 1200,
+   "thumbHeight": 539,
+   "svg": "svg/process-yield-inspection-trays.svg",
+   "thumb": "thumbs/process-yield-inspection-trays.webp",
+   "reviewed": true
   },
   {
    "id": "process-zigzag-diamond-steps",

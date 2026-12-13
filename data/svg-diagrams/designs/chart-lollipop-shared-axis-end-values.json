@@ -1,0 +1,37 @@
+{
+ "id": "chart-lollipop-shared-axis-end-values",
+ "title": "Chart · horizontal lollipop · shared numeric axis · end values",
+ "description": "Three to ten named categories along the vertical axis with horizontal thin stems extending from an explicit zero baseline on a shared numeric axis to endpoint markers, formatted values placed outside the dots, and support for signed, positive, or mixed numeric observations.",
+ "usageNote": "Use for compact, low-ink comparison of 3–10 signed, positive, or zero numeric observations across named categories on a single quantitative scale. Not for progress/completion rates, paired before/after values, or multiple series.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 640,
+ "height": 311,
+ "bytes": 51469,
+ "sha256": "0c34e2f06679c3c5da0f379b2938d69b74a23f11a118c25cc2a93a5790e846c2",
+ "thumbWidth": 1200,
+ "thumbHeight": 583,
+ "upstream": {
+  "sha256": "c4fbd4fd9ff11e19c890e49ea5809787c7c13e06abf32ad2606a29043aa9d5be",
+  "bytes": 19553,
+  "renderedAt": "2026-12-13T00:44:37.088Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:39:11.361Z",
+  "summary": "Tightened the heading and subtitle to use consistent support-channel and net promoter score wording, mapped slate greys to zinc, and widened the embedded font.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 140368,
+   "docxBytes": 88723,
+   "at": "2026-12-13T21:38:36.946Z"
+  }
+ }
+}

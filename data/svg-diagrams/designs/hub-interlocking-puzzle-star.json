@@ -1,0 +1,37 @@
+{
+ "id": "hub-interlocking-puzzle-star",
+ "title": "Hub & spoke · interlocking 5-point jigsaw puzzle star · central pentagon core · flanking callouts",
+ "description": "A five-point interlocking puzzle star with a central pentagon core holding the unifying hub concept and five colored triangular star-point puzzle pieces locking onto its edges via matched jigsaw tabs and recessed sockets with uniform parallel gutters. Each star point carries an icon and faceted bevel shading, paired with five color-coded flanking callouts anchored by ring markers and horizontal leaders.",
+ "usageNote": "Use to present a central concept, strategy, or platform supported by exactly five interlocking pillars, capabilities, or principles—such as customer trust architecture, core values, product pillars, or strategic priorities. Not for ordered sequences, branching flows, or quantitative comparisons.",
+ "categories": [
+  "hub-and-spoke",
+  "framework"
+ ],
+ "width": 948,
+ "height": 517,
+ "bytes": 80646,
+ "sha256": "d52dc437454a150615614e241dd4eb1a428120a00365f7b5fa0fbd6f08bc4191",
+ "thumbWidth": 1200,
+ "thumbHeight": 654,
+ "upstream": {
+  "sha256": "238bd87c7ba73c0b269b60f79b8570be034efc1ef76195cc6f0c08d84f50885d",
+  "bytes": 47977,
+  "renderedAt": "2026-12-13T00:56:38.831Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:39:10.004Z",
+  "summary": "Removed parenthetical hedge from heading, marked subtitle as example, rebalanced three orphaned callout descriptions, and darkened low-contrast hub and pillar labels.",
+  "changes": {
+   "textLines": 10,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 345410,
+   "docxBytes": 288210,
+   "at": "2026-12-13T21:38:23.324Z"
+  }
+ }
+}

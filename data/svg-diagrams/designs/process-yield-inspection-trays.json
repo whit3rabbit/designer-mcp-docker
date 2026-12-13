@@ -1,0 +1,37 @@
+{
+ "id": "process-yield-inspection-trays",
+ "title": "Inspection yield · projected unit trays · rejected units",
+ "description": "A sequence of identical trays marks individual units retained, removed at the current gate, or already absent.",
+ "usageNote": "Use for a single small cohort checked at consecutive gates, such as a production lot, a reviewed shipment, or an application shortlist. Counts refer to units, with no replacements added.",
+ "categories": [
+  "process",
+  "comparison"
+ ],
+ "width": 826,
+ "height": 371,
+ "bytes": 90427,
+ "sha256": "865e6a2502b871fd700ff612f9c8c567049635fbf5cf1f919d54c0eee6d33d11",
+ "thumbWidth": 1200,
+ "thumbHeight": 539,
+ "upstream": {
+  "sha256": "48dbd135c72e62cce9a6a73b85d358e2e5be747e8acffb9d4e1b5a47214a98e3",
+  "bytes": 57629,
+  "renderedAt": "2026-12-13T01:08:29.880Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:41:06.190Z",
+  "summary": "Changed subtitle from Illustrative to Example, moved greys onto the zinc ramp, and aligned the darker blue block face from #245cd6 to #1d4ed8.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 214805,
+   "docxBytes": 161579,
+   "at": "2026-12-13T21:39:57.684Z"
+  }
+ }
+}

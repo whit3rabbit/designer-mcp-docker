@@ -1,0 +1,37 @@
+{
+ "id": "process-winding-road",
+ "title": "Process · broad winding road of U-turns ending in an arrow · one colored turn per step · icon on each turn · numbered step labels above and below",
+ "description": "A broad road winding in alternating U-turns from a start stem to an arrowhead, each turn painted in its step's color with a dotted center line and the step's icon at its apex. A short stem leads from each apex to a numbered pill, the step's title and its description, alternately above and below the road.",
+ "usageNote": "Use for three to six ordered steps toward a goal: project phases, onboarding journeys, implementation or go-to-market plans, customer journeys. Equal turns show order only, never duration or effort. Not for cycles, branching processes, dated timelines that need a time scale, or comparisons.",
+ "categories": [
+  "process",
+  "roadmap"
+ ],
+ "width": 998,
+ "height": 565,
+ "bytes": 73820,
+ "sha256": "2535279991238a6e41c91f2943a9d83217e9a479c4fce2bf5b3233bd655b07d3",
+ "thumbWidth": 1200,
+ "thumbHeight": 679,
+ "upstream": {
+  "sha256": "5f4ee0134c966a84f895540c071b4f871bc04345658d444f6539d518af0ea3fb",
+  "bytes": 42099,
+  "renderedAt": "2026-12-12T22:21:50.281Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:39:27.839Z",
+  "summary": "Rewrapped three step descriptions to remove orphaned final words, aligned terminology and phrasing across steps, moved blue near-misses to the accent blue ramp, and darkened two low-contrast step headings.",
+  "changes": {
+   "textLines": 10,
+   "colors": 12
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 372813,
+   "docxBytes": 310765,
+   "at": "2026-12-13T21:38:36.907Z"
+  }
+ }
+}

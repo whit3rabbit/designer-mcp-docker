@@ -1,0 +1,37 @@
+{
+ "id": "chart-market-sizing-isometric-stacked-tiers-area-callouts",
+ "title": "Market sizing · isometric stacked cylinder tiers · top-face area by amount · leader labels with amount",
+ "description": "Two to four projected cylinder tiers of equal height stacked concentrically on a round board, the largest level at the bottom, each tier's top-face area exactly proportional to its supplied amount, so the ring each tier leaves exposed is the part of it outside the next level. Upright labels beside the stack hold each level's name, exact amount and optional description, with a leader to a marker on that tier's exposed ring; the board's front names the measured quantity.",
+ "usageNote": "Suits nested sizes of one quantity where each level is a subset of the one below it, when a solid presentation look suits the slide: total, serviceable and obtainable market (TAM, SAM, SOM), addressable users narrowing to reachable and converted users, a sales universe narrowing to qualified pipeline, or a total budget narrowing to allocated and spent. Amounts share one unit, are positive and never increase upward; tier height is equal and carries no data. Not for independent categories, parts of a whole side by side, overlapping sets, zero levels or precise reading of small differences; use a donut, treemap, Venn or the flat nested circles for those.",
+ "categories": [
+  "chart",
+  "layers"
+ ],
+ "width": 616,
+ "height": 453,
+ "bytes": 99604,
+ "sha256": "1bf696afe27aa36862a5b732a4b7c677343613ff3f0eccba79606f99a3a885fb",
+ "thumbWidth": 1200,
+ "thumbHeight": 882,
+ "upstream": {
+  "sha256": "a4402a7c61df8304344d261708cf65addf62ba4e32bf2d88ac43a7813fd84c80",
+  "bytes": 69809,
+  "renderedAt": "2026-12-12T22:22:18.888Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:39:25.867Z",
+  "summary": "Reworded the subtitle to open with Example, tightened the scale footnote, and mapped greys onto the zinc ramp while keeping the blue tier scale.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 242749,
+   "docxBytes": 192738,
+   "at": "2026-12-13T21:38:38.626Z"
+  }
+ }
+}
