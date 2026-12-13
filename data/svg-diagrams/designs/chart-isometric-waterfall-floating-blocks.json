@@ -1,0 +1,36 @@
+{
+ "id": "chart-isometric-waterfall-floating-blocks",
+ "title": "Waterfall · isometric floating blocks · running-total ledges · names on the floor face",
+ "description": "An opening total stands as a solid block on a shared floor, each signed change floats as a block exactly at the running total, rising for an increase and hanging for a decrease, thin ledges carry each level to the next block, and the closing total stands on the floor; heights share one exact scale.",
+ "usageNote": "For a bridge from an opening to a closing total through two to six ordered signed changes, such as cash, revenue, headcount or budget, when a solid presentation look suits the slide. Every running total must stay at zero or above. Block colors distinguish totals, increases and decreases only; they do not mark changes as good or bad. Not for negative balances, more than six changes, long step names or precise reading against gridlines.",
+ "categories": [
+  "chart"
+ ],
+ "width": 678,
+ "height": 415,
+ "bytes": 103231,
+ "sha256": "108b33b8c6bc246856f3b3c9cb5c8ca72aa9b754225b57d04e4ecb01da3c856f",
+ "thumbWidth": 1200,
+ "thumbHeight": 735,
+ "upstream": {
+  "sha256": "74777229f1d09358b4820af329bfe7c74d981f88587b9699f476cfc9a1fa1a5d",
+  "bytes": 70931,
+  "renderedAt": "2026-12-13T00:44:29.564Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:46:31.199Z",
+  "summary": "Harmonised slate neutrals onto the zinc ramp, kept the floor front face (#e4e4e7) and ledge rims (#d4d4d8) distinct from lighter top faces so 3D shading stays intact, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 0,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 179161,
+   "docxBytes": 128215,
+   "at": "2026-12-13T21:43:37.482Z"
+  }
+ }
+}

@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 135
+   "baked": 137
   },
   {
    "id": "table",
@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 60
+   "baked": 61
   },
   {
    "id": "roadmap",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 149
+   "baked": 153
   },
   {
    "id": "funnel",
@@ -84,7 +84,7 @@
    "id": "pyramid",
    "title": "Pyramid",
    "total": 36,
-   "baked": 18
+   "baked": 20
   },
   {
    "id": "layers",
@@ -114,7 +114,7 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 52
+   "baked": 53
   },
   {
    "id": "stats",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 136
+   "baked": 139
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 138
+   "baked": 139
   }
  ],
  "total": 1073,
- "baked": 708,
+ "baked": 716,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -2992,7 +2992,16 @@
     "chart"
    ],
    "description": "An opening total stands as a solid block on a shared floor, each signed change floats as a block exactly at the running total, rising for an increase and hanging for a decrease, thin ledges carry each level to the next block, and the closing total stands on the floor; heights share one exact scale.",
-   "usageNote": "For a bridge from an opening to a closing total through two to six ordered signed changes, such as cash, revenue, headcount or budget, when a solid presentation look suits the slide. Every running total must stay at zero or above. Block colors distinguish totals, increases and decreases only; they do not mark changes as good or bad. Not for negative balances, more than six changes, long step names or precise reading against gridlines."
+   "usageNote": "For a bridge from an opening to a closing total through two to six ordered signed changes, such as cash, revenue, headcount or budget, when a solid presentation look suits the slide. Every running total must stay at zero or above. Block colors distinguish totals, increases and decreases only; they do not mark changes as good or bad. Not for negative balances, more than six changes, long step names or precise reading against gridlines.",
+   "width": 678,
+   "height": 415,
+   "bytes": 103231,
+   "sha256": "108b33b8c6bc246856f3b3c9cb5c8ca72aa9b754225b57d04e4ecb01da3c856f",
+   "thumbWidth": 1200,
+   "thumbHeight": 735,
+   "svg": "svg/chart-isometric-waterfall-floating-blocks.svg",
+   "thumb": "thumbs/chart-isometric-waterfall-floating-blocks.webp",
+   "reviewed": true
   },
   {
    "id": "chart-jar-rocks-pebbles-sand-capacity",
@@ -3170,7 +3179,16 @@
     "comparison"
    ],
    "description": "A supplied retention and coverage limit produce an exact payout schedule. Projected loss stacks split the same losses into retained, covered, and above-limit portions.",
-   "usageNote": "Use to illustrate a defined per-event retention and cap for insurance, service credits, or a capped reimbursement rule. All losses and limits use the same basis."
+   "usageNote": "Use to illustrate a defined per-event retention and cap for insurance, service credits, or a capped reimbursement rule. All losses and limits use the same basis.",
+   "width": 936,
+   "height": 521,
+   "bytes": 91629,
+   "sha256": "e93ef08d0d9879f825e60af2382ce5d6c3c0967db9e1d43fd206bfd278578941",
+   "thumbWidth": 1200,
+   "thumbHeight": 668,
+   "svg": "svg/chart-loss-coverage-layer-cut.svg",
+   "thumb": "thumbs/chart-loss-coverage-layer-cut.webp",
+   "reviewed": true
   },
   {
    "id": "chart-marble-jars-counted-category-mix",
@@ -3331,7 +3349,16 @@
     "comparison"
    ],
    "description": "Two equal semicircular rings divide a cohort by count and by a second additive measure. Every segment keeps its position in the shared reading order.",
-   "usageNote": "Use for customer outcomes by account count and opening revenue, shipments by parcel count and weight, or purchases by order count and spend. Each half totals its own complete denominator."
+   "usageNote": "Use for customer outcomes by account count and opening revenue, shipments by parcel count and weight, or purchases by order count and spend. Each half totals its own complete denominator.",
+   "width": 784,
+   "height": 525,
+   "bytes": 98950,
+   "sha256": "dc5bd7a2606f866af1a03b31b465b29c265641d14e9fd27bc2691f84fdbb640d",
+   "thumbWidth": 1200,
+   "thumbHeight": 803,
+   "svg": "svg/chart-mix-paired-half-rings.svg",
+   "thumb": "thumbs/chart-mix-paired-half-rings.webp",
+   "reviewed": true
   },
   {
    "id": "chart-monte-carlo-unit-cube-gates",
@@ -9810,7 +9837,16 @@
     "framework"
    ],
    "description": "Three to six peer capabilities fanning across a sculpted 3D semicircular arch around one left-side hub medallion and description block. Each annular wedge carries a recessed shaded inner collar band, directional chamfered outer bevel, pillowed face, extruded downward thickness skirt, lit crest highlights, and a centered circular icon badge, linked across a segmented orbital arc to the central hub and out to arc-staggered right-side callouts via contour-anchored markers and horizontal leaders.",
-   "usageNote": "Use for 3–6 peer capabilities, pillars, service domains, or functional areas that radiate from one central hub or operating core: revenue operations, platform services, customer experience pillars, or portfolio capabilities. Segment areas are schematic and carry no numeric weight or sequence. Not for quantitative shares, ordered timelines, hierarchies, or models with fewer than three or more than six parts."
+   "usageNote": "Use for 3–6 peer capabilities, pillars, service domains, or functional areas that radiate from one central hub or operating core: revenue operations, platform services, customer experience pillars, or portfolio capabilities. Segment areas are schematic and carry no numeric weight or sequence. Not for quantitative shares, ordered timelines, hierarchies, or models with fewer than three or more than six parts.",
+   "width": 796,
+   "height": 629,
+   "bytes": 84838,
+   "sha256": "f44472ece2f480db8cdbfe275495a30507def830785022ec4c00368bc2da2a04",
+   "thumbWidth": 1200,
+   "thumbHeight": 948,
+   "svg": "svg/hub-semicircle-arc-segments.svg",
+   "thumb": "thumbs/hub-semicircle-arc-segments.webp",
+   "reviewed": true
   },
   {
    "id": "hub-side-columns-elbow-cards",
@@ -13900,7 +13936,16 @@
     "process"
    ],
    "description": "Three to six equal thick arches standing side by side on one shared floor slab, each a half annulus on two straight legs extruded back in depth: its front face carries the step number on its crown, its outer barrel shows over the crown and down its right leg and tucks behind the next arch's front leg, and its inner wall shows up its left leg through the opening, every curved wall shaded continuously by the direction it faces. Each step's title and description sit in a column centered under its arch.",
-   "usageNote": "Use for three to six steps that follow one another in order: onboarding journeys, implementation phases, hiring or sales processes, product launch plans, research or service delivery stages. Equal arches show order only, never duration, size or effort. Not for cycles, branching flows, dated timelines or quantities."
+   "usageNote": "Use for three to six steps that follow one another in order: onboarding journeys, implementation phases, hiring or sales processes, product launch plans, research or service delivery stages. Equal arches show order only, never duration, size or effort. Not for cycles, branching flows, dated timelines or quantities.",
+   "width": 958,
+   "height": 437,
+   "bytes": 196076,
+   "sha256": "67437696feb44b9dabe4ddb1c8090fcc24ca857556fc80239fd543401aef453f",
+   "thumbWidth": 1200,
+   "thumbHeight": 547,
+   "svg": "svg/process-standing-arch-row.svg",
+   "thumb": "thumbs/process-standing-arch-row.webp",
+   "reviewed": true
   },
   {
    "id": "process-station-traveler-routes",
@@ -14077,7 +14122,16 @@
     "timeline"
    ],
    "description": "Four to six overlapping helical ribbon segments twisting along a horizontal axis and launching into an angled upward final arrow, with cylindrical roll shading, overlap cast shadows, alternating stage numerals and icons on the upper and lower lobes, and aligned alternating captions above and below.",
-   "usageNote": "Suits sequential 4–6 step processes, growth journeys, product delivery pipelines, or transformation workflows that build momentum toward an outcome. Not for branching workflows, parallel lanes, or quantitative charts."
+   "usageNote": "Suits sequential 4–6 step processes, growth journeys, product delivery pipelines, or transformation workflows that build momentum toward an outcome. Not for branching workflows, parallel lanes, or quantitative charts.",
+   "width": 838,
+   "height": 555,
+   "bytes": 63868,
+   "sha256": "817da58e1f9d5203a19c9a5bce0d679696d9cb554b0d0af687e68bc3c18a0be5",
+   "thumbWidth": 1200,
+   "thumbHeight": 795,
+   "svg": "svg/process-twisted-helix-arrow.svg",
+   "thumb": "thumbs/process-twisted-helix-arrow.webp",
+   "reviewed": true
   },
   {
    "id": "process-value-stream-ladder",
@@ -14603,7 +14657,16 @@
     "process"
    ],
    "description": "Three to six narrowing sculpted 3D beveled capsule tiers stacked from base foundation to apex, threaded by one continuous tubular serpentine switchback rail that sweeps concentrically around alternating tier ends before cradling a summit goal badge and ending in a directional arrowhead. Each tier's unobstructed opposite end anchors a marker and horizontal leader to its description in alternating left and right columns, deepening along a progressive tonal ramp from base to apex.",
-   "usageNote": "Use for 3–6 ascending capability levels, maturity climbs, progressive training paths, or foundational-to-summit roadmaps where each tier narrows toward one overarching goal. Tier widths and taper are schematic and carry no numeric weight. Not for quantitative funnels, unordered lists, branching workflows, or models with fewer than three or more than six levels."
+   "usageNote": "Use for 3–6 ascending capability levels, maturity climbs, progressive training paths, or foundational-to-summit roadmaps where each tier narrows toward one overarching goal. Tier widths and taper are schematic and carry no numeric weight. Not for quantitative funnels, unordered lists, branching workflows, or models with fewer than three or more than six levels.",
+   "width": 936,
+   "height": 603,
+   "bytes": 59743,
+   "sha256": "0a257a9cd9a87b907734e53f4166d741b0dfc59f0cb1ac017d85480f7b8ef426",
+   "thumbWidth": 1200,
+   "thumbHeight": 773,
+   "svg": "svg/pyramid-serpentine-rail-tiers.svg",
+   "thumb": "thumbs/pyramid-serpentine-rail-tiers.webp",
+   "reviewed": true
   },
   {
    "id": "pyramid-span-ziggurat-person-bricks",
@@ -14719,7 +14782,16 @@
     "process"
    ],
    "description": "Three to five square tiers of toy bricks with real thickness, seen corner on, each two brick courses tall in running bond and stepped in by one stud on every side so it sits wholly on the tier below. Round studs stand on each exposed ledge and on the top brick. Numbered labels with a title and description stand upright on the left, each joined by a level leader to its tier's corner.",
-   "usageNote": "Use for three to five layers where each rests on the one below: a product platform from data up to experience, capability foundations, a learning curriculum, an operating model, a needs hierarchy. Supply the foundation first. Tier sizes step evenly and are schematic, never amounts, effort or importance. Not for quantities, cycles, unordered categories or more than five layers."
+   "usageNote": "Use for three to five layers where each rests on the one below: a product platform from data up to experience, capability foundations, a learning curriculum, an operating model, a needs hierarchy. Supply the foundation first. Tier sizes step evenly and are schematic, never amounts, effort or importance. Not for quantities, cycles, unordered categories or more than five layers.",
+   "width": 868,
+   "height": 657,
+   "bytes": 146250,
+   "sha256": "ce2a67ad0e1d5008de742c89985aaede373cca167ded607240fd8256f86c5854",
+   "thumbWidth": 1200,
+   "thumbHeight": 908,
+   "svg": "svg/pyramid-toy-brick-tiers.svg",
+   "thumb": "thumbs/pyramid-toy-brick-tiers.webp",
+   "reviewed": true
   },
   {
    "id": "pyramid-wrapped-cone-petals",

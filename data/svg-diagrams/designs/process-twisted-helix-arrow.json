@@ -1,0 +1,37 @@
+{
+ "id": "process-twisted-helix-arrow",
+ "title": "Process · twisted helix ribbon · ascending final arrow · alternating captions",
+ "description": "Four to six overlapping helical ribbon segments twisting along a horizontal axis and launching into an angled upward final arrow, with cylindrical roll shading, overlap cast shadows, alternating stage numerals and icons on the upper and lower lobes, and aligned alternating captions above and below.",
+ "usageNote": "Suits sequential 4–6 step processes, growth journeys, product delivery pipelines, or transformation workflows that build momentum toward an outcome. Not for branching workflows, parallel lanes, or quantitative charts.",
+ "categories": [
+  "process",
+  "timeline"
+ ],
+ "width": 838,
+ "height": 555,
+ "bytes": 63868,
+ "sha256": "817da58e1f9d5203a19c9a5bce0d679696d9cb554b0d0af687e68bc3c18a0be5",
+ "thumbWidth": 1200,
+ "thumbHeight": 795,
+ "upstream": {
+  "sha256": "946e39b8b0c616f985c4afdd99aecabda96c9d3ca06ecc3d41d0b5607f356327",
+  "bytes": 35436,
+  "renderedAt": "2026-12-13T01:08:26.663Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:46:59.450Z",
+  "summary": "Removed parenthetical hedge from the heading, marked the subtitle as an example rollout, balanced line wraps in Blueprint and Configuration, moved greys to zinc, and aligned Discovery heading blue to #1e40af.",
+  "changes": {
+   "textLines": 7,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 479442,
+   "docxBytes": 412887,
+   "at": "2026-12-13T21:45:16.078Z"
+  }
+ }
+}

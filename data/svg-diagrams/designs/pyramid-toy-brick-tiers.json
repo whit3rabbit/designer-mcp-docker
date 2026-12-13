@@ -1,0 +1,37 @@
+{
+ "id": "pyramid-toy-brick-tiers",
+ "title": "Pyramid · stepped toy-brick tiers in corner view · studs on every exposed ledge · numbered tier labels with leaders on the left",
+ "description": "Three to five square tiers of toy bricks with real thickness, seen corner on, each two brick courses tall in running bond and stepped in by one stud on every side so it sits wholly on the tier below. Round studs stand on each exposed ledge and on the top brick. Numbered labels with a title and description stand upright on the left, each joined by a level leader to its tier's corner.",
+ "usageNote": "Use for three to five layers where each rests on the one below: a product platform from data up to experience, capability foundations, a learning curriculum, an operating model, a needs hierarchy. Supply the foundation first. Tier sizes step evenly and are schematic, never amounts, effort or importance. Not for quantities, cycles, unordered categories or more than five layers.",
+ "categories": [
+  "pyramid",
+  "process"
+ ],
+ "width": 868,
+ "height": 657,
+ "bytes": 146250,
+ "sha256": "ce2a67ad0e1d5008de742c89985aaede373cca167ded607240fd8256f86c5854",
+ "thumbWidth": 1200,
+ "thumbHeight": 908,
+ "upstream": {
+  "sha256": "73f027a30b0c4101f0a89b4ae1b2b7513c2a3a16427d1a9368c32dc10c59b6a2",
+  "bytes": 113511,
+  "renderedAt": "2026-12-13T00:41:04.723Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:48:00.722Z",
+  "summary": "Made tier 4 description a parallel noun phrase without an orphaned word, balanced line wraps across all five tier descriptions, and moved neutrals to zinc.",
+  "changes": {
+   "textLines": 10,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 492403,
+   "docxBytes": 431229,
+   "at": "2026-12-13T21:46:21.709Z"
+  }
+ }
+}
