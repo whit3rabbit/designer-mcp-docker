@@ -1,0 +1,37 @@
+{
+ "id": "funnel-bow-tie-shared-threshold-stages",
+ "title": "Funnel · bow-tie · shared threshold · stage bands",
+ "description": "Two narrowing stage bands pass through one shared threshold and continue into two widening stage bands, with forward direction and short phase headings.",
+ "usageNote": "For a qualitative sequence that first selects or focuses, crosses a shared decision or commitment, then broadens its activity or reach. Suits winning and growing a customer relationship, recruiting and developing an employee, or screening and scaling an idea. Two stages on each side retain supplied phase membership and order. Widths express narrowing and expansion conceptually, never population, conversion, revenue, duration or measured strength. Not for two independent funnels, flows that both enter the center, numeric funnels, branching paths or cycles.",
+ "categories": [
+  "funnel",
+  "process"
+ ],
+ "width": 828,
+ "height": 409,
+ "bytes": 55811,
+ "sha256": "5348819bec496f2aaa363894e9dedd6e655144bd72951dc67c34cabd5d1595ed",
+ "thumbWidth": 1200,
+ "thumbHeight": 593,
+ "upstream": {
+  "sha256": "f7fa425cf539ed0673aad66e1e0ff1ea695cd051291b45cf214f75ab2c026a27",
+  "bytes": 22489,
+  "renderedAt": "2026-12-13T00:55:09.316Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:17:52.638Z",
+  "summary": "Subtitle now marks the example data, and the two-line stage and threshold descriptions were rewrapped so no line ends in a single orphaned word; greys moved to the zinc ramp with no contrast failures.",
+  "changes": {
+   "textLines": 7,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 210020,
+   "docxBytes": 146343,
+   "at": "2026-12-13T15:15:26.386Z"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "matrix-categorical-axes-shared-markers-choice-key",
+ "title": "Matrix · two categorical axes · shared position markers · full choice key",
+ "description": "Three or four options share two opposed categorical axes, with exact joint-position markers and a complete grouped key retaining partial unknowns.",
+ "usageNote": "For supplied qualitative choices of three or four options on exactly two opposed criteria: competing brands on personalisation and pace, vendors on cost model and support depth, product concepts on complexity and audience, or initiatives on effort and reach. Low, balanced and high are named categories with schematic spacing, not numeric coordinates. Coincidence shares one marker; partial unknowns remain unplotted and keep both choices visibly in the key. Not for inferred assessment, distances, preference, numerical scores or actual market evidence.",
+ "categories": [
+  "matrix",
+  "comparison"
+ ],
+ "width": 652,
+ "height": 501,
+ "bytes": 53390,
+ "sha256": "ed849e5f236402d796eaab720d22d369d7b8fddb786d7cecb6caacfbdf85de9e",
+ "thumbWidth": 1200,
+ "thumbHeight": 922,
+ "upstream": {
+  "sha256": "3b7c34954a186a4c9b83bec0090a4d4c2ac9ecaabb6433a4389856b12b26c362",
+  "bytes": 21115,
+  "renderedAt": "2026-12-13T01:00:23.906Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:15:39.185Z",
+  "summary": "Rewrote the vague imperative heading to Three salon brands on personalisation and pace, marked the subtitle as example data, and let apply move all greys onto the zinc ramp; no contrast, canvas or overlap issues before or after.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 201536,
+   "docxBytes": 141525,
+   "at": "2026-12-13T15:13:38.865Z"
+  }
+ }
+}

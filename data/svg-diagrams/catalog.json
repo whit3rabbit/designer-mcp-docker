@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 52
+   "baked": 55
   },
   {
    "id": "table",
@@ -24,31 +24,31 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 34
+   "baked": 36
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 24
+   "baked": 26
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 34
+   "baked": 36
   },
   {
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 20
+   "baked": 22
   },
   {
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 60
+   "baked": 61
   },
   {
    "id": "flowchart",
@@ -96,7 +96,7 @@
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 20
+   "baked": 22
   },
   {
    "id": "swot",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 36
+   "baked": 38
   }
  ],
  "total": 1073,
- "baked": 361,
+ "baked": 369,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -5915,7 +5915,16 @@
     "framework"
    ],
    "description": "Named categorical alternatives fill factor columns. Distinct keyed paths select exactly one alternative in every column, and repeated selection keys preserve combination identity where paths meet.",
-   "usageNote": "For morphological exploration of explicitly selected combinations: an event format combining audience, experience and delivery; a meal concept combining base, flavor and service; or a training offer combining cohort, format and pace. Unlike numeric parallel coordinates, positions are categorical alternatives with no magnitude, score or rank. A path states a supplied combination, never compatibility, feasibility or a preferred option. Not for inferred selections, weighted scoring or measured profiles."
+   "usageNote": "For morphological exploration of explicitly selected combinations: an event format combining audience, experience and delivery; a meal concept combining base, flavor and service; or a training offer combining cohort, format and pace. Unlike numeric parallel coordinates, positions are categorical alternatives with no magnitude, score or rank. A path states a supplied combination, never compatibility, feasibility or a preferred option. Not for inferred selections, weighted scoring or measured profiles.",
+   "width": 786,
+   "height": 397,
+   "bytes": 51442,
+   "sha256": "0eb050fcaed58175d1c93d3067b96c912f3fa3931f578c9942abbb3162a8020d",
+   "thumbWidth": 1200,
+   "thumbHeight": 606,
+   "svg": "svg/framework-categorical-choice-columns-combination-paths.svg",
+   "thumb": "thumbs/framework-categorical-choice-columns-combination-paths.webp",
+   "reviewed": true
   },
   {
    "id": "framework-chair-ring-slots-contenders",
@@ -5935,7 +5944,16 @@
     "comparison"
    ],
    "description": "A shared claim spans its supporting reasons. Each challenge branches off the reason it addresses and stays paired with its supplied response.",
-   "usageNote": "Use for a proposal, decision review or design critique with two or three supplied reasons, linked evidence, and targeted objections."
+   "usageNote": "Use for a proposal, decision review or design critique with two or three supplied reasons, linked evidence, and targeted objections.",
+   "width": 850,
+   "height": 539,
+   "bytes": 61106,
+   "sha256": "0b97dd882c9288c5a002e4f00434487a9f02052fcb390a0f59061d450c90d879",
+   "thumbWidth": 1200,
+   "thumbHeight": 761,
+   "svg": "svg/framework-claim-challenge-bridge.svg",
+   "thumb": "thumbs/framework-claim-challenge-bridge.webp",
+   "reviewed": true
   },
   {
    "id": "framework-context-opposed-trait-three-position-lanes",
@@ -6948,7 +6966,16 @@
     "process"
    ],
    "description": "Two narrowing stage bands pass through one shared threshold and continue into two widening stage bands, with forward direction and short phase headings.",
-   "usageNote": "For a qualitative sequence that first selects or focuses, crosses a shared decision or commitment, then broadens its activity or reach. Suits winning and growing a customer relationship, recruiting and developing an employee, or screening and scaling an idea. Two stages on each side retain supplied phase membership and order. Widths express narrowing and expansion conceptually, never population, conversion, revenue, duration or measured strength. Not for two independent funnels, flows that both enter the center, numeric funnels, branching paths or cycles."
+   "usageNote": "For a qualitative sequence that first selects or focuses, crosses a shared decision or commitment, then broadens its activity or reach. Suits winning and growing a customer relationship, recruiting and developing an employee, or screening and scaling an idea. Two stages on each side retain supplied phase membership and order. Widths express narrowing and expansion conceptually, never population, conversion, revenue, duration or measured strength. Not for two independent funnels, flows that both enter the center, numeric funnels, branching paths or cycles.",
+   "width": 828,
+   "height": 409,
+   "bytes": 55811,
+   "sha256": "5348819bec496f2aaa363894e9dedd6e655144bd72951dc67c34cabd5d1595ed",
+   "thumbWidth": 1200,
+   "thumbHeight": 593,
+   "svg": "svg/funnel-bow-tie-shared-threshold-stages.svg",
+   "thumb": "thumbs/funnel-bow-tie-shared-threshold-stages.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-dimensional-acquisition-threshold-retention-loop",
@@ -6959,7 +6986,16 @@
     "process"
    ],
    "description": "A continuous front-facing acquisition taper joins a recurring ring along its actual contour. One threshold state owns the entry throat; three directly labeled recurring stages return downstream of that threshold.",
-   "usageNote": "Use for one-time qualification into continuing customer, employee or member activity. Supply two entry steps, one threshold state and three recurring stages in execution order. The threshold is drawn once outside the recurring path; the final recurring stage returns to the first without repeating acquisition or onboarding. All widths, areas and material depth are schematic. Preserve supplied role wording and state explicitly that the taper does not encode counts."
+   "usageNote": "Use for one-time qualification into continuing customer, employee or member activity. Supply two entry steps, one threshold state and three recurring stages in execution order. The threshold is drawn once outside the recurring path; the final recurring stage returns to the first without repeating acquisition or onboarding. All widths, areas and material depth are schematic. Preserve supplied role wording and state explicitly that the taper does not encode counts.",
+   "width": 678,
+   "height": 443,
+   "bytes": 106537,
+   "sha256": "2a3f13a2fb598bae2f7b6b09394bb7174d905fb711920710cdc15d2d22526353",
+   "thumbWidth": 1200,
+   "thumbHeight": 784,
+   "svg": "svg/funnel-dimensional-acquisition-threshold-retention-loop.svg",
+   "thumb": "thumbs/funnel-dimensional-acquisition-threshold-retention-loop.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-exploded-hollow-shells",
@@ -9123,7 +9159,16 @@
     "comparison"
    ],
    "description": "Three or four options share two opposed categorical axes, with exact joint-position markers and a complete grouped key retaining partial unknowns.",
-   "usageNote": "For supplied qualitative choices of three or four options on exactly two opposed criteria: competing brands on personalisation and pace, vendors on cost model and support depth, product concepts on complexity and audience, or initiatives on effort and reach. Low, balanced and high are named categories with schematic spacing, not numeric coordinates. Coincidence shares one marker; partial unknowns remain unplotted and keep both choices visibly in the key. Not for inferred assessment, distances, preference, numerical scores or actual market evidence."
+   "usageNote": "For supplied qualitative choices of three or four options on exactly two opposed criteria: competing brands on personalisation and pace, vendors on cost model and support depth, product concepts on complexity and audience, or initiatives on effort and reach. Low, balanced and high are named categories with schematic spacing, not numeric coordinates. Coincidence shares one marker; partial unknowns remain unplotted and keep both choices visibly in the key. Not for inferred assessment, distances, preference, numerical scores or actual market evidence.",
+   "width": 652,
+   "height": 501,
+   "bytes": 53390,
+   "sha256": "ed849e5f236402d796eaab720d22d369d7b8fddb786d7cecb6caacfbdf85de9e",
+   "thumbWidth": 1200,
+   "thumbHeight": 922,
+   "svg": "svg/matrix-categorical-axes-shared-markers-choice-key.svg",
+   "thumb": "thumbs/matrix-categorical-axes-shared-markers-choice-key.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-circular-plus-quadrants",
@@ -9498,7 +9543,16 @@
     "comparison"
    ],
    "description": "Six separated tapered spokes share five numbered ordinal positions. Exactly one filled current cell and one dashed target outline belong to each spoke; the complete level key remains below the figure.",
-   "usageNote": "Capability readiness, venue assessment or curriculum evaluation using one supplied ordered scale. Categories are ordinal, not measured distances; unselected cells imply no completed prerequisites. Every row needs an explicit current and target level."
+   "usageNote": "Capability readiness, venue assessment or curriculum evaluation using one supplied ordered scale. Categories are ordinal, not measured distances; unselected cells imply no completed prerequisites. Every row needs an explicit current and target level.",
+   "width": 602,
+   "height": 761,
+   "bytes": 80105,
+   "sha256": "63fb4d2ee6049c46b64dbec9b91eb6e9ab6fc9da2062d7829761561569cad6d0",
+   "thumbWidth": 1200,
+   "thumbHeight": 1517,
+   "svg": "svg/matrix-radial-tapered-spokes-current-target-level-cells.svg",
+   "thumb": "thumbs/matrix-radial-tapered-spokes-current-target-level-cells.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-risk-grid-signal-axes",
@@ -13440,7 +13494,16 @@
     "roadmap"
    ],
    "description": "A measured Gantt grid with phase titles and optional descriptions, equal-width period columns, and accent bars spanning each phase’s inclusive start and end periods exactly. Overlapping phases remain on separate rows.",
-   "usageNote": "Use for two to eight scheduled phases across two to twelve supplied consecutive periods, such as a launch plan by month, a construction schedule by week, or a hiring plan by quarter. This shows period membership, not partial-period timing or exact elapsed-day durations. Not for undated process steps."
+   "usageNote": "Use for two to eight scheduled phases across two to twelve supplied consecutive periods, such as a launch plan by month, a construction schedule by week, or a hiring plan by quarter. This shows period membership, not partial-period timing or exact elapsed-day durations. Not for undated process steps.",
+   "width": 658,
+   "height": 535,
+   "bytes": 51640,
+   "sha256": "f09e9b35d08c595bda2bba7ebd1ec5b587f80eecb7dcd43584f8174b164584f3",
+   "thumbWidth": 1200,
+   "thumbHeight": 975,
+   "svg": "svg/timeline-phase-bars-period-axis.svg",
+   "thumb": "thumbs/timeline-phase-bars-period-axis.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-proportional-date-axis-event-rows",
@@ -13487,7 +13550,16 @@
     "roadmap"
    ],
    "description": "Three to six consecutive phases run along one solid relay lane seen in three-quarter view, each a colored length of track whose length is its elapsed days on one shared scale. Where two phases overlap the lane splits into both owners' colors between white exchange-zone lines with a baton lying across the seam; where a gap separates them the lane breaks open and a baton lies dropped beside it. Each leg leads up to its numbered owner, phase name and dates, and each handoff has a pill below giving the derived overlap or gap in days.",
-   "usageNote": "Use for three to six dated handoffs from one owner to the next: project phases moving between teams, shift or on-call coverage, leadership or vendor transitions, a product passing from build to support. Lengths are true elapsed days and overlaps and gaps are derived from the dates. Not for parallel workstreams, more than two owners at once, undated stages or recurring cycles."
+   "usageNote": "Use for three to six dated handoffs from one owner to the next: project phases moving between teams, shift or on-call coverage, leadership or vendor transitions, a product passing from build to support. Lengths are true elapsed days and overlaps and gaps are derived from the dates. Not for parallel workstreams, more than two owners at once, undated stages or recurring cycles.",
+   "width": 1064,
+   "height": 417,
+   "bytes": 123329,
+   "sha256": "1d7c2843219ebd076c3f5442c10037e2e54dfd542b753d687a80213ab347be2b",
+   "thumbWidth": 1200,
+   "thumbHeight": 470,
+   "svg": "svg/timeline-relay-track-baton-exchange-zones.svg",
+   "thumb": "thumbs/timeline-relay-track-baton-exchange-zones.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-s-curve-ring-sectors",

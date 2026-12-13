@@ -1,0 +1,38 @@
+{
+ "id": "funnel-dimensional-acquisition-threshold-retention-loop",
+ "title": "Lifecycle · dimensional acquisition taper · joined threshold and recurring loop",
+ "description": "A continuous front-facing acquisition taper joins a recurring ring along its actual contour. One threshold state owns the entry throat; three directly labeled recurring stages return downstream of that threshold.",
+ "usageNote": "Use for one-time qualification into continuing customer, employee or member activity. Supply two entry steps, one threshold state and three recurring stages in execution order. The threshold is drawn once outside the recurring path; the final recurring stage returns to the first without repeating acquisition or onboarding. All widths, areas and material depth are schematic. Preserve supplied role wording and state explicitly that the taper does not encode counts.",
+ "categories": [
+  "funnel",
+  "cycle",
+  "process"
+ ],
+ "width": 678,
+ "height": 443,
+ "bytes": 106537,
+ "sha256": "2a3f13a2fb598bae2f7b6b09394bb7174d905fb711920710cdc15d2d22526353",
+ "thumbWidth": 1200,
+ "thumbHeight": 784,
+ "upstream": {
+  "sha256": "30ca721699a893eb93a5f3b11f1c07a9118bbc2dd4d1eead725004b5b1169c94",
+  "bytes": 70111,
+  "renderedAt": "2026-12-13T00:55:10.434Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:18:59.837Z",
+  "summary": "Subtitle now opens with Example per the illustrative-data rule; greys moved to zinc; near-miss blue #245cd6 remapped to #1d4ed8, keeping the ring-hole depth shading distinct.",
+  "changes": {
+   "textLines": 1,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 179068,
+   "docxBytes": 128945,
+   "at": "2026-12-13T15:16:41.573Z"
+  }
+ }
+}

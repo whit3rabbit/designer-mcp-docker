@@ -1,0 +1,37 @@
+{
+ "id": "timeline-phase-bars-period-axis",
+ "title": "Timeline · phase bars · shared period axis · labels on the left · overlaps allowed",
+ "description": "A measured Gantt grid with phase titles and optional descriptions, equal-width period columns, and accent bars spanning each phase’s inclusive start and end periods exactly. Overlapping phases remain on separate rows.",
+ "usageNote": "Use for two to eight scheduled phases across two to twelve supplied consecutive periods, such as a launch plan by month, a construction schedule by week, or a hiring plan by quarter. This shows period membership, not partial-period timing or exact elapsed-day durations. Not for undated process steps.",
+ "categories": [
+  "timeline",
+  "roadmap"
+ ],
+ "width": 658,
+ "height": 535,
+ "bytes": 51640,
+ "sha256": "f09e9b35d08c595bda2bba7ebd1ec5b587f80eecb7dcd43584f8174b164584f3",
+ "thumbWidth": 1200,
+ "thumbHeight": 975,
+ "upstream": {
+  "sha256": "67c1939acacd94da2fecf86377f6fec62a101fc250aee717a6338f8c96e69859",
+  "bytes": 19420,
+  "renderedAt": "2026-12-13T01:13:27.448Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:16:46.935Z",
+  "summary": "Audit-clean data diagram needed no wording or colour edits; published with the automatic zinc grey ramp and widened embedded font.",
+  "changes": {
+   "textLines": 0,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 179801,
+   "docxBytes": 113937,
+   "at": "2026-12-13T15:14:03.347Z"
+  }
+ }
+}
