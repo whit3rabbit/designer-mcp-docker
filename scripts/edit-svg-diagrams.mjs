@@ -10,7 +10,8 @@
  * Usage
  *   node scripts/edit-svg-diagrams.mjs inventory <id>        what a diagram says, and how it measures
  *   node scripts/edit-svg-diagrams.mjs render <id> [--width 1200] [--crop x,y,w,h] [--pristine]
- *   node scripts/edit-svg-diagrams.mjs apply <id> <plan.json>  also places the result in a slide and a page (import.png)
+ *   node scripts/edit-svg-diagrams.mjs apply <id> <plan.json> | apply <id> --plan '<json>'
+ *                                                          edit, place the result in a slide and a page, write review.png
  *   node scripts/edit-svg-diagrams.mjs check <id>             structure, contrast and a real slide and page, again
  *   node scripts/edit-svg-diagrams.mjs publish <id> --summary "what changed"
  *   node scripts/edit-svg-diagrams.mjs revert <id>            back to upstream: drop the staged and the published copy
@@ -297,6 +298,7 @@ function diffCounts(pristine, edited) {
 }
 
 const proofFile = (diagram) => join(reviewDir(diagram), "import", "proof.json");
+const reviewSheetFile = "review.png";
 
 /**
  * Place a diagram in a real slide and a real page and check the files, unless
@@ -305,7 +307,7 @@ const proofFile = (diagram) => join(reviewDir(diagram), "import", "proof.json");
  */
 async function importProof(diagram, source, { force = false } = {}) {
   const hash = sha256(Buffer.from(source));
-  const sheetFile = join(reviewDir(diagram), "import.png");
+  const sheetFile = join(reviewDir(diagram), reviewSheetFile);
   if (!force && existsSync(sheetFile)) {
     try {
       const saved = JSON.parse(readFileSync(proofFile(diagram), "utf8"));
@@ -317,7 +319,7 @@ async function importProof(diagram, source, { force = false } = {}) {
   const png = await renderPng(source, { width: target, opaque: true });
   const outDir = join(reviewDir(diagram), "import");
   const test = await importTest({ png: png.data, title: "Import check", alt: metaOf(parseSvg(source)).title || diagram, outDir, stageDir: STAGE_DIR, log: (message) => console.log(message) });
-  const rendered = test.renders.length ? await contactSheet([png, ...test.renders.map((file) => ({ file }))], sheetFile) : null;
+  const rendered = test.renders.length ? await reviewSheet(png, test.renders, sheetFile) : await labelled(png, reviewSheetFile, "after");
   const proof = {
     sha256: hash,
     ok: test.problems.length === 0,
@@ -333,7 +335,7 @@ async function importProof(diagram, source, { force = false } = {}) {
 
 const proofLines = (diagram, proof) =>
   proof.rendered
-    ? [`import.png: ${join(reviewDir(diagram), "import.png")}  (the diagram, then the slide and the page it was placed in)`]
+    ? [`${reviewSheetFile}: ${join(reviewDir(diagram), reviewSheetFile)}  (the edited diagram, and under it the slide and the page it was placed in)`]
     : ["import: no Quick Look render on this platform, so the slide and the page were checked structurally only"];
 
 /* ---------------------------------------------------------------- commands */
@@ -386,13 +388,21 @@ const commands = {
   },
 
   async apply(diagram) {
-    const planPath = argv[2];
-    if (!planPath || !existsSync(planPath)) fail("usage: apply <id> <plan.json>");
+    // The plan is a file, or JSON given inline with --plan. An inline plan is
+    // kept with the others, so every review leaves the plan it applied behind.
+    const inline = argVal("--plan");
+    const planPath = inline ? join(STAGE_DIR, "plans", `${diagram}.json`) : argv[2];
+    if (!planPath || (!inline && !existsSync(planPath))) fail("usage: apply <id> <plan.json>, or apply <id> --plan '<json>'");
     let plan;
     try {
-      plan = JSON.parse(readFileSync(planPath, "utf8"));
+      plan = JSON.parse(inline ?? readFileSync(planPath, "utf8"));
     } catch (error) {
       fail(`plan is not valid JSON: ${error.message}`);
+    }
+    if (!plan || typeof plan !== "object" || Array.isArray(plan)) fail("a plan is a JSON object");
+    if (inline) {
+      mkdirSync(dirname(planPath), { recursive: true });
+      writeFileSync(planPath, `${JSON.stringify(plan, null, 2)}\n`);
     }
     const { source, pristine } = store.open(diagram);
     const before = await beforeAudit(diagram, pristine);
@@ -651,6 +661,53 @@ const commands = {
     console.log(JSON.stringify({ ...totals, smallestTextPx: { p10: at(0.1), p50: at(0.5), p90: at(0.9) }, mostContrast: worst.slice(0, 8).map((w) => `${w.diagram}:${w.contrast}/${w.lines}`) }, null, 1));
   },
 };
+
+/** An image with a dark label bar above it, fitted into a box on white. */
+async function labelled(input, file, label, width, height) {
+  const { default: sharp } = await import("sharp");
+  const bar = 26;
+  const meta = await sharp(input).metadata();
+  width = width || meta.width;
+  height = height || meta.height;
+  const tag = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${bar}"><rect width="100%" height="100%" fill="#18181b"/><text x="10" y="18" font-family="Helvetica" font-size="15" fill="#ffffff">${label}</text></svg>`);
+  return sharp(input).resize(width, height, { fit: "contain", background: "#ffffff" }).extend({ top: bar, background: "#18181b" }).composite([{ input: tag, left: 0, top: 0 }]).png().toFile(file);
+}
+
+/**
+ * The one image a reviewer reads after an edit: the diagram full width, so
+ * its text can be judged, and under it the slide and the page it was placed
+ * in. Sized to stay under the downscale an image viewer applies.
+ */
+async function reviewSheet(diagram, renders, file) {
+  const { default: sharp } = await import("sharp");
+  const width = 1200;
+  const gap = 16;
+  const bar = 26;
+  const topHeight = bar + Math.round((width * diagram.info.height) / diagram.info.width);
+  const bottom = 440;
+  const slideWidth = Math.round((width - 3 * gap) * 0.64);
+  const pageWidth = width - 3 * gap - slideWidth;
+  // Panels are written out to be composed, then removed: only the one image stays.
+  const panel = async (input, label, w, h) => {
+    const out = join(dirname(file), `.panel-${label}.png`);
+    await labelled(input, out, label, w, h);
+    const data = readFileSync(out);
+    rmSync(out, { force: true });
+    return data;
+  };
+  const top = await panel(diagram.data, "after", width, topHeight - bar);
+  const slide = await panel(readFileSync(renders[0]), "slide", slideWidth, bottom);
+  const page = await panel(readFileSync(renders[1]), "page", pageWidth, bottom);
+  await sharp({ create: { width, height: topHeight + gap + bar + bottom + gap, channels: 3, background: "#a1a1aa" } })
+    .composite([
+      { input: top, left: 0, top: 0 },
+      { input: slide, left: gap, top: topHeight + gap },
+      { input: page, left: 2 * gap + slideWidth, top: topHeight + gap },
+    ])
+    .png()
+    .toFile(file);
+  return file;
+}
 
 /** One review image out of several, each labelled, left to right. */
 async function contactSheet(entries, file) {
