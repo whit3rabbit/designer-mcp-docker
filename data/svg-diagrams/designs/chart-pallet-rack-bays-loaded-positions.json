@@ -1,0 +1,37 @@
+{
+ "id": "chart-pallet-rack-bays-loaded-positions",
+ "title": "Chart · projected pallet racking with one bay per resource · two positions per beam level so bay height is capacity · one loaded pallet of cartons per occupied position · dashed free positions · derived share per bay and run total",
+ "description": "A projected run of warehouse pallet racking on a floor slab: upright frames with front and back posts, base plates and zigzag bracing, shared between neighbouring bays, and pairs of beams per level. Three to five bays stand left to right, each with two pallet positions per level, so its height is its supplied capacity. Occupied positions fill from the bottom left with a wooden pallet on three runners carrying taped cartons; free positions are dashed outlines of the same envelope. A card under each bay gives its name, derived share in use and count, and a key totals occupied and free positions across the run.",
+ "usageNote": "Use for whole-unit occupancy against each resource's own capacity: pallet positions in use per warehouse zone or client, storage slots taken per site, capacity slots booked per team, locker or server slots in use per room. Taller bays hold more and filled positions count exactly. Capacities are even, two to ten positions per bay. Not for amounts that are not whole units, occupancy above capacity, more than five resources, or trends over time.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 750,
+ "height": 683,
+ "bytes": 183171,
+ "sha256": "be4a24aa3c3319b72cf92b57ee0e889dbba8da6294d7f170fa4e3f68c09686c2",
+ "thumbWidth": 1200,
+ "thumbHeight": 1093,
+ "upstream": {
+  "sha256": "49452ccf96254501299c40b8afe17920af1b59e1120444d95607ce4bf7f7938e",
+  "bytes": 153191,
+  "renderedAt": "2026-12-13T00:45:31.912Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:56:18.106Z",
+  "summary": "Aligned near-miss accent blues (#184099 to #1e40af and #245cd6 to #1d4ed8), mapped slate greys onto zinc, and widened the embedded Inter font while keeping all text unchanged.",
+  "changes": {
+   "textLines": 0,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 345462,
+   "docxBytes": 278286,
+   "at": "2026-12-13T21:55:13.692Z"
+  }
+ }
+}

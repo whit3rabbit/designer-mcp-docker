@@ -1,0 +1,37 @@
+{
+ "id": "matrix-crossing-category-ribbons-owned-intersection-fields",
+ "title": "Matrix · crossing category ribbons · owned intersection fields",
+ "description": "Two horizontal category bands cross two vertical category bands. Their four intersections own the supplied combined-case captions, while category headings remain attached to the same continuous ribbons.",
+ "usageNote": "Match audience to channel, urgency to contact method or customer type to service format. The full two-by-two grid has one supplied caption for every exact row/column pair; blended intersections show joint membership, without priority or sequence.",
+ "categories": [
+  "matrix",
+  "framework"
+ ],
+ "width": 570,
+ "height": 436,
+ "bytes": 56747,
+ "sha256": "db8c071ac4cb2e575b413c1058294359f279ba3ab4ea29cbc6e21f2bcaa39b08",
+ "thumbWidth": 1200,
+ "thumbHeight": 918,
+ "upstream": {
+  "sha256": "9cfb0d604a6f292690365adec4784e269a9492848b511bc8977623d6b7a983c1",
+  "bytes": 20650,
+  "renderedAt": "2026-12-13T01:00:28.260Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:56:01.146Z",
+  "summary": "Aligned the four intersection captions as parallel noun phrases, balanced the two-line breaks to remove orphaned words, and moved slate neutrals onto the zinc ramp.",
+  "changes": {
+   "textLines": 5,
+   "colors": 3
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 145038,
+   "docxBytes": 79038,
+   "at": "2026-12-13T21:55:13.641Z"
+  }
+ }
+}

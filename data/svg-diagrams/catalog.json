@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 143
+   "baked": 144
   },
   {
    "id": "table",
@@ -30,13 +30,13 @@
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 46
+   "baked": 48
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 164
+   "baked": 167
   },
   {
    "id": "funnel",
@@ -90,13 +90,13 @@
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 42
+   "baked": 43
   },
   {
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 31
+   "baked": 33
   },
   {
    "id": "swot",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 150
+   "baked": 151
   },
   {
    "id": "map",
@@ -138,7 +138,7 @@
    "id": "list",
    "title": "List",
    "total": 32,
-   "baked": 31
+   "baked": 32
   },
   {
    "id": "cards",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 150
+   "baked": 154
   }
  ],
  "total": 1073,
- "baked": 749,
+ "baked": 757,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -3525,7 +3525,16 @@
     "comparison"
    ],
    "description": "A projected run of warehouse pallet racking on a floor slab: upright frames with front and back posts, base plates and zigzag bracing, shared between neighbouring bays, and pairs of beams per level. Three to five bays stand left to right, each with two pallet positions per level, so its height is its supplied capacity. Occupied positions fill from the bottom left with a wooden pallet on three runners carrying taped cartons; free positions are dashed outlines of the same envelope. A card under each bay gives its name, derived share in use and count, and a key totals occupied and free positions across the run.",
-   "usageNote": "Use for whole-unit occupancy against each resource's own capacity: pallet positions in use per warehouse zone or client, storage slots taken per site, capacity slots booked per team, locker or server slots in use per room. Taller bays hold more and filled positions count exactly. Capacities are even, two to ten positions per bay. Not for amounts that are not whole units, occupancy above capacity, more than five resources, or trends over time."
+   "usageNote": "Use for whole-unit occupancy against each resource's own capacity: pallet positions in use per warehouse zone or client, storage slots taken per site, capacity slots booked per team, locker or server slots in use per room. Taller bays hold more and filled positions count exactly. Capacities are even, two to ten positions per bay. Not for amounts that are not whole units, occupancy above capacity, more than five resources, or trends over time.",
+   "width": 750,
+   "height": 683,
+   "bytes": 183171,
+   "sha256": "be4a24aa3c3319b72cf92b57ee0e889dbba8da6294d7f170fa4e3f68c09686c2",
+   "thumbWidth": 1200,
+   "thumbHeight": 1093,
+   "svg": "svg/chart-pallet-rack-bays-loaded-positions.svg",
+   "thumb": "thumbs/chart-pallet-rack-bays-loaded-positions.webp",
+   "reviewed": true
   },
   {
    "id": "chart-paper-stacks-pending-documents",
@@ -10525,7 +10534,16 @@
     "framework"
    ],
    "description": "Show 3–6 ordered layers of an iceberg: the first visible layer above a waterline and the remaining hidden layers below it. Each distinct label is up to 28 characters with independently optional specific description up to 80. Preserve the supplied order and whether hidden layers are proposed or established. Areas are schematic, not numeric quantities.",
-   "usageNote": "Show 3–6 ordered layers of an iceberg: the first visible layer above a waterline and the remaining hidden layers below it. Each distinct label is up to 28 characters with independently optional specific description up to 80. Preserve the supplied order and whether hidden layers are proposed or established. Areas are schematic, not numeric quantities."
+   "usageNote": "Show 3–6 ordered layers of an iceberg: the first visible layer above a waterline and the remaining hidden layers below it. Each distinct label is up to 28 characters with independently optional specific description up to 80. Preserve the supplied order and whether hidden layers are proposed or established. Areas are schematic, not numeric quantities.",
+   "width": 619,
+   "height": 515,
+   "bytes": 52079,
+   "sha256": "f5aa70057b4584a7c995fa3214d8b8d4724973e6e82607f2becad6382bfab698",
+   "thumbWidth": 1200,
+   "thumbHeight": 998,
+   "svg": "svg/layers-iceberg-visible-hidden.svg",
+   "thumb": "thumbs/layers-iceberg-visible-hidden.webp",
+   "reviewed": true
   },
   {
    "id": "layers-iceberg-waterline-bands",
@@ -10885,7 +10903,16 @@
     "framework"
    ],
    "description": "A pencil standing upright whose painted body is a stack of jigsaw pieces, consecutive pieces locked together by a tab and its matching blank, under an eraser with a metal ferrule and above a sharpened wooden cone and graphite tip. Each piece holds an icon badge; its title and description sit beside the pencil on a leader, alternating right and left.",
-   "usageNote": "Use for three to six parts that together make one piece of work: the components of a proposal, a brief, a lesson plan, a writing guide, a content strategy or a hiring scorecard. Pieces read top to bottom, but equal heights imply no size, weight or duration. Not for quantities, long titles, hierarchies or cycles."
+   "usageNote": "Use for three to six parts that together make one piece of work: the components of a proposal, a brief, a lesson plan, a writing guide, a content strategy or a hiring scorecard. Pieces read top to bottom, but equal heights imply no size, weight or duration. Not for quantities, long titles, hierarchies or cycles.",
+   "width": 774,
+   "height": 867,
+   "bytes": 70765,
+   "sha256": "e9de9021d5e6771793e6faaf081a20bb5089a9e524851be61c96f987ddef4a44",
+   "thumbWidth": 1200,
+   "thumbHeight": 1344,
+   "svg": "svg/list-jigsaw-pencil-pieces.svg",
+   "thumb": "thumbs/list-jigsaw-pencil-pieces.webp",
+   "reviewed": true
   },
   {
    "id": "list-key-shaft-segments",
@@ -11446,7 +11473,16 @@
     "framework"
    ],
    "description": "Four peer quadrants forming a sculpted dimensional circle whose stepped inner cutouts carve a central negative-space plus sign around an inlaid central hub carrying the shared outcome label. Each quadrant arc is drawn with an extruded 3D thickness skirt along its downward-facing arcs and stepped walls, a directional chamfered bevel rim, a pillowed face, lit crest highlights, and a centered circular icon badge over a flat grounded contact shadow. Right-aligned left callouts and left-aligned right callouts anchor to the exact outer circle with markers and leaders.",
-   "usageNote": "Use for four mutually reinforcing pillars, capabilities, or dimensions that combine to create one shared outcome or core value named in the center: platform resilience, product value, workplace effectiveness, or operational excellence. Section areas are schematic and carry no numeric weight, sequence, or axis coordinates. Not for quantitative shares, 2×2 axis-plotted scores, ordered steps, hierarchies, or models with more or fewer than four parts."
+   "usageNote": "Use for four mutually reinforcing pillars, capabilities, or dimensions that combine to create one shared outcome or core value named in the center: platform resilience, product value, workplace effectiveness, or operational excellence. Section areas are schematic and carry no numeric weight, sequence, or axis coordinates. Not for quantitative shares, 2×2 axis-plotted scores, ordered steps, hierarchies, or models with more or fewer than four parts.",
+   "width": 880,
+   "height": 529,
+   "bytes": 77182,
+   "sha256": "ec8f1c4176fad6888e95337f73244dd9f82118f9e6d4d414154f00cd0df4ce7c",
+   "thumbWidth": 1200,
+   "thumbHeight": 721,
+   "svg": "svg/matrix-circular-plus-quadrants.svg",
+   "thumb": "thumbs/matrix-circular-plus-quadrants.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-cohort-transition-relief",
@@ -11493,7 +11529,16 @@
     "framework"
    ],
    "description": "Two horizontal category bands cross two vertical category bands. Their four intersections own the supplied combined-case captions, while category headings remain attached to the same continuous ribbons.",
-   "usageNote": "Match audience to channel, urgency to contact method or customer type to service format. The full two-by-two grid has one supplied caption for every exact row/column pair; blended intersections show joint membership, without priority or sequence."
+   "usageNote": "Match audience to channel, urgency to contact method or customer type to service format. The full two-by-two grid has one supplied caption for every exact row/column pair; blended intersections show joint membership, without priority or sequence.",
+   "width": 570,
+   "height": 436,
+   "bytes": 56747,
+   "sha256": "db8c071ac4cb2e575b413c1058294359f279ba3ab4ea29cbc6e21f2bcaa39b08",
+   "thumbWidth": 1200,
+   "thumbHeight": 918,
+   "svg": "svg/matrix-crossing-category-ribbons-owned-intersection-fields.svg",
+   "thumb": "thumbs/matrix-crossing-category-ribbons-owned-intersection-fields.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-exploded-sphere-quadrants",
@@ -15866,7 +15911,16 @@
     "process"
    ],
    "description": "Three to six hardcover books lying flat, each resting a fixed step further right on the one below so the stack climbs as a staircase. Every book is a solid with two cover boards, a spine across its front carrying the step's number and title between raised bands, and a page block recessed between the boards with ruled page edges on its exposed end. An optional goal stands on the top book as a mortarboard with a tassel. Descriptions sit beside their books, alternating left and right, each on a leader from a marker on its book.",
-   "usageNote": "Use for three to six levels that each build on the one before: learning paths, curricula, certification or skill levels, onboarding programmes, knowledge building in a research or product team. Equal books show order and dependence only, never size, effort or time. Not for cycles, unrelated categories, quantities, parallel tracks or long step titles."
+   "usageNote": "Use for three to six levels that each build on the one before: learning paths, curricula, certification or skill levels, onboarding programmes, knowledge building in a research or product team. Equal books show order and dependence only, never size, effort or time. Not for cycles, unrelated categories, quantities, parallel tracks or long step titles.",
+   "width": 1188,
+   "height": 455,
+   "bytes": 145708,
+   "sha256": "b14f5bd6801481c021c9c293928899c9edfd1cd75944d200ed3e6d0566cb5e93",
+   "thumbWidth": 1200,
+   "thumbHeight": 460,
+   "svg": "svg/steps-book-stack-staircase.svg",
+   "thumb": "thumbs/steps-book-stack-staircase.webp",
+   "reviewed": true
   },
   {
    "id": "steps-card-grid-numbered-icons",
@@ -15931,7 +15985,16 @@
     "roadmap"
    ],
    "description": "Three to five angular multi-faceted 3D ice floes stepping across calm arctic water from left to right. Each floe rises gently higher than the last with a faceted snow-white top shelf carrying an icon badge, shaded vertical glacier cliff faces bearing its step number (01 to 05), a darker refracted ice keel visible beneath the wavy waterline, and concentric water ripples. Aligned step titles and descriptions sit cleanly below the keels in the water band.",
-   "usageNote": "Use for three to five ordered steps, phases or roadmap stages moving from one milestone to the next: a cloud migration, a product launch sequence, a customer onboarding flow, an incident recovery plan or a market expansion roadmap. Floe heights are schematic and show step order only, never duration, effort or quantity. Not for more than five steps, branching workflows, cycles, comparisons or numeric data."
+   "usageNote": "Use for three to five ordered steps, phases or roadmap stages moving from one milestone to the next: a cloud migration, a product launch sequence, a customer onboarding flow, an incident recovery plan or a market expansion roadmap. Floe heights are schematic and show step order only, never duration, effort or quantity. Not for more than five steps, branching workflows, cycles, comparisons or numeric data.",
+   "width": 856,
+   "height": 443,
+   "bytes": 68463,
+   "sha256": "8c544f3afba0998fd43124e4b06111322693ff75f7da745a87eaca74cf499ebd",
+   "thumbWidth": 1200,
+   "thumbHeight": 621,
+   "svg": "svg/steps-floating-ice-floes.svg",
+   "thumb": "thumbs/steps-floating-ice-floes.webp",
+   "reviewed": true
   },
   {
    "id": "steps-folded-leaflet-rising-panels",
@@ -15941,7 +16004,16 @@
     "roadmap"
    ],
    "description": "Three to five front-facing panels of one continuous paper sheet with real thickness, folded like an accordion: each panel joins the next through a receding fold face, so the sheet climbs up and back from left to right. The sheet's top edge is folded over into a colored band that runs unbroken across panels and folds, holding each step's icon and title; a raised tab above the band carries the step number, and the description sits on the panel below.",
-   "usageNote": "Use for three to five ordered steps that build on each other: a customer onboarding plan, a hiring process, a product launch sequence, a learning path or a migration plan. Equal rises show order only, never duration, effort or progress amounts. Not for cycles, branching paths, quantities, comparisons or more than five steps."
+   "usageNote": "Use for three to five ordered steps that build on each other: a customer onboarding plan, a hiring process, a product launch sequence, a learning path or a migration plan. Equal rises show order only, never duration, effort or progress amounts. Not for cycles, branching paths, quantities, comparisons or more than five steps.",
+   "width": 840,
+   "height": 421,
+   "bytes": 79280,
+   "sha256": "5e1f65a63768dd88fb61514ff1a130e46ee6d6623aeb92aa13db59784c5724ef",
+   "thumbWidth": 1200,
+   "thumbHeight": 601,
+   "svg": "svg/steps-folded-leaflet-rising-panels.svg",
+   "thumb": "thumbs/steps-folded-leaflet-rising-panels.webp",
+   "reviewed": true
   },
   {
    "id": "steps-folded-pillar-banners",
