@@ -1,0 +1,37 @@
+{
+ "id": "story-arc-setup-payoff",
+ "title": "Story arc · nested setups and payoffs",
+ "description": "Each drawn arch joins a setup to its own payoff. The earliest setup returns last.",
+ "usageNote": "Give two to four setup and payoff pairs in setup order, only for a narrative whose payoffs resolve in reverse order. Use label for the setup and description for the payoff.",
+ "categories": [
+  "framework",
+  "timeline"
+ ],
+ "width": 776,
+ "height": 347,
+ "bytes": 51555,
+ "sha256": "f17945c82df989a8292e95ffb881b0437b025b1f2cc65029998c8dc5602054fe",
+ "thumbWidth": 1200,
+ "thumbHeight": 537,
+ "upstream": {
+  "sha256": "0dcdf327c2dc99e40d9f0d5ca1f9c10e0d95135c8f32bf3f80640f7c05f02bf9",
+  "bytes": 15372,
+  "renderedAt": "2026-12-13T01:12:32.992Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:30:01.841Z",
+  "summary": "Rebalanced the three payoff labels onto even two-line pairs without orphaned words and aligned the outer arch blues (#184099, #b9cdf9) to the gallery blue family (#1e40af, #bfdbfe).",
+  "changes": {
+   "textLines": 6,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 191109,
+   "docxBytes": 143695,
+   "at": "2026-12-13T22:28:54.488Z"
+  }
+ }
+}

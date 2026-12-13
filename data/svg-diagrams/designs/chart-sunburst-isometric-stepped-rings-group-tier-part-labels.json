@@ -1,0 +1,36 @@
+{
+ "id": "chart-sunburst-isometric-stepped-rings-group-tier-part-labels",
+ "title": "Sunburst · isometric stepped rings · raised group tier · part labels around the plinth",
+ "description": "One whole split into two to six groups and their parts as two projected ring tiers on a round plinth: the taller inner ring's sectors are the groups, the lower outer ring splits each group into its parts, every sector sweeping an angle exactly proportional to its amount, with each part's amount and label upright around the plinth, the total in the center and a group key with group totals.",
+ "usageNote": "Suits a two-level breakdown of one total: revenue by region and country, a budget by department and line item, headcount by function and team, traffic by channel and source. Needs positive amounts in one unit, up to four parts per group. Height marks the level, not a value. Use the flat sunburst for more parts per group and a treemap when areas should compare directly.",
+ "categories": [
+  "chart"
+ ],
+ "width": 1048,
+ "height": 807,
+ "bytes": 181720,
+ "sha256": "19eb9dd160c93190fb0fd415c7ea0b36f89812f583b223cf2ffea9ebd3f6aef1",
+ "thumbWidth": 1200,
+ "thumbHeight": 924,
+ "upstream": {
+  "sha256": "78689f70e64061a1afcb0186b56c88f184681ae47aa3561f9ed411293636db08",
+  "bytes": 152174,
+  "renderedAt": "2026-12-13T00:46:35.558Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:30:24.888Z",
+  "summary": "Reworded subtitle to start with Example, mapped greys to zinc, and aligned the crowded Singapore and Brazil top labels onto a clean baseline.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 411437,
+   "docxBytes": 340014,
+   "at": "2026-12-13T22:29:42.502Z"
+  }
+ }
+}

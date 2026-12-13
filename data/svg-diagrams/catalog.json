@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 75
+   "baked": 77
   },
   {
    "id": "roadmap",
@@ -108,7 +108,7 @@
    "id": "venn",
    "title": "Venn",
    "total": 9,
-   "baked": 7
+   "baked": 9
   },
   {
    "id": "hub-and-spoke",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 205
+   "baked": 210
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 210
+   "baked": 213
   }
  ],
  "total": 1073,
- "baked": 892,
+ "baked": 900,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -4394,7 +4394,16 @@
     "chart"
    ],
    "description": "One whole split into two to six groups and their parts as two projected ring tiers on a round plinth: the taller inner ring's sectors are the groups, the lower outer ring splits each group into its parts, every sector sweeping an angle exactly proportional to its amount, with each part's amount and label upright around the plinth, the total in the center and a group key with group totals.",
-   "usageNote": "Suits a two-level breakdown of one total: revenue by region and country, a budget by department and line item, headcount by function and team, traffic by channel and source. Needs positive amounts in one unit, up to four parts per group. Height marks the level, not a value. Use the flat sunburst for more parts per group and a treemap when areas should compare directly."
+   "usageNote": "Suits a two-level breakdown of one total: revenue by region and country, a budget by department and line item, headcount by function and team, traffic by channel and source. Needs positive amounts in one unit, up to four parts per group. Height marks the level, not a value. Use the flat sunburst for more parts per group and a treemap when areas should compare directly.",
+   "width": 1048,
+   "height": 807,
+   "bytes": 181720,
+   "sha256": "19eb9dd160c93190fb0fd415c7ea0b36f89812f583b223cf2ffea9ebd3f6aef1",
+   "thumbWidth": 1200,
+   "thumbHeight": 924,
+   "svg": "svg/chart-sunburst-isometric-stepped-rings-group-tier-part-labels.svg",
+   "thumb": "thumbs/chart-sunburst-isometric-stepped-rings-group-tier-part-labels.webp",
+   "reviewed": true
   },
   {
    "id": "chart-sunburst-two-ring-group-parts-center-total",
@@ -4403,7 +4412,16 @@
     "chart"
    ],
    "description": "A two-ring sunburst: the inner ring's sectors are ordered groups sweeping the sum of their parts, the outer ring splits each group into parts with angles exactly proportional to their amounts, shaded in the group's color. Parts carry leader labels with amount and share; narrow parts are numbered into a side ledger that also lists group totals and zero amounts. The grand total sits in the center.",
-   "usageNote": "Use to show one whole divided into groups and their parts at once: revenue by region and country, a budget by department and line item, headcount by function and team, or traffic by channel and source. Suits 4–24 nonnegative amounts in one unit across 2–6 groups. Not for amounts that do not add up to one whole, negative values, changes over time, comparing many similar-sized parts precisely, or deeper hierarchies."
+   "usageNote": "Use to show one whole divided into groups and their parts at once: revenue by region and country, a budget by department and line item, headcount by function and team, or traffic by channel and source. Suits 4–24 nonnegative amounts in one unit across 2–6 groups. Not for amounts that do not add up to one whole, negative values, changes over time, comparing many similar-sized parts precisely, or deeper hierarchies.",
+   "width": 870,
+   "height": 489,
+   "bytes": 64319,
+   "sha256": "cf3c6c5d848f19d483a416ed5c080b4970f37d51a436290b25a07b0bad606293",
+   "thumbWidth": 1200,
+   "thumbHeight": 674,
+   "svg": "svg/chart-sunburst-two-ring-group-parts-center-total.svg",
+   "thumb": "thumbs/chart-sunburst-two-ring-group-parts-center-total.webp",
+   "reviewed": true
   },
   {
    "id": "chart-survival-step-curves-at-risk-table",
@@ -4451,7 +4469,16 @@
     "timeline"
    ],
    "description": "A ridge tent cut open along its near side. Each parallel workstream is a pole standing under the ridge, its height to scale of its duration; the longest pole holds the ridge up, so the tent is as tall as the longest workstream, and the gap between every other pole and the ridge is its slack.",
-   "usageNote": "Use to show which workstream sets the finish date of parallel work and how much slack the others have: release tracks, migration workstreams, launch preparations, audit streams. Needs three to seven workstreams that run in parallel from the same start, each with a supplied duration in one unit. Not for chained tasks with dependencies or for dates."
+   "usageNote": "Use to show which workstream sets the finish date of parallel work and how much slack the others have: release tracks, migration workstreams, launch preparations, audit streams. Needs three to seven workstreams that run in parallel from the same start, each with a supplied duration in one unit. Not for chained tasks with dependencies or for dates.",
+   "width": 682,
+   "height": 493,
+   "bytes": 94231,
+   "sha256": "02ab90f6290069bb953ce2803dc1c02b242a185b1f3ba61fcacadfb591324e22",
+   "thumbWidth": 1200,
+   "thumbHeight": 867,
+   "svg": "svg/chart-tent-long-pole-slack.svg",
+   "thumb": "thumbs/chart-tent-long-pole-slack.webp",
+   "reviewed": true
   },
   {
    "id": "chart-terrain-ridge-curve-stage-flags",
@@ -4546,7 +4573,16 @@
     "chart"
    ],
    "description": "Equal square tiles placed at supplied rows and columns so the arrangement reads as a map of places without geographic outlines. Each tile carries its exact short code and value and takes a one-hue shade from the lowest value, palest, to the highest. A scale names the value range; a constant set uses a single-value key, places without a value are dashed and keyed separately from zero, and supplied full names appear in a compact key.",
-   "usageNote": "Use to show one measure across places whose rough arrangement matters, such as customers per million by US state, sales by European country, or incidents by office floor and zone, when every place should be equally visible regardless of its real size. Not for exact geography or distances, places without a short code, values in different units, good-or-bad ratings, or comparing a few named options."
+   "usageNote": "Use to show one measure across places whose rough arrangement matters, such as customers per million by US state, sales by European country, or incidents by office floor and zone, when every place should be equally visible regardless of its real size. Not for exact geography or distances, places without a short code, values in different units, good-or-bad ratings, or comparing a few named options.",
+   "width": 680,
+   "height": 583,
+   "bytes": 73115,
+   "sha256": "8b8d30206e8a6997f6da1075b960b9d01995637d9cd9357f551b5bfd9e6eda2f",
+   "thumbWidth": 1200,
+   "thumbHeight": 1029,
+   "svg": "svg/chart-tile-grid-map-positioned-codes-shaded-values.svg",
+   "thumb": "thumbs/chart-tile-grid-map-positioned-codes-shaded-values.webp",
+   "reviewed": true
   },
   {
    "id": "chart-toll-plaza-lane-queues",
@@ -4621,7 +4657,16 @@
     "chart"
    ],
    "description": "Show one supplied measure over 3–10 equally spaced ordered observations. Entries contain distinct labels up to 24 characters and finite signed values, with exact value labels. Preserve order; straight segments connect observations without predicting future values.",
-   "usageNote": "Show one supplied measure over 3–10 equally spaced ordered observations. Entries contain distinct labels up to 24 characters and finite signed values, with exact value labels. Preserve order; straight segments connect observations without predicting future values."
+   "usageNote": "Show one supplied measure over 3–10 equally spaced ordered observations. Entries contain distinct labels up to 24 characters and finite signed values, with exact value labels. Preserve order; straight segments connect observations without predicting future values.",
+   "width": 640,
+   "height": 440,
+   "bytes": 50690,
+   "sha256": "7df7d0196585c2d24ee061a8061542a3cc78ce7630f727e0b912bfe6907f41d1",
+   "thumbWidth": 1200,
+   "thumbHeight": 825,
+   "svg": "svg/chart-trend-directional-slope.svg",
+   "thumb": "thumbs/chart-trend-directional-slope.webp",
+   "reviewed": true
   },
   {
    "id": "chart-truck-load-capacity",
@@ -17409,7 +17454,16 @@
     "timeline"
    ],
    "description": "Each drawn arch joins a setup to its own payoff. The earliest setup returns last.",
-   "usageNote": "Give two to four setup and payoff pairs in setup order, only for a narrative whose payoffs resolve in reverse order. Use label for the setup and description for the payoff."
+   "usageNote": "Give two to four setup and payoff pairs in setup order, only for a narrative whose payoffs resolve in reverse order. Use label for the setup and description for the payoff.",
+   "width": 776,
+   "height": 347,
+   "bytes": 51555,
+   "sha256": "f17945c82df989a8292e95ffb881b0437b025b1f2cc65029998c8dc5602054fe",
+   "thumbWidth": 1200,
+   "thumbHeight": 537,
+   "svg": "svg/story-arc-setup-payoff.svg",
+   "thumb": "thumbs/story-arc-setup-payoff.webp",
+   "reviewed": true
   },
   {
    "id": "strategy-hoshin-deployment",
@@ -18422,7 +18476,16 @@
     "framework"
    ],
    "description": "Four symmetrically overlapping translucent circles form a rosette with single-hue overlap deepening, labeled adjacent pair intersections, a central all-four core, and four leader-linked callout cards.",
-   "usageNote": "Showing four overlapping domains or criteria where adjacent pairs and the central all-four intersection carry distinct combined outcomes (such as Market Timing, Channel Fit, Technical Edge, and Business Model). Schematic equal circle areas; does not show opposite-pair-only intersections or proportional set sizes."
+   "usageNote": "Showing four overlapping domains or criteria where adjacent pairs and the central all-four intersection carry distinct combined outcomes (such as Market Timing, Channel Fit, Technical Edge, and Business Model). Schematic equal circle areas; does not show opposite-pair-only intersections or proportional set sizes.",
+   "width": 968,
+   "height": 525,
+   "bytes": 57374,
+   "sha256": "4f9250eec8e2bce7dbd728ec34aab7b98a79ec2df41f020739ef04f12bee9052",
+   "thumbWidth": 1200,
+   "thumbHeight": 651,
+   "svg": "svg/venn-four-circle-rosette.svg",
+   "thumb": "thumbs/venn-four-circle-rosette.webp",
+   "reviewed": true
   },
   {
    "id": "venn-intersecting-lightbulbs",
@@ -18507,7 +18570,16 @@
     "framework"
    ],
    "description": "Three schematic circles classify supplied items by exact set membership. Items with identical membership share one point with grouped letter keys; outside-all items keep an external point, and a measured side legend holds each item's full wording.",
-   "usageNote": "For one to six items classified by explicitly supplied membership in three named sets: initiatives against fit criteria, candidate features against customer needs, vendors against requirements, skills across roles, or ideas across goals. Positions encode only supplied membership, including exclusive, pairwise, triple and outside-all cases. Circle areas are schematic, not measured importance or population. Not for rankings, proportional Venn areas, weighted scores, more than six items or inferred classifications."
+   "usageNote": "For one to six items classified by explicitly supplied membership in three named sets: initiatives against fit criteria, candidate features against customer needs, vendors against requirements, skills across roles, or ideas across goals. Positions encode only supplied membership, including exclusive, pairwise, triple and outside-all cases. Circle areas are schematic, not measured importance or population. Not for rankings, proportional Venn areas, weighted scores, more than six items or inferred classifications.",
+   "width": 768,
+   "height": 577,
+   "bytes": 54270,
+   "sha256": "eace42be8e49b1790cdb3c90530a97b24da07316f9d7f19a28bde8673f43e923",
+   "thumbWidth": 1200,
+   "thumbHeight": 902,
+   "svg": "svg/venn-three-sets-lettered-membership-legend.svg",
+   "thumb": "thumbs/venn-three-sets-lettered-membership-legend.webp",
+   "reviewed": true
   },
   {
    "id": "venn-two-circles-exclusive-shared-lists",
