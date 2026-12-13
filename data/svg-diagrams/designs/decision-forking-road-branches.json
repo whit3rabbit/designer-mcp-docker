@@ -1,0 +1,37 @@
+{
+ "id": "decision-forking-road-branches",
+ "title": "Decision · road in perspective forking into equal branch lanes · signpost card at each branch end · optional current-situation plate",
+ "description": "A broad road with a visible slab edge recedes from the viewer in true perspective and forks into two to five equal branch roads. Every road keeps solid edge lines that meet in a V at each fork and a dashed center line in its option's color, all narrowing with distance. Each branch ends at a signpost holding a card with the option's icon, title and description; an optional plate at the near end names the current situation.",
+ "usageNote": "Use for two to five mutually exclusive paths from one starting point: strategic options, scenarios, career paths, market entry choices, build-buy-partner decisions, policy alternatives. Equal branches in supplied order imply no ranking, likelihood or preference. Not for sequential steps, weighted or scored comparisons, probabilities, or decision trees with more than one level.",
+ "categories": [
+  "comparison",
+  "tree"
+ ],
+ "width": 846,
+ "height": 707,
+ "bytes": 83606,
+ "sha256": "5f050c32a3ee26d41ec940e19c87066510b83cf48571f5f044a347e9161df1a4",
+ "thumbWidth": 1200,
+ "thumbHeight": 1003,
+ "upstream": {
+  "sha256": "a669f26b4290fc8234fe39c0089869813fcc423b897837a937021cf72c73d2c2",
+  "bytes": 51830,
+  "renderedAt": "2026-12-13T00:50:27.235Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:40:21.381Z",
+  "summary": "Rebalanced two card text wraps: Expand to / North America keeps the place name together, and the self-serve tier description keeps card checkout on one line with no orphaned last line; greys moved onto the zinc ramp.",
+  "changes": {
+   "textLines": 5,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 349113,
+   "docxBytes": 283803,
+   "at": "2026-12-13T14:38:39.081Z"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "roadmap-version-support-handoffs",
+ "title": "Version support · folded lifecycle tracks · migration overlaps",
+ "description": "A shared date scale aligns full and maintenance support for each version. Bridges mark the exact simultaneous coverage of each consecutive pair.",
+ "usageNote": "Use for software releases, equipment generations, or product service agreements with real date boundaries. Support and overlap use exclusive end dates.",
+ "categories": [
+  "roadmap",
+  "timeline"
+ ],
+ "width": 744,
+ "height": 517,
+ "bytes": 73089,
+ "sha256": "077b513b975a00bd12dabe2ab7a1d7748366772fc680e6958829a7202d77cf36",
+ "thumbWidth": 1200,
+ "thumbHeight": 834,
+ "upstream": {
+  "sha256": "a587c6842a631f7dadee52e2b3c84d76552693eb0b950c120057ad4ef1b23f3c",
+  "bytes": 45171,
+  "renderedAt": "2026-12-13T01:10:34.279Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:40:14.593Z",
+  "summary": "Subtitle now begins with Example, the overlap callout uses the shared wording the band labels and legend already use, and greys move to the zinc ramp; the 3D slab shading scale and the shared-band tint are untouched.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 212081,
+   "docxBytes": 149630,
+   "at": "2026-12-13T14:36:08.043Z"
+  }
+ }
+}

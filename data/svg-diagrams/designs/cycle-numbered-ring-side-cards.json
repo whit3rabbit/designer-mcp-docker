@@ -1,0 +1,36 @@
+{
+ "id": "cycle-numbered-ring-side-cards",
+ "title": "Cycle · numbered ring · aligned side cards · optional center",
+ "description": "Three to eight numbered nodes form a closed clockwise cycle. Measured icon cards align with their nodes in side columns, joined by clear horizontal leaders; an optional center label names the loop.",
+ "usageNote": "Use for three to eight steps that repeat in a loop and need a sentence or two each, such as an operating rhythm, a sprint or release cycle, an incident management loop, or a budgeting cycle. Not for one-way processes with an end, timelines, comparisons, hierarchies, or funnels.",
+ "categories": [
+  "cycle"
+ ],
+ "width": 960,
+ "height": 483,
+ "bytes": 59010,
+ "sha256": "56f3bb8acbd6c551d2293377c1ba85cc97571aaea1fe6edaacdb54765c60399d",
+ "thumbWidth": 1200,
+ "thumbHeight": 604,
+ "upstream": {
+  "sha256": "237c08451512979834e1413dfbf2053675a9c226f48aa4e646af8c4c383d8793",
+  "bytes": 27879,
+  "renderedAt": "2026-12-13T00:49:41.554Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:36:17.361Z",
+  "summary": "Rewrapped four card bodies to drop orphaned last lines, made the step title Daily standup singular to match sibling step names; audit was already clean and stays clean.",
+  "changes": {
+   "textLines": 11,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 294189,
+   "docxBytes": 237284,
+   "at": "2026-12-13T14:35:22.369Z"
+  }
+ }
+}

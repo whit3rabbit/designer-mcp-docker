@@ -1,0 +1,37 @@
+{
+ "id": "layers-tiered-cake-cherry",
+ "title": "Layers · solid cake tiers tapering on a stand · dripping icing · cherry on top · alternating icon-badge labels on leaders",
+ "description": "Three to six round cake tiers drawn as solid cylinders with real thickness, tapering upward on a pedestal stand, each crowned with icing that drips over its front, and a cherry on a cream rosette resting on the top tier. Every tier and the cherry lead out to an icon badge with its title and description, alternating left and right.",
+ "usageNote": "Use when several foundational layers support one finishing differentiator, the cherry on the cake: what sets a product, service, offer, team or plan apart, built on the basics that make it possible. Tier widths are schematic and carry no value. Not for quantities, rankings, processes or cycles.",
+ "categories": [
+  "layers",
+  "list"
+ ],
+ "width": 1114,
+ "height": 599,
+ "bytes": 285658,
+ "sha256": "297d718494b62d164b86a1b912f7d0211fbfda193f52d01ee0c092b643d7a185",
+ "thumbWidth": 1200,
+ "thumbHeight": 645,
+ "upstream": {
+  "sha256": "f1da10176b451332f3db096db2367c60ca1bd56854bd20e32c9c3fd1ea9260e2",
+  "bytes": 251646,
+  "renderedAt": "2026-12-13T00:58:24.627Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:36:23.159Z",
+  "summary": "Rebalanced the onboarding and security descriptions so no line ends on an orphaned word or splits sign-on; greys moved to the zinc ramp automatically, no colour edits needed.",
+  "changes": {
+   "textLines": 4,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 408451,
+   "docxBytes": 343008,
+   "at": "2026-12-13T14:35:06.777Z"
+  }
+ }
+}

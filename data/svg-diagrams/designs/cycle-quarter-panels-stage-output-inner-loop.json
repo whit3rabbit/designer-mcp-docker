@@ -1,0 +1,37 @@
+{
+ "id": "cycle-quarter-panels-stage-output-inner-loop",
+ "title": "Cycle · quarter panels · stage-output pairs · inner loop",
+ "description": "Four chamfered stage fields surround a measured clockwise inner loop and a shared center question; each field keeps its output beside the activity that produces it.",
+ "usageNote": "For four-step recurring loops where each step produces one named output: service improvement, editorial planning, quarterly operating reviews, product discovery or a study-practice-test-reflect learning cycle. Four supplied stages occupy four structural quarter fields clockwise from top left. Equal fields show sequence and recurrence, never duration, importance, verified learning or guaranteed results. Not for loops with a different number of stages, independent card lists or observed performance data.",
+ "categories": [
+  "cycle",
+  "framework"
+ ],
+ "width": 598,
+ "height": 565,
+ "bytes": 57686,
+ "sha256": "1b2bf73d8d8223c62c5040abb78ab7849d2d3a6cac7b39bb820c5aa4ee512eca",
+ "thumbWidth": 1200,
+ "thumbHeight": 1134,
+ "upstream": {
+  "sha256": "9b80d73f39ed9e3ee3c0d9b147fe85cdffecb9e13a0dfd616713ac378e96958a",
+  "bytes": 23456,
+  "renderedAt": "2026-12-12T22:21:56.714Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:40:28.894Z",
+  "summary": "Subtitle now marked as Example; rebalanced the four stage descriptions so no line ends in an orphaned word; greys moved to the zinc ramp by apply; text colours already met contrast so no recolour was needed.",
+  "changes": {
+   "textLines": 9,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 246812,
+   "docxBytes": 185500,
+   "at": "2026-12-13T14:39:29.864Z"
+  }
+ }
+}
