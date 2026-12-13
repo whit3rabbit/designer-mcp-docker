@@ -1,0 +1,37 @@
+{
+ "id": "process-parallel-track-ribbons-shared-convergence",
+ "title": "Process · two parallel track ribbons · shared convergence point · keyed contributions",
+ "description": "Two integrated, segmented track ribbons converge on one shared milestone, with each track's terminal contribution keyed at its own entry.",
+ "usageNote": "For two ordered efforts that must both feed one shared milestone, review, decision or deliverable: product and marketing before a launch, research and engineering before a release, two teams before a merger or reorganisation, content and logistics before an event, legal and finance before a contract. Independent track order is preserved; corresponding positions do not imply simultaneity, dates or equal duration. Each incoming channel names its required terminal contribution. Not for arbitrary dependency graphs, more than two tracks, completed approval records or calendar schedules.",
+ "categories": [
+  "process",
+  "roadmap"
+ ],
+ "width": 894,
+ "height": 475,
+ "bytes": 54963,
+ "sha256": "64f731cbd896af8b4afd87fbcafff5f340a2fd9f68400894be88edabe5382a9a",
+ "thumbWidth": 1200,
+ "thumbHeight": 638,
+ "upstream": {
+  "sha256": "d92ab862059e539268a496a616c9de1f54ff249ab2134fa3e5dfacd27432c750",
+  "bytes": 22238,
+  "renderedAt": "2026-12-13T01:06:31.939Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:18:39.506Z",
+  "summary": "Aligned the heading with both track names, changed the subtitle from Illustrative to Example, tightened step 01 wording to Define audience, and applied automatic zinc neutral colours.",
+  "changes": {
+   "textLines": 3,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 247674,
+   "docxBytes": 187527,
+   "at": "2026-12-13T21:16:28.945Z"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "chart-isometric-chip-stacks-bet-zones",
+ "title": "Chart · projected felt table split into named zones · stacks of poker chips, one chip per stated unit · risk-coloured chips with a key · zone totals and shares on the table edge",
+ "description": "A projected felt table divided into two to four named zones, with three to nine named allocations standing in their zones as stacks of poker chips: one chip per stated unit of the amount, so stack height is the amount to scale. Chip colour gives each allocation's risk level from a three-level key, each stack leads to its name and amount on the felt, and the table's front edge gives each zone's derived total and share.",
+ "usageNote": "Use to show how one budget or fund is placed across a few named categories and bets with a stated risk level: an innovation portfolio split core, adjacent and transformational, a venture fund by stage, a marketing test budget by channel, R&D spend by horizon. Every amount must be a whole number of one stated unit. Not for negative amounts, amounts that do not divide into the unit, more than sixteen units in one allocation, or time series.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 1082,
+ "height": 395,
+ "bytes": 207824,
+ "sha256": "76436ea85b49f558db870084a8f90999adbdcd6003999a9b492c306a1dbeb771",
+ "thumbWidth": 1200,
+ "thumbHeight": 438,
+ "upstream": {
+  "sha256": "fda70c0935b8308edf6e5c78ac4835214d83cfbb122947be586496769cfd190a",
+  "bytes": 177960,
+  "renderedAt": "2026-12-13T00:44:02.043Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:17:10.056Z",
+  "summary": "Moved neutral greys onto the zinc ramp and widened the embedded Inter font; kept the existing text and chromatic chip and table palette unchanged.",
+  "changes": {
+   "textLines": 0,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 332199,
+   "docxBytes": 271163,
+   "at": "2026-12-13T21:11:45.100Z"
+  }
+ }
+}

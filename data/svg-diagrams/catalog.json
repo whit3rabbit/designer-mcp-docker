@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 116
+   "baked": 118
   },
   {
    "id": "table",
@@ -30,13 +30,13 @@
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 39
+   "baked": 40
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 110
+   "baked": 114
   },
   {
    "id": "funnel",
@@ -60,7 +60,7 @@
    "id": "architecture",
    "title": "Architecture",
    "total": 40,
-   "baked": 34
+   "baked": 35
   },
   {
    "id": "org-chart",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 99
+   "baked": 101
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 100
+   "baked": 102
   }
  ],
  "total": 1073,
- "baked": 599,
+ "baked": 607,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -2501,7 +2501,16 @@
     "comparison"
    ],
    "description": "A projected felt table divided into two to four named zones, with three to nine named allocations standing in their zones as stacks of poker chips: one chip per stated unit of the amount, so stack height is the amount to scale. Chip colour gives each allocation's risk level from a three-level key, each stack leads to its name and amount on the felt, and the table's front edge gives each zone's derived total and share.",
-   "usageNote": "Use to show how one budget or fund is placed across a few named categories and bets with a stated risk level: an innovation portfolio split core, adjacent and transformational, a venture fund by stage, a marketing test budget by channel, R&D spend by horizon. Every amount must be a whole number of one stated unit. Not for negative amounts, amounts that do not divide into the unit, more than sixteen units in one allocation, or time series."
+   "usageNote": "Use to show how one budget or fund is placed across a few named categories and bets with a stated risk level: an innovation portfolio split core, adjacent and transformational, a venture fund by stage, a marketing test budget by channel, R&D spend by horizon. Every amount must be a whole number of one stated unit. Not for negative amounts, amounts that do not divide into the unit, more than sixteen units in one allocation, or time series.",
+   "width": 1082,
+   "height": 395,
+   "bytes": 207824,
+   "sha256": "76436ea85b49f558db870084a8f90999adbdcd6003999a9b492c306a1dbeb771",
+   "thumbWidth": 1200,
+   "thumbHeight": 438,
+   "svg": "svg/chart-isometric-chip-stacks-bet-zones.svg",
+   "thumb": "thumbs/chart-isometric-chip-stacks-bet-zones.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-concentric-progress-arcs-owned-callouts",
@@ -2623,7 +2632,16 @@
     "chart"
    ],
    "description": "A projected pie of three to six solid wedges, clockwise from the back, each wedge's angle exactly its percentage share of the whole and its height exactly a second supplied value on one scale from zero. Every wedge carries a jigsaw tab on its clockwise edge that locks into a matching socket in the next wedge, so taller tabs rise out of lower neighbours and lower tabs sit in slots cut into taller ones. Each wedge's leader runs from the visible part of its top to a side label with its name, share and second value, over a key stating both encodings.",
-   "usageNote": "Use for one whole split into three to six parts when each part also has one comparable non-negative measure: revenue mix with growth per product line, budget split with priority score, portfolio allocation with risk rating, headcount by team with engagement score. Shares must total 100 and each be at least 5%; heights share one unit and scale from zero, so negative values (declines) do not fit. The interlocking tabs are structural and carry no data. Not for trends over time, more than six parts, tiny parts, or values in different units."
+   "usageNote": "Use for one whole split into three to six parts when each part also has one comparable non-negative measure: revenue mix with growth per product line, budget split with priority score, portfolio allocation with risk rating, headcount by team with engagement score. Shares must total 100 and each be at least 5%; heights share one unit and scale from zero, so negative values (declines) do not fit. The interlocking tabs are structural and carry no data. Not for trends over time, more than six parts, tiny parts, or values in different units.",
+   "width": 772,
+   "height": 479,
+   "bytes": 322008,
+   "sha256": "db13f8bf5b0ba88c6bfb56044198efed0d8ad379a2d7242bf171366b668356fd",
+   "thumbWidth": 1200,
+   "thumbHeight": 744,
+   "svg": "svg/chart-isometric-jigsaw-pie-valued-heights.svg",
+   "thumb": "thumbs/chart-isometric-jigsaw-pie-valued-heights.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-mirrored-lying-bars-label-spine-exact-lengths",
@@ -7859,7 +7877,16 @@
     "architecture"
    ],
    "description": "Each setting has a continuous propagation track down the scope tree. Local value tabs break their incoming track and become the new source for descendants.",
-   "usageNote": "Use for regional policies, product configuration or team conventions with flat supplied values, one scope hierarchy and nearest-ancestor inheritance."
+   "usageNote": "Use for regional policies, product configuration or team conventions with flat supplied values, one scope hierarchy and nearest-ancestor inheritance.",
+   "width": 810,
+   "height": 643,
+   "bytes": 72404,
+   "sha256": "f131480e337022cec47798f79bf25a637f1d78bb1a39e471ecaea576793187ef",
+   "thumbWidth": 1200,
+   "thumbHeight": 953,
+   "svg": "svg/framework-setting-inheritance-traces.svg",
+   "thumb": "thumbs/framework-setting-inheritance-traces.webp",
+   "reviewed": true
   },
   {
    "id": "framework-seven-s-hard-soft-linked-nodes",
@@ -7868,7 +7895,16 @@
     "framework"
    ],
    "description": "The McKinsey 7S model: Shared values in a central disc, with the hard elements (strategy, structure, systems) on the upper arc and the soft elements (style, staff, skills) on the lower arc, each arc on its own headed panel, every element linked to every other. Each element carries a short finding in a caption beside it, with an optional aligned, partly aligned or unaligned mark and its key. Group headings and key names are given in the request's language, and element names can be translated.",
-   "usageNote": "For reviewing an organization against the seven fixed 7S elements with one finding each: post-merger integration, transformation readiness, operating-model diagnostics, change-program assessments, or a team health check. The links show the model's interdependence, not supplied causes. Not for other frameworks, more or fewer elements, numeric scores, or sequences."
+   "usageNote": "For reviewing an organization against the seven fixed 7S elements with one finding each: post-merger integration, transformation readiness, operating-model diagnostics, change-program assessments, or a team health check. The links show the model's interdependence, not supplied causes. Not for other frameworks, more or fewer elements, numeric scores, or sequences.",
+   "width": 1024,
+   "height": 925,
+   "bytes": 59015,
+   "sha256": "25626a58a880cfb07eb6663fcea6242673403ad87ee2add1466b414369df8d91",
+   "thumbWidth": 1200,
+   "thumbHeight": 1084,
+   "svg": "svg/framework-seven-s-hard-soft-linked-nodes.svg",
+   "thumb": "thumbs/framework-seven-s-hard-soft-linked-nodes.webp",
+   "reviewed": true
   },
   {
    "id": "framework-shadow-board-missing-capabilities",
@@ -12700,7 +12736,16 @@
     "process"
    ],
    "description": "One constant-width track with real thickness runs left to right and ends in an arrowhead: its front face carries the band, lit top walls run along every upward edge and shaded side walls along every edge facing right. At each repeated step the track climbs into a full vertical loop like a roller coaster's and comes back down onto the base line, shifted toward the viewer so its exit passes over its entry; between loops it eases back. Each loop is painted in its step's color, with a disc in its centre holding the step's icon badge and its supplied repeat rule. Single steps are markers on the flat track, and every step's label and description sit below the track under its loop or marker.",
-   "usageNote": "Use for a linear process with two to four steps that repeat before the process moves on: product discovery and delivery with prototype rounds and sprints, hiring with interview rounds, content production with review cycles, manufacturing with test-and-fix runs, sales with negotiation rounds. The repeat rule is shown as supplied (a count or an until-condition); loop size is the same for every loop and says nothing about how many times it repeats. Not for a whole cycle with no start and end, branching flows, dated timelines or quantities."
+   "usageNote": "Use for a linear process with two to four steps that repeat before the process moves on: product discovery and delivery with prototype rounds and sprints, hiring with interview rounds, content production with review cycles, manufacturing with test-and-fix runs, sales with negotiation rounds. The repeat rule is shown as supplied (a count or an until-condition); loop size is the same for every loop and says nothing about how many times it repeats. Not for a whole cycle with no start and end, branching flows, dated timelines or quantities.",
+   "width": 844,
+   "height": 471,
+   "bytes": 177988,
+   "sha256": "ecea34681718a4df80a91dc12f0eca74544909e5dbce5f9bd00bfc278aba9630",
+   "thumbWidth": 1200,
+   "thumbHeight": 670,
+   "svg": "svg/process-loop-the-loop-track.svg",
+   "thumb": "thumbs/process-loop-the-loop-track.webp",
+   "reviewed": true
   },
   {
    "id": "process-marble-run-funnel-dropouts",
@@ -12759,7 +12804,16 @@
     "process"
    ],
    "description": "Three to six concentric spiral bands wrap around a numbered core from 01 innermost to 0N outermost. Each band peels off horizontally to the upper-right as a crisp directional arrow with its right-side label, and emerges symmetrically to the lower-left as an opposing arrow with its left-side label, separated by uniform surface seams and exact tangent fillets. Optional summary notes sit in the open upper-left and lower-right bays.",
-   "usageNote": "Use for a three-to-six-layer process with paired opposing flows at every level: forward fulfillment and reverse returns, staged software rollout and rollback guardrails, preventive security layers and active response, or customer expansion and retention workflows. Concentric band widths are equal and schematic; not for measured volumes, durations, timelines, or branching decision trees."
+   "usageNote": "Use for a three-to-six-layer process with paired opposing flows at every level: forward fulfillment and reverse returns, staged software rollout and rollback guardrails, preventive security layers and active response, or customer expansion and retention workflows. Concentric band widths are equal and schematic; not for measured volumes, durations, timelines, or branching decision trees.",
+   "width": 804,
+   "height": 439,
+   "bytes": 53936,
+   "sha256": "a46fc8196ccc99cfe7711fe9673becde4f256ebf0aa5b9964fc0952aef19f3db",
+   "thumbWidth": 1200,
+   "thumbHeight": 655,
+   "svg": "svg/process-opposing-spiral-loops.svg",
+   "thumb": "thumbs/process-opposing-spiral-loops.webp",
+   "reviewed": true
   },
   {
    "id": "process-option-corridor-selected-path-boundaries",
@@ -12769,7 +12823,16 @@
     "comparison"
    ],
    "description": "Stage-owned available choices form a counted corridor around an explicitly flagged proposed route.",
-   "usageNote": "For site selection, supplier screening, or program planning. Shows supplied options per stage and one proposed choice in each; does not infer access between all alternatives or completed decisions."
+   "usageNote": "For site selection, supplier screening, or program planning. Shows supplied options per stage and one proposed choice in each; does not infer access between all alternatives or completed decisions.",
+   "width": 778,
+   "height": 532,
+   "bytes": 53207,
+   "sha256": "bc5e26f9741ce10d494a88fcb349bf6f0a8f36071c6c0edf53fe6d28abb40501",
+   "thumbWidth": 1200,
+   "thumbHeight": 820,
+   "svg": "svg/process-option-corridor-selected-path-boundaries.svg",
+   "thumb": "thumbs/process-option-corridor-selected-path-boundaries.webp",
+   "reviewed": true
   },
   {
    "id": "process-origami-chevron-path",
@@ -12825,7 +12888,16 @@
     "roadmap"
    ],
    "description": "Two integrated, segmented track ribbons converge on one shared milestone, with each track's terminal contribution keyed at its own entry.",
-   "usageNote": "For two ordered efforts that must both feed one shared milestone, review, decision or deliverable: product and marketing before a launch, research and engineering before a release, two teams before a merger or reorganisation, content and logistics before an event, legal and finance before a contract. Independent track order is preserved; corresponding positions do not imply simultaneity, dates or equal duration. Each incoming channel names its required terminal contribution. Not for arbitrary dependency graphs, more than two tracks, completed approval records or calendar schedules."
+   "usageNote": "For two ordered efforts that must both feed one shared milestone, review, decision or deliverable: product and marketing before a launch, research and engineering before a release, two teams before a merger or reorganisation, content and logistics before an event, legal and finance before a contract. Independent track order is preserved; corresponding positions do not imply simultaneity, dates or equal duration. Each incoming channel names its required terminal contribution. Not for arbitrary dependency graphs, more than two tracks, completed approval records or calendar schedules.",
+   "width": 894,
+   "height": 475,
+   "bytes": 54963,
+   "sha256": "64f731cbd896af8b4afd87fbcafff5f340a2fd9f68400894be88edabe5382a9a",
+   "thumbWidth": 1200,
+   "thumbHeight": 638,
+   "svg": "svg/process-parallel-track-ribbons-shared-convergence.svg",
+   "thumb": "thumbs/process-parallel-track-ribbons-shared-convergence.webp",
+   "reviewed": true
   },
   {
    "id": "process-perspective-converging-lanes",
