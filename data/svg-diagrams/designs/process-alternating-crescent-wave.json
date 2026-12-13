@@ -1,0 +1,37 @@
+{
+ "id": "process-alternating-crescent-wave",
+ "title": "Process · alternating crescent wave · eccentric numbered medallions · staggered cards",
+ "description": "Three to five alternating lower and upper crescent-lune stages joined tangentially in a continuous sinusoidal wave, each cradling an eccentric circular step medallion with bold numeral, a circular icon badge in the crescent belly, and an alternating top/bottom callout card linked by a straight vertical stem.",
+ "usageNote": "Use for three to five sequential workflow stages, commercial pipelines, or phased delivery steps that benefit from a flowing alternating horizontal rhythm with generous room for descriptions above and below. Works across deal conversion flows, product launches, onboarding journeys, and research phases. Not for branching decisions, hierarchical trees, or quantitative comparisons.",
+ "categories": [
+  "process",
+  "timeline"
+ ],
+ "width": 850,
+ "height": 539,
+ "bytes": 57741,
+ "sha256": "8262522e3459f6866a38429c8b33e1eab545062ce80d3f321a2dabc25a187fcd",
+ "thumbWidth": 1200,
+ "thumbHeight": 761,
+ "upstream": {
+  "sha256": "83e2c77b56efb948093e3a85dc607bce30309ae8cc396c47fe3f5424aca09c39",
+  "bytes": 25653,
+  "renderedAt": "2026-12-13T01:04:20.125Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:00:10.748Z",
+  "summary": "Rebalanced the four stage descriptions so no line ends in a lone word; colours were left as authored except the automatic zinc move of the greys.",
+  "changes": {
+   "textLines": 11,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 336251,
+   "docxBytes": 277600,
+   "at": "2026-12-13T15:57:35.720Z"
+  }
+ }
+}

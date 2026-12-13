@@ -1,0 +1,36 @@
+{
+ "id": "framework-interlocked-chain-links",
+ "title": "Framework · three interlocked square chain links · flat outer links threaded by an upright middle link · leadered icon labels · optional highlighted link",
+ "description": "Three square chain links drawn as projected solids with real thickness: the outer two lie flat and the middle one stands upright, threaded through the openings of both, so each crossing passes over on one side and under on the other. A leader runs from each link to an icon label with its title and description, left, above and right of the chain; an optional highlight marks one supplied link in the negative tone with a short label.",
+ "usageNote": "Use for three components that only work together, where one failure breaks the whole: stages of an order fulfilment chain, controls of a security posture, handoffs of a release process, partners of a joint offering. The highlight marks only a weakest or limiting link the request names. Link sizes are equal and schematic and carry no value or rank. Not for sequences with direction, cycles, quantities, or more or fewer than three parts.",
+ "categories": [
+  "framework"
+ ],
+ "width": 1148,
+ "height": 469,
+ "bytes": 89694,
+ "sha256": "335e5e4c271aa43468cecc47c278fea8197bf31884d0a7443013b237e924fde3",
+ "thumbWidth": 1200,
+ "thumbHeight": 490,
+ "upstream": {
+  "sha256": "d2805bde9efc0b6ca62dcbb9cb39338c30866ff796bdc53ae1dac40c6af8b83f",
+  "bytes": 56442,
+  "renderedAt": "2026-12-13T00:52:44.737Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:01:08.845Z",
+  "summary": "Rebalanced the supplier description into three even lines and moved the near-miss accent blue #245cd6 to the darker accent step #1d4ed8; greys moved to zinc automatically.",
+  "changes": {
+   "textLines": 3,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 247049,
+   "docxBytes": 191227,
+   "at": "2026-12-13T15:58:14.108Z"
+  }
+ }
+}

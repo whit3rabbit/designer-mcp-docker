@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 92
+   "baked": 95
   },
   {
    "id": "table",
@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 49
+   "baked": 51
   },
   {
    "id": "roadmap",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 64
+   "baked": 68
   },
   {
    "id": "funnel",
@@ -120,13 +120,13 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 17
+   "baked": 18
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 60
+   "baked": 63
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 62
+   "baked": 64
   }
  ],
  "total": 1073,
- "baked": 475,
+ "baked": 484,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1827,7 +1827,16 @@
     "comparison"
    ],
    "description": "A row of equal wire baskets, each holding one egg for every unit it carries. The pile heights compare the baskets on one count scale, the fullest basket is marked, and each caption gives its count and share of all eggs.",
-   "usageNote": "Use to show how a whole is spread across two to five holders when the point is dependence on one of them: revenue by customer, spend by supplier, a portfolio by asset, traffic by channel. Each basket takes a whole count of up to 60 units. It does not suit fractional amounts or more than five parts."
+   "usageNote": "Use to show how a whole is spread across two to five holders when the point is dependence on one of them: revenue by customer, spend by supplier, a portfolio by asset, traffic by channel. Each basket takes a whole count of up to 60 units. It does not suit fractional amounts or more than five parts.",
+   "width": 840,
+   "height": 431,
+   "bytes": 76279,
+   "sha256": "0b5bac7e39b6c68c5ce163d8514ddf2628324a2f9eef327bf153ba781b0da2c9",
+   "thumbWidth": 1200,
+   "thumbHeight": 616,
+   "svg": "svg/chart-eggs-baskets-unit-shares.svg",
+   "thumb": "thumbs/chart-eggs-baskets-unit-shares.webp",
+   "reviewed": true
   },
   {
    "id": "chart-engine-block-piston-performance",
@@ -1837,7 +1846,16 @@
     "comparison"
    ],
    "description": "A projected inline engine block cut open on the plane through its bores, one bore per unit in the supplied order, with real wall thickness, a cylinder head, head bolts and a spark plug over each bore. Each bore holds a round piston with rings and a connecting rod, its crown standing at the unit's percentage of target on one shared 0–120% scale. A solid target line at 100% and a dashed misfire line at the supplied threshold are etched across every web and around the back of every bore; units at or below the misfire line have an amber piston and no spark, the rest show a spark under their plug. Each unit's name, percentage and a short note sit beneath its bore, with the scale at the left and a key below.",
-   "usageNote": "Use for three to eight units measured against their own target on one percentage scale, with a supplied cut-off that separates performing from underperforming units: business units against plan, sales regions against quota, product lines against forecast, plants against output targets, teams against goals. Not for absolute amounts, values above 120% of target, negative values, time series or units without a common target basis."
+   "usageNote": "Use for three to eight units measured against their own target on one percentage scale, with a supplied cut-off that separates performing from underperforming units: business units against plan, sales regions against quota, product lines against forecast, plants against output targets, teams against goals. Not for absolute amounts, values above 120% of target, negative values, time series or units without a common target basis.",
+   "width": 808,
+   "height": 607,
+   "bytes": 255196,
+   "sha256": "824951cd9ab9a37b09f590e13fbe5e810dec2222fec4cf82926711c2b18c1958",
+   "thumbWidth": 1200,
+   "thumbHeight": 901,
+   "svg": "svg/chart-engine-block-piston-performance.svg",
+   "thumb": "thumbs/chart-engine-block-piston-performance.webp",
+   "reviewed": true
   },
   {
    "id": "chart-equalizer-fader-levels",
@@ -1874,7 +1892,16 @@
     "stats"
    ],
    "description": "Known numerator and denominator counts retain one verified glyph per supplied unit, with explicit zero, full and unknown states.",
-   "usageNote": "For program attendance, licensed accounts or project staffing expressed as small exact counts. No percentage conversion, invented population or identified-person membership is inferred; unknown total draws no fabricated glyph count."
+   "usageNote": "For program attendance, licensed accounts or project staffing expressed as small exact counts. No percentage conversion, invented population or identified-person membership is inferred; unknown total draws no fabricated glyph count.",
+   "width": 732,
+   "height": 432,
+   "bytes": 54175,
+   "sha256": "3f525c6a26975d63c9211f8620526a90a1b2c34a1d532263b764f9c12618686e",
+   "thumbWidth": 1200,
+   "thumbHeight": 708,
+   "svg": "svg/chart-exact-unit-share-icon-arrays.svg",
+   "thumb": "thumbs/chart-exact-unit-share-icon-arrays.webp",
+   "reviewed": true
   },
   {
    "id": "chart-filing-cabinet-drawers-folders",
@@ -6693,7 +6720,16 @@
     "framework"
    ],
    "description": "Three square chain links drawn as projected solids with real thickness: the outer two lie flat and the middle one stands upright, threaded through the openings of both, so each crossing passes over on one side and under on the other. A leader runs from each link to an icon label with its title and description, left, above and right of the chain; an optional highlight marks one supplied link in the negative tone with a short label.",
-   "usageNote": "Use for three components that only work together, where one failure breaks the whole: stages of an order fulfilment chain, controls of a security posture, handoffs of a release process, partners of a joint offering. The highlight marks only a weakest or limiting link the request names. Link sizes are equal and schematic and carry no value or rank. Not for sequences with direction, cycles, quantities, or more or fewer than three parts."
+   "usageNote": "Use for three components that only work together, where one failure breaks the whole: stages of an order fulfilment chain, controls of a security posture, handoffs of a release process, partners of a joint offering. The highlight marks only a weakest or limiting link the request names. Link sizes are equal and schematic and carry no value or rank. Not for sequences with direction, cycles, quantities, or more or fewer than three parts.",
+   "width": 1148,
+   "height": 469,
+   "bytes": 89694,
+   "sha256": "335e5e4c271aa43468cecc47c278fea8197bf31884d0a7443013b237e924fde3",
+   "thumbWidth": 1200,
+   "thumbHeight": 490,
+   "svg": "svg/framework-interlocked-chain-links.svg",
+   "thumb": "thumbs/framework-interlocked-chain-links.webp",
+   "reviewed": true
   },
   {
    "id": "framework-interlocked-rings-owned-role-captions",
@@ -6720,7 +6756,16 @@
     "framework"
    ],
    "description": "Four coherent interlocking cube sections retain their own names and descriptions inside measured projected faces.",
-   "usageNote": "For operating capabilities, partnership contributions or service ingredients assembled into one whole. Schematic sections show component membership and fit, not measured volume, importance or causal dependencies."
+   "usageNote": "For operating capabilities, partnership contributions or service ingredients assembled into one whole. Schematic sections show component membership and fit, not measured volume, importance or causal dependencies.",
+   "width": 596,
+   "height": 857,
+   "bytes": 62470,
+   "sha256": "47446a410421c6580b6d1a5313fec72f8c2a50fef8e91dd00332c59787dd9b84",
+   "thumbWidth": 1200,
+   "thumbHeight": 1726,
+   "svg": "svg/framework-interlocking-isometric-sections-owned-fields.svg",
+   "thumb": "thumbs/framework-interlocking-isometric-sections-owned-fields.webp",
+   "reviewed": true
   },
   {
    "id": "framework-interlocking-star-ribbons",
@@ -9397,7 +9442,16 @@
     "comparison"
    ],
    "description": "Place each transport leg between its actual handover points. Two continuous bands underneath show separately who pays carriage and who bears cargo risk.",
-   "usageNote": "Supply a contiguous route in travel order with a mode of road, rail or sea, an exact origin and destination, a freight payer and a cargo risk holder for every leg. Use the stated commercial agreement."
+   "usageNote": "Supply a contiguous route in travel order with a mode of road, rail or sea, an exact origin and destination, a freight payer and a cargo risk holder for every leg. Use the stated commercial agreement.",
+   "width": 606,
+   "height": 337,
+   "bytes": 58062,
+   "sha256": "7450c8fd6acf4ce95784badd9613ec37b525ab49a5329fd955aecdb1f6f87e85",
+   "thumbWidth": 1200,
+   "thumbHeight": 667,
+   "svg": "svg/logistics-freight-responsibility.svg",
+   "thumb": "thumbs/logistics-freight-responsibility.webp",
+   "reviewed": true
   },
   {
    "id": "logistics-parcel-billed-mass",
@@ -11130,7 +11184,16 @@
     "timeline"
    ],
    "description": "A continuous 3D zigzagging folded accordion ribbon alternating between three to six slanted front panels (with rounded opposite corners, stage numerals, proud rounded-hexagon icon medallions, and clipped diagonal cast shadows) and darker shaded diagonal fold-back connector straps carrying directional chevrons, with alternating captions above and below.",
-   "usageNote": "Suits 3–6 step sequential processes, customer onboarding playbooks, delivery pipelines, and phased roadmaps where alternating top/bottom captions keep dense step explanations scannable along one compact horizontal ribbon. Not for branching workflows, parallel tracks, or quantitative charts."
+   "usageNote": "Suits 3–6 step sequential processes, customer onboarding playbooks, delivery pipelines, and phased roadmaps where alternating top/bottom captions keep dense step explanations scannable along one compact horizontal ribbon. Not for branching workflows, parallel tracks, or quantitative charts.",
+   "width": 800,
+   "height": 515,
+   "bytes": 64580,
+   "sha256": "ae19b134a5ca19b51313baee7be1a61f3b43196ea4e7ee602a26be7959976c76",
+   "thumbWidth": 1200,
+   "thumbHeight": 773,
+   "svg": "svg/process-accordion-ribbon-hexagons.svg",
+   "thumb": "thumbs/process-accordion-ribbon-hexagons.webp",
+   "reviewed": true
   },
   {
    "id": "process-alternating-crescent-wave",
@@ -11140,7 +11203,16 @@
     "timeline"
    ],
    "description": "Three to five alternating lower and upper crescent-lune stages joined tangentially in a continuous sinusoidal wave, each cradling an eccentric circular step medallion with bold numeral, a circular icon badge in the crescent belly, and an alternating top/bottom callout card linked by a straight vertical stem.",
-   "usageNote": "Use for three to five sequential workflow stages, commercial pipelines, or phased delivery steps that benefit from a flowing alternating horizontal rhythm with generous room for descriptions above and below. Works across deal conversion flows, product launches, onboarding journeys, and research phases. Not for branching decisions, hierarchical trees, or quantitative comparisons."
+   "usageNote": "Use for three to five sequential workflow stages, commercial pipelines, or phased delivery steps that benefit from a flowing alternating horizontal rhythm with generous room for descriptions above and below. Works across deal conversion flows, product launches, onboarding journeys, and research phases. Not for branching decisions, hierarchical trees, or quantitative comparisons.",
+   "width": 850,
+   "height": 539,
+   "bytes": 57741,
+   "sha256": "8262522e3459f6866a38429c8b33e1eab545062ce80d3f321a2dabc25a187fcd",
+   "thumbWidth": 1200,
+   "thumbHeight": 761,
+   "svg": "svg/process-alternating-crescent-wave.svg",
+   "thumb": "thumbs/process-alternating-crescent-wave.webp",
+   "reviewed": true
   },
   {
    "id": "process-alternating-strands-crossed-handoffs",
@@ -11159,7 +11231,16 @@
     "process"
    ],
    "description": "Ordered process steps arranged along a single horizontal reading band inside alternating upward- and downward-open U-shaped ribbon cradles. Adjacent steps share vertical legs joined by directional chevron transitions at the midline, with numbered clasps centered on each arch crest or trough and outer circular icon badges linked by short stems.",
-   "usageNote": "Suits sequential multi-step workflows of 4–6 stages where each step needs a title, concise explanation, and icon along one compact horizontal sweep: product launch workflows, software delivery pipelines, consulting engagements, customer onboarding, and research methodologies. Not for branching decisions, parallel tracks, loops back to earlier stages, or quantitative charts."
+   "usageNote": "Suits sequential multi-step workflows of 4–6 stages where each step needs a title, concise explanation, and icon along one compact horizontal sweep: product launch workflows, software delivery pipelines, consulting engagements, customer onboarding, and research methodologies. Not for branching decisions, parallel tracks, loops back to earlier stages, or quantitative charts.",
+   "width": 948,
+   "height": 455,
+   "bytes": 66773,
+   "sha256": "d946dc4fe4a34261494aa2badad2c5538d8562ba1b1f4ec47ca347055ccc5de4",
+   "thumbWidth": 1200,
+   "thumbHeight": 576,
+   "svg": "svg/process-alternating-u-serpentine.svg",
+   "thumb": "thumbs/process-alternating-u-serpentine.webp",
+   "reviewed": true
   },
   {
    "id": "process-arch-segments-owned-captions",

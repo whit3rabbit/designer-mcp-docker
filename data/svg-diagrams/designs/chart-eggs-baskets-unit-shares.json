@@ -1,0 +1,37 @@
+{
+ "id": "chart-eggs-baskets-unit-shares",
+ "title": "Concentration · wire baskets · one egg per unit · fullest basket marked",
+ "description": "A row of equal wire baskets, each holding one egg for every unit it carries. The pile heights compare the baskets on one count scale, the fullest basket is marked, and each caption gives its count and share of all eggs.",
+ "usageNote": "Use to show how a whole is spread across two to five holders when the point is dependence on one of them: revenue by customer, spend by supplier, a portfolio by asset, traffic by channel. Each basket takes a whole count of up to 60 units. It does not suit fractional amounts or more than five parts.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 840,
+ "height": 431,
+ "bytes": 76279,
+ "sha256": "0b5bac7e39b6c68c5ce163d8514ddf2628324a2f9eef327bf153ba781b0da2c9",
+ "thumbWidth": 1200,
+ "thumbHeight": 616,
+ "upstream": {
+  "sha256": "0f9d6fc5a43ebe241b003f7b7841cfb710cf50a27a65c6dd653228f776800f43",
+  "bytes": 44149,
+  "renderedAt": "2026-12-13T00:43:09.200Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:00:40.055Z",
+  "summary": "Subtitle now opens with Example instead of Illustrative; near-miss accent blue #2157cf moved to #1d4ed8 and greys moved to the zinc ramp; audit was already clean, so wording and colour only.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 242680,
+   "docxBytes": 181795,
+   "at": "2026-12-13T15:57:09.720Z"
+  }
+ }
+}

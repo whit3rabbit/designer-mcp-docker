@@ -1,0 +1,37 @@
+{
+ "id": "logistics-freight-responsibility",
+ "title": "Freight handover · route, cost and risk by leg",
+ "description": "Place each transport leg between its actual handover points. Two continuous bands underneath show separately who pays carriage and who bears cargo risk.",
+ "usageNote": "Supply a contiguous route in travel order with a mode of road, rail or sea, an exact origin and destination, a freight payer and a cargo risk holder for every leg. Use the stated commercial agreement.",
+ "categories": [
+  "process",
+  "comparison"
+ ],
+ "width": 606,
+ "height": 337,
+ "bytes": 58062,
+ "sha256": "7450c8fd6acf4ce95784badd9613ec37b525ab49a5329fd955aecdb1f6f87e85",
+ "thumbWidth": 1200,
+ "thumbHeight": 667,
+ "upstream": {
+  "sha256": "89f62dca5106ec8e686fff6c8b841bdacf0226db3c3545688ddb49bb2c1866c7",
+  "bytes": 22616,
+  "renderedAt": "2026-12-13T00:59:04.596Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:00:57.613Z",
+  "summary": "Subtitle now begins with Example instead of Illustrative; greys moved onto the zinc ramp; wording otherwise kept as the diagram is data-labelled and already clean",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 142968,
+   "docxBytes": 94513,
+   "at": "2026-12-13T15:51:24.014Z"
+  }
+ }
+}
