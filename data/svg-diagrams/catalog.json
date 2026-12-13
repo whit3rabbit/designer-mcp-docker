@@ -42,13 +42,13 @@
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 11
+   "baked": 14
   },
   {
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 26
+   "baked": 27
   },
   {
    "id": "flowchart",
@@ -78,7 +78,7 @@
    "id": "mind-map",
    "title": "Mind map",
    "total": 16,
-   "baked": 12
+   "baked": 13
   },
   {
    "id": "pyramid",
@@ -90,7 +90,7 @@
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 16
+   "baked": 18
   },
   {
    "id": "matrix",
@@ -120,13 +120,13 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 10
+   "baked": 11
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 16
+   "baked": 17
   },
   {
    "id": "map",
@@ -138,7 +138,7 @@
    "id": "list",
    "title": "List",
    "total": 32,
-   "baked": 11
+   "baked": 13
   },
   {
    "id": "cards",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 17
+   "baked": 18
   }
  ],
  "total": 1073,
- "baked": 226,
+ "baked": 234,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1012,7 +1012,16 @@
     "stats"
    ],
    "description": "Two to five batteries stacked with their cells aligned, each a beveled casing with a metal collar and terminal cap, a recessed window with a glossy top band, and ten cells of ten percent: full cells lit in the battery's color and the next cell lit for exactly the remaining share, with a bright charge front. The value sits beside each battery and the metric's title and description beside it; a key says one cell is ten percent.",
-   "usageNote": "Use for two to five percentages of one theme where capacity or charge is the idea: budget spent, capacity used or remaining, utilization, progress toward a goal, adoption or completion rates. Cells line up across batteries, so values compare on one scale. Colors identify metrics and never mean good or bad. Not for amounts that are not percentages, more than five metrics, or trends over time."
+   "usageNote": "Use for two to five percentages of one theme where capacity or charge is the idea: budget spent, capacity used or remaining, utilization, progress toward a goal, adoption or completion rates. Cells line up across batteries, so values compare on one scale. Colors identify metrics and never mean good or bad. Not for amounts that are not percentages, more than five metrics, or trends over time.",
+   "width": 762,
+   "height": 565,
+   "bytes": 69751,
+   "sha256": "603b423856331b687be6d693ec1ac2bd7debb5da1451f50c147b4752cc04ded9",
+   "thumbWidth": 1200,
+   "thumbHeight": 890,
+   "svg": "svg/chart-battery-cell-charge.svg",
+   "thumb": "thumbs/chart-battery-cell-charge.webp",
+   "reviewed": true
   },
   {
    "id": "chart-beehive-frames-capped-cells",
@@ -3689,7 +3698,16 @@
     "framework"
    ],
    "description": "Concept bubbles gathered by theme: each theme's concepts sit on a small ring wrapped in one continuous tinted region that carries the theme's name, and the themes stand apart around the map. Straight arrows join the bubbles, each with its linking phrase set in a gap of the line, so the links that cross from one region into another show how the themes depend on each other. The map turns and orders each cluster so no link runs through a concept it does not join.",
-   "usageNote": "Use for five to twelve concepts in two to four themes of at most five concepts each, joined by labeled relationships, where the links between themes matter: how a business model's parts feed each other, a subject's topics across disciplines, causes spanning teams, or a system's actors and resources. Not for a strict general-to-specific hierarchy (use the tiered concept map), a central topic with branches, ordered steps, or quantities."
+   "usageNote": "Use for five to twelve concepts in two to four themes of at most five concepts each, joined by labeled relationships, where the links between themes matter: how a business model's parts feed each other, a subject's topics across disciplines, causes spanning teams, or a system's actors and resources. Not for a strict general-to-specific hierarchy (use the tiered concept map), a central topic with branches, ordered steps, or quantities.",
+   "width": 932,
+   "height": 922,
+   "bytes": 60206,
+   "sha256": "70a0de372fb9ab94e9a476d26c9368c13891ed878a45600132c8d0704d09406a",
+   "thumbWidth": 1200,
+   "thumbHeight": 1187,
+   "svg": "svg/concept-map-theme-regions-cluster-web.svg",
+   "thumb": "thumbs/concept-map-theme-regions-cluster-web.webp",
+   "reviewed": true
   },
   {
    "id": "concept-map-tiered-curved-phrases",
@@ -4175,7 +4193,16 @@
     "cycle"
    ],
    "description": "A raised closed track loops around a floor; each stage is a solid block seated on the track, and the run of track it owns to the next stage carries its description and a painted direction arrow.",
-   "usageNote": "For a recurring process of four to six stages, such as a delivery, feedback or improvement loop, where each stage hands over to the next and the last returns to the first. Track lengths and block sizes are schematic: they show order and recurrence, not duration, effort or volume. Not for branching processes, one-off sequences or more than six stages."
+   "usageNote": "For a recurring process of four to six stages, such as a delivery, feedback or improvement loop, where each stage hands over to the next and the last returns to the first. Track lengths and block sizes are schematic: they show order and recurrence, not duration, effort or volume. Not for branching processes, one-off sequences or more than six stages.",
+   "width": 1064,
+   "height": 744,
+   "bytes": 85851,
+   "sha256": "7652cd368ac4de3fef000b6f728e6876f30158114b0df7e80b8df9c11cf8cfce",
+   "thumbWidth": 1200,
+   "thumbHeight": 839,
+   "svg": "svg/cycle-isometric-loop-track-stage-blocks.svg",
+   "thumb": "thumbs/cycle-isometric-loop-track-stage-blocks.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-isometric-phase-ring-radial-entry-exit-arrows",
@@ -6552,7 +6579,16 @@
     "funnel"
    ],
    "description": "Five true isometric cubes lock edge-to-edge in a converging three-tier V-funnel: two outer cubes at the top framing a centered funnel-mouth label, two inner cubes in the middle, and one apex cube at the bottom. Each cube shows three lit isometric faces with a slanted stage numeral (01–05) on the left face and a matching icon on the shaded right face, while stepped capsule wing banners extend outward left and right from each tier in matching face shades to carry each stage's title, optional description, and the converged outcome.",
-   "usageNote": "Use for five-stage qualitative funnels that converge from a broad entry pool to a single outcome across three tiers: a B2B sales funnel, a recruiting pipeline, a product discovery-to-launch funnel, or a content conversion path. Cube size and V-taper are schematic and carry no quantitative scale. Not for measured conversion counts, proportional volumes, cycles, or funnels with fewer or more than five stages."
+   "usageNote": "Use for five-stage qualitative funnels that converge from a broad entry pool to a single outcome across three tiers: a B2B sales funnel, a recruiting pipeline, a product discovery-to-launch funnel, or a content conversion path. Cube size and V-taper are schematic and carry no quantitative scale. Not for measured conversion counts, proportional volumes, cycles, or funnels with fewer or more than five stages.",
+   "width": 994,
+   "height": 577,
+   "bytes": 74158,
+   "sha256": "01f3cb8239cddd62b874628e1661bb30f9fad1067fc8cd5d56c338ee7759bef0",
+   "thumbWidth": 1200,
+   "thumbHeight": 696,
+   "svg": "svg/funnel-isometric-cube-stack.svg",
+   "thumb": "thumbs/funnel-isometric-cube-stack.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-isometric-slotted-taper-stage-faces",
@@ -6570,7 +6606,16 @@
     "funnel"
    ],
    "description": "Three to six touching solid slabs step down and forward from the widest first stage; each slab's width and footprint are exactly proportional to its count, its front face carries the stage, count and share of the start, and the exposed step in front of each slab carries the exact conversion from the stage above.",
-   "usageNote": "For conversion funnels with supplied whole counts per stage: sales pipelines, sign-up and checkout journeys, hiring pipelines, campaign reach to purchase. Counts never increase from one stage to the next, and the last stage keeps at least a fifth of the first so every slab stays readable at scale. Not for steeper funnels, supplied percentages without counts, or qualitative narrowing; use a schematic funnel for those."
+   "usageNote": "For conversion funnels with supplied whole counts per stage: sales pipelines, sign-up and checkout journeys, hiring pipelines, campaign reach to purchase. Counts never increase from one stage to the next, and the last stage keeps at least a fifth of the first so every slab stays readable at scale. Not for steeper funnels, supplied percentages without counts, or qualitative narrowing; use a schematic funnel for those.",
+   "width": 548,
+   "height": 777,
+   "bytes": 68929,
+   "sha256": "4f734be2de88c810fa6e9c2d53b39d886b79484072548cb48facb3c635418915",
+   "thumbWidth": 1200,
+   "thumbHeight": 1702,
+   "svg": "svg/funnel-isometric-stacked-slabs-proportional-widths.svg",
+   "thumb": "thumbs/funnel-isometric-stacked-slabs-proportional-widths.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-isometric-studded-bricks",
@@ -6589,7 +6634,16 @@
     "funnel"
    ],
    "description": "Four narrowing cut-sheet chevrons overlap in a stepped taper, with each stage printed on its owning sheet.",
-   "usageNote": "Four qualitative stages for workshop enrolment, recruitment or sales. Geometry shows order, not quantities."
+   "usageNote": "Four qualitative stages for workshop enrolment, recruitment or sales. Geometry shows order, not quantities.",
+   "width": 492,
+   "height": 501,
+   "bytes": 58028,
+   "sha256": "783922e1fa451c313e7ce4a406cbbdfac744127e5143cfb7accecaa222ded483",
+   "thumbWidth": 1200,
+   "thumbHeight": 1222,
+   "svg": "svg/funnel-layered-chevron-cut-sheets.svg",
+   "thumb": "thumbs/funnel-layered-chevron-cut-sheets.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-mirrored-paired-cohorts-shared-scale-spine-gaps",
@@ -7756,7 +7810,16 @@
     "list"
    ],
    "description": "Three to seven solid discs with real thickness, stacked with small gaps so their widths trace a globe, each with its icon on its rounded front and a contact shadow under the stack. An arc curves around the globe's right side with a numbered disc for each layer, its title and description beside it.",
-   "usageNote": "Use for three to seven layers that together make one whole: a capability or platform model, the layers of a strategy, levels of a framework, the parts of a complete offering. Disc widths follow the globe outline only and carry no value. Not for quantities, rankings, processes or cycles."
+   "usageNote": "Use for three to seven layers that together make one whole: a capability or platform model, the layers of a strategy, levels of a framework, the parts of a complete offering. Disc widths follow the globe outline only and carry no value. Not for quantities, rankings, processes or cycles.",
+   "width": 808,
+   "height": 691,
+   "bytes": 162879,
+   "sha256": "11198c532539c512ed92f43f809aeb4d20e219b84842c6bf970f422506c49b2a",
+   "thumbWidth": 1200,
+   "thumbHeight": 1026,
+   "svg": "svg/layers-stacked-globe-discs.svg",
+   "thumb": "thumbs/layers-stacked-globe-discs.webp",
+   "reviewed": true
   },
   {
    "id": "layers-stacked-hollow-hoops",
@@ -7766,7 +7829,16 @@
     "list"
    ],
    "description": "Three to seven equal hollow hoops with real height stacked on one vertical axis with small gaps, seen from slightly above: each shows its top band, the front of its outer wall and, through its opening, the back of its inner wall and the hoops below. A contact shadow sits under the bottom hoop. Each layer's title and description sit beside the stack, alternating left and right, with a leader to a marker on its hoop's outer wall.",
-   "usageNote": "Use for three to seven layers of one system read from top to bottom: a technology stack, the layers of a security or defense-in-depth model, the levels of an operating model, the tiers of a service from customer to foundation. Hoop sizes are equal and schematic and carry no value. Not for quantities, shares, rankings, processes or cycles."
+   "usageNote": "Use for three to seven layers of one system read from top to bottom: a technology stack, the layers of a security or defense-in-depth model, the levels of an operating model, the tiers of a service from customer to foundation. Hoop sizes are equal and schematic and carry no value. Not for quantities, shares, rankings, processes or cycles.",
+   "width": 890,
+   "height": 505,
+   "bytes": 201473,
+   "sha256": "e53df8e15bc06cfa9cc4f4c3e06b38115b79f6d2c27f5aef82b346d09d89e589",
+   "thumbWidth": 1200,
+   "thumbHeight": 681,
+   "svg": "svg/layers-stacked-hollow-hoops.svg",
+   "thumb": "thumbs/layers-stacked-hollow-hoops.webp",
+   "reviewed": true
   },
   {
    "id": "layers-stacked-venn-rings",

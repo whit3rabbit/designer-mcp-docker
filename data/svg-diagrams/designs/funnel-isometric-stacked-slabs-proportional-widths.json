@@ -1,0 +1,36 @@
+{
+ "id": "funnel-isometric-stacked-slabs-proportional-widths",
+ "title": "Funnel · isometric stacked slabs · widths to scale · conversion on each step",
+ "description": "Three to six touching solid slabs step down and forward from the widest first stage; each slab's width and footprint are exactly proportional to its count, its front face carries the stage, count and share of the start, and the exposed step in front of each slab carries the exact conversion from the stage above.",
+ "usageNote": "For conversion funnels with supplied whole counts per stage: sales pipelines, sign-up and checkout journeys, hiring pipelines, campaign reach to purchase. Counts never increase from one stage to the next, and the last stage keeps at least a fifth of the first so every slab stays readable at scale. Not for steeper funnels, supplied percentages without counts, or qualitative narrowing; use a schematic funnel for those.",
+ "categories": [
+  "funnel"
+ ],
+ "width": 548,
+ "height": 777,
+ "bytes": 68929,
+ "sha256": "4f734be2de88c810fa6e9c2d53b39d886b79484072548cb48facb3c635418915",
+ "thumbWidth": 1200,
+ "thumbHeight": 1702,
+ "upstream": {
+  "sha256": "a7ae4b439ce0c9f46062a2d47806c951b1ce91585efd0fb257a3d2983b2d58ca",
+  "bytes": 39790,
+  "renderedAt": "2026-12-13T00:55:28.100Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:29:05.198Z",
+  "summary": "Dropped the awkward colon from the top-slab note (each step kept from the stage above); greys moved onto the zinc ramp automatically, no colour edits needed",
+  "changes": {
+   "textLines": 1,
+   "colors": 3
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 285845,
+   "docxBytes": 224875,
+   "at": "2026-12-13T14:25:02.549Z"
+  }
+ }
+}

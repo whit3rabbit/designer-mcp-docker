@@ -1,0 +1,37 @@
+{
+ "id": "layers-stacked-hollow-hoops",
+ "title": "Layers · equal hollow hoops stacked on one axis with gaps · inner wall seen through each opening · labels alternating left and right with leaders to each hoop's wall",
+ "description": "Three to seven equal hollow hoops with real height stacked on one vertical axis with small gaps, seen from slightly above: each shows its top band, the front of its outer wall and, through its opening, the back of its inner wall and the hoops below. A contact shadow sits under the bottom hoop. Each layer's title and description sit beside the stack, alternating left and right, with a leader to a marker on its hoop's outer wall.",
+ "usageNote": "Use for three to seven layers of one system read from top to bottom: a technology stack, the layers of a security or defense-in-depth model, the levels of an operating model, the tiers of a service from customer to foundation. Hoop sizes are equal and schematic and carry no value. Not for quantities, shares, rankings, processes or cycles.",
+ "categories": [
+  "layers",
+  "list"
+ ],
+ "width": 890,
+ "height": 505,
+ "bytes": 201473,
+ "sha256": "e53df8e15bc06cfa9cc4f4c3e06b38115b79f6d2c27f5aef82b346d09d89e589",
+ "thumbWidth": 1200,
+ "thumbHeight": 681,
+ "upstream": {
+  "sha256": "59710cb1578f4ccb7f84243c2f8a156e9697701a09370554b111ff214256c109",
+  "bytes": 166449,
+  "renderedAt": "2026-12-12T22:22:42.002Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:27:51.883Z",
+  "summary": "Rewrapped the three layer descriptions so no line ends in a single orphaned word; no colour edits were needed beyond the automatic grey move to zinc.",
+  "changes": {
+   "textLines": 9,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 418653,
+   "docxBytes": 359799,
+   "at": "2026-12-13T14:26:34.638Z"
+  }
+ }
+}
