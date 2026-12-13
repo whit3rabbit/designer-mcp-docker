@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 183
+   "baked": 185
   },
   {
    "id": "table",
@@ -42,7 +42,7 @@
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 36
+   "baked": 37
   },
   {
    "id": "cycle",
@@ -114,7 +114,7 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 59
+   "baked": 60
   },
   {
    "id": "stats",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 256
+   "baked": 264
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 229
+   "baked": 233
   }
  ],
  "total": 1073,
- "baked": 954,
+ "baked": 962,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -5106,7 +5106,16 @@
     "chart"
    ],
    "description": "A projected harbor basin behind a quay wall, its water standing at the reference growth on a graduated tide staff. Three to five moored boats float on that tide, each hull's painted load line set exactly at its own growth on the staff's scale, so a boat growing faster than the reference rides high with bottom paint showing and a slower one sits low, its topsides under water. Each mast flies a flag with the item's name, growth and difference from the reference.",
-   "usageNote": "Use for growth measured against a shared reference growth, a rising tide lifts all boats: product lines against their market, regions against national growth, funds against a benchmark index, stores against same-store sales, teams against company-wide productivity gains. Needs three to five items and one reference, all as percentage growth on the same basis. Not for absolute amounts, shares of a whole, or values without a common reference."
+   "usageNote": "Use for growth measured against a shared reference growth, a rising tide lifts all boats: product lines against their market, regions against national growth, funds against a benchmark index, stores against same-store sales, teams against company-wide productivity gains. Needs three to five items and one reference, all as percentage growth on the same basis. Not for absolute amounts, shares of a whole, or values without a common reference.",
+   "width": 1046,
+   "height": 413,
+   "bytes": 229908,
+   "sha256": "b08024b53ab60318f8a004a3ab6cc6e309c39109dd3fa1f00b7de97e1ee7ca15",
+   "thumbWidth": 1200,
+   "thumbHeight": 474,
+   "svg": "svg/comparison-harbor-tide-boats-market-growth.svg",
+   "thumb": "thumbs/comparison-harbor-tide-boats-market-growth.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-isometric-balance-beam-weighted-blocks",
@@ -7320,7 +7329,16 @@
     "comparison"
    ],
    "description": "Spot-only and partially fixed settlement costs diverge around the fixed rate. An aligned funding split shows the fixed and spot-paid portions for every supplied scenario.",
-   "usageNote": "Use for a supplied illustrative foreign-currency obligation and an existing or hypothetical fixed-rate portion, excluding fees."
+   "usageNote": "Use for a supplied illustrative foreign-currency obligation and an existing or hypothetical fixed-rate portion, excluding fees.",
+   "width": 720,
+   "height": 727,
+   "bytes": 58777,
+   "sha256": "83ca931c5bfd382035dbd4eafc4ea65fed34dcb5f2db40aee0fe80818aea5e83",
+   "thumbWidth": 1200,
+   "thumbHeight": 1212,
+   "svg": "svg/finance-hedged-settlement-fan.svg",
+   "thumb": "thumbs/finance-hedged-settlement-fan.webp",
+   "reviewed": true
   },
   {
    "id": "finance-margin-mix-relief",
@@ -7623,7 +7641,16 @@
     "hub-and-spoke"
    ],
    "description": "Three to six solid curved arrows rise side by side from a named root plinth and bend apart into an upward fan, in the supplied order from left to right. Each shaft is as wide as its value's share of the whole, flaring from a narrow bundle at the root to its full width at the head, and ends in a faceted arrowhead with a lit and a shaded face. Each head carries its label, value, share and description.",
-   "usageNote": "Use for one whole split into three to six parts that add up to it exactly: a budget into allocations, web traffic by source, revenue by product line, a headcount by team, survey responses by theme. Fan angles show order only; the taper is schematic and widths are compared at the heads. Not for flows that lose or gain along the way, multistage flows, change over time or parts below 5% of the whole."
+   "usageNote": "Use for one whole split into three to six parts that add up to it exactly: a budget into allocations, web traffic by source, revenue by product line, a headcount by team, survey responses by theme. Fan angles show order only; the taper is schematic and widths are compared at the heads. Not for flows that lose or gain along the way, multistage flows, change over time or parts below 5% of the whole.",
+   "width": 834,
+   "height": 593,
+   "bytes": 197313,
+   "sha256": "ef8dfb4c206bcb1032bb26e1dc459f71d562a599c2c3626059ca1599229e2fd7",
+   "thumbWidth": 1200,
+   "thumbHeight": 853,
+   "svg": "svg/flow-root-split-curved-faceted-arrows.svg",
+   "thumb": "thumbs/flow-root-split-curved-faceted-arrows.webp",
+   "reviewed": true
   },
   {
    "id": "flowchart-horizontal-icon-steps-side-branches",
@@ -7763,7 +7790,16 @@
     "chart"
    ],
    "description": "Rogers' adoption curve drawn as a true normal bell split at its standard deviations into five filled adopter segments with their fixed population shares, an optional gap between early adopters and the early majority with a chasm note, an optional marker for where the subject stands, and a measured caption card under each segment.",
-   "usageNote": "Use to place a product, technology, internal tool, policy, practice or service on the diffusion of innovations curve: go-to-market planning for a B2B product, rollout of a new internal platform, adoption of a public-health practice, or spread of a teaching method. Describes what each adopter group needs and where the subject stands now. Shares are Rogers' fixed model values, not measured data. Not for supplied measured distributions, funnels, sequential stages or other bell-shaped data."
+   "usageNote": "Use to place a product, technology, internal tool, policy, practice or service on the diffusion of innovations curve: go-to-market planning for a B2B product, rollout of a new internal platform, adoption of a public-health practice, or spread of a teaching method. Describes what each adopter group needs and where the subject stands now. Shares are Rogers' fixed model values, not measured data. Not for supplied measured distributions, funnels, sequential stages or other bell-shaped data.",
+   "width": 900,
+   "height": 505,
+   "bytes": 53694,
+   "sha256": "31b0e48b95b275945c21a9af0718e14c345cb48c9585e27f3d8428e5eb86b799",
+   "thumbWidth": 1200,
+   "thumbHeight": 673,
+   "svg": "svg/framework-adoption-lifecycle-bell-segments-chasm-gap.svg",
+   "thumb": "thumbs/framework-adoption-lifecycle-bell-segments-chasm-gap.webp",
+   "reviewed": true
   },
   {
    "id": "framework-ansoff-product-market-strategy-fields",
@@ -7830,7 +7866,16 @@
     "chart"
    ],
    "description": "A solid barbell lies in three-quarter view: a lit cylindrical bar with collars and clamps, and at each end one to five named parts loaded as true cylindrical plates with rims, recessed faces and hubs. Each plate's face area is exactly proportional to its supplied amount on one shared scale, so the bar tilts until both ends rest on the floor. The bare middle of the bar carries a bracket with the supplied empty-middle caption; each plate has a leader to its name and amount, and each end its name, derived total and share.",
-   "usageNote": "Use for a barbell strategy that concentrates amounts at two extremes and deliberately leaves the middle empty: an investment portfolio split between very safe and very speculative holdings, a product portfolio of core bets and moonshots, a time or skills mix of deep fundamentals and wild experiments, a budget of guaranteed and high-risk spend. Every part needs a positive supplied amount in one common unit. Not for a spread of moderate options, more than two groups, amounts with mixed units, or ends without amounts."
+   "usageNote": "Use for a barbell strategy that concentrates amounts at two extremes and deliberately leaves the middle empty: an investment portfolio split between very safe and very speculative holdings, a product portfolio of core bets and moonshots, a time or skills mix of deep fundamentals and wild experiments, a budget of guaranteed and high-risk spend. Every part needs a positive supplied amount in one common unit. Not for a spread of moderate options, more than two groups, amounts with mixed units, or ends without amounts.",
+   "width": 592,
+   "height": 591,
+   "bytes": 174075,
+   "sha256": "7bd33af32428ca460f7701b7e4220e445a1165783489d11716091d4fee509913",
+   "thumbWidth": 1200,
+   "thumbHeight": 1198,
+   "svg": "svg/framework-barbell-plates-safe-risky-ends.svg",
+   "thumb": "thumbs/framework-barbell-plates-safe-risky-ends.webp",
+   "reviewed": true
   },
   {
    "id": "framework-bowling-alley-segment-pins",
@@ -8064,7 +8109,16 @@
     "chart"
    ],
    "description": "A solid concrete gravity dam, cut away at one end to show its section against the reservoir it holds. Three to eight named leaks sit as cracks along its downstream face in the supplied order; each open leak shoots a water jet as wide as its supplied loss, and each plugged leak carries a bolted patch as wide as the loss it stopped, with no jet. A ledger derives the total still leaking and the total plugged with their shares, and each leak is named below its jet or patch with its amount and share.",
-   "usageNote": "Suits showing where something valuable escapes and which losses have already been stopped: revenue leakage by cause, customer churn reasons being fixed, budget waste found in an audit, energy or water losses, security exposures closed and still open. Needs three to eight losses in one common unit, each marked plugged or still open, with the smallest large enough beside the largest to draw visibly. Not for flows between stages, change over time, or losses measured in different units: use a funnel, a leaky bucket or a line chart."
+   "usageNote": "Suits showing where something valuable escapes and which losses have already been stopped: revenue leakage by cause, customer churn reasons being fixed, budget waste found in an audit, energy or water losses, security exposures closed and still open. Needs three to eight losses in one common unit, each marked plugged or still open, with the smallest large enough beside the largest to draw visibly. Not for flows between stages, change over time, or losses measured in different units: use a funnel, a leaky bucket or a line chart.",
+   "width": 916,
+   "height": 617,
+   "bytes": 69635,
+   "sha256": "4377866a53eab26e70b6b0afd9ba36cbf57a38901c82d26d8f644e80ec82848d",
+   "thumbWidth": 1200,
+   "thumbHeight": 808,
+   "svg": "svg/framework-dam-wall-leaks-plugged.svg",
+   "thumb": "thumbs/framework-dam-wall-leaks-plugged.webp",
+   "reviewed": true
   },
   {
    "id": "framework-diamond-perspectives-shared-core",
@@ -9307,7 +9361,16 @@
     "chart"
    ],
    "description": "A block of beach with a shoreline and sea carries three to six tapered sand towers in a row. Each tower stands as tall as its supplied percentage of a dashed full-height outline, crenellated when it is at or above a supplied threshold and broken into uneven stubs when below it; what it has lost lies slumped around its base as a sand fan. A dashed tide-mark line crosses the row at the threshold height, and each tower carries a flag with its name and percentage.",
-   "usageNote": "Use for the health of parts built on a weak foundation: technical debt per system, erosion of product quality per area, decaying documentation or test coverage per module, maintenance backlog per facility. Every part needs a whole-number percentage of its intact state and the diagram needs one threshold percentage. Placement shows list order only. Not for flows, timelines, signed values or amounts in different units."
+   "usageNote": "Use for the health of parts built on a weak foundation: technical debt per system, erosion of product quality per area, decaying documentation or test coverage per module, maintenance backlog per facility. Every part needs a whole-number percentage of its intact state and the diagram needs one threshold percentage. Placement shows list order only. Not for flows, timelines, signed values or amounts in different units.",
+   "width": 1018,
+   "height": 451,
+   "bytes": 330776,
+   "sha256": "1e4e28f0986d41a53af5fd3c4feb93f5656c7f34d161cdb164f292d7f1c14cdc",
+   "thumbWidth": 1200,
+   "thumbHeight": 532,
+   "svg": "svg/framework-sandcastle-towers-tech-debt.svg",
+   "thumb": "thumbs/framework-sandcastle-towers-tech-debt.webp",
+   "reviewed": true
   },
   {
    "id": "framework-setting-inheritance-traces",
@@ -10350,7 +10413,16 @@
     "chart"
    ],
    "description": "Three to six ordered stages run left to right as one stepped band centered on a shared line: each stage's height is exactly its count and its length exactly its time in stage, on shared scales. Label blocks alternate above and below their bands with the stage title, count, time and derived share kept from the previous stage, a key names what height, length and the shares show, and a bracket spans the derived total time.",
-   "usageNote": "Suits processes where both drop-off and time matter: sales pipeline velocity, hiring pipelines, customer onboarding, support escalations, grant or approval processes. Needs whole counts that never increase and positive durations in one unit, none shorter than a fortieth of the total. Not for funnels without times, stages that run in parallel, or counts that grow between stages."
+   "usageNote": "Suits processes where both drop-off and time matter: sales pipeline velocity, hiring pipelines, customer onboarding, support escalations, grant or approval processes. Needs whole counts that never increase and positive durations in one unit, none shorter than a fortieth of the total. Not for funnels without times, stages that run in parallel, or counts that grow between stages.",
+   "width": 688,
+   "height": 495,
+   "bytes": 52844,
+   "sha256": "25afefddb6d15c92382b0ec84559cb30c9110861ddbf83885f7b935e8f3ba780",
+   "thumbWidth": 1200,
+   "thumbHeight": 863,
+   "svg": "svg/funnel-velocity-stepped-bands-count-heights-time-lengths.svg",
+   "thumb": "thumbs/funnel-velocity-stepped-bands-count-heights-time-lengths.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-vortex-rings",

@@ -1,0 +1,37 @@
+{
+ "id": "comparison-harbor-tide-boats-market-growth",
+ "title": "Comparison · rising tide lifts all boats · harbor water at the reference growth · moored boats riding above or below it by their own growth · tide staff · flags",
+ "description": "A projected harbor basin behind a quay wall, its water standing at the reference growth on a graduated tide staff. Three to five moored boats float on that tide, each hull's painted load line set exactly at its own growth on the staff's scale, so a boat growing faster than the reference rides high with bottom paint showing and a slower one sits low, its topsides under water. Each mast flies a flag with the item's name, growth and difference from the reference.",
+ "usageNote": "Use for growth measured against a shared reference growth, a rising tide lifts all boats: product lines against their market, regions against national growth, funds against a benchmark index, stores against same-store sales, teams against company-wide productivity gains. Needs three to five items and one reference, all as percentage growth on the same basis. Not for absolute amounts, shares of a whole, or values without a common reference.",
+ "categories": [
+  "comparison",
+  "chart"
+ ],
+ "width": 1046,
+ "height": 413,
+ "bytes": 229908,
+ "sha256": "b08024b53ab60318f8a004a3ab6cc6e309c39109dd3fa1f00b7de97e1ee7ca15",
+ "thumbWidth": 1200,
+ "thumbHeight": 474,
+ "upstream": {
+  "sha256": "b8273d461c45c0b6341aa7493b31c43353214a254ae955e7871f8ac3f05f76c5",
+  "bytes": 203662,
+  "renderedAt": "2026-12-13T00:47:47.574Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:44:48.198Z",
+  "summary": "Refined the heading to match CRM sitting slightly above the market, harmonized grays to zinc and the near-miss flag blue #245cd6 to #1d4ed8, removed seven clipped duplicate tide-staff labels, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 21,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 276158,
+   "docxBytes": 217771,
+   "at": "2026-12-13T22:44:07.131Z"
+  }
+ }
+}
