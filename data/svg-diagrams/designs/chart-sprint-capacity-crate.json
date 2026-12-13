@@ -1,0 +1,37 @@
+{
+ "id": "chart-sprint-capacity-crate",
+ "title": "Chart · open wooden crate as team capacity · one shelf per member, one cell per unit · unavailable cells as ghost cubes · work items packed as blocks to their estimate · items that do not fit stacked beside",
+ "description": "An open-fronted, slatted wooden crate on skids, one shelf per member and one cell per unit of the period, so its volume is the team's gross capacity. On each shelf the member's unavailable units stand at the end as dashed ghost cubes; their work items, taken in priority order, are packed from the left as solid blocks exactly as long as their estimates, with day ticks and their names on the front face, and the cells still free show the dashed back of the crate. An item that no longer fits in its owner's remaining units is stacked beside the crate with its owner and estimate. The header gives the derived net capacity and its derivation, and the key gives the derived unavailable and remaining totals.",
+ "usageNote": "Use for capacity planning across a few people or resources with equal periods and work estimated in whole units: sprint capacity in person-days, a consultancy team's weekly hours against assigned tasks, machine shifts against production orders, a support rota's slots against booked cases. Each item belongs to one owner and is taken in the supplied priority order. Not for fractional estimates, members with different period lengths, items shared between owners, schedules with dates, or more than six members or ten units per member.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 972,
+ "height": 525,
+ "bytes": 229390,
+ "sha256": "b63df229278ddc8c842ce43356f9f1307ea21a617980e61207c96d34d2cda941",
+ "thumbWidth": 1200,
+ "thumbHeight": 648,
+ "upstream": {
+  "sha256": "9b23483e5d29c9b30554da0c779d7d1dcb8d51700377b0a5b74fd1132ce17ed2",
+  "bytes": 202265,
+  "renderedAt": "2026-12-13T00:46:26.558Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:19:15.346Z",
+  "summary": "Tightened the heading and subtitle wording, moved neutrals onto zinc, and aligned near-miss accent blues #184099 and #245cd6 to #1e40af and #1d4ed8.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 329688,
+   "docxBytes": 264427,
+   "at": "2026-12-13T22:18:31.692Z"
+  }
+ }
+}

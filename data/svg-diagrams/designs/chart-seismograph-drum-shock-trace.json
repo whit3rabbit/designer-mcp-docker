@@ -1,0 +1,37 @@
+{
+ "id": "chart-seismograph-drum-shock-trace",
+ "title": "Chart · seismograph drum with unrolled paper strip · trace swings to scale per reading · pinned event spikes",
+ "description": "A recording drum stands on a base with gridded paper wrapped round it and a stylus arm writing at its front. The written paper unrolls flat to the left as a strip: one swing of the trace per supplied reading, reaching that reading's value above and below the centre line on one scale, with the period labels below and two to five supplied events pinned at their spikes with a label and a short note.",
+ "usageNote": "Use for twelve to forty ordered readings of one non-negative intensity measure with a few shocks to call out: incident severity by week, price volatility by day, support escalations by sprint, churn spikes by month, system load by hour. Equal spacing shows order only. Not for signed changes, several series, totals or comparisons between categories.",
+ "categories": [
+  "chart",
+  "timeline"
+ ],
+ "width": 818,
+ "height": 543,
+ "bytes": 163174,
+ "sha256": "2e7eb64e4ac9b170766b5755cb208aba04548c3cbb9b85219a4d2f520811da3b",
+ "thumbWidth": 1200,
+ "thumbHeight": 797,
+ "upstream": {
+  "sha256": "dfa5c855250afcb8c50c8d4149c831f036deb1469c246a09992e094c15fe31da",
+  "bytes": 131970,
+  "renderedAt": "2026-12-13T00:46:17.661Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:18:09.356Z",
+  "summary": "Clarified the scale note, aligned and balanced all three event callout notes without orphan words, moved the trace stroke from #234fad to #1e40af, and applied automatic zinc greys.",
+  "changes": {
+   "textLines": 7,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 317264,
+   "docxBytes": 242574,
+   "at": "2026-12-13T22:17:13.009Z"
+  }
+ }
+}

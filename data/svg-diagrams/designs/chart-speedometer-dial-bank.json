@@ -1,0 +1,37 @@
+{
+ "id": "chart-speedometer-dial-bank",
+ "title": "Chart · speedometer dial bank · 270° segmented wedge fans filled exactly to value · beveled bezels with ticks and scale numbers · tapered needles · optional target notches · optional larger focus dial",
+ "description": "Two to four instrument dials side by side, each a beveled bezel with a lit top rim and shaded inner wall, ticks and three scale numbers, around a face holding a 270° fan of ten equal wedge segments separated by hairline gaps. Segments are filled from the start of the scale exactly up to the value, the segment holding the value filled only to it, and a tapered needle on a hub cap points at the value. The value reads in the open bottom of the face, with an optional target notch on the bezel keyed beside it; each measure's label and note stand below its dial. A dial singled out as the focus is drawn larger.",
+ "usageNote": "Use for a small dashboard of independent measures that each have a known range: customer satisfaction or NPS, on-time delivery, utilization, uptime, quota attainment, budget burn, readiness scores. Each dial has its own scale, so dials are read separately, not compared by fill. Not for parts of one whole, trends over time, or more than four measures.",
+ "categories": [
+  "chart",
+  "stats"
+ ],
+ "width": 1214,
+ "height": 597,
+ "bytes": 78280,
+ "sha256": "d8ac41fd99e00e56c3edf667b1bf92bd367838a8dcf2d20867fcfa23873deb13",
+ "thumbWidth": 1200,
+ "thumbHeight": 590,
+ "upstream": {
+  "sha256": "00e7e153e10eed97f096dbb6e7373512207e47c2a23b705baa51a1f5d3e775af",
+  "bytes": 47748,
+  "renderedAt": "2026-12-13T00:46:24.252Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:18:49.797Z",
+  "summary": "Unified the two gauge blues onto the accent family (#245acf to #1d4ed8), applied the automatic zinc grey ramp, and tightened one caption (inside to within); no contrast, canvas or overlap issues remained.",
+  "changes": {
+   "textLines": 1,
+   "colors": 11
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 488070,
+   "docxBytes": 436641,
+   "at": "2026-12-13T22:17:38.841Z"
+  }
+ }
+}

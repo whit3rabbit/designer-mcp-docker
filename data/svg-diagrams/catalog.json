@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 150
+   "baked": 152
   },
   {
    "id": "table",
@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 71
+   "baked": 72
   },
   {
    "id": "roadmap",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 199
+   "baked": 205
   },
   {
    "id": "funnel",
@@ -96,7 +96,7 @@
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 46
+   "baked": 47
   },
   {
    "id": "swot",
@@ -120,13 +120,13 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 37
+   "baked": 38
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 174
+   "baked": 181
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 178
+   "baked": 184
   }
  ],
  "total": 1073,
- "baked": 830,
+ "baked": 843,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -3892,7 +3892,16 @@
     "chart"
    ],
    "description": "A grid of five to eight by five to eight values over two numeric inputs drawn as an isometric mesh surface: every grid point stands exactly as high as its value on a shared scale, positions along both floor axes are proportional to the inputs' sample values, and each triangular facet is shaded by its slope under the shared light and banded by the value scale's ticks. The surface caps a solid terrain block whose two front walls show the front row's and last column's profiles in the same bands. The highest point carries a marker and a callout with its value and both inputs; its grid lines are traced to the front walls and dropped to the matching tick pills on a base plate whose strips hold every sample value, and a stepped key reads the bands.",
-   "usageNote": "Use to show how one outcome responds to two numeric inputs and where it peaks, such as profit by price and discount, process yield by temperature and pressure, conversion by price and trial length, campaign return by budget and frequency or energy use by speed and load. Needs a value at every crossing of the sampled inputs and one highest value. Not for categorical rows or columns (use a heatmap), sparse grids, or more than eight samples per input."
+   "usageNote": "Use to show how one outcome responds to two numeric inputs and where it peaks, such as profit by price and discount, process yield by temperature and pressure, conversion by price and trial length, campaign return by budget and frequency or energy use by speed and load. Needs a value at every crossing of the sampled inputs and one highest value. Not for categorical rows or columns (use a heatmap), sparse grids, or more than eight samples per input.",
+   "width": 788,
+   "height": 659,
+   "bytes": 85037,
+   "sha256": "8719edc13234377b5c363f8ddca6bc18e2d3340e897a3bfb4a37020c002dcdfa",
+   "thumbWidth": 1200,
+   "thumbHeight": 1004,
+   "svg": "svg/chart-response-surface-terrain-block.svg",
+   "thumb": "thumbs/chart-response-surface-terrain-block.webp",
+   "reviewed": true
   },
   {
    "id": "chart-ribbon-wrapped-arrow-growth",
@@ -4013,7 +4022,16 @@
     "matrix"
    ],
    "description": "Equal dots at exact numeric positions on two axes, with a histogram of the x values directly above the plot and a histogram of the y values directly to its right; the bins are the plot's own gridline intervals, so every bar spans exactly the columns or rows of dots it counts, and optional groups color the dots and stack within each bar in the same colors.",
-   "usageNote": "Use to show how two measures relate across many observations and how each one is distributed, such as deal size against days to close by segment, delivery time against distance by region, customer tenure against monthly spend by plan, or response time against satisfaction score by channel. Needs a raw x and y value for every observation. Not for labelled individual items that each need a name, time series, aggregated or pre-binned counts, or a third measure drawn as size."
+   "usageNote": "Use to show how two measures relate across many observations and how each one is distributed, such as deal size against days to close by segment, delivery time against distance by region, customer tenure against monthly spend by plan, or response time against satisfaction score by channel. Needs a raw x and y value for every observation. Not for labelled individual items that each need a name, time series, aggregated or pre-binned counts, or a third measure drawn as size.",
+   "width": 668,
+   "height": 593,
+   "bytes": 61552,
+   "sha256": "244f0cd3ed14571e6bd1c00b3cc2fa6bf6a2cc68584a814ffa7f0c1008cfc336",
+   "thumbWidth": 1200,
+   "thumbHeight": 1065,
+   "svg": "svg/chart-scatter-marginal-distributions-shared-scales.svg",
+   "thumb": "thumbs/chart-scatter-marginal-distributions-shared-scales.webp",
+   "reviewed": true
   },
   {
    "id": "chart-seedling-tray-germination-cells",
@@ -4043,7 +4061,16 @@
     "timeline"
    ],
    "description": "A recording drum stands on a base with gridded paper wrapped round it and a stylus arm writing at its front. The written paper unrolls flat to the left as a strip: one swing of the trace per supplied reading, reaching that reading's value above and below the centre line on one scale, with the period labels below and two to five supplied events pinned at their spikes with a label and a short note.",
-   "usageNote": "Use for twelve to forty ordered readings of one non-negative intensity measure with a few shocks to call out: incident severity by week, price volatility by day, support escalations by sprint, churn spikes by month, system load by hour. Equal spacing shows order only. Not for signed changes, several series, totals or comparisons between categories."
+   "usageNote": "Use for twelve to forty ordered readings of one non-negative intensity measure with a few shocks to call out: incident severity by week, price volatility by day, support escalations by sprint, churn spikes by month, system load by hour. Equal spacing shows order only. Not for signed changes, several series, totals or comparisons between categories.",
+   "width": 818,
+   "height": 543,
+   "bytes": 163174,
+   "sha256": "2e7eb64e4ac9b170766b5755cb208aba04548c3cbb9b85219a4d2f520811da3b",
+   "thumbWidth": 1200,
+   "thumbHeight": 797,
+   "svg": "svg/chart-seismograph-drum-shock-trace.svg",
+   "thumb": "thumbs/chart-seismograph-drum-shock-trace.webp",
+   "reviewed": true
   },
   {
    "id": "chart-shopping-cart-bars",
@@ -4063,7 +4090,16 @@
     "comparison"
    ],
    "description": "Three to six projected grain silos with conical roofs stand in one row, each on its own pad; a sight window on each silo's front fills exactly to its value on one shared scale. Neighbouring silos joined by a supplied link stand close and share one railed catwalk across their roof peaks; unlinked silos stand farther apart. Each silo's name, value and short note sit beneath it, with a key for the catwalk and the window scale.",
-   "usageNote": "Use for three to six units measured on one scale where it matters which of them are connected: departments' data shared with a common platform, regional sales teams that share accounts, product lines with overlapping customers, business units on shared services. Links join only neighbours in the supplied order. Not for links between non-neighbouring units, directed flows, values on different scales, negative values or time series."
+   "usageNote": "Use for three to six units measured on one scale where it matters which of them are connected: departments' data shared with a common platform, regional sales teams that share accounts, product lines with overlapping customers, business units on shared services. Links join only neighbours in the supplied order. Not for links between non-neighbouring units, directed flows, values on different scales, negative values or time series.",
+   "width": 1072,
+   "height": 517,
+   "bytes": 141218,
+   "sha256": "e8a484beaac9128a41f5cc4ede2c79d4de8b856656a9b8ab780fd50ab22e8f1f",
+   "thumbWidth": 1200,
+   "thumbHeight": 579,
+   "svg": "svg/chart-silo-cylinders-fill-bridged-links.svg",
+   "thumb": "thumbs/chart-silo-cylinders-fill-bridged-links.webp",
+   "reviewed": true
   },
   {
    "id": "chart-small-multiple-donuts-shared-key-aligned-value-ledger",
@@ -4091,7 +4127,16 @@
     "chart"
    ],
    "description": "A grid of four to twelve small panels, one per supplied series, each drawing its line and area over the same ordered periods on one shared value scale. An optional reference series repeats faintly in every panel for comparison, and an optional highlighted panel carries the accent while the others stay neutral. Only the left column carries value ticks and only each column's lowest panel carries the first and last period. A shared numbered period key retains every period name.",
-   "usageNote": "Suits comparing the shape of one measure across many segments at once: sales growth by region, sign-ups by channel, churn by plan, traffic by market, utilization by site, each optionally against an overall average or plan. Every series needs one value per period in one common unit. Not for two to four series that read better overlaid on one line chart, for series in different units that need their own scales, or for part-to-whole shares."
+   "usageNote": "Suits comparing the shape of one measure across many segments at once: sales growth by region, sign-ups by channel, churn by plan, traffic by market, utilization by site, each optionally against an overall average or plan. Every series needs one value per period in one common unit. Not for two to four series that read better overlaid on one line chart, for series in different units that need their own scales, or for part-to-whole shares.",
+   "width": 968,
+   "height": 637,
+   "bytes": 89631,
+   "sha256": "b67489c703e7436d868ad0f9108d8d7f2de72c98bc8f819fed43a57195b45877",
+   "thumbWidth": 1200,
+   "thumbHeight": 790,
+   "svg": "svg/chart-small-multiples-shared-scale-line-panels.svg",
+   "thumb": "thumbs/chart-small-multiples-shared-scale-line-panels.webp",
+   "reviewed": true
   },
   {
    "id": "chart-snowball-slope-growing-area-values",
@@ -4110,7 +4155,16 @@
     "stats"
    ],
    "description": "Two to four instrument dials side by side, each a beveled bezel with a lit top rim and shaded inner wall, ticks and three scale numbers, around a face holding a 270° fan of ten equal wedge segments separated by hairline gaps. Segments are filled from the start of the scale exactly up to the value, the segment holding the value filled only to it, and a tapered needle on a hub cap points at the value. The value reads in the open bottom of the face, with an optional target notch on the bezel keyed beside it; each measure's label and note stand below its dial. A dial singled out as the focus is drawn larger.",
-   "usageNote": "Use for a small dashboard of independent measures that each have a known range: customer satisfaction or NPS, on-time delivery, utilization, uptime, quota attainment, budget burn, readiness scores. Each dial has its own scale, so dials are read separately, not compared by fill. Not for parts of one whole, trends over time, or more than four measures."
+   "usageNote": "Use for a small dashboard of independent measures that each have a known range: customer satisfaction or NPS, on-time delivery, utilization, uptime, quota attainment, budget burn, readiness scores. Each dial has its own scale, so dials are read separately, not compared by fill. Not for parts of one whole, trends over time, or more than four measures.",
+   "width": 1214,
+   "height": 597,
+   "bytes": 78280,
+   "sha256": "d8ac41fd99e00e56c3edf667b1bf92bd367838a8dcf2d20867fcfa23873deb13",
+   "thumbWidth": 1200,
+   "thumbHeight": 590,
+   "svg": "svg/chart-speedometer-dial-bank.svg",
+   "thumb": "thumbs/chart-speedometer-dial-bank.webp",
+   "reviewed": true
   },
   {
    "id": "chart-spiral-fan-petals",
@@ -4130,7 +4184,16 @@
     "comparison"
    ],
    "description": "An open-fronted, slatted wooden crate on skids, one shelf per member and one cell per unit of the period, so its volume is the team's gross capacity. On each shelf the member's unavailable units stand at the end as dashed ghost cubes; their work items, taken in priority order, are packed from the left as solid blocks exactly as long as their estimates, with day ticks and their names on the front face, and the cells still free show the dashed back of the crate. An item that no longer fits in its owner's remaining units is stacked beside the crate with its owner and estimate. The header gives the derived net capacity and its derivation, and the key gives the derived unavailable and remaining totals.",
-   "usageNote": "Use for capacity planning across a few people or resources with equal periods and work estimated in whole units: sprint capacity in person-days, a consultancy team's weekly hours against assigned tasks, machine shifts against production orders, a support rota's slots against booked cases. Each item belongs to one owner and is taken in the supplied priority order. Not for fractional estimates, members with different period lengths, items shared between owners, schedules with dates, or more than six members or ten units per member."
+   "usageNote": "Use for capacity planning across a few people or resources with equal periods and work estimated in whole units: sprint capacity in person-days, a consultancy team's weekly hours against assigned tasks, machine shifts against production orders, a support rota's slots against booked cases. Each item belongs to one owner and is taken in the supplied priority order. Not for fractional estimates, members with different period lengths, items shared between owners, schedules with dates, or more than six members or ten units per member.",
+   "width": 972,
+   "height": 525,
+   "bytes": 229390,
+   "sha256": "b63df229278ddc8c842ce43356f9f1307ea21a617980e61207c96d34d2cda941",
+   "thumbWidth": 1200,
+   "thumbHeight": 648,
+   "svg": "svg/chart-sprint-capacity-crate.svg",
+   "thumb": "thumbs/chart-sprint-capacity-crate.webp",
+   "reviewed": true
   },
   {
    "id": "chart-stacked-bars-horizontal",
@@ -13651,7 +13714,16 @@
     "framework"
    ],
    "description": "Four to six parallel input stripes bundled on the left that flare into a two-tone concentric radial fan sector (shaded inner transition arc + lit outer icon wedges) and transition seamlessly along the curved outer arc into aligned full-width horizontal output tracks carrying titles and descriptions.",
-   "usageNote": "Use for a four-to-six way fan-out, dispersion, routing, or capability breakdown where one unified input stream splits cleanly into parallel operational tracks. Not for converging flows, cycles, or quantitative charts."
+   "usageNote": "Use for a four-to-six way fan-out, dispersion, routing, or capability breakdown where one unified input stream splits cleanly into parallel operational tracks. Not for converging flows, cycles, or quantitative charts.",
+   "width": 774,
+   "height": 509,
+   "bytes": 55879,
+   "sha256": "8335738148b5eefcf81aabe1a6374ce125b29b6baca0fff9e09101afe0e975ee",
+   "thumbWidth": 1200,
+   "thumbHeight": 789,
+   "svg": "svg/process-diverging-fan-bands.svg",
+   "thumb": "thumbs/process-diverging-fan-bands.webp",
+   "reviewed": true
   },
   {
    "id": "process-domino-chain-toppled-standing-steps",
@@ -13811,7 +13883,16 @@
     "framework"
    ],
    "description": "A curved tail fin naming the starting subject, three to five accordion-folded body panels with recessed return pleats, step numbers, descriptions, and icons, and a rounded fish head naming the culminating outcome.",
-   "usageNote": "Use for a three-to-five stage directional progression or cause-to-outcome flow from a starting trigger or subject through sequential work stages to a single culminating outcome. Not for branching flows, cycles, or quantitative charts."
+   "usageNote": "Use for a three-to-five stage directional progression or cause-to-outcome flow from a starting trigger or subject through sequential work stages to a single culminating outcome. Not for branching flows, cycles, or quantitative charts.",
+   "width": 896,
+   "height": 443,
+   "bytes": 56903,
+   "sha256": "0d9a3fe837773becc327c742936d8f0e5e182beeb89fbc4db399c0098e36eed7",
+   "thumbWidth": 1200,
+   "thumbHeight": 593,
+   "svg": "svg/process-folded-fish-stages.svg",
+   "thumb": "thumbs/process-folded-fish-stages.webp",
+   "reviewed": true
   },
   {
    "id": "process-folded-strip-columns",
@@ -13963,7 +14044,16 @@
     "framework"
    ],
    "description": "Four to seven sequential stages drawn as a taut horizontal chain of alternating sculpted 3D stadium links woven with true over-under crossings (narrow horizontal links passing over tall open-face links along the top rim and under them along the bottom rim). Tall links hold centered numbered circular badges inside their apertures with staggered callouts below, while narrow links carry stem-mounted numbered badges and callouts above, deepening along a progressive tonal ramp from first handoff to final stage.",
-   "usageNote": "Use for 4–7 tightly coupled sequential handoffs, supply-chain stages, order-to-cash workflows, or dependent operational pipelines where every link depends directly on its neighbors. Equal link widths are schematic and carry no duration or volume weight. Not for branching workflows, parallel tracks, quantitative funnels, or processes with fewer than four or more than seven stages."
+   "usageNote": "Use for 4–7 tightly coupled sequential handoffs, supply-chain stages, order-to-cash workflows, or dependent operational pipelines where every link depends directly on its neighbors. Equal link widths are schematic and carry no duration or volume weight. Not for branching workflows, parallel tracks, quantitative funnels, or processes with fewer than four or more than seven stages.",
+   "width": 960,
+   "height": 441,
+   "bytes": 62261,
+   "sha256": "31a5e811b6116ffd9cc8d7d656d7adcad6f3c570aebea1bbc2129c0f944bad6d",
+   "thumbWidth": 1200,
+   "thumbHeight": 551,
+   "svg": "svg/process-interlocked-chain-steps.svg",
+   "thumb": "thumbs/process-interlocked-chain-steps.webp",
+   "reviewed": true
   },
   {
    "id": "process-isometric-block-arrow-ascent",
@@ -14077,7 +14167,16 @@
     "framework"
    ],
    "description": "A large leaf, tilted slightly upward toward its pointed tip, with a curving stem and a tapered midrib. The blade is sliced by curved cuts that sweep toward the tip, parallel to its secondary veins, into three to six segments of equal area separated by hairline gaps, from the stem to the tip. Each segment carries vein lines clipped to the blade, a fold shade below the midrib, its step number in one half and its icon badge in the other; a leader runs from the badge across the blade edge to the step's title and description, alternating above and below the leaf.",
-   "usageNote": "Use for three to six ordered stages of something that grows or matures: sustainability or ESG pillars in order of rollout, product maturity stages, organic growth phases, talent development steps, crop or customer lifecycle stages. Segments run from stem to tip in supplied order and share the blade equally; segment size implies no weight, duration or value. Not for quantities, unordered peer lists, hierarchies or comparisons."
+   "usageNote": "Use for three to six ordered stages of something that grows or matures: sustainability or ESG pillars in order of rollout, product maturity stages, organic growth phases, talent development steps, crop or customer lifecycle stages. Segments run from stem to tip in supplied order and share the blade equally; segment size implies no weight, duration or value. Not for quantities, unordered peer lists, hierarchies or comparisons.",
+   "width": 806,
+   "height": 631,
+   "bytes": 104448,
+   "sha256": "2ffac8e6b9163d7bf6df9593c7d2a1c7fb9755daccf0b009c11c726d0133c4d9",
+   "thumbWidth": 1200,
+   "thumbHeight": 940,
+   "svg": "svg/process-leaf-blade-segments.svg",
+   "thumb": "thumbs/process-leaf-blade-segments.webp",
+   "reviewed": true
   },
   {
    "id": "process-loop-the-loop-track",
@@ -14294,7 +14393,16 @@
     "framework"
    ],
    "description": "Decompose one supplied input into 2–5 distinct output perspectives through a triangular prism. Inputs contains exactly one label up to 28 characters. Outputs have distinct labels up to 28 and independently optional specific descriptions up to 80. Rays express conceptual decomposition, not optical measurements or quantitative shares.",
-   "usageNote": "Decompose one supplied input into 2–5 distinct output perspectives through a triangular prism. Inputs contains exactly one label up to 28 characters. Outputs have distinct labels up to 28 and independently optional specific descriptions up to 80. Rays express conceptual decomposition, not optical measurements or quantitative shares."
+   "usageNote": "Decompose one supplied input into 2–5 distinct output perspectives through a triangular prism. Inputs contains exactly one label up to 28 characters. Outputs have distinct labels up to 28 and independently optional specific descriptions up to 80. Rays express conceptual decomposition, not optical measurements or quantitative shares.",
+   "width": 607,
+   "height": 453,
+   "bytes": 49448,
+   "sha256": "b4ffc062a65ee7addab5eece1e0b9439056b3670843dd5eea529d0f80465c814",
+   "thumbWidth": 1200,
+   "thumbHeight": 895,
+   "svg": "svg/process-prism-input-output-rays.svg",
+   "thumb": "thumbs/process-prism-input-output-rays.webp",
+   "reviewed": true
   },
   {
    "id": "process-projected-prism-peaks",
@@ -14999,7 +15107,16 @@
     "framework"
    ],
    "description": "Compute early and late dates on a finish-to-start activity network. Critical activities and the dependency links that bind them share a single visual emphasis.",
-   "usageNote": "Supply activities with durations in one time unit and directed prerequisite edges. No lags, date constraints or resource leveling. The project begins at time zero."
+   "usageNote": "Supply activities with durations in one time unit and directed prerequisite edges. No lags, date constraints or resource leveling. The project begins at time zero.",
+   "width": 551,
+   "height": 417,
+   "bytes": 54622,
+   "sha256": "f6007f616f44c002ced26d846dfbdf9b1363e995d3dbb79b28a8ef2ef51bd33f",
+   "thumbWidth": 1200,
+   "thumbHeight": 908,
+   "svg": "svg/project-critical-path-network.svg",
+   "thumb": "thumbs/project-critical-path-network.webp",
+   "reviewed": true
   },
   {
    "id": "property-leasing-stack",

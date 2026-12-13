@@ -1,0 +1,37 @@
+{
+ "id": "process-diverging-fan-bands",
+ "title": "Process · diverging radial fan bands · two-tone flare · aligned output tracks",
+ "description": "Four to six parallel input stripes bundled on the left that flare into a two-tone concentric radial fan sector (shaded inner transition arc + lit outer icon wedges) and transition seamlessly along the curved outer arc into aligned full-width horizontal output tracks carrying titles and descriptions.",
+ "usageNote": "Use for a four-to-six way fan-out, dispersion, routing, or capability breakdown where one unified input stream splits cleanly into parallel operational tracks. Not for converging flows, cycles, or quantitative charts.",
+ "categories": [
+  "process",
+  "framework"
+ ],
+ "width": 774,
+ "height": 509,
+ "bytes": 55879,
+ "sha256": "8335738148b5eefcf81aabe1a6374ce125b29b6baca0fff9e09101afe0e975ee",
+ "thumbWidth": 1200,
+ "thumbHeight": 789,
+ "upstream": {
+  "sha256": "6e2c653e3e22a181991de9864c7d16c304e854fb0e1a4cd1722502843874fbd9",
+  "bytes": 25308,
+  "renderedAt": "2026-12-13T01:05:20.497Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:18:10.580Z",
+  "summary": "Reworded subtitle to Example, balanced two-line track descriptions, darkened T3 for contrast, and mapped greys to zinc.",
+  "changes": {
+   "textLines": 5,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 298637,
+   "docxBytes": 238693,
+   "at": "2026-12-13T22:17:33.211Z"
+  }
+ }
+}
