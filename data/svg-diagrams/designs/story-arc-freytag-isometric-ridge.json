@@ -1,0 +1,37 @@
+{
+ "id": "story-arc-freytag-isometric-ridge",
+ "title": "Story arc · isometric faceted ridge · five narrative stages · crest markers and callouts",
+ "description": "Five ordered narrative stages sculpted as one continuous isometric faceted ridge — a low entry terrace, ascending rising-action ramp, sharp climax peak, steeper falling slope, and grounded resolution terrace — standing over a cast shadow with crest markers and upright callouts.",
+ "usageNote": "Use for a five-stage dramatic or narrative arc (Freytag's pyramid: exposition, rising action, climax, falling action, resolution), a case study story, a product turnaround narrative, or a keynote tension arc. Not for quantitative time series (use a line or area chart), a circular hero's journey, or more than five stages.",
+ "categories": [
+  "framework",
+  "process"
+ ],
+ "width": 902,
+ "height": 719,
+ "bytes": 68652,
+ "sha256": "42d23d9a0b089176771548c019ee72544bae091229972b6fd40cda1e5691a9aa",
+ "thumbWidth": 1200,
+ "thumbHeight": 957,
+ "upstream": {
+  "sha256": "18c2da44d9852e1fc5be80f4be898a05aa5c600572df3ebf61e8e0206a3fa3f1",
+  "bytes": 37177,
+  "renderedAt": "2026-12-13T01:12:30.989Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:27:40.145Z",
+  "summary": "Updated subtitle to plain Example wording, made Exposition a parallel sentence, balanced callout line wraps to remove orphans, and moved greys to zinc.",
+  "changes": {
+   "textLines": 10,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 317652,
+   "docxBytes": 253510,
+   "at": "2026-12-13T22:26:34.974Z"
+  }
+ }
+}

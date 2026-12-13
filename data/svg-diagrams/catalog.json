@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 158
+   "baked": 160
   },
   {
    "id": "table",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 210
+   "baked": 214
   },
   {
    "id": "funnel",
@@ -84,7 +84,7 @@
    "id": "pyramid",
    "title": "Pyramid",
    "total": 36,
-   "baked": 32
+   "baked": 33
   },
   {
    "id": "layers",
@@ -102,7 +102,7 @@
    "id": "swot",
    "title": "SWOT",
    "total": 7,
-   "baked": 4
+   "baked": 5
   },
   {
    "id": "venn",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 197
+   "baked": 199
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 201
+   "baked": 207
   }
  ],
  "total": 1073,
- "baked": 875,
+ "baked": 883,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -4413,7 +4413,16 @@
     "comparison"
    ],
    "description": "Two to four groups each drawn as an exact product-limit step curve on a 0–100% survival axis over a shared linear time axis, derived from supplied event and censoring counts. Each curve carries its own quiet step-shaped 95% confidence band, a vertical tick wherever members leave observation without an event, and, where it first reaches 50%, a ring on a dashed 50% reference line with a drop line and median chip at the time axis. Curve ends carry the group name and final derived survival. Under the axis, an at-risk table aligns one derived count per supplied checkpoint time beneath its tick, one keyed row per group.",
-   "usageNote": "Suits time-to-event comparisons between groups that started together: subscription or customer retention by plan, employee tenure by hiring channel, equipment time to first failure by supplier, patient or program survival by arm, loan time to default by cohort. Needs each group's starting count and, per observation time, the members with the event and the members censored, so every member is accounted for. The band is a derived 95% Greenwood confidence interval. Not for supplied survival percentages without counts, continuous metrics over time, or groups that did not start at time zero; use a line chart or a cohort heatmap for those."
+   "usageNote": "Suits time-to-event comparisons between groups that started together: subscription or customer retention by plan, employee tenure by hiring channel, equipment time to first failure by supplier, patient or program survival by arm, loan time to default by cohort. Needs each group's starting count and, per observation time, the members with the event and the members censored, so every member is accounted for. The band is a derived 95% Greenwood confidence interval. Not for supplied survival percentages without counts, continuous metrics over time, or groups that did not start at time zero; use a line chart or a cohort heatmap for those.",
+   "width": 794,
+   "height": 573,
+   "bytes": 70739,
+   "sha256": "abd03e2152966c97f7b1ccfaa69a91aeaf430f8948053f5880755e19f0b51f83",
+   "thumbWidth": 1200,
+   "thumbHeight": 866,
+   "svg": "svg/chart-survival-step-curves-at-risk-table.svg",
+   "thumb": "thumbs/chart-survival-step-curves-at-risk-table.webp",
+   "reviewed": true
   },
   {
    "id": "chart-sushi-belt-wip-plates",
@@ -4481,7 +4490,16 @@
     "comparison"
    ],
    "description": "A row of three to six wooden thread spools standing side by side, each drawn as a true projected solid: two wooden flanges on a shared core with the wound thread between them, shaded and striped with its windings. The wound thread's cross-section area is exactly the supplied amount left, on one scale shared by every spool, and a dashed ring on both flanges, joined by dashed silhouette lines, marks where the thread reached when the original amount was wound, so a spool that is running thin shows a wide gap between its thread and the ring. A loose thread end trails from each spool onto the floor, and each spool carries its name with the amount left and the original amount beneath it.",
-   "usageNote": "Use for three to six line items that each started with their own supplied amount and have some of it left: remaining budget per team or cost line, hours left per contract, stock left per product, runway or credits left per account, vacation days left per person. Thread area and the dashed ring share one scale, so spools also compare across items. Not for overspent items (remaining below zero or above the original), for amounts in different units, for a single item, or for sequences over time."
+   "usageNote": "Use for three to six line items that each started with their own supplied amount and have some of it left: remaining budget per team or cost line, hours left per contract, stock left per product, runway or credits left per account, vacation days left per person. Thread area and the dashed ring share one scale, so spools also compare across items. Not for overspent items (remaining below zero or above the original), for amounts in different units, for a single item, or for sequences over time.",
+   "width": 822,
+   "height": 401,
+   "bytes": 134961,
+   "sha256": "b2d8fae172b839ecc9ab84a23e3b83b24b43cfc6ae97d179c6cd30930ca7d607",
+   "thumbWidth": 1200,
+   "thumbHeight": 585,
+   "svg": "svg/chart-thread-spools-remaining-budget.svg",
+   "thumb": "thumbs/chart-thread-spools-remaining-budget.webp",
+   "reviewed": true
   },
   {
    "id": "chart-three-period-keyed-rank-paths",
@@ -14035,7 +14053,16 @@
     "framework"
    ],
    "description": "Four to eight numbered process steps arranged in two symmetrical columns of horizontal icon-and-text panels whose inner ends fold upward at an angle toward a central vertical spine.",
-   "usageNote": "Use for an even-numbered sequence of four, six, or eight phases, pillars, or workflow stages that benefit from a compact two-column symmetrical layout anchored on a central rising spine. Steps read top to bottom down the left column, then top to bottom down the right column, indexed by bold numerals on the folded chevron wings. Not for odd step counts, branching decisions, or quantitative comparisons."
+   "usageNote": "Use for an even-numbered sequence of four, six, or eight phases, pillars, or workflow stages that benefit from a compact two-column symmetrical layout anchored on a central rising spine. Steps read top to bottom down the left column, then top to bottom down the right column, indexed by bold numerals on the folded chevron wings. Not for odd step counts, branching decisions, or quantitative comparisons.",
+   "width": 846,
+   "height": 439,
+   "bytes": 60538,
+   "sha256": "a707b630149f226a595c1c2ee64b4fcc6a56b411de4d3c3b0275ecbecb64cd20",
+   "thumbWidth": 1200,
+   "thumbHeight": 623,
+   "svg": "svg/process-folded-chevron-spine.svg",
+   "thumb": "thumbs/process-folded-chevron-spine.webp",
+   "reviewed": true
   },
   {
    "id": "process-folded-fish-stages",
@@ -15171,7 +15198,16 @@
     "framework"
    ],
    "description": "Four to six sequential steps arranged in a compact alternating zigzag of 45-degree rounded diamonds that lock together across uniform diagonal channels via forward-protruding tongue-and-pocket seams, culminating in a bold barbed 45-degree terminal arrow capstone. Each tile is drawn with an extruded 3D thickness skirt, directional chamfered bevel rim, pillowed face, lit crest highlights, a circular icon badge, step numeral, title, and description measured to clear the diamond's actual tapered walls, deepening along a progressive tonal ramp toward the outcome arrow.",
-   "usageNote": "Use for 4–6 sequential process stages, sales or delivery workflows, product lifecycles, or rollout phases that build step by step toward a concrete outcome or milestone. Equal diamond sizes are schematic and carry no duration or volume weight. Not for branching workflows, parallel tracks, quantitative funnels, or processes with fewer than four or more than six stages."
+   "usageNote": "Use for 4–6 sequential process stages, sales or delivery workflows, product lifecycles, or rollout phases that build step by step toward a concrete outcome or milestone. Equal diamond sizes are schematic and carry no duration or volume weight. Not for branching workflows, parallel tracks, quantitative funnels, or processes with fewer than four or more than six stages.",
+   "width": 990,
+   "height": 549,
+   "bytes": 89758,
+   "sha256": "55da0b1b045fac24384fcfc7b197b17e844c0f9edcd242d1b15876fef5d3d762",
+   "thumbWidth": 1200,
+   "thumbHeight": 665,
+   "svg": "svg/process-zigzag-diamond-steps.svg",
+   "thumb": "thumbs/process-zigzag-diamond-steps.webp",
+   "reviewed": true
   },
   {
    "id": "procurement-case-pack-overhang",
@@ -15833,7 +15869,16 @@
     "framework"
    ],
    "description": "Individually named bricks form ordered triangular tiers with exact tier membership and no invented cross-tier links.",
-   "usageNote": "For strategy components, support models or learning pathways. A useful flat visual alternative to tier lists; triangle width is schematic and does not measure importance or prove parent-child dependencies."
+   "usageNote": "For strategy components, support models or learning pathways. A useful flat visual alternative to tier lists; triangle width is schematic and does not measure importance or prove parent-child dependencies.",
+   "width": 709,
+   "height": 390,
+   "bytes": 51133,
+   "sha256": "21713b9a4c89e603446eeed3a4cc63a374c9b4a50fba9d628ba7d09901e8c27a",
+   "thumbWidth": 1200,
+   "thumbHeight": 660,
+   "svg": "svg/pyramid-tier-owned-brick-mosaic.svg",
+   "thumb": "thumbs/pyramid-tier-owned-brick-mosaic.webp",
+   "reviewed": true
   },
   {
    "id": "pyramid-tiered-cylinder-arch",
@@ -16945,7 +16990,16 @@
     "framework"
    ],
    "description": "A key lying flat in true isometric volume: a thick bow ring with a real hole at the upper right and a blade running down to a bevelled tip at the lower left. The blade is three to six solid teeth of equal length, each one step taller than the tooth before it, so the bitting climbs as a staircase from the tip to the bow, which stands one step higher still. Each tooth carries its icon flat on its top and its number on its exposed riser, and a leader runs from it to the step's title and description, alternating above and below the blade. A leader from the bow's top band names the goal.",
-   "usageNote": "Use for three to six ordered steps that together unlock one outcome: the keys to success, a product adoption path, security or compliance readiness, a certification track, onboarding to a first win. Equal teeth and equal rises show order only, never size, effort or time. Not for unordered factors, cycles, quantities, or more than one goal."
+   "usageNote": "Use for three to six ordered steps that together unlock one outcome: the keys to success, a product adoption path, security or compliance readiness, a certification track, onboarding to a first win. Equal teeth and equal rises show order only, never size, effort or time. Not for unordered factors, cycles, quantities, or more than one goal.",
+   "width": 1080,
+   "height": 769,
+   "bytes": 113567,
+   "sha256": "d9509fb37f5d3d05fd884b66ec41c4ed5a9c81ff3446724899c06ad79563791c",
+   "thumbWidth": 1200,
+   "thumbHeight": 854,
+   "svg": "svg/steps-isometric-key-teeth.svg",
+   "thumb": "thumbs/steps-isometric-key-teeth.webp",
+   "reviewed": true
   },
   {
    "id": "steps-isometric-l-stair-landing",
@@ -17271,7 +17325,16 @@
     "process"
    ],
    "description": "Five ordered narrative stages sculpted as one continuous isometric faceted ridge — a low entry terrace, ascending rising-action ramp, sharp climax peak, steeper falling slope, and grounded resolution terrace — standing over a cast shadow with crest markers and upright callouts.",
-   "usageNote": "Use for a five-stage dramatic or narrative arc (Freytag's pyramid: exposition, rising action, climax, falling action, resolution), a case study story, a product turnaround narrative, or a keynote tension arc. Not for quantitative time series (use a line or area chart), a circular hero's journey, or more than five stages."
+   "usageNote": "Use for a five-stage dramatic or narrative arc (Freytag's pyramid: exposition, rising action, climax, falling action, resolution), a case study story, a product turnaround narrative, or a keynote tension arc. Not for quantitative time series (use a line or area chart), a circular hero's journey, or more than five stages.",
+   "width": 902,
+   "height": 719,
+   "bytes": 68652,
+   "sha256": "42d23d9a0b089176771548c019ee72544bae091229972b6fd40cda1e5691a9aa",
+   "thumbWidth": 1200,
+   "thumbHeight": 957,
+   "svg": "svg/story-arc-freytag-isometric-ridge.svg",
+   "thumb": "thumbs/story-arc-freytag-isometric-ridge.webp",
+   "reviewed": true
   },
   {
    "id": "story-arc-heros-journey-threshold-ring",
@@ -17379,7 +17442,16 @@
     "framework"
    ],
    "description": "Four shallow curved fields meet along one classification cross. Upright headings and points stay on their own top faces; shared column headings identify helpful/harmful factors and shared row headings identify internal/external factors. Equal depth carries no numeric meaning.",
-   "usageNote": "A compact SWOT for a programme, product launch or personal development. The four fixed classifications remain visible without a detached hub or four separate cards. Field area does not encode priority or likelihood."
+   "usageNote": "A compact SWOT for a programme, product launch or personal development. The four fixed classifications remain visible without a detached hub or four separate cards. Field area does not encode priority or likelihood.",
+   "width": 744,
+   "height": 512,
+   "bytes": 131587,
+   "sha256": "39033de004dbe2b39de5df519b7a9b0f05aa35373ccfac8bd7b893755e520a6b",
+   "thumbWidth": 1200,
+   "thumbHeight": 826,
+   "svg": "svg/swot-curved-kite-fields-shared-classification-axes.svg",
+   "thumb": "thumbs/swot-curved-kite-fields-shared-classification-axes.webp",
+   "reviewed": true
   },
   {
    "id": "swot-notched-fields-shared-hexagon",

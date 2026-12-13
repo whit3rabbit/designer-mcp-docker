@@ -1,0 +1,37 @@
+{
+ "id": "process-zigzag-diamond-steps",
+ "title": "Process · zigzag interlocking diamond chain · sculpted 3D beveled tiles · forward tongue-and-pocket seams · barbed terminal arrow capstone",
+ "description": "Four to six sequential steps arranged in a compact alternating zigzag of 45-degree rounded diamonds that lock together across uniform diagonal channels via forward-protruding tongue-and-pocket seams, culminating in a bold barbed 45-degree terminal arrow capstone. Each tile is drawn with an extruded 3D thickness skirt, directional chamfered bevel rim, pillowed face, lit crest highlights, a circular icon badge, step numeral, title, and description measured to clear the diamond's actual tapered walls, deepening along a progressive tonal ramp toward the outcome arrow.",
+ "usageNote": "Use for 4–6 sequential process stages, sales or delivery workflows, product lifecycles, or rollout phases that build step by step toward a concrete outcome or milestone. Equal diamond sizes are schematic and carry no duration or volume weight. Not for branching workflows, parallel tracks, quantitative funnels, or processes with fewer than four or more than six stages.",
+ "categories": [
+  "process",
+  "framework"
+ ],
+ "width": 990,
+ "height": 549,
+ "bytes": 89758,
+ "sha256": "55da0b1b045fac24384fcfc7b197b17e844c0f9edcd242d1b15876fef5d3d762",
+ "thumbWidth": 1200,
+ "thumbHeight": 665,
+ "upstream": {
+  "sha256": "ed0e26b370d1900afe019d1d7855edc55d60ce28a382514a6fb43f888a0b106f",
+  "bytes": 58648,
+  "renderedAt": "2026-12-13T01:08:31.018Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:27:11.899Z",
+  "summary": "Deepened the stage 06 pillow gradient so white text meets contrast, aligned the subtitle with the final stage, and balanced wrapped stage descriptions to remove orphaned words.",
+  "changes": {
+   "textLines": 9,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 523401,
+   "docxBytes": 460799,
+   "at": "2026-12-13T22:26:42.556Z"
+  }
+ }
+}
