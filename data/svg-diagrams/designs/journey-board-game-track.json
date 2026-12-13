@@ -1,0 +1,37 @@
+{
+ "id": "journey-board-game-track",
+ "title": "Journey · raised board-game track snaking in rows · curved U-turn tiles · start and finish pads · optional milestone flags · optional you-are-here token",
+ "description": "A board plate seen from the front and above carrying a raised track of six to twelve tiles with real thickness, snaking in two or three rows from a round start pad to a round finish pad. Straight tiles share one pitch along the centerline, and each U-turn is two ring-sector tiles concentric with the turn at the same pitch, so every step takes the same room. Each tile carries its number and title upright on its top face; flagged steps stand taller with a flag mark and a key, the finish pad names the goal, and an optional pawn token with a pill marks the step someone is on.",
+ "usageNote": "Use for six to twelve ordered steps that people move through: new-hire onboarding, certification or training programmes, customer adoption paths, implementation plans, career progressions, patient or student pathways. Equal tiles show order only, never duration or effort. Not for branching or parallel work, cycles, dated schedules, or quantities.",
+ "categories": [
+  "process",
+  "journey"
+ ],
+ "width": 770,
+ "height": 619,
+ "bytes": 186277,
+ "sha256": "476996d80c087d9acb23d3587e9af76a986ff167e041869262ea4dd5d5461576",
+ "thumbWidth": 1200,
+ "thumbHeight": 965,
+ "upstream": {
+  "sha256": "35080a15474d4c2e7e45d5de930ad7324b2ba9b2c3ac976bd6c55db5022e264b",
+  "bytes": 153253,
+  "renderedAt": "2026-12-13T00:57:19.913Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:39:20.602Z",
+  "summary": "Rebalanced the first tile wrap from Paperwork and/IT to Paperwork/and IT to remove the orphaned line; no colour changes were needed since the audit already passed.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 333267,
+   "docxBytes": 262606,
+   "at": "2026-12-13T15:38:18.027Z"
+  }
+ }
+}

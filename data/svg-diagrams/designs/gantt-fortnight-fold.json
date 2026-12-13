@@ -1,0 +1,37 @@
+{
+ "id": "gantt-fortnight-fold",
+ "title": "Gantt chart · two planning weeks in folded bands",
+ "description": "Two stacked weekly strips continue the same daily task lanes. Bars split exactly at the week boundary.",
+ "usageNote": "Use for a fourteen-day plan. Give inclusive day numbers from 1 to 14.",
+ "categories": [
+  "timeline",
+  "process"
+ ],
+ "width": 509,
+ "height": 472,
+ "bytes": 53158,
+ "sha256": "8083b3358a41caf55d92483a03fdf6f3e1da0c79387e93b2bb177f620f456d00",
+ "thumbWidth": 1200,
+ "thumbHeight": 1113,
+ "upstream": {
+  "sha256": "e4d1526cf934c0acb7d07947a2e38c0135b87b0276f0cc3fb03bd00a22b6cf5b",
+  "bytes": 21626,
+  "renderedAt": "2026-12-13T00:56:16.686Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:39:03.168Z",
+  "summary": "No wording or colour edits were needed: the day-number and task-lane data already read cleanly, so only the automatic zinc grey mapping and font widening were applied, with all three lane hues kept apart.",
+  "changes": {
+   "textLines": 0,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 186113,
+   "docxBytes": 115440,
+   "at": "2026-12-13T15:37:05.171Z"
+  }
+ }
+}

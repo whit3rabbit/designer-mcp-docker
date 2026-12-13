@@ -1,0 +1,37 @@
+{
+ "id": "plan-platform-load-center",
+ "title": "Platform load center · projected placement · weighted plan marker",
+ "description": "One view shows the actual package arrangement. An aligned top view plots the center of the load from the supplied weights and footprint centers.",
+ "usageNote": "Use for a nominal single-layer load arrangement on a rectangular platform. The model treats each weight as centered on its footprint.",
+ "categories": [
+  "comparison",
+  "anatomy"
+ ],
+ "width": 728,
+ "height": 591,
+ "bytes": 72407,
+ "sha256": "12753ec7bc7a6dc36f8d30ece8107fbd2afe3000b01f0dcf4ed3180ab0c62d47",
+ "thumbWidth": 1200,
+ "thumbHeight": 974,
+ "upstream": {
+  "sha256": "9c206f6f92229713409575e88f660a194f513ca69c4ce1f9ce51b60c9f2eee15",
+  "bytes": 45685,
+  "renderedAt": "2026-12-13T01:03:19.641Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:39:13.484Z",
+  "summary": "Subtitle now opens with Example instead of Illustrative; greys moved onto the zinc ramp, no other edits needed",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 269593,
+   "docxBytes": 205757,
+   "at": "2026-12-13T15:38:12.919Z"
+  }
+ }
+}
