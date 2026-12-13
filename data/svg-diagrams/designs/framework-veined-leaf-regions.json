@@ -1,0 +1,37 @@
+{
+ "id": "framework-veined-leaf-regions",
+ "title": "Framework · angled veined botanical leaf partitioned into organic lobe regions · icon badges inside regions · perimeter callouts",
+ "description": "Four to five parts of one interdependent system drawn as shaded organic lobe regions of a broad angled botanical leaf with a curved stem on the bottom-left, separated by a tapering pale negative-space central midrib and arching secondary veins. Each lobe carries directional botanical shading and a centered circular icon badge clear of veins and edges, linked from an outer-rim marker by a clean leader to its measured perimeter callout around the leaf.",
+ "usageNote": "Use for four to five interdependent pillars, capabilities, principles, or growth drivers that form one living whole—such as product-led growth pillars, sustainability initiatives, ecosystem capabilities, customer value drivers, or organizational health dimensions. Lobe areas are schematic and carry no numeric weight. Not for quantitative shares, timelines, rankings, hierarchies, or directed flows.",
+ "categories": [
+  "framework",
+  "list"
+ ],
+ "width": 930,
+ "height": 577,
+ "bytes": 68086,
+ "sha256": "b48a3f9ab93898d58fff556d8a62da4c76b3668cb1ce4bfdd4e534f12b950bb0",
+ "thumbWidth": 1200,
+ "thumbHeight": 745,
+ "upstream": {
+  "sha256": "80f44ab2eac1cb5d8528e7a541eb4324c5e07e60bf2ee8389b26bf9741495ff5",
+  "bytes": 32418,
+  "renderedAt": "2026-12-13T00:55:06.047Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:34:46.697Z",
+  "summary": "Rebalanced wrapped lines in T4 and T8 to remove single-word orphans and shifted neutral greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 6,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 362199,
+   "docxBytes": 294746,
+   "at": "2026-12-13T21:34:02.968Z"
+  }
+ }
+}

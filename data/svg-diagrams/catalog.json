@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 125
+   "baked": 127
   },
   {
    "id": "table",
@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 58
+   "baked": 59
   },
   {
    "id": "roadmap",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 134
+   "baked": 136
   },
   {
    "id": "funnel",
@@ -48,7 +48,7 @@
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 65
+   "baked": 66
   },
   {
    "id": "flowchart",
@@ -114,19 +114,19 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 41
+   "baked": 42
   },
   {
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 27
+   "baked": 29
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 116
+   "baked": 121
   },
   {
    "id": "map",
@@ -138,7 +138,7 @@
    "id": "list",
    "title": "List",
    "total": 32,
-   "baked": 30
+   "baked": 31
   },
   {
    "id": "cards",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 125
+   "baked": 128
   }
  ],
  "total": 1073,
- "baked": 661,
+ "baked": 671,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -2781,7 +2781,16 @@
     "chart"
    ],
    "description": "Three to ten corner-on cells of equal square footprint stand in one row along a thick plinth whose top is exactly zero. A positive amount rises above the plinth as a prism of exact height; a negative amount is a well cut into the plinth to an exact depth on the same scale, open at the front so its lined walls and floor show the depth. Exact signed values sit above each prism or well mouth, category names on the plinth's front face, and a zero amount is a flat outline.",
-   "usageNote": "Use for one signed measure across categories in supplied order, such as budget variance by department, monthly net cash flow, year-over-year change by region or profit and loss by product line, when a solid presentation look suits the slide. Colors favorable and unfavorable amounts apart only when the favorable direction is supplied. Not for amounts that are all of one sign and better as plain columns, several measures, running totals, shares of one whole, long category names or precise reading against gridlines."
+   "usageNote": "Use for one signed measure across categories in supplied order, such as budget variance by department, monthly net cash flow, year-over-year change by region or profit and loss by product line, when a solid presentation look suits the slide. Colors favorable and unfavorable amounts apart only when the favorable direction is supplied. Not for amounts that are all of one sign and better as plain columns, several measures, running totals, shares of one whole, long category names or precise reading against gridlines.",
+   "width": 608,
+   "height": 447,
+   "bytes": 123820,
+   "sha256": "69edc2eeb315d2a235800879bcd4be9c18cc0483f1e512890ddfe15c0ee5d052",
+   "thumbWidth": 1200,
+   "thumbHeight": 882,
+   "svg": "svg/chart-isometric-raised-prisms-sunken-wells-zero-plinth.svg",
+   "thumb": "thumbs/chart-isometric-raised-prisms-sunken-wells-zero-plinth.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-ring-sector-crown-exact-heights-round-plinth",
@@ -2882,7 +2891,16 @@
     "chart"
    ],
    "description": "A two-level treemap in projection: each ordered group is a low colored platform standing beside the next on a neutral plinth, its top area exactly proportional to its total and its name and total on its front face; its parts stand on it as touching shallow blocks whose top areas are exactly proportional to their amounts, shaded by value rank in the group's color, with label, amount and share lying flat on each top that holds them. Smaller tiles are numbered into a key, and zero amounts are listed there without area. Block height is uniform and carries no data.",
-   "usageNote": "Use to show how one whole divides into groups and parts at once with a solid presentation look: a portfolio by asset class and holding, revenue by region and product, an operating budget by department and program, or headcount by function and team. Suits 4–14 nonnegative amounts in one unit across 2–5 groups. Not for amounts that do not add up to one whole, negative values, changes over time, deeper hierarchies or precise comparison of similar areas."
+   "usageNote": "Use to show how one whole divides into groups and parts at once with a solid presentation look: a portfolio by asset class and holding, revenue by region and product, an operating budget by department and program, or headcount by function and team. Suits 4–14 nonnegative amounts in one unit across 2–5 groups. Not for amounts that do not add up to one whole, negative values, changes over time, deeper hierarchies or precise comparison of similar areas.",
+   "width": 978,
+   "height": 697,
+   "bytes": 106691,
+   "sha256": "1ff80a1ae625f2f5860f475215afa1684927fddb4655edbbb4d8af54a8331e22",
+   "thumbWidth": 1200,
+   "thumbHeight": 855,
+   "svg": "svg/chart-isometric-treemap-group-platforms-area-exact-tiles.svg",
+   "thumb": "thumbs/chart-isometric-treemap-group-platforms-area-exact-tiles.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-twin-donuts-aligned-category-ledger",
@@ -2920,7 +2938,16 @@
     "stats"
    ],
    "description": "One fitted ten-by-ten field contains exactly one hundred equal shallow blocks. Consecutive supplied parts occupy their exact integer percentage-point counts, with three distinguishable category tones, complete part shares and a one-block-equals-one-percent key.",
-   "usageNote": "Use for complete mutually exclusive compositions supplied as whole percentages: single-choice survey responses, budget allocation or product sales mix. Each block is one supplied percentage point, not an inferred person or arbitrary sample unit. Preserve zero parts in the key. Not for overlapping categories, fractional shares rounded to a hundred or incomplete totals."
+   "usageNote": "Use for complete mutually exclusive compositions supplied as whole percentages: single-choice survey responses, budget allocation or product sales mix. Each block is one supplied percentage point, not an inferred person or arbitrary sample unit. Preserve zero parts in the key. Not for overlapping categories, fractional shares rounded to a hundred or incomplete totals.",
+   "width": 536,
+   "height": 321,
+   "bytes": 80945,
+   "sha256": "9099a54c4d0aab4395ee013123f7bc5b3490a4fd9f4092738fc8d6c41596e704",
+   "thumbWidth": 1200,
+   "thumbHeight": 719,
+   "svg": "svg/chart-isometric-waffle-hundred-unit-blocks-part-shares.svg",
+   "thumb": "thumbs/chart-isometric-waffle-hundred-unit-blocks-part-shares.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-waterfall-floating-blocks",
@@ -2939,7 +2966,16 @@
     "stats"
    ],
    "description": "A lidded glass jar whose body, from floor to a dashed capacity line, holds the supplied capacity. Three layers fill it from the floor in priority order, each exactly as tall as its value: big rocks and pebbles as shaded, packed stones counted against a stated value per stone, curving with the jar's round front, and sand as fine grains. The room left above the fill is the unused capacity. A ruler beside the jar marks each cumulative level, leaders tie every layer and the unused room to its label, value and description, and a key states what one rock and one pebble hold.",
-   "usageNote": "Use to show how one fixed capacity is filled most important first, the big rocks metaphor: a working week by priority, a budget by must-have, nice-to-have and filler items, sprint points by committed, stretch and small tasks, portfolio capacity by strategic bets, improvements and upkeep. Layer heights are exact on the capacity's scale, so the layers together must fit within it. Not for more or fewer than three layers, amounts over capacity, comparisons of several capacities, or trends."
+   "usageNote": "Use to show how one fixed capacity is filled most important first, the big rocks metaphor: a working week by priority, a budget by must-have, nice-to-have and filler items, sprint points by committed, stretch and small tasks, portfolio capacity by strategic bets, improvements and upkeep. Layer heights are exact on the capacity's scale, so the layers together must fit within it. Not for more or fewer than three layers, amounts over capacity, comparisons of several capacities, or trends.",
+   "width": 636,
+   "height": 583,
+   "bytes": 110861,
+   "sha256": "bffe5e1e6545cffe804df886084a174de7a24fd0f16f9381cfdc3207d2f1afde",
+   "thumbWidth": 1200,
+   "thumbHeight": 1100,
+   "svg": "svg/chart-jar-rocks-pebbles-sand-capacity.svg",
+   "thumb": "thumbs/chart-jar-rocks-pebbles-sand-capacity.webp",
+   "reviewed": true
   },
   {
    "id": "chart-juggling-arcs-dropped-balls",
@@ -2949,7 +2985,16 @@
     "comparison"
    ],
    "description": "Three to five juggling patterns side by side above one projected floor slab. Each group throws a parabolic arc between two cupped catch points, with a quieter return pass beneath it; the arc is as long as its slots, one fixed pitch per slot, so a group juggling more draws a taller, wider arc. Each item in progress is a lit sphere in the next slot along the arc, its area proportional to its supplied size. The first slots up to the group's limit form the arc's safe stretch; slots past the limit run on a marked over-limit stretch behind a limit tick, and unused safe slots stay as dashed open rings. Each dropped item lies on the floor below its group as a sphere of its own size with a contact shadow. Under the floor each group's name, count in the air against its limit and count dropped; a key below names the ball states and the size scale.",
-   "usageNote": "Use to show work in progress against a limit for several people or teams, with what slipped: engineering teams' tickets against their WIP limits with missed items, account managers' open deals against a safe load with lost ones, project leads' active projects against capacity with late ones, support agents' open cases with escalations dropped. Three to five groups, up to ten slots each, up to five dropped items each, every item with a positive size in one unit. Not for amounts that are not countable items, groups without a limit, or trends over time."
+   "usageNote": "Use to show work in progress against a limit for several people or teams, with what slipped: engineering teams' tickets against their WIP limits with missed items, account managers' open deals against a safe load with lost ones, project leads' active projects against capacity with late ones, support agents' open cases with escalations dropped. Three to five groups, up to ten slots each, up to five dropped items each, every item with a positive size in one unit. Not for amounts that are not countable items, groups without a limit, or trends over time.",
+   "width": 776,
+   "height": 479,
+   "bytes": 82415,
+   "sha256": "08a5903947c18fce5034e392cef8662bb581f704c95fcbc75526e9eacb9ca277",
+   "thumbWidth": 1200,
+   "thumbHeight": 741,
+   "svg": "svg/chart-juggling-arcs-dropped-balls.svg",
+   "thumb": "thumbs/chart-juggling-arcs-dropped-balls.webp",
+   "reviewed": true
   },
   {
    "id": "chart-knockout-bracket",
@@ -8448,7 +8493,16 @@
     "list"
    ],
    "description": "Four to five parts of one interdependent system drawn as shaded organic lobe regions of a broad angled botanical leaf with a curved stem on the bottom-left, separated by a tapering pale negative-space central midrib and arching secondary veins. Each lobe carries directional botanical shading and a centered circular icon badge clear of veins and edges, linked from an outer-rim marker by a clean leader to its measured perimeter callout around the leaf.",
-   "usageNote": "Use for four to five interdependent pillars, capabilities, principles, or growth drivers that form one living whole—such as product-led growth pillars, sustainability initiatives, ecosystem capabilities, customer value drivers, or organizational health dimensions. Lobe areas are schematic and carry no numeric weight. Not for quantitative shares, timelines, rankings, hierarchies, or directed flows."
+   "usageNote": "Use for four to five interdependent pillars, capabilities, principles, or growth drivers that form one living whole—such as product-led growth pillars, sustainability initiatives, ecosystem capabilities, customer value drivers, or organizational health dimensions. Lobe areas are schematic and carry no numeric weight. Not for quantitative shares, timelines, rankings, hierarchies, or directed flows.",
+   "width": 930,
+   "height": 577,
+   "bytes": 68086,
+   "sha256": "b48a3f9ab93898d58fff556d8a62da4c76b3668cb1ce4bfdd4e534f12b950bb0",
+   "thumbWidth": 1200,
+   "thumbHeight": 745,
+   "svg": "svg/framework-veined-leaf-regions.svg",
+   "thumb": "thumbs/framework-veined-leaf-regions.webp",
+   "reviewed": true
   },
   {
    "id": "framework-woven-loop-cross",
@@ -8458,7 +8512,16 @@
     "cycle"
    ],
    "description": "Four equal hairpin bands pointing up, right, down and left, woven into one locked cross. Each loop's long leg forms one side of a square central window and passes over two leg ends before tucking under the next side; its short leg hooks under the previous side. Every tuck ends a thin ground-colored gap short of the band above it with a quiet contact shade, so each loop lies over and under both neighbours. Each loop carries its pillar's icon badge on its long leg, and each pillar's note sits beside its loop.",
-   "usageNote": "Use for exactly four interdependent parts that only hold as a set: people, process, technology and data in an operating model; marketing, sales, success and product handing work to each other; four capabilities a transformation builds together. The weave is a motif for mutual dependence; equal loops imply no size, rank, sequence or measured effect. Not for two, three or five or more parts, sequential processes or quantities."
+   "usageNote": "Use for exactly four interdependent parts that only hold as a set: people, process, technology and data in an operating model; marketing, sales, success and product handing work to each other; four capabilities a transformation builds together. The weave is a motif for mutual dependence; equal loops imply no size, rank, sequence or measured effect. Not for two, three or five or more parts, sequential processes or quantities.",
+   "width": 882,
+   "height": 563,
+   "bytes": 57318,
+   "sha256": "0ae7be59a0df3caef68916502b3ee1752fb46ad4cb3e3cd67f3749222e8c7c83",
+   "thumbWidth": 1200,
+   "thumbHeight": 766,
+   "svg": "svg/framework-woven-loop-cross.svg",
+   "thumb": "thumbs/framework-woven-loop-cross.webp",
+   "reviewed": true
   },
   {
    "id": "framework-woven-ribbon-square",
@@ -9290,7 +9353,16 @@
     "framework"
    ],
    "description": "Direct branch membership is expressed by continuous core-to-lobe interfaces with branch content integrated in each lobe.",
-   "usageNote": "For shared service offerings, campaign programs or community support. Every lobe belongs directly to the same core; interfaces do not imply flow, priority or measured contribution."
+   "usageNote": "For shared service offerings, campaign programs or community support. Every lobe belongs directly to the same core; interfaces do not imply flow, priority or measured contribution.",
+   "width": 640,
+   "height": 716,
+   "bytes": 50065,
+   "sha256": "9506f1cf99f5e937faba03d55f783d4c09a85db5805078a2976254b89d033090",
+   "thumbWidth": 1200,
+   "thumbHeight": 1342,
+   "svg": "svg/hub-connected-lobes-branch-fields.svg",
+   "thumb": "thumbs/hub-connected-lobes-branch-fields.webp",
+   "reviewed": true
   },
   {
    "id": "hub-five-petal-radial",
@@ -13323,7 +13395,16 @@
     "timeline"
    ],
    "description": "Eight sequential process steps arranged as four alternating upper and lower semicircular arches split into shaded 90-degree quarter-pie sectors around four horizontally aligned circular hub joints (01–04), with centered icons and labels inside each sector and symmetric start and outcome callout blocks nested in the open lower-left and upper-right bays.",
-   "usageNote": "Suits eight-step sequential lifecycles organized into four paired phases from a defined entry trigger to a clear outcome, such as go-to-market launches, product delivery pipelines, customer onboarding journeys, or quarterly operational playbooks. Not for variable-count lists, branching flowcharts, or proportional pie charts."
+   "usageNote": "Suits eight-step sequential lifecycles organized into four paired phases from a defined entry trigger to a clear outcome, such as go-to-market launches, product delivery pipelines, customer onboarding journeys, or quarterly operational playbooks. Not for variable-count lists, branching flowcharts, or proportional pie charts.",
+   "width": 1046,
+   "height": 451,
+   "bytes": 58846,
+   "sha256": "d98b169ae1f42fefd2436bd374c0f335550ace02ba1e39445a58db352a7c3ca0",
+   "thumbWidth": 1200,
+   "thumbHeight": 517,
+   "svg": "svg/process-quarter-pie-serpentine.svg",
+   "thumb": "thumbs/process-quarter-pie-serpentine.webp",
+   "reviewed": true
   },
   {
    "id": "process-queue-order-wait-braid",
@@ -13595,7 +13676,16 @@
     "comparison"
    ],
    "description": "Two job travelers trace ordered visits through a common bank of stations. The chart shows backtracking and repeats at the stop where they occurred.",
-   "usageNote": "Use to compare manufacturing travelers, editorial production paths, or service escalations that revisit a known station in a supplied sequence."
+   "usageNote": "Use to compare manufacturing travelers, editorial production paths, or service escalations that revisit a known station in a supplied sequence.",
+   "width": 962,
+   "height": 563,
+   "bytes": 57807,
+   "sha256": "1a5af7b72500cf91528b0a1fa9093d0a786e716a5f3a35fab35213e2a2d9c074",
+   "thumbWidth": 1200,
+   "thumbHeight": 702,
+   "svg": "svg/process-station-traveler-routes.svg",
+   "thumb": "thumbs/process-station-traveler-routes.webp",
+   "reviewed": true
   },
   {
    "id": "process-stepped-clover-loops",

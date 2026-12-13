@@ -1,0 +1,37 @@
+{
+ "id": "framework-woven-loop-cross",
+ "title": "Framework · four woven hairpin loops · locked cross around a central window · icon badge on each long leg · notes beside each loop",
+ "description": "Four equal hairpin bands pointing up, right, down and left, woven into one locked cross. Each loop's long leg forms one side of a square central window and passes over two leg ends before tucking under the next side; its short leg hooks under the previous side. Every tuck ends a thin ground-colored gap short of the band above it with a quiet contact shade, so each loop lies over and under both neighbours. Each loop carries its pillar's icon badge on its long leg, and each pillar's note sits beside its loop.",
+ "usageNote": "Use for exactly four interdependent parts that only hold as a set: people, process, technology and data in an operating model; marketing, sales, success and product handing work to each other; four capabilities a transformation builds together. The weave is a motif for mutual dependence; equal loops imply no size, rank, sequence or measured effect. Not for two, three or five or more parts, sequential processes or quantities.",
+ "categories": [
+  "framework",
+  "cycle"
+ ],
+ "width": 882,
+ "height": 563,
+ "bytes": 57318,
+ "sha256": "0ae7be59a0df3caef68916502b3ee1752fb46ad4cb3e3cd67f3749222e8c7c83",
+ "thumbWidth": 1200,
+ "thumbHeight": 766,
+ "upstream": {
+  "sha256": "7be5c19d12583c8b66c43123e5c1032655b5e3a53a720a1070faa98b8552bb54",
+  "bytes": 21829,
+  "renderedAt": "2026-12-13T00:55:07.000Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:34:44.448Z",
+  "summary": "Aligned the Technology and Data pillar descriptions to parallel full sentences matching People and Process, moved neutrals onto the zinc ramp, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 4,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 256212,
+   "docxBytes": 195568,
+   "at": "2026-12-13T21:34:12.930Z"
+  }
+ }
+}
