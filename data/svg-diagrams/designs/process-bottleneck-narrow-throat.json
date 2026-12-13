@@ -1,0 +1,36 @@
+{
+ "id": "process-bottleneck-narrow-throat",
+ "title": "Bottleneck · constricted process throat",
+ "description": "Show exactly three ordered conceptual stages: incoming work, the constraining stage, and outgoing work. Each has a distinct label up to 28 characters and independently optional specific description up to 80. The middle stage occupies the narrow throat. Widths are schematic, not supplied throughput amounts; do not infer numeric capacity.",
+ "usageNote": "Show exactly three ordered conceptual stages: incoming work, the constraining stage, and outgoing work. Each has a distinct label up to 28 characters and independently optional specific description up to 80. The middle stage occupies the narrow throat. Widths are schematic, not supplied throughput amounts; do not infer numeric capacity.",
+ "categories": [
+  "process"
+ ],
+ "width": 561,
+ "height": 435,
+ "bytes": 49818,
+ "sha256": "d9a4296576945700bc3a0533e3a25439e69e7020159378c17d44ba51bbf05aef",
+ "thumbWidth": 1200,
+ "thumbHeight": 930,
+ "upstream": {
+  "sha256": "e94eef28153764d8e012a4a8565cada67ad1dc869258f82c27a537616b221962",
+  "bytes": 12372,
+  "renderedAt": "2026-12-13T01:04:30.932Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:12:17.753Z",
+  "summary": "Subtitle now opens with Example instead of Illustrative, and the released stage reads Cleared by review so both side stages use the same review term; greys moved to zinc automatically.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 145884,
+   "docxBytes": 93715,
+   "at": "2026-12-13T16:10:41.351Z"
+  }
+ }
+}

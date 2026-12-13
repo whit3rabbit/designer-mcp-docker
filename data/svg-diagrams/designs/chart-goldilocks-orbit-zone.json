@@ -1,0 +1,36 @@
+{
+ "id": "chart-goldilocks-orbit-zone",
+ "title": "Chart · half solar system · orbits on an exact value scale · shaded Goldilocks band between too-low and too-high ranges · lit planets sized by a second amount",
+ "description": "A half solar system on a horizon: a lit sun at the center and dotted orbits at the ticks of one numeric scale, so distance from the sun is a value. A shaded band between two supplied bounds marks the right range, with a warm range inside it and a cool range outside it. Three to seven options are lit spheres at the exact distance of their value, spread over the arc in supplied order, each planet's area proportional to a second amount, with a label card naming the option, its value and its amount. Orbit values and the axis name run under the right half of the horizon; brackets under the left half name the low range, the zone with its bounds, and the high range.",
+ "usageNote": "Suits a measure that should be neither too low nor too high, compared across a few options: prices against a margin band, inventory cover against a healthy range, team sizes, cash runway in months, utilization or workload. Needs a numeric value per option, one supplied zone with both bounds, names for the ranges below and above it, and a positive second amount per option for planet size. Not for many options, for values that need a time axis, or for precise comparison of close values: use a dot plot or bullet chart.",
+ "categories": [
+  "chart"
+ ],
+ "width": 966,
+ "height": 651,
+ "bytes": 60369,
+ "sha256": "4a326c7ae24495cdecbaf5417c9ee7c9a74065a0925c3f82846787d19315932e",
+ "thumbWidth": 1200,
+ "thumbHeight": 809,
+ "upstream": {
+  "sha256": "648c8da95453b03daef60af6bfb9bccc17af7de0f9b60c28571e82a877175fcf",
+  "bytes": 32506,
+  "renderedAt": "2026-12-13T00:43:24.651Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:12:59.943Z",
+  "summary": "Subtitle now leads with Example data and the zone bound reads 30 to 60 days; greys moved to the zinc ramp, audit stays clean",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 552257,
+   "docxBytes": 489956,
+   "at": "2026-12-13T16:10:44.583Z"
+  }
+ }
+}

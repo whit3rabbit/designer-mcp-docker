@@ -1,0 +1,36 @@
+{
+ "id": "process-braided-opposing-arrows",
+ "title": "Process · braided opposing ribbon arrows · enclosed stadium bays · icon badges · stage descriptions",
+ "description": "Two thick sinusoidal ribbon strands weave over and under each other across the canvas with crisp transparent seam knockouts and subtle cast-shadow creases, exiting on the left and right into four bold curved arrowheads carrying stream endpoint labels. Between crossings, the braided strands enclose two to four vertical stadium-shaped stage bays holding each stage's centered bold title and icon badge, with its description column aligned directly beneath each bay.",
+ "usageNote": "Use for a two-to-four-stage process where two continuous opposing or complementary streams weave together across every stage: product roadmap delivery and customer feedback, supply sourcing and demand fulfillment, DevSecOps engineering and security readiness, or customer acquisition and retention. Bay widths and ribbon thicknesses are equal and schematic; not for measured volumes, durations, timelines, or branching decision trees.",
+ "categories": [
+  "process"
+ ],
+ "width": 1122,
+ "height": 483,
+ "bytes": 90077,
+ "sha256": "db8b60bfa6aa9043ad3347c8b3f9db97320a14a27e4d0109113ea8f978fda259",
+ "thumbWidth": 1200,
+ "thumbHeight": 517,
+ "upstream": {
+  "sha256": "988d6eb75ef8f9f045164c742b731d41edae3ac30712654276cfecd759cb9ca0",
+  "bytes": 55251,
+  "renderedAt": "2026-12-13T01:04:35.465Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:12:16.937Z",
+  "summary": "Subtitle now begins with Example instead of Illustrative; greys moved onto the zinc ramp; audit stays clean.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 340871,
+   "docxBytes": 285940,
+   "at": "2026-12-13T16:10:45.798Z"
+  }
+ }
+}

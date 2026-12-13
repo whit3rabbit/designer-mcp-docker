@@ -1,0 +1,36 @@
+{
+ "id": "process-braided-knot-convergence",
+ "title": "Process · six-point convergence · bent capsule arms · three-coil braided center knot",
+ "description": "Three input capsule arms on the left and three output capsule arms on the right converge through a central three-coil diagonal rope knot. Each arm carries a circular icon badge in its rounded outer cap alongside a bold title and optional short description in high-contrast ink. The upper and lower arms bend smoothly with circular-arc elbows into the central horizontal spine, where three tilted capsule coils bind the junction with directional cast shadows and subtle cylindrical shading.",
+ "usageNote": "Use when three distinct inputs, sources, or pillars converge through a shared core to produce three distinct outputs, deliverables, or outcomes: three data streams powering three analytics products, three strategic inputs driving three customer outcomes, or three resource streams funding three deliverables. The central knot expresses tight convergence and binding rather than sequential order or quantitative flow share. Not for timelines, branching decisions, quantitative Sankey proportions, or counts other than three inputs and three outputs.",
+ "categories": [
+  "process"
+ ],
+ "width": 936,
+ "height": 455,
+ "bytes": 58435,
+ "sha256": "1b3a6357b33f83a7d34983d91ee963854cd9f6272ff341464f454ca5af2123b5",
+ "thumbWidth": 1200,
+ "thumbHeight": 583,
+ "upstream": {
+  "sha256": "439ee5948f0f6c261b12ba64e1afd762224fb81ad509e613b1c197a02523e1e4",
+  "bytes": 22993,
+  "renderedAt": "2026-12-13T01:04:34.202Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:13:31.767Z",
+  "summary": "Subtitle now opens with Example instead of Illustrative, and five two-line descriptions rewrapped so no line ends in a single orphaned word; greys moved to the zinc ramp automatically with no contrast or layout faults.",
+  "changes": {
+   "textLines": 11,
+   "colors": 11
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 330449,
+   "docxBytes": 270842,
+   "at": "2026-12-13T16:11:29.997Z"
+  }
+ }
+}

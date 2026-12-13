@@ -1,0 +1,37 @@
+{
+ "id": "chart-galton-board-outcome-distribution",
+ "title": "Distribution · upright Galton board · triangle of pegs under a hopper · slotted bins of stacked balls, one per unit · dashed target boundary · side totals in the upper corners · edge values under the frame",
+ "description": "An upright framed board with a hopper at the top and a triangle of pegs, one row fewer than the bins, whose last row sits over the bin dividers. Each slotted bin is one consecutive equal-width interval and holds exactly its count divided by the units per ball as shaded balls stacked from the floor, with the count above the pile. A dashed line runs down the divider at the supplied target boundary; the derived totals below it and at or above it sit in the board's empty upper corners. Tick marks and edge values sit under the frame with the variable's name, and a key states what one ball stands for and names the target.",
+ "usageNote": "Use to show how a batch of outcomes spread around a target or expectation: forecast accuracy of closed deals, delivery days against a promised date, sprint points delivered against commitment, exam scores against a pass mark. Needs 5 to 11 consecutive equal-width intervals, whole counts that are multiples of the units per ball with at most 42 balls in a bin, and a target on an interior interval boundary. Not for unequal or overlapping intervals, categories without a numeric order, shares that must total 100, or trends over time.",
+ "categories": [
+  "chart",
+  "stats"
+ ],
+ "width": 494,
+ "height": 701,
+ "bytes": 63581,
+ "sha256": "a4089223d88140a9c720d7f79043ad344a4e174da38ab6b5b6d0c4c3eea7cc3e",
+ "thumbWidth": 1200,
+ "thumbHeight": 1703,
+ "upstream": {
+  "sha256": "04e16dbdfb70f6beaece1f039fca209628c8d936ea16a3d92c14a7ad2b1b0137",
+  "bytes": 32678,
+  "renderedAt": "2026-12-13T00:43:21.341Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:13:12.587Z",
+  "summary": "Rewrapped heading and subtitle to remove orphaned second-line words, and restated the Illustrative lead-in as Example; greys moved to zinc automatically, no colour edits needed.",
+  "changes": {
+   "textLines": 4,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 460994,
+   "docxBytes": 382993,
+   "at": "2026-12-13T16:10:24.636Z"
+  }
+ }
+}

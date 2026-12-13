@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 77
+   "baked": 80
   },
   {
    "id": "funnel",
@@ -114,19 +114,19 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 30
+   "baked": 31
   },
   {
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 18
+   "baked": 20
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 69
+   "baked": 72
   },
   {
    "id": "map",
@@ -138,7 +138,7 @@
    "id": "list",
    "title": "List",
    "total": 32,
-   "baked": 24
+   "baked": 25
   },
   {
    "id": "cards",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 69
+   "baked": 71
   }
  ],
  "total": 1073,
- "baked": 509,
+ "baked": 517,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -2024,7 +2024,16 @@
     "stats"
    ],
    "description": "An upright framed board with a hopper at the top and a triangle of pegs, one row fewer than the bins, whose last row sits over the bin dividers. Each slotted bin is one consecutive equal-width interval and holds exactly its count divided by the units per ball as shaded balls stacked from the floor, with the count above the pile. A dashed line runs down the divider at the supplied target boundary; the derived totals below it and at or above it sit in the board's empty upper corners. Tick marks and edge values sit under the frame with the variable's name, and a key states what one ball stands for and names the target.",
-   "usageNote": "Use to show how a batch of outcomes spread around a target or expectation: forecast accuracy of closed deals, delivery days against a promised date, sprint points delivered against commitment, exam scores against a pass mark. Needs 5 to 11 consecutive equal-width intervals, whole counts that are multiples of the units per ball with at most 42 balls in a bin, and a target on an interior interval boundary. Not for unequal or overlapping intervals, categories without a numeric order, shares that must total 100, or trends over time."
+   "usageNote": "Use to show how a batch of outcomes spread around a target or expectation: forecast accuracy of closed deals, delivery days against a promised date, sprint points delivered against commitment, exam scores against a pass mark. Needs 5 to 11 consecutive equal-width intervals, whole counts that are multiples of the units per ball with at most 42 balls in a bin, and a target on an interior interval boundary. Not for unequal or overlapping intervals, categories without a numeric order, shares that must total 100, or trends over time.",
+   "width": 494,
+   "height": 701,
+   "bytes": 63581,
+   "sha256": "a4089223d88140a9c720d7f79043ad344a4e174da38ab6b5b6d0c4c3eea7cc3e",
+   "thumbWidth": 1200,
+   "thumbHeight": 1703,
+   "svg": "svg/chart-galton-board-outcome-distribution.svg",
+   "thumb": "thumbs/chart-galton-board-outcome-distribution.webp",
+   "reviewed": true
   },
   {
    "id": "chart-garage-decks-parked-units",
@@ -2044,7 +2053,16 @@
     "stats"
    ],
    "description": "Show a supplied finite value on an explicitly bounded semicircular scale. Finite start must be less than finite end, and value must lie within those bounds. Label up to 28 characters names the measure. An optional finite target within the same bounds adds a tick and target label; optional targetLabel up to 16 characters requires target. Never invent bounds or a target.",
-   "usageNote": "Show a supplied finite value on an explicitly bounded semicircular scale. Finite start must be less than finite end, and value must lie within those bounds. Label up to 28 characters names the measure. An optional finite target within the same bounds adds a tick and target label; optional targetLabel up to 16 characters requires target. Never invent bounds or a target."
+   "usageNote": "Show a supplied finite value on an explicitly bounded semicircular scale. Finite start must be less than finite end, and value must lie within those bounds. Label up to 28 characters names the measure. An optional finite target within the same bounds adds a tick and target label; optional targetLabel up to 16 characters requires target. Never invent bounds or a target.",
+   "width": 424,
+   "height": 357,
+   "bytes": 47626,
+   "sha256": "34465434eb4359fe881b0ad2b09323e91e3cfb1ac14d261a68da7d3d98e57cc4",
+   "thumbWidth": 1131,
+   "thumbHeight": 952,
+   "svg": "svg/chart-gauge-arc-target.svg",
+   "thumb": "thumbs/chart-gauge-arc-target.webp",
+   "reviewed": true
   },
   {
    "id": "chart-goldilocks-orbit-zone",
@@ -2053,7 +2071,16 @@
     "chart"
    ],
    "description": "A half solar system on a horizon: a lit sun at the center and dotted orbits at the ticks of one numeric scale, so distance from the sun is a value. A shaded band between two supplied bounds marks the right range, with a warm range inside it and a cool range outside it. Three to seven options are lit spheres at the exact distance of their value, spread over the arc in supplied order, each planet's area proportional to a second amount, with a label card naming the option, its value and its amount. Orbit values and the axis name run under the right half of the horizon; brackets under the left half name the low range, the zone with its bounds, and the high range.",
-   "usageNote": "Suits a measure that should be neither too low nor too high, compared across a few options: prices against a margin band, inventory cover against a healthy range, team sizes, cash runway in months, utilization or workload. Needs a numeric value per option, one supplied zone with both bounds, names for the ranges below and above it, and a positive second amount per option for planet size. Not for many options, for values that need a time axis, or for precise comparison of close values: use a dot plot or bullet chart."
+   "usageNote": "Suits a measure that should be neither too low nor too high, compared across a few options: prices against a margin band, inventory cover against a healthy range, team sizes, cash runway in months, utilization or workload. Needs a numeric value per option, one supplied zone with both bounds, names for the ranges below and above it, and a positive second amount per option for planet size. Not for many options, for values that need a time axis, or for precise comparison of close values: use a dot plot or bullet chart.",
+   "width": 966,
+   "height": 651,
+   "bytes": 60369,
+   "sha256": "4a326c7ae24495cdecbaf5417c9ee7c9a74065a0925c3f82846787d19315932e",
+   "thumbWidth": 1200,
+   "thumbHeight": 809,
+   "svg": "svg/chart-goldilocks-orbit-zone.svg",
+   "thumb": "thumbs/chart-goldilocks-orbit-zone.webp",
+   "reviewed": true
   },
   {
    "id": "chart-golf-holes-par-strokes",
@@ -6911,7 +6938,16 @@
     "list"
    ],
    "description": "Three to eight solid blocks assemble one isometric cube in two or three slightly separated tiers whose cuts cross from tier to tier, so the blocks interlock like a log-cabin stack. Each block carries its number in the plane of a visible face, and a leader runs from the block's outer edge to an icon label with its title and description in a column on either side.",
-   "usageNote": "Use for three to eight parts that together make one complete whole: the components of a solution, the building blocks of a strategy, the parts of a full offering, the pillars of an operating model. Block sizes and positions follow a fixed assembly for each count and carry no value or rank; the drawing says so in a note. Not for quantities, rankings, sequences or cycles."
+   "usageNote": "Use for three to eight parts that together make one complete whole: the components of a solution, the building blocks of a strategy, the parts of a full offering, the pillars of an operating model. Block sizes and positions follow a fixed assembly for each count and carry no value or rank; the drawing says so in a note. Not for quantities, rankings, sequences or cycles.",
+   "width": 1078,
+   "height": 623,
+   "bytes": 78824,
+   "sha256": "71d21c13f9067c08a96bff30df1d265c5e24282f9923317b7fc25ae394369487",
+   "thumbWidth": 1200,
+   "thumbHeight": 693,
+   "svg": "svg/framework-isometric-cube-interlocking-blocks.svg",
+   "thumb": "thumbs/framework-isometric-cube-interlocking-blocks.webp",
+   "reviewed": true
   },
   {
    "id": "framework-isometric-strategy-house-roof-pillars-foundation",
@@ -6970,7 +7006,16 @@
     "hub-and-spoke"
    ],
    "description": "Four to ten systems drawn as solid keys fanned around one steel ring lying on a table, each key threaded through its bow and shaded by the supplied number of people holding access, binned into one, two to three, and four or more holders with a key. Each key's tip carries a card with the system's name and its exact holder count; keys with a single holder carry a warning tag, and the ring's center counts how many systems have one keyholder.",
-   "usageNote": "Use for access concentration and bus-factor reviews: admin rights per production system, people who can approve payments per account, bank signatories per account, engineers able to restore each service, operators trained on each critical machine. Equal spacing around the ring is reading order only. Not for counts of zero, for access split by role or level, or for more than ten systems."
+   "usageNote": "Use for access concentration and bus-factor reviews: admin rights per production system, people who can approve payments per account, bank signatories per account, engineers able to restore each service, operators trained on each critical machine. Equal spacing around the ring is reading order only. Not for counts of zero, for access split by role or level, or for more than ten systems.",
+   "width": 884,
+   "height": 681,
+   "bytes": 269385,
+   "sha256": "8abe885ca1e44a095b2ce9ddc6b2806d4c985dc21b8773ee82e1db85b5a5699f",
+   "thumbWidth": 1200,
+   "thumbHeight": 925,
+   "svg": "svg/framework-keyring-system-access-holders.svg",
+   "thumb": "thumbs/framework-keyring-system-access-holders.webp",
+   "reviewed": true
   },
   {
    "id": "framework-keystone-arch-stones",
@@ -11460,7 +11505,16 @@
     "process"
    ],
    "description": "Show exactly three ordered conceptual stages: incoming work, the constraining stage, and outgoing work. Each has a distinct label up to 28 characters and independently optional specific description up to 80. The middle stage occupies the narrow throat. Widths are schematic, not supplied throughput amounts; do not infer numeric capacity.",
-   "usageNote": "Show exactly three ordered conceptual stages: incoming work, the constraining stage, and outgoing work. Each has a distinct label up to 28 characters and independently optional specific description up to 80. The middle stage occupies the narrow throat. Widths are schematic, not supplied throughput amounts; do not infer numeric capacity."
+   "usageNote": "Show exactly three ordered conceptual stages: incoming work, the constraining stage, and outgoing work. Each has a distinct label up to 28 characters and independently optional specific description up to 80. The middle stage occupies the narrow throat. Widths are schematic, not supplied throughput amounts; do not infer numeric capacity.",
+   "width": 561,
+   "height": 435,
+   "bytes": 49818,
+   "sha256": "d9a4296576945700bc3a0533e3a25439e69e7020159378c17d44ba51bbf05aef",
+   "thumbWidth": 1200,
+   "thumbHeight": 930,
+   "svg": "svg/process-bottleneck-narrow-throat.svg",
+   "thumb": "thumbs/process-bottleneck-narrow-throat.webp",
+   "reviewed": true
   },
   {
    "id": "process-braided-hexagon-rails",
@@ -11498,7 +11552,16 @@
     "process"
    ],
    "description": "Three input capsule arms on the left and three output capsule arms on the right converge through a central three-coil diagonal rope knot. Each arm carries a circular icon badge in its rounded outer cap alongside a bold title and optional short description in high-contrast ink. The upper and lower arms bend smoothly with circular-arc elbows into the central horizontal spine, where three tilted capsule coils bind the junction with directional cast shadows and subtle cylindrical shading.",
-   "usageNote": "Use when three distinct inputs, sources, or pillars converge through a shared core to produce three distinct outputs, deliverables, or outcomes: three data streams powering three analytics products, three strategic inputs driving three customer outcomes, or three resource streams funding three deliverables. The central knot expresses tight convergence and binding rather than sequential order or quantitative flow share. Not for timelines, branching decisions, quantitative Sankey proportions, or counts other than three inputs and three outputs."
+   "usageNote": "Use when three distinct inputs, sources, or pillars converge through a shared core to produce three distinct outputs, deliverables, or outcomes: three data streams powering three analytics products, three strategic inputs driving three customer outcomes, or three resource streams funding three deliverables. The central knot expresses tight convergence and binding rather than sequential order or quantitative flow share. Not for timelines, branching decisions, quantitative Sankey proportions, or counts other than three inputs and three outputs.",
+   "width": 936,
+   "height": 455,
+   "bytes": 58435,
+   "sha256": "1b3a6357b33f83a7d34983d91ee963854cd9f6272ff341464f454ca5af2123b5",
+   "thumbWidth": 1200,
+   "thumbHeight": 583,
+   "svg": "svg/process-braided-knot-convergence.svg",
+   "thumb": "thumbs/process-braided-knot-convergence.webp",
+   "reviewed": true
   },
   {
    "id": "process-braided-opposing-arrows",
@@ -11507,7 +11570,16 @@
     "process"
    ],
    "description": "Two thick sinusoidal ribbon strands weave over and under each other across the canvas with crisp transparent seam knockouts and subtle cast-shadow creases, exiting on the left and right into four bold curved arrowheads carrying stream endpoint labels. Between crossings, the braided strands enclose two to four vertical stadium-shaped stage bays holding each stage's centered bold title and icon badge, with its description column aligned directly beneath each bay.",
-   "usageNote": "Use for a two-to-four-stage process where two continuous opposing or complementary streams weave together across every stage: product roadmap delivery and customer feedback, supply sourcing and demand fulfillment, DevSecOps engineering and security readiness, or customer acquisition and retention. Bay widths and ribbon thicknesses are equal and schematic; not for measured volumes, durations, timelines, or branching decision trees."
+   "usageNote": "Use for a two-to-four-stage process where two continuous opposing or complementary streams weave together across every stage: product roadmap delivery and customer feedback, supply sourcing and demand fulfillment, DevSecOps engineering and security readiness, or customer acquisition and retention. Bay widths and ribbon thicknesses are equal and schematic; not for measured volumes, durations, timelines, or branching decision trees.",
+   "width": 1122,
+   "height": 483,
+   "bytes": 90077,
+   "sha256": "db8b60bfa6aa9043ad3347c8b3f9db97320a14a27e4d0109113ea8f978fda259",
+   "thumbWidth": 1200,
+   "thumbHeight": 517,
+   "svg": "svg/process-braided-opposing-arrows.svg",
+   "thumb": "thumbs/process-braided-opposing-arrows.webp",
+   "reviewed": true
   },
   {
    "id": "process-brick-wall-ladder-rung-steps",
