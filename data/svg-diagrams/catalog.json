@@ -18,13 +18,13 @@
    "id": "pricing",
    "title": "Pricing",
    "total": 9,
-   "baked": 7
+   "baked": 8
   },
   {
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 64
+   "baked": 65
   },
   {
    "id": "roadmap",
@@ -36,13 +36,13 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 179
+   "baked": 182
   },
   {
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 35
+   "baked": 36
   },
   {
    "id": "cycle",
@@ -60,7 +60,7 @@
    "id": "architecture",
    "title": "Architecture",
    "total": 40,
-   "baked": 36
+   "baked": 37
   },
   {
    "id": "org-chart",
@@ -90,7 +90,7 @@
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 46
+   "baked": 47
   },
   {
    "id": "matrix",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 165
+   "baked": 168
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 170
+   "baked": 173
   }
  ],
  "total": 1073,
- "baked": 799,
+ "baked": 807,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -3666,7 +3666,16 @@
     "funnel"
    ],
    "description": "Three to six sources, each an open hopper on a vertical branch pipe whose diameter is drawn to scale with its amount. The branches drop into one horizontal header pipe that steps wider at a flanged joint before every join, so each section's diameter is the running total, and the header ends in an open outlet labeled with the derived total. Each hopper carries the source's name, amount and rounded share.",
-   "usageNote": "Use for three to six sources feeding one shared total in a common unit: lead sources filling a sales pipeline, data feeds loading a warehouse, hiring channels filling a candidate pool, donation channels funding a campaign. Pipe diameters are to scale; equal spacing and equal hoppers show order only. Not for percentages of an unknown whole, values that decrease along a process, losses, or sources under 4% of the total."
+   "usageNote": "Use for three to six sources feeding one shared total in a common unit: lead sources filling a sales pipeline, data feeds loading a warehouse, hiring channels filling a candidate pool, donation channels funding a campaign. Pipe diameters are to scale; equal spacing and equal hoppers show order only. Not for percentages of an unknown whole, values that decrease along a process, losses, or sources under 4% of the total.",
+   "width": 918,
+   "height": 491,
+   "bytes": 284437,
+   "sha256": "dc5358177607596a57c741b61d47357ca6865cf76f4da0554c31c962220c8d99",
+   "thumbWidth": 1200,
+   "thumbHeight": 642,
+   "svg": "svg/chart-pipe-manifold-proportional-feeds.svg",
+   "thumb": "thumbs/chart-pipe-manifold-proportional-feeds.webp",
+   "reviewed": true
   },
   {
    "id": "chart-pitch-moving-goalposts-target-revisions",
@@ -3714,7 +3723,16 @@
     "pricing"
    ],
    "description": "Two to five seller columns share one vertical price scale. Six to twenty offers sit at their exact prices on their seller's rail, each with an attached name and price label that slides along a leader when neighbors crowd it. Optional named price zones shade across every column with brackets on the right, and one optional highlighted seller stands out in the accent while the others stay quiet.",
-   "usageNote": "Suits competitive price ladders and lineup comparisons: laptops or phones across brands, SaaS plans across vendors, agency packages, insurance tiers across providers, or one product's price across retail channels. Prices sit at their exact positions; zones are supplied ranges. For a single seller's plans with features use a pricing design, and for prices over time use a line chart."
+   "usageNote": "Suits competitive price ladders and lineup comparisons: laptops or phones across brands, SaaS plans across vendors, agency packages, insurance tiers across providers, or one product's price across retail channels. Prices sit at their exact positions; zones are supplied ranges. For a single seller's plans with features use a pricing design, and for prices over time use a line chart.",
+   "width": 826,
+   "height": 569,
+   "bytes": 61384,
+   "sha256": "f80f37b57de981a7140b0caeefb95a2bc3b545d29daae551bda9413a3246b4fa",
+   "thumbWidth": 1200,
+   "thumbHeight": 827,
+   "svg": "svg/chart-price-ladder-shared-scale-brand-columns.svg",
+   "thumb": "thumbs/chart-price-ladder-shared-scale-brand-columns.webp",
+   "reviewed": true
   },
   {
    "id": "chart-prism-split-proportional-beams",
@@ -3847,7 +3865,16 @@
     "timeline"
    ],
    "description": "An opening column and three to seven period columns stand corner-on in one row and pass through a thin translucent deck at zero. Above the deck each column holds the planned work still open, below it hangs the scope added so far in a second tint, both cut into blocks of one nice scale step that line up across columns. The work finished during each period sits as a dashed wireframe ghost on top of its column. Least-squares trend lines through the column tops and bottoms run along the front corners and continue dashed past the last column to a marker where they meet, over dashed footprints for the periods still needed. A ledger under the columns aligns each period's label, finished work, added scope and derived remaining work, with a block key.",
-   "usageNote": "Use for a release or project burndown where scope keeps changing, so finishing pace and scope growth must read apart: agile release burndowns in story points, project hours remaining against new requirements, migration items left while new systems arrive, audit findings closed while new ones are raised. Not for removed scope, fractional amounts, a single sprint's daily burndown, or more than seven periods."
+   "usageNote": "Use for a release or project burndown where scope keeps changing, so finishing pace and scope growth must read apart: agile release burndowns in story points, project hours remaining against new requirements, migration items left while new systems arrive, audit findings closed while new ones are raised. Not for removed scope, fractional amounts, a single sprint's daily burndown, or more than seven periods.",
+   "width": 908,
+   "height": 577,
+   "bytes": 190228,
+   "sha256": "7fadfbd8504f723f7baf6f970622df4cb48b951c84dda3a2870f99d83f916417",
+   "thumbWidth": 1200,
+   "thumbHeight": 763,
+   "svg": "svg/chart-release-burndown-hanging-scope-blocks.svg",
+   "thumb": "thumbs/chart-release-burndown-hanging-scope-blocks.webp",
+   "reviewed": true
   },
   {
    "id": "chart-response-surface-terrain-block",
@@ -12388,7 +12415,16 @@
     "architecture"
    ],
    "description": "Customer-facing workstreams sit on shared operating capabilities. Each workstream names an accountable owner and the outcome the customer receives.",
-   "usageNote": "Supply three or four lifecycle stages in customer order and two to four shared capabilities. The base supports every stage. Each capability includes its remit."
+   "usageNote": "Supply three or four lifecycle stages in customer order and two to four shared capabilities. The base supports every stage. Each capability includes its remit.",
+   "width": 594,
+   "height": 395,
+   "bytes": 50205,
+   "sha256": "3bf9c0d2e01d26c7c19160d6d03cc1206b61af79e17196d3e54d04765c2131ea",
+   "thumbWidth": 1200,
+   "thumbHeight": 798,
+   "svg": "svg/operating-model-customer-lifecycle.svg",
+   "thumb": "thumbs/operating-model-customer-lifecycle.webp",
+   "reviewed": true
   },
   {
    "id": "operations-branch-catchments",
@@ -12942,7 +12978,16 @@
     "framework"
    ],
    "description": "Three measured boundaries on one sheet distinguish artwork extent, trimmed size and the safe area for text.",
-   "usageNote": "Supply final trim width and height, the uniform bleed beyond the trim, and the uniform inset from trim to safe area. Use a single unit."
+   "usageNote": "Supply final trim width and height, the uniform bleed beyond the trim, and the uniform inset from trim to safe area. Use a single unit.",
+   "width": 530,
+   "height": 334,
+   "bytes": 48070,
+   "sha256": "d05a8b4003da7e19738951ab996f6a09c38284f0f2649547ca395fe8ab309d5c",
+   "thumbWidth": 1200,
+   "thumbHeight": 756,
+   "svg": "svg/plan-sheet-live-area.svg",
+   "thumb": "thumbs/plan-sheet-live-area.webp",
+   "reviewed": true
   },
   {
    "id": "plan-two-support-load-reactions",
@@ -13085,7 +13130,16 @@
     "framework"
    ],
    "description": "Two named strands alternate ownership of the next contribution; attached handoff labels sit at each exact crossing.",
-   "usageNote": "Negotiation exchanges, mentor and learner feedback, or client and agency creative review. Shows ordered alternating contributions, not simultaneous actions or measured time."
+   "usageNote": "Negotiation exchanges, mentor and learner feedback, or client and agency creative review. Shows ordered alternating contributions, not simultaneous actions or measured time.",
+   "width": 588,
+   "height": 552,
+   "bytes": 51379,
+   "sha256": "a172422e87766e91b3c6c6ff164d0a2ebb9072dbc16a30226f971a694d115a33",
+   "thumbWidth": 1200,
+   "thumbHeight": 1127,
+   "svg": "svg/process-alternating-strands-crossed-handoffs.svg",
+   "thumb": "thumbs/process-alternating-strands-crossed-handoffs.webp",
+   "reviewed": true
   },
   {
    "id": "process-alternating-u-serpentine",
@@ -16329,7 +16383,16 @@
     "process"
    ],
    "description": "Three to five level layers stack into one solid isometric staircase rising from lower left to upper right; each layer extends under every level above it, with its title on its tread and its description on its riser.",
-   "usageNote": "Use for cumulative progressions where each level keeps what the previous ones established: maturity models, skill or career levels, service tiers, adoption stages. Step size is schematic, not measured effort or time. Not for independent options, repeating cycles or parallel tracks."
+   "usageNote": "Use for cumulative progressions where each level keeps what the previous ones established: maturity models, skill or career levels, service tiers, adoption stages. Step size is schematic, not measured effort or time. Not for independent options, repeating cycles or parallel tracks.",
+   "width": 536,
+   "height": 636,
+   "bytes": 61886,
+   "sha256": "dfbfe69e0165616526f55fd6639558ac5563830cbc4f5f84d60878c6de646f87",
+   "thumbWidth": 1200,
+   "thumbHeight": 1424,
+   "svg": "svg/steps-isometric-block-staircase-owned-risers.svg",
+   "thumb": "thumbs/steps-isometric-block-staircase-owned-risers.webp",
+   "reviewed": true
   },
   {
    "id": "steps-isometric-brick-staircase",
@@ -16482,7 +16545,16 @@
     "layers"
    ],
    "description": "A projected ladder leaning against a wall at the 4:1 angle, seen from the front and a little left and above: two rails with lit tops, base-colored fronts and shaded ends, round rungs mortised through the near rail with their end grain showing, and a flat cast shadow running from the rail feet across the floor and up the wall. Each level is one rung, lowest first; its numbered title sits on a thick plate hung from the rung on two straps, and its note is written on the wall beside it, joined by a dotted leader continuing the rung. An optional current level paints its plate solid and carries a supplied caption above its note. Rungs are evenly spaced and show order only.",
-   "usageNote": "Use for three to seven levels climbed one at a time: engineering or sales career ladders, data or security maturity levels, certification paths, customer or partner tiers, skill progressions. Supply a current level only when the request names one. Not for quantities, durations or uneven gaps between levels, branching paths, cycles, or unordered categories."
+   "usageNote": "Use for three to seven levels climbed one at a time: engineering or sales career ladders, data or security maturity levels, certification paths, customer or partner tiers, skill progressions. Supply a current level only when the request names one. Not for quantities, durations or uneven gaps between levels, branching paths, cycles, or unordered categories.",
+   "width": 802,
+   "height": 683,
+   "bytes": 92572,
+   "sha256": "df23ab344771fa8f655696bf4db145f8fa014e946ff94e0baee2106d654fe916",
+   "thumbWidth": 1200,
+   "thumbHeight": 1022,
+   "svg": "svg/steps-leaning-ladder-rungs.svg",
+   "thumb": "thumbs/steps-leaning-ladder-rungs.webp",
+   "reviewed": true
   },
   {
    "id": "steps-left-rail-numbered-icon-cards",

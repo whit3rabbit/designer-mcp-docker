@@ -1,0 +1,37 @@
+{
+ "id": "process-alternating-strands-crossed-handoffs",
+ "title": "Process · alternating strands · crossed handoffs",
+ "description": "Two named strands alternate ownership of the next contribution; attached handoff labels sit at each exact crossing.",
+ "usageNote": "Negotiation exchanges, mentor and learner feedback, or client and agency creative review. Shows ordered alternating contributions, not simultaneous actions or measured time.",
+ "categories": [
+  "process",
+  "framework"
+ ],
+ "width": 588,
+ "height": 552,
+ "bytes": 51379,
+ "sha256": "a172422e87766e91b3c6c6ff164d0a2ebb9072dbc16a30226f971a694d115a33",
+ "thumbWidth": 1200,
+ "thumbHeight": 1127,
+ "upstream": {
+  "sha256": "68401e34d2d8f123f2caf5614e04fb64463eebcca67293645ce036c88bd2486a",
+  "bytes": 14345,
+  "renderedAt": "2026-12-13T01:04:20.994Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:10:27.764Z",
+  "summary": "Reworded subtitle to start with Example, mapped neutral greys onto the zinc ramp, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 184563,
+   "docxBytes": 136122,
+   "at": "2026-12-13T22:09:19.059Z"
+  }
+ }
+}

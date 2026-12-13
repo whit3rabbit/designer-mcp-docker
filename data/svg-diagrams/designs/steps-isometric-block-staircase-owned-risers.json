@@ -1,0 +1,36 @@
+{
+ "id": "steps-isometric-block-staircase-owned-risers",
+ "title": "Steps · isometric block staircase · stacked level layers · tread titles and riser descriptions",
+ "description": "Three to five level layers stack into one solid isometric staircase rising from lower left to upper right; each layer extends under every level above it, with its title on its tread and its description on its riser.",
+ "usageNote": "Use for cumulative progressions where each level keeps what the previous ones established: maturity models, skill or career levels, service tiers, adoption stages. Step size is schematic, not measured effort or time. Not for independent options, repeating cycles or parallel tracks.",
+ "categories": [
+  "process"
+ ],
+ "width": 536,
+ "height": 636,
+ "bytes": 61886,
+ "sha256": "dfbfe69e0165616526f55fd6639558ac5563830cbc4f5f84d60878c6de646f87",
+ "thumbWidth": 1200,
+ "thumbHeight": 1424,
+ "upstream": {
+  "sha256": "2d943903aa6059ab431b1166b8d100ebff91ffafc3121644596220d617228a6e",
+  "bytes": 25178,
+  "renderedAt": "2026-12-13T01:11:36.461Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:09:25.307Z",
+  "summary": "Reworked riser lines to a Teams-verb parallel form, softened T2 line 2 to shrink its overlap with Reactive; the riser-to-title overlaps are inherent to the isometric layout and remain.",
+  "changes": {
+   "textLines": 4,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 320219,
+   "docxBytes": 257624,
+   "at": "2026-12-13T22:08:37.276Z"
+  }
+ }
+}
