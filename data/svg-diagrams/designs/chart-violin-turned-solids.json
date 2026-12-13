@@ -1,0 +1,37 @@
+{
+ "id": "chart-violin-turned-solids",
+ "title": "Violin plot · turned solids of revolution on one value axis · darker quartile sleeve · median ring · sample dot strips",
+ "description": "Three to six groups stand side by side over one vertical value axis. Each group is a violin drawn as a turned solid: its radius at every height is the Gaussian kernel density of the supplied observations, scaled to that group's densest value, and it ends at the lowest and highest observation with a lit top cap. A darker sleeve between front cross-section rings spans the first to third quartile, a white ring marks the median, and a strip of dots beside each solid places every observation, stacking equal values sideways. Each group is named under its solid with its derived median and observation count.",
+ "usageNote": "Use to compare the shape of three to six distributions measured in one unit, where skew, a long tail or two clusters matter more than the average: sales cycle length by segment, response time by region, order value by channel, delivery days by carrier, salary by level, handling time by team. Needs 12 to 60 raw observations per group with at least two distinct values. Not for pre-binned counts (use a histogram), for two groups where every outlier matters (use a box plot with samples), or for values over time.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 863,
+ "height": 608,
+ "bytes": 167930,
+ "sha256": "7133c18c9a0102f837db8c3710446b36bef05953de19d82c3b00ed8fad20a793",
+ "thumbWidth": 1200,
+ "thumbHeight": 846,
+ "upstream": {
+  "sha256": "c9bcb0cb358985e98bd578d7ff7939d886d1b8f6fbf672b22bee56acf38956e9",
+  "bytes": 139241,
+  "renderedAt": "2026-12-13T00:47:26.651Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:36:06.612Z",
+  "summary": "Changed subtitle to plain-English Example wording, balanced the four segment caption wraps and three-line footnote without splitting clauses, and moved greys onto zinc while keeping the blue shading scale intact.",
+  "changes": {
+   "textLines": 12,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 377414,
+   "docxBytes": 311203,
+   "at": "2026-12-13T22:35:03.892Z"
+  }
+ }
+}

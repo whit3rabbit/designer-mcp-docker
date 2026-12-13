@@ -1,0 +1,37 @@
+{
+ "id": "strategy-hoshin-deployment",
+ "title": "Hoshin Kanri · strategy deployment X-matrix",
+ "description": "Trace strategy through annual objectives, improvement priorities and measures in a four-way correlation matrix.",
+ "usageNote": "Use groups named goals, objectives, priorities and measures. Supply globally unique item ids and primary or supporting links between adjacent groups around the X.",
+ "categories": [
+  "matrix",
+  "framework"
+ ],
+ "width": 355,
+ "height": 510,
+ "bytes": 59009,
+ "sha256": "22037b570028fb0e200c2d35b0e633d148e0bc2e6ee4554d41f8dcfef3c4d287",
+ "thumbWidth": 947,
+ "thumbHeight": 1360,
+ "upstream": {
+  "sha256": "c77ce339ddaaf5f234ad73df0125599af23cbb3438e6ad8901f3e4aa99600e4a",
+  "bytes": 24508,
+  "renderedAt": "2026-12-12T22:22:22.074Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:35:49.015Z",
+  "summary": "Balanced the title and subtitle wraps, changed Illustrative to Example, aligned priority labels as parallel verb phrases, moved greys onto zinc, and darkened matrix labels to #18181b for contrast.",
+  "changes": {
+   "textLines": 6,
+   "colors": 12
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 348397,
+   "docxBytes": 266194,
+   "at": "2026-12-13T22:34:37.388Z"
+  }
+ }
+}
