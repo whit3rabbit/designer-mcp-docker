@@ -1,0 +1,37 @@
+{
+ "id": "hub-tapered-stem-branches",
+ "title": "Hub · source disc pouring tapered stems · layered overlap with contact shadows · drop-end icon discs · optional share-scaled roots · side text",
+ "description": "A source disc at the top whose lower rim is split into one colored arc per branch. From each arc a stem leaves radially, gathers with its neighbors into a loose overlapping bundle under the source and then fans out, its width growing smoothly from the root into a round end disc that it meets tangentially, like a poured drop. Stems are layered from the outside in, each casting a flat contact shadow and a fine seam on the stems beneath it. Each end disc holds an icon badge, with the branch's title, optional amount and share, and description beside it. With values, each stem's root width and rim arc are its exact share of the total, and the source shows the derived total.",
+ "usageNote": "Use for one whole distributed into three to six outcomes: a budget split across channels, headcount across teams, traffic across sources, revenue across product lines, time across workstreams. Supplied positive amounts (for every branch or none) set each stem's root to its exact share; without them stems are equal and schematic. Not for sequences, cycles, multi-level hierarchies, flows that merge again, or shares under 4% of the total.",
+ "categories": [
+  "hub-and-spoke",
+  "chart"
+ ],
+ "width": 954,
+ "height": 599,
+ "bytes": 273324,
+ "sha256": "85d3bf5ff26543b71379c3094a950dc700c787876c0df04403a05abb24eca476",
+ "thumbWidth": 1200,
+ "thumbHeight": 753,
+ "upstream": {
+  "sha256": "6c95954e7d07d606c466830174b8b096d192e8d422c1b87470c91a6b5724bf94",
+  "bytes": 244908,
+  "renderedAt": "2026-12-13T00:57:12.251Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:48:15.477Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, balanced line breaks on three branch descriptions to remove an orphan word, clarified the scale note, and moved greys onto zinc.",
+  "changes": {
+   "textLines": 9,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 353939,
+   "docxBytes": 294119,
+   "at": "2026-12-13T22:47:38.505Z"
+  }
+ }
+}

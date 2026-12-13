@@ -1,0 +1,37 @@
+{
+ "id": "funnel-serpentine-shrinking-discs",
+ "title": "Funnel · serpentine ribbon woven over and under a row of shrinking discs · disc area to scale · value inside each disc · caption and derived drop beside it",
+ "description": "A row of three to six coin-like discs whose data-disc areas are proportional to each stage's count, each ringed by a neutral rim scaled with it, threaded by one thick ribbon that wraps the top of every other disc and the bottom of the rest as arcs concentric with each disc, joined by crossing tangents between neighbours. The ribbon tapers with the disc radii and weaves: it lies over the discs it wraps from above and passes under the rims of the discs it wraps from below, with shadows cast across each crossing. Each disc holds its count; its caption and the derived, rounded share lost from the previous stage sit on the side its wrap leaves open, and a key names the counts and the drop.",
+ "usageNote": "Use for three to six stages of one count that only falls or holds from stage to stage: conversion and signup funnels, sales pipelines by deal count, hiring funnels, cohort retention, program or course attrition. Disc areas are to scale, so the last count must be at least 4% of the first. Not for amounts that rise, unrelated categories, parts of a whole, or stages without supplied counts.",
+ "categories": [
+  "funnel",
+  "chart"
+ ],
+ "width": 950,
+ "height": 501,
+ "bytes": 108650,
+ "sha256": "50185130085b93dd0c3277d6756c20dc0b440efab14035d20976e51fce7cbc17",
+ "thumbWidth": 1200,
+ "thumbHeight": 633,
+ "upstream": {
+  "sha256": "5d81ecc345c9b28f79f1033745a798e2bcf74508f3dfad1bb16c5be667791d47",
+  "bytes": 80183,
+  "renderedAt": "2026-12-13T00:55:36.853Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:46:42.716Z",
+  "summary": "Removed the illustrative hedge from the heading, marked the subtitle as example data, made stage and legend labels parallel, balanced the stage 5 wrap, moved greys to zinc, and aligned drop badge blue #184099 to #1e40af.",
+  "changes": {
+   "textLines": 6,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 341261,
+   "docxBytes": 285495,
+   "at": "2026-12-13T22:45:49.098Z"
+  }
+ }
+}

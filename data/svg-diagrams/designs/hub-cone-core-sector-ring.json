@@ -1,0 +1,37 @@
+{
+ "id": "hub-cone-core-sector-ring",
+ "title": "Hub · projected cone core rising from a sector ring · arc length optionally exact share · leadered outside labels",
+ "description": "A projected ring with real height stands on a round plinth, split by thin seams into three to six sector blocks, the first at the back and the rest clockwise in supplied order; a cone rises from the ring's hole above every sector and carries the hub's title and description over its apex. Each sector's arc is its exact share of the supplied total, or equal when no values are given, and a leader runs from a marker on each sector's top to its upright label in a column on either side.",
+ "usageNote": "Use for one core and the three to six components that serve it: a strategy and its enabling programs, a platform and its products, a mission and its workstreams, a budget and where it goes. With values in one shared unit, arc length shows each component's exact share; without values, equal arcs are schematic and say so. Not for sequences, hierarchies, negative or zero amounts, or more than six components.",
+ "categories": [
+  "hub-and-spoke",
+  "chart"
+ ],
+ "width": 930,
+ "height": 593,
+ "bytes": 139868,
+ "sha256": "7d76265e4a10fc7a3dd510270b177b6bab0ac7e33cfe19ba57a905dd4fefd34d",
+ "thumbWidth": 1200,
+ "thumbHeight": 765,
+ "upstream": {
+  "sha256": "3a579c651ac9c56ba0049563ccd55e2000d339e3ca1df7cdd097a56362eb2dce",
+  "bytes": 112632,
+  "renderedAt": "2026-12-13T00:56:31.199Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:48:21.318Z",
+  "summary": "Changed subtitle to plain Example wording, balanced multi-line wraps on Partner channel and center caption, tightened footnote phrasing, and moved neutrals onto the zinc ramp.",
+  "changes": {
+   "textLines": 6,
+   "colors": 11
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 387874,
+   "docxBytes": 323993,
+   "at": "2026-12-13T22:47:49.049Z"
+  }
+ }
+}

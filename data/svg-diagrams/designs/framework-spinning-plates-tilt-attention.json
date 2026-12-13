@@ -1,0 +1,37 @@
+{
+ "id": "framework-spinning-plates-tilt-attention",
+ "title": "Framework · solid plates spinning on equal flexible poles · tilt to scale against a guide arc · speed strokes shrinking with tilt · name, value and note under each pole",
+ "description": "Three to six solid plates, each with a raised rim and a recessed well, spin on equal-length poles standing in weighted feet. Each pole bends near its tip so its plate tilts in proportion to the plate's value, from level at 0 to steepest at the supplied maximum, read against a dotted guide arc with level and full-tilt ticks. Speed strokes around each plate shrink as it tilts and vanish near the maximum. Each pole's name, value out of the maximum and a short note sit beneath it.",
+ "usageNote": "Use for three to six concurrent things whose neglect or risk is measured on one scale: days since each client account was contacted, weeks since each project was reviewed, a risk score per workstream, hours since each system was checked. Equal spacing and pole height show order only. Not for steps in sequence, shares of a whole, or values without a stated maximum.",
+ "categories": [
+  "framework",
+  "chart"
+ ],
+ "width": 878,
+ "height": 507,
+ "bytes": 275226,
+ "sha256": "61b2397ee03a5a060bbacd538f9abc677c7adc2ba00e6b53216eda9544cf4f25",
+ "thumbWidth": 1200,
+ "thumbHeight": 693,
+ "upstream": {
+  "sha256": "83c44cb0a2c2b5f1b97e98d5d6ca9826dfbe3259188980d732a394ff8d09c6e0",
+  "bytes": 247217,
+  "renderedAt": "2026-12-13T00:54:30.966Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:47:58.666Z",
+  "summary": "Rebalanced wrapped notes to remove the orphaned word, tightened and fixed capitalization in the footer caption, and aligned near-miss accent blues to the palette.",
+  "changes": {
+   "textLines": 5,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 319446,
+   "docxBytes": 261192,
+   "at": "2026-12-13T22:47:25.242Z"
+  }
+ }
+}

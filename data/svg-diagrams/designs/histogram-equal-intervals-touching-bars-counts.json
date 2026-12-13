@@ -1,0 +1,36 @@
+{
+ "id": "histogram-equal-intervals-touching-bars-counts",
+ "title": "Histogram · equal intervals · touching bars · counts",
+ "description": "Three to ten contiguous equal-width numeric intervals form touching bars from a zero baseline. Heights and end labels show supplied counts, with every boundary labeled and empty bins retained.",
+ "usageNote": "Show pre-binned response times, ages, dimensions or prices with supplied counts in equal numeric intervals. Not for unequal-width bins, open-ended intervals, raw samples needing binning, missing counts, cumulative distributions, multiple series or category comparisons. No endpoint-inclusion convention is inferred.",
+ "categories": [
+  "chart"
+ ],
+ "width": 470,
+ "height": 483,
+ "bytes": 50771,
+ "sha256": "538617e5c946610e6098ef91340a5f5e546d54675ba2150bc82925b54fbaaf32",
+ "thumbWidth": 1200,
+ "thumbHeight": 1234,
+ "upstream": {
+  "sha256": "aa8c79fbd2ad08f60be76c73c92595592e6a4210b442301157b2874264cadac7",
+  "bytes": 15011,
+  "renderedAt": "2026-12-13T00:56:27.673Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:47:12.482Z",
+  "summary": "Reworded subtitle from illustrative/supplied phrasing to plain Example wording, mapped greys onto the zinc ramp, and widened the embedded font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 139452,
+   "docxBytes": 72932,
+   "at": "2026-12-13T22:46:17.763Z"
+  }
+ }
+}

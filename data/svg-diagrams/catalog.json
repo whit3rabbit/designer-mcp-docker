@@ -12,7 +12,7 @@
    "id": "table",
    "title": "Table",
    "total": 16,
-   "baked": 15
+   "baked": 16
   },
   {
    "id": "pricing",
@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 79
+   "baked": 81
   },
   {
    "id": "roadmap",
@@ -36,13 +36,13 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 219
+   "baked": 220
   },
   {
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 37
+   "baked": 40
   },
   {
    "id": "cycle",
@@ -114,7 +114,7 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 60
+   "baked": 62
   },
   {
    "id": "stats",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 264
+   "baked": 276
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 233
+   "baked": 235
   }
  ],
  "total": 1073,
- "baked": 962,
+ "baked": 974,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -7593,7 +7593,16 @@
     "chart"
    ],
    "description": "A tap on a wall feeds a clear garden hose that winds across a lawn to a spray nozzle. Two to six named kinks sit at the hose's bends in the supplied order; at each one the hose is squeezed to exactly the water width that gets through, and the water inside the hose stays at that width until the next kink, all on one width scale of the full flow. The nozzle's spray fan has an area to scale of the share that reaches it, derived as the product of what each kink lets through, inside a dashed outline of the full-flow spray. Each kink is labelled above or below its bend with its loss and the flow that carries on.",
-   "usageNote": "Suits showing how several blockers each cut a share of what reaches them, so throughput compounds down: deals slowed by approvals and reviews, delivery held up at handoffs, records dropped by data checks, candidates lost at hiring steps. Needs two to six blockers in order, each with a whole-number percentage of the arriving flow it stops, with at least 10% of the full flow reaching the end. Not for absolute counts per stage, losses measured against the starting total, branching flows or change over time: use a funnel, a waterfall or a line chart."
+   "usageNote": "Suits showing how several blockers each cut a share of what reaches them, so throughput compounds down: deals slowed by approvals and reviews, delivery held up at handoffs, records dropped by data checks, candidates lost at hiring steps. Needs two to six blockers in order, each with a whole-number percentage of the arriving flow it stops, with at least 10% of the full flow reaching the end. Not for absolute counts per stage, losses measured against the starting total, branching flows or change over time: use a funnel, a waterfall or a line chart.",
+   "width": 944,
+   "height": 623,
+   "bytes": 83144,
+   "sha256": "c50948ad030176071f79e7d87b114a9fa41e375e096a8215c9b852303bdee370",
+   "thumbWidth": 1200,
+   "thumbHeight": 792,
+   "svg": "svg/flow-garden-hose-kinks-throughput.svg",
+   "thumb": "thumbs/flow-garden-hose-kinks-throughput.webp",
+   "reviewed": true
   },
   {
    "id": "flow-highway-on-off-ramps",
@@ -9473,7 +9482,16 @@
     "chart"
    ],
    "description": "Three to six solid plates, each with a raised rim and a recessed well, spin on equal-length poles standing in weighted feet. Each pole bends near its tip so its plate tilts in proportion to the plate's value, from level at 0 to steepest at the supplied maximum, read against a dotted guide arc with level and full-tilt ticks. Speed strokes around each plate shrink as it tilts and vanish near the maximum. Each pole's name, value out of the maximum and a short note sit beneath it.",
-   "usageNote": "Use for three to six concurrent things whose neglect or risk is measured on one scale: days since each client account was contacted, weeks since each project was reviewed, a risk score per workstream, hours since each system was checked. Equal spacing and pole height show order only. Not for steps in sequence, shares of a whole, or values without a stated maximum."
+   "usageNote": "Use for three to six concurrent things whose neglect or risk is measured on one scale: days since each client account was contacted, weeks since each project was reviewed, a risk score per workstream, hours since each system was checked. Equal spacing and pole height show order only. Not for steps in sequence, shares of a whole, or values without a stated maximum.",
+   "width": 878,
+   "height": 507,
+   "bytes": 275226,
+   "sha256": "61b2397ee03a5a060bbacd538f9abc677c7adc2ba00e6b53216eda9544cf4f25",
+   "thumbWidth": 1200,
+   "thumbHeight": 693,
+   "svg": "svg/framework-spinning-plates-tilt-attention.svg",
+   "thumb": "thumbs/framework-spinning-plates-tilt-attention.webp",
+   "reviewed": true
   },
   {
    "id": "framework-state-chain-link-owned-assumption-bays",
@@ -9742,7 +9760,16 @@
     "chart"
    ],
    "description": "Porter's value chain as one solid arrow: the primary activities are consecutive extruded chevron segments pointing right, each as long as its share; the support activities are thin solid plates stacked above the full length of the row, each as thick as its share; the margin is a separate solid wedge forming the arrowhead. Every front face's area is drawn to one scale, and each part is labeled with its name and share.",
-   "usageNote": "Use for a value chain whose activities carry supplied shares of revenue or total value that, with a positive margin, sum to 100: a manufacturer, a SaaS company, a hospital, a retailer or a logistics firm. Not for value chains without numbers, loss-making firms (negative margin), more than six primary or four support activities, or generic process steps."
+   "usageNote": "Use for a value chain whose activities carry supplied shares of revenue or total value that, with a positive margin, sum to 100: a manufacturer, a SaaS company, a hospital, a retailer or a logistics firm. Not for value chains without numbers, loss-making firms (negative margin), more than six primary or four support activities, or generic process steps.",
+   "width": 1052,
+   "height": 409,
+   "bytes": 88849,
+   "sha256": "bfa1d434408f20ed3c9acb0b2108d60562c440a43c06660428b54c3e33d26d7d",
+   "thumbWidth": 1200,
+   "thumbHeight": 467,
+   "svg": "svg/framework-value-chain-extruded-chevron-margin.svg",
+   "thumb": "thumbs/framework-value-chain-extruded-chevron-margin.webp",
+   "reviewed": true
   },
   {
    "id": "framework-vault-door-bolts-controls",
@@ -9939,7 +9966,16 @@
     "chart"
    ],
    "description": "A projected glass funnel, point down, holding three to six stacked tiers with elliptical rims, a lit front wall and a gap between tiers. Each tier leaves the cone's right wall as a flat band at exactly the tier's height, so the funnel and the side panel share one row axis. In the panel each band carries the stage's count and title, then continues as a bar whose length is the count on one shared scale over a tinted track of the first stage's count, so the band ends descend as steps. A chip at each row gives the conversion from the previous stage.",
-   "usageNote": "Use for three to six ordered stages that narrow one counted cohort: trial and checkout journeys, sales pipelines, hiring, admissions, grant or vendor screening. Bar lengths are to scale and conversion is calculated from the supplied counts; the cone's taper is schematic. Not for uncounted conceptual stages, branching routes or stages that can grow."
+   "usageNote": "Use for three to six ordered stages that narrow one counted cohort: trial and checkout journeys, sales pipelines, hiring, admissions, grant or vendor screening. Bar lengths are to scale and conversion is calculated from the supplied counts; the cone's taper is schematic. Not for uncounted conceptual stages, branching routes or stages that can grow.",
+   "width": 884,
+   "height": 607,
+   "bytes": 56536,
+   "sha256": "6ce6f432fc9e3a4061db36cb7d79501ee23336f13158f28d934251fe04eec601",
+   "thumbWidth": 1200,
+   "thumbHeight": 824,
+   "svg": "svg/funnel-glass-bands-stepped-panel.svg",
+   "thumb": "thumbs/funnel-glass-bands-stepped-panel.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-glass-cone-filtering-stages",
@@ -10290,7 +10326,16 @@
     "chart"
    ],
    "description": "A lit, perforated cone lies on its side with its open mouth at the left and a solid collar at each stage, each collar's diameter exactly proportional to the stage's count. Between collars, arrows as wide as their counts on the same scale enter slots in the wall from above and drop out of the wall below, so each change in diameter equals what joined minus what left. Stage names and counts sit under the collars, flow names and amounts at the free arrow ends, and a scale key below.",
-   "usageNote": "Use for three to five stages with whole counts where items join from outside and leave between stages, and every change is accounted for: open innovation with partner and university ideas and out-licensing, a talent pipeline with external hires and leavers, customer acquisition with partner referrals and churn, a grant or admissions round with transfers in and withdrawals. Diameters and arrow widths share one scale; even stage spacing shows order only. Not for funnels without flow counts, counts that do not balance, or many sources per stage."
+   "usageNote": "Use for three to five stages with whole counts where items join from outside and leave between stages, and every change is accounted for: open innovation with partner and university ideas and out-licensing, a talent pipeline with external hires and leavers, customer acquisition with partner referrals and churn, a grant or admissions round with transfers in and withdrawals. Diameters and arrow widths share one scale; even stage spacing shows order only. Not for funnels without flow counts, counts that do not balance, or many sources per stage.",
+   "width": 730,
+   "height": 535,
+   "bytes": 212090,
+   "sha256": "fa155de62c73685c4c2e33897d0b002bab40b7ad74b89f78e7e2af1132b8f0c9",
+   "thumbWidth": 1200,
+   "thumbHeight": 879,
+   "svg": "svg/funnel-porous-cone-wall-inflows-outflows.svg",
+   "thumb": "thumbs/funnel-porous-cone-wall-inflows-outflows.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-pull-tab-tiers",
@@ -10337,7 +10382,16 @@
     "chart"
    ],
    "description": "A row of three to six coin-like discs whose data-disc areas are proportional to each stage's count, each ringed by a neutral rim scaled with it, threaded by one thick ribbon that wraps the top of every other disc and the bottom of the rest as arcs concentric with each disc, joined by crossing tangents between neighbours. The ribbon tapers with the disc radii and weaves: it lies over the discs it wraps from above and passes under the rims of the discs it wraps from below, with shadows cast across each crossing. Each disc holds its count; its caption and the derived, rounded share lost from the previous stage sit on the side its wrap leaves open, and a key names the counts and the drop.",
-   "usageNote": "Use for three to six stages of one count that only falls or holds from stage to stage: conversion and signup funnels, sales pipelines by deal count, hiring funnels, cohort retention, program or course attrition. Disc areas are to scale, so the last count must be at least 4% of the first. Not for amounts that rise, unrelated categories, parts of a whole, or stages without supplied counts."
+   "usageNote": "Use for three to six stages of one count that only falls or holds from stage to stage: conversion and signup funnels, sales pipelines by deal count, hiring funnels, cohort retention, program or course attrition. Disc areas are to scale, so the last count must be at least 4% of the first. Not for amounts that rise, unrelated categories, parts of a whole, or stages without supplied counts.",
+   "width": 950,
+   "height": 501,
+   "bytes": 108650,
+   "sha256": "50185130085b93dd0c3277d6756c20dc0b440efab14035d20976e51fce7cbc17",
+   "thumbWidth": 1200,
+   "thumbHeight": 633,
+   "svg": "svg/funnel-serpentine-shrinking-discs.svg",
+   "thumb": "thumbs/funnel-serpentine-shrinking-discs.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-sliced-cone-frustums",
@@ -10537,7 +10591,16 @@
     "timeline"
    ],
    "description": "A solid airport runway drawn in true isometric projection, exactly one equal segment long for every month that remains: each segment carries one centerline dash and its month's name painted on the surface, between threshold markings at both ends. A plane lifts off over the first month, milestone signs stand beside the months they fall in with a stripe across the runway, and a board at the far end states the derived number of months with the supplied caption.",
-   "usageNote": "Use for the time something lasts at the current rate, three to eighteen periods with up to four dated milestones: a startup's cash runway, months of budget left on a project, weeks of stock on hand, or the notice period before a contract ends. Not for amounts that vary by month (use a chart), a schedule of tasks, progress toward a goal, or more than eighteen periods."
+   "usageNote": "Use for the time something lasts at the current rate, three to eighteen periods with up to four dated milestones: a startup's cash runway, months of budget left on a project, weeks of stock on hand, or the notice period before a contract ends. Not for amounts that vary by month (use a chart), a schedule of tasks, progress toward a goal, or more than eighteen periods.",
+   "width": 992,
+   "height": 709,
+   "bytes": 61234,
+   "sha256": "eb0e63c8290f4bc133935b92644402d94fffc3151dcdbaf9f79929e57b6dbd39",
+   "thumbWidth": 1200,
+   "thumbHeight": 858,
+   "svg": "svg/gauge-isometric-runway-months-remaining.svg",
+   "thumb": "thumbs/gauge-isometric-runway-months-remaining.webp",
+   "reviewed": true
   },
   {
    "id": "gauge-thermometer-goal-level-milestone-callouts",
@@ -10556,7 +10619,16 @@
     "timeline"
    ],
    "description": "Actual Gregorian dates occupy Monday-first weekday rows and week columns within named month fields; exact observed values remain separate from unknown dates and out-of-range blank slots.",
-   "usageNote": "For supplied daily activity over a compact actual date range: shipped orders, customer enquiries or campaign responses. Month boundaries and weekday positions use real calendar dates; color intensity follows one shared numeric domain. Known zero is explicitly shown as 0, missing or null observations as ?, and slots outside the date range or month stay blank. Unlike a period/slot calendar this is dated activity, not scheduled membership. Not for inferred zeros, time-of-day data, aggregated months or values with different units."
+   "usageNote": "For supplied daily activity over a compact actual date range: shipped orders, customer enquiries or campaign responses. Month boundaries and weekday positions use real calendar dates; color intensity follows one shared numeric domain. Known zero is explicitly shown as 0, missing or null observations as ?, and slots outside the date range or month stay blank. Unlike a period/slot calendar this is dated activity, not scheduled membership. Not for inferred zeros, time-of-day data, aggregated months or values with different units.",
+   "width": 500,
+   "height": 593,
+   "bytes": 63439,
+   "sha256": "d296eb7105e7af76a711c023cab1f3a5c4db29c5ab67804d7049861346ca559e",
+   "thumbWidth": 1200,
+   "thumbHeight": 1424,
+   "svg": "svg/heatmap-calendar-month-week-columns.svg",
+   "thumb": "thumbs/heatmap-calendar-month-week-columns.webp",
+   "reviewed": true
   },
   {
    "id": "heatmap-cohort-triangle-retention-shares",
@@ -10592,7 +10664,16 @@
     "chart"
    ],
    "description": "Three to ten contiguous equal-width numeric intervals form touching bars from a zero baseline. Heights and end labels show supplied counts, with every boundary labeled and empty bins retained.",
-   "usageNote": "Show pre-binned response times, ages, dimensions or prices with supplied counts in equal numeric intervals. Not for unequal-width bins, open-ended intervals, raw samples needing binning, missing counts, cumulative distributions, multiple series or category comparisons. No endpoint-inclusion convention is inferred."
+   "usageNote": "Show pre-binned response times, ages, dimensions or prices with supplied counts in equal numeric intervals. Not for unequal-width bins, open-ended intervals, raw samples needing binning, missing counts, cumulative distributions, multiple series or category comparisons. No endpoint-inclusion convention is inferred.",
+   "width": 470,
+   "height": 483,
+   "bytes": 50771,
+   "sha256": "538617e5c946610e6098ef91340a5f5e546d54675ba2150bc82925b54fbaaf32",
+   "thumbWidth": 1200,
+   "thumbHeight": 1234,
+   "svg": "svg/histogram-equal-intervals-touching-bars-counts.svg",
+   "thumb": "thumbs/histogram-equal-intervals-touching-bars-counts.webp",
+   "reviewed": true
   },
   {
    "id": "hospitality-group-displacement",
@@ -10630,7 +10711,16 @@
     "chart"
    ],
    "description": "A projected ring with real height stands on a round plinth, split by thin seams into three to six sector blocks, the first at the back and the rest clockwise in supplied order; a cone rises from the ring's hole above every sector and carries the hub's title and description over its apex. Each sector's arc is its exact share of the supplied total, or equal when no values are given, and a leader runs from a marker on each sector's top to its upright label in a column on either side.",
-   "usageNote": "Use for one core and the three to six components that serve it: a strategy and its enabling programs, a platform and its products, a mission and its workstreams, a budget and where it goes. With values in one shared unit, arc length shows each component's exact share; without values, equal arcs are schematic and say so. Not for sequences, hierarchies, negative or zero amounts, or more than six components."
+   "usageNote": "Use for one core and the three to six components that serve it: a strategy and its enabling programs, a platform and its products, a mission and its workstreams, a budget and where it goes. With values in one shared unit, arc length shows each component's exact share; without values, equal arcs are schematic and say so. Not for sequences, hierarchies, negative or zero amounts, or more than six components.",
+   "width": 930,
+   "height": 593,
+   "bytes": 139868,
+   "sha256": "7d76265e4a10fc7a3dd510270b177b6bab0ac7e33cfe19ba57a905dd4fefd34d",
+   "thumbWidth": 1200,
+   "thumbHeight": 765,
+   "svg": "svg/hub-cone-core-sector-ring.svg",
+   "thumb": "thumbs/hub-cone-core-sector-ring.webp",
+   "reviewed": true
   },
   {
    "id": "hub-connected-lobes-branch-fields",
@@ -11054,7 +11144,16 @@
     "chart"
    ],
    "description": "A source disc at the top whose lower rim is split into one colored arc per branch. From each arc a stem leaves radially, gathers with its neighbors into a loose overlapping bundle under the source and then fans out, its width growing smoothly from the root into a round end disc that it meets tangentially, like a poured drop. Stems are layered from the outside in, each casting a flat contact shadow and a fine seam on the stems beneath it. Each end disc holds an icon badge, with the branch's title, optional amount and share, and description beside it. With values, each stem's root width and rim arc are its exact share of the total, and the source shows the derived total.",
-   "usageNote": "Use for one whole distributed into three to six outcomes: a budget split across channels, headcount across teams, traffic across sources, revenue across product lines, time across workstreams. Supplied positive amounts (for every branch or none) set each stem's root to its exact share; without them stems are equal and schematic. Not for sequences, cycles, multi-level hierarchies, flows that merge again, or shares under 4% of the total."
+   "usageNote": "Use for one whole distributed into three to six outcomes: a budget split across channels, headcount across teams, traffic across sources, revenue across product lines, time across workstreams. Supplied positive amounts (for every branch or none) set each stem's root to its exact share; without them stems are equal and schematic. Not for sequences, cycles, multi-level hierarchies, flows that merge again, or shares under 4% of the total.",
+   "width": 954,
+   "height": 599,
+   "bytes": 273324,
+   "sha256": "85d3bf5ff26543b71379c3094a950dc700c787876c0df04403a05abb24eca476",
+   "thumbWidth": 1200,
+   "thumbHeight": 753,
+   "svg": "svg/hub-tapered-stem-branches.svg",
+   "thumb": "thumbs/hub-tapered-stem-branches.webp",
+   "reviewed": true
   },
   {
    "id": "hub-umbrella-canopy-panels",
@@ -11140,7 +11239,16 @@
     "chart"
    ],
    "description": "Separate observed cumulative paid claims from projected development. Volume-weighted age-to-age factors fill the outstanding triangle and reconcile each origin year to its estimated unpaid balance.",
-   "usageNote": "Supply a complete upper triangle of positive cumulative paid amounts, with oldest origin first. Use equally spaced development ages and assume the final observed development age is ultimate; no tail factor is included."
+   "usageNote": "Supply a complete upper triangle of positive cumulative paid amounts, with oldest origin first. Use equally spaced development ages and assume the final observed development age is ultimate; no tail factor is included.",
+   "width": 562,
+   "height": 429,
+   "bytes": 57579,
+   "sha256": "4b2ccccde149fc2199602ab7a82c81b866524b5a6375e5218b12f5c841dc2f95",
+   "thumbWidth": 1200,
+   "thumbHeight": 916,
+   "svg": "svg/insurance-claims-development.svg",
+   "thumb": "thumbs/insurance-claims-development.webp",
+   "reviewed": true
   },
   {
    "id": "inventory-fifo-lot-cutaway",

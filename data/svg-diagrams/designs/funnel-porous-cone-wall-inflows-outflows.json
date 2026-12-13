@@ -1,0 +1,37 @@
+{
+ "id": "funnel-porous-cone-wall-inflows-outflows",
+ "title": "Funnel · horizontal perforated cone · ring diameter proportional to each stage's count · inflow arrows entering through the wall from above · outflow arrows dropping out below · arrow width to the same scale",
+ "description": "A lit, perforated cone lies on its side with its open mouth at the left and a solid collar at each stage, each collar's diameter exactly proportional to the stage's count. Between collars, arrows as wide as their counts on the same scale enter slots in the wall from above and drop out of the wall below, so each change in diameter equals what joined minus what left. Stage names and counts sit under the collars, flow names and amounts at the free arrow ends, and a scale key below.",
+ "usageNote": "Use for three to five stages with whole counts where items join from outside and leave between stages, and every change is accounted for: open innovation with partner and university ideas and out-licensing, a talent pipeline with external hires and leavers, customer acquisition with partner referrals and churn, a grant or admissions round with transfers in and withdrawals. Diameters and arrow widths share one scale; even stage spacing shows order only. Not for funnels without flow counts, counts that do not balance, or many sources per stage.",
+ "categories": [
+  "funnel",
+  "chart"
+ ],
+ "width": 730,
+ "height": 535,
+ "bytes": 212090,
+ "sha256": "fa155de62c73685c4c2e33897d0b002bab40b7ad74b89f78e7e2af1132b8f0c9",
+ "thumbWidth": 1200,
+ "thumbHeight": 879,
+ "upstream": {
+  "sha256": "36c5a3a649c982f3957ab38e1566ad6000ffa7c57fbb69d8ce6b0e7e236a4b61",
+  "bytes": 183540,
+  "renderedAt": "2026-12-13T00:55:33.733Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:47:32.547Z",
+  "summary": "Rewrote the subtitle to open with plain Example wording, moved slate greys onto the zinc ramp, and widened the embedded font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 285488,
+   "docxBytes": 230560,
+   "at": "2026-12-13T22:46:05.548Z"
+  }
+ }
+}

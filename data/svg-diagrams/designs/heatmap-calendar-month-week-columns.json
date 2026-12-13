@@ -1,0 +1,37 @@
+{
+ "id": "heatmap-calendar-month-week-columns",
+ "title": "Calendar heatmap · actual dates · month fields · week columns",
+ "description": "Actual Gregorian dates occupy Monday-first weekday rows and week columns within named month fields; exact observed values remain separate from unknown dates and out-of-range blank slots.",
+ "usageNote": "For supplied daily activity over a compact actual date range: shipped orders, customer enquiries or campaign responses. Month boundaries and weekday positions use real calendar dates; color intensity follows one shared numeric domain. Known zero is explicitly shown as 0, missing or null observations as ?, and slots outside the date range or month stay blank. Unlike a period/slot calendar this is dated activity, not scheduled membership. Not for inferred zeros, time-of-day data, aggregated months or values with different units.",
+ "categories": [
+  "chart",
+  "timeline"
+ ],
+ "width": 500,
+ "height": 593,
+ "bytes": 63439,
+ "sha256": "d296eb7105e7af76a711c023cab1f3a5c4db29c5ab67804d7049861346ca559e",
+ "thumbWidth": 1200,
+ "thumbHeight": 1424,
+ "upstream": {
+  "sha256": "41a43103313277c1365198fb647599123d41d1374a885ea4b4aae262cd406fee",
+  "bytes": 35917,
+  "renderedAt": "2026-12-13T00:56:23.464Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:47:53.976Z",
+  "summary": "Unified shipment wording in the title, replaced illustrative subtitle phrasing with plain Example copy, rebalanced the footer note with consistent terminology, and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 4,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 246480,
+   "docxBytes": 176627,
+   "at": "2026-12-13T22:47:32.871Z"
+  }
+ }
+}

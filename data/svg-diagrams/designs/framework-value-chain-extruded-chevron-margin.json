@@ -1,0 +1,37 @@
+{
+ "id": "framework-value-chain-extruded-chevron-margin",
+ "title": "Framework · value chain · extruded chevron row of primary activities · stacked support plates above · margin wedge at the tip · front areas to scale",
+ "description": "Porter's value chain as one solid arrow: the primary activities are consecutive extruded chevron segments pointing right, each as long as its share; the support activities are thin solid plates stacked above the full length of the row, each as thick as its share; the margin is a separate solid wedge forming the arrowhead. Every front face's area is drawn to one scale, and each part is labeled with its name and share.",
+ "usageNote": "Use for a value chain whose activities carry supplied shares of revenue or total value that, with a positive margin, sum to 100: a manufacturer, a SaaS company, a hospital, a retailer or a logistics firm. Not for value chains without numbers, loss-making firms (negative margin), more than six primary or four support activities, or generic process steps.",
+ "categories": [
+  "framework",
+  "chart"
+ ],
+ "width": 1052,
+ "height": 409,
+ "bytes": 88849,
+ "sha256": "bfa1d434408f20ed3c9acb0b2108d60562c440a43c06660428b54c3e33d26d7d",
+ "thumbWidth": 1200,
+ "thumbHeight": 467,
+ "upstream": {
+  "sha256": "fb11ad57dd14269b8d9c84bb74cf5bea72a80a0812896858a630f9b78e2e2eb4",
+  "bytes": 60737,
+  "renderedAt": "2026-12-13T00:55:03.832Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:48:23.596Z",
+  "summary": "Balanced the two-line scale note to remove the orphaned word, moved greys to zinc, and aligned the primary-activity blues onto the gallery accent ramp while keeping every 3D shading step distinct.",
+  "changes": {
+   "textLines": 2,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 238322,
+   "docxBytes": 179904,
+   "at": "2026-12-13T22:47:40.480Z"
+  }
+ }
+}
