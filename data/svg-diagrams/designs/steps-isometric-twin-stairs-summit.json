@@ -1,0 +1,37 @@
+{
+ "id": "steps-isometric-twin-stairs-summit",
+ "title": "Steps · two isometric stairs of solid blocks converging on one summit block · track name on each stair's side wall · number on each riser · leaders to step titles on both sides · goal above the summit",
+ "description": "Two flights of solid blocks in true isometric volume share one floor and climb from the left and the right front toward a summit block at the back, whose top carries the goal. Each flight has two to five steps of equal run, each one equal share of the climb from the floor to the summit, so both flights reach the same height. The track's name runs along its flight's side wall, each riser carries its step number, and leaders run from each riser's outer edge to the step's title and description: left-flight steps on the left, right-flight steps on the right. A contact shadow follows the joined footprint.",
+ "usageNote": "Use for two parallel tracks that converge on one shared outcome: product and go-to-market work meeting at a launch, two teams merging into one organization, research and regulatory approval meeting at a market entry, a buyer's and a seller's steps toward a closed deal. Equal steps show order within each track only, never duration, effort or timing across tracks. Not for one track, more than two tracks, tracks that never meet, or quantities.",
+ "categories": [
+  "process",
+  "roadmap"
+ ],
+ "width": 968,
+ "height": 645,
+ "bytes": 79777,
+ "sha256": "8fd2dd7d3b368220e89f0ac3bdb85ca841538a9377b4275b1200797a421de909",
+ "thumbWidth": 1200,
+ "thumbHeight": 800,
+ "upstream": {
+  "sha256": "e0601addf43635a5e56317a8f4746e98ddb9a0d8cc3b89efb1e36a502adbd0eb",
+  "bytes": 47604,
+  "renderedAt": "2026-12-13T01:12:16.705Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:08:09.370Z",
+  "summary": "Rebalanced step descriptions to fix comma splices and dangling conjunctions, moved greys to zinc, snapped #184099 step headings to #1e40af, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 7,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 380447,
+   "docxBytes": 314010,
+   "at": "2026-12-13T22:06:25.737Z"
+  }
+ }
+}

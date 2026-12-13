@@ -24,19 +24,19 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 63
+   "baked": 64
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 50
+   "baked": 52
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 176
+   "baked": 179
   },
   {
    "id": "funnel",
@@ -96,7 +96,7 @@
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 43
+   "baked": 46
   },
   {
    "id": "swot",
@@ -120,13 +120,13 @@
    "id": "stats",
    "title": "Stats",
    "total": 55,
-   "baked": 35
+   "baked": 36
   },
   {
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 163
+   "baked": 165
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 167
+   "baked": 170
   }
  ],
  "total": 1073,
- "baked": 791,
+ "baked": 799,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -3790,7 +3790,16 @@
     "timeline"
    ],
    "description": "Three to six parallel projected rail tracks share one horizontal period axis. Each event is a solid railcar standing on its lane's track in its period, its length the exact supplied count on one common scale with one panel per unit, colored by a supplied positive or negative outcome. Derived event totals and the negative count with its rounded share sit beside each track's buffer stop.",
-   "usageNote": "Use for discrete batches per team or line across the days or weeks of one window, where cadence, batch size and outcome read together: deployments per team, shipments per depot, production runs per line, releases per product. Order within a period is the supplied order, not a time of day. Not for continuous values, durations, more than six lanes or seven periods, or batches larger than ten units."
+   "usageNote": "Use for discrete batches per team or line across the days or weeks of one window, where cadence, batch size and outcome read together: deployments per team, shipments per depot, production runs per line, releases per product. Order within a period is the supplied order, not a time of day. Not for continuous values, durations, more than six lanes or seven periods, or batches larger than ten units.",
+   "width": 926,
+   "height": 517,
+   "bytes": 158169,
+   "sha256": "77b30ca923f0d3d256b76b2065e472158f84bd1b40a0948f2fde43a033583783",
+   "thumbWidth": 1200,
+   "thumbHeight": 670,
+   "svg": "svg/chart-rail-yard-deploy-cars.svg",
+   "thumb": "thumbs/chart-rail-yard-deploy-cars.webp",
+   "reviewed": true
   },
   {
    "id": "chart-rank-flow-crossing-ribbons-owned-period-datums",
@@ -3819,7 +3828,16 @@
     "stats"
    ],
    "description": "A ratchet wheel with visible thickness, a recessed web with lightening holes and a hub collar. Clockwise from 12 o'clock, three to eight periods each cut one sawtooth into the rim, its arc proportional to that period's gain on a full turn equal to the supplied target, with an easing back and an undercut locking face; locked teeth alternate two tones of the accent. A curved pawl on a pivot, pressed by a coil spring from a post on a mounting plate, sits seated against the latest tooth's face. The rest of the rim is left uncut in steel, with a dashed arrow to the target and a label giving the derived remainder; leaders run from each tooth to its period and gain, and the hub carries the derived locked total and the target.",
-   "usageNote": "Use for gains that accumulate and cannot slip back, counted toward one target: cost savings secured each quarter against a program target, recurring revenue added per period against a plan, emission reductions locked in by phase against a commitment, price increases realized per renewal cycle. Every gain is positive and shares one unit, each at least 3% of the target, and together they do not exceed it. Not for values that can fall, for series without a target, or for comparing unrelated categories."
+   "usageNote": "Use for gains that accumulate and cannot slip back, counted toward one target: cost savings secured each quarter against a program target, recurring revenue added per period against a plan, emission reductions locked in by phase against a commitment, price increases realized per renewal cycle. Every gain is positive and shares one unit, each at least 3% of the target, and together they do not exceed it. Not for values that can fall, for series without a target, or for comparing unrelated categories.",
+   "width": 544,
+   "height": 589,
+   "bytes": 72282,
+   "sha256": "d06d9cdfa4e37e64926eb089b1032361b6a4bf6183056de0b8a8c9d5ca2af971",
+   "thumbWidth": 1200,
+   "thumbHeight": 1299,
+   "svg": "svg/chart-ratchet-locked-gains.svg",
+   "thumb": "thumbs/chart-ratchet-locked-gains.webp",
+   "reviewed": true
   },
   {
    "id": "chart-release-burndown-hanging-scope-blocks",
@@ -11714,7 +11732,16 @@
     "framework"
    ],
    "description": "Two to four touching pastel platforms on one neutral plinth, one per group and named on its front face, hold two to five corner-on towers each; every tower stacks equal separated slabs on one shared level pitch, solid up to its current level and dashed outline slabs up to an optional target level, with its name above. A neutral scale tower at the left stacks every level with its name beside its slab, and a key names the solid and outlined slabs. Levels above an item's target, or above its current level when it has none, are not drawn.",
-   "usageNote": "Use to show where several capabilities, practices or controls stand on one ordered scale of three to five named levels, grouped into two to four domains, and how far each must climb to its target: a digital or data maturity assessment by domain, a security controls audit by control family, sales enablement skill levels by team, process or readiness reviews by function. Levels are ordered steps, not measured scores; tower spacing and platform size carry no data. Not for numeric KPIs or percentages, more than twelve items, ungrouped lists, timelines or comparing options on criteria."
+   "usageNote": "Use to show where several capabilities, practices or controls stand on one ordered scale of three to five named levels, grouped into two to four domains, and how far each must climb to its target: a digital or data maturity assessment by domain, a security controls audit by control family, sales enablement skill levels by team, process or readiness reviews by function. Levels are ordered steps, not measured scores; tower spacing and platform size carry no data. Not for numeric KPIs or percentages, more than twelve items, ungrouped lists, timelines or comparing options on criteria.",
+   "width": 982,
+   "height": 433,
+   "bytes": 184611,
+   "sha256": "e409996b7d30bb1a9424c05d76cf95f68cb4c710a2216027befd4169085493a1",
+   "thumbWidth": 1200,
+   "thumbHeight": 529,
+   "svg": "svg/matrix-isometric-group-platforms-level-slab-towers-targets.svg",
+   "thumb": "thumbs/matrix-isometric-group-platforms-level-slab-towers-targets.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-isometric-quadrant-tiles-exact-height-blocks",
@@ -11922,7 +11949,16 @@
     "framework"
    ],
    "description": "Four 1-point perspective 3D square frustum blocks bursting diagonally outward from a central four-quadrant rounded-chevron base plate. Each block renders receding depth-shaded inner side walls converging mathematically toward the central vanishing point and a lit rounded front face carrying a centered icon. When numeric values are supplied, front face areas scale proportionally to value and projection distance follows exact pinhole perspective. Four aligned corner detail cards link to each block.",
-   "usageNote": "Suits four-quadrant allocation models, strategic investment portfolios, balanced scorecards, or four-pillar matrices where each quadrant has a distinct weight or equal role: R&D budget allocation, portfolio priorities, growth levers, or capability investments. When numeric values are supplied, front face areas are proportional to value; otherwise all four blocks are equal schematic shapes. Not for linear processes or hierarchies."
+   "usageNote": "Suits four-quadrant allocation models, strategic investment portfolios, balanced scorecards, or four-pillar matrices where each quadrant has a distinct weight or equal role: R&D budget allocation, portfolio priorities, growth levers, or capability investments. When numeric values are supplied, front face areas are proportional to value; otherwise all four blocks are equal schematic shapes. Not for linear processes or hierarchies.",
+   "width": 964,
+   "height": 483,
+   "bytes": 59224,
+   "sha256": "de184ab55473185df5c68092f6a44fab18eeff7bd62440f0d60dd408cf92a0ec",
+   "thumbWidth": 1200,
+   "thumbHeight": 601,
+   "svg": "svg/matrix-perspective-burst-blocks.svg",
+   "thumb": "thumbs/matrix-perspective-burst-blocks.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-policy-rule-overlap-regions",
@@ -12655,7 +12691,16 @@
     "framework"
    ],
    "description": "Map candidates against critical roles and show a maximum set of simultaneous ready-now assignments. One candidate can cover only one vacant position at a time.",
-   "usageNote": "Supply named roles, available candidates and unique role–candidate readiness assessments. Readiness is now or developing. When multiple maximum assignments exist, supplied order determines the displayed example."
+   "usageNote": "Supply named roles, available candidates and unique role–candidate readiness assessments. Readiness is now or developing. When multiple maximum assignments exist, supplied order determines the displayed example.",
+   "width": 530,
+   "height": 424,
+   "bytes": 51957,
+   "sha256": "65520dfa362bdb0d6c153d787d54e2cc68ac9aa31938208934dd3bb15c9ced66",
+   "thumbWidth": 1200,
+   "thumbHeight": 960,
+   "svg": "svg/people-succession-cover.svg",
+   "thumb": "thumbs/people-succession-cover.webp",
+   "reviewed": true
   },
   {
    "id": "pie-coin-hundredths-of-one-unit",
@@ -16399,7 +16444,16 @@
     "roadmap"
    ],
    "description": "Three to six solid steps climbing away from the viewer, each tread carrying a framed door whose leaf, with real thickness, swings on its hinge closed, ajar or wide open according to the step's supplied status, so light from the doorway falls across the tread in a wedge as wide as the opening allows. A leader runs from each door to the step's numbered title, status pill and description beside the stair.",
-   "usageNote": "Use for three to six ordered stages that unlock one after another, where each stage has a known state of closed, ajar or open: career or growth opportunities, market entry steps, partner or certification tiers, stages of a program being unlocked. Equal steps show order only, never duration or effort; the door angle shows only the supplied state. Not for percentages, quantities, cycles or branching paths."
+   "usageNote": "Use for three to six ordered stages that unlock one after another, where each stage has a known state of closed, ajar or open: career or growth opportunities, market entry steps, partner or certification tiers, stages of a program being unlocked. Equal steps show order only, never duration or effort; the door angle shows only the supplied state. Not for percentages, quantities, cycles or branching paths.",
+   "width": 708,
+   "height": 589,
+   "bytes": 152004,
+   "sha256": "f2dc47edef950f0bd04e839c5f774475979c8228f7ca302138d0404842677c17",
+   "thumbWidth": 1200,
+   "thumbHeight": 998,
+   "svg": "svg/steps-isometric-stair-doors-open-status.svg",
+   "thumb": "thumbs/steps-isometric-stair-doors-open-status.webp",
+   "reviewed": true
   },
   {
    "id": "steps-isometric-twin-stairs-summit",
@@ -16409,7 +16463,16 @@
     "roadmap"
    ],
    "description": "Two flights of solid blocks in true isometric volume share one floor and climb from the left and the right front toward a summit block at the back, whose top carries the goal. Each flight has two to five steps of equal run, each one equal share of the climb from the floor to the summit, so both flights reach the same height. The track's name runs along its flight's side wall, each riser carries its step number, and leaders run from each riser's outer edge to the step's title and description: left-flight steps on the left, right-flight steps on the right. A contact shadow follows the joined footprint.",
-   "usageNote": "Use for two parallel tracks that converge on one shared outcome: product and go-to-market work meeting at a launch, two teams merging into one organization, research and regulatory approval meeting at a market entry, a buyer's and a seller's steps toward a closed deal. Equal steps show order within each track only, never duration, effort or timing across tracks. Not for one track, more than two tracks, tracks that never meet, or quantities."
+   "usageNote": "Use for two parallel tracks that converge on one shared outcome: product and go-to-market work meeting at a launch, two teams merging into one organization, research and regulatory approval meeting at a market entry, a buyer's and a seller's steps toward a closed deal. Equal steps show order within each track only, never duration, effort or timing across tracks. Not for one track, more than two tracks, tracks that never meet, or quantities.",
+   "width": 968,
+   "height": 645,
+   "bytes": 79777,
+   "sha256": "8fd2dd7d3b368220e89f0ac3bdb85ca841538a9377b4275b1200797a421de909",
+   "thumbWidth": 1200,
+   "thumbHeight": 800,
+   "svg": "svg/steps-isometric-twin-stairs-summit.svg",
+   "thumb": "thumbs/steps-isometric-twin-stairs-summit.webp",
+   "reviewed": true
   },
   {
    "id": "steps-leaning-ladder-rungs",
@@ -16483,7 +16546,16 @@
     "process"
    ],
    "description": "A continuous broad rising contour carries four stops with alternating captions attached to the same progression.",
-   "usageNote": "Use for adoption maturity, professional progression or increasingly involved service levels. Rise shows ordered development, without measured time, performance or guaranteed improvement."
+   "usageNote": "Use for adoption maturity, professional progression or increasingly involved service levels. Rise shows ordered development, without measured time, performance or guaranteed improvement.",
+   "width": 830,
+   "height": 390,
+   "bytes": 50453,
+   "sha256": "84d8fc2ce7765f35c54a3ff04826f559e8d6863666faec59d870bc4e2d0f417a",
+   "thumbWidth": 1200,
+   "thumbHeight": 564,
+   "svg": "svg/steps-rising-ribbon-inner-stops.svg",
+   "thumb": "thumbs/steps-rising-ribbon-inner-stops.webp",
+   "reviewed": true
   },
   {
    "id": "steps-rolled-paper-ascent-arrow",
