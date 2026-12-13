@@ -1,0 +1,37 @@
+{
+ "id": "comparison-isometric-unit-pools-overlapping-state-brackets",
+ "title": "Comparison · isometric unit pools · overlapping state brackets",
+ "description": "Retained units appear once between separate removed and added unit pools. Two overlapping brackets derive the before and after totals from their exact supplied memberships.",
+ "usageNote": "A customer-base reconciliation, a staffing change or a portfolio update with explicitly classified retained, removed and added whole counts. Retention must be supplied, never inferred by taking the smaller total. Equal cubes are units, not percentages or measured volume.",
+ "categories": [
+  "comparison",
+  "chart"
+ ],
+ "width": 728,
+ "height": 555,
+ "bytes": 63916,
+ "sha256": "b8d44125a96dde35cca7ec231c1c941866fc34304b6bde61ac90bad504f24a73",
+ "thumbWidth": 1200,
+ "thumbHeight": 915,
+ "upstream": {
+  "sha256": "a7506f7ddb5b4031a9038a8841e5aa8c82af1368bb5b3c27262d91f226909ace",
+  "bytes": 30178,
+  "renderedAt": "2026-12-13T00:48:06.722Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:43:28.498Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, moved neutral greys onto the zinc ramp, and widened the embedded font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 202220,
+   "docxBytes": 150260,
+   "at": "2026-12-13T22:40:51.456Z"
+  }
+ }
+}

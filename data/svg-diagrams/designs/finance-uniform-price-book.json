@@ -1,0 +1,37 @@
+{
+ "id": "finance-uniform-price-book",
+ "title": "Capital markets · uniform-price allocation book",
+ "description": "Sort bids by limit price and locate the offered quantity on the cumulative bid staircase. A companion book reports the quantity filled at the common clearing price.",
+ "usageNote": "Supply one oversubscribed sale with distinct limit prices and whole-unit bids. Highest-priced bids fill first, and all winners pay the last accepted price. Tied price levels must be aggregated into one bid.",
+ "categories": [
+  "chart",
+  "framework"
+ ],
+ "width": 640,
+ "height": 353,
+ "bytes": 53061,
+ "sha256": "39abc9ab992a96f3af6ff6a72f36cde79de95eca0a5b27f1017d1ca9e561c14a",
+ "thumbWidth": 1200,
+ "thumbHeight": 662,
+ "upstream": {
+  "sha256": "ed249d6fc59356571054372aa84a4d6f5e5efa6ad60e7c0f3d57ef3664fea541",
+  "bytes": 24627,
+  "renderedAt": "2026-12-13T00:51:14.773Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:43:03.776Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, aligned the clearing marker blue to #2563eb, moved neutrals onto zinc, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 169180,
+   "docxBytes": 116358,
+   "at": "2026-12-13T22:41:34.705Z"
+  }
+ }
+}

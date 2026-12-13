@@ -1,0 +1,37 @@
+{
+ "id": "finance-customer-whale-curve",
+ "title": "Customer profitability · whale curve and ranked accounts",
+ "description": "Read cumulative customer profit and the earnings given back by loss-making accounts. The account ledger and curve use the same profitability rank.",
+ "usageNote": "Supply signed customer profits for one reporting period on a common currency basis. Use this view when overall profit is positive and some customers lose money.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 536,
+ "height": 356,
+ "bytes": 56530,
+ "sha256": "6acda9162f0a6e0ceebef852e2db73df17f2cfbfdfee6e37b9a0044dbde5013e",
+ "thumbWidth": 1200,
+ "thumbHeight": 797,
+ "upstream": {
+  "sha256": "e1f534db972755ab6127cceba59ee11732cfc8f53bf11b4d0cfb06f667cb7ce0",
+  "bytes": 28596,
+  "renderedAt": "2026-12-13T00:51:03.785Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:43:58.083Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, moved greys to the zinc ramp, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 195262,
+   "docxBytes": 144734,
+   "at": "2026-12-13T22:43:22.743Z"
+  }
+ }
+}

@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 177
+   "baked": 183
   },
   {
    "id": "table",
@@ -18,7 +18,7 @@
    "id": "pricing",
    "title": "Pricing",
    "total": 9,
-   "baked": 8
+   "baked": 9
   },
   {
    "id": "timeline",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 217
+   "baked": 219
   },
   {
    "id": "funnel",
@@ -48,7 +48,7 @@
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 72
+   "baked": 74
   },
   {
    "id": "flowchart",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 240
+   "baked": 256
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 224
+   "baked": 229
   }
  ],
  "total": 1073,
- "baked": 938,
+ "baked": 954,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -4864,7 +4864,16 @@
     "framework"
    ],
    "description": "Five to ten equal sectors of a tilted thick disc, the first at the top and the rest clockwise, each cut into one ring cell per point of a shared 5-to-10 scale. Each sector raises exactly as many cells as its score from the hub outward, in its own color, leaving the rest as flat ghost cells; an optional target outlines the cell at its ring. Each area's name, score and target sit upright outside the rim, with a key below.",
-   "usageNote": "Use for whole-number scores of five to ten peer areas on one shared scale when the balance of the whole matters: a personal wheel of life, a team capability self-assessment, a product maturity audit, a supplier scorecard. Targets are optional, for every area or none. Not for fractional or unbounded values, shares of one total, ordered stages or cycles, or more than ten areas."
+   "usageNote": "Use for whole-number scores of five to ten peer areas on one shared scale when the balance of the whole matters: a personal wheel of life, a team capability self-assessment, a product maturity audit, a supplier scorecard. Targets are optional, for every area or none. Not for fractional or unbounded values, shares of one total, ordered stages or cycles, or more than ten areas.",
+   "width": 628,
+   "height": 527,
+   "bytes": 186920,
+   "sha256": "073715bc7654320ffefb323e72b5805305c08bc2ed9e1b54c9168d8e935b659b",
+   "thumbWidth": 1200,
+   "thumbHeight": 1007,
+   "svg": "svg/chart-wheel-sector-ring-cells-scores-targets.svg",
+   "thumb": "thumbs/chart-wheel-sector-ring-cells-scores-targets.webp",
+   "reviewed": true
   },
   {
    "id": "chart-window-slot-parcel-lanes",
@@ -4893,7 +4902,16 @@
     "pricing"
    ],
    "description": "Five to ten contiguous equal-width price intervals form a row of touching projected columns, each as tall as its supplied count on one shared scale. Two to four tiers stand as translucent glass gates framed by posts and a lintel at their exact prices on the price axis, each topped by a sign with its name and price. Columns from one gate up to the next are tinted in that tier's shade of one accent; columns below the lowest price stay neutral. Square brackets under the axis span each tier's captured interval with the derived customer count and count × price revenue, and the uncaptured span with its count and caption.",
-   "usageNote": "Use for good-better-best pricing against a surveyed or modeled willingness-to-pay distribution: SaaS plan tiers, membership levels, ticket classes, service packages or product editions. Every tier price must sit exactly on a bin boundary, and each customer is assumed to buy the highest tier at or below their willingness to pay. Not for unequal bins, prices between boundaries, demand curves, price-over-time charts or plan feature comparisons."
+   "usageNote": "Use for good-better-best pricing against a surveyed or modeled willingness-to-pay distribution: SaaS plan tiers, membership levels, ticket classes, service packages or product editions. Every tier price must sit exactly on a bin boundary, and each customer is assumed to buy the highest tier at or below their willingness to pay. Not for unequal bins, prices between boundaries, demand curves, price-over-time charts or plan feature comparisons.",
+   "width": 722,
+   "height": 543,
+   "bytes": 131056,
+   "sha256": "89e4e7e528dacbe44f37396e91b4737243652ed9de7d8eec88d8dea03fbf3098",
+   "thumbWidth": 1200,
+   "thumbHeight": 903,
+   "svg": "svg/chart-wtp-tier-price-gates.svg",
+   "thumb": "thumbs/chart-wtp-tier-price-gates.webp",
+   "reviewed": true
   },
   {
    "id": "chart-yamazumi-takt-plane",
@@ -5135,7 +5153,16 @@
     "chart"
    ],
    "description": "Retained units appear once between separate removed and added unit pools. Two overlapping brackets derive the before and after totals from their exact supplied memberships.",
-   "usageNote": "A customer-base reconciliation, a staffing change or a portfolio update with explicitly classified retained, removed and added whole counts. Retention must be supplied, never inferred by taking the smaller total. Equal cubes are units, not percentages or measured volume."
+   "usageNote": "A customer-base reconciliation, a staffing change or a portfolio update with explicitly classified retained, removed and added whole counts. Retention must be supplied, never inferred by taking the smaller total. Equal cubes are units, not percentages or measured volume.",
+   "width": 728,
+   "height": 555,
+   "bytes": 63916,
+   "sha256": "b8d44125a96dde35cca7ec231c1c941866fc34304b6bde61ac90bad504f24a73",
+   "thumbWidth": 1200,
+   "thumbHeight": 915,
+   "svg": "svg/comparison-isometric-unit-pools-overlapping-state-brackets.svg",
+   "thumb": "thumbs/comparison-isometric-unit-pools-overlapping-state-brackets.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-laced-eyelet-pairs",
@@ -5201,7 +5228,16 @@
     "chart"
    ],
    "description": "A wide, shallow projected basin whose water volume is the supplied total, and beside it a small pot on a gas burner whose water volume is the capacity of one period, both drawn to one volume scale. The front quarter of both vessels is cut away to show the water's depth. Optional parts of the total sit in the basin as nested rings from its centre outwards, each ring's water as much as its part, with leaders to their names and amounts. Under the vessels, the total and the capacity are named with their derived ratio and the number of periods the total takes at that capacity.",
-   "usageNote": "Use to show that a scope is far larger than what can be delivered in one period, and how it can be cut into phases: data sources against a team's quarterly throughput, every market against one launch wave, a full migration against a sprint, a programme's backlog against annual budget. The total and capacity share one unit and the capacity is held constant. Not for capacities that change over time, for comparing several capacities, or for parts that do not belong to one total."
+   "usageNote": "Use to show that a scope is far larger than what can be delivered in one period, and how it can be cut into phases: data sources against a team's quarterly throughput, every market against one launch wave, a full migration against a sprint, a programme's backlog against annual budget. The total and capacity share one unit and the capacity is held constant. Not for capacities that change over time, for comparing several capacities, or for parts that do not belong to one total.",
+   "width": 728,
+   "height": 487,
+   "bytes": 230249,
+   "sha256": "1033a583d65f09e989b0ed4d562abe0727e5cffdc27a6e8cef2e3b976e72633c",
+   "thumbWidth": 1200,
+   "thumbHeight": 803,
+   "svg": "svg/comparison-ocean-basin-pot-scope-capacity.svg",
+   "thumb": "thumbs/comparison-ocean-basin-pot-scope-capacity.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-opposed-tier-wedges-paired-levels",
@@ -5305,7 +5341,16 @@
     "chart"
    ],
    "description": "The top three to five of a ranking as a winners' podium of solid blocks seen from the front and slightly above. First place stands in the middle with second to its left and third to its right, then fourth and fifth outside them. Each block is as tall as its supplied value on one scale from the floor and carries its rank numeral, with the name and value above it.",
-   "usageNote": "Suits announcing the leaders of a ranking with their scores: top sales reps or regions, best-selling products, fastest teams, most-used features, award results. Needs three to five entries in rank order with a positive value each, none far smaller than the first. Not for more than five entries, rankings without values, or values that should be compared precisely side by side: use a ranked list or a bar chart."
+   "usageNote": "Suits announcing the leaders of a ranking with their scores: top sales reps or regions, best-selling products, fastest teams, most-used features, award results. Needs three to five entries in rank order with a positive value each, none far smaller than the first. Not for more than five entries, rankings without values, or values that should be compared precisely side by side: use a ranked list or a bar chart.",
+   "width": 744,
+   "height": 479,
+   "bytes": 52819,
+   "sha256": "ed87d9e482ea736152286cb82da8a9ea5d66e64c792d3909ebd592105c6b22ce",
+   "thumbWidth": 1200,
+   "thumbHeight": 773,
+   "svg": "svg/comparison-podium-ranked-blocks-value-heights.svg",
+   "thumb": "thumbs/comparison-podium-ranked-blocks-value-heights.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-principle-preferred-avoided-example-fields",
@@ -5445,7 +5490,16 @@
     "chart"
    ],
    "description": "Three to five touching blocks with real thickness stand on a shared neutral stage as a podium: first place in the middle, second to its left, third to its right and further places outward. Each block's height is its value to scale from zero at the stage top, which carries the scale note, its front face carries a medallion with its derived rank, and its value, name and description stand above its top.",
-   "usageNote": "Use for three to five ranked entries measured in one unit: top sellers by revenue, regions by growth, vendors by evaluation score, teams by votes, products by adoption. Heights are the values to scale from zero, and ranks follow the values, with ties sharing a rank. Not for unranked options, values in different units, negative values, or an entry under 30% of the leader's value."
+   "usageNote": "Use for three to five ranked entries measured in one unit: top sellers by revenue, regions by growth, vendors by evaluation score, teams by votes, products by adoption. Heights are the values to scale from zero, and ranks follow the values, with ties sharing a rank. Not for unranked options, values in different units, negative values, or an entry under 30% of the leader's value.",
+   "width": 1166,
+   "height": 617,
+   "bytes": 76583,
+   "sha256": "ae7f325eab69c4d5cb7a1d5dc4b3f062dba3495dc748e55b1aa1bdbf21208e1e",
+   "thumbWidth": 1200,
+   "thumbHeight": 635,
+   "svg": "svg/comparison-winners-podium.svg",
+   "thumb": "thumbs/comparison-winners-podium.webp",
+   "reviewed": true
   },
   {
    "id": "comparison-zipper-joined-open-pairs",
@@ -6464,7 +6518,16 @@
     "chart"
    ],
    "description": "A revolving door seen from above at three quarters: a round plinth, two curved glass walls on curbs, four framed glass wings around a central post and a canopy disc. Each of the four compartments is one period, holding one cylinder token per unit that came in and one cube token per unit that went out, with floor arrows showing the turning order. Each period's label, net change and counts sit beside its compartment, and the canopy carries the derived net change for all four periods.",
-   "usageNote": "Use for four periods of things coming in and going out of one population: employee hires and leavers by quarter, customers won and churned, suppliers added and dropped, members joining and leaving by term. Tokens count supplied whole numbers at one value each. Not for more or fewer than four periods, flows between named stages, money balances or counts too large for twelve tokens a group."
+   "usageNote": "Use for four periods of things coming in and going out of one population: employee hires and leavers by quarter, customers won and churned, suppliers added and dropped, members joining and leaving by term. Tokens count supplied whole numbers at one value each. Not for more or fewer than four periods, flows between named stages, money balances or counts too large for twelve tokens a group.",
+   "width": 654,
+   "height": 605,
+   "bytes": 238928,
+   "sha256": "4da971019a7531694d1fb557bf741966fa9ba5fadd775d95765509605db3bcff",
+   "thumbWidth": 1200,
+   "thumbHeight": 1110,
+   "svg": "svg/cycle-revolving-door-period-inflow-outflow.svg",
+   "thumb": "thumbs/cycle-revolving-door-period-inflow-outflow.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-ring-icon-nodes-outer-labels",
@@ -7162,7 +7225,16 @@
     "chart"
    ],
    "description": "Read purchase, sale, collection and supplier payment on one day scale. Concentric tracks show inventory days, receivable days, supplier credit and the residual cash interval.",
-   "usageNote": "Supply the average inventory, receivable and payable durations in days for a common period. A negative residual means the business collects before paying suppliers."
+   "usageNote": "Supply the average inventory, receivable and payable durations in days for a common period. A negative residual means the business collects before paying suppliers.",
+   "width": 510,
+   "height": 407,
+   "bytes": 54558,
+   "sha256": "adfad75c37c43f59ab3d411a1ca6431b7abf488ebecd0c618d4c21ed8b65810e",
+   "thumbWidth": 1200,
+   "thumbHeight": 958,
+   "svg": "svg/finance-cash-conversion-clock.svg",
+   "thumb": "thumbs/finance-cash-conversion-clock.webp",
+   "reviewed": true
   },
   {
    "id": "finance-customer-whale-curve",
@@ -7172,7 +7244,16 @@
     "comparison"
    ],
    "description": "Read cumulative customer profit and the earnings given back by loss-making accounts. The account ledger and curve use the same profitability rank.",
-   "usageNote": "Supply signed customer profits for one reporting period on a common currency basis. Use this view when overall profit is positive and some customers lose money."
+   "usageNote": "Supply signed customer profits for one reporting period on a common currency basis. Use this view when overall profit is positive and some customers lose money.",
+   "width": 536,
+   "height": 356,
+   "bytes": 56530,
+   "sha256": "6acda9162f0a6e0ceebef852e2db73df17f2cfbfdfee6e37b9a0044dbde5013e",
+   "thumbWidth": 1200,
+   "thumbHeight": 797,
+   "svg": "svg/finance-customer-whale-curve.svg",
+   "thumb": "thumbs/finance-customer-whale-curve.webp",
+   "reviewed": true
   },
   {
    "id": "finance-debt-runoff-stair",
@@ -7182,7 +7263,16 @@
     "comparison"
    ],
    "description": "A projected staircase cuts each opening debt balance at the amount maturing in that period. Periods and exact payments sit below the corresponding steps.",
-   "usageNote": "Use to show when a fixed book of obligations comes due, such as refinancing notes, lease principal, or seller installments. Supply the complete maturity schedule in one unit with no new draws."
+   "usageNote": "Use to show when a fixed book of obligations comes due, such as refinancing notes, lease principal, or seller installments. Supply the complete maturity schedule in one unit with no new draws.",
+   "width": 796,
+   "height": 459,
+   "bytes": 88001,
+   "sha256": "a2c5feb3a5604daf8c86ff8502d72e45d0a13fd43e90dc154d28cab26d45a504",
+   "thumbWidth": 1200,
+   "thumbHeight": 692,
+   "svg": "svg/finance-debt-runoff-stair.svg",
+   "thumb": "thumbs/finance-debt-runoff-stair.webp",
+   "reviewed": true
   },
   {
    "id": "finance-dupont-factor-bridge",
@@ -7335,7 +7425,16 @@
     "framework"
    ],
    "description": "Sort bids by limit price and locate the offered quantity on the cumulative bid staircase. A companion book reports the quantity filled at the common clearing price.",
-   "usageNote": "Supply one oversubscribed sale with distinct limit prices and whole-unit bids. Highest-priced bids fill first, and all winners pay the last accepted price. Tied price levels must be aggregated into one bid."
+   "usageNote": "Supply one oversubscribed sale with distinct limit prices and whole-unit bids. Highest-priced bids fill first, and all winners pay the last accepted price. Tied price levels must be aggregated into one bid.",
+   "width": 640,
+   "height": 353,
+   "bytes": 53061,
+   "sha256": "39abc9ab992a96f3af6ff6a72f36cde79de95eca0a5b27f1017d1ca9e561c14a",
+   "thumbWidth": 1200,
+   "thumbHeight": 662,
+   "svg": "svg/finance-uniform-price-book.svg",
+   "thumb": "thumbs/finance-uniform-price-book.webp",
+   "reviewed": true
   },
   {
    "id": "fishbone-cell-blades",
@@ -7418,7 +7517,16 @@
     "process"
    ],
    "description": "A neutral strip runs left to right, as tall as the supplied total, with the source's name and total on its face. Four to eight streams leave it in order: each is a lane cut from the band's top or bottom edge along a quiet seam, folded out over a 45-degree crease so its colored underside shows, and carried on as an arrow exactly as wide as its value; the crease darkens where the strip turns and casts a contact shadow on the lane it left. The band's edges step inward by each width that leaves, so the band's width is always what is still in the flow, and the remainder runs on to its own head. Band and arrows are strips with thickness: lit tops along upward edges, shaded sides along rightward ones. Upward arrows take a ramp of the positive tone, downward ones run from the warning to the negative tone; each arrow's value and label sit at its tip, led by a key naming each side's class.",
-   "usageNote": "Use for one quantity splitting, in order, into two supplied classes of outflow with a possible remainder: a trial cohort converting or churning, a budget split into investments and running costs, revenue into costs and profit, energy into useful output and losses, a hiring funnel into offers and rejections. Widths are to scale on one total; every stream must be at least 5% of it and together they must not exceed it. Not for flows that merge, loop or pass through several stages, for unordered categories without a whole, or for signed changes to a running total (use a waterfall)."
+   "usageNote": "Use for one quantity splitting, in order, into two supplied classes of outflow with a possible remainder: a trial cohort converting or churning, a budget split into investments and running costs, revenue into costs and profit, energy into useful output and losses, a hiring funnel into offers and rejections. Widths are to scale on one total; every stream must be at least 5% of it and together they must not exceed it. Not for flows that merge, loop or pass through several stages, for unordered categories without a whole, or for signed changes to a running total (use a waterfall).",
+   "width": 670,
+   "height": 643,
+   "bytes": 88471,
+   "sha256": "584ace2a6e4254f231ffc6b686a19ec38033e99c229f2f394e30625f95dbaa3e",
+   "thumbWidth": 1200,
+   "thumbHeight": 1151,
+   "svg": "svg/flow-band-alternating-peel-arrows.svg",
+   "thumb": "thumbs/flow-band-alternating-peel-arrows.webp",
+   "reviewed": true
   },
   {
    "id": "flow-diverging-s-curve-branches",
@@ -7477,7 +7585,16 @@
     "process"
    ],
    "description": "A paved highway slab with real thickness, seen from above and in front, runs left to right as wide as the opening amount. Three to eight ramps join or leave it in order: each on-ramp arrives diagonally from the far side along a tangent curve and merges, so the far edge steps out by exactly its width; each off-ramp peels off the near edge along a curve, so the near edge steps in by exactly its width. Between junctions the road is as wide as the running total. Ramps are paved in their class's tone, separated from the highway by a paved gore with a blunt nose and a hatched painted wedge; edge lines run along every edge and a dashed lane line marks where each ramp's lanes join or leave. Each ramp's signed value and label sit beyond its cut end, led by a key naming each class; the opening total and its name sit before the road's start, the derived closing total after its end.",
-   "usageNote": "Use for one running quantity over a period with amounts joining and leaving it in order: a customer or subscriber base with sign-ups and churn, headcount with hires and leavers, inventory with receipts and shipments, a cash balance with inflows and outflows, members joining and lapsing. Widths are to scale on the largest running total; every ramp and running total must be at least 5% of it. Not for one total splitting into outcomes without anything joining (use a peel band or Sankey), for flows between several stages, or for signed changes plotted against a value axis (use a waterfall)."
+   "usageNote": "Use for one running quantity over a period with amounts joining and leaving it in order: a customer or subscriber base with sign-ups and churn, headcount with hires and leavers, inventory with receipts and shipments, a cash balance with inflows and outflows, members joining and lapsing. Widths are to scale on the largest running total; every ramp and running total must be at least 5% of it. Not for one total splitting into outcomes without anything joining (use a peel band or Sankey), for flows between several stages, or for signed changes plotted against a value axis (use a waterfall).",
+   "width": 906,
+   "height": 441,
+   "bytes": 146833,
+   "sha256": "db901d5b5c26187a94df6e9f40b72e2ae979d62884e504980e07dace0fd9461b",
+   "thumbWidth": 1200,
+   "thumbHeight": 584,
+   "svg": "svg/flow-highway-on-off-ramps.svg",
+   "thumb": "thumbs/flow-highway-on-off-ramps.webp",
+   "reviewed": true
   },
   {
    "id": "flow-nested-s-arrow-lanes",
@@ -7797,7 +7914,16 @@
     "chart"
    ],
    "description": "A ring of projected chairs, each with a seat, a back and four legs of real thickness, facing outward around a dashed walking loop. There is one chair per supplied slot and one solid token per named contender: the first contenders sit on the chairs, named beside their chair, and the surplus tokens stand on the loop between the chairs in a warning tone. A column beside the ring counts the slots, the contenders and the derived shortfall, and lists the names left standing.",
-   "usageNote": "Use when more named contenders compete for a fixed number of slots and the request says who gets one: candidates for open roles in a reorganisation, products for shelf space, projects for budget slots, teams for launch windows, vendors for a shortlist. Chair spacing around the ring shows order only. Not for quantities, partial allocations, rankings by score, or cases where every contender is placed."
+   "usageNote": "Use when more named contenders compete for a fixed number of slots and the request says who gets one: candidates for open roles in a reorganisation, products for shelf space, projects for budget slots, teams for launch windows, vendors for a shortlist. Chair spacing around the ring shows order only. Not for quantities, partial allocations, rankings by score, or cases where every contender is placed.",
+   "width": 842,
+   "height": 453,
+   "bytes": 215869,
+   "sha256": "16fe8d1e91befa655b0e10c2752b26a9b79a264af370593cf6fd2dcc2a1ee849",
+   "thumbWidth": 1200,
+   "thumbHeight": 646,
+   "svg": "svg/framework-chair-ring-slots-contenders.svg",
+   "thumb": "thumbs/framework-chair-ring-slots-contenders.webp",
+   "reviewed": true
   },
   {
    "id": "framework-claim-challenge-bridge",
@@ -8267,7 +8393,16 @@
     "chart"
    ],
    "description": "A schematic expectations curve across the five fixed hype-cycle stages, with quiet alternating stage bands named below it. 4–14 labeled entries, at most four per stage, sit on the curve inside their stage in supplied order, each label placed clear of the curve; optional time-to-plateau marker kinds are keyed underneath.",
-   "usageNote": "Suits adoption assessments of emerging technologies, product categories, management practices, marketing channels or consumer trends, where each entry is placed in a hype-cycle stage. Not for measured adoption data, dated timelines or rankings: positions are qualitative and the curve is schematic."
+   "usageNote": "Suits adoption assessments of emerging technologies, product categories, management practices, marketing channels or consumer trends, where each entry is placed in a hype-cycle stage. Not for measured adoption data, dated timelines or rankings: positions are qualitative and the curve is schematic.",
+   "width": 984,
+   "height": 635,
+   "bytes": 66301,
+   "sha256": "1fd540098b9a654c1cf9996363d99ef35a403c28487882d1f8b9fbf08a58b856",
+   "thumbWidth": 1200,
+   "thumbHeight": 774,
+   "svg": "svg/framework-hype-cycle-phase-bands-positioned-entries.svg",
+   "thumb": "thumbs/framework-hype-cycle-phase-bands-positioned-entries.webp",
+   "reviewed": true
   },
   {
    "id": "framework-industry-five-forces-boundary-fields",
@@ -8695,7 +8830,16 @@
     "chart"
    ],
    "description": "A pocket multitool lying on its side, its rounded body a solid with two scales around a steel core and a rivet at each end. Three to eight named tools, each drawn with its own blade shape, fan out of the body from the two pivots, one fan over the back and one over the front, each opened to an angle set by its adoption percentage: folded flush at 0%, upright at 50% and fully open at 100%. Open tools carry their label and percentage at the tip; folded and planned tools show a dashed tip on the body and are listed with a tip icon below.",
-   "usageNote": "Use for one offering made of several capabilities with a supplied adoption or usage percentage each: platform features by share of accounts using them, a consulting firm's service lines by share of clients buying them, a team's skills by share of members practising them. The opening angle encodes the supplied percentage exactly; tools absent a percentage are shown as planned. Not for amounts that add up to a whole, rankings without percentages, sequences or comparisons between offerings."
+   "usageNote": "Use for one offering made of several capabilities with a supplied adoption or usage percentage each: platform features by share of accounts using them, a consulting firm's service lines by share of clients buying them, a team's skills by share of members practising them. The opening angle encodes the supplied percentage exactly; tools absent a percentage are shown as planned. Not for amounts that add up to a whole, rankings without percentages, sequences or comparisons between offerings.",
+   "width": 840,
+   "height": 717,
+   "bytes": 168852,
+   "sha256": "4b568e4fbdacc9f1c7ca4dcd26389b85c70e3e2b5df37f082c8c8c552dc81eb4",
+   "thumbWidth": 1200,
+   "thumbHeight": 1024,
+   "svg": "svg/framework-multitool-blades-adoption-angles.svg",
+   "thumb": "thumbs/framework-multitool-blades-adoption-angles.webp",
+   "reviewed": true
   },
   {
    "id": "framework-opportunity-solution-branches-owned-assumption-tests",
