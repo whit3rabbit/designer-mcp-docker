@@ -6,13 +6,13 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 55
+   "baked": 57
   },
   {
    "id": "table",
    "title": "Table",
    "total": 16,
-   "baked": 11
+   "baked": 12
   },
   {
    "id": "pricing",
@@ -24,25 +24,25 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 36
+   "baked": 38
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 26
+   "baked": 27
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 36
+   "baked": 38
   },
   {
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 22
+   "baked": 24
   },
   {
    "id": "cycle",
@@ -96,7 +96,7 @@
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 22
+   "baked": 24
   },
   {
    "id": "swot",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 35
+   "baked": 37
   },
   {
    "id": "map",
@@ -150,7 +150,7 @@
    "id": "journey",
    "title": "Journey",
    "total": 16,
-   "baked": 4
+   "baked": 5
   },
   {
    "id": "anatomy",
@@ -166,7 +166,7 @@
   }
  ],
  "total": 1073,
- "baked": 369,
+ "baked": 377,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1387,7 +1387,16 @@
     "chart"
    ],
    "description": "Equal periods along a shared value axis from zero, with one stacked area per cohort that begins at its own starting period, oldest cohort at the base, so each new cohort adds a layer on top and the staggered edge shows when it arrived. Exact derived period totals sit above the stack, and every cohort is named at the right edge with its latest exact amount.",
-   "usageNote": "Use to show how groups acquired at different times keep contributing to one additive total: revenue by customer cohort, active users by signup year, donations by donor cohort, or orders by first-purchase quarter. Each cohort supplies an amount for its starting period and every later one, all in one unit. Not for retention shares (use a cohort triangle), for series that all span every period (use a stacked area or stacked columns), or for values that do not add up."
+   "usageNote": "Use to show how groups acquired at different times keep contributing to one additive total: revenue by customer cohort, active users by signup year, donations by donor cohort, or orders by first-purchase quarter. Each cohort supplies an amount for its starting period and every later one, all in one unit. Not for retention shares (use a cohort triangle), for series that all span every period (use a stacked area or stacked columns), or for values that do not add up.",
+   "width": 835,
+   "height": 550,
+   "bytes": 57319,
+   "sha256": "01d54bccf8f89908967cddebf6e874ecb2d2028561e23ea5ddc24eb66a8cce80",
+   "thumbWidth": 1200,
+   "thumbHeight": 790,
+   "svg": "svg/chart-cohort-layer-cake-staggered-stacked-areas-end-labels.svg",
+   "thumb": "thumbs/chart-cohort-layer-cake-staggered-stacked-areas-end-labels.webp",
+   "reviewed": true
   },
   {
    "id": "chart-cohort-retention-terrain",
@@ -1396,7 +1405,16 @@
     "chart"
    ],
    "description": "A projected stepped plinth holds one terrace per cohort, the first cohort at the front and each later one a row further back. Each terrace is a run of touching columns, one per period the cohort has reached, each as tall as the derived share of its starting members still retained, with the rounded share on its top. Unreached periods leave the plinth out, so the terrain forms the cohort triangle. Cohort names and starting counts stand in a staircase beside the 100% ridge; an optional focus period is drawn in the accent across every cohort, with its first and last shares summarized in the empty corner.",
-   "usageNote": "Suits retention of groups that started together, read as a landscape: customers by signup month, employees by hiring class, buyers by first-order week, students by intake year. Takes whole-number starting and retained counts, oldest cohort first, each observing no more periods than the one before. Not for percentages without counts, revenue retention above 100%, or cohorts whose retention differs so sharply that a cohort in front would hide the one behind; use the cohort heatmap for those."
+   "usageNote": "Suits retention of groups that started together, read as a landscape: customers by signup month, employees by hiring class, buyers by first-order week, students by intake year. Takes whole-number starting and retained counts, oldest cohort first, each observing no more periods than the one before. Not for percentages without counts, revenue retention above 100%, or cohorts whose retention differs so sharply that a cohort in front would hide the one behind; use the cohort heatmap for those.",
+   "width": 706,
+   "height": 573,
+   "bytes": 89113,
+   "sha256": "40b0c70283a65b39e7c0844e05d48c8598cff326461809a01d2834c4c3921aab",
+   "thumbWidth": 1200,
+   "thumbHeight": 974,
+   "svg": "svg/chart-cohort-retention-terrain.svg",
+   "thumb": "thumbs/chart-cohort-retention-terrain.webp",
+   "reviewed": true
   },
   {
    "id": "chart-coil-springs-load-compression",
@@ -7151,7 +7169,16 @@
     "process"
    ],
    "description": "A horizontal expanding 3D perspective cone sliced by 4–6 extruded elliptical cross-section discs along a dashed optical axis, wrapped in a translucent shaded frustum envelope. Optional numeric values scale each disc's cross-sectional area proportionally. Left origin and right outcome cards anchor the axis while alternating above/below callout cards with icon badges link to each disc's rim.",
-   "usageNote": "Suits progressive expansion, compounding growth, reach amplification, or staged rollout models of 4–6 stages moving from a starting premise to a full-scale outcome: revenue expansion, market reach, platform adoption, capability scaling, or multi-stage audience growth. When numeric values are supplied, disc areas are proportional to value; otherwise expansion is schematic. Not for shrinking attrition funnels or unordered comparisons."
+   "usageNote": "Suits progressive expansion, compounding growth, reach amplification, or staged rollout models of 4–6 stages moving from a starting premise to a full-scale outcome: revenue expansion, market reach, platform adoption, capability scaling, or multi-stage audience growth. When numeric values are supplied, disc areas are proportional to value; otherwise expansion is schematic. Not for shrinking attrition funnels or unordered comparisons.",
+   "width": 1084,
+   "height": 667,
+   "bytes": 69873,
+   "sha256": "bad0229dd9ba2a4e9c7ae50b6d09b11b4354232518aabc1a5e66843c36ef2c8d",
+   "thumbWidth": 1200,
+   "thumbHeight": 738,
+   "svg": "svg/funnel-horizontal-cone-discs.svg",
+   "thumb": "thumbs/funnel-horizontal-cone-discs.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-horizontal-solid-taper-count-section-datums",
@@ -7244,7 +7271,16 @@
     "process"
    ],
    "description": "A schematic taper of three or four ordered stages, each aligned with its objective; an inset seam at every adjacent boundary pairs the question asked there with the requirement for advancing to the next stage.",
-   "usageNote": "For staged decisions with explicit gates between adjacent stages: buyer journeys, hiring pipelines, grant or admissions review, product idea screening, vendor selection. Each boundary owns one supplied question and one proposed requirement to advance. Shows proposed requirements, never inferred approval, readiness, completion, conversion rates or evidence. Shape is schematic, not quantitative. Not for population funnels drawn to scale, branching processes or more than four stages."
+   "usageNote": "For staged decisions with explicit gates between adjacent stages: buyer journeys, hiring pipelines, grant or admissions review, product idea screening, vendor selection. Each boundary owns one supplied question and one proposed requirement to advance. Shows proposed requirements, never inferred approval, readiness, completion, conversion rates or evidence. Shape is schematic, not quantitative. Not for population funnels drawn to scale, branching processes or more than four stages.",
+   "width": 730,
+   "height": 525,
+   "bytes": 54004,
+   "sha256": "70d33d190320420978f4550038c883f59f6e19e29dea4425c42f853567863731",
+   "thumbWidth": 1200,
+   "thumbHeight": 863,
+   "svg": "svg/funnel-inset-question-requirement-checkpoints.svg",
+   "thumb": "thumbs/funnel-inset-question-requirement-checkpoints.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-isometric-conical-frustum-tiers-stage-callouts",
@@ -9590,7 +9626,16 @@
     "comparison"
    ],
    "description": "Each scenario has its own zero-regret baseline at the cheapest supplied option. Projected heights show extra cost and the top rail compares each option’s worst case.",
-   "usageNote": "Use for a closed comparison of three options under three scenarios on one cost basis. Every option–scenario pair needs a supplied cost."
+   "usageNote": "Use for a closed comparison of three options under three scenarios on one cost basis. Every option–scenario pair needs a supplied cost.",
+   "width": 628,
+   "height": 699,
+   "bytes": 85940,
+   "sha256": "66ac6a8e980662ee9b89d0f2cb267ca4c2cdade414b3ff4e580dd7103e980513",
+   "thumbWidth": 1200,
+   "thumbHeight": 1335,
+   "svg": "svg/matrix-scenario-regret-relief.svg",
+   "thumb": "thumbs/matrix-scenario-regret-relief.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-supplier-reassignment-chain",
@@ -9600,7 +9645,16 @@
     "comparison"
    ],
    "description": "A supplied assignment is drawn inside its eligibility matrix. After one supplier is lost, a stepped chain follows each displaced assignment to a feasible replacement.",
-   "usageNote": "Use for one-to-one coverage of product families, specialist roles or partner responsibilities. Each supplier has capacity for one task, and edges are explicit eligibility only."
+   "usageNote": "Use for one-to-one coverage of product families, specialist roles or partner responsibilities. Each supplier has capacity for one task, and edges are explicit eligibility only.",
+   "width": 818,
+   "height": 557,
+   "bytes": 56363,
+   "sha256": "abdd399437a4f5874cfcc05eb4e20f505cb6a33dd31b306e90f79816980f103f",
+   "thumbWidth": 1200,
+   "thumbHeight": 817,
+   "svg": "svg/matrix-supplier-reassignment-chain.svg",
+   "thumb": "thumbs/matrix-supplier-reassignment-chain.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-tilted-plane-categorical-placements",
@@ -13579,7 +13633,16 @@
     "roadmap"
    ],
    "description": "A square post in projected depth, lit on three faces and capped, with one square sleeve block per milestone threaded on it from the earliest at the bottom to the latest at the top. Each sleeve is a real box wider than the post, its date laid into its front face, with bare post showing in the gaps between sleeves. A dashed leader leaves each sleeve's side face for a measured callout card holding the milestone's title and description; the cards alternate between two columns so the composition stays compact.",
-   "usageNote": "Use for three to seven dated milestones that build on each other: a company history from founding to expansion, a product roadmap by release, a programme's phases, a career or funding history. Equal sleeves and gaps show order only, never duration or elapsed time. Not for proportional date axes, overlapping periods, parallel workstreams or undated steps."
+   "usageNote": "Use for three to seven dated milestones that build on each other: a company history from founding to expansion, a product roadmap by release, a programme's phases, a career or funding history. Equal sleeves and gaps show order only, never duration or elapsed time. Not for proportional date axes, overlapping periods, parallel workstreams or undated steps.",
+   "width": 748,
+   "height": 633,
+   "bytes": 91377,
+   "sha256": "8c5d7aa27d2defe82aeed116c5669acce66e37df322b98daa50d73a634a88558",
+   "thumbWidth": 1200,
+   "thumbHeight": 1015,
+   "svg": "svg/timeline-threaded-pillar-sleeves.svg",
+   "thumb": "thumbs/timeline-threaded-pillar-sleeves.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-two-track-agenda-shared-session-bridges",
@@ -13589,7 +13652,16 @@
     "table"
    ],
    "description": "Two named schedule columns share one exact minute ruler. Parallel sessions occupy their own track, while a shared session spans both columns once at its actual time and duration.",
-   "usageNote": "Conference tracks, parallel training workshops or a two-team rehearsal. Heights preserve same-day minutes, empty times stay empty, and shared sessions occupy both tracks. Not inferred attendance or overlapping sessions within a track."
+   "usageNote": "Conference tracks, parallel training workshops or a two-team rehearsal. Heights preserve same-day minutes, empty times stay empty, and shared sessions occupy both tracks. Not inferred attendance or overlapping sessions within a track.",
+   "width": 593,
+   "height": 745,
+   "bytes": 54116,
+   "sha256": "9b65a7c43a74005c74e4170a7c9b780620915b9112a47390fff26bd3708c6cdc",
+   "thumbWidth": 1200,
+   "thumbHeight": 1508,
+   "svg": "svg/timeline-two-track-agenda-shared-session-bridges.svg",
+   "thumb": "thumbs/timeline-two-track-agenda-shared-session-bridges.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-vertical-center-rail-icon-cards",

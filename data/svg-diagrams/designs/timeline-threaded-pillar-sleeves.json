@@ -1,0 +1,37 @@
+{
+ "id": "timeline-threaded-pillar-sleeves",
+ "title": "Timeline · vertical projected post · dated sleeve blocks threaded bottom to top · dashed leaders to alternating callout columns",
+ "description": "A square post in projected depth, lit on three faces and capped, with one square sleeve block per milestone threaded on it from the earliest at the bottom to the latest at the top. Each sleeve is a real box wider than the post, its date laid into its front face, with bare post showing in the gaps between sleeves. A dashed leader leaves each sleeve's side face for a measured callout card holding the milestone's title and description; the cards alternate between two columns so the composition stays compact.",
+ "usageNote": "Use for three to seven dated milestones that build on each other: a company history from founding to expansion, a product roadmap by release, a programme's phases, a career or funding history. Equal sleeves and gaps show order only, never duration or elapsed time. Not for proportional date axes, overlapping periods, parallel workstreams or undated steps.",
+ "categories": [
+  "timeline",
+  "roadmap"
+ ],
+ "width": 748,
+ "height": 633,
+ "bytes": 91377,
+ "sha256": "8c5d7aa27d2defe82aeed116c5669acce66e37df322b98daa50d73a634a88558",
+ "thumbWidth": 1200,
+ "thumbHeight": 1015,
+ "upstream": {
+  "sha256": "2aee9f8f98a2f294ac1f83969d15b558da35ab2e714bc59e3503d1d12bb5a61d",
+  "bytes": 60869,
+  "renderedAt": "2026-12-13T01:13:33.138Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:19:56.618Z",
+  "summary": "Rebalanced the Company founded caption so no line ends in a single orphaned word; greys moved onto the zinc ramp automatically and the blue scale, all labels and layout were already sound.",
+  "changes": {
+   "textLines": 2,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 294999,
+   "docxBytes": 239723,
+   "at": "2026-12-13T15:18:37.433Z"
+  }
+ }
+}

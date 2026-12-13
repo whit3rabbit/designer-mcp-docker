@@ -1,0 +1,36 @@
+{
+ "id": "chart-cohort-retention-terrain",
+ "title": "Cohort retention · projected staircase terrain · one terrace of touching columns per cohort · column height is the retained share · optional focus period",
+ "description": "A projected stepped plinth holds one terrace per cohort, the first cohort at the front and each later one a row further back. Each terrace is a run of touching columns, one per period the cohort has reached, each as tall as the derived share of its starting members still retained, with the rounded share on its top. Unreached periods leave the plinth out, so the terrain forms the cohort triangle. Cohort names and starting counts stand in a staircase beside the 100% ridge; an optional focus period is drawn in the accent across every cohort, with its first and last shares summarized in the empty corner.",
+ "usageNote": "Suits retention of groups that started together, read as a landscape: customers by signup month, employees by hiring class, buyers by first-order week, students by intake year. Takes whole-number starting and retained counts, oldest cohort first, each observing no more periods than the one before. Not for percentages without counts, revenue retention above 100%, or cohorts whose retention differs so sharply that a cohort in front would hide the one behind; use the cohort heatmap for those.",
+ "categories": [
+  "chart"
+ ],
+ "width": 706,
+ "height": 573,
+ "bytes": 89113,
+ "sha256": "40b0c70283a65b39e7c0844e05d48c8598cff326461809a01d2834c4c3921aab",
+ "thumbWidth": 1200,
+ "thumbHeight": 974,
+ "upstream": {
+  "sha256": "b2bb0666ce761740d8b7aa7deb74c2585c9a4e42f79f2dca7a95f4cb8763b2ea",
+  "bytes": 60398,
+  "renderedAt": "2026-12-13T00:42:32.253Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:19:51.533Z",
+  "summary": "Subtitle now opens with Example, caption rewrapped into two balanced lines, and the near-miss accent fill #245cd6 moved to the accent-family step #1d4ed8",
+  "changes": {
+   "textLines": 3,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 316574,
+   "docxBytes": 256290,
+   "at": "2026-12-13T15:17:36.072Z"
+  }
+ }
+}
