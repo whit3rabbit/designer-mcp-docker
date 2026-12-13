@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 108
+   "baked": 111
   },
   {
    "id": "table",
@@ -30,13 +30,13 @@
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 34
+   "baked": 35
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 90
+   "baked": 92
   },
   {
    "id": "funnel",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 85
+   "baked": 88
   },
   {
    "id": "map",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 86
+   "baked": 89
   }
  ],
  "total": 1073,
- "baked": 553,
+ "baked": 561,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -2303,7 +2303,16 @@
     "comparison"
    ],
    "description": "Two to five identical hourglasses stand in a row, glass bulbs of revolution between solid caps, one per named item. Each glass holds that item's own total as sand: the volume resting in the upper bulb is the derived remaining amount and the poured pile in the lower bulb is the amount used, each solved against the curved bulb, with a thin stream falling while any remains. Under each glass sit its name, a keyed remaining and used amount with their shares, and an optional short note.",
-   "usageNote": "Suits comparing how far several finite allowances have run down: budget burn across teams, months left on several contracts, runway across products, leave or credit quotas by person. Each item needs a total and an amount used in one common unit, used not above the total. Every glass is filled to its own total, so sizes compare shares, not totals. Not for one allowance split by category, targets that can be exceeded, or change over time: use a single strata hourglass, a bullet chart or a burn-down line."
+   "usageNote": "Suits comparing how far several finite allowances have run down: budget burn across teams, months left on several contracts, runway across products, leave or credit quotas by person. Each item needs a total and an amount used in one common unit, used not above the total. Every glass is filled to its own total, so sizes compare shares, not totals. Not for one allowance split by category, targets that can be exceeded, or change over time: use a single strata hourglass, a bullet chart or a burn-down line.",
+   "width": 884,
+   "height": 579,
+   "bytes": 209346,
+   "sha256": "b7ade8ab41277ee31373fe975508181e904930f213346bd36b5e2f703bb3445a",
+   "thumbWidth": 1200,
+   "thumbHeight": 786,
+   "svg": "svg/chart-hourglass-row-remaining-volume-compare.svg",
+   "thumb": "thumbs/chart-hourglass-row-remaining-volume-compare.webp",
+   "reviewed": true
   },
   {
    "id": "chart-hourly-headcount-glass-levels",
@@ -2352,7 +2361,16 @@
     "comparison"
    ],
    "description": "A date-aligned comparison extends the comparator at the mean pre-change gap. The observed post-change difference is drawn as an area and reconciled in a signed strip.",
-   "usageNote": "Use for product, workflow, or service changes with one observed group and one contemporaneous comparator. The extension is a supplied parallel-change scenario and the result is a descriptive difference."
+   "usageNote": "Use for product, workflow, or service changes with one observed group and one contemporaneous comparator. The extension is a supplied parallel-change scenario and the result is a descriptive difference.",
+   "width": 686,
+   "height": 671,
+   "bytes": 56444,
+   "sha256": "23e9855a3ac9bb2a4aa6155ed358533fc3ef4445d6f96957eb79174d00ce7a24",
+   "thumbWidth": 1200,
+   "thumbHeight": 1174,
+   "svg": "svg/chart-intervention-comparator-gap.svg",
+   "thumb": "thumbs/chart-intervention-comparator-gap.webp",
+   "reviewed": true
   },
   {
    "id": "chart-inventory-sawtooth-solid",
@@ -2382,7 +2400,16 @@
     "comparison"
    ],
    "description": "Each item's quoted and billed footprints share an origin. Their overlapping, removed and added areas show how changes in quantity and unit price reconcile to the net invoice variance.",
-   "usageNote": "Use for two or three matched order lines on a common unit and price basis. Amounts are drawn before any separate taxes, fees or credits."
+   "usageNote": "Use for two or three matched order lines on a common unit and price basis. Amounts are drawn before any separate taxes, fees or credits.",
+   "width": 642,
+   "height": 519,
+   "bytes": 59493,
+   "sha256": "fdc0ae2dbe15359fe8faebd51a14c9469dd8a132b198326f2e5fc611f6022085",
+   "thumbWidth": 1200,
+   "thumbHeight": 970,
+   "svg": "svg/chart-invoice-variance-area-cuts.svg",
+   "thumb": "thumbs/chart-invoice-variance-area-cuts.webp",
+   "reviewed": true
   },
   {
    "id": "chart-isometric-area-ribbons-depth-lanes-end-values",
@@ -7412,7 +7439,16 @@
     "framework"
    ],
    "description": "Equally positioned named peers retain exact directed links with clear on-link keys and a complete relationship ledger.",
-   "usageNote": "For partnership maps, stakeholder relations or cross-functional dependencies. A fixed circular reading pattern makes peers and sparse relations visible without a central hub, hierarchy or rank; line crossings are not additional nodes."
+   "usageNote": "For partnership maps, stakeholder relations or cross-functional dependencies. A fixed circular reading pattern makes peers and sparse relations visible without a central hub, hierarchy or rank; line crossings are not additional nodes.",
+   "width": 795,
+   "height": 604,
+   "bytes": 52435,
+   "sha256": "195d88c10d5e3b28b8c19ba34f6b122124bf87fa551555c3909c03aa96b5da03",
+   "thumbWidth": 1200,
+   "thumbHeight": 912,
+   "svg": "svg/framework-peer-ring-labeled-relations.svg",
+   "thumb": "thumbs/framework-peer-ring-labeled-relations.webp",
+   "reviewed": true
   },
   {
    "id": "framework-pendulum-arc-position-history",
@@ -7441,7 +7477,16 @@
     "framework"
    ],
    "description": "Six fixed external-analysis domains form one fitted hexagonal frame around a shared subject; each domain keeps its supplied findings or explicit unknown state.",
-   "usageNote": "Market entry, workforce planning and community programme context. PESTLE external analysis only; domain geometry conveys neither strength nor proof of influence."
+   "usageNote": "Market entry, workforce planning and community programme context. PESTLE external analysis only; domain geometry conveys neither strength nor proof of influence.",
+   "width": 758,
+   "height": 829,
+   "bytes": 57292,
+   "sha256": "fbab2dfbc915c1d6525b4c9daa6dfd27a60a6ae261b86e772b7dd523ccccdafe",
+   "thumbWidth": 1200,
+   "thumbHeight": 1313,
+   "svg": "svg/framework-pestle-six-external-analysis-fields.svg",
+   "thumb": "thumbs/framework-pestle-six-external-analysis-fields.webp",
+   "reviewed": true
   },
   {
    "id": "framework-petal-lobes-owned-note-fields",
@@ -7459,7 +7504,16 @@
     "framework"
    ],
    "description": "One gabled goal spans two to five parallel icon pillars with neutral bullet points, all standing on a common foundation. Measured equal columns preserve supplied order; the architectural shape is schematic.",
-   "usageNote": "Use for one overarching goal, vision, or mission held up by two to five parallel pillars (priorities, principles, capabilities, workstreams) on a shared foundation of values or enablers. Not for steps in order, timelines, hierarchies of levels, comparisons, or cycles."
+   "usageNote": "Use for one overarching goal, vision, or mission held up by two to five parallel pillars (priorities, principles, capabilities, workstreams) on a shared foundation of values or enablers. Not for steps in order, timelines, hierarchies of levels, comparisons, or cycles.",
+   "width": 932,
+   "height": 501,
+   "bytes": 55372,
+   "sha256": "317ec17f5be5f1d03fd08e6d72285e5565417ffa8d47e5bfeaf95dc537cc087d",
+   "thumbWidth": 1200,
+   "thumbHeight": 645,
+   "svg": "svg/framework-pillars-roof-foundation-icon-points.svg",
+   "thumb": "thumbs/framework-pillars-roof-foundation-icon-points.webp",
+   "reviewed": true
   },
   {
    "id": "framework-pillars-segmented-semicircle",
@@ -12059,7 +12113,16 @@
     "roadmap"
    ],
    "description": "Two ribbon strands wound around one vertical axis, each named at its top end, turning edge-on at the sides and crossing over and under each other at the center, the strand in front occluding the one behind. Between the strands, rungs run through the depth, blending from one strand's color to the other's, each carrying a step's icon; a leader runs from the helix to the step's number, title and description, alternately left and right.",
-   "usageNote": "Use for four, six or eight ordered steps that two sides own together: business and technology delivery, people and process change, plan and execution, sales and product launches, research and engineering. Steps run top to bottom; the twist and the side a strand is on carry no meaning. Not for steps owned by one side only, cycles, branching flows, quantities or dated timelines."
+   "usageNote": "Use for four, six or eight ordered steps that two sides own together: business and technology delivery, people and process change, plan and execution, sales and product launches, research and engineering. Steps run top to bottom; the twist and the side a strand is on carry no meaning. Not for steps owned by one side only, cycles, branching flows, quantities or dated timelines.",
+   "width": 850,
+   "height": 681,
+   "bytes": 85272,
+   "sha256": "b8f6b3401fa922b780ad04c91bb6c424576f1b798b28c23667a808b8f71162e5",
+   "thumbWidth": 1200,
+   "thumbHeight": 961,
+   "svg": "svg/process-double-helix-rungs.svg",
+   "thumb": "thumbs/process-double-helix-rungs.webp",
+   "reviewed": true
   },
   {
    "id": "process-extruded-converging-arrows",
@@ -12216,7 +12279,16 @@
     "process"
    ],
    "description": "Three to five thick rounded inverted-V chevron arches cascade horizontally along a shared baseline, each overlapping the previous arch's descending leg with clipped directional cast-shadow creases. Bold two-digit stage numerals sit centered in each rounded peak beneath an aligned accent-colored heading and concise description column.",
-   "usageNote": "Use for a three-to-five-stage sequential process where stages build on and overlap one another along a common foundation: enterprise customer onboarding, regulatory approval phases, quarterly capital planning, or manufacturing quality progression. Arch spans are equal and schematic; not for measured durations, volumes, timelines, or branching decision flows."
+   "usageNote": "Use for a three-to-five-stage sequential process where stages build on and overlap one another along a common foundation: enterprise customer onboarding, regulatory approval phases, quarterly capital planning, or manufacturing quality progression. Arch spans are equal and schematic; not for measured durations, volumes, timelines, or branching decision flows.",
+   "width": 1022,
+   "height": 523,
+   "bytes": 59310,
+   "sha256": "495eed952926947899cebe882e51483ecec842887139384dbd493a744af1b093",
+   "thumbWidth": 1200,
+   "thumbHeight": 614,
+   "svg": "svg/process-interlaced-chevron-frames.svg",
+   "thumb": "thumbs/process-interlaced-chevron-frames.webp",
+   "reviewed": true
   },
   {
    "id": "process-interlinked-chain-capsules",

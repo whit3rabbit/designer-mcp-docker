@@ -1,0 +1,37 @@
+{
+ "id": "process-double-helix-rungs",
+ "title": "Process · double helix of two named twisting ribbons · over/under crossings · shaded rungs holding one step each · numbered labels on alternating sides",
+ "description": "Two ribbon strands wound around one vertical axis, each named at its top end, turning edge-on at the sides and crossing over and under each other at the center, the strand in front occluding the one behind. Between the strands, rungs run through the depth, blending from one strand's color to the other's, each carrying a step's icon; a leader runs from the helix to the step's number, title and description, alternately left and right.",
+ "usageNote": "Use for four, six or eight ordered steps that two sides own together: business and technology delivery, people and process change, plan and execution, sales and product launches, research and engineering. Steps run top to bottom; the twist and the side a strand is on carry no meaning. Not for steps owned by one side only, cycles, branching flows, quantities or dated timelines.",
+ "categories": [
+  "process",
+  "roadmap"
+ ],
+ "width": 850,
+ "height": 681,
+ "bytes": 85272,
+ "sha256": "b8f6b3401fa922b780ad04c91bb6c424576f1b798b28c23667a808b8f71162e5",
+ "thumbWidth": 1200,
+ "thumbHeight": 961,
+ "upstream": {
+  "sha256": "bc9038d7980d02bfc7d500605e5d9637069cf4e691353160cef476007b346fce",
+  "bytes": 54291,
+  "renderedAt": "2026-12-13T01:05:22.686Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:29:01.626Z",
+  "summary": "Reworded step 01 to Agree on a target cycle time and the customer promise for every claim type; greys moved to the zinc ramp automatically, audit stayed clean.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 472259,
+   "docxBytes": 405097,
+   "at": "2026-12-13T16:27:50.845Z"
+  }
+ }
+}

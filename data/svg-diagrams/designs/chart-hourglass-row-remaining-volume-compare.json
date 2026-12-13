@@ -1,0 +1,37 @@
+{
+ "id": "chart-hourglass-row-remaining-volume-compare",
+ "title": "Hourglass row · identical glass hourglasses side by side · sand volume above and below to scale · name, remaining, used and note under each",
+ "description": "Two to five identical hourglasses stand in a row, glass bulbs of revolution between solid caps, one per named item. Each glass holds that item's own total as sand: the volume resting in the upper bulb is the derived remaining amount and the poured pile in the lower bulb is the amount used, each solved against the curved bulb, with a thin stream falling while any remains. Under each glass sit its name, a keyed remaining and used amount with their shares, and an optional short note.",
+ "usageNote": "Suits comparing how far several finite allowances have run down: budget burn across teams, months left on several contracts, runway across products, leave or credit quotas by person. Each item needs a total and an amount used in one common unit, used not above the total. Every glass is filled to its own total, so sizes compare shares, not totals. Not for one allowance split by category, targets that can be exceeded, or change over time: use a single strata hourglass, a bullet chart or a burn-down line.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 884,
+ "height": 579,
+ "bytes": 209346,
+ "sha256": "b7ade8ab41277ee31373fe975508181e904930f213346bd36b5e2f703bb3445a",
+ "thumbWidth": 1200,
+ "thumbHeight": 786,
+ "upstream": {
+  "sha256": "bdcb2e353a850dbda8ebfcd44e481289e9e9b5a879cee1e708fb22cebe7603d2",
+  "bytes": 179918,
+  "renderedAt": "2026-12-13T00:43:33.682Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:07:17.847Z",
+  "summary": "Subtitle now leads with Example, the Data note rewrapped to a balanced two lines, near-miss blue #245cd6 moved to accent #1d4ed8 alongside the automatic zinc grey moves",
+  "changes": {
+   "textLines": 3,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 293493,
+   "docxBytes": 233237,
+   "at": "2026-12-13T21:05:47.175Z"
+  }
+ }
+}
