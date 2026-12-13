@@ -30,19 +30,19 @@
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 54
+   "baked": 55
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 220
+   "baked": 221
   },
   {
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 40
+   "baked": 42
   },
   {
    "id": "cycle",
@@ -72,7 +72,7 @@
    "id": "tree",
    "title": "Tree",
    "total": 34,
-   "baked": 33
+   "baked": 34
   },
   {
    "id": "mind-map",
@@ -90,7 +90,7 @@
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 49
+   "baked": 51
   },
   {
    "id": "matrix",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 276
+   "baked": 284
   },
   {
    "id": "map",
@@ -150,7 +150,7 @@
    "id": "journey",
    "title": "Journey",
    "total": 16,
-   "baked": 14
+   "baked": 15
   },
   {
    "id": "anatomy",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 235
+   "baked": 237
   }
  ],
  "total": 1073,
- "baked": 974,
+ "baked": 982,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -9061,7 +9061,16 @@
     "chart"
    ],
    "description": "A closed plot on a solid ground slab, fenced by four to eight sections between corner posts. Every picket is one required item at one shared pitch, so each section is as long as its required count; each missing item is a gap in the section with its picket lying fallen on the ground beside it, the rails still running across. Each section is labelled outside the fence with its name and its in-place and missing counts, and a key gives the totals.",
-   "usageNote": "Use for coverage around a whole perimeter, counted per domain: security controls by domain, compliance requirements by framework area, audit findings closed by function, safety checks by site zone, policy coverage by region. Counts are exact; where the gaps fall within a section is spread evenly for the picture only, and the plot's shape follows from the section lengths. Not for scores, percentages without counts, time sequences, or more than eight sections."
+   "usageNote": "Use for coverage around a whole perimeter, counted per domain: security controls by domain, compliance requirements by framework area, audit findings closed by function, safety checks by site zone, policy coverage by region. Counts are exact; where the gaps fall within a section is spread evenly for the picture only, and the plot's shape follows from the section lengths. Not for scores, percentages without counts, time sequences, or more than eight sections.",
+   "width": 940,
+   "height": 587,
+   "bytes": 201405,
+   "sha256": "88a1761f660dd39f9b7323ea406cbb50f78bb256e4034f587061517835d83c7c",
+   "thumbWidth": 1200,
+   "thumbHeight": 749,
+   "svg": "svg/framework-perimeter-fence-missing-pickets.svg",
+   "thumb": "thumbs/framework-perimeter-fence-missing-pickets.webp",
+   "reviewed": true
   },
   {
    "id": "framework-pestle-six-external-analysis-fields",
@@ -9548,7 +9557,16 @@
     "chart"
    ],
    "description": "A heavy projected slab naming the subject hangs from an I-beam by three to eight round threads, one per support in the supplied order. Each thread is as wide as its support's share of the total; lost supports hang as snapped threads with frayed ends, supports at risk shed loose strands, and the slab tilts schematically toward the side its lost threads leave weaker. Columns above the beam give each support's name, amount, share and status, and mark the largest remaining support as the concentration risk.",
-   "usageNote": "Use for one subject that depends on a few named sources with amounts: revenue by customer, spend by single-source supplier, deals by key salesperson, traffic by acquisition channel, funding by donor. Widths are to scale; the tilt is schematic and depends on the supplied order. Not for more than eight sources, sources without amounts, flows between stages or trends over time."
+   "usageNote": "Use for one subject that depends on a few named sources with amounts: revenue by customer, spend by single-source supplier, deals by key salesperson, traffic by acquisition channel, funding by donor. Widths are to scale; the tilt is schematic and depends on the supplied order. Not for more than eight sources, sources without amounts, flows between stages or trends over time.",
+   "width": 924,
+   "height": 609,
+   "bytes": 193365,
+   "sha256": "577f91edfcb761bfcba1c847e925bc6a66a3ae3a3ed9dc38812576c48393ba53",
+   "thumbWidth": 1200,
+   "thumbHeight": 791,
+   "svg": "svg/framework-suspended-slab-thread-dependency.svg",
+   "thumb": "thumbs/framework-suspended-slab-thread-dependency.webp",
+   "reviewed": true
   },
   {
    "id": "framework-swiss-cheese-defence-slices-aligned-path",
@@ -10003,7 +10021,16 @@
     "chart"
    ],
    "description": "A vertical glass funnel with a lit rim narrows to a spout; three to five stacked bands inside it hold exactly one shaded dot per counted unit, packed in staggered rows that narrow with the walls, and a glass sieve plate separates each band from the next. From every plate an outlet runs to a glass bin beside the funnel that holds exactly the units lost between stages, stacked from its floor in the color of the stage they left. Stage names, counts and derived conversion from the previous stage sit left of the funnel; each bin layer's derived loss, the bin heading and the derived total sit beside and under the bin, with a note stating what one dot stands for.",
-   "usageNote": "Use for three to five stages of one cohort with supplied, non-increasing whole counts, where both what passes and what drops out should stay countable: a sales lead funnel, job applicants through hiring rounds, grant or proposal review, sign-ups through onboarding. One dot stands for a supplied number of units that divides every count, with 1 to 60 dots per stage. The funnel's taper is schematic; the dots carry the counts. Not for counts that grow, stages without counts, fractional amounts or very large volumes that no whole dot value divides."
+   "usageNote": "Use for three to five stages of one cohort with supplied, non-increasing whole counts, where both what passes and what drops out should stay countable: a sales lead funnel, job applicants through hiring rounds, grant or proposal review, sign-ups through onboarding. One dot stands for a supplied number of units that divides every count, with 1 to 60 dots per stage. The funnel's taper is schematic; the dots carry the counts. Not for counts that grow, stages without counts, fractional amounts or very large volumes that no whole dot value divides.",
+   "width": 756,
+   "height": 587,
+   "bytes": 110096,
+   "sha256": "9e5dc26222c63f8163d437b9f51e8d05af17ea7a427ecad7322e93493a736497",
+   "thumbWidth": 1200,
+   "thumbHeight": 932,
+   "svg": "svg/funnel-glass-sieve-units-reject-bin.svg",
+   "thumb": "thumbs/funnel-glass-sieve-units-reject-bin.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-helical-ribbon-coil",
@@ -10457,7 +10484,16 @@
     "process"
    ],
    "description": "Four to seven stages left to right as one lit horizontal tube: each stage is a cylinder section whose diameter is drawn to scale with its volume, joined to the next by a short conical transition, so the tube narrows to a waist and widens again before ending in an arrowhead. Under every transition a small arrow shows the derived net change, pointing away from the tube for what left and into it for what joined. Each section carries its stage name and volume above it.",
-   "usageNote": "Use for a volume that shrinks to a narrow point and then grows again, in one common unit: diverge-converge-diverge innovation pipelines, a platform migration that dips and recovers, hub-and-spoke logistics consolidating then fanning out, a talent pipeline that narrows to hires and then grows through referrals. Diameters are to scale; equal section lengths show order only, and changes are net differences between neighbouring stages. Not for a volume that only falls (a plain funnel), only rises, repeats a value, or a stage under a tenth of the largest."
+   "usageNote": "Use for a volume that shrinks to a narrow point and then grows again, in one common unit: diverge-converge-diverge innovation pipelines, a platform migration that dips and recovers, hub-and-spoke logistics consolidating then fanning out, a talent pipeline that narrows to hires and then grows through referrals. Diameters are to scale; equal section lengths show order only, and changes are net differences between neighbouring stages. Not for a volume that only falls (a plain funnel), only rises, repeats a value, or a stage under a tenth of the largest.",
+   "width": 952,
+   "height": 455,
+   "bytes": 164192,
+   "sha256": "f467de9cb038e10086445bd8f1be9470581a577746744e159d47645ce75144f8",
+   "thumbWidth": 1200,
+   "thumbHeight": 573,
+   "svg": "svg/funnel-tube-sections-waist-volume-diameters.svg",
+   "thumb": "thumbs/funnel-tube-sections-waist-volume-diameters.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-velocity-stepped-bands-count-heights-time-lengths",
@@ -11421,7 +11457,16 @@
     "chart"
    ],
    "description": "A journey of ordered stages drawn as a hiking-map elevation profile: each stage's width is its duration, the terrain's height at every stage boundary is an exact value on a labelled scale, and tonal elevation bands step at the scale's ticks. A trail follows the ridge, solid as far as the current position and dashed beyond it; a flagged camp at each boundary carries its name and value, and the highest camp flies the summit flag.",
-   "usageNote": "Suits one measure that rises and eases across the stages of a journey: effort across a product launch, difficulty along a learning curve, friction along a customer journey, risk across project phases, cumulative cost across a build. Needs 4 to 7 stages with a duration each in one unit, one non-negative value at the start and at the end of every stage, and optionally the stage in progress. Not for several measures, values known only per stage rather than at its boundaries, or negative values."
+   "usageNote": "Suits one measure that rises and eases across the stages of a journey: effort across a product launch, difficulty along a learning curve, friction along a customer journey, risk across project phases, cumulative cost across a build. Needs 4 to 7 stages with a duration each in one unit, one non-negative value at the start and at the end of every stage, and optionally the stage in progress. Not for several measures, values known only per stage rather than at its boundaries, or negative values.",
+   "width": 898,
+   "height": 503,
+   "bytes": 61935,
+   "sha256": "16523af6120e517419b67d013a1293a2e9e988abcdf5994efcd5da279571cff1",
+   "thumbWidth": 1200,
+   "thumbHeight": 672,
+   "svg": "svg/journey-trail-elevation-profile-flagged-camps.svg",
+   "thumb": "thumbs/journey-trail-elevation-profile-flagged-camps.webp",
+   "reviewed": true
   },
   {
    "id": "key-points-two-columns-tinted-icons",
@@ -11489,7 +11534,16 @@
     "chart"
    ],
    "description": "A single wedge-shaped slice of layered cake as a true projected solid: its cut face toward the viewer, its curved crust round the left and its top lit from above. Three to six stacked layers, the first at the base, each exactly as thick as its share of the whole, so the slice's full height is the total. Each layer carries an upright label with its name, value and rounded share on a leader from a marker in its band near the tip, and a bracket along the crust names the whole with its derived total.",
-   "usageNote": "Use for three to six positive parts in one unit that build up one total from a base: the cost and margin layers of one product's price, the line items of one budget, the components of one project's hours or one site's emissions. The slice's angle and radius are fixed and carry no data; only layer thickness does. Not for comparing several wholes, trends over time, negative or zero parts, or parts below 4.5% of the whole."
+   "usageNote": "Use for three to six positive parts in one unit that build up one total from a base: the cost and margin layers of one product's price, the line items of one budget, the components of one project's hours or one site's emissions. The slice's angle and radius are fixed and carry no data; only layer thickness does. Not for comparing several wholes, trends over time, negative or zero parts, or parts below 4.5% of the whole.",
+   "width": 720,
+   "height": 551,
+   "bytes": 80359,
+   "sha256": "e0f29b3ce9ce2f4a5ea01fb06420fa34c9eaa1cc58fdc0a27cd2d80192798884",
+   "thumbWidth": 1200,
+   "thumbHeight": 918,
+   "svg": "svg/layers-cake-slice-strata.svg",
+   "thumb": "thumbs/layers-cake-slice-strata.webp",
+   "reviewed": true
   },
   {
    "id": "layers-chevron-slab-stack",
@@ -11782,7 +11836,16 @@
     "chart"
    ],
    "description": "A tapered drinking glass with a handle, glass rim, thick floor and side highlight, standing on a flared saucer and filled with three to six stacked liquid layers. Each layer is a solid frustum whose volume is exactly its share of the liquid, so its boundaries follow the glass's taper and its surface ellipse, and layers thin out where the glass widens. Elbow leaders run from the glass's flank at each layer's middle to its label, value and share.",
-   "usageNote": "Use when one whole is built up from a base to a topping and each ingredient's share matters: the recipe of a product, the ingredients of a strategy, the mix of skills on a team, a marketing or budget mix, the cost layers of a price. Layer volumes are exact shares, so heights alone do not compare. Not for parts under 4% of the whole, more than six parts, values over time, rankings or processes."
+   "usageNote": "Use when one whole is built up from a base to a topping and each ingredient's share matters: the recipe of a product, the ingredients of a strategy, the mix of skills on a team, a marketing or budget mix, the cost layers of a price. Layer volumes are exact shares, so heights alone do not compare. Not for parts under 4% of the whole, more than six parts, values over time, rankings or processes.",
+   "width": 526,
+   "height": 571,
+   "bytes": 164487,
+   "sha256": "12f1237ba147f7bc9064754437c48b248d74ad405e9681bbe28061df86f4df21",
+   "thumbWidth": 1200,
+   "thumbHeight": 1302,
+   "svg": "svg/layers-latte-glass-strata.svg",
+   "thumb": "thumbs/layers-latte-glass-strata.webp",
+   "reviewed": true
   },
   {
    "id": "layers-nested-open-arches-owned-scope-captions",
@@ -12180,7 +12243,16 @@
     "chart"
    ],
    "description": "Explode a finished unit into assembly quantities and purchased components. Inner arcs give each assembly’s share of material cost, outer arcs split it by component and the purchase list consolidates shared parts.",
-   "usageNote": "Supply assembly quantities per finished unit, purchased component prices and quantities needed per assembly. Include every material cost and one currency unit; labor and overhead are outside the total."
+   "usageNote": "Supply assembly quantities per finished unit, purchased component prices and quantities needed per assembly. Include every material cost and one currency unit; labor and overhead are outside the total.",
+   "width": 502,
+   "height": 417,
+   "bytes": 57805,
+   "sha256": "6240537e1604bf33009fdd4b18921a3f5b7cb5f874b45e2e11873fbee204728a",
+   "thumbWidth": 1200,
+   "thumbHeight": 997,
+   "svg": "svg/manufacturing-costed-bom.svg",
+   "thumb": "thumbs/manufacturing-costed-bom.webp",
+   "reviewed": true
   },
   {
    "id": "map-central-europe-country-shading-keyed-value-ledger",

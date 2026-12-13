@@ -1,0 +1,38 @@
+{
+ "id": "journey-trail-elevation-profile-flagged-camps",
+ "title": "Journey · trail elevation profile · stage widths to scale · flagged camps at exact heights · summit · current position",
+ "description": "A journey of ordered stages drawn as a hiking-map elevation profile: each stage's width is its duration, the terrain's height at every stage boundary is an exact value on a labelled scale, and tonal elevation bands step at the scale's ticks. A trail follows the ridge, solid as far as the current position and dashed beyond it; a flagged camp at each boundary carries its name and value, and the highest camp flies the summit flag.",
+ "usageNote": "Suits one measure that rises and eases across the stages of a journey: effort across a product launch, difficulty along a learning curve, friction along a customer journey, risk across project phases, cumulative cost across a build. Needs 4 to 7 stages with a duration each in one unit, one non-negative value at the start and at the end of every stage, and optionally the stage in progress. Not for several measures, values known only per stage rather than at its boundaries, or negative values.",
+ "categories": [
+  "journey",
+  "roadmap",
+  "chart"
+ ],
+ "width": 898,
+ "height": 503,
+ "bytes": 61935,
+ "sha256": "16523af6120e517419b67d013a1293a2e9e988abcdf5994efcd5da279571cff1",
+ "thumbWidth": 1200,
+ "thumbHeight": 672,
+ "upstream": {
+  "sha256": "effbbe741a1f47de2d6a5c741b633d1d8f4425bb4c57c9cc35b6fde1fdfc09e5",
+  "bytes": 29909,
+  "renderedAt": "2026-12-13T00:57:28.683Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:49:15.550Z",
+  "summary": "Reworded subtitle to start with Example, rewrapped Support handed over to remove the orphaned word, and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 3,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 234108,
+   "docxBytes": 175952,
+   "at": "2026-12-13T22:48:51.887Z"
+  }
+ }
+}
