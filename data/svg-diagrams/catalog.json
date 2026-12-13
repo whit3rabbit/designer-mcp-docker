@@ -30,7 +30,7 @@
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 58
+   "baked": 59
   },
   {
    "id": "process",
@@ -42,7 +42,7 @@
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 44
+   "baked": 45
   },
   {
    "id": "cycle",
@@ -84,13 +84,13 @@
    "id": "pyramid",
    "title": "Pyramid",
    "total": 36,
-   "baked": 35
+   "baked": 36
   },
   {
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 57
+   "baked": 58
   },
   {
    "id": "matrix",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 366
+   "baked": 370
   },
   {
    "id": "map",
@@ -166,7 +166,7 @@
   }
  ],
  "total": 1073,
- "baked": 1064,
+ "baked": 1068,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -17071,7 +17071,16 @@
     "layers"
    ],
    "description": "Four to six layers stacked as a stepped ziggurat from the front line at the base to the top layer, seen front-on with depth. Each layer stands on its own thin slab and is built from identical projected bricks, one per member, laid in the same number of rows on every layer, so a layer's width is its headcount and every member can be counted. A column of gauges beside the ziggurat gives each managing layer its derived average span, the members one layer down divided by the layer's own, on one shared scale with the supplied target band; layers whose span falls outside the band are painted in the warning tone. Each layer's name and headcount stand beside its step.",
-   "usageNote": "Use for an ordered hierarchy whose levels fan out and whose fan-out has a target range: management layers and span of control, distribution tiers from one depot to hubs to stores, a franchise or partner network from master licensees to outlets, account teams from leads to representatives. Widths are exact counts; layer height is schematic. Not for hierarchies whose levels shrink going down, for more than 216 members in one level, or for org charts that name individual reporting lines."
+   "usageNote": "Use for an ordered hierarchy whose levels fan out and whose fan-out has a target range: management layers and span of control, distribution tiers from one depot to hubs to stores, a franchise or partner network from master licensees to outlets, account teams from leads to representatives. Widths are exact counts; layer height is schematic. Not for hierarchies whose levels shrink going down, for more than 216 members in one level, or for org charts that name individual reporting lines.",
+   "width": 748,
+   "height": 465,
+   "bytes": 99415,
+   "sha256": "77eec3d7fe76781e5e20624cd98a68b5955771df663fe0b0477042f1ba98e5a8",
+   "thumbWidth": 1200,
+   "thumbHeight": 746,
+   "svg": "svg/pyramid-span-ziggurat-person-bricks.svg",
+   "thumb": "thumbs/pyramid-span-ziggurat-person-bricks.webp",
+   "reviewed": true
   },
   {
    "id": "pyramid-spiral-cone-tiers",
@@ -17466,7 +17475,16 @@
     "chart"
    ],
    "description": "An exact completion–buffer grid places each checkpoint inside policy bands whose boundaries change linearly with progress.",
-   "usageNote": "Use for project schedule reserves, production contingency, or staged rollout margin. Supply the baseline reserve, measured progress and reserve consumption, and the policy's two explicit thresholds."
+   "usageNote": "Use for project schedule reserves, production contingency, or staged rollout margin. Supply the baseline reserve, measured progress and reserve consumption, and the policy's two explicit thresholds.",
+   "width": 890,
+   "height": 491,
+   "bytes": 59054,
+   "sha256": "0ef40108b5c4e7dbe9bae0eadc6c7ad3c01a51606139b722ee114f369037c73c",
+   "thumbWidth": 1200,
+   "thumbHeight": 662,
+   "svg": "svg/roadmap-project-buffer-escalation.svg",
+   "thumb": "thumbs/roadmap-project-buffer-escalation.webp",
+   "reviewed": true
   },
   {
    "id": "roadmap-receding-chevron-road",
@@ -19139,7 +19157,16 @@
     "chart"
    ],
    "description": "A target seen as a thick disc: two to five nested rings, each ring's area proportional to its level's value, with a dart striking the core. A leader runs from each ring to a numbered row with the level's title, description and value.",
-   "usageNote": "Use for measured levels where each is contained in the one before: TAM, SAM and SOM, a population narrowing to buyers, total tickets narrowing to the ones that breach a deadline. Values never increase inward and the core is at least a thirtieth of the outermost. Not for stages of a process, unrelated categories, or shares that do not nest."
+   "usageNote": "Use for measured levels where each is contained in the one before: TAM, SAM and SOM, a population narrowing to buyers, total tickets narrowing to the ones that breach a deadline. Values never increase inward and the core is at least a thirtieth of the outermost. Not for stages of a process, unrelated categories, or shares that do not nest.",
+   "width": 870,
+   "height": 479,
+   "bytes": 52980,
+   "sha256": "8e23823a42664daa71d409416a17387c0fdaca58c023fb668f229a5b238d381b",
+   "thumbWidth": 1200,
+   "thumbHeight": 661,
+   "svg": "svg/target-bullseye-area-rings.svg",
+   "thumb": "thumbs/target-bullseye-area-rings.webp",
+   "reviewed": true
   },
   {
    "id": "ternary-triangle-proportional-points-side-key",
@@ -20100,7 +20127,16 @@
     "chart"
    ],
    "description": "One hundred equal cells grouped in supplied part order, with exact counts and percentages in a side key.",
-   "usageNote": "Use for a complete one-hundred-unit composition with integer counts. Unlike donut arcs, equal cells support direct counting; unlike separate percentages, parts total exactly 100. Not for fractional shares, incomplete compositions or rounding arbitrary measurements into cells."
+   "usageNote": "Use for a complete one-hundred-unit composition with integer counts. Unlike donut arcs, equal cells support direct counting; unlike separate percentages, parts total exactly 100. Not for fractional shares, incomplete compositions or rounding arbitrary measurements into cells.",
+   "width": 436,
+   "height": 446,
+   "bytes": 61045,
+   "sha256": "91a67010e66f4d106d5e0854a6ac8cb552a2d06c20e38278dad5437b02498d70",
+   "thumbWidth": 1163,
+   "thumbHeight": 1189,
+   "svg": "svg/waffle-hundred-cells-part-counts.svg",
+   "thumb": "thumbs/waffle-hundred-cells-part-counts.webp",
+   "reviewed": true
   },
   {
    "id": "warehouse-order-pick-path",

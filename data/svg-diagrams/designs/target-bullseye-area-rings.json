@@ -1,0 +1,37 @@
+{
+ "id": "target-bullseye-area-rings",
+ "title": "Target bullseye · nested rings with areas to scale · dart in the core · numbered level rows with values",
+ "description": "A target seen as a thick disc: two to five nested rings, each ring's area proportional to its level's value, with a dart striking the core. A leader runs from each ring to a numbered row with the level's title, description and value.",
+ "usageNote": "Use for measured levels where each is contained in the one before: TAM, SAM and SOM, a population narrowing to buyers, total tickets narrowing to the ones that breach a deadline. Values never increase inward and the core is at least a thirtieth of the outermost. Not for stages of a process, unrelated categories, or shares that do not nest.",
+ "categories": [
+  "funnel",
+  "chart"
+ ],
+ "width": 870,
+ "height": 479,
+ "bytes": 52980,
+ "sha256": "8e23823a42664daa71d409416a17387c0fdaca58c023fb668f229a5b238d381b",
+ "thumbWidth": 1200,
+ "thumbHeight": 661,
+ "upstream": {
+  "sha256": "66c6249e1df70e8035110440908dfc9fe3ff3b3dc08be81b3931995d0fee89d0",
+  "bytes": 22906,
+  "renderedAt": "2026-12-13T01:13:02.245Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:06:52.569Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, balanced two row descriptions to avoid hanging prepositions, moved greys onto zinc, and aligned #184099 to #1e40af.",
+  "changes": {
+   "textLines": 5,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 316911,
+   "docxBytes": 261827,
+   "at": "2026-12-13T23:06:22.334Z"
+  }
+ }
+}
