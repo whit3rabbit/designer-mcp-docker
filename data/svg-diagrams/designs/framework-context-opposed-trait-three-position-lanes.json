@@ -1,0 +1,37 @@
+{
+ "id": "framework-context-opposed-trait-three-position-lanes",
+ "title": "Framework · context panel · opposed trait three-position lanes",
+ "description": "One shared context panel anchors measured opposed-trait lanes; each exact left, balanced or right categorical choice selects one of three visible positions between its own descriptor pair.",
+ "usageNote": "For two to four supplied trait pairs with explicitly chosen qualitative positions for one subject: a brand personality, a team's working style, a product's design principles, a leadership stance or a service's character. Each row owns both descriptors and its choice. Positions are ordinal categories, never inferred assessments, numeric scores, ratings or an aggregate performance profile. Not for comparing several subjects on the same traits or for measured survey results.",
+ "categories": [
+  "framework",
+  "matrix"
+ ],
+ "width": 835,
+ "height": 563,
+ "bytes": 53752,
+ "sha256": "df80b00c8fefabf50ce04f2a229b2a542f0b51d2d78a365e1da651c62cc42d15",
+ "thumbWidth": 1200,
+ "thumbHeight": 809,
+ "upstream": {
+  "sha256": "b40c91a088c79ebcbaa6c7cb4d4d8815940d5744bb3858e09bc4629cb89a1a4d",
+  "bytes": 21038,
+  "renderedAt": "2026-12-13T00:52:17.007Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:13:14.406Z",
+  "summary": "Subtitle now opens with Example instead of Illustrative; greys moved to the zinc ramp; all contrasts already passed, so colours were left apart from the automatic grey move.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 225868,
+   "docxBytes": 161001,
+   "at": "2026-12-13T15:11:50.659Z"
+  }
+ }
+}

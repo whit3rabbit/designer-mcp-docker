@@ -1,0 +1,37 @@
+{
+ "id": "flowchart-vertical-chain-side-notes",
+ "title": "Flowchart · vertical chain · icon step cards · semantic side notes",
+ "description": "Three to eight icon step cards in one top-down sequence, joined by arrows. Optional right-side note cards carry Info, Tip, or Warning labels and semantic icons, linked directly to their steps.",
+ "usageNote": "Use for one straight sequence of three to eight steps where some steps need a side remark, such as a setup guide with tips, an onboarding flow with warnings, a data migration with caveats, or a release checklist with reminders. Not for flows that branch or loop, swimlanes, timelines, hierarchies, or comparisons.",
+ "categories": [
+  "flowchart",
+  "process"
+ ],
+ "width": 676,
+ "height": 692,
+ "bytes": 62135,
+ "sha256": "fe7333f741dfb63d8e02eb1a49deca44c02c7004d9fa4c565a65270639ae7e28",
+ "thumbWidth": 1200,
+ "thumbHeight": 1228,
+ "upstream": {
+  "sha256": "9b6893a418a55bf1464f7cd84cce2c9255bf0ee7809436ebc50fcc900a2a7c84",
+  "bytes": 30945,
+  "renderedAt": "2026-12-13T00:51:31.172Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:12:34.163Z",
+  "summary": "Rebalanced seven two-line body labels to remove orphaned words; no colour changes needed, audit was already clean.",
+  "changes": {
+   "textLines": 14,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 264249,
+   "docxBytes": 200626,
+   "at": "2026-12-13T15:10:57.599Z"
+  }
+ }
+}

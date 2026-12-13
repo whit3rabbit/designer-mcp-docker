@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 50
+   "baked": 52
   },
   {
    "id": "table",
@@ -24,19 +24,19 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 32
+   "baked": 34
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 22
+   "baked": 24
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 33
+   "baked": 34
   },
   {
    "id": "funnel",
@@ -54,7 +54,7 @@
    "id": "flowchart",
    "title": "Flowchart",
    "total": 11,
-   "baked": 8
+   "baked": 9
   },
   {
    "id": "architecture",
@@ -96,7 +96,7 @@
    "id": "matrix",
    "title": "Matrix",
    "total": 61,
-   "baked": 18
+   "baked": 20
   },
   {
    "id": "swot",
@@ -126,13 +126,13 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 34
+   "baked": 35
   },
   {
    "id": "map",
    "title": "Map",
    "total": 24,
-   "baked": 14
+   "baked": 15
   },
   {
    "id": "list",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 34
+   "baked": 36
   }
  ],
  "total": 1073,
- "baked": 353,
+ "baked": 361,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -1369,7 +1369,16 @@
     "chart"
    ],
    "description": "A stacked step chart drawn as one extruded landform: each period is a terrace whose front face stacks one stratum per item at its exact value, with a lit top and shaded cliff faces wherever the total falls into the next period. Items with a supplied event period are faded from that period on, and a flag planted on the brink names the event and each item's derived change against the previous period. Left callouts name each stratum with its first value; period labels and derived totals run under the terraces.",
-   "usageNote": "Use for additive revenue or volume streams that each lose most of their value at a known event: patent or exclusivity expiries in a drug portfolio, customer contracts ending, licences or subsidies running out, products reaching end of support. Streams with the earliest event sit on top so the cliffs descend as an escarpment; streams without an event sit at the bottom. Values are per period and are held across each terrace; uniform depth is schematic. Not for independent measures, shares of 100%, or series without events."
+   "usageNote": "Use for additive revenue or volume streams that each lose most of their value at a known event: patent or exclusivity expiries in a drug portfolio, customer contracts ending, licences or subsidies running out, products reaching end of support. Streams with the earliest event sit on top so the cliffs descend as an escarpment; streams without an event sit at the bottom. Values are per period and are held across each terrace; uniform depth is schematic. Not for independent measures, shares of 100%, or series without events.",
+   "width": 852,
+   "height": 555,
+   "bytes": 109808,
+   "sha256": "14189092207e6f187e6bf1cb52f350c01141155799db6cb3ddb88797ab2c6501",
+   "thumbWidth": 1200,
+   "thumbHeight": 782,
+   "svg": "svg/chart-cliff-escarpment-strata.svg",
+   "thumb": "thumbs/chart-cliff-escarpment-strata.webp",
+   "reviewed": true
   },
   {
    "id": "chart-cohort-layer-cake-staggered-stacked-areas-end-labels",
@@ -5736,7 +5745,16 @@
     "process"
    ],
    "description": "Three to eight icon step cards in one top-down sequence, joined by arrows. Optional right-side note cards carry Info, Tip, or Warning labels and semantic icons, linked directly to their steps.",
-   "usageNote": "Use for one straight sequence of three to eight steps where some steps need a side remark, such as a setup guide with tips, an onboarding flow with warnings, a data migration with caveats, or a release checklist with reminders. Not for flows that branch or loop, swimlanes, timelines, hierarchies, or comparisons."
+   "usageNote": "Use for one straight sequence of three to eight steps where some steps need a side remark, such as a setup guide with tips, an onboarding flow with warnings, a data migration with caveats, or a release checklist with reminders. Not for flows that branch or loop, swimlanes, timelines, hierarchies, or comparisons.",
+   "width": 676,
+   "height": 692,
+   "bytes": 62135,
+   "sha256": "fe7333f741dfb63d8e02eb1a49deca44c02c7004d9fa4c565a65270639ae7e28",
+   "thumbWidth": 1200,
+   "thumbHeight": 1228,
+   "svg": "svg/flowchart-vertical-chain-side-notes.svg",
+   "thumb": "thumbs/flowchart-vertical-chain-side-notes.webp",
+   "reviewed": true
   },
   {
    "id": "framework-acronym-extruded-letters",
@@ -5927,7 +5945,16 @@
     "matrix"
    ],
    "description": "One shared context panel anchors measured opposed-trait lanes; each exact left, balanced or right categorical choice selects one of three visible positions between its own descriptor pair.",
-   "usageNote": "For two to four supplied trait pairs with explicitly chosen qualitative positions for one subject: a brand personality, a team's working style, a product's design principles, a leadership stance or a service's character. Each row owns both descriptors and its choice. Positions are ordinal categories, never inferred assessments, numeric scores, ratings or an aggregate performance profile. Not for comparing several subjects on the same traits or for measured survey results."
+   "usageNote": "For two to four supplied trait pairs with explicitly chosen qualitative positions for one subject: a brand personality, a team's working style, a product's design principles, a leadership stance or a service's character. Each row owns both descriptors and its choice. Positions are ordinal categories, never inferred assessments, numeric scores, ratings or an aggregate performance profile. Not for comparing several subjects on the same traits or for measured survey results.",
+   "width": 835,
+   "height": 563,
+   "bytes": 53752,
+   "sha256": "df80b00c8fefabf50ce04f2a229b2a542f0b51d2d78a365e1da651c62cc42d15",
+   "thumbWidth": 1200,
+   "thumbHeight": 809,
+   "svg": "svg/framework-context-opposed-trait-three-position-lanes.svg",
+   "thumb": "thumbs/framework-context-opposed-trait-three-position-lanes.webp",
+   "reviewed": true
   },
   {
    "id": "framework-cooktop-burners-priority-heat",
@@ -5937,7 +5964,16 @@
     "roadmap"
    ],
    "description": "A solid cooktop with rounded corners and real thickness, seen in three-quarter view, carries a front row and a back row of one to four burners each. Each initiative is a lidded pot with side handles standing on its own burner in its supplied row and order; the burner shows as many concentric rings of upright flames around the pot's base as its supplied ordinal level, an unlit level leaving only the grate. Back-row labels stand above on leaders from the lid knobs, front-row labels below on leaders from the grates, each with name, level and optional note; the row names sit at the cooktop's edge and a key of miniature burners names each level.",
-   "usageNote": "Use for a portfolio sorted into what is pushed now and what is deliberately parked, each with an ordinal level of investment: product roadmap bets, marketing campaigns, an M&A or partnership pipeline, research programmes, personal goals. Levels are ordinal names, not amounts. Not for more than four items per row, more than two priority groups, measured budgets or headcounts to compare to scale, or sequences over time."
+   "usageNote": "Use for a portfolio sorted into what is pushed now and what is deliberately parked, each with an ordinal level of investment: product roadmap bets, marketing campaigns, an M&A or partnership pipeline, research programmes, personal goals. Levels are ordinal names, not amounts. Not for more than four items per row, more than two priority groups, measured budgets or headcounts to compare to scale, or sequences over time.",
+   "width": 824,
+   "height": 735,
+   "bytes": 241034,
+   "sha256": "83ada28261a988d063e73f127b19abe103441318f3cf22ad55b738cdbbfabd9b",
+   "thumbWidth": 1200,
+   "thumbHeight": 1071,
+   "svg": "svg/framework-cooktop-burners-priority-heat.svg",
+   "thumb": "thumbs/framework-cooktop-burners-priority-heat.webp",
+   "reviewed": true
   },
   {
    "id": "framework-cube-core-face-pyramids",
@@ -8753,7 +8789,16 @@
     "comparison"
    ],
    "description": "Two drawn routes share their approach and exit. A common distance ruler shows exactly which stretch changes and whether the alternate route adds or saves distance.",
-   "usageNote": "Use for comparing an original and alternate pedestrian, service, or material-handling route with supplied planar coordinates and one replaced stretch."
+   "usageNote": "Use for comparing an original and alternate pedestrian, service, or material-handling route with supplied planar coordinates and one replaced stretch.",
+   "width": 788,
+   "height": 779,
+   "bytes": 60111,
+   "sha256": "4fb446803fc2ac9339b9f4e7efa8d1cdab88cae88cd67dde97b78bab39514a94",
+   "thumbWidth": 1200,
+   "thumbHeight": 1186,
+   "svg": "svg/map-detour-splice-distance.svg",
+   "thumb": "thumbs/map-detour-splice-distance.webp",
+   "reviewed": true
   },
   {
    "id": "map-dimensional-globe-geographic-hub-route-callouts",
@@ -9358,7 +9403,16 @@
     "comparison"
    ],
    "description": "A two-axis policy map partitions the supplied input space into exact coverage cells. Hatched intersections show where more than one independently matching rule applies.",
-   "usageNote": "Use to audit three range rules for approval routing, product eligibility or service tiers where two measured inputs determine a match."
+   "usageNote": "Use to audit three range rules for approval routing, product eligibility or service tiers where two measured inputs determine a match.",
+   "width": 818,
+   "height": 645,
+   "bytes": 59010,
+   "sha256": "9d018400b40a20008215430c6177cad206abfed33f9e41c792d6e2302af7ac9c",
+   "thumbWidth": 1200,
+   "thumbHeight": 946,
+   "svg": "svg/matrix-policy-rule-overlap-regions.svg",
+   "thumb": "thumbs/matrix-policy-rule-overlap-regions.webp",
+   "reviewed": true
   },
   {
    "id": "matrix-priority-quadrants-task-pills",
@@ -13395,7 +13449,16 @@
     "timeline"
    ],
    "description": "Dated event markers aligned to elapsed calendar days, with exact date labels and independent event rows.",
-   "usageNote": "Use for actual date-only milestones where horizontal distances should reflect elapsed days. Unlike published period-axis timelines and the parallel slot draft, events are not evenly spaced. Preserves coincident dates and source row order; no durations or invented times."
+   "usageNote": "Use for actual date-only milestones where horizontal distances should reflect elapsed days. Unlike published period-axis timelines and the parallel slot draft, events are not evenly spaced. Preserves coincident dates and source row order; no durations or invented times.",
+   "width": 714,
+   "height": 408,
+   "bytes": 49722,
+   "sha256": "2afec31c296a6103ba893c31d20adcc32e36489314af6ff067895c1bb68bfe8a",
+   "thumbWidth": 1200,
+   "thumbHeight": 686,
+   "svg": "svg/timeline-proportional-date-axis-event-rows.svg",
+   "thumb": "thumbs/timeline-proportional-date-axis-event-rows.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-quarter-calendar-month-panels-date-owned-notes",
@@ -13405,7 +13468,16 @@
     "roadmap"
    ],
    "description": "Three full Monday-first month grids align side by side. Actual milestone dates are highlighted in place and retain complete date-owned captions beneath their own month.",
-   "usageNote": "A product quarter, training term or community event season. Supply three consecutive Gregorian months and exactly two distinct milestone dates in each. Calendar position is exact; there are no invented events or duration estimates."
+   "usageNote": "A product quarter, training term or community event season. Supply three consecutive Gregorian months and exactly two distinct milestone dates in each. Calendar position is exact; there are no invented events or duration estimates.",
+   "width": 892,
+   "height": 569,
+   "bytes": 73823,
+   "sha256": "52c62f5abf1205be6d7de2fbf51f5136ec5b38f127159640ced32309bc2c1432",
+   "thumbWidth": 1200,
+   "thumbHeight": 765,
+   "svg": "svg/timeline-quarter-calendar-month-panels-date-owned-notes.svg",
+   "thumb": "thumbs/timeline-quarter-calendar-month-panels-date-owned-notes.webp",
+   "reviewed": true
   },
   {
    "id": "timeline-relay-track-baton-exchange-zones",

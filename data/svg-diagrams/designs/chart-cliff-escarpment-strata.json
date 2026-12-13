@@ -1,0 +1,36 @@
+{
+ "id": "chart-cliff-escarpment-strata",
+ "title": "Chart · extruded stepped landform · stacked strata per item, exact yearly thickness · sheer cliff faces where totals fall · flags at each supplied event · faded tail after the event · derived totals row",
+ "description": "A stacked step chart drawn as one extruded landform: each period is a terrace whose front face stacks one stratum per item at its exact value, with a lit top and shaded cliff faces wherever the total falls into the next period. Items with a supplied event period are faded from that period on, and a flag planted on the brink names the event and each item's derived change against the previous period. Left callouts name each stratum with its first value; period labels and derived totals run under the terraces.",
+ "usageNote": "Use for additive revenue or volume streams that each lose most of their value at a known event: patent or exclusivity expiries in a drug portfolio, customer contracts ending, licences or subsidies running out, products reaching end of support. Streams with the earliest event sit on top so the cliffs descend as an escarpment; streams without an event sit at the bottom. Values are per period and are held across each terrace; uniform depth is schematic. Not for independent measures, shares of 100%, or series without events.",
+ "categories": [
+  "chart"
+ ],
+ "width": 852,
+ "height": 555,
+ "bytes": 109808,
+ "sha256": "14189092207e6f187e6bf1cb52f350c01141155799db6cb3ddb88797ab2c6501",
+ "thumbWidth": 1200,
+ "thumbHeight": 782,
+ "upstream": {
+  "sha256": "1e66c4231e11efd86a19f0a4e400897bf7790872ad6b5ee59f0008c40e3f1d0b",
+  "bytes": 81268,
+  "renderedAt": "2026-12-13T00:42:30.056Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:13:45.484Z",
+  "summary": "Subtitle rewritten to begin with Example, naming the drug portfolio; greys moved onto the zinc ramp; the blue value scale and all data labels untouched.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 240173,
+   "docxBytes": 175943,
+   "at": "2026-12-13T15:12:25.781Z"
+  }
+ }
+}

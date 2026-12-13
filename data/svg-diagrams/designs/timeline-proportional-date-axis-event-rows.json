@@ -1,0 +1,36 @@
+{
+ "id": "timeline-proportional-date-axis-event-rows",
+ "title": "Timeline · proportional calendar-date axis · event rows",
+ "description": "Dated event markers aligned to elapsed calendar days, with exact date labels and independent event rows.",
+ "usageNote": "Use for actual date-only milestones where horizontal distances should reflect elapsed days. Unlike published period-axis timelines and the parallel slot draft, events are not evenly spaced. Preserves coincident dates and source row order; no durations or invented times.",
+ "categories": [
+  "timeline"
+ ],
+ "width": 714,
+ "height": 408,
+ "bytes": 49722,
+ "sha256": "2afec31c296a6103ba893c31d20adcc32e36489314af6ff067895c1bb68bfe8a",
+ "thumbWidth": 1200,
+ "thumbHeight": 686,
+ "upstream": {
+  "sha256": "c5fe32ea60b9cdf4e5ab2435e0f16a7d672357048682cc4dda952fe5cf0d5e67",
+  "bytes": 18090,
+  "renderedAt": "2026-12-13T01:13:28.560Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:13:34.585Z",
+  "summary": "Reworded heading and checkpoint label to plain Example marking and rewrapped the footnote at clause boundaries; greys auto-moved to zinc, audit stayed clean",
+  "changes": {
+   "textLines": 4,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 182881,
+   "docxBytes": 126551,
+   "at": "2026-12-13T15:12:16.670Z"
+  }
+ }
+}
