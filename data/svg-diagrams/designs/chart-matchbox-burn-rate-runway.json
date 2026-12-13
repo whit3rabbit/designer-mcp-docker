@@ -1,0 +1,36 @@
+{
+ "id": "chart-matchbox-burn-rate-runway",
+ "title": "Chart · open matchbox burn rate · one match per budget unit · burnt matches grouped by period in front of their empty slots · live matches left in the tray · derived runway",
+ "description": "A projected matchbox lies open, its tray pulled out of the sleeve. Each match stands for one supplied unit of the starting amount, and every match has its own slot along the tray. Slots already spent are empty; their burnt matches, with charred heads and curled blackened sticks, lie on the table directly in front of them, grouped and bracketed by the period in which they were spent. The matches still in the tray keep their red heads and are bracketed with the remaining amount. Beside the box, the runway is derived as the remaining amount divided by the latest period's spend.",
+ "usageNote": "Suits one finite amount spent down period by period where the question is how long what is left will last: a startup's cash runway, a project's contingency budget, a team's annual training days, a grant's funding, a stock of licences. Needs the starting amount, the amount one match stands for (dividing every amount exactly), and the amount spent in each of 2 to 8 periods. Not for replenished amounts, several separate budgets, or spend that does not divide into whole units: use a burn-down line or a waterfall.",
+ "categories": [
+  "chart"
+ ],
+ "width": 714,
+ "height": 413,
+ "bytes": 105526,
+ "sha256": "30bde0b371b1219a75b3a4c0c20dbe6ab8672e94e038e70639970df319d93157",
+ "thumbWidth": 1200,
+ "thumbHeight": 694,
+ "upstream": {
+  "sha256": "a9c2ce74f72191676f8c31cabb67bdf2d9ee3eea1e925e19658595cb67456dd8",
+  "bytes": 78757,
+  "renderedAt": "2026-12-13T00:45:17.554Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:50:12.295Z",
+  "summary": "Tightened the heading to match the monthly burn data, replaced Illustrative with Example in the subtitle, and moved neutral greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 2,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 166951,
+   "docxBytes": 115966,
+   "at": "2026-12-13T21:41:07.171Z"
+  }
+ }
+}

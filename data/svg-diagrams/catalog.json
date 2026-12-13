@@ -6,7 +6,7 @@
    "id": "comparison",
    "title": "Comparison",
    "total": 193,
-   "baked": 138
+   "baked": 140
   },
   {
    "id": "table",
@@ -24,7 +24,7 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 61
+   "baked": 62
   },
   {
    "id": "roadmap",
@@ -36,7 +36,7 @@
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 157
+   "baked": 160
   },
   {
    "id": "funnel",
@@ -48,7 +48,7 @@
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 68
+   "baked": 69
   },
   {
    "id": "flowchart",
@@ -114,7 +114,7 @@
    "id": "hub-and-spoke",
    "title": "Hub & spoke",
    "total": 62,
-   "baked": 54
+   "baked": 55
   },
   {
    "id": "stats",
@@ -126,7 +126,7 @@
    "id": "chart",
    "title": "Chart",
    "total": 375,
-   "baked": 141
+   "baked": 145
   },
   {
    "id": "map",
@@ -144,7 +144,7 @@
    "id": "cards",
    "title": "Cards",
    "total": 11,
-   "baked": 10
+   "baked": 11
   },
   {
    "id": "journey",
@@ -162,11 +162,11 @@
    "id": "framework",
    "title": "Framework",
    "total": 244,
-   "baked": 141
+   "baked": 142
   }
  ],
  "total": 1073,
- "baked": 724,
+ "baked": 732,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -3291,7 +3291,16 @@
     "chart"
    ],
    "description": "A projected matchbox lies open, its tray pulled out of the sleeve. Each match stands for one supplied unit of the starting amount, and every match has its own slot along the tray. Slots already spent are empty; their burnt matches, with charred heads and curled blackened sticks, lie on the table directly in front of them, grouped and bracketed by the period in which they were spent. The matches still in the tray keep their red heads and are bracketed with the remaining amount. Beside the box, the runway is derived as the remaining amount divided by the latest period's spend.",
-   "usageNote": "Suits one finite amount spent down period by period where the question is how long what is left will last: a startup's cash runway, a project's contingency budget, a team's annual training days, a grant's funding, a stock of licences. Needs the starting amount, the amount one match stands for (dividing every amount exactly), and the amount spent in each of 2 to 8 periods. Not for replenished amounts, several separate budgets, or spend that does not divide into whole units: use a burn-down line or a waterfall."
+   "usageNote": "Suits one finite amount spent down period by period where the question is how long what is left will last: a startup's cash runway, a project's contingency budget, a team's annual training days, a grant's funding, a stock of licences. Needs the starting amount, the amount one match stands for (dividing every amount exactly), and the amount spent in each of 2 to 8 periods. Not for replenished amounts, several separate budgets, or spend that does not divide into whole units: use a burn-down line or a waterfall.",
+   "width": 714,
+   "height": 413,
+   "bytes": 105526,
+   "sha256": "30bde0b371b1219a75b3a4c0c20dbe6ab8672e94e038e70639970df319d93157",
+   "thumbWidth": 1200,
+   "thumbHeight": 694,
+   "svg": "svg/chart-matchbox-burn-rate-runway.svg",
+   "thumb": "thumbs/chart-matchbox-burn-rate-runway.webp",
+   "reviewed": true
   },
   {
    "id": "chart-maturity-wall-bricks",
@@ -3338,7 +3347,16 @@
     "comparison"
    ],
    "description": "Two nonnegative series per ordered band extend left and right from a central spine that carries the band labels, a derived total callout and the unit, on one shared symmetric scale. The current period is drawn as tinted bars with accent edges and rounded outer ends; the earlier period is a continuous stepped silhouette over both halves, with the gain beyond it filled solid and the shortfall inside it left as a dotted empty slot. Side headers carry derived side totals and changes.",
-   "usageNote": "For age or tenure structure compared across two periods: workforce or customer base by age band and gender or business unit, population pyramids, membership by tenure band and plan, patient mix by age and sex. Values share one unit and basis on both sides and in both periods; totals and changes are computed. Not for signed values, unrelated categories without an order, more than two periods, or mixed units."
+   "usageNote": "For age or tenure structure compared across two periods: workforce or customer base by age band and gender or business unit, population pyramids, membership by tenure band and plan, patient mix by age and sex. Values share one unit and basis on both sides and in both periods; totals and changes are computed. Not for signed values, unrelated categories without an order, more than two periods, or mixed units.",
+   "width": 786,
+   "height": 557,
+   "bytes": 72395,
+   "sha256": "74baed5b89991922f4ff814c79fd5d0744013c309572bea92fe2ec9e7de04da7",
+   "thumbWidth": 1200,
+   "thumbHeight": 850,
+   "svg": "svg/chart-mirrored-age-pyramid.svg",
+   "thumb": "thumbs/chart-mirrored-age-pyramid.webp",
+   "reviewed": true
   },
   {
    "id": "chart-mirrored-bars-shared-scale-center-categories",
@@ -3404,7 +3422,16 @@
     "chart"
    ],
    "description": "Independent percentage arcs share one zero angle and full sweep; each ordered ring keeps its own exact percentage beside its role key.",
-   "usageNote": "Programme objectives, audience coverage and training milestones. Independent supplied shares, never parts of one whole or inferred completion quality."
+   "usageNote": "Programme objectives, audience coverage and training milestones. Independent supplied shares, never parts of one whole or inferred completion quality.",
+   "width": 714,
+   "height": 515,
+   "bytes": 49591,
+   "sha256": "39602032da23e4b2aee31ea5bdbb69e1cb9539556546bfe6ed4527a2fd538e08",
+   "thumbWidth": 1200,
+   "thumbHeight": 866,
+   "svg": "svg/chart-nested-progress-arcs-independent-role-key.svg",
+   "thumb": "thumbs/chart-nested-progress-arcs-independent-role-key.webp",
+   "reviewed": true
   },
   {
    "id": "chart-net-promoter-score-columns-class-bands-headline-scale",
@@ -3424,7 +3451,16 @@
     "comparison"
    ],
    "description": "Collision-packed dots retain every measured observation on a shared scale. Middle-half ranges and threshold counts summarize the paired samples.",
-   "usageNote": "Use to compare two teams' response times, two facilities' cycle times, or two supplier samples on the same numeric basis and the same inclusive upper target."
+   "usageNote": "Use to compare two teams' response times, two facilities' cycle times, or two supplier samples on the same numeric basis and the same inclusive upper target.",
+   "width": 746,
+   "height": 481,
+   "bytes": 59431,
+   "sha256": "e7b27143bc01839f74bf9296a83722bb742c85a97cb5788c20beef3fb3c5c7fa",
+   "thumbWidth": 1200,
+   "thumbHeight": 774,
+   "svg": "svg/chart-paired-beeswarm-threshold.svg",
+   "thumb": "thumbs/chart-paired-beeswarm-threshold.webp",
+   "reviewed": true
   },
   {
    "id": "chart-paired-change-diamond",
@@ -9715,7 +9751,16 @@
     "cycle"
    ],
    "description": "Four to six rounded-corner annular shell chambers stepping monotonically down in outer radius clockwise around a circular central hub, open at the lower-right like an uncoiling nautilus shell. Each chamber carries a darker curved inner collar band hugging the core, directional bevel shading, a centered icon, and a precision leader connecting its outer arc to a numbered flanking callout card.",
-   "usageNote": "Suits prioritized 4–6 part strategic frameworks, tiered growth levers, phased maturity pillars, or ranked capability models anchored around one shared core: revenue growth drivers, GTM priorities, product investment pillars, or operational focus areas. Radii are schematic (not drawn to a numeric axis). Not for quantitative pie charts or branching flows."
+   "usageNote": "Suits prioritized 4–6 part strategic frameworks, tiered growth levers, phased maturity pillars, or ranked capability models anchored around one shared core: revenue growth drivers, GTM priorities, product investment pillars, or operational focus areas. Radii are schematic (not drawn to a numeric axis). Not for quantitative pie charts or branching flows.",
+   "width": 922,
+   "height": 455,
+   "bytes": 60146,
+   "sha256": "2cc3462d86e117e951de753f7fb13e39db470c2656ab7831c8835e3aa2e005cc",
+   "thumbWidth": 1200,
+   "thumbHeight": 592,
+   "svg": "svg/hub-nautilus-shell-wedges.svg",
+   "thumb": "thumbs/hub-nautilus-shell-wedges.webp",
+   "reviewed": true
   },
   {
    "id": "hub-nested-circles-crescent-pills",
@@ -14120,7 +14165,16 @@
     "timeline"
    ],
    "description": "An ascending diagonal staircase of 3–5 projected 3D triangular prisms stepping upward-left in depth, each with a shaded left bevel face carrying a tilted step numeral, a lit front triangle carrying an upright icon, inter-prism clipped cast shadows, and balanced left/right detail cards linked by horizontal leaders.",
-   "usageNote": "Suits 3–5 sequential stages, milestones, or maturity steps that build upward toward a summit or final outcome: product launch workflows, implementation phases, onboarding stages, maturity progressions, and project delivery lifecycles. Not for branching flows, cyclical loops, or quantitative data comparisons."
+   "usageNote": "Suits 3–5 sequential stages, milestones, or maturity steps that build upward toward a summit or final outcome: product launch workflows, implementation phases, onboarding stages, maturity progressions, and project delivery lifecycles. Not for branching flows, cyclical loops, or quantitative data comparisons.",
+   "width": 1024,
+   "height": 449,
+   "bytes": 58071,
+   "sha256": "caada41b3fee78e97a99b567053203a7c562ec83d47fca438a4e2652bd1c6842",
+   "thumbWidth": 1200,
+   "thumbHeight": 526,
+   "svg": "svg/process-triangular-prism-steps.svg",
+   "thumb": "thumbs/process-triangular-prism-steps.webp",
+   "reviewed": true
   },
   {
    "id": "process-triple-loop-arrows",
@@ -15659,7 +15713,16 @@
     "process"
    ],
    "description": "Three to six ordered stages rise from left to right on numbered blocks sharing one baseline, with an icon, title, and optional description above each tread.",
-   "usageNote": "Use for three to six stages that build on each other toward a goal, such as a maturity model, a career ladder, a growth plan, or levels of adoption. Not for steps that stay at the same level, cycles that repeat, parallel tracks, or items with no order."
+   "usageNote": "Use for three to six stages that build on each other toward a goal, such as a maturity model, a career ladder, a growth plan, or levels of adoption. Not for steps that stay at the same level, cycles that repeat, parallel tracks, or items with no order.",
+   "width": 1018,
+   "height": 483,
+   "bytes": 53578,
+   "sha256": "982be5eabe9a30d2b13b9fade79c6bbf68572dc9b3fc655368f5a95bc2c1475e",
+   "thumbWidth": 1200,
+   "thumbHeight": 569,
+   "svg": "svg/steps-ascending-staircase-icon-captions.svg",
+   "thumb": "thumbs/steps-ascending-staircase-icon-captions.webp",
+   "reviewed": true
   },
   {
    "id": "steps-book-stack-staircase",
@@ -15678,7 +15741,16 @@
     "cards"
    ],
    "description": "Three to nine ordered step cards in a balanced grid, each with an icon, a legible two-digit sequence number, a title, and optional description. Equal card sizes and centered short final rows preserve reading order.",
-   "usageNote": "Use for three to nine steps of one process that each need a few lines of explanation, such as a getting-started guide, a method, or a service delivery process. Not for steps that need arrows or a path between them, dated milestones, parallel tracks, or unordered feature lists."
+   "usageNote": "Use for three to nine steps of one process that each need a few lines of explanation, such as a getting-started guide, a method, or a service delivery process. Not for steps that need arrows or a path between them, dated milestones, parallel tracks, or unordered feature lists.",
+   "width": 820,
+   "height": 414,
+   "bytes": 54849,
+   "sha256": "4ee6dc05772118e3ced0de953ebb2d6171b1907c4a5f1c28061ef8625c10a497",
+   "thumbWidth": 1200,
+   "thumbHeight": 606,
+   "svg": "svg/steps-card-grid-numbered-icons.svg",
+   "thumb": "thumbs/steps-card-grid-numbered-icons.webp",
+   "reviewed": true
   },
   {
    "id": "steps-center-spine-two-tracks",

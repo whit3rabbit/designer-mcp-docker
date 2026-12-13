@@ -1,0 +1,37 @@
+{
+ "id": "steps-card-grid-numbered-icons",
+ "title": "Steps · card grid · numbered icon headers · optional descriptions",
+ "description": "Three to nine ordered step cards in a balanced grid, each with an icon, a legible two-digit sequence number, a title, and optional description. Equal card sizes and centered short final rows preserve reading order.",
+ "usageNote": "Use for three to nine steps of one process that each need a few lines of explanation, such as a getting-started guide, a method, or a service delivery process. Not for steps that need arrows or a path between them, dated milestones, parallel tracks, or unordered feature lists.",
+ "categories": [
+  "process",
+  "cards"
+ ],
+ "width": 820,
+ "height": 414,
+ "bytes": 54849,
+ "sha256": "4ee6dc05772118e3ced0de953ebb2d6171b1907c4a5f1c28061ef8625c10a497",
+ "thumbWidth": 1200,
+ "thumbHeight": 606,
+ "upstream": {
+  "sha256": "5889a2e9f5af4940c2490961e8f490905ee0fc383d3a3d958771a6b40f9930a4",
+  "bytes": 22659,
+  "renderedAt": "2026-12-13T01:11:28.915Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:51:01.956Z",
+  "summary": "Rewrapped step 01 onto two balanced lines to remove the orphaned word, tightened step 02 and step 03 wording and line breaks, and mapped slate greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 7,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 237176,
+   "docxBytes": 182923,
+   "at": "2026-12-13T21:50:06.805Z"
+  }
+ }
+}

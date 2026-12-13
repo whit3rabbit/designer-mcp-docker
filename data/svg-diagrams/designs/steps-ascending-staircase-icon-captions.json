@@ -1,0 +1,36 @@
+{
+ "id": "steps-ascending-staircase-icon-captions",
+ "title": "Steps · ascending staircase · numbered blocks · icon captions on each tread",
+ "description": "Three to six ordered stages rise from left to right on numbered blocks sharing one baseline, with an icon, title, and optional description above each tread.",
+ "usageNote": "Use for three to six stages that build on each other toward a goal, such as a maturity model, a career ladder, a growth plan, or levels of adoption. Not for steps that stay at the same level, cycles that repeat, parallel tracks, or items with no order.",
+ "categories": [
+  "process"
+ ],
+ "width": 1018,
+ "height": 483,
+ "bytes": 53578,
+ "sha256": "982be5eabe9a30d2b13b9fade79c6bbf68572dc9b3fc655368f5a95bc2c1475e",
+ "thumbWidth": 1200,
+ "thumbHeight": 569,
+ "upstream": {
+  "sha256": "4079625996beecfc6417b3f299ad2d503bdf08906ed8d70fd07e90c213bcbfa7",
+  "bytes": 22784,
+  "renderedAt": "2026-12-13T01:11:26.628Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:50:50.901Z",
+  "summary": "Rewrote step 01 in active voice, rewrapped step 02 to remove the orphaned final word, and moved slate neutrals onto the zinc ramp.",
+  "changes": {
+   "textLines": 6,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 246823,
+   "docxBytes": 175617,
+   "at": "2026-12-13T21:49:58.747Z"
+  }
+ }
+}
