@@ -20,6 +20,8 @@
     "uikits": "node scripts/fetch-uikits.mjs",
     "refero-styles": "node scripts/fetch-refero-styles.mjs",
     "ui-catalogue": "node scripts/fetch-ui-catalogue.mjs",
+    "svg-diagrams": "node scripts/fetch-svg-diagrams.mjs",
+    "svg-diagrams:all": "node scripts/fetch-svg-diagrams.mjs --all",
     "presets": "node scripts/fetch-presets.mjs",
     "templates": "node scripts/stage-design-systems.mjs",
     "slopstrap": "node scripts/stage-slopstrap.mjs",

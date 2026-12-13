@@ -103,8 +103,83 @@ Completeness was verified by comparing the sitemap against every id found on
 all 52 collection pages: **0 style ids appear in collections that are missing
 from the sitemap.** The sitemap is the complete universe.
 
-## The non-Refero sources
+## The SVG Diagrams layer
 
+The SVG Diagrams layer is the one source that is neither Refero nor a package
+registry: it is a **documented public API** on svgdiagram.ai, a service whose
+whole purpose is to let agents draw diagrams.
+
+### The surfaces, classified
+
+| Path | robots.txt | HTTP | Verdict |
+|---|---|---|---|
+| `svgdiagram.ai/rest/v1/designs/summaries` | allowed | 200 | **Read** (the index of 1,073 published designs) |
+| `svgdiagram.ai/rest/v1/designs/:id` | allowed | 200 | **Read** (one design's schema, example, options) |
+| `svgdiagram.ai/rest/v1/designs/:id/render` | allowed | 200 | **Read** (renders a design with content) |
+| `svgdiagram.ai/rest/v1/designs/:id/preview.png` | allowed | 200 | Not fetched (the layer rasterises its own renders) |
+| `api.svgdiagram.ai/rest/v1/mcp` | allowed | 200 | Not fetched (the hosted MCP server; the same calls the REST API makes) |
+
+`svgdiagram.ai/robots.txt` allows every path except `/settings`, `/billing`
+and `/admin`, none of which this project touches. The service documents the
+REST API itself at `https://docs.svgdiagram.ai/templates`, and publishes the
+same endpoints through a hosted MCP server (`https://api.svgdiagram.ai/rest/v1/mcp`)
+and an MIT-licensed agent skill, both advertised as free, with no account,
+no API key and no paywall.
+
+### What the Terms allow
+
+The site's Terms draw one line, and this project stays on the right side of it:
+
+- **§8 — rendered diagrams are free.** "Diagrams you make with the service …
+  may be used for personal and commercial work, internal workflows, documents,
+  presentations, and websites. No attribution is required, and the default
+  caption line may be removed." The layer therefore bakes *rendered output*
+  with `caption: false`, and the gallery states that the output is free for
+  commercial use.
+- **§9 — the library is not redistributed.** "The template library is open to
+  use through the website, the API, the MCP server, and the agent skill. That
+  use does not include copying the library itself: you must not scrape,
+  extract, resell, or redistribute the templates as a collection, their
+  source, internal prompts, non-public APIs, model instructions, or
+  implementation details."
+
+So the layer reads the library **through its documented API**, which §9
+expressly allows, and it does **not** redistribute the library as a
+collection. Concretely:
+
+- The **index** (1,073 rows of id, title and categories) is public catalogue
+  metadata — the same list the public template gallery publishes — and it is
+  what makes the offline layer searchable.
+- The **rendered output** is what the Terms license for commercial use, and
+  it is what the gallery previews and the PowerPoint workflow embeds.
+- The **template internals** (each design's `contentSchema`, `example` and
+  `options`) are the reusable machinery of the library, so none of them is
+  kept. The fetcher reads a design to draw its render and drops the rest.
+  Neither the cache nor `data/svg-diagrams/` holds them.
+
+### What is read, and how much
+
+- **1,073** published designs, indexed once.
+- Each design **rendered once** from its own example content, as SVG with a
+  caption suppressed. `npm run svg-diagrams` renders three designs per
+  category, and `npm run svg-diagrams:all` renders every published design.
+- Every render is rate-limited: the service allows 60 renders a minute per
+  IP, and the fetcher spaces them at 1.1 s with backoff on a 429.
+- Each render is then **reviewed and edited in this repository**
+  (`scripts/edit-svg-diagrams.mjs`): wording tightened, greys moved onto the
+  gallery's zinc ramp, text contrast corrected, and the diagram placed in a
+  real slide and a page before it is published to `data/svg-diagrams/`.
+  `designs/<id>.json` records the hash of the original render beside the
+  hash of the reviewed file, so every edit is on record.
+
+### Attribution
+
+The layer ships a `NOTICE.md` next to the baked assets, naming svgdiagram.ai
+and its author (Tony Zedginidze, Boring Dystopia Development) and repeating
+the licence position. Third-party logos that appear inside a rendered diagram
+remain the user's responsibility to license.
+
+## The non-Refero sources
 The other sources are public git repositories and package registries, not
 scraped pages. The robots.txt reasoning above applies only to Refero: a git
 repository has no robots.txt, and its licence is the permission.

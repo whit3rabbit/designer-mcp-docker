@@ -172,6 +172,11 @@ export function parseDesignerRef(raw) {
       return { kind, set, id, ref: `designer:icon:${set}:${id}` };
     }
 
+    case "diagram": {
+      if (rest.length !== 1) return null;
+      return { kind, id: rest[0], ref: `designer:diagram:${rest[0]}` };
+    }
+
     case "catalogue": {
       const subkind = rest[0];
       if (subkind === "app" && (rest.length === 2 || rest.length === 3)) {

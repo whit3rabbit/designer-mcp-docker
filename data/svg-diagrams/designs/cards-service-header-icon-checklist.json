@@ -1,0 +1,37 @@
+{
+ "id": "cards-service-header-icon-checklist",
+ "title": "Cards · service icon headers · divided inclusion checklists",
+ "description": "Two to four service cards in one row, with measured icon headers, independent optional descriptions, aligned dividers and checklists of supplied inclusions.",
+ "usageNote": "Use for parallel services, offerings, practice areas or modules with explicit included points. Not for prices, feature-by-feature comparisons, ordered steps or inferred benefits.",
+ "categories": [
+  "cards",
+  "list"
+ ],
+ "width": 896,
+ "height": 335,
+ "bytes": 53615,
+ "sha256": "1b532079fe8daba8bff20439dec555208602f305202cfad8d111ceb93ecc13e9",
+ "thumbWidth": 1200,
+ "thumbHeight": 449,
+ "upstream": {
+  "sha256": "fb3b7cb3c294b0d90dca2c277008776984981acae5074da1883b83273d03baff",
+  "bytes": 17954,
+  "renderedAt": "2026-12-12T22:22:42.952Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T02:45:43.121Z",
+  "summary": "Tightened wording: subtitle now names the three service areas and the padded 'supplied' template phrase was dropped from all three card descriptions; colours untouched as all passed contrast.",
+  "changes": {
+   "textLines": 4,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 191709,
+   "docxBytes": 137305,
+   "at": "2026-12-13T02:45:08.233Z"
+  }
+ }
+}

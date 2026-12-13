@@ -1,0 +1,37 @@
+{
+ "id": "decision-tree-top-down-answer-pills-outcome-cards",
+ "title": "Decision tree · top-down · question diamonds · answer pills · outcome icon cards",
+ "description": "A top-down decision tree with measured question diamonds, answer pills on separate child drops, and outcome cards holding an icon, title, and optional description. A flat panel keeps the graph readable across supported materials and border choices.",
+ "usageNote": "Use for one to four questions with two or three answers each that lead to two to six outcomes over up to four levels, such as choosing a plan, approving a request, triaging a ticket, or picking a tool. Not for linear processes, timelines, org charts, taxonomies, or comparison tables.",
+ "categories": [
+  "tree",
+  "flowchart"
+ ],
+ "width": 1256,
+ "height": 723,
+ "bytes": 57572,
+ "sha256": "e907bf58d724fbf3ba722e857aeb2b26f12805a52743943967fbd68e35c527d6",
+ "thumbWidth": 1200,
+ "thumbHeight": 691,
+ "upstream": {
+  "sha256": "a7a92662021beb2a3269d835dcf417d2dce708ad6a0cabd920eeeed21774cda3",
+  "bytes": 26756,
+  "renderedAt": "2026-12-12T22:21:58.916Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T02:45:47.238Z",
+  "summary": "Moved the near-miss accent blue #184099 to #1e40af on question titles and Yes/No pills; wording already clean, so text unchanged; greys moved to zinc automatically.",
+  "changes": {
+   "textLines": 0,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 234188,
+   "docxBytes": 175404,
+   "at": "2026-12-13T02:45:23.738Z"
+  }
+ }
+}

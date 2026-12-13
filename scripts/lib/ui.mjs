@@ -133,6 +133,7 @@ const PILLAR_FOR = {
   dashboards: "starters",
   slopstrap: "starters",
   presets: "presets",
+  "svg-diagrams": "svg-diagrams",
   assets: "assets",
   docs: "assets",
 };
@@ -169,6 +170,7 @@ export function nav(active) {
       ${tab("/components", "Components", "components")}
       ${tab("/starters", "Starters", "starters")}
       ${tab("/presets", "Effects &amp; Presets", "presets")}
+      ${tab("/svg-diagrams", "SVG Diagrams", "svg-diagrams")}
       ${tab("/assets", "Assets &amp; Docs", "assets")}
       <a class="tab nav-mobile-skill" href="/skill">Download Skill ZIP</a>
     </div>

@@ -1,0 +1,37 @@
+{
+ "id": "map-us-states-shaded-values-ranked-ledger",
+ "title": "Choropleth map · United States · states shaded by value · state codes · top-five ledger · color key",
+ "description": "The fifty states and the District of Columbia in the Albers USA projection, each supplied state shaded on one sequential ramp from the lowest to the highest value and marked with its postal code where the state has room. States without a supplied value keep a neutral fill named in the key, a color scale gives the ramp's two ends, and a ledger beside the map lists the five highest states with their values.",
+ "usageNote": "Use for one amount per US state across three to fifty-one states: customers, stores, sales, rates or survey results by state. States the request gives no value for stay visibly unvalued. Not for cities or exact points (use a point map), other countries, two measures at once, or categories rather than amounts.",
+ "categories": [
+  "map",
+  "chart"
+ ],
+ "width": 948,
+ "height": 603,
+ "bytes": 281926,
+ "sha256": "2751a02ea92b54407002781eaae29e2ea05778cd52cb5e0ac8978b16837c5d14",
+ "thumbWidth": 1200,
+ "thumbHeight": 763,
+ "upstream": {
+  "sha256": "d486d8a6eec6122eaa65d94141dab0346b0298b4e1515d2cb3515a8ea905a570",
+  "bytes": 255396,
+  "renderedAt": "2026-12-13T00:59:26.594Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T02:45:35.876Z",
+  "summary": "Subtitle now begins with Example instead of Illustrative; greys moved to the zinc ramp automatically; the sequential scale and all data kept as-is.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 371837,
+   "docxBytes": 316116,
+   "at": "2026-12-13T02:44:24.504Z"
+  }
+ }
+}

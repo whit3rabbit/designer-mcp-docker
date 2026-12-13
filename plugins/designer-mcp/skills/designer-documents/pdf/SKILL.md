@@ -10,6 +10,8 @@ license: Apache-2.0. LICENSE.txt has complete terms. Rewritten to be agent/harne
 
 This guide covers essential PDF processing operations using Python libraries and command-line tools. For advanced features, JavaScript libraries, and detailed examples, see [REFERENCE.md](REFERENCE.md). If you need to fill out a PDF form, read [FORMS.md](FORMS.md) and follow its instructions.
 
+To place a diagram in a PDF, start from [../references/diagrams.md](../references/diagrams.md).
+
 This skill ships in the designer-documents skill of the designer-mcp plugin (see [../../design-system/SKILL.md](../../design-system/SKILL.md)) as the toolchain for producing PDF deliverables (design specs, one-page style boards, brand guideline exports) and for rasterizing reference PDFs (brand books, briefs, competitor decks) before grounding a design in them. This skill provides the file mechanics. The design-system skill provides the design decisions.
 
 ## Contents

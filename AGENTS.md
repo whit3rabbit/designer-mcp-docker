@@ -56,6 +56,7 @@ local cache and built frontend with zero outbound network calls:
 | `/design/:id` | Classic Refero or OpenDesign detail page: screenshot or live OpenDesign / Claude Design preview, tokens, type scale, `DESIGN.md`, copyable `designer:<source>:<id>` theme reference, and a direct Deep Style Profile banner when a matching Refero Styles record exists |
 | `/refero-styles` and `/refero-styles/style/:uuid` | 788 Refero Styles: per-site deep design-system profiles with named color tokens, surfaces, component CSS recipes, typography with substitutes, dos/donts, mirrored SVG/WebP assets (`/refero-styles/asset/:file`), Refero-authored `DESIGN.md`, and cross-link back to `/design/:id`; `/api/refero-styles*` serves JSON |
 | `/catalogue`, `/catalogue/mobile`, `/catalogue/web`, `/catalogue/app/:slug` | Inspiration — App Screens (`Danil0v3s/ui-catalogue`): **192 real apps (127 mobile, 65 web) & 66,846 searchable screen captions** with compressed top-20 offline screen WebP previews per app (`/catalogue/app/:slug`); `/api/catalogue/*` serves JSON |
+| `/svg-diagrams` and `/svg-diagrams/:id` | SVG Diagrams: **1,073 reviewed diagrams in 27 categories** (timelines, flowcharts, architecture, org charts, SWOT, funnels, cycles, roadmaps, charts) rendered from the svgdiagram.ai template library, each reviewed on the gallery palette and published with an import proof (`/svg-diagrams/:id.svg` serves the SVG, `/api/svg-diagrams` serves JSON) |
 | `/components` and `/api/components-hub.json` | Unified Components Hub: **2,035 components across 25 libraries** with explicit Library, Stack, and Live/Docs badges, library filter bar (GradientDeck AI, shadcn/ui, ReUI, HeroUI v3, Mantine, daisyUI, HyperUI, Base UI, plus all 16 UI kits), stack filter, and cross-library spotlight; initial SSR renders the 110 GradientDeck AI + Slopstrap cards with thumbnails |
 | `/components/compare` and `/components/compare/:slug` | Cross-Library Component Comparator: **49 canonical generic UI primitives** (Button, Dialog, Tabs, Accordion, Table, Card, Input, Select, Tooltip, Badge, Alert, Drawer, etc.) with an interactive Library Switcher tab bar framing live offline previews and docs side by side |
 | `/components/icons` | Offline Icons Browser: five packs (Lucide from cached `lucide.min.js`; Tabler, Phosphor, Hugeicons, Radix baked to `/assets/<v>/icons/<pack>.json` by `frontend/icon-packs.mjs`, lazy-loaded per pack, `?pack=` / `?style=` URL sync) with size/stroke/color sliders and one-click Copy SVG and React JSX. Pack metadata lives once in `scripts/lib/icon-packs.mjs`, shared with `design_resolve` |
@@ -121,9 +122,9 @@ network requests**:
   `themeHead()`, `nav(active)`, and `subnav(items, active)`.
   `scripts/lib/kit-ui.mjs` delegates `kitNav()` and `KIT_CSS` to `ui.mjs` so
   `/` and `/design/:id` match every other page.
-- **6-pillar top navigation**: The nav is organized into **6 task-oriented
+- **7-pillar top navigation**: The nav is organized into **7 task-oriented
   pillars**: `Design Systems`, `Inspiration`, `Components`, `Starters`,
-  `Effects & Presets`, and `Assets & Docs`, plus a Light/Dark toggle and `Skill`
+  `Effects & Presets`, `SVG Diagrams`, and `Assets & Docs`, plus a Light/Dark toggle and `Skill`
   link. Section sub-pages use `subnav()` strips below the main bar, and **every
   legacy library URL** (`/refero-styles`, `/templates`, `/reui`, `/heroui`,
   `/mantine`, `/daisyui`, `/baseui`, `/uikits`, `/tailwind`, `/dashboards`,
@@ -349,6 +350,16 @@ five concrete ways:
   are incremental and content-addressed, so `npm run refero-styles` refetches
   only what is new. Screenshots are baked as local WebP; the video previews
   are not fetched.
+- The SVG Diagrams layer is gallery **and** MCP covered: the `/svg-diagrams`
+  routes above plus `design_diagram` (search, get, facets) and `design_resolve`
+  for `designer:diagram:<id>`, over the same baked `data/svg-diagrams/`. Every
+  render was reviewed before it was published with
+  `scripts/edit-svg-diagrams.mjs`. The review tightened the wording, moved
+  greys onto the gallery's zinc ramp, and corrected text contrast. It also
+  placed the diagram in a real slide and a page. The fetch cache is a download
+  target only. Never edit a reviewed diagram by hand: it embeds a wider font
+  repertoire than upstream, and only `apply` keeps width, numbers and font in
+  step.
 - Every `design_*` reply lands in a model's context. Keep replies inside the
   byte budgets `selftest.mjs` asserts (section 6), and keep `tools/list`
   inside its budget too. Rows are summaries with `detail: "full"` as the
@@ -506,6 +517,7 @@ five concrete ways:
 | `data/libraries/` | hand-authored library install manifests (no fetcher, no network), copied into `bake/libraries.json` + `bake/libraries/` by `npm run bake` |
 | `data/slopstrap/` | vendored Slopstrap framework (upstream zip verbatim, css/js, examples, catalog record, no fetcher), copied into `bake/slopstrap/` by `npm run bake` and staged into a live cache by `npm run slopstrap` |
 | `data/uikits/` | hand-authored pins for the UI kits layer (`pins.json`: 15 kit specs, npm tarball / GitHub tarball / llms.txt sources with licence pins), consumed by `scripts/fetch-uikits.mjs` into `bake/uikits/` |
+| `data/svg-diagrams/` | the versioned SVG Diagrams layer: every reviewed diagram (`svg/`, `thumbs/`, `designs/` records), the catalog and `NOTICE.md`, copied into `bake/svg-diagrams/` by `npm run bake`. The fetch cache is only a download target, and `fonts/` stays out of the bake. Review one diagram with `scripts/edit-svg-diagrams.mjs` |
 | `dist/` | built skill zip |
 
 - Changing cache format or fetchers: run `npm run bake`, then `npm test`

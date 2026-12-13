@@ -170,6 +170,14 @@ import {
   designsSubnav,
 } from "./lib/ui.mjs";
 import { readPicks, addPick, removePick, clearPicks, picksFilePath } from "./lib/picks.mjs";
+import {
+  readSvgDiagram,
+  readSvgDiagramCatalog,
+  readSvgDiagramSvg,
+  readSvgDiagramThumb,
+  svgDiagramFacets,
+} from "./lib/svg-diagrams.mjs";
+import { svgDiagramsHtml, svgDiagramDetailHtml } from "./lib/svg-diagrams-ui.mjs";
 import { buildUnifiedDesignsIndex } from "./lib/designs-index.mjs";
 import { unifiedDesignsHtml } from "./lib/designs-ui.mjs";
 import { buildUnifiedComponentsHub, loadComponentRecords } from "./lib/components-index.mjs";
@@ -1764,11 +1772,57 @@ const server = createServer(async (req, res) => {
       return json(res, 200, component);
     }
 
+    // ---------------------------------------------------- SVG Diagrams
+    if (p === "/svg-diagrams" || p === "/svg-diagrams/") {
+      return sendCachedHtml(res, "/svg-diagrams", async () => {
+        const catalog = await readSvgDiagramCatalog();
+        return svgDiagramsHtml(catalog, svgDiagramFacets(catalog));
+      });
+    }
+
+    if (p === "/api/svg-diagrams") {
+      const catalog = await readSvgDiagramCatalog();
+      const facets = svgDiagramFacets(catalog);
+      return json(res, 200, {
+        updatedAt: catalog.updatedAt,
+        total: catalog.total,
+        baked: catalog.baked,
+        categories: facets.categories,
+        designs: catalog.designs,
+      });
+    }
+
+    // The rendered SVG and its thumbnail, served straight from the cache.
+    const mDiagramAsset = p.match(/^\/svg-diagrams\/([a-z0-9-]+)\.(svg|webp)$/);
+    if (mDiagramAsset) {
+      const [, id, ext] = mDiagramAsset;
+      const bytes = ext === "svg" ? await readSvgDiagramSvg(id) : await readSvgDiagramThumb(id);
+      if (!bytes) return json(res, 404, { error: "diagram not in cache" });
+      res.writeHead(200, {
+        "content-type": ext === "svg" ? "image/svg+xml" : "image/webp",
+        "content-length": bytes.length,
+        "cache-control": "public, max-age=86400",
+      });
+      return res.end(bytes);
+    }
+
+    const mDiagram = p.match(/^\/svg-diagrams\/([a-z0-9-]+)$/);
+    if (mDiagram) {
+      const id = mDiagram[1];
+      const catalog = await readSvgDiagramCatalog();
+      const design = (catalog.designs || []).find((d) => d.id === id);
+      if (!design) return json(res, 404, { error: "diagram not in catalogue", id });
+      // Keyed by a design id that exists, so the cache is bounded by the index.
+      return sendCachedHtml(res, `/svg-diagrams/${id}`, async () => {
+        const detail = await readSvgDiagram(id);
+        return svgDiagramDetailHtml(design, detail, { catalog });
+      });
+    }
+
     // ---------------------------------------------------- preset catalogs
     if (p === "/presets" || p === "/presets/") {
       return sendHtml(res, presetsHtml(await readPresetsIndex()));
     }
-
     if (p === "/api/presets") {
       return json(res, 200, await readPresetsIndex());
     }

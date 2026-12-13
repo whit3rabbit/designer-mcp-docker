@@ -1,0 +1,17 @@
+{
+ "source": "https://svgdiagram.ai/rest/v1/designs",
+ "fetchedAt": "2026-12-13T01:14:38.772Z",
+ "endpoints": [
+  "GET /rest/v1/designs/summaries",
+  "GET /rest/v1/designs/:id",
+  "POST /rest/v1/designs/:id/render"
+ ],
+ "publishedDesigns": 1073,
+ "bakedDesigns": 1073,
+ "failures": [],
+ "terms": "https://svgdiagram.ai/terms",
+ "docs": "https://docs.svgdiagram.ai/templates",
+ "reviewedIn": "data/svg-diagrams",
+ "editTool": "scripts/edit-svg-diagrams.mjs",
+ "note": "Each designs/<id>.json records the hash of the render as fetched beside the hash of the reviewed file."
+}

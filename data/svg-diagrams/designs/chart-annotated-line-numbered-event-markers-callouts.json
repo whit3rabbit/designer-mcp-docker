@@ -1,0 +1,37 @@
+{
+ "id": "chart-annotated-line-numbered-event-markers-callouts",
+ "title": "Annotated line · one metric over equal periods · numbered event markers · measured callouts in clear space",
+ "description": "One metric over equal ordered periods as a line over a soft area. Supplied events are pinned to their exact periods as numbered markers on the line, each with a measured callout card holding its label, the exact value at that period and an optional short description, placed in clear space beside the curve with a short leader when it sits further out. The first and last values are labelled, and a caption states that events are noted at their period.",
+ "usageNote": "Suits explaining the turns in one measure over time: monthly active users with launches and outages, revenue with pricing changes, support volume with policy changes, website traffic with campaigns, headcount with reorganisations. Needs one finite value per period in one unit and 2–6 events at distinct supplied periods. Not for several series compared against each other, unequal time gaps, events between periods, or claims that an event caused a change.",
+ "categories": [
+  "chart",
+  "timeline"
+ ],
+ "width": 734,
+ "height": 531,
+ "bytes": 58555,
+ "sha256": "f122abaee94bdbd5b1f01c5263932ac6f84749a8b42f77374a4b8e155e5bc93a",
+ "thumbWidth": 1200,
+ "thumbHeight": 868,
+ "upstream": {
+  "sha256": "f6ca7347941a31eb0311fe8a99527ec71eb440b8dabf55d2d93bbd3310b15980",
+  "bytes": 29418,
+  "renderedAt": "2026-12-12T22:21:48.032Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T12:35:43.783Z",
+  "summary": "Subtitle no longer says fictional, the panel title states the unit instead of repeating the heading, and two callouts are rewrapped to balanced lines. Greys moved to zinc and two off-palette blues onto the accent.",
+  "changes": {
+   "textLines": 6,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 243696,
+   "docxBytes": 183434,
+   "at": "2026-12-13T12:35:26.263Z"
+  }
+ }
+}

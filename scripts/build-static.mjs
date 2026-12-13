@@ -97,6 +97,13 @@ import {
 } from "./lib/ui-catalogue-ui.mjs";
 import { loadFrontend, previewHtml } from "./lib/frontend.mjs";
 import {
+  SVG_DIAGRAMS_DIR,
+  readSvgDiagram,
+  readSvgDiagramCatalog,
+  svgDiagramFacets,
+} from "./lib/svg-diagrams.mjs";
+import { svgDiagramsHtml, svgDiagramDetailHtml } from "./lib/svg-diagrams-ui.mjs";
+import {
   KIT_STYLE_LINK,
   designDetailHtml,
   esc as kitEsc,
@@ -231,6 +238,7 @@ const STATIC_EXACT_ROUTES = new Map([
   ["/tailwind", "tailwind/index.html"],
   ["/tailwind/shadcn", "tailwind/shadcn/index.html"],
   ["/presets", "presets/index.html"],
+  ["/svg-diagrams", "svg-diagrams/index.html"],
   ["/templates", "templates/index.html"],
   ["/dashboards", "dashboards/index.html"],
   ["/mantine", "mantine/index.html"],
@@ -319,6 +327,16 @@ function relativizeHtml(html, depth, { assetBase, thumbMap, templateThumbMap } =
       if (raw.startsWith("/presets/")) {
         const kind = raw.slice("/presets/".length);
         if (kind && !/[/?#]/.test(kind)) return `${attr}="${p}presets/${kind}/index.html"`;
+      }
+      if (raw.startsWith("/svg-diagrams/")) {
+        let m;
+        // The rendered SVG and its thumbnail live beside the design page.
+        if ((m = raw.match(/^\/svg-diagrams\/([a-z0-9-]+)\.(svg|webp)$/))) {
+          return `${attr}="${p}svg-diagrams/media/${m[1]}.${m[2]}"`;
+        }
+        if ((m = raw.match(/^\/svg-diagrams\/([a-z0-9-]+)$/))) {
+          return `${attr}="${p}svg-diagrams/${m[1]}/index.html"`;
+        }
       }
       if (raw.startsWith("/template/")) {
         let m;
@@ -1178,7 +1196,37 @@ document.getElementById('copy-theme').addEventListener('click', async () => {
     });
   }
 
-  // 7j. UI Catalogue (Mobile & App Screens: 192 apps + offline WebP screen previews)
+  // 7j. SVG Diagrams (rendered SVG + WebP previews + the published index)
+  const svgCatalog = await readSvgDiagramCatalog();
+  if (svgCatalog.designs?.length) {
+    const svgFacets = svgDiagramFacets(svgCatalog);
+    await writeJson("api/svg-diagrams.json", {
+      updatedAt: svgCatalog.updatedAt,
+      total: svgCatalog.total,
+      baked: svgCatalog.baked,
+      categories: svgFacets.categories,
+      designs: svgCatalog.designs,
+    });
+    await writeOut(
+      "svg-diagrams/index.html",
+      relativizeHtml(svgDiagramsHtml(svgCatalog, svgFacets), 1, { assetBase }),
+    );
+    // Only the designs with a baked render get a page and its assets.
+    const rendered = svgCatalog.designs.filter((d) => d.svg);
+    await mapLimit(rendered, 24, async (design) => {
+      const detail = await readSvgDiagram(design.id);
+      await writeOut(
+        `svg-diagrams/${design.id}/index.html`,
+        relativizeHtml(svgDiagramDetailHtml(design, detail, { catalog: svgCatalog }), 2, { assetBase }),
+      );
+    });
+    for (const design of rendered) {
+      await copyOut(join(SVG_DIAGRAMS_DIR, "svg", `${design.id}.svg`), `svg-diagrams/media/${design.id}.svg`);
+      await copyOut(join(SVG_DIAGRAMS_DIR, "thumbs", `${design.id}.webp`), `svg-diagrams/media/${design.id}.webp`);
+    }
+  }
+
+  // 7k. UI Catalogue (Mobile & App Screens: 192 apps + offline WebP screen previews)
   const [catApps, catFacets, catProv, catScreensIdx] = await Promise.all([
     readUiCatalogueApps(),
     readUiCatalogueFacets(),

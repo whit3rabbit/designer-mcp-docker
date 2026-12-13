@@ -117,6 +117,7 @@ const required = [
   "skills/designer-mcp/references/library-setup.md",
   "skills/designer-mcp/references/skill-directory.md",
   "skills/designer-documents/SKILL.md",
+  "skills/designer-documents/references/diagrams.md",
   "skills/designer-dashboards/SKILL.md",
   "skills/designer-dashboards/LICENSE.txt",
   "skills/designer-dashboards/rules/AGENTS.md",

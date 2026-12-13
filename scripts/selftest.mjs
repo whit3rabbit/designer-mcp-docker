@@ -33,6 +33,7 @@ import http from "node:http";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { tmpdir } from "node:os";
+import { sha256, structureProblems } from "./lib/svg-diagrams-edit.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 
@@ -4106,6 +4107,63 @@ section("15. Consolidated v2 MCP surface (default 17 tools)");
         : bad("design_catalogue screens search (hasImage: true) failed");
     } else {
       ok("design_catalogue live checks skipped (ui-catalogue not in cache)");
+    }
+
+    // SVG Diagrams (search, get, facets, resolve), and every published diagram.
+    const diagramCatalogPath = join(CACHE_DIR, "svg-diagrams", "catalog.json");
+    if (existsSync(diagramCatalogPath)) {
+      const diagramRows = JSON.parse(readFileSync(diagramCatalogPath, "utf8")).designs || [];
+      const diagramPublished = diagramRows.filter((d) => d.svg);
+      const diagramFacets = toolJson(await v2Call("tools/call", { name: "design_diagram", arguments: { mode: "facets" } }));
+      // A facet count is taken from the rows. One added to a total the catalog
+      // already carries comes out doubled.
+      const miscounted = (diagramFacets.categories || []).filter((c) => c.total !== diagramRows.filter((d) => (d.categories || []).includes(c.id)).length);
+      diagramFacets.available === true && diagramFacets.total === diagramRows.length && diagramFacets.baked === diagramPublished.length && diagramFacets.categories?.length >= 27 && miscounted.length === 0
+        ? ok(`design_diagram facets reports ${diagramFacets.total} designs, ${diagramFacets.baked} rendered, in ${diagramFacets.categories.length} categories, counted from the rows`)
+        : bad(`design_diagram facets wrong (total ${diagramFacets.total}, miscounted: ${miscounted.map((c) => c.id).join(", ") || "none"})`);
+
+      const diagramFound = toolJson(await v2Call("tools/call", { name: "design_diagram", arguments: { query: "swot", limit: 5 } }));
+      (diagramFound.designs?.length || 0) > 0 && diagramFound.designs.every((d) => d.ref === `designer:diagram:${d.id}` && (d.categories || []).includes("swot"))
+        ? ok(`design_diagram search returned ${diagramFound.total} SWOT designs with refs`)
+        : bad("design_diagram search failed");
+
+      // A mode with nothing behind it must fail loudly, not answer with an empty list.
+      toolFailed(await v2Call("tools/call", { name: "design_diagram", arguments: { mode: "icons" } }))
+        ? ok("design_diagram rejects an unknown mode")
+        : bad("design_diagram accepted an unknown mode");
+
+      if (diagramPublished.length) {
+        const first = diagramPublished[0];
+        const got = toolJson(await v2Call("tools/call", { name: "design_diagram", arguments: { mode: "get", design: first.id } }));
+        got.design === first.id && got.svgPath === first.svg && got.galleryRoute === `/svg-diagrams/${first.id}` && (!got.localSvgPath || existsSync(got.localSvgPath))
+          ? ok(`design_diagram get names the render of ${first.id}`)
+          : bad(`design_diagram get failed for ${first.id}`);
+        const resolvedDiagram = toolJson(await v2Call("tools/call", { name: "design_resolve", arguments: { ref: `designer:diagram:${first.id}` } }));
+        resolvedDiagram.found === true && resolvedDiagram.data?.svgPath === first.svg && resolvedDiagram.nextTools?.includes("design_diagram")
+          ? ok(`design_resolve resolves designer:diagram:${first.id}`)
+          : bad("design_resolve failed for a diagram ref");
+
+        // Every published diagram: valid, both fonts embedded, hashed to its
+        // record, and reviewed with a passing import proof.
+        const brokenDiagrams = [];
+        for (const row of diagramPublished) {
+          const file = join(CACHE_DIR, "svg-diagrams", row.svg);
+          const recordFile = join(CACHE_DIR, "svg-diagrams", "designs", `${row.id}.json`);
+          if (!existsSync(file) || !existsSync(recordFile)) { brokenDiagrams.push(`${row.id} (file)`); continue; }
+          const source = readFileSync(file, "utf8");
+          const record = JSON.parse(readFileSync(recordFile, "utf8"));
+          if (structureProblems(source).length) brokenDiagrams.push(`${row.id} (structure)`);
+          if (record.sha256 !== sha256(Buffer.from(source))) brokenDiagrams.push(`${row.id} (hash)`);
+          if (row.reviewed !== true || record.review?.status === "imported" || record.review?.import?.ok !== true) brokenDiagrams.push(`${row.id} (review)`);
+        }
+        brokenDiagrams.length === 0
+          ? ok(`all ${diagramPublished.length} published diagrams are valid, hashed, reviewed and carry an import proof`)
+          : bad(`published diagrams failing checks (${brokenDiagrams.length}): ${brokenDiagrams.slice(0, 6).join(", ")}`);
+      } else {
+        ok("design_diagram get and resolve skipped (no reviewed diagram baked)");
+      }
+    } else {
+      ok("design_diagram live checks skipped (svg-diagrams not in cache)");
     }
   } finally {
     v2Mcp.kill();
