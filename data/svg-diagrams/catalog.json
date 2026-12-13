@@ -24,31 +24,31 @@
    "id": "timeline",
    "title": "Timeline",
    "total": 87,
-   "baked": 19
+   "baked": 20
   },
   {
    "id": "roadmap",
    "title": "Roadmap",
    "total": 60,
-   "baked": 15
+   "baked": 16
   },
   {
    "id": "process",
    "title": "Process",
    "total": 236,
-   "baked": 19
+   "baked": 20
   },
   {
    "id": "funnel",
    "title": "Funnel",
    "total": 45,
-   "baked": 17
+   "baked": 19
   },
   {
    "id": "cycle",
    "title": "Cycle",
    "total": 74,
-   "baked": 40
+   "baked": 41
   },
   {
    "id": "flowchart",
@@ -66,13 +66,13 @@
    "id": "org-chart",
    "title": "Org chart",
    "total": 9,
-   "baked": 7
+   "baked": 8
   },
   {
    "id": "tree",
    "title": "Tree",
    "total": 34,
-   "baked": 21
+   "baked": 23
   },
   {
    "id": "mind-map",
@@ -84,13 +84,13 @@
    "id": "pyramid",
    "title": "Pyramid",
    "total": 36,
-   "baked": 12
+   "baked": 13
   },
   {
    "id": "layers",
    "title": "Layers",
    "total": 58,
-   "baked": 21
+   "baked": 23
   },
   {
    "id": "matrix",
@@ -138,7 +138,7 @@
    "id": "list",
    "title": "List",
    "total": 32,
-   "baked": 14
+   "baked": 15
   },
   {
    "id": "cards",
@@ -166,7 +166,7 @@
   }
  ],
  "total": 1073,
- "baked": 272,
+ "baked": 280,
  "designs": [
   {
    "id": "anatomy-center-subject-side-callouts-markers",
@@ -4449,7 +4449,16 @@
     "process"
    ],
    "description": "Three to six sharpened pencils lie on the sides of a regular polygon, each pointing clockwise at the next pencil's eraser end. Every pencil is drawn from shapes: a rounded eraser, a ridged metal ferrule, a hexagonal barrel shown as three lit facets in a hexagon's projected shares with scalloped ends, and a wooden cone ending in a colored lead. Each barrel carries its stage's title, turned to stay upright; a numbered description stands outside the polygon beside its pencil, and an optional label sits on a polygon plate in the middle.",
-   "usageNote": "Use for three to six stages of a repeating creative or production loop: a writing or editorial cycle, iterative design steps, content production, lesson planning, review and revision rounds. Order is clockwise from the top; equal pencils imply no size, duration or rank. Not for quantities, linear processes with a fixed end, long stage titles, more than six stages or hierarchies."
+   "usageNote": "Use for three to six stages of a repeating creative or production loop: a writing or editorial cycle, iterative design steps, content production, lesson planning, review and revision rounds. Order is clockwise from the top; equal pencils imply no size, duration or rank. Not for quantities, linear processes with a fixed end, long stage titles, more than six stages or hierarchies.",
+   "width": 1010,
+   "height": 787,
+   "bytes": 61866,
+   "sha256": "0a85e2ebd70e2b4e5842d943a4443d4e8cff4d1d3592aa7063f051c88fed932a",
+   "thumbWidth": 1200,
+   "thumbHeight": 935,
+   "svg": "svg/cycle-pencil-polygon-tips.svg",
+   "thumb": "thumbs/cycle-pencil-polygon-tips.webp",
+   "reviewed": true
   },
   {
    "id": "cycle-pentagon-aperture-wedges",
@@ -6935,7 +6944,16 @@
     "funnel"
    ],
    "description": "One projected cone, point down, seen slightly from above and cut into three to six equal frustum slices with gaps between them. Each slice has elliptical rims at one tilt, a lit cut lip and a curved wall shaded by angle from its lit to its shaded flank; the top slice's open mouth shows the inner back wall. A faint ghost of the whole cone shows through the gaps so the silhouette stays continuous. Each slice carries a marker on its front face with a leader to one side column holding the stage's count, its conversion from the previous stage, its title and a one-line note.",
-   "usageNote": "Use for three to six ordered stages that narrow a counted cohort: hiring pipelines, sales pipelines, sign-up and checkout journeys, admissions, grant or vendor screening. Conversion between stages is calculated from the supplied counts; slice heights and taper are schematic and show order only. Not for proportional stage areas, uncounted conceptual stages, branching routes or stages that can grow."
+   "usageNote": "Use for three to six ordered stages that narrow a counted cohort: hiring pipelines, sales pipelines, sign-up and checkout journeys, admissions, grant or vendor screening. Conversion between stages is calculated from the supplied counts; slice heights and taper are schematic and show order only. Not for proportional stage areas, uncounted conceptual stages, branching routes or stages that can grow.",
+   "width": 662,
+   "height": 587,
+   "bytes": 225750,
+   "sha256": "83e5ecce6d75f0d6b3221d9c65c2b36773c9e15967cafd45e232d8e5275cae6b",
+   "thumbWidth": 1200,
+   "thumbHeight": 1064,
+   "svg": "svg/funnel-sliced-cone-frustums.svg",
+   "thumb": "thumbs/funnel-sliced-cone-frustums.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-stacked-right-callouts",
@@ -6944,7 +6962,16 @@
     "funnel"
    ],
    "description": "Stacked curved tapered bands with optional supplied values, each connected to a right-hand icon callout. A visible schematic label makes clear that the taper does not encode quantities.",
-   "usageNote": "Use for three to six narrowing stages such as acquisition, sales qualification, hiring, or filtering, with optional supplied count, percentage or amount labels in one consistent measure. The taper is schematic rather than proportional to values. Not for exact quantitative area comparisons, cycles or branching processes."
+   "usageNote": "Use for three to six narrowing stages such as acquisition, sales qualification, hiring, or filtering, with optional supplied count, percentage or amount labels in one consistent measure. The taper is schematic rather than proportional to values. Not for exact quantitative area comparisons, cycles or branching processes.",
+   "width": 736,
+   "height": 651,
+   "bytes": 53548,
+   "sha256": "d5cef56542c6dce598dc8afffc63dd572d6bd5733b2a26565796bfaa0c6186ed",
+   "thumbWidth": 1200,
+   "thumbHeight": 1061,
+   "svg": "svg/funnel-stacked-right-callouts.svg",
+   "thumb": "thumbs/funnel-stacked-right-callouts.webp",
+   "reviewed": true
   },
   {
    "id": "funnel-stage-gate-packed-idea-units",
@@ -8121,7 +8148,16 @@
     "list"
    ],
    "description": "An upright 3D traffic cone drawn as a tapered conical frustum with a rounded top collar and beveled perspective square plinth base, divided into three to six curved horizontal bands that alternate rich palette hues with subtly tinted reflective collars. Each band carries a centered circular icon badge inside its curved seams and connects from a marker on the cone flank to its title and description, alternating left and right from top to bottom.",
-   "usageNote": "Use for three to six ordered layers, safeguards, priority tiers, or readiness checkpoints read from top to bottom—such as incident response safeguards, production launch readiness, safety compliance checks, risk mitigation layers, or quality assurance gates. Band heights and the cone's taper are schematic and carry no quantitative size. Not for proportional funnels, numeric comparisons, cycles, branching flows, or dated timelines."
+   "usageNote": "Use for three to six ordered layers, safeguards, priority tiers, or readiness checkpoints read from top to bottom—such as incident response safeguards, production launch readiness, safety compliance checks, risk mitigation layers, or quality assurance gates. Band heights and the cone's taper are schematic and carry no quantitative size. Not for proportional funnels, numeric comparisons, cycles, branching flows, or dated timelines.",
+   "width": 888,
+   "height": 545,
+   "bytes": 72372,
+   "sha256": "d52dbc7b7a9cae0dfdaf6c667cf83d298d68855acd4a2dd627de3e108030843f",
+   "thumbWidth": 1200,
+   "thumbHeight": 736,
+   "svg": "svg/layers-traffic-cone-bands.svg",
+   "thumb": "thumbs/layers-traffic-cone-bands.webp",
+   "reviewed": true
   },
   {
    "id": "list-jigsaw-pencil-pieces",
@@ -9376,7 +9412,16 @@
     "tree"
    ],
    "description": "A reporting tree of measured round avatars and centered name/role captions, with one shared reporting rail per parent and space reserved for every subtree.",
-   "usageNote": "Use for a compact picture of three to twenty people over at most three levels, with up to six direct reports each, such as a small company's whole team, a department with its leads and members, or a committee, with or without names. Not for processes, timelines, comparisons, taxonomies of things, or orgs deeper than three levels."
+   "usageNote": "Use for a compact picture of three to twenty people over at most three levels, with up to six direct reports each, such as a small company's whole team, a department with its leads and members, or a committee, with or without names. Not for processes, timelines, comparisons, taxonomies of things, or orgs deeper than three levels.",
+   "width": 952,
+   "height": 433,
+   "bytes": 59887,
+   "sha256": "a3717bf0dc5a34d560de14074acc19882569b9ef2066917cf2b3e9c0547bcecd",
+   "thumbWidth": 1200,
+   "thumbHeight": 546,
+   "svg": "svg/org-chart-top-down-round-avatars-names-below.svg",
+   "thumb": "thumbs/org-chart-top-down-round-avatars-names-below.webp",
+   "reviewed": true
   },
   {
    "id": "org-chart-top-down-stacked-initials-cards",
@@ -10857,7 +10902,16 @@
     "layers"
    ],
    "description": "Four to six overlapping diagonal folded ribbon slats climbing into a stepped pyramid with inter-slat cast shadows and apex icons, folding sharply at the crest into full-width horizontal numbered banner tracks with titles and descriptions, balanced by an executive overview note in the upper-left pocket.",
-   "usageNote": "Suits 4–6 tier hierarchical models, maturity ladders, capability stacks, or priority frameworks where each layer needs both a visual stacked-pyramid position and a scannable full-width horizontal description track, such as data maturity stacks, security defense layers, or product strategy tiers. Pyramid proportions are schematic; not for quantitative area charts."
+   "usageNote": "Suits 4–6 tier hierarchical models, maturity ladders, capability stacks, or priority frameworks where each layer needs both a visual stacked-pyramid position and a scannable full-width horizontal description track, such as data maturity stacks, security defense layers, or product strategy tiers. Pyramid proportions are schematic; not for quantitative area charts.",
+   "width": 948,
+   "height": 563,
+   "bytes": 59350,
+   "sha256": "e1862d80edaf960e6211302a0d4d65c15bc20fc55070b050b067ba282ea67cd1",
+   "thumbWidth": 1200,
+   "thumbHeight": 713,
+   "svg": "svg/pyramid-folded-slat-banners.svg",
+   "thumb": "thumbs/pyramid-folded-slat-banners.webp",
+   "reviewed": true
   },
   {
    "id": "pyramid-interlocking-hexagon-puzzle",
@@ -11498,7 +11552,16 @@
     "timeline"
    ],
    "description": "A pale winding road with a dashed center line that curves up and down from left to right, with a marker at each milestone; each milestone's optional date, bold title, and short description sit above the road for upper milestones and below it for lower ones.",
-   "usageNote": "Use for three to seven milestones on the way to a goal, such as a product's path to launch, a growth plan, a learning path, or a customer's journey to adoption, with or without dates. Not for dense schedules, comparisons, hierarchies, or cycles that repeat."
+   "usageNote": "Use for three to seven milestones on the way to a goal, such as a product's path to launch, a growth plan, a learning path, or a customer's journey to adoption, with or without dates. Not for dense schedules, comparisons, hierarchies, or cycles that repeat.",
+   "width": 712,
+   "height": 425,
+   "bytes": 52351,
+   "sha256": "c2830e1d17fb44a9ff5296f77dd0e63a686a198ae1684f77ab12ddf4758cdffe",
+   "thumbWidth": 1200,
+   "thumbHeight": 716,
+   "svg": "svg/roadmap-winding-path-alternating-labels.svg",
+   "thumb": "thumbs/roadmap-winding-path-alternating-labels.webp",
+   "reviewed": true
   },
   {
    "id": "roadmap-z-switchback-band",
@@ -12857,7 +12920,16 @@
     "tree"
    ],
    "description": "Indented depth-first hierarchy outline with structural vertical and elbow guide lines.",
-   "usageNote": "Suited for document outlines, folder structures, topic hierarchies, taxonomy trees, or feature breakdowns presented as a compact depth-first vertical list with structural guide lines."
+   "usageNote": "Suited for document outlines, folder structures, topic hierarchies, taxonomy trees, or feature breakdowns presented as a compact depth-first vertical list with structural guide lines.",
+   "width": 434,
+   "height": 609,
+   "bytes": 52414,
+   "sha256": "6d6f6562dd0b124a28d413d47bb1256a4ed9464ca9e6ccb84ccd7fdae4d4e784",
+   "thumbWidth": 1157,
+   "thumbHeight": 1624,
+   "svg": "svg/tree-indented-outline-guide-lines.svg",
+   "thumb": "thumbs/tree-indented-outline-guide-lines.webp",
+   "reviewed": true
   },
   {
    "id": "tree-left-right-curved-links-leaf-pills",

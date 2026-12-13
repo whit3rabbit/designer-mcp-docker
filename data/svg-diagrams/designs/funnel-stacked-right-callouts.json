@@ -1,0 +1,36 @@
+{
+ "id": "funnel-stacked-right-callouts",
+ "title": "Funnel · stacked tapered bands · right icon callouts · optional values",
+ "description": "Stacked curved tapered bands with optional supplied values, each connected to a right-hand icon callout. A visible schematic label makes clear that the taper does not encode quantities.",
+ "usageNote": "Use for three to six narrowing stages such as acquisition, sales qualification, hiring, or filtering, with optional supplied count, percentage or amount labels in one consistent measure. The taper is schematic rather than proportional to values. Not for exact quantitative area comparisons, cycles or branching processes.",
+ "categories": [
+  "funnel"
+ ],
+ "width": 736,
+ "height": 651,
+ "bytes": 53548,
+ "sha256": "d5cef56542c6dce598dc8afffc63dd572d6bd5733b2a26565796bfaa0c6186ed",
+ "thumbWidth": 1200,
+ "thumbHeight": 1061,
+ "upstream": {
+  "sha256": "9f389eae65634b15187304c4b4dc0c15abedcad8eb2e5d2602e564d2424d9f61",
+  "bytes": 22647,
+  "renderedAt": "2026-12-13T00:55:38.946Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:43:26.926Z",
+  "summary": "Marked the subtitle data as example, put all four callout descriptions in one past-tense verb form, and rebalanced two of their line wraps; no colour changes were needed beyond the automatic zinc grey moves.",
+  "changes": {
+   "textLines": 6,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 253975,
+   "docxBytes": 196159,
+   "at": "2026-12-13T14:42:22.589Z"
+  }
+ }
+}

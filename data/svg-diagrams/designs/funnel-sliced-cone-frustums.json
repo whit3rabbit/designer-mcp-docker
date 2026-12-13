@@ -1,0 +1,36 @@
+{
+ "id": "funnel-sliced-cone-frustums",
+ "title": "Funnel · projected cone sliced into separated frustums · open mouth · ghost cone in the gaps · stage counts with computed conversion · one side column of leaders",
+ "description": "One projected cone, point down, seen slightly from above and cut into three to six equal frustum slices with gaps between them. Each slice has elliptical rims at one tilt, a lit cut lip and a curved wall shaded by angle from its lit to its shaded flank; the top slice's open mouth shows the inner back wall. A faint ghost of the whole cone shows through the gaps so the silhouette stays continuous. Each slice carries a marker on its front face with a leader to one side column holding the stage's count, its conversion from the previous stage, its title and a one-line note.",
+ "usageNote": "Use for three to six ordered stages that narrow a counted cohort: hiring pipelines, sales pipelines, sign-up and checkout journeys, admissions, grant or vendor screening. Conversion between stages is calculated from the supplied counts; slice heights and taper are schematic and show order only. Not for proportional stage areas, uncounted conceptual stages, branching routes or stages that can grow.",
+ "categories": [
+  "funnel"
+ ],
+ "width": 662,
+ "height": 587,
+ "bytes": 225750,
+ "sha256": "83e5ecce6d75f0d6b3221d9c65c2b36773c9e15967cafd45e232d8e5275cae6b",
+ "thumbWidth": 1200,
+ "thumbHeight": 1064,
+ "upstream": {
+  "sha256": "458069162ea21110d44c492f075498cb2480210a43e0585d2a24ce2f914d0050",
+  "bytes": 195115,
+  "renderedAt": "2026-12-13T00:55:38.128Z"
+ },
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:43:31.432Z",
+  "summary": "Subtitle now begins with Example, and the Applicants note was reworded into a verb phrase so all five stage notes read in parallel; greys moved onto zinc automatically, no colour edits needed.",
+  "changes": {
+   "textLines": 2,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 303698,
+   "docxBytes": 247222,
+   "at": "2026-12-13T14:42:32.401Z"
+  }
+ }
+}
