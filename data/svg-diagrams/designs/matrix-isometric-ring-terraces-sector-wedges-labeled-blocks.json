@@ -1,0 +1,32 @@
+{
+ "id": "matrix-isometric-ring-terraces-sector-wedges-labeled-blocks",
+ "title": "Matrix · isometric concentric terraces rising to the center · seamed sector wedges · ring name pills on the front axis · equal cube blocks labeled beside them",
+ "description": "Two or three concentric ring terraces, the innermost a disc standing highest, all split into the same two to four seamed sector wedges in one color per sector, named outside the terraces beside a key cube; three to twelve equal cube blocks stand on the terrace top of their ring and sector in supplied order clockwise, each labeled upright beside it, with the ring names as pills from the disc's center down the front axis and a note that areas and heights are schematic.",
+ "usageNote": "Use when entries are sorted by two categories, one of them a ring order from closest or core outward: an innovation ambition matrix (core, adjacent, transformational by business line), a technology radar by adoption ring and quadrant, stakeholders by proximity and group, partner ecosystem tiers by category, now, next and later by team. Ring widths, heights and sector sizes are schematic and carry no amount; position inside a cell carries no rank. Not for numeric scores or amounts, more than three rings, more than four sectors, more than three entries in one ring and sector or more than twelve in all.",
+ "categories": [
+  "matrix",
+  "layers"
+ ],
+ "width": 744,
+ "height": 560,
+ "bytes": 281652,
+ "sha256": "8115f51c941ecda8cb5eb1cbf0238034e553ed9ae3b6eb5b81804b99ef27f125",
+ "thumbWidth": 1200,
+ "thumbHeight": 903,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:40:26.529Z",
+  "summary": "Rebalanced the SSO and audit logs and Buy now pay later labels so no line ends in an orphaned word; greys moved to the zinc ramp and all other colours left as they pass contrast",
+  "changes": {
+   "textLines": 4,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 325956,
+   "docxBytes": 270758,
+   "at": "2026-12-13T13:36:40.640Z"
+  }
+ }
+}

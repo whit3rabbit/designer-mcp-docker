@@ -1,0 +1,32 @@
+{
+ "id": "process-input-output-center-transformation",
+ "title": "Process · input and output groups · central transformation panel",
+ "description": "A central process or transformation panel flanked by grouped input resources on the left and output results on the right, connected by collective flow arrows.",
+ "usageNote": "Suits showing how inputs (raw materials, data, requests, ingredients, or factors) are transformed by a central process, engine, or system into outputs (products, insights, deliverables, or results). Does not suit multi-step sequential step chains, paired before/after lists, or item-to-item causal networks.",
+ "categories": [
+  "process",
+  "architecture"
+ ],
+ "width": 1114,
+ "height": 467,
+ "bytes": 57245,
+ "sha256": "2276228f6cd91bd502d2912b606f354472c49bb2f3976f4474aaafc402c8290c",
+ "thumbWidth": 1200,
+ "thumbHeight": 503,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:08:06.672Z",
+  "summary": "Rewrote subtitle to start with Example, tightened wording and balanced all six multi-line blocks to remove orphaned words, and aligned near-miss blues to the gallery blue ramp.",
+  "changes": {
+   "textLines": 14,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 273009,
+   "docxBytes": 214729,
+   "at": "2026-12-13T21:06:42.190Z"
+  }
+ }
+}

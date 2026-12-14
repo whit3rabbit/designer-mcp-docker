@@ -1,0 +1,33 @@
+{
+ "id": "matrix-accuracy-precision-targets",
+ "title": "Matrix · accuracy by precision two-by-two · one target per group at a shared scale · shot holes at signed misses · average-miss arrow and root-mean-square spread circle · limit gauges in the headers",
+ "description": "A two-by-two grid with Accurate and Inaccurate columns and Precise and Imprecise rows. Each group is a target in the quadrant its derived average miss and spread place it in, with ringed bands at one shared scale, the accuracy limit as a deeper bullseye zone, a torn shot hole at each observation's signed miss on two measures, an arrow from the centre to the average miss, and a dashed circle whose radius is the root-mean-square distance of the shots from that average. The column and row headers draw the two supplied limits at the targets' scale, and a key gives the axis directions and the marks.",
+ "usageNote": "Use to compare two to four forecasting methods, estimation techniques, measurement instruments or teams on bias and consistency, when each has three to twelve signed misses on two measures sharing one unit and zero is a perfect result. Each quadrant holds one group, so the groups must differ in accuracy or precision against the supplied limits. Not for a single set of misses, measures in different units, or more than four groups.",
+ "categories": [
+  "matrix",
+  "comparison",
+  "chart"
+ ],
+ "width": 768,
+ "height": 883,
+ "bytes": 73586,
+ "sha256": "1cc9307908e69245f1958d7ee2c7c967cfe2ed396123fe119b6eb49fb6a08f09",
+ "thumbWidth": 1200,
+ "thumbHeight": 1380,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:55:51.314Z",
+  "summary": "Rewrote subtitle to start with Example, aligned key label casing, balanced the spread legend line wrap, and kept pale blue target rings tinted.",
+  "changes": {
+   "textLines": 5,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 554282,
+   "docxBytes": 478527,
+   "at": "2026-12-13T22:55:16.927Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "sankey-branch-allocation",
+ "title": "Sankey · nested allocation with terminal ledger",
+ "description": "One allocation splits first by group, then into named uses. The two splits retain the same unit scale.",
+ "usageNote": "Supply three to six mutually exclusive terminal allocations in two or three named groups. The chart derives every group and root total.",
+ "categories": [
+  "chart",
+  "process"
+ ],
+ "width": 511,
+ "height": 449,
+ "bytes": 51264,
+ "sha256": "3d7eaed0a3bb445bcf1a7502e5c093c797b10ecaee8c1d0af8684da34667cc6d",
+ "thumbWidth": 1200,
+ "thumbHeight": 1054,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:03:00.588Z",
+  "summary": "Moved neutral greys onto the zinc ramp and widened the embedded Inter font; existing concise labels, contrast, and branch colours already read cleanly.",
+  "changes": {
+   "textLines": 0,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 175386,
+   "docxBytes": 119459,
+   "at": "2026-12-13T23:01:38.015Z"
+  }
+ }
+}

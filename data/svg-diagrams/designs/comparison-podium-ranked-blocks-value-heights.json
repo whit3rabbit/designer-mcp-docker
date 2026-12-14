@@ -1,0 +1,32 @@
+{
+ "id": "comparison-podium-ranked-blocks-value-heights",
+ "title": "Podium · three to five ranked solid blocks · first place in the middle · height by value · rank numerals on the blocks · names and values above",
+ "description": "The top three to five of a ranking as a winners' podium of solid blocks seen from the front and slightly above. First place stands in the middle with second to its left and third to its right, then fourth and fifth outside them. Each block is as tall as its supplied value on one scale from the floor and carries its rank numeral, with the name and value above it.",
+ "usageNote": "Suits announcing the leaders of a ranking with their scores: top sales reps or regions, best-selling products, fastest teams, most-used features, award results. Needs three to five entries in rank order with a positive value each, none far smaller than the first. Not for more than five entries, rankings without values, or values that should be compared precisely side by side: use a ranked list or a bar chart.",
+ "categories": [
+  "comparison",
+  "chart"
+ ],
+ "width": 744,
+ "height": 479,
+ "bytes": 52819,
+ "sha256": "ed87d9e482ea736152286cb82da8a9ea5d66e64c792d3909ebd592105c6b22ce",
+ "thumbWidth": 1200,
+ "thumbHeight": 773,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:42:14.668Z",
+  "summary": "Reworded subtitle to start with Example, raised and centered rank 5 numeral to 32px to match ranks 1 to 4, mapped greys to zinc, and widened the embedded font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 167926,
+   "docxBytes": 108223,
+   "at": "2026-12-13T22:40:34.741Z"
+  }
+ }
+}

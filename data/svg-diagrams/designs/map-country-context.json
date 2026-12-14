@@ -1,0 +1,31 @@
+{
+ "id": "map-country-context",
+ "title": "Map · country detail and global locator",
+ "description": "Place one highlighted country in a detailed regional frame and a full-world locator. The same highlight links the two scales.",
+ "usageNote": "Use to introduce a national field site or market with one supplied annotation.",
+ "categories": [
+  "map"
+ ],
+ "width": 594,
+ "height": 332,
+ "bytes": 265204,
+ "sha256": "adfe679c5e753e2e7f88ba2510cc419f50f6df1d32af398b63fce8ed7807fd0c",
+ "thumbWidth": 1200,
+ "thumbHeight": 671,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:09:14.378Z",
+  "summary": "Recoloured the accent stroke to the canonical darker blue and left the already-clean wording untouched.",
+  "changes": {
+   "textLines": 0,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 183951,
+   "docxBytes": 138548,
+   "at": "2026-12-13T13:07:58.196Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "steps-folded-leaflet-rising-panels",
+ "title": "Steps · one folded paper leaflet rising left to right · panels joined by receding fold faces · folded-over band with icon and title · raised numbered tab · description on each panel",
+ "description": "Three to five front-facing panels of one continuous paper sheet with real thickness, folded like an accordion: each panel joins the next through a receding fold face, so the sheet climbs up and back from left to right. The sheet's top edge is folded over into a colored band that runs unbroken across panels and folds, holding each step's icon and title; a raised tab above the band carries the step number, and the description sits on the panel below.",
+ "usageNote": "Use for three to five ordered steps that build on each other: a customer onboarding plan, a hiring process, a product launch sequence, a learning path or a migration plan. Equal rises show order only, never duration, effort or progress amounts. Not for cycles, branching paths, quantities, comparisons or more than five steps.",
+ "categories": [
+  "process",
+  "roadmap"
+ ],
+ "width": 840,
+ "height": 421,
+ "bytes": 79280,
+ "sha256": "5e1f65a63768dd88fb61514ff1a130e46ee6d6623aeb92aa13db59784c5724ef",
+ "thumbWidth": 1200,
+ "thumbHeight": 601,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:55:25.173Z",
+  "summary": "Rebalanced four-line step descriptions on panels 02 and 03 to remove orphaned words, moved step 01 blue to the accent ramp (#2563eb and #1d4ed8) to fix tab 01 text contrast, and mapped greys onto zinc.",
+  "changes": {
+   "textLines": 7,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 240352,
+   "docxBytes": 185508,
+   "at": "2026-12-13T21:53:58.575Z"
+  }
+ }
+}

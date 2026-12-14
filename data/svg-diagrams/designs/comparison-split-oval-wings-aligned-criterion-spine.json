@@ -1,0 +1,31 @@
+{
+ "id": "comparison-split-oval-wings-aligned-criterion-spine",
+ "title": "Comparison · split oval wings · aligned criterion spine",
+ "description": "Two broad curved wings are divided into two to five matched horizontal fields. A narrow central spine names the criterion shared by each left and right caption, while separate headings identify the alternatives.",
+ "usageNote": "Compare two service formats, policy choices or working methods on two to five qualitative criteria. Matching rows establish correspondence; colour and field area do not imply a winner, score or quantity.",
+ "categories": [
+  "comparison"
+ ],
+ "width": 760,
+ "height": 422,
+ "bytes": 142523,
+ "sha256": "64dd24b6e06471c802e465dbaeba2baf7f00fd3c115268b0f4e7451caa61f20b",
+ "thumbWidth": 1200,
+ "thumbHeight": 666,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:23:30.344Z",
+  "summary": "Sharpened the heading to name both alternatives, rewrote five captions with balanced two-line wraps in parallel verb form, no contrast failures so colours only moved onto the zinc ramp automatically.",
+  "changes": {
+   "textLines": 10,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 206357,
+   "docxBytes": 151830,
+   "at": "2026-12-13T14:21:20.625Z"
+  }
+ }
+}

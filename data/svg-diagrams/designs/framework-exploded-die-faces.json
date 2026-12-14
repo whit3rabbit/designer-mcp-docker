@@ -1,0 +1,32 @@
+{
+ "id": "framework-exploded-die-faces",
+ "title": "Framework · isometric die pulled apart into three face slabs · icon and pips on each face · numbered leader entries on both sides",
+ "description": "An isometric die whose three visible faces are thick rounded slabs pulled a short way out from a neutral core along their own normals, so the core shows through the seams, over a cast and contact shadow. Each face carries one pillar's icon and as many pips as its number, laid flat into the face's plane, and a marker whose leader runs to a numbered entry with the pillar's title and description, two entries on the left and one on the right. Exactly three pillars.",
+ "usageNote": "Use for exactly three parts that together make one whole or decide one outcome: the three dimensions of a decision, three pillars of a strategy or offer, three risk factors behind a bet, people, process and technology. The faces are equal and carry no size, weight or score. Not for two, four or more items, sequences, rankings or quantities.",
+ "categories": [
+  "framework",
+  "list"
+ ],
+ "width": 1132,
+ "height": 559,
+ "bytes": 86954,
+ "sha256": "dd38500efeea622a302b151c521c56a71db2677472ddb256ec3a3484be448a02",
+ "thumbWidth": 1200,
+ "thumbHeight": 593,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:37:02.499Z",
+  "summary": "Rewrapped the customer demand entry to drop the orphaned word support, tightened the subtitle, and moved the blue face and its dark edge onto the accent blue ramp while greys went to zinc",
+  "changes": {
+   "textLines": 4,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 283592,
+   "docxBytes": 224623,
+   "at": "2026-12-13T15:34:36.077Z"
+  }
+ }
+}

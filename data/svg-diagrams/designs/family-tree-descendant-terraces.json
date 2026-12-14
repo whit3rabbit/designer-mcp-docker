@@ -1,0 +1,31 @@
+{
+ "id": "family-tree-descendant-terraces",
+ "title": "Family tree · partitioned descendant terraces",
+ "description": "Each descendant household occupies the span of its children on the terrace below. Partners share a face.",
+ "usageNote": "Use for two or three generations descending from one household, with up to six terminal households.",
+ "categories": [
+  "tree"
+ ],
+ "width": 591,
+ "height": 388,
+ "bytes": 52494,
+ "sha256": "f152b4f1934b8e97a7446c5bd86e3a6b7cf09f1000c60aeb59fb176f3c44e63c",
+ "thumbWidth": 1200,
+ "thumbHeight": 788,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:40:19.009Z",
+  "summary": "Subtitle now opens with Example and states the span rule plainly; greys moved onto the zinc ramp; text and layout otherwise unchanged.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 173278,
+   "docxBytes": 115153,
+   "at": "2026-12-13T13:38:16.878Z"
+  }
+ }
+}

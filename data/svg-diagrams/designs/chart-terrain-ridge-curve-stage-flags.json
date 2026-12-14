@@ -1,0 +1,32 @@
+{
+ "id": "chart-terrain-ridge-curve-stage-flags",
+ "title": "Curve chart · solid terrain ridge through scored stages · flags with titles above · phase bands along the plinth",
+ "description": "One smooth monotone curve through four to seven stages placed by two supplied 0–100 scores, extruded into a solid terrain with a slope-shaded ridge, a front face and an end cap, standing on a plinth divided into two to four colored phase bands with their titles. A flag on the ridge's front edge marks each stage exactly, its pole rising to the stage's title and description in a row above; dashed gridlines, ticks and axis labels give both scales.",
+ "usageNote": "Use for a journey whose level rises and falls as progress grows, with named stages and phases: the confidence curve of learning a skill, new-hire ramp-up, tool or change adoption, morale through a reorganisation, entering a new market. The curve between stages is interpolated, never measured. Not for several series, unscored steps, dates on a time axis or values outside 0–100.",
+ "categories": [
+  "chart",
+  "journey"
+ ],
+ "width": 930,
+ "height": 551,
+ "bytes": 130725,
+ "sha256": "4c135afebf85ffdf4d154b493b4918c8f04dcb23dde89c5c6adc69ac70e7c257",
+ "thumbWidth": 1200,
+ "thumbHeight": 711,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:29:13.311Z",
+  "summary": "Tightened stage descriptions to fix orphaned lines and grammar, aligned the subtitle with the Mastery phase, updated stage headings from #184099 to #1e40af, and applied the zinc neutral ramp.",
+  "changes": {
+   "textLines": 14,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 329617,
+   "docxBytes": 261627,
+   "at": "2026-12-13T22:27:27.182Z"
+  }
+ }
+}

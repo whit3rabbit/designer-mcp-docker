@@ -1,0 +1,31 @@
+{
+ "id": "matrix-quadrant-tinted-cards-bullets",
+ "title": "Matrix · quadrant cards with bullet points",
+ "description": "Four explicitly positioned quadrant cards with supplied qualitative axis meanings, icons, optional descriptions and one to four points.",
+ "usageNote": "Use for four groups defined by two axes, such as a portfolio matrix, a skill/will grid, or a positioning map, where each quadrant needs a short explanation. Not for plotting individual items, SWOT analyses, processes, or comparisons of named options.",
+ "categories": [
+  "matrix"
+ ],
+ "width": 844,
+ "height": 506,
+ "bytes": 55598,
+ "sha256": "613e26949a9597d1ad92ceb10611f1bd5114bc3c33ab53053af252f351bc7f24",
+ "thumbWidth": 1200,
+ "thumbHeight": 719,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:26:21.837Z",
+  "summary": "Made all quadrant bullets one noun-phrase form (Potential needing assessment, Growth needing continued investment); zinc grey move applied; the two past-the-canvas audit findings are false positives on the rotated axis labels, which render inside the canvas and cannot move without hitting the axis line.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 285431,
+   "docxBytes": 222421,
+   "at": "2026-12-13T14:23:58.929Z"
+  }
+ }
+}

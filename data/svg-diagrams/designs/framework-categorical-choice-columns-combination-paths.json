@@ -1,0 +1,31 @@
+{
+ "id": "framework-categorical-choice-columns-combination-paths",
+ "title": "Framework · categorical choice columns · combination paths",
+ "description": "Named categorical alternatives fill factor columns. Distinct keyed paths select exactly one alternative in every column, and repeated selection keys preserve combination identity where paths meet.",
+ "usageNote": "For morphological exploration of explicitly selected combinations: an event format combining audience, experience and delivery; a meal concept combining base, flavor and service; or a training offer combining cohort, format and pace. Unlike numeric parallel coordinates, positions are categorical alternatives with no magnitude, score or rank. A path states a supplied combination, never compatibility, feasibility or a preferred option. Not for inferred selections, weighted scoring or measured profiles.",
+ "categories": [
+  "framework"
+ ],
+ "width": 786,
+ "height": 397,
+ "bytes": 51442,
+ "sha256": "0eb050fcaed58175d1c93d3067b96c912f3fa3931f578c9942abbb3162a8020d",
+ "thumbWidth": 1200,
+ "thumbHeight": 606,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:19:28.403Z",
+  "summary": "Subtitle now begins with Example instead of Illustrative (desc synced), and the two near-miss path-A blues (#184099 legend text, #234fad badge text) unified to the accent step #1e40af; greys moved to zinc automatically; audit stays clean.",
+  "changes": {
+   "textLines": 1,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 157868,
+   "docxBytes": 105770,
+   "at": "2026-12-13T15:11:00.235Z"
+  }
+ }
+}

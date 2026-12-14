@@ -1,0 +1,31 @@
+{
+ "id": "chart-sunburst-two-ring-group-parts-center-total",
+ "title": "Sunburst · two rings · group sectors inside, part sectors outside · center total · leader labels",
+ "description": "A two-ring sunburst: the inner ring's sectors are ordered groups sweeping the sum of their parts, the outer ring splits each group into parts with angles exactly proportional to their amounts, shaded in the group's color. Parts carry leader labels with amount and share; narrow parts are numbered into a side ledger that also lists group totals and zero amounts. The grand total sits in the center.",
+ "usageNote": "Use to show one whole divided into groups and their parts at once: revenue by region and country, a budget by department and line item, headcount by function and team, or traffic by channel and source. Suits 4–24 nonnegative amounts in one unit across 2–6 groups. Not for amounts that do not add up to one whole, negative values, changes over time, comparing many similar-sized parts precisely, or deeper hierarchies.",
+ "categories": [
+  "chart"
+ ],
+ "width": 870,
+ "height": 489,
+ "bytes": 64319,
+ "sha256": "cf3c6c5d848f19d483a416ed5c080b4970f37d51a436290b25a07b0bad606293",
+ "thumbWidth": 1200,
+ "thumbHeight": 674,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:30:38.416Z",
+  "summary": "Rewrote subtitle to open with Example, balanced the two-line footnote wrap, and moved greys onto zinc.",
+  "changes": {
+   "textLines": 3,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 335109,
+   "docxBytes": 280151,
+   "at": "2026-12-13T22:30:06.696Z"
+  }
+ }
+}

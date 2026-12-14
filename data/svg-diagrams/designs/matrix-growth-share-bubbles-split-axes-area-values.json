@@ -1,0 +1,32 @@
+{
+ "id": "matrix-growth-share-bubbles-split-axes-area-values",
+ "title": "Bubble matrix · supplied split axes · four named quadrants · area-sized bubbles · size key",
+ "description": "Two to eight entries placed on two numeric axes split by supplied thresholds into four named quadrants, each drawn as a translucent bubble whose area shows a third nonnegative amount, labeled inside or beside it, with a ledger of exact amounts and quadrant membership and a reference size key. The horizontal axis can run high-to-low, as in the classic growth-share matrix.",
+ "usageNote": "Portfolio and prioritization views where position and size both matter: a growth-share product portfolio sized by revenue, projects by value and effort sized by budget, customer segments by frequency and spend sized by customer count, markets by attractiveness and strength sized by market size. Not for points without a size amount (use a scatter or numeric quadrant matrix), for categorical or ordinal positions (use a nine-box or categorical matrix), or for more than eight entries.",
+ "categories": [
+  "matrix",
+  "chart"
+ ],
+ "width": 872,
+ "height": 719,
+ "bytes": 59455,
+ "sha256": "b94e570de304e92e4be97c4b4a64d256e7a3b8903a96fe7c8a453d4935a46f25",
+ "thumbWidth": 1200,
+ "thumbHeight": 990,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:53:52.427Z",
+  "summary": "Moved neutral greys onto the zinc ramp, widened the embedded font, and darkened the four quadrant labels to #52525b so Stars and Dogs meet contrast consistently with sibling quadrant headings.",
+  "changes": {
+   "textLines": 0,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 346231,
+   "docxBytes": 264003,
+   "at": "2026-12-13T22:52:53.087Z"
+  }
+ }
+}

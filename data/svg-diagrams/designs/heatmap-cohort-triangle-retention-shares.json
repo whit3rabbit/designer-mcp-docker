@@ -1,0 +1,31 @@
+{
+ "id": "heatmap-cohort-triangle-retention-shares",
+ "title": "Cohort heatmap · staircase triangle · retained share per period · optional starting counts · weighted average row",
+ "description": "A staircase grid of four to twelve cohorts by four to twelve periods since start, each cell the rounded share of the cohort's starting members still retained, shaded over the observed range, with a scale naming the lowest and highest observed shares. Shares derive from supplied starting and retained counts, shown beside the rows with an optional count-weighted average row, or are supplied percentages without counts. Periods a cohort has not reached stay blank.",
+ "usageNote": "Suits retention and repeat behaviour of groups that started together: customers by signup month, employees by hiring class, buyers by first-order week, students by intake year, app users by install week. Takes whole-number starting and retained counts, or reported retention percentages when counts are not known. Not for revenue retention above 100%, unrelated metrics in one grid, or values that are not shares of the starting members; use the general heatmap for those.",
+ "categories": [
+  "chart"
+ ],
+ "width": 812,
+ "height": 567,
+ "bytes": 66942,
+ "sha256": "437cd5ba184c6375c81d7fff7075805d4fdc754e69299252b105513d3bc68d1a",
+ "thumbWidth": 1200,
+ "thumbHeight": 838,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:52:55.107Z",
+  "summary": "Reworded the subtitle from Illustrative to plain Example phrasing, mapped slate greys to zinc, and preserved the blue retention scale.",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 331921,
+   "docxBytes": 264572,
+   "at": "2026-12-13T22:51:46.366Z"
+  }
+ }
+}

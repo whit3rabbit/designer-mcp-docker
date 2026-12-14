@@ -1,0 +1,32 @@
+{
+ "id": "people-succession-cover",
+ "title": "Succession planning · concurrent leadership cover",
+ "description": "Map candidates against critical roles and show a maximum set of simultaneous ready-now assignments. One candidate can cover only one vacant position at a time.",
+ "usageNote": "Supply named roles, available candidates and unique role–candidate readiness assessments. Readiness is now or developing. When multiple maximum assignments exist, supplied order determines the displayed example.",
+ "categories": [
+  "matrix",
+  "framework"
+ ],
+ "width": 530,
+ "height": 424,
+ "bytes": 51957,
+ "sha256": "65520dfa362bdb0d6c153d787d54e2cc68ac9aa31938208934dd3bb15c9ced66",
+ "thumbWidth": 1200,
+ "thumbHeight": 960,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:08:37.866Z",
+  "summary": "Replaced the illustrative subtitle with a balanced two-line Example subtitle, refined the cover summary wording, and mapped slate greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 3,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 207609,
+   "docxBytes": 154541,
+   "at": "2026-12-13T22:07:09.514Z"
+  }
+ }
+}

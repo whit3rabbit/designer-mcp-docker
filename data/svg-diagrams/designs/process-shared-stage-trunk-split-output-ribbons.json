@@ -1,0 +1,32 @@
+{
+ "id": "process-shared-stage-trunk-split-output-ribbons",
+ "title": "Process · shared stage trunk · split output ribbons",
+ "description": "Output-colored ribbons pass through one segmented serial trunk, then fan into directly attached output fields. Measured stage labels sit above and below the common preparation path.",
+ "usageNote": "Common content preparation into channels, data preparation into reports or shared induction into role-specific materials. The serial trunk explains what every output has in common before divergence. Adds preparation stages to a one-source fan; unlike a Sankey, ribbon widths are schematic. Not independent branching workflows, quantitative allocation or branching before preparation finishes.",
+ "categories": [
+  "process",
+  "framework"
+ ],
+ "width": 820,
+ "height": 457,
+ "bytes": 78430,
+ "sha256": "0e74a6b32d0d79d7b3d787e43ee13deaba75a8d80f3989dc54d5657dffcd3205",
+ "thumbWidth": 1200,
+ "thumbHeight": 669,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:25:15.392Z",
+  "summary": "Reworded the subtitle to start with Example, fixed grammar and line balance on the Research and Approve stage labels, moved greys onto zinc, and darkened the three trunk flow arrows to #52525b for legibility on the middle ribbon.",
+  "changes": {
+   "textLines": 5,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 189582,
+   "docxBytes": 133547,
+   "at": "2026-12-13T22:22:28.527Z"
+  }
+ }
+}

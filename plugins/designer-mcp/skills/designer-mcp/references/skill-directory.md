@@ -6,7 +6,7 @@ matches an entry below, name the skill exactly, say one line about what it
 covers, and follow it. If its files are missing from this install, offer to
 install it before proceeding.
 
-## The four skills
+## The five skills
 
 Paths resolve relative to this skill's own directory, the same convention as
 script paths elsewhere in the plugin.
@@ -16,6 +16,7 @@ script paths elsewhere in the plugin.
 | design-system | The research-first design methodology: capture DESIGN.md from a page or document, research references from the offline catalog, lock a direction, build with the craft rules (typography, color, motion, icons, copy), quality gate, visual QA | [../../design-system/SKILL.md](../../design-system/SKILL.md) |
 | designer-documents | Document toolchains, one bundled sub-skill per format, with render-and-inspect QA loops | [../../designer-documents/SKILL.md](../../designer-documents/SKILL.md) |
 | designer-dashboards | Multi-framework dashboard builder & scaffolder (24 starters, 26 tech stacks, 20 UI/CSS framework kits, 21 presets, 16 verticals, `design_dashboards` MCP tools) | [../../designer-dashboards/SKILL.md](../../designer-dashboards/SKILL.md) |
+| designer-tailwindcss | Tailwind CSS v4 offline: class linter (v3 leftovers, a11y focus rings, token leakage, AI-slop patterns), idiomatic component recipes, `@theme` token audits, offline v4 docs | [../../designer-tailwindcss/SKILL.md](../../designer-tailwindcss/SKILL.md) |
 | designer-mcp | This skill: which catalog tool to call for which ask (gallery picks, `designer:*` refs, themes, component libraries, presets), plus MCP setup and install snippets | [SKILL.md](../SKILL.md) |
 
 ## Bundled sub-skills
@@ -61,7 +62,7 @@ Reading and following the SKILL.md works everywhere.
 
 Up to v1.7.0 the plugin was one skill, also named `designer-mcp`, with the
 document and UI sub-skills (`docx/`, `pptx/`, `pdf/`, `frontend-design/`, ...)
-directly inside it. v1.8.0 split it into the four skills above. An install
+directly inside it. v1.8.0 split it into separate skills (listed above). An install
 made from the old zip is not replaced by installing the new ones: the old
 folder keeps the name and can shadow this skill.
 
@@ -89,7 +90,7 @@ When the task matches a skill that is missing:
    command:
 
    ```bash
-   # Full plugin: all four skills, and the .mcp.json registers the MCP server
+   # Full plugin: all five skills, and the .mcp.json registers the MCP server
    claude plugin marketplace add whit3rabbit/designer-mcp-docker
    claude plugin install designer-mcp@designer-mcp-docker
 
@@ -102,7 +103,7 @@ When the task matches a skill that is missing:
 
    On ZCode the full plugin also installs through the Plugin Marketplace UI:
    Add, paste the repo, install Designer MCP. The zip from the `/skill`
-   route installs all four skills at once.
+   route installs all five skills at once.
 
 4. After installing, read the new skill's SKILL.md and follow it for the
    task.
@@ -131,6 +132,8 @@ Rules:
   design-template-authoring.
 - "Make this landing page less generic" → design-system's research loop,
   then its bundled frontend-design for execution craft.
+- "Fix these Tailwind classes", "migrate to Tailwind v4", or "audit our
+  `@theme` tokens" → designer-tailwindcss.
 - "Install shadcn / tailwind / react" → this skill's `design_library`
   (see [library-setup.md](library-setup.md)).
 - "Build this in Mantine / daisyUI / Base UI" → this skill's kit table, which routes to
@@ -142,4 +145,4 @@ Rules:
 - "Show me mobile onboarding or web SaaS checkout flows" → this skill's
   `design_catalogue` (`platform: "mobile" | "web"`, `mode: "apps" | "screens" | "app"`).
 - "What skills do I have for documents?" → walk the directory above and
-  report the four skills and their sub-skills with install status.
+  report the five skills and their sub-skills with install status.

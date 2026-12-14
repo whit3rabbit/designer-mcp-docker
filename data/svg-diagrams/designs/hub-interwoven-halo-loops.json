@@ -1,0 +1,32 @@
+{
+ "id": "hub-interwoven-halo-loops",
+ "title": "Hub & spoke · four interwoven elliptical halo loops · central medallion · aligned detail cards",
+ "description": "Four thick elliptical halo bands interwoven in a cyclic over-and-under pattern around a raised central hub medallion, with curved labels along each outer arc, crossing cast shadows, and four aligned detail cards connected by horizontal leaders.",
+ "usageNote": "Suits four interdependent pillars, capabilities, or domains that reinforce a central theme or platform: operating models, product capability architectures, go-to-market ecosystems, organizational principles, and platform frameworks. All four loops carry equal structural weight. Not for sequential step-by-step processes, hierarchies, or quantitative proportions.",
+ "categories": [
+  "hub-and-spoke",
+  "framework"
+ ],
+ "width": 1058,
+ "height": 415,
+ "bytes": 62294,
+ "sha256": "cdb6c031d00b496b3e5b4fa4a7407e5db270fe0d1940732fda3a841a7548093f",
+ "thumbWidth": 1200,
+ "thumbHeight": 471,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:52:30.433Z",
+  "summary": "Cleaned heading and example subtitle, balanced the Discovery card to two lines without an orphan, mapped greys to zinc, and moved the Discovery heading from #184099 to #1e40af; the four curved textPath arc labels stay unchanged as librsvg does not render textPath.",
+  "changes": {
+   "textLines": 4,
+   "colors": 11
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 361554,
+   "docxBytes": 308729,
+   "at": "2026-12-13T21:50:31.048Z"
+  }
+ }
+}

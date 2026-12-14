@@ -1,0 +1,32 @@
+{
+ "id": "process-perspective-converging-lanes",
+ "title": "Converging perspective lanes · folded trapezoid compression · multi-stripe beveled arrow · synthesis callouts",
+ "description": "Three to five stacked horizontal input lanes that fold sharply inward via angle-shaded perspective trapezoids into a single unified multi-stripe arrow with a beveled chevron tip. Optional numeric values scale each arrow stripe's thickness proportionally and derive the combined outcome total. Process and note cards frame the narrow shaft above and below, with an outcome card anchored at the arrow tip.",
+ "usageNote": "Suits multi-stream convergence, synthesis, consolidation, or attribution flows of 3–5 inputs feeding into one unified outcome: multi-channel pipeline consolidation, customer feedback synthesis, revenue stream aggregation, or security signal convergence. When numeric values are supplied, arrow stripe thicknesses are proportional to share; otherwise lanes are schematic. Not for branching fan-outs or cyclic loops.",
+ "categories": [
+  "process",
+  "funnel"
+ ],
+ "width": 1012,
+ "height": 477,
+ "bytes": 59367,
+ "sha256": "62d17b381fab46d7733f8e2e43b6aa7b0890d64e660765b8ad612162f36e627f",
+ "thumbWidth": 1200,
+ "thumbHeight": 566,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:23:26.446Z",
+  "summary": "Removed heading hedge, marked example data in subtitle, balanced Qualified Pipeline wrap, and fixed Partner Ecosystem text contrast.",
+  "changes": {
+   "textLines": 4,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 406280,
+   "docxBytes": 335382,
+   "at": "2026-12-13T21:21:44.810Z"
+  }
+ }
+}

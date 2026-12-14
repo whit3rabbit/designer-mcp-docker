@@ -1,0 +1,32 @@
+{
+ "id": "matrix-quartered-heart-quadrants",
+ "title": "Matrix · sculpted four-quadrant heart · beveled cross-channel pieces · centered circular icon badges · flanking callouts",
+ "description": "Four peer quadrants forming a sculpted dimensional heart split by crisp vertical and horizontal cross-channels: two rounded upper lobes and two tapered lower halves, each drawn with an extruded thickness skirt, directional chamfered bevel rim, pillowed volume face, and centered circular icon badge over a flat contact shadow beneath the tip. Right-aligned left callouts and left-aligned right callouts connect to the exact outer heart contour with markers and leaders.",
+ "usageNote": "Use for four equal pillars, core values, loyalty drivers, brand trust dimensions, product principles, or team commitments that together form the heart of an organization, product, or customer relationship. Quadrant areas are schematic and carry no numeric weight or axis coordinates. Not for quantitative shares, 2x2 axis-plotted scores, hierarchies, timelines, or processes with more or fewer than four parts.",
+ "categories": [
+  "matrix",
+  "framework"
+ ],
+ "width": 888,
+ "height": 497,
+ "bytes": 69547,
+ "sha256": "e07afc97b4129a86e330d0d9254159654b4120df1c24298a9bf3a2b34d1b6ad3",
+ "thumbWidth": 1200,
+ "thumbHeight": 672,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:02:00.251Z",
+  "summary": "Balanced the Community advocacy body wrap to remove an orphaned word, moved Effortless onboarding to #1e40af, and applied the zinc neutral ramp.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 402817,
+   "docxBytes": 344822,
+   "at": "2026-12-13T22:01:16.200Z"
+  }
+ }
+}

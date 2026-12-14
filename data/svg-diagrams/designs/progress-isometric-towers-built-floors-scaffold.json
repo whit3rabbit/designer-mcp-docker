@@ -1,0 +1,32 @@
+{
+ "id": "progress-isometric-towers-built-floors-scaffold",
+ "title": "Progress · projected towers on one plinth · built storeys glazed, planned storeys as open frame · tower crane at the least complete tower · labels on the plinth front",
+ "description": "Two to five solid towers stand on one shared plinth, one storey per counted unit at one shared storey height. Built storeys are solid with a glazed window band on each face; the storeys still planned rise above them as an open lattice frame outlining the full planned height. A tower crane with mast, jib, counter-jib and hook stands beside the least complete tower. Each tower's name, built and planned count, and a short note sit on the plinth's front face below it.",
+ "usageNote": "Use for two to five efforts measured in whole units against a plan, where the reader compares how far each has come: product build-outs counted in features, hiring plans counted in hires, migration programmes counted in services, store openings, training cohorts. Heights share one scale, so towers compare exactly. Not for amounts that are not whole counts, for more than forty planned units, for timelines or for ordered stages.",
+ "categories": [
+  "chart",
+  "stats"
+ ],
+ "width": 824,
+ "height": 655,
+ "bytes": 116590,
+ "sha256": "076e61b7ddbe01ace9ad0f99720531f48dc2ca9786fc5820b7db2ea7942f2857",
+ "thumbWidth": 1200,
+ "thumbHeight": 954,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:00:23.177Z",
+  "summary": "Balanced the two-line notes so no line ends in an orphaned word, and darkened the Analytics count label to meet contrast; greys moved to the zinc ramp.",
+  "changes": {
+   "textLines": 4,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 735782,
+   "docxBytes": 662261,
+   "at": "2026-12-13T22:59:41.092Z"
+  }
+ }
+}

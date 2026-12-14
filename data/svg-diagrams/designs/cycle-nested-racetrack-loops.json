@@ -1,0 +1,31 @@
+{
+ "id": "cycle-nested-racetrack-loops",
+ "title": "Cycle · nested concentric racetrack loops · plate bands with lit walls · arrowheads stopping on one opening line · numbered start tabs · side notes · core label",
+ "description": "Two to five racetrack bands of one constant width share one spine, each the exact offset of the one inside it with concentric semicircle turns. Every loop starts at a numbered tab on the far left, runs right along its own bottom lane, turns round the right end, runs back along the top and down its left turn, ending in an arrowhead square to the band; all heads stop on one opening line just above the tabs, which run out through the opening. The bands are thin plates with lit walls, ramped in one hue from the deep inner loop to the pale outer one. Each loop's one-line note sits beside its tab and the shared core is named inside the innermost loop.",
+ "usageNote": "Use for two to five feedback loops of widening scope around one shared purpose: operating cadences from daily stand-ups to quarterly planning, learning loops from code review to strategy, customer feedback rings, escalation and control loops. Loop lengths and spacing are schematic and show nesting only, never duration or frequency. Not for one-way processes, independent categories, dated timelines or quantities.",
+ "categories": [
+  "cycle"
+ ],
+ "width": 1156,
+ "height": 557,
+ "bytes": 203841,
+ "sha256": "ac17b731a09ce8f1aa3bc35b05c35735623432034be8047b5a55b848350bd533",
+ "thumbWidth": 1200,
+ "thumbHeight": 578,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:33:46.347Z",
+  "summary": "No wording or colour edits were needed: labels already read in parallel and the audit was clean, so the run only moved the greys onto the zinc ramp and widened the embedded font.",
+  "changes": {
+   "textLines": 0,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 311315,
+   "docxBytes": 247569,
+   "at": "2026-12-13T14:31:39.184Z"
+  }
+ }
+}

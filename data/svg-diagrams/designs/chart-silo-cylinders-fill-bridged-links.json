@@ -1,0 +1,32 @@
+{
+ "id": "chart-silo-cylinders-fill-bridged-links",
+ "title": "Chart · row of projected grain silos · exact fill level in a front window · catwalk bridges only between linked neighbours",
+ "description": "Three to six projected grain silos with conical roofs stand in one row, each on its own pad; a sight window on each silo's front fills exactly to its value on one shared scale. Neighbouring silos joined by a supplied link stand close and share one railed catwalk across their roof peaks; unlinked silos stand farther apart. Each silo's name, value and short note sit beneath it, with a key for the catwalk and the window scale.",
+ "usageNote": "Use for three to six units measured on one scale where it matters which of them are connected: departments' data shared with a common platform, regional sales teams that share accounts, product lines with overlapping customers, business units on shared services. Links join only neighbours in the supplied order. Not for links between non-neighbouring units, directed flows, values on different scales, negative values or time series.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 1072,
+ "height": 517,
+ "bytes": 141218,
+ "sha256": "e8a484beaac9128a41f5cc4ede2c79d4de8b856656a9b8ab780fd50ab22e8f1f",
+ "thumbWidth": 1200,
+ "thumbHeight": 579,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:18:02.701Z",
+  "summary": "Rewrapped four silo captions for balanced lines, aligned the Operations caption to passive voice for sibling parallelism, moved greys onto the zinc ramp, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 8,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 317104,
+   "docxBytes": 256801,
+   "at": "2026-12-13T22:16:49.520Z"
+  }
+ }
+}

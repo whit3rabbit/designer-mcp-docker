@@ -133,6 +133,7 @@ const PILLAR_FOR = {
   dashboards: "starters",
   slopstrap: "starters",
   presets: "presets",
+  "svg-diagrams": "svg-diagrams",
   assets: "assets",
   docs: "assets",
 };
@@ -146,7 +147,17 @@ export function mcpButton(ref, label, { compact = false, extraClass = "" } = {})
 }
 
 /**
- * The unified 5-pillar top navigation bar shared by every page,
+ * The widest viewport that folds the tabs into the menu button. Seven tabs and
+ * the search button need about 1220px on one row, and an icon-only search still
+ * needs about 1115px, so a narrower row would run its last tabs under the search.
+ * The stylesheet and the script that switches the menu on both read this.
+ */
+export const NAV_DRAWER_MAX = 1140;
+/** Up to this width (above the menu width) the search button shows its icon only. */
+export const NAV_COMPACT_MAX = 1279;
+
+/**
+ * The unified 7-pillar top navigation bar shared by every page,
  * plus the adaptive light/dark two-state scheme toggle and the floating MCP Picks Tray.
  */
 export function nav(active) {
@@ -169,6 +180,7 @@ export function nav(active) {
       ${tab("/components", "Components", "components")}
       ${tab("/starters", "Starters", "starters")}
       ${tab("/presets", "Effects &amp; Presets", "presets")}
+      ${tab("/svg-diagrams", "SVG Diagrams", "svg-diagrams")}
       ${tab("/assets", "Assets &amp; Docs", "assets")}
       <a class="tab nav-mobile-skill" href="/skill">Download Skill ZIP</a>
     </div>
@@ -192,7 +204,7 @@ export function nav(active) {
   <h1 id="cmd-title" class="sr-only">Quick Search</h1>
   <div class="cmd-head">
     <svg class="cmd-ico" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="4.8"/><path d="M10.8 10.8 14 14"/></svg>
-    <input id="cmd-input" class="cmd-input" type="text" inputmode="search" placeholder="Jump to any design system, component, library, icon, or page…" aria-label="Quick search" aria-autocomplete="list" aria-controls="cmd-results" autocomplete="off" spellcheck="false" autofocus>
+    <input id="cmd-input" class="cmd-input" type="text" inputmode="search" placeholder="Jump to any design system, component, library, icon, diagram, or page…" aria-label="Quick search" aria-autocomplete="list" aria-controls="cmd-results" autocomplete="off" spellcheck="false" autofocus>
     <button type="button" id="cmd-close" class="mcp-icon-btn" aria-label="Close search">×</button>
   </div>
   <div class="cmd-scopes" role="tablist" aria-label="Search scope">
@@ -200,6 +212,7 @@ export function nav(active) {
     <button type="button" role="tab" class="cmd-scope" data-scope="designs" aria-selected="false">Designs</button>
     <button type="button" role="tab" class="cmd-scope" data-scope="components" aria-selected="false">Components</button>
     <button type="button" role="tab" class="cmd-scope" data-scope="compare" aria-selected="false">Compare</button>
+    <button type="button" role="tab" class="cmd-scope" data-scope="diagrams" aria-selected="false">Diagrams</button>
     <button type="button" role="tab" class="cmd-scope" data-scope="pages" aria-selected="false">Pages &amp; Tools</button>
     <span id="cmd-status" class="cmd-status" role="status"></span>
   </div>
@@ -290,7 +303,7 @@ const SHELL_NAV_JS = `(function(){
   if (navMenuBtn && navLinks && !navMenuBtn.dataset.wired) {
     navMenuBtn.dataset.wired = '1';
     var hasPopover = Object.hasOwn ? Object.hasOwn(HTMLElement.prototype, 'popover') : ('popover' in HTMLElement.prototype);
-    var mq = window.matchMedia('(max-width: 860px)');
+    var mq = window.matchMedia('(max-width: ${NAV_DRAWER_MAX}px)');
     function syncNavMode() {
       if (mq.matches) {
         if (hasPopover) navLinks.setAttribute('popover', 'auto');
@@ -657,6 +670,7 @@ const SHELL_NAV_JS = `(function(){
     { name: 'Local Fonts Specimen', sub: 'Baked @fontsource sans, serif, mono & display fonts', kind: 'page', route: '/components/fonts', tags: 'typography typeface woff2 inter geist archivo lora fraunces jetbrains mono' },
     { name: 'Starters & App Kits', sub: 'Offline dashboards, system templates & Slopstrap', kind: 'page', route: '/starters', tags: 'dashboard starter template kit zip' },
     { name: 'Effects & Presets', sub: '159 background patterns, gradients & Liquid Glass', kind: 'page', route: '/presets', tags: 'gradient pattern liquid glass css backdrop' },
+    { name: 'SVG Diagrams', sub: '1,073 offline vector diagrams: timelines, flowcharts, architecture, SWOT, funnels', kind: 'page', route: '/svg-diagrams', tags: 'diagram svg vector flowchart timeline architecture org chart swot funnel cycle roadmap' },
     { name: 'Assets & Offline CDN', sub: 'Import map, starter ZIP, vendor JS/CSS & library manifests', kind: 'page', route: '/assets', tags: 'cdn importmap zip manifest npm' },
     { name: 'UI SDK Offline Docs', sub: '@ui-sdk/core, react & web headless references', kind: 'page', route: '/docs', tags: 'documentation headless accessibility' },
     { name: 'System Templates', sub: 'Vendored design-system templates with tokens & live previews', kind: 'page', route: '/templates', tags: 'template tokens theme starter kit' },
@@ -680,6 +694,9 @@ const SHELL_NAV_JS = `(function(){
   var designItems = [];
   var compItems = [];
   var compareItems = [];
+  var diagramItems = [];
+  var diagramIndexLoaded = false;
+  var diagramLoading = false;
 
   function ingestDesigns(data) {
     if (!data || !Array.isArray(data.designs)) return;
@@ -737,9 +754,43 @@ const SHELL_NAV_JS = `(function(){
       };
     });
   }
+  function updateCmdCount() {
+    if (cmdStatus) cmdStatus.textContent = (designItems.length + compItems.length + compareItems.length + diagramItems.length).toLocaleString() + ' indexed';
+  }
+  // The diagram index is a third lazy source. It loads after the other two, so
+  // a palette that is open stays as quick as it was and gains diagrams a moment
+  // later. A missing index (the layer is not baked) loads as zero items.
+  function ingestDiagrams(data) {
+    diagramIndexLoaded = true;
+    if (!data || !Array.isArray(data.designs)) return;
+    diagramItems = data.designs.filter(function(d){ return d.svg; }).map(function(d){
+      var id = String(d.id || '');
+      var cats = (d.categories || []).map(function(c){ return String(c).replace(/-/g, ' '); }).join(' · ');
+      return {
+        kind: 'diagrams',
+        name: d.title || id,
+        sub: cats,
+        href: resolveRoute('/svg-diagrams/' + encodeURIComponent(id)),
+        badge: 'Diagram',
+        ref: 'designer:diagram:' + id,
+        hay: (d.title + ' ' + (d.categories || []).join(' ') + ' ' + (d.description || '') + ' ' + (d.usageNote || '')).toLowerCase()
+      };
+    });
+  }
+  function ensureDiagramIndex() {
+    if (diagramIndexLoaded || diagramLoading) return;
+    diagramLoading = true;
+    fetch(siteRoot + 'api/svg-diagrams.json').then(function(r){ return r.ok ? r.json() : null; })
+      .then(ingestDiagrams, function(){ ingestDiagrams(null); })
+      .then(function(){
+        diagramLoading = false;
+        updateCmdCount();
+        if (cmdDlg.open) renderCmdResults();
+      });
+  }
 
   function ensureCmdIndexes() {
-    if (indexesReady) return;
+    if (indexesReady) { ensureDiagramIndex(); return; }
     if (window.__DESIGNER_CACHE.designs && !designItems.length) ingestDesigns(window.__DESIGNER_CACHE.designs);
     if (window.__DESIGNER_CACHE.hub && !compItems.length) ingestHub(window.__DESIGNER_CACHE.hub);
     if (designItems.length && compItems.length) { indexesReady = true; return; }
@@ -751,8 +802,9 @@ const SHELL_NAV_JS = `(function(){
     Promise.all([p1, p2]).then(function(){
       loadingIndexes = false;
       indexesReady = true;
-      if (cmdStatus) cmdStatus.textContent = (designItems.length + compItems.length + compareItems.length).toLocaleString() + ' indexed';
+      updateCmdCount();
       if (cmdDlg.open) renderCmdResults();
+      ensureDiagramIndex();
     });
   }
 
@@ -790,6 +842,9 @@ const SHELL_NAV_JS = `(function(){
       if (cmdScope === 'components') {
         compItems.slice(0, 24).forEach(function(c){ out.push(c); });
       }
+      if (cmdScope === 'diagrams') {
+        diagramItems.slice(0, 24).forEach(function(d){ out.push(d); });
+      }
     } else {
       var scored = [];
       if (cmdScope === 'all' || cmdScope === 'pages') {
@@ -819,6 +874,16 @@ const SHELL_NAV_JS = `(function(){
           if (sc2) { scored.push({ sc: sc2, item: compItems[j] }); if (++cCount >= 40) break; }
         }
       }
+      // In the All scope a dozen diagrams is enough to choose from, and leaves
+      // room for the other kinds in the thirty-two rows the palette shows.
+      if (cmdScope === 'all' || cmdScope === 'diagrams') {
+        var dgCount = 0;
+        var dgCap = cmdScope === 'diagrams' ? 40 : 12;
+        for (var k = 0; k < diagramItems.length; k++) {
+          var sc3 = scoreMatch(diagramItems[k], terms, rawQ);
+          if (sc3) { scored.push({ sc: sc3 + 9, item: diagramItems[k] }); if (++dgCount >= dgCap) break; }
+        }
+      }
       scored.sort(function(a, b){ return b.sc - a.sc || a.item.name.localeCompare(b.item.name); });
       out = scored.slice(0, 32).map(function(x){ return x.item; });
     }
@@ -827,10 +892,10 @@ const SHELL_NAV_JS = `(function(){
     cmdActiveIdx = 0;
 
     if (!out.length) {
-      if (loadingIndexes) {
+      if (loadingIndexes || (diagramLoading && (cmdScope === 'all' || cmdScope === 'diagrams'))) {
         cmdResults.innerHTML = '<div class="cmd-skel-wrap"><div class="skel cmd-skel-row"></div><div class="skel cmd-skel-row"></div><div class="skel cmd-skel-row"></div></div>';
       } else {
-        cmdResults.innerHTML = '<div class="cmd-empty">No matches for <strong>' + escHtml(cmdInput.value.trim()) + '</strong>. Try a library name, component (dialog, table), or design style.</div>';
+        cmdResults.innerHTML = '<div class="cmd-empty">No matches for <strong>' + escHtml(cmdInput.value.trim()) + '</strong>. Try a library name, component (dialog, table), diagram (timeline, funnel), or design style.</div>';
       }
       return;
     }
@@ -897,6 +962,7 @@ const SHELL_NAV_JS = `(function(){
   cmdDlg.querySelectorAll('.cmd-scope').forEach(function(tab){
     tab.addEventListener('click', function(){
       cmdScope = tab.dataset.scope;
+      if (cmdScope === 'all' || cmdScope === 'diagrams') ensureDiagramIndex();
       cmdDlg.querySelectorAll('.cmd-scope').forEach(function(t){ t.setAttribute('aria-selected', String(t === tab)); });
       renderCmdResults();
       cmdInput.focus();
@@ -919,7 +985,7 @@ const SHELL_NAV_JS = `(function(){
     if (e.key === '/' && !e.metaKey && !e.ctrlKey && !e.altKey && !cmdDlg.open) {
       var tag = (document.activeElement && document.activeElement.tagName) || '';
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (document.activeElement && document.activeElement.isContentEditable)) return;
-      var pageSearch = document.querySelector('#ds-q, #browse-query, #ic-q, #cmp-q, #reui-search, #heroui-search, #mant-search, #dai-search');
+      var pageSearch = document.querySelector('#ds-q, #browse-query, #ic-q, #cmp-q, #reui-search, #heroui-search, #mant-search, #dai-search, #svg-diagrams-q');
       if (pageSearch) { e.preventDefault(); pageSearch.focus(); pageSearch.select(); }
       else { e.preventDefault(); openCmd(); }
     }
@@ -1074,7 +1140,11 @@ export const NAV_CSS = `
     background:var(--panel2); border-radius:8px; padding:0 11px; white-space:nowrap;
   }
   .dl:hover { border-color:var(--accent); background:var(--accent-bg); }
-  @media (max-width: 860px) {
+  @media (min-width: ${NAV_DRAWER_MAX + 1}px) and (max-width: ${NAV_COMPACT_MAX}px) {
+    .cmd-trigger-label, .cmd-kbd { display:none; }
+    .cmd-trigger { width:32px; padding:0; justify-content:center; }
+  }
+  @media (max-width: ${NAV_DRAWER_MAX}px) {
     .nav { padding:0 12px; gap:6px; }
     .nav-menu-btn { display:inline-flex; }
     .nav-links:not(:is(:popover-open, .\:popover-open, .is-open)) { display:none; }

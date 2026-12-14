@@ -1,0 +1,32 @@
+{
+ "id": "framework-two-sided-goal-feedback-cascade",
+ "title": "Framework · two-sided cascade · descending goals · ascending evidence",
+ "description": "Supplied hierarchy levels own goals on one descending channel and evidence on a separate ascending channel, with exact level correspondence.",
+ "usageNote": "Strategy rollout, school policy implementation and regional service standards. Supplied communication hierarchy, not inferred reporting rights or proven causal outcomes.",
+ "categories": [
+  "framework",
+  "process"
+ ],
+ "width": 752,
+ "height": 542,
+ "bytes": 52934,
+ "sha256": "8677eaff20123697677cc42057747d840f3ee81519076f84124f3f07c91a0861",
+ "thumbWidth": 1200,
+ "thumbHeight": 865,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:30:14.879Z",
+  "summary": "Reworded subtitle from Illustrative to Example, balanced multi-line panel labels, and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 7,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 247813,
+   "docxBytes": 181898,
+   "at": "2026-12-13T21:28:44.315Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "list-jigsaw-pencil-pieces",
+ "title": "List · upright pencil of interlocking jigsaw pieces · icon in each piece · titles and descriptions alternating on leaders",
+ "description": "A pencil standing upright whose painted body is a stack of jigsaw pieces, consecutive pieces locked together by a tab and its matching blank, under an eraser with a metal ferrule and above a sharpened wooden cone and graphite tip. Each piece holds an icon badge; its title and description sit beside the pencil on a leader, alternating right and left.",
+ "usageNote": "Use for three to six parts that together make one piece of work: the components of a proposal, a brief, a lesson plan, a writing guide, a content strategy or a hiring scorecard. Pieces read top to bottom, but equal heights imply no size, weight or duration. Not for quantities, long titles, hierarchies or cycles.",
+ "categories": [
+  "list",
+  "framework"
+ ],
+ "width": 774,
+ "height": 867,
+ "bytes": 70765,
+ "sha256": "e9de9021d5e6771793e6faaf081a20bb5089a9e524851be61c96f987ddef4a44",
+ "thumbWidth": 1200,
+ "thumbHeight": 1344,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:55:56.451Z",
+  "summary": "Tightened the heading and Methods wording, standardized Oxford commas across descriptions, rebalanced multi-line wraps to eliminate orphaned words, and applied the zinc neutral ramp.",
+  "changes": {
+   "textLines": 12,
+   "colors": 11
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 342570,
+   "docxBytes": 264185,
+   "at": "2026-12-13T21:54:52.542Z"
+  }
+ }
+}

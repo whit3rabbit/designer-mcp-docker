@@ -1,0 +1,31 @@
+{
+ "id": "funnel-exploded-hollow-shells",
+ "title": "Funnel · Exploded shells",
+ "description": "Separated hollow collars expose open interiors; stage text is integrated into each curved front wall.",
+ "usageNote": "Use for three to five qualitative narrowing stages in enrolment, recruitment or sales. Shape shows sequence, not quantitative proportions.",
+ "categories": [
+  "funnel"
+ ],
+ "width": 500,
+ "height": 585,
+ "bytes": 53854,
+ "sha256": "530c870d2f65830f055c8fa0f86cedb7e5f243d9d3ba982583dba7dc4cd7a06b",
+ "thumbWidth": 1200,
+ "thumbHeight": 1404,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:10:08.568Z",
+  "summary": "No wording or colour edits were needed: the audit was already clean, so the review only carried the automatic grey-to-zinc move and the widened embedded font.",
+  "changes": {
+   "textLines": 0,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 259230,
+   "docxBytes": 197092,
+   "at": "2026-12-13T13:09:57.180Z"
+  }
+ }
+}

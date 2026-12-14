@@ -1,0 +1,32 @@
+{
+ "id": "framework-dual-wing-bowtie",
+ "title": "Framework · concentric dual-wing bowtie · framing context arcs · flared outer branches",
+ "description": "A concentric dual-wing bowtie built on one shared center: a dark central core medallion framed by upper and lower neutral context arcs, mirrored left and right inner wedges, and flared outer wing branches with sculpted rounded outer corners separated by constant-width gutters.",
+ "usageNote": "Suits symmetric cause-and-effect, input-to-outcome, risk-and-mitigation, or dual-sided operating frameworks centered on one focal event or core capability, framed by two overarching context bands (governance and telemetry, strategy and culture): bowtie risk models, migration cutovers, value-chain transformations, and dual-sided product engines. Not for sequential timelines, hierarchies, or quantitative proportions.",
+ "categories": [
+  "framework",
+  "hub-and-spoke"
+ ],
+ "width": 760,
+ "height": 571,
+ "bytes": 54642,
+ "sha256": "f89a1e24ec0e16b5af2b186747fbba47062b1fa8f53da1fb172b1715137e033d",
+ "thumbWidth": 1200,
+ "thumbHeight": 901,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:34:06.469Z",
+  "summary": "Dropped the (illustrative) hedge from the heading and darkened the light outer wing stop so the white Canary Rollback and Traffic Shift labels meet contrast; greys moved to zinc automatically.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 381100,
+   "docxBytes": 322038,
+   "at": "2026-12-13T15:30:31.899Z"
+  }
+ }
+}

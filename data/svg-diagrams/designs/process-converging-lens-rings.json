@@ -1,0 +1,32 @@
+{
+ "id": "process-converging-lens-rings",
+ "title": "Process · open stage rings · paired converging lenses · transition gates",
+ "description": "Three open-arc circular stage rings arranged along a shared optical axis, bridged by two pairs of opposing biconvex lenses (exact circular-arc intersections with directional optical shading, tapered crescent rims, and icons) framing transition gates between stages and aligned detail cards below.",
+ "usageNote": "Suits three-phase processes or strategic pipelines where the handoff criteria between phases matter as much as the phases themselves, such as discovery-build-scale pipelines, input-transform-output architectures, pre-sale/onboarding/expansion journeys, or research-design-launch gates. Fixed at three stages and two convergence gates; not for variable-length timelines or quantitative charts.",
+ "categories": [
+  "process",
+  "framework"
+ ],
+ "width": 1028,
+ "height": 441,
+ "bytes": 58475,
+ "sha256": "30e2d4944b69906ecac40719217529153aa88675e8a140968dafee7279404c4e",
+ "thumbWidth": 1200,
+ "thumbHeight": 515,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:26:31.335Z",
+  "summary": "Removed the parenthetical hedge from the heading, marked the subtitle as an example without geometry jargon, tightened card 2 and balanced both gate captions to remove orphan lines, aligned the dark blue text to #1e40af, and made the fourth lens icon white to match the other three.",
+  "changes": {
+   "textLines": 12,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 374756,
+   "docxBytes": 316486,
+   "at": "2026-12-13T22:25:46.798Z"
+  }
+ }
+}

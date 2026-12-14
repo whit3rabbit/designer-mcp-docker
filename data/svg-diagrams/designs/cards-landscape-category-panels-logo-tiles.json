@@ -1,0 +1,31 @@
+{
+ "id": "cards-landscape-category-panels-logo-tiles",
+ "title": "Landscape · packed category panels · member counts · logo tiles",
+ "description": "Three to eight ordered category panels packed into rows of equal width and height, each with a header naming the category and its member count, holding uniform logo or icon tiles with the member name below on one shared pitch.",
+ "usageNote": "Suits a market or vendor landscape, a partner or integration ecosystem, an investment portfolio by sector, a tool stack by function, or suppliers by capability: who belongs where, at a glance, with real logos. Membership only: a tile's position, panel size and count do not rank members, measure market share or imply relationships between them. Not for flows, dependencies, quantities or descriptions of each member.",
+ "categories": [
+  "cards"
+ ],
+ "width": 844,
+ "height": 641,
+ "bytes": 116584,
+ "sha256": "01943aaf8ca3b58ef8a1b391cdeca18a3c522268831f0ec782b60604d31e1421",
+ "thumbWidth": 1200,
+ "thumbHeight": 911,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:20:01.585Z",
+  "summary": "Normalized the near-miss accent blue on the member-count badges to the accent ramp; wording left intact as the diagram is data-driven, and apply moved the greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 0,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 314641,
+   "docxBytes": 249645,
+   "at": "2026-12-13T13:17:50.151Z"
+  }
+ }
+}

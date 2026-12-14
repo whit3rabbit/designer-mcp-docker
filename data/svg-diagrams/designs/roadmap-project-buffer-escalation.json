@@ -1,0 +1,32 @@
+{
+ "id": "roadmap-project-buffer-escalation",
+ "title": "Project buffer · checkpoint trail · changing escalation bands",
+ "description": "An exact completion–buffer grid places each checkpoint inside policy bands whose boundaries change linearly with progress.",
+ "usageNote": "Use for project schedule reserves, production contingency, or staged rollout margin. Supply the baseline reserve, measured progress and reserve consumption, and the policy's two explicit thresholds.",
+ "categories": [
+  "roadmap",
+  "chart"
+ ],
+ "width": 890,
+ "height": 491,
+ "bytes": 59054,
+ "sha256": "0ef40108b5c4e7dbe9bae0eadc6c7ad3c01a51606139b722ee114f369037c73c",
+ "thumbWidth": 1200,
+ "thumbHeight": 662,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:06:59.316Z",
+  "summary": "Aligned heading to the Escalate band name, updated subtitle to start with Example, tightened buffer usage phrasing, and moved greys onto zinc",
+  "changes": {
+   "textLines": 3,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 263131,
+   "docxBytes": 198274,
+   "at": "2026-12-13T23:05:35.416Z"
+  }
+ }
+}

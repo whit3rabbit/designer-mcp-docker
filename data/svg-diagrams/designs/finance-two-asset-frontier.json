@@ -1,0 +1,32 @@
+{
+ "id": "finance-two-asset-frontier",
+ "title": "Portfolio construction · risk and return frontier",
+ "description": "Trace every long-only blend of two assets on the volatility–return plane. Locate the minimum-variance mix and distinguish the efficient branch from blends offering less return at the same risk.",
+ "usageNote": "Supply two assets with different expected returns, positive volatilities and their correlation. Expected returns and volatilities are percentages on the same horizon. Use an interior minimum-variance portfolio.",
+ "categories": [
+  "chart",
+  "framework"
+ ],
+ "width": 604,
+ "height": 377,
+ "bytes": 55449,
+ "sha256": "6e9c0b6f9a63d9723f8b12e55602cc15a0d1bd29e200b3d6c63dee44c529dd66",
+ "thumbWidth": 1200,
+ "thumbHeight": 749,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:40:28.032Z",
+  "summary": "Tightened the heading and footnote wording, replaced Illustrative with Example in the subtitle, balanced the wrapped expected-return line, and mapped greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 5,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 170878,
+   "docxBytes": 123309,
+   "at": "2026-12-13T22:39:51.420Z"
+  }
+ }
+}

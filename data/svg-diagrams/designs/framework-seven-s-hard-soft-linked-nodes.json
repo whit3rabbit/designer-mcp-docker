@@ -1,0 +1,31 @@
+{
+ "id": "framework-seven-s-hard-soft-linked-nodes",
+ "title": "7S model · shared-values core · hard and soft element panels · interlinked nodes · finding captions · optional alignment key",
+ "description": "The McKinsey 7S model: Shared values in a central disc, with the hard elements (strategy, structure, systems) on the upper arc and the soft elements (style, staff, skills) on the lower arc, each arc on its own headed panel, every element linked to every other. Each element carries a short finding in a caption beside it, with an optional aligned, partly aligned or unaligned mark and its key. Group headings and key names are given in the request's language, and element names can be translated.",
+ "usageNote": "For reviewing an organization against the seven fixed 7S elements with one finding each: post-merger integration, transformation readiness, operating-model diagnostics, change-program assessments, or a team health check. The links show the model's interdependence, not supplied causes. Not for other frameworks, more or fewer elements, numeric scores, or sequences.",
+ "categories": [
+  "framework"
+ ],
+ "width": 1024,
+ "height": 925,
+ "bytes": 59015,
+ "sha256": "25626a58a880cfb07eb6663fcea6242673403ad87ee2add1466b414369df8d91",
+ "thumbWidth": 1200,
+ "thumbHeight": 1084,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:19:33.435Z",
+  "summary": "Rewrote subtitle to start with Example, rewrapped Shared values and Structure captions to remove orphaned final words, and moved #184099 pill labels to #1e40af with automatic zinc greys.",
+  "changes": {
+   "textLines": 6,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 411711,
+   "docxBytes": 338364,
+   "at": "2026-12-13T21:17:00.698Z"
+  }
+ }
+}

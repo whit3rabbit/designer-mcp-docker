@@ -1,0 +1,32 @@
+{
+ "id": "framework-adoption-lifecycle-bell-segments-chasm-gap",
+ "title": "Adoption lifecycle · normal bell in five adopter segments · chasm gap · caption cards",
+ "description": "Rogers' adoption curve drawn as a true normal bell split at its standard deviations into five filled adopter segments with their fixed population shares, an optional gap between early adopters and the early majority with a chasm note, an optional marker for where the subject stands, and a measured caption card under each segment.",
+ "usageNote": "Use to place a product, technology, internal tool, policy, practice or service on the diffusion of innovations curve: go-to-market planning for a B2B product, rollout of a new internal platform, adoption of a public-health practice, or spread of a teaching method. Describes what each adopter group needs and where the subject stands now. Shares are Rogers' fixed model values, not measured data. Not for supplied measured distributions, funnels, sequential stages or other bell-shaped data.",
+ "categories": [
+  "framework",
+  "chart"
+ ],
+ "width": 900,
+ "height": 505,
+ "bytes": 53694,
+ "sha256": "31b0e48b95b275945c21a9af0718e14c345cb48c9585e27f3d8428e5eb86b799",
+ "thumbWidth": 1200,
+ "thumbHeight": 673,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:44:42.316Z",
+  "summary": "Rebalanced four adopter card descriptions to eliminate single-word orphan lines, moved greys onto the zinc ramp, and widened the embedded font.",
+  "changes": {
+   "textLines": 10,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 232146,
+   "docxBytes": 173148,
+   "at": "2026-12-13T22:44:14.706Z"
+  }
+ }
+}

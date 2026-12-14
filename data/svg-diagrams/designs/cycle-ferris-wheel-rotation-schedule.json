@@ -1,0 +1,32 @@
+{
+ "id": "cycle-ferris-wheel-rotation-schedule",
+ "title": "Cycle · Ferris wheel of solid gondolas in rotation order · current turn at the boarding deck · shift length on the turning arrow · availability by gondola color",
+ "description": "Six to twelve solid gondolas hang evenly from the rim of a Ferris wheel with real depth: a steel rim and inner ring on spokes, a hub on an A-frame, and a boarding deck on a base. Each gondola carries one member's name. The supplied current member's gondola stands at the deck, the following members come up to it clockwise, a turning arrow inside the wheel spans one gondola step labelled with the supplied shift length, and away members' gondolas are neutral against the accent of available ones.",
+ "usageNote": "Use for a repeating rotation of six to twelve people or teams taking turns: on-call duty, support shifts, meeting facilitation, code review duty, chore or host rotations. Equal spacing shows turn order only; one gondola step is one supplied shift. Not for uneven schedules, dated calendars, quantities or non-repeating sequences.",
+ "categories": [
+  "cycle",
+  "timeline"
+ ],
+ "width": 662,
+ "height": 763,
+ "bytes": 209436,
+ "sha256": "f865bc9d0aa1f77fab5fc08c19a72a7a84cf6866325604ec07abaaed3b652be0",
+ "thumbWidth": 1200,
+ "thumbHeight": 1383,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:21:40.009Z",
+  "summary": "Moved the two near-miss blues onto the accent ramp: gondola shading #245cd6 to #1d4ed8 and the 1 week pill label #184099 to #1e40af, with greys shifted to zinc; wording already clean so text is unchanged.",
+  "changes": {
+   "textLines": 0,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 382461,
+   "docxBytes": 329743,
+   "at": "2026-12-13T13:21:27.520Z"
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "map-country-folios",
+ "title": "Map · country outline folios",
+ "description": "Show two to four countries in individual atlas frames and name the supplied characteristic of each. Each frame is independently fitted.",
+ "usageNote": "Use to compare national programs, markets or field sites.",
+ "categories": [
+  "map"
+ ],
+ "width": 666,
+ "height": 419,
+ "bytes": 51359,
+ "sha256": "f6ced3021ff927389fa257e414f9ae95b12facfe85fe397c3f3df62a2ccac787",
+ "thumbWidth": 1200,
+ "thumbHeight": 755,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:20:02.571Z",
+  "summary": "Subtitle now opens with Example, balanced the two orphaned description rewraaps (Namib Desert, volcanic slopes), and moved the off-ramp blue #1f54c8 to accent step #1d4ed8",
+  "changes": {
+   "textLines": 5,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 181043,
+   "docxBytes": 128309,
+   "at": "2026-12-13T13:19:00.081Z"
+  }
+ }
+}

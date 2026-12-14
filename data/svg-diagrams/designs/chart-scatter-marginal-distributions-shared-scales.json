@@ -1,0 +1,32 @@
+{
+ "id": "chart-scatter-marginal-distributions-shared-scales",
+ "title": "Chart · scatter plot · histogram of x above on the same x scale · histogram of y beside on the same y scale · optional groups stacked in both margins",
+ "description": "Equal dots at exact numeric positions on two axes, with a histogram of the x values directly above the plot and a histogram of the y values directly to its right; the bins are the plot's own gridline intervals, so every bar spans exactly the columns or rows of dots it counts, and optional groups color the dots and stack within each bar in the same colors.",
+ "usageNote": "Use to show how two measures relate across many observations and how each one is distributed, such as deal size against days to close by segment, delivery time against distance by region, customer tenure against monthly spend by plan, or response time against satisfaction score by channel. Needs a raw x and y value for every observation. Not for labelled individual items that each need a name, time series, aggregated or pre-binned counts, or a third measure drawn as size.",
+ "categories": [
+  "chart",
+  "matrix"
+ ],
+ "width": 668,
+ "height": 593,
+ "bytes": 61552,
+ "sha256": "244f0cd3ed14571e6bd1c00b3cc2fa6bf6a2cc68584a814ffa7f0c1008cfc336",
+ "thumbWidth": 1200,
+ "thumbHeight": 1065,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:17:59.607Z",
+  "summary": "Aligned title, legend, and footnote wording around deals and time to close, switched Illustrative to Example, and mapped greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 5,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 215489,
+   "docxBytes": 148412,
+   "at": "2026-12-13T22:16:42.260Z"
+  }
+ }
+}

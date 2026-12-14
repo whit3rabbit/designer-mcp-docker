@@ -1,0 +1,32 @@
+{
+ "id": "chart-weekly-demand-density",
+ "title": "Weekly demand · time-of-day contours · aligned totals",
+ "description": "A smoothed seven-day demand field keeps observed batches at their exact times. Time bands above and weekday totals beside it show the underlying count distribution.",
+ "usageNote": "Use for support requests, arrivals, bookings, or orders recorded on a single local clock. Pass observed timestamp batches and counts, with each weekday represented on the same measurement basis.",
+ "categories": [
+  "chart",
+  "timeline"
+ ],
+ "width": 692,
+ "height": 635,
+ "bytes": 74761,
+ "sha256": "300f4b914e38434c0febaf57b4c7bcc0288afdbe17458f8b25ebc217cd8958cb",
+ "thumbWidth": 1200,
+ "thumbHeight": 1101,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:34:02.713Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, aligned footer terminology to smoothed density and recorded batch times, moved greys to zinc, and widened the embedded font.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 283576,
+   "docxBytes": 220574,
+   "at": "2026-12-13T22:33:02.057Z"
+  }
+ }
+}

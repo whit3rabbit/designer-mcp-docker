@@ -1,0 +1,31 @@
+{
+ "id": "heatmap-grid-intensity-cells",
+ "title": "Heatmap · rows by columns · tiles shaded by value · value in every tile · scale bar",
+ "description": "A grid of up to ten rows and twelve columns of tiles, shaded by their supplied numeric values and labeled with them. The legend carries common units and the value range; constant observations use a single-value key, and missing crossings are marked separately from zero.",
+ "usageNote": "Use to show how one measure varies across two lists, such as retention by signup week, activity by weekday and hour, or defects by team and month, with a number for each crossing. Not for text in the cells, categories without numbers, values with different units, good-or-bad ratings, or comparing named options.",
+ "categories": [
+  "chart"
+ ],
+ "width": 388,
+ "height": 393,
+ "bytes": 55436,
+ "sha256": "2afee42ddb14cb66d0388098498180007e65c78094b7511d67060a387a75795d",
+ "thumbWidth": 1035,
+ "thumbHeight": 1048,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:52:05.454Z",
+  "summary": "Rewrote subtitle to start with Example and describe two-hour arrival windows, moved neutral greys onto the zinc ramp while preserving the blue intensity scale, and widened the embedded font.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 215965,
+   "docxBytes": 155571,
+   "at": "2026-12-13T22:50:31.428Z"
+  }
+ }
+}

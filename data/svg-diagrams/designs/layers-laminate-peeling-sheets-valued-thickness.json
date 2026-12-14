@@ -1,0 +1,32 @@
+{
+ "id": "layers-laminate-peeling-sheets-valued-thickness",
+ "title": "Layers · one projected laminate of solid sheets · top sheets peeling up on fanned curls · sheet thickness as each layer's value · leader labels from each sheet's front edge · height bracket for the total",
+ "description": "Three to eight layers of one composite drawn as solid sheets with real thickness, stacked in a three-quarter view from the base up. Each sheet is exactly as thick as its value's share of the stack. The lower sheets lie flat and bonded; the upper half peel up from the far end on smooth curls that start earlier and turn further toward the top, so every sheet shows its own surface and edge. A leader runs from a marker on each sheet's front edge to its name, value, share and description, and a bracket beside the bonded end carries the derived total.",
+ "usageNote": "Use for three to eight positive parts in one unit that build one whole from a base upward: product layers from the interface over services down to data, a security stack from the user edge down to the infrastructure, a cost build-up from materials to margin, a brand architecture from campaign down to the master brand. Only sheet thickness carries data; the curls, their order and angles are schematic. Not for unordered parts, several wholes, trends, negative or zero amounts, or layers below 7% of the total.",
+ "categories": [
+  "layers",
+  "chart"
+ ],
+ "width": 790,
+ "height": 587,
+ "bytes": 112728,
+ "sha256": "30c9cdcf0a5e765e76bba5623fe7457b2b123ce403c1ce20eb2f248a1aa61342",
+ "thumbWidth": 1200,
+ "thumbHeight": 892,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:51:53.020Z",
+  "summary": "Reworded the subtitle to start with Example and match the bottom infrastructure layer, balanced the wrapped Experience APIs header and layer descriptions, and moved neutral greys to zinc.",
+  "changes": {
+   "textLines": 12,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 415102,
+   "docxBytes": 353969,
+   "at": "2026-12-13T22:50:09.936Z"
+  }
+ }
+}

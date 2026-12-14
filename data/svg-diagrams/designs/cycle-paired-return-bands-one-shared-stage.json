@@ -1,0 +1,31 @@
+{
+ "id": "cycle-paired-return-bands-one-shared-stage",
+ "title": "Cycle · paired return bands · one shared stage",
+ "description": "Two continuous C-shaped cycle bands meet the same central stage. Each loop owns two consecutive phase captions and an inner loop name; arrowheads return both paths to the single shared stage.",
+ "usageNote": "Delivery and discovery routines, customer and service improvement loops, or sales and renewal routines with an explicitly shared review stage. These are two closed cycles sharing a real stage, not one figure-eight path or synchronized copies.",
+ "categories": [
+  "cycle"
+ ],
+ "width": 834,
+ "height": 347,
+ "bytes": 80205,
+ "sha256": "64bd5452a084bd25fb1723630847f6f21b77f6bf7c8189a0a3d2afe0dc55ef6c",
+ "thumbWidth": 1200,
+ "thumbHeight": 499,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:48:55.846Z",
+  "summary": "Subtitle and desc now open with Example instead of Illustrative; greys moved onto the zinc ramp with all contrast passing",
+  "changes": {
+   "textLines": 1,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 194637,
+   "docxBytes": 141722,
+   "at": "2026-12-13T14:42:19.732Z"
+  }
+ }
+}

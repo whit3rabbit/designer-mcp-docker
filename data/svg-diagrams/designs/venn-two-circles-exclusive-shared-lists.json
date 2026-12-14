@@ -1,0 +1,31 @@
+{
+ "id": "venn-two-circles-exclusive-shared-lists",
+ "title": "Venn · two circles · exclusive and shared lists",
+ "description": "Two equal overlapping circles with set names and neutral element lists in each exclusive region, a named shared list in the lens, and a schematic-area note.",
+ "usageNote": "Use for two partially overlapping sets with at least one known exclusive element on each side and at least one shared element. Suits delivery versus collection features or two roles with distinct and common capabilities. Circle areas do not encode quantities. Disjoint, equal, subset or unknown memberships need another composition; not a general side-by-side comparison.",
+ "categories": [
+  "venn"
+ ],
+ "width": 704,
+ "height": 597,
+ "bytes": 50720,
+ "sha256": "92920932d62b17243561b5c3ec02da904d5a50b2bdafe7e87771d6cfd9c550fb",
+ "thumbWidth": 1200,
+ "thumbHeight": 1018,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:21:08.125Z",
+  "summary": "Raised the three ONLY/SHARED eyebrow labels from #64748b to #52525b for contrast on their blue tints; greys moved to zinc automatically",
+  "changes": {
+   "textLines": 0,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 273995,
+   "docxBytes": 212231,
+   "at": "2026-12-13T13:19:30.416Z"
+  }
+ }
+}

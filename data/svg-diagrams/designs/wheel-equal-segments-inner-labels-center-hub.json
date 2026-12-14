@@ -1,0 +1,32 @@
+{
+ "id": "wheel-equal-segments-inner-labels-center-hub",
+ "title": "Wheel · equal segments · inner labels · center hub",
+ "description": "Three to eight equal annular sectors carry measured upright labels around a named center. Visible gaps separate peer dimensions; a schematic-area note makes clear that sizes do not encode quantities.",
+ "usageNote": "Use for dimensions, capabilities, values, or pillars around a shared subject: a wellbeing wheel, leadership competencies, service capabilities, or brand values. Peer segments have no direction, ranking or measured share. Not a cycle, percentage donut, radial hierarchy, or assessment with scores. Labels only; choose a card-based framework for explanations.",
+ "categories": [
+  "framework",
+  "hub-and-spoke"
+ ],
+ "width": 460,
+ "height": 565,
+ "bytes": 48368,
+ "sha256": "704b797dfe13f1cd603fe3f04de1da1af9f9ef1858a415eade3d4e0f31e83360",
+ "thumbWidth": 1200,
+ "thumbHeight": 1474,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:39:21.318Z",
+  "summary": "Harmonised sector tint to accent blue #dbeafe and greys to zinc, widened embedded Inter font, and centered the wrapped Emotional health line and both pill labels.",
+  "changes": {
+   "textLines": 7,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 210559,
+   "docxBytes": 156766,
+   "at": "2026-12-13T22:38:36.354Z"
+  }
+ }
+}

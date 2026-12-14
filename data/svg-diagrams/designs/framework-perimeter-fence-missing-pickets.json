@@ -1,0 +1,32 @@
+{
+ "id": "framework-perimeter-fence-missing-pickets",
+ "title": "Framework · isometric picket fence around a closed plot · one fence section per domain, as long as its required pickets · missing pickets as gaps with the fallen picket beside each",
+ "description": "A closed plot on a solid ground slab, fenced by four to eight sections between corner posts. Every picket is one required item at one shared pitch, so each section is as long as its required count; each missing item is a gap in the section with its picket lying fallen on the ground beside it, the rails still running across. Each section is labelled outside the fence with its name and its in-place and missing counts, and a key gives the totals.",
+ "usageNote": "Use for coverage around a whole perimeter, counted per domain: security controls by domain, compliance requirements by framework area, audit findings closed by function, safety checks by site zone, policy coverage by region. Counts are exact; where the gaps fall within a section is spread evenly for the picture only, and the plot's shape follows from the section lengths. Not for scores, percentages without counts, time sequences, or more than eight sections.",
+ "categories": [
+  "framework",
+  "chart"
+ ],
+ "width": 940,
+ "height": 587,
+ "bytes": 201405,
+ "sha256": "88a1761f660dd39f9b7323ea406cbb50f78bb256e4034f587061517835d83c7c",
+ "thumbWidth": 1200,
+ "thumbHeight": 749,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:50:26.914Z",
+  "summary": "Aligned footnote terminology to control, moved the marker blue to #1e40af, and separated the white pickets and ground slab on the zinc ramp so fallen pickets stay legible.",
+  "changes": {
+   "textLines": 1,
+   "colors": 13
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 378653,
+   "docxBytes": 311533,
+   "at": "2026-12-13T22:49:25.881Z"
+  }
+ }
+}

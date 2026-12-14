@@ -1,0 +1,31 @@
+{
+ "id": "chart-control-limit-shelves-ribbon",
+ "title": "Control chart · extruded process ribbon on an exact sample axis · glass shelves at the derived limits and center line · zone bands on the back wall · rule signals as beads with bracketed labels",
+ "description": "An individuals control chart in a shallow front-on projection. The process measure runs as an extruded ribbon through every sample in order on a value scale read at its front face. Three translucent shelves stand out from a back wall at the derived center line and upper and lower control limits, and the ribbon passes through them with true occlusion. The wall is banded into zones A, B and C at one, two and three sigma either side of the mean. Points that make a Western Electric signal carry beads, grouped by a bracket and a short rule label above or below the chart.",
+ "usageNote": "Use for a process measure sampled in time order where the question is whether it is stable: call handle time per day, fill weight per batch, order cycle time per week, defect rate per shift, server latency per hour. Limits and zones are derived from the data with the moving-range estimate, and signals follow the four Western Electric rules. Needs 16 to 30 samples of one measure. Not for several series, specification limits or targets, counts that need p or c charts, or data without a time order.",
+ "categories": [
+  "chart"
+ ],
+ "width": 922,
+ "height": 561,
+ "bytes": 146905,
+ "sha256": "cfe873de47de4fd0715875f0544e12bc1f382408d4d6edfdf57ed7f325a83668",
+ "thumbWidth": 1200,
+ "thumbHeight": 730,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:39:42.710Z",
+  "summary": "Subtitle now opens with Example; footnote rewrapped so each sentence stays whole; signal beads, brackets and leader lines moved from #f59e0b to the caution shape colour #d97706 for contrast.",
+  "changes": {
+   "textLines": 3,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 332967,
+   "docxBytes": 263556,
+   "at": "2026-12-13T15:38:36.393Z"
+  }
+ }
+}

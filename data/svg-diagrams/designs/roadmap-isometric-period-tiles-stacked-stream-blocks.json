@@ -1,0 +1,31 @@
+{
+ "id": "roadmap-isometric-period-tiles-stacked-stream-blocks",
+ "title": "Roadmap · isometric period tiles in one corner-on row · stacked equal initiative blocks · stream colors · titles beside each block",
+ "description": "Three to five square floor tiles, one per period, touch corner to corner in one row on a shared plinth with the period names on its front face; each period's initiatives stand on its tile as equal projected blocks stacked in one column in supplied order, colored by their stream, with each title upright beside its block and a key of streams under the plinth.",
+ "usageNote": "Use to show how much work each period of a plan carries and which streams it comes from: a product roadmap by quarter and team, a Now / Next / Later plan by theme, a marketing calendar by half-year and channel or an operations plan by phase and site. Every initiative counts as one equal block; height shows the number of initiatives, not effort, budget or duration. Not for work that spans several periods, exact dates, dependencies between initiatives, more than five periods or more than five initiatives in one period.",
+ "categories": [
+  "roadmap"
+ ],
+ "width": 856,
+ "height": 471,
+ "bytes": 122758,
+ "sha256": "a53c53f19632d33c3bc6208e4ba2b783335f35a655faf2028e8064b5fc0a6405",
+ "thumbWidth": 1200,
+ "thumbHeight": 660,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T12:59:06.306Z",
+  "summary": "No wording or colour changes were needed: the data-driven labels were already parallel and all text passed contrast, so only the automatic zinc-grey move and font widening were applied.",
+  "changes": {
+   "textLines": 0,
+   "colors": 11
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 245091,
+   "docxBytes": 190787,
+   "at": "2026-12-13T12:58:52.528Z"
+  }
+ }
+}

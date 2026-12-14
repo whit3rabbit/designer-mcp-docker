@@ -102,6 +102,12 @@ import {
   searchUiCatalogueApps,
   searchUiCatalogueScreens,
 } from "./ui-catalogue-docs.mjs";
+import {
+  readSvgDiagramCatalog,
+  searchSvgDiagrams,
+  svgDiagramDiskPath,
+  svgDiagramFacets,
+} from "./svg-diagrams.mjs";
 
 // scripts/ directory (one level up from scripts/lib/)
 const HERE = dirname(dirname(fileURLToPath(import.meta.url)));
@@ -2684,6 +2690,42 @@ async function resolveOneRef(rawRef) {
         },
       };
     }
+    case "diagram": {
+      const catalog = await readSvgDiagramCatalog();
+      const design = (catalog.designs || []).find((d) => d.id === parsed.id);
+      if (!design) {
+        return {
+          ref: parsed.ref,
+          kind: parsed.kind,
+          found: false,
+          name: parsed.id,
+          nextTools: ["design_diagram"],
+          data: {
+            note: "No diagram with that id. Run design_diagram with mode 'search' to list the library.",
+          },
+        };
+      }
+      return {
+        ref: parsed.ref,
+        kind: parsed.kind,
+        found: true,
+        name: design.title,
+        nextTools: ["design_diagram"],
+        data: {
+          id: design.id,
+          title: design.title,
+          description: design.description || "",
+          usageNote: design.usageNote || "",
+          categories: design.categories || [],
+          width: design.width ?? null,
+          height: design.height ?? null,
+          ...diagramRender(design),
+          note: design.svg
+            ? "A reviewed render with example labels. Free for commercial use, no attribution."
+            : "An index entry: no reviewed render of this design is baked.",
+        },
+      };
+    }
     case "font": {
       const { bakedFont, fontFallback } = await import("./fonts.mjs");
       const baked = bakedFont(parsed.id);
@@ -3678,6 +3720,87 @@ const CATALOGUE_UNAVAILABLE = {
   note: "UI Catalogue is not baked; run: npm run ui-catalogue && npm run bake.",
 };
 
+/**
+ * Where a diagram's reviewed render can be opened from, by deployment: the
+ * path inside the layer, the file on this disk, and in remote mode the hosted
+ * copy. A server in a container names a path inside the image.
+ */
+function diagramRender(design) {
+  const localSvgPath = svgDiagramDiskPath(design.id);
+  const remote = getRemoteUrl();
+  return {
+    // The reviewed render, when one is baked.
+    ...(design.svg ? { svgPath: design.svg, thumbPath: design.thumb } : {}),
+    ...(localSvgPath ? { localSvgPath } : {}),
+    ...(design.svg && remote ? { remoteSvgUrl: `${remote.replace(/\/$/, "")}/svg-diagrams/media/${design.id}.svg` } : {}),
+    galleryRoute: `/svg-diagrams/${design.id}`,
+  };
+}
+
+/**
+ * The SVG Diagrams layer: find a diagram by the shape of the content.
+ *
+ * The catalogue holds 1,073 offline vector diagrams on the gallery's palette.
+ * Each diagram carries example labels: a caller places the SVG as it is, or
+ * rewords the `<text>` elements first.
+ */
+async function handleDiagram(args = {}) {
+  const mode = asEnum(args.mode, "mode", ["search", "get", "facets"]) || "search";
+  const catalog = await readSvgDiagramCatalog();
+  if (!catalog?.designs?.length) {
+    return {
+      available: false,
+      reason: "The SVG Diagrams layer is not baked. Run `npm run bake`.",
+    };
+  }
+
+  if (mode === "facets") {
+    return { available: true, ...svgDiagramFacets(catalog) };
+  }
+
+  if (mode === "get") {
+    const id = asString(args.design || args.id, "design");
+    const design = (catalog.designs || []).find((d) => d.id === id);
+    if (!design) throw new Error(`Diagram "${id}" is not in the catalogue`);
+    return {
+      available: true,
+      design: design.id,
+      title: design.title,
+      description: design.description || "",
+      usageNote: design.usageNote || "",
+      categories: design.categories || [],
+      width: design.width ?? null,
+      height: design.height ?? null,
+      ref: `designer:diagram:${design.id}`,
+      ...diagramRender(design),
+      renderHint: design.svg
+        ? "Ready to place. The labels are example content: reword the <text> elements to use your own (any Latin-script text is covered by the embedded font), and look at a PNG render before it goes in a document. In a deck, rasterise to PNG first."
+        : "No SVG for this diagram is baked yet. Run `npm run bake` to include data/svg-diagrams/.",
+    };
+  }
+
+  const query = optionalString(args.query, "query") || "";
+  const category = optionalString(args.category, "category") || "";
+  const offset = asLimit(args.offset, 0, 100_000_000, 0, "offset");
+  const limit = asLimit(args.limit, 20, 100, 1, "limit");
+  const result = searchSvgDiagrams(catalog, { query, category, offset, limit });
+  return {
+    available: true,
+    total: result.total,
+    offset: result.offset,
+    limit: result.limit,
+    designs: result.designs.map((d) => ({
+      id: d.id,
+      title: d.title,
+      description: d.description || "",
+      categories: d.categories || [],
+      rendered: Boolean(d.svg),
+      ref: `designer:diagram:${d.id}`,
+    })),
+    nextTools: ["design_diagram"],
+  };
+}
+
 async function handleCatalogue(args = {}) {
   const mode = asEnum(args.mode, "mode", ["apps", "screens", "app", "facets"]) ||
     (args.app && !args.query ? "app" : "apps");
@@ -3828,6 +3951,8 @@ async function dispatch(name, args) {
       return handleDashboards(args);
     case "design_catalogue":
       return handleCatalogue(args);
+    case "design_diagram":
+      return handleDiagram(args);
     case "design_package_file":
       return handlePackageFile(args);
     case "design_claude_package":

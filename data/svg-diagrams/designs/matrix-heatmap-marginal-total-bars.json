@@ -1,0 +1,32 @@
+{
+ "id": "matrix-heatmap-marginal-total-bars",
+ "title": "Matrix · shaded value cells · column-total bars above · row-total bars beside · grand total corner",
+ "description": "A grid of rows by columns of cells shaded and labeled by their values, with a bar above every column for its computed total and a bar to the right of every row for its computed total, both flush with their exact column or row on one shared scale from zero, and the grand total where the two margins meet.",
+ "usageNote": "Use to show how one additive measure splits across two lists and which rows and columns carry the most, such as revenue by product line and region, support tickets by channel and weekday, headcount by department and office, or defects by component and release. Needs a value for every crossing so the totals are exact. Not for negative values, rates or averages that do not add up, values in different units, missing crossings, or good-or-bad ratings.",
+ "categories": [
+  "matrix",
+  "chart"
+ ],
+ "width": 612,
+ "height": 481,
+ "bytes": 56901,
+ "sha256": "65369d95eddd2cdff83fa431a9a078131344f30c7e592b7f1d3a1fafd3bfbc05",
+ "thumbWidth": 1200,
+ "thumbHeight": 943,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:53:47.454Z",
+  "summary": "Replaced Illustrative bookings with Example revenue in the subtitle to match the heading, mapped slate greys to zinc, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 201695,
+   "docxBytes": 142350,
+   "at": "2026-12-13T22:52:44.389Z"
+  }
+ }
+}

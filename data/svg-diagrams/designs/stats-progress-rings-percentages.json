@@ -1,0 +1,31 @@
+{
+ "id": "stats-progress-rings-percentages",
+ "title": "Progress rings with supplied percentages",
+ "description": "Two to four independently supplied percentages, drawn exactly out of 100 with measured centered values, titles and optional context.",
+ "usageNote": "Use for independent supplied completion, adoption, satisfaction or capacity percentages. Do not derive percentages from counts or treat shares of one whole as independent rates.",
+ "categories": [
+  "stats"
+ ],
+ "width": 676,
+ "height": 258,
+ "bytes": 49567,
+ "sha256": "379a60041d4ef77c68e17d498dc94a1823ede8e946403f420d9c0fd585e38c3c",
+ "thumbWidth": 1200,
+ "thumbHeight": 458,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:46:29.543Z",
+  "summary": "Reworded the heading to Q3 goal progress and let apply move the greys onto the zinc ramp; audit was already clean, so no colour or layout fixes were needed.",
+  "changes": {
+   "textLines": 1,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 140668,
+   "docxBytes": 97123,
+   "at": "2026-12-13T13:43:27.304Z"
+  }
+ }
+}

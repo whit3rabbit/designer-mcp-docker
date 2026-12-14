@@ -1,0 +1,32 @@
+{
+ "id": "process-mesh-screens-unit-dots-pass-hold",
+ "title": "Process · upright framed mesh screens in a row on one floor · one dot per counted unit before, between and after the screens · units held back resting against each screen · survivors carried on a solid arrow",
+ "description": "Two to four upright filter screens stand in a row across one floor in an oblique view, each a solid frame with real thickness holding a thin see-through mesh. Exactly one shaded dot per counted unit lies on the floor before the first screen and in each gap; in every gap the units the next screen holds back rest stacked against its front in a muted tone, so passed plus held equals the count that reached it. The last screen's survivors ride on a solid arrow pointing on, with the final count and outcome at its tip. Each screen's criterion, passed and held counts sit under it; the starting count and what one dot stands for sit under the first pile.",
+ "usageNote": "Use for one cohort filtered by two to four named criteria in order, with supplied, non-increasing whole counts after each screen: candidates through hiring screens, vendors through a shortlist, ideas through funding filters, applications through eligibility checks. One dot stands for a supplied number of units that divides every count, with at most 40 dots at the start. Held counts are derived from adjacent counts. Not for counts that grow, unordered criteria, fractional amounts, branching paths or volumes no whole dot value divides.",
+ "categories": [
+  "process",
+  "funnel"
+ ],
+ "width": 776,
+ "height": 427,
+ "bytes": 110312,
+ "sha256": "c95fcdb49ea13e7bd073126e7540e00fa42f996d174326059279ceaee01360e0",
+ "thumbWidth": 1200,
+ "thumbHeight": 660,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:12:38.661Z",
+  "summary": "Reworded the subtitle to begin with Example and tightened the two-line dot-scale caption to remove padding and an orphaned word, with greys mapped onto zinc.",
+  "changes": {
+   "textLines": 3,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 306821,
+   "docxBytes": 249702,
+   "at": "2026-12-13T21:11:39.542Z"
+  }
+ }
+}

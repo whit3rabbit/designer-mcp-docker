@@ -1,0 +1,33 @@
+{
+ "id": "chart-stopwatch-lap-sectors-cycle-time",
+ "title": "Chart · solid stopwatch with crown and bezel scale · raised lap sectors to scale on the dial · over-target overrun and target ticks · hand at the total · lap callouts",
+ "description": "A solid stopwatch with a crown, pusher and numbered bezel whose dial is the time scale up to a supplied full-dial time. Three to eight laps run clockwise from zero as raised ring sectors, each sector's angle to scale with its duration; where a lap runs past the supplied target, the overrun is set off in the negative tone at a target tick. The hand stops at the derived total, and each lap's leader runs to its label, duration and overrun beside the watch.",
+ "usageNote": "Use for consecutive durations measured against one per-lap target and a fixed time budget: sprint lengths within a quarter, cycle time per stage of a release, monthly close days within a half-year, race or shift lap times. Not for durations that overlap or run in parallel, totals above the full-dial time, or comparisons without a common target.",
+ "categories": [
+  "chart",
+  "timeline",
+  "stats"
+ ],
+ "width": 764,
+ "height": 719,
+ "bytes": 254886,
+ "sha256": "ffc0823a7e9668f81f51f0258f1ee243edc952fd7bbcf3bce708d1cd4ed1ff31",
+ "thumbWidth": 1200,
+ "thumbHeight": 1130,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:25:11.379Z",
+  "summary": "Fixed subtitle punctuation, mapped bevel blue #245cd6 to #1d4ed8, moved slate neutrals to zinc, and widened the embedded font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 387986,
+   "docxBytes": 330465,
+   "at": "2026-12-13T22:22:41.356Z"
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "process-fitted-tiles-turning-sequence",
+ "title": "Process · fitted fields · turning sequence",
+ "description": "Broad fitted fields keep adjacent stages physically connected through a two-row ordered workflow.",
+ "usageNote": "For recruitment, editorial production or vendor onboarding. Field order shows the proposed sequence and adjacent handoffs; widths do not encode duration or completion.",
+ "categories": [
+  "process"
+ ],
+ "width": 680,
+ "height": 456,
+ "bytes": 53046,
+ "sha256": "f0eac9ef8add553c128a5162277fa6b5dc1b9cf6975ada8e7a22581decbd15ff",
+ "thumbWidth": 1200,
+ "thumbHeight": 805,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:09:41.782Z",
+  "summary": "Tightened step wording for consistency and clarity across the six stages, and aligned the off-ramp blue step numbers from #2560e2 to #1d4ed8.",
+  "changes": {
+   "textLines": 12,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 210220,
+   "docxBytes": 145306,
+   "at": "2026-12-13T21:09:09.814Z"
+  }
+ }
+}

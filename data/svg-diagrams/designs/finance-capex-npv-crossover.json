@@ -1,0 +1,32 @@
+{
+ "id": "finance-capex-npv-crossover",
+ "title": "Capital budgeting · NPV crossover and cash flows",
+ "description": "Compare two competing projects over a discount-rate range and reconcile their ranking to the underlying investment and annual cash flows. The crossover is the rate where their NPVs coincide.",
+ "usageNote": "Use two projects with outflows at inception, nonnegative annual inflows on a common schedule and a single crossing inside the supplied rate range. Later cash flows are received at year end.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 512,
+ "height": 459,
+ "bytes": 55428,
+ "sha256": "575ce95e88f3635b85ed8810c64e1fb13863289eb8d8be797a1dbae5cb23e9e2",
+ "thumbWidth": 1200,
+ "thumbHeight": 1076,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:39:06.021Z",
+  "summary": "Unified heading terminology with the discount-rate axis and balanced its wrap, reworded the subtitle to begin with Example and tightened the crossover callout, and moved slate greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 4,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 195886,
+   "docxBytes": 144257,
+   "at": "2026-12-13T22:38:24.836Z"
+  }
+ }
+}

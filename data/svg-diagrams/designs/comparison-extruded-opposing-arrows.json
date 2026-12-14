@@ -1,0 +1,32 @@
+{
+ "id": "comparison-extruded-opposing-arrows",
+ "title": "Comparison · 3D extruded opposing S-arrows · icon faces · paired narrative cards",
+ "description": "Two thick 3D-extruded curved arrows interlocked in 180-degree rotational symmetry, each with continuous shaded vertical sidewalls, a lit curved front face carrying a circular icon badge, and an aligned side narrative card with description and optional supporting bullet points.",
+ "usageNote": "Use for two opposing, counterbalancing, or mutually reinforcing forces, trade-offs, push-pull dynamics, or two-way feedback loops where each side carries a short explanation and optional supporting points. Works across speed vs. reliability trade-offs, centralization vs. autonomy, growth vs. margin discipline, and supply-demand loops. Not for three or more options, quantitative comparisons, or linear multi-step workflows.",
+ "categories": [
+  "comparison",
+  "cycle"
+ ],
+ "width": 740,
+ "height": 475,
+ "bytes": 61007,
+ "sha256": "1a2c895f8939ef1b8e5046f816f85864336aefdb0d17a4e2c3fb2e8508cd7425",
+ "thumbWidth": 1200,
+ "thumbHeight": 770,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:46:35.831Z",
+  "summary": "Rebalanced the line wraps in both narrative cards so no bullet or description ends in a dangling conjunction or a single orphaned word; colours unchanged apart from the automatic zinc grey move.",
+  "changes": {
+   "textLines": 14,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 318733,
+   "docxBytes": 263023,
+   "at": "2026-12-13T13:43:29.073Z"
+  }
+ }
+}

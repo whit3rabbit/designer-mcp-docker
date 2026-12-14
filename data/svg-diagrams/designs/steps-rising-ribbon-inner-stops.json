@@ -1,0 +1,31 @@
+{
+ "id": "steps-rising-ribbon-inner-stops",
+ "title": "Steps · continuous rising ribbon · inner stops and caption bays",
+ "description": "A continuous broad rising contour carries four stops with alternating captions attached to the same progression.",
+ "usageNote": "Use for adoption maturity, professional progression or increasingly involved service levels. Rise shows ordered development, without measured time, performance or guaranteed improvement.",
+ "categories": [
+  "process"
+ ],
+ "width": 830,
+ "height": 390,
+ "bytes": 50453,
+ "sha256": "84d8fc2ce7765f35c54a3ff04826f559e8d6863666faec59d870bc4e2d0f417a",
+ "thumbWidth": 1200,
+ "thumbHeight": 564,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:08:30.357Z",
+  "summary": "Rebalanced wrapped step captions to remove orphaned words and aligned the blue ribbon and numerals with the gallery palette.",
+  "changes": {
+   "textLines": 5,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 148426,
+   "docxBytes": 100127,
+   "at": "2026-12-13T22:06:44.565Z"
+  }
+ }
+}

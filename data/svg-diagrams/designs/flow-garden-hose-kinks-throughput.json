@@ -1,0 +1,32 @@
+{
+ "id": "flow-garden-hose-kinks-throughput",
+ "title": "Kinks in the hose · tap on a wall feeding one winding garden hose · each kink squeezed to the water that gets through · water width to scale along the hose · spray fan area to scale of the remaining flow · dashed full-flow spray",
+ "description": "A tap on a wall feeds a clear garden hose that winds across a lawn to a spray nozzle. Two to six named kinks sit at the hose's bends in the supplied order; at each one the hose is squeezed to exactly the water width that gets through, and the water inside the hose stays at that width until the next kink, all on one width scale of the full flow. The nozzle's spray fan has an area to scale of the share that reaches it, derived as the product of what each kink lets through, inside a dashed outline of the full-flow spray. Each kink is labelled above or below its bend with its loss and the flow that carries on.",
+ "usageNote": "Suits showing how several blockers each cut a share of what reaches them, so throughput compounds down: deals slowed by approvals and reviews, delivery held up at handoffs, records dropped by data checks, candidates lost at hiring steps. Needs two to six blockers in order, each with a whole-number percentage of the arriving flow it stops, with at least 10% of the full flow reaching the end. Not for absolute counts per stage, losses measured against the starting total, branching flows or change over time: use a funnel, a waterfall or a line chart.",
+ "categories": [
+  "process",
+  "chart"
+ ],
+ "width": 944,
+ "height": 623,
+ "bytes": 83144,
+ "sha256": "c50948ad030176071f79e7d87b114a9fa41e375e096a8215c9b852303bdee370",
+ "thumbWidth": 1200,
+ "thumbHeight": 792,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:47:15.593Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, balanced line breaks across kink labels, endpoint note, and footnote, and darkened secondary labels to zinc #52525b for full contrast.",
+  "changes": {
+   "textLines": 13,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 402984,
+   "docxBytes": 323741,
+   "at": "2026-12-13T22:46:38.470Z"
+  }
+ }
+}

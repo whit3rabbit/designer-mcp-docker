@@ -33,6 +33,7 @@ import http from "node:http";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { tmpdir } from "node:os";
+import { sha256, structureProblems } from "./lib/svg-diagrams-edit.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 
@@ -240,7 +241,18 @@ if (!existsSync(thumbsDir)) {
 
 // ------------------------------------------------------- 4. preview
 section("4. Preview server");
-const PORT = 8799;
+// Every spawned server gets a port from the OS. Fixed ports let a gallery
+// someone else left running answer the requests, so checks tested the wrong
+// server (and wrote test picks into that server's real picks file).
+const freePort = () => new Promise((res, rej) => {
+  const probe = http.createServer();
+  probe.once("error", rej);
+  probe.listen(0, "127.0.0.1", () => {
+    const { port } = probe.address();
+    probe.close(() => res(port));
+  });
+});
+const PORT = await freePort();
 const SELFTEST_PICKS_FILE = join(tmpdir(), `designer-selftest-picks-${process.pid}.json`);
 const preview = spawn("node", [join(HERE, "preview.mjs")], {
   env: {
@@ -259,6 +271,9 @@ let galleryTheme;
 
 await new Promise((r) => setTimeout(r, 2500));
 try {
+  // An exited preview (bind failure, crash) must fail here, not be masked by
+  // whatever else answers on the port.
+  if (preview.exitCode !== null) throw new Error(`preview.mjs exited with code ${preview.exitCode}`);
   const health = await fetch(`http://127.0.0.1:${PORT}/healthz`).then((r) => r.json());
   health.ok ? ok(`healthz reports ${health.styles} designs`) : bad("healthz not ok");
 
@@ -1524,7 +1539,7 @@ if (!existsSync(heroCatPath)) {
   }
 
   // -------------------------------------- gallery endpoints, section 4 idiom
-  const HERO_PORT = 8798;
+  const HERO_PORT = await freePort();
   const heroPreview = spawn("node", [join(HERE, "preview.mjs")], {
     env: {
       ...process.env,
@@ -1764,7 +1779,7 @@ if (!existsSync(mantineCatPath)) {
   }
 
   // -------------------------------------- gallery endpoints, section 4 idiom
-  const MANT_PORT = 8799;
+  const MANT_PORT = await freePort();
   const mantPreview = spawn("node", [join(HERE, "preview.mjs")], {
     env: {
       ...process.env,
@@ -1799,7 +1814,7 @@ if (!existsSync(mantineCatPath)) {
       ? ok("mantine gallery page renders")
       : bad("mantine gallery wrong");
 
-    const mantCompHtml = await fetch(`http://127.0.0.1:8799/mantine/component/article-card`).then((r) => r.text());
+    const mantCompHtml = await fetch(`http://127.0.0.1:${MANT_PORT}/mantine/component/article-card`).then((r) => r.text());
     mantCompHtml.includes("<h1>ArticleCard</h1>") && mantCompHtml.includes("mant-panel")
       ? ok("mantine component page renders (article-card)")
       : bad("mantine component page wrong");
@@ -1964,7 +1979,7 @@ if (!existsSync(daisyuiCatPath)) {
   }
 
   // -------------------------------------- gallery endpoints, section 4 idiom
-  const DAISY_PORT = 8801;
+  const DAISY_PORT = await freePort();
   const daisyPreview = spawn("node", [join(HERE, "preview.mjs")], {
     env: {
       ...process.env,
@@ -2181,7 +2196,7 @@ if (!existsSync(baseuiCatPath)) {
     : bad("baseui docs/components/dialog.md missing — re-run: npm run baseui");
 
   // -------------------------------------- gallery endpoints, section 4 idiom
-  const BASEUI_PORT = 8802;
+  const BASEUI_PORT = await freePort();
   const basePreview = spawn("node", [join(HERE, "preview.mjs")], {
     env: {
       ...process.env,
@@ -2451,7 +2466,7 @@ if (!existsSync(uikitsIndexPath)) {
     : bad(`github pins drifted: unpinned [${unpinned.map((k) => k.kit)}], bake differs from pin [${offPin.map((k) => k.kit)}]${fetcherUsesApi ? ", fetcher calls api.github.com" : ""}`);
 
   // -------------------------------------- gallery endpoints, section 4 idiom
-  const UIKITS_PORT = 8804;
+  const UIKITS_PORT = await freePort();
   const uikPreview = spawn("node", [join(HERE, "preview.mjs")], {
     env: {
       ...process.env,
@@ -2807,7 +2822,7 @@ if (!existsSync(rsCatalogPath)) {
     : bad(`catalog totals.withDesignMd (${rsCatalog.totals?.withDesignMd}) != sweep (${rsWithMd}) — re-run: npm run refero-styles`);
 
   // -------------------------------------- gallery endpoints, section 4 idiom
-  const RS_PORT = 8805;
+  const RS_PORT = await freePort();
   const rsPreview = spawn("node", [join(HERE, "preview.mjs")], {
     env: {
       ...process.env,
@@ -3197,9 +3212,9 @@ section("11. Docs and skills stay in sync with the server");
   const skillsDir = join(ROOT, "plugins", "designer-mcp", "skills");
   const toolsDoc = join(skillsDir, "designer-mcp", "references", "mcp-tools.md");
 
-  toolNames.length === 18
+  toolNames.length === 19
     ? ok(`found ${toolNames.length} registered default design_* tools in mcp-server.mjs`)
-    : bad(`expected 18 default tools in CORE_TOOLS, found ${toolNames.length}`);
+    : bad(`expected 19 default tools in CORE_TOOLS, found ${toolNames.length}`);
 
   // 1. Every registered tool is documented in the full reference.
   const reference = existsSync(toolsDoc) ? readFileSync(toolsDoc, "utf8") : "";
@@ -3576,12 +3591,12 @@ section("13. Offline install archives (skill zip, local marketplace)");
     bad(`package-skill.mjs failed: ${(packed.stderr || packed.stdout).slice(0, 200)}`);
   } else {
     const skillEntries = list("designer-mcp-skill.zip");
-    const skillTops = ["design-system", "designer-mcp", "designer-documents", "designer-dashboards"];
+    const skillTops = ["design-system", "designer-mcp", "designer-documents", "designer-dashboards", "designer-tailwindcss"];
     // The README's install command copies skills/. out of an extracted
     // copy; this keeps that command true to the real layout.
     skillTops.every((t) => skillEntries.includes(`skills/${t}/SKILL.md`)) &&
     !skillEntries.some((e) => /^[^/]+\/SKILL\.md$/.test(e))
-      ? ok("skill zip keeps the four skills under skills/ (matches the documented copy command)")
+      ? ok("skill zip keeps the five skills under skills/ (matches the documented copy command)")
       : bad("skill zip layout changed: update the README install command");
     const mEntries = list("designer-mcp-marketplace.zip");
     const mRequired = [
@@ -3595,7 +3610,7 @@ section("13. Offline install archives (skill zip, local marketplace)");
       ? ok(`marketplace zip is a local marketplace (${mEntries.length} entries, no nested zip)`)
       : bad(`marketplace zip is missing: ${mMissing.join(", ") || "(has a nested zip)"}`);
 
-    const SKILL_PORT = 8797;
+    const SKILL_PORT = await freePort();
     const gallery = spawn("node", [join(HERE, "preview.mjs")], {
       env: {
         ...process.env,
@@ -3876,9 +3891,9 @@ section("15. Consolidated v2 MCP surface (default 17 tools)");
     const listResp = await v2Call("tools/list", {});
     const v2Tools = listResp.result?.tools || [];
     const v2Bytes = Buffer.byteLength(JSON.stringify(v2Tools));
-    v2Tools.length === 18 && v2Bytes <= 18_000
-      ? ok(`default tools/list exposes 18 consolidated tools (${v2Bytes} bytes, budget 18000)`)
-      : bad(`expected 18 default tools <= 18000 bytes, got ${v2Tools.length} tools (${v2Bytes} bytes)`);
+    v2Tools.length === 19 && v2Bytes <= 18_000
+      ? ok(`default tools/list exposes 19 consolidated tools (${v2Bytes} bytes, budget 18000)`)
+      : bad(`expected 19 default tools <= 18000 bytes, got ${v2Tools.length} tools (${v2Bytes} bytes)`);
 
     const facets = toolJson(await v2Call("tools/call", { name: "design_facets", arguments: {} }));
     Array.isArray(facets.hues) && Array.isArray(facets.grounds)
@@ -4093,6 +4108,82 @@ section("15. Consolidated v2 MCP surface (default 17 tools)");
     } else {
       ok("design_catalogue live checks skipped (ui-catalogue not in cache)");
     }
+
+    // SVG Diagrams (search, get, facets, resolve), and every published diagram.
+    const diagramCatalogPath = join(CACHE_DIR, "svg-diagrams", "catalog.json");
+    if (existsSync(diagramCatalogPath)) {
+      const diagramRows = JSON.parse(readFileSync(diagramCatalogPath, "utf8")).designs || [];
+      const diagramPublished = diagramRows.filter((d) => d.svg);
+      const diagramFacets = toolJson(await v2Call("tools/call", { name: "design_diagram", arguments: { mode: "facets" } }));
+      // A facet count is taken from the rows. One added to a total the catalog
+      // already carries comes out doubled.
+      const miscounted = (diagramFacets.categories || []).filter((c) => c.total !== diagramRows.filter((d) => (d.categories || []).includes(c.id)).length);
+      diagramFacets.available === true && diagramFacets.total === diagramRows.length && diagramFacets.baked === diagramPublished.length && diagramFacets.categories?.length >= 27 && miscounted.length === 0
+        ? ok(`design_diagram facets reports ${diagramFacets.total} designs, ${diagramFacets.baked} rendered, in ${diagramFacets.categories.length} categories, counted from the rows`)
+        : bad(`design_diagram facets wrong (total ${diagramFacets.total}, miscounted: ${miscounted.map((c) => c.id).join(", ") || "none"})`);
+
+      const diagramFound = toolJson(await v2Call("tools/call", { name: "design_diagram", arguments: { query: "swot", limit: 5 } }));
+      (diagramFound.designs?.length || 0) > 0 && diagramFound.designs.every((d) => d.ref === `designer:diagram:${d.id}` && (d.categories || []).includes("swot"))
+        ? ok(`design_diagram search returned ${diagramFound.total} SWOT designs with refs`)
+        : bad("design_diagram search failed");
+
+      // A mode with nothing behind it must fail loudly, not answer with an empty list.
+      toolFailed(await v2Call("tools/call", { name: "design_diagram", arguments: { mode: "icons" } }))
+        ? ok("design_diagram rejects an unknown mode")
+        : bad("design_diagram accepted an unknown mode");
+
+      if (diagramPublished.length) {
+        const first = diagramPublished[0];
+        const got = toolJson(await v2Call("tools/call", { name: "design_diagram", arguments: { mode: "get", design: first.id } }));
+        got.design === first.id && got.svgPath === first.svg && got.galleryRoute === `/svg-diagrams/${first.id}` && (!got.localSvgPath || existsSync(got.localSvgPath))
+          ? ok(`design_diagram get names the render of ${first.id}`)
+          : bad(`design_diagram get failed for ${first.id}`);
+        const resolvedDiagram = toolJson(await v2Call("tools/call", { name: "design_resolve", arguments: { ref: `designer:diagram:${first.id}` } }));
+        resolvedDiagram.found === true && resolvedDiagram.data?.svgPath === first.svg && resolvedDiagram.nextTools?.includes("design_diagram")
+          ? ok(`design_resolve resolves designer:diagram:${first.id}`)
+          : bad("design_resolve failed for a diagram ref");
+
+        // Every published diagram: valid, both fonts embedded, hashed to its
+        // record, and reviewed with a passing import proof.
+        const brokenDiagrams = [];
+        for (const row of diagramPublished) {
+          const file = join(CACHE_DIR, "svg-diagrams", row.svg);
+          const recordFile = join(CACHE_DIR, "svg-diagrams", "designs", `${row.id}.json`);
+          if (!existsSync(file) || !existsSync(recordFile)) { brokenDiagrams.push(`${row.id} (file)`); continue; }
+          const source = readFileSync(file, "utf8");
+          const record = JSON.parse(readFileSync(recordFile, "utf8"));
+          if (structureProblems(source).length) brokenDiagrams.push(`${row.id} (structure)`);
+          if (record.sha256 !== sha256(Buffer.from(source))) brokenDiagrams.push(`${row.id} (hash)`);
+          if (row.reviewed !== true || record.review?.status === "imported" || record.review?.import?.ok !== true) brokenDiagrams.push(`${row.id} (review)`);
+        }
+        brokenDiagrams.length === 0
+          ? ok(`all ${diagramPublished.length} published diagrams are valid, hashed, reviewed and carry an import proof`)
+          : bad(`published diagrams failing checks (${brokenDiagrams.length}): ${brokenDiagrams.slice(0, 6).join(", ")}`);
+
+        // The pages a visitor sees. One static page serves every category, so
+        // the list must start on the category in its address bar, and a
+        // diagram page must offer its reference as text, not only as a button.
+        const { svgDiagramsHtml, svgDiagramDetailHtml } = await import("./lib/svg-diagrams-ui.mjs");
+        const { svgDiagramFacets } = await import("./lib/svg-diagrams.mjs");
+        const diagramCatalog = JSON.parse(readFileSync(diagramCatalogPath, "utf8"));
+        const diagramListHtml = svgDiagramsHtml(diagramCatalog, svgDiagramFacets(diagramCatalog));
+        const diagramPageHtml = svgDiagramDetailHtml(first, null, { catalog: diagramCatalog });
+        const diagramRef = `designer:diagram:${first.id}`;
+        const diagramPageProblems = [];
+        if (!diagramListHtml.includes(`<title>SVG Diagrams · ${diagramRows.length} diagrams</title>`)) diagramPageProblems.push("the list page has no title");
+        if (!diagramListHtml.includes("URLSearchParams(window.location.search)")) diagramPageProblems.push("the list page ignores the category in its address bar");
+        if (!diagramPageHtml.includes("<title>")) diagramPageProblems.push("the diagram page has no title");
+        if (!diagramPageHtml.includes(`<code>${diagramRef}</code>`) || !diagramPageHtml.includes(`data-copy-ref="${diagramRef}"`)) diagramPageProblems.push("the diagram page shows no copyable reference");
+        if (diagramPageHtml.includes("schema below")) diagramPageProblems.push("the diagram page names a schema it does not show");
+        diagramPageProblems.length === 0
+          ? ok("diagram pages have titles, start on the address-bar category, and show a copyable designer:diagram reference")
+          : bad(`diagram pages failing checks: ${diagramPageProblems.join(", ")}`);
+      } else {
+        ok("design_diagram get and resolve skipped (no reviewed diagram baked)");
+      }
+    } else {
+      ok("design_diagram live checks skipped (svg-diagrams not in cache)");
+    }
   } finally {
     v2Mcp.kill();
   }
@@ -4129,7 +4220,7 @@ section("18. UI Catalogue Mobile & Apps sweep");
       ? ok(`all ${apps.length} app records and ${checkedBakedScreens} baked screen WebPs verified on disk`)
       : bad(`ui-catalogue app sweep found ${appProblems} problem(s) across ${checkedBakedScreens} baked screens`);
 
-    const UC_PORT = 18975;
+    const UC_PORT = await freePort();
     let ucPreviewErr = "";
     const ucPreview = spawn("node", [join(HERE, "preview.mjs")], {
       env: { ...process.env, PORT: String(UC_PORT), HOST: "127.0.0.1", DESIGN_CACHE_DIR: CACHE_DIR },

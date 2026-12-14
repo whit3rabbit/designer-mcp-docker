@@ -1,0 +1,32 @@
+{
+ "id": "cycle-boomerang-star-ring",
+ "title": "Cycle · sculpted boomerang star ring · central hub · radial linked callouts",
+ "description": "Four to six sculpted asymmetric curved boomerang wedges arranged in rotational symmetry around a central hub medallion to form a spinning star ring, each boomerang carrying an elbow icon and a subtle aerodynamic ridge highlight, linked to balanced outer callout cards.",
+ "usageNote": "Use for a four-to-six stage recurring cycle, strategic flywheel, or balanced core-and-pillars loop centered on one unifying objective. Not for linear timelines, branching flows, or quantitative charts.",
+ "categories": [
+  "cycle",
+  "hub-and-spoke"
+ ],
+ "width": 924,
+ "height": 581,
+ "bytes": 59765,
+ "sha256": "6ded9cb3fdbd4b72f1cb4a2fc2dbf7de6ca6014b934150a9e9f4eddc14eae157",
+ "thumbWidth": 1200,
+ "thumbHeight": 755,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T12:58:20.050Z",
+  "summary": "Subtitle now opens with Example instead of Illustrative, and the stage 01 heading was darkened to #5f719a to clear 4.5:1 on its tinted panel; greys moved to zinc automatically and the five-heading blue gradient keeps its order.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 337620,
+   "docxBytes": 277026,
+   "at": "2026-12-13T12:57:51.279Z"
+  }
+ }
+}

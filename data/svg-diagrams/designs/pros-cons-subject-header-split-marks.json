@@ -1,0 +1,32 @@
+{
+ "id": "pros-cons-subject-header-split-marks",
+ "title": "Pros and cons · subject header · split columns · check and cross marks · verdict band",
+ "description": "One panel: the subject's icon, name, and summary across the top, then pros with check marks and cons with cross marks in two columns split by a quiet rule, and an optional verdict in a tinted band at the foot.",
+ "usageNote": "Use to weigh one decision, product, approach, or choice by its advantages and drawbacks, with two to five of each and optionally a one-line verdict. Not for contrasting two or more options side by side, processes, timelines, or plain lists.",
+ "categories": [
+  "comparison",
+  "list"
+ ],
+ "width": 608,
+ "height": 481,
+ "bytes": 52480,
+ "sha256": "a66213b637e502bb0f3c2b3547445e22cc571d8df8fee804e4edbcbb7cab0b8d",
+ "thumbWidth": 1200,
+ "thumbHeight": 950,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:46:02.718Z",
+  "summary": "Rewrote the two non-parallel list points into subject-verb sentences and rebalanced three wraps so no line ends in an orphaned word; colours needed no change beyond the automatic zinc grey ramp.",
+  "changes": {
+   "textLines": 8,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 259836,
+   "docxBytes": 202248,
+   "at": "2026-12-13T15:43:57.088Z"
+  }
+ }
+}

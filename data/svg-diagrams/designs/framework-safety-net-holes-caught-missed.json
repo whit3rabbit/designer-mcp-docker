@@ -1,0 +1,32 @@
+{
+ "id": "framework-safety-net-holes-caught-missed",
+ "title": "Framework · safety net between four posts seen from above · torn holes sized to exposure · caught balls resting in the net · missed balls on the floor beneath each hole · derived catch rate",
+ "description": "A sagging net stretched between four solid posts over a floor, seen from above at an angle. Four to eight named gaps are torn in the net in the supplied order, each hole's area to scale of its supplied exposure. One ball per counted unit: the units the net caught rest in its sag, and the units that got through each gap lie on the floor directly beneath that hole, under a dashed fall line. Each gap's name, exposure and count stand on the floor's front edge under its hole; a key gives the caught and missed totals and the derived catch rate.",
+ "usageNote": "Use for one control, policy or safety system and the known gaps in its coverage, with a supplied exposure per gap and whole counts of what it caught and what slipped through each gap: fraud rules and the fraud they missed, QA checks and escaped defects, security controls and incidents, insurance cover and uninsured claims, onboarding checks and churned accounts. One ball stands for a supplied number of units that divides every count. Not for gaps without an exposure, counts that are not whole units, more than eight gaps, or ranked or time-ordered data.",
+ "categories": [
+  "framework",
+  "chart"
+ ],
+ "width": 980,
+ "height": 569,
+ "bytes": 119563,
+ "sha256": "376e149cfbd676a8efeefe44c5464babc9da8ccd98ec97b3f43732066c1356c0",
+ "thumbWidth": 1200,
+ "thumbHeight": 697,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:51:45.372Z",
+  "summary": "Tightened subtitle, legend, and footnote wording, mapped greys onto zinc, and kept the floor slab front face distinct at zinc #e4e4e7.",
+  "changes": {
+   "textLines": 3,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 644818,
+   "docxBytes": 574262,
+   "at": "2026-12-13T22:50:09.974Z"
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "comparison-tug-of-war-member-figures-offset-flag",
+ "title": "Tug of war · two named sides · one pulling figure per member with its name · rope flag offset by the headcount difference",
+ "description": "Two teams pull one rope across a centre line: each side has exactly one leaning figure for every supplied member, named beneath it, under the side's name, description and derived headcount. A flag tied to the rope stands one ground mark away from the centre line for every member one side has more than the other, so the picture states who is on which side and how far the numbers lean.",
+ "usageNote": "Use for two opposing positions with one to six named supporters each, where who stands where matters as much as the count: stakeholders for and against a decision, teams backing two options, voters, or competing priorities and their owners. Not for more than two sides, weighted or scored arguments (use a force-field or balance diagram), pros and cons lists, or amounts.",
+ "categories": [
+  "comparison"
+ ],
+ "width": 836,
+ "height": 357,
+ "bytes": 56704,
+ "sha256": "679c4fa10d1cf4a0bd96b84d54fe203f4ec6d523857fb5a10b7b5d34197ff260",
+ "thumbWidth": 1200,
+ "thumbHeight": 513,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:35:13.934Z",
+  "summary": "Subtitle now begins with Example and the flag caption reads cleanly; greys moved onto the zinc ramp with the audit still clean",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 180430,
+   "docxBytes": 128542,
+   "at": "2026-12-13T14:29:23.735Z"
+  }
+ }
+}

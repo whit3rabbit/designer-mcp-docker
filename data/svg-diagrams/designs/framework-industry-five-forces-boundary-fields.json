@@ -1,0 +1,31 @@
+{
+ "id": "framework-industry-five-forces-boundary-fields",
+ "title": "Framework · industry five forces · boundary-owned pressure fields",
+ "description": "Rivalry remains inside one named industry boundary. Four integrated external fields meet its distinct sides: supplier and buyer bargaining laterally, entrant and substitute threats above and below. Each role keeps its exact supplied factors or explicit unknown content.",
+ "usageNote": "For a compact qualitative Five Forces industry discussion using explicitly classified source factors. Rivalry belongs within the industry; the other four roles attach to its boundaries. Empty roles remain unspecified. Not for inferred classification, scored force strength, profitability, causal proof, competitor rankings or a predicted winner.",
+ "categories": [
+  "framework"
+ ],
+ "width": 744,
+ "height": 487,
+ "bytes": 55072,
+ "sha256": "7cb66b7273c3d661ba8bdc830e74e994c75607dd965c0831b270317ac547ec82",
+ "thumbWidth": 1200,
+ "thumbHeight": 785,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:55:15.851Z",
+  "summary": "Heading and subtitle rewritten as a declarative, Example-marked pair; substitutes factor rebalanced to drop its orphaned word; greys moved onto the zinc ramp.",
+  "changes": {
+   "textLines": 4,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 235148,
+   "docxBytes": 174122,
+   "at": "2026-12-13T15:53:08.738Z"
+  }
+ }
+}

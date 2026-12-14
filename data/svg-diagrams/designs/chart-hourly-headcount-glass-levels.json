@@ -1,0 +1,32 @@
+{
+ "id": "chart-hourly-headcount-glass-levels",
+ "title": "Chart · hour columns on a projected plinth · one stacked person token per person on duty · translucent glass box to each hour's required headcount · dashed missing-person ghosts in empty glass · surplus tokens above the lid · derived person-hours short and above",
+ "description": "Six to eighteen consecutive one-hour columns stand on one projected plinth seen front-on, each hour's start time on the plinth's front face. Every column stacks one solid person token per person on duty inside a clear glass box exactly as tall as that hour's required headcount, on one shared headcount scale. Where fewer are on duty, the empty glass above the stack is tinted in the negative tone and holds a dashed ghost token per missing person; where more are on duty, the extra tokens rise above the lid in a warning tone. A signed difference sits above every column that misses its requirement, and the key derives the total person-hours short and above and how many hours each spans.",
+ "usageNote": "Use for one day's or one shift's hourly headcount against the headcount each hour needs: contact-center agents by hour, nurses on a ward, store staff through opening hours, warehouse pickers through a shift, security guards across a venue's event day. Needs whole counts of people on duty and required per consecutive hour. Not for multi-day rosters, named individual schedules, fractional FTE, hours or money amounts, or more than twelve people in an hour.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 924,
+ "height": 477,
+ "bytes": 115886,
+ "sha256": "179945239c9f06f23a06e469db9d4e8e8c58e75fc02998aec442abc7901e40e1",
+ "thumbWidth": 1200,
+ "thumbHeight": 619,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:13:32.274Z",
+  "summary": "Moved slate greys to zinc, aligned the two near-miss blue shading steps (#245cd6, #2352b6) to the accent blue ramp (#1d4ed8, #1e40af), and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 0,
+   "colors": 11
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 245551,
+   "docxBytes": 178561,
+   "at": "2026-12-13T21:12:30.175Z"
+  }
+ }
+}

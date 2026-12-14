@@ -1,0 +1,31 @@
+{
+ "id": "chart-cohort-layer-cake-staggered-stacked-areas-end-labels",
+ "title": "Chart · cohort layer cake · staggered stacked areas · oldest at the base · period totals · end labels",
+ "description": "Equal periods along a shared value axis from zero, with one stacked area per cohort that begins at its own starting period, oldest cohort at the base, so each new cohort adds a layer on top and the staggered edge shows when it arrived. Exact derived period totals sit above the stack, and every cohort is named at the right edge with its latest exact amount.",
+ "usageNote": "Use to show how groups acquired at different times keep contributing to one additive total: revenue by customer cohort, active users by signup year, donations by donor cohort, or orders by first-purchase quarter. Each cohort supplies an amount for its starting period and every later one, all in one unit. Not for retention shares (use a cohort triangle), for series that all span every period (use a stacked area or stacked columns), or for values that do not add up.",
+ "categories": [
+  "chart"
+ ],
+ "width": 835,
+ "height": 550,
+ "bytes": 57319,
+ "sha256": "01d54bccf8f89908967cddebf6e874ecb2d2028561e23ea5ddc24eb66a8cce80",
+ "thumbWidth": 1200,
+ "thumbHeight": 790,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:20:17.568Z",
+  "summary": "Subtitle now marked as example data (Fictional to Example software company); greys moved onto the zinc ramp; six-step blue cohort ramp and all labels kept as they were.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 224318,
+   "docxBytes": 158665,
+   "at": "2026-12-13T15:18:42.388Z"
+  }
+ }
+}

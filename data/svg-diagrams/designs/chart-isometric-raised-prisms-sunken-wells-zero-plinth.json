@@ -1,0 +1,31 @@
+{
+ "id": "chart-isometric-raised-prisms-sunken-wells-zero-plinth",
+ "title": "Signed column chart · isometric square prisms rising from a zero plinth · negative amounts as wells cut to exact depth · optional favorable direction",
+ "description": "Three to ten corner-on cells of equal square footprint stand in one row along a thick plinth whose top is exactly zero. A positive amount rises above the plinth as a prism of exact height; a negative amount is a well cut into the plinth to an exact depth on the same scale, open at the front so its lined walls and floor show the depth. Exact signed values sit above each prism or well mouth, category names on the plinth's front face, and a zero amount is a flat outline.",
+ "usageNote": "Use for one signed measure across categories in supplied order, such as budget variance by department, monthly net cash flow, year-over-year change by region or profit and loss by product line, when a solid presentation look suits the slide. Colors favorable and unfavorable amounts apart only when the favorable direction is supplied. Not for amounts that are all of one sign and better as plain columns, several measures, running totals, shares of one whole, long category names or precise reading against gridlines.",
+ "categories": [
+  "chart"
+ ],
+ "width": 608,
+ "height": 447,
+ "bytes": 123820,
+ "sha256": "69edc2eeb315d2a235800879bcd4be9c18cc0483f1e512890ddfe15c0ee5d052",
+ "thumbWidth": 1200,
+ "thumbHeight": 882,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:35:09.266Z",
+  "summary": "Moved neutral greys onto the zinc ramp while keeping the plinth column left faces (#e4e4e7) and base front face (#d4d4d8) distinct from the plinth top deck, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 0,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 189492,
+   "docxBytes": 136284,
+   "at": "2026-12-13T21:34:16.921Z"
+  }
+ }
+}

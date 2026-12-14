@@ -56,6 +56,7 @@ local cache and built frontend with zero outbound network calls:
 | `/design/:id` | Classic Refero or OpenDesign detail page: screenshot or live OpenDesign / Claude Design preview, tokens, type scale, `DESIGN.md`, copyable `designer:<source>:<id>` theme reference, and a direct Deep Style Profile banner when a matching Refero Styles record exists |
 | `/refero-styles` and `/refero-styles/style/:uuid` | 788 Refero Styles: per-site deep design-system profiles with named color tokens, surfaces, component CSS recipes, typography with substitutes, dos/donts, mirrored SVG/WebP assets (`/refero-styles/asset/:file`), Refero-authored `DESIGN.md`, and cross-link back to `/design/:id`; `/api/refero-styles*` serves JSON |
 | `/catalogue`, `/catalogue/mobile`, `/catalogue/web`, `/catalogue/app/:slug` | Inspiration — App Screens (`Danil0v3s/ui-catalogue`): **192 real apps (127 mobile, 65 web) & 66,846 searchable screen captions** with compressed top-20 offline screen WebP previews per app (`/catalogue/app/:slug`); `/api/catalogue/*` serves JSON |
+| `/svg-diagrams` and `/svg-diagrams/:id` | SVG Diagrams: **1,073 offline vector diagrams in 27 categories** (timelines, flowcharts, architecture, org charts, SWOT, funnels, cycles, roadmaps, charts), each styled on the gallery palette with embedded Inter fonts and published with a slide and document import proof (`/svg-diagrams/:id.svg` serves the SVG, `/api/svg-diagrams` serves JSON) |
 | `/components` and `/api/components-hub.json` | Unified Components Hub: **2,035 components across 25 libraries** with explicit Library, Stack, and Live/Docs badges, library filter bar (GradientDeck AI, shadcn/ui, ReUI, HeroUI v3, Mantine, daisyUI, HyperUI, Base UI, plus all 16 UI kits), stack filter, and cross-library spotlight; initial SSR renders the 110 GradientDeck AI + Slopstrap cards with thumbnails |
 | `/components/compare` and `/components/compare/:slug` | Cross-Library Component Comparator: **49 canonical generic UI primitives** (Button, Dialog, Tabs, Accordion, Table, Card, Input, Select, Tooltip, Badge, Alert, Drawer, etc.) with an interactive Library Switcher tab bar framing live offline previews and docs side by side |
 | `/components/icons` | Offline Icons Browser: five packs (Lucide from cached `lucide.min.js`; Tabler, Phosphor, Hugeicons, Radix baked to `/assets/<v>/icons/<pack>.json` by `frontend/icon-packs.mjs`, lazy-loaded per pack, `?pack=` / `?style=` URL sync) with size/stroke/color sliders and one-click Copy SVG and React JSX. Pack metadata lives once in `scripts/lib/icon-packs.mjs`, shared with `design_resolve` |
@@ -79,7 +80,7 @@ local cache and built frontend with zero outbound network calls:
 | `/api/designs`, `/api/search?q=`, `/api/facets`, `/api/libraries`, `/api/library/:id` | JSON endpoints for programmatic picking and MCP remote mode |
 | `/api/picks` and `/api/picks/:ref` | Live `GET`/`POST`/`DELETE` MCP Picks queue on `preview.mjs` (`DESIGN_PICKS_FILE`, default `~/.designer-mcp/picks.json`), powering the floating **MCP Picks Tray** and `+ Send to MCP` buttons (disabled cleanly on static Pages builds via `data-picks-api=""`) |
 | `/thumb/:id` | Local WebP thumbnail bytes (jpg/png/SVG fallback; never redirects to a CDN) |
-| `/skill` and `/skill/marketplace.zip` | The plugin skills zip for offline download (four skills), and the same plugin as a local marketplace for offline `claude plugin marketplace add` |
+| `/skill` and `/skill/marketplace.zip` | The plugin skills zip for offline download (five skills), and the same plugin as a local marketplace for offline `claude plugin marketplace add` |
 
 - New pages/routes must be answerable from the cache alone (Rule 1).
 - Keep the `DESIGN.md` output byte-identical to what `refero_design_md` returns.
@@ -121,9 +122,9 @@ network requests**:
   `themeHead()`, `nav(active)`, and `subnav(items, active)`.
   `scripts/lib/kit-ui.mjs` delegates `kitNav()` and `KIT_CSS` to `ui.mjs` so
   `/` and `/design/:id` match every other page.
-- **6-pillar top navigation**: The nav is organized into **6 task-oriented
+- **7-pillar top navigation**: The nav is organized into **7 task-oriented
   pillars**: `Design Systems`, `Inspiration`, `Components`, `Starters`,
-  `Effects & Presets`, and `Assets & Docs`, plus a Light/Dark toggle and `Skill`
+  `Effects & Presets`, `SVG Diagrams`, and `Assets & Docs`, plus a Light/Dark toggle and `Skill`
   link. Section sub-pages use `subnav()` strips below the main bar, and **every
   legacy library URL** (`/refero-styles`, `/templates`, `/reui`, `/heroui`,
   `/mantine`, `/daisyui`, `/baseui`, `/uikits`, `/tailwind`, `/dashboards`,
@@ -349,6 +350,16 @@ five concrete ways:
   are incremental and content-addressed, so `npm run refero-styles` refetches
   only what is new. Screenshots are baked as local WebP; the video previews
   are not fetched.
+- The SVG Diagrams layer is gallery **and** MCP covered: the `/svg-diagrams`
+  routes above plus `design_diagram` (search, get, facets) and `design_resolve`
+  for `designer:diagram:<id>`, over the same baked `data/svg-diagrams/`. Every
+  render was reviewed before it was published with
+  `scripts/edit-svg-diagrams.mjs`. The review tightened the wording, moved
+  greys onto the gallery's zinc ramp, and corrected text contrast. It also
+  placed the diagram in a real slide and a page. The fetch cache is a download
+  target only. Never edit a reviewed diagram by hand: it embeds a wider font
+  repertoire than upstream, and only `apply` keeps width, numbers and font in
+  step.
 - Every `design_*` reply lands in a model's context. Keep replies inside the
   byte budgets `selftest.mjs` asserts (section 6), and keep `tools/list`
   inside its budget too. Rows are summaries with `detail: "full"` as the
@@ -381,7 +392,7 @@ five concrete ways:
   `node_modules/fidgetcoding-refero-mcp`. Adapt in `scripts/` so upstream
   updates drop in cleanly.
 - The plugin (`plugins/designer-mcp/`) ships inside the image, is zipped at
-  build time (`scripts/package-skill.mjs`, four skills under its `skills/`
+  build time (`scripts/package-skill.mjs`, five skills under its `skills/`
   with the bundled sub-skills inside them, manifests at the zip root) and
   served at `/skill`. The Dockerfile runs the packager itself, so the zip
   always matches the tagged checkout.
@@ -438,7 +449,7 @@ five concrete ways:
   the Pages output and never packages one.
 - The skills install remotely with the skills CLI
   (`npx skills add whit3rabbit/designer-mcp-docker`). Discovery offers
-  four skills: a shallower `SKILL.md` shadows any nested one, so the
+  five skills: a shallower `SKILL.md` shadows any nested one, so the
   bundled sub-skills ride along inside their parents.
 - Do not publish deeper `SKILL.md` files expecting separate listings.
 - Remote installs serve the last-pushed commit on main. A skill change is
@@ -456,11 +467,11 @@ five concrete ways:
   by `design_catalogue`. Route general UX flow questions to `design_catalogue`
   plus the craft references. Never invent precedent.
 - The designer-mcp skill carries the plugin's skill directory
-  (`skills/designer-mcp/references/skill-directory.md`): the four skills,
+  (`skills/designer-mcp/references/skill-directory.md`): the five skills,
   their bundled sub-skills, trigger phrases, an installed-check, and the
   offer-to-install commands. Keep it in sync when skills move or change
   names. It routes and recommends, and never bundles the other skills.
-- Four skills carry the surface: `design-system` (methodology, capture,
+- Five skills carry the surface: `design-system` (methodology, capture,
   craft references, and the bundled `frontend-design/` build pass and
   `design-template-authoring/`), `designer-mcp` (which catalog tool to
   call for which ask, MCP setup, install snippets, and the bundled
@@ -469,7 +480,8 @@ five concrete ways:
   `designer-dashboards`
   (multi-framework dashboard scaffolder, OpenDesign token compiler, and the
   six bundled sub-skills `init/`, `design/`, `ui/`, `login/`, `pages/`,
-  `audit/`).
+  `audit/`), and `designer-tailwindcss` (Tailwind v4 class linter, design
+  helper, and offline v4 docs; only `data/<version>/organized/` ships).
 - Dependency manifests live at the plugin root
   (`plugins/designer-mcp/requirements.txt`, `package.json` there), not per
   skill. They cover the sub-skills' core Node and Python needs, and the
@@ -505,6 +517,7 @@ five concrete ways:
 | `data/libraries/` | hand-authored library install manifests (no fetcher, no network), copied into `bake/libraries.json` + `bake/libraries/` by `npm run bake` |
 | `data/slopstrap/` | vendored Slopstrap framework (upstream zip verbatim, css/js, examples, catalog record, no fetcher), copied into `bake/slopstrap/` by `npm run bake` and staged into a live cache by `npm run slopstrap` |
 | `data/uikits/` | hand-authored pins for the UI kits layer (`pins.json`: 15 kit specs, npm tarball / GitHub tarball / llms.txt sources with licence pins), consumed by `scripts/fetch-uikits.mjs` into `bake/uikits/` |
+| `data/svg-diagrams/` | the versioned SVG Diagrams layer: 1,073 offline vector diagrams (`svg/`, `thumbs/`, `designs/` records, and `catalog.json`), copied into `bake/svg-diagrams/` by `npm run bake`. `fonts/` stays out of the bake. Edit and verify one diagram with `scripts/edit-svg-diagrams.mjs` |
 | `dist/` | built skill zip |
 
 - Changing cache format or fetchers: run `npm run bake`, then `npm test`

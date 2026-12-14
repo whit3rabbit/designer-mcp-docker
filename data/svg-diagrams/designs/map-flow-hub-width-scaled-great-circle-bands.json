@@ -1,0 +1,32 @@
+{
+ "id": "map-flow-hub-width-scaled-great-circle-bands",
+ "title": "Flow map · world centered on one hub · great-circle bands as wide as their amounts · direct labels · width key",
+ "description": "A world map in the Equal Earth projection, turned so the hub sits clear of the map's edges. From the hub, one translucent band follows the great circle to each destination, exactly as wide as the supplied amount and ending in an arrowhead at the destination's marker, so overlapping bands deepen where they share the first stretch. Each destination is named beside its marker with its amount, and a key shows the widest and narrowest bands.",
+ "usageNote": "Use for two to eight amounts sent from one origin to places around the world: exports from a port, shipments from a plant, flights from a hub, remittances or traffic from one country's capital. Not for flows between many origins, amounts per country without direction (use a choropleth), places without amounts (use a point map), or routes within one city.",
+ "categories": [
+  "map",
+  "chart"
+ ],
+ "width": 788,
+ "height": 555,
+ "bytes": 226217,
+ "sha256": "06bb1b3ce6dbee7ca94106b34355c7039c08f3693eb57fad1801ecd19272a18e",
+ "thumbWidth": 1200,
+ "thumbHeight": 845,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:59:54.355Z",
+  "summary": "Reworded subtitle to begin with Example, mapped greys to zinc, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 368246,
+   "docxBytes": 317171,
+   "at": "2026-12-13T22:59:12.563Z"
+  }
+ }
+}

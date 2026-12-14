@@ -1,0 +1,32 @@
+{
+ "id": "chart-market-sizing-nested-area-circles-callouts",
+ "title": "Market sizing · nested bottom-aligned circles by area · callout cards with amount and share of the outermost level",
+ "description": "Two to four nested circles sharing one bottom point under a heading naming the measured quantity, each circle's area proportional to its supplied amount, with leaders from each ring to a callout card holding its label, amount, share of the outermost amount and an optional description. Equal amounts share one circle and zero amounts sit on the bottom point.",
+ "usageNote": "Suits nested sizes of one quantity where each level is a subset of the one before: total, serviceable and obtainable market (TAM, SAM, SOM), addressable users narrowing to a target segment, a sales universe narrowing to qualified pipeline, or a budget envelope narrowing to committed spend. Amounts share one unit and never increase inward. Not for independent categories, parts of a whole that sit side by side, or overlapping sets; use a donut, treemap or Venn for those.",
+ "categories": [
+  "chart",
+  "layers"
+ ],
+ "width": 672,
+ "height": 509,
+ "bytes": 52566,
+ "sha256": "6a01bb72fb4da245cd35c0bb72edd8a11fc4b52f108b54100a8341e07350fe49",
+ "thumbWidth": 1200,
+ "thumbHeight": 909,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:39:55.273Z",
+  "summary": "Subtitle now leads with Example, rebalanced the SOM description wrap, and moved greys onto the zinc ramp; no colour roles changed.",
+  "changes": {
+   "textLines": 3,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 243315,
+   "docxBytes": 189113,
+   "at": "2026-12-13T21:39:41.651Z"
+  }
+ }
+}

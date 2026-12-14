@@ -1,0 +1,31 @@
+{
+ "id": "steps-isometric-block-staircase-owned-risers",
+ "title": "Steps · isometric block staircase · stacked level layers · tread titles and riser descriptions",
+ "description": "Three to five level layers stack into one solid isometric staircase rising from lower left to upper right; each layer extends under every level above it, with its title on its tread and its description on its riser.",
+ "usageNote": "Use for cumulative progressions where each level keeps what the previous ones established: maturity models, skill or career levels, service tiers, adoption stages. Step size is schematic, not measured effort or time. Not for independent options, repeating cycles or parallel tracks.",
+ "categories": [
+  "process"
+ ],
+ "width": 536,
+ "height": 636,
+ "bytes": 61888,
+ "sha256": "eda5ed1e9fd9077433227a0d884ba093a9cbc393a36a84198fabc88c9b69a544",
+ "thumbWidth": 1200,
+ "thumbHeight": 1424,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:12:23.629Z",
+  "summary": "Rewrote riser descriptions into parallel active voice without split phrases, kept chromatic faces intact while applying zinc greys, and verified the four audit overlaps are false positives from sheared isometric riser text.",
+  "changes": {
+   "textLines": 4,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 320934,
+   "docxBytes": 258544,
+   "at": "2026-12-13T22:10:04.542Z"
+  }
+ }
+}

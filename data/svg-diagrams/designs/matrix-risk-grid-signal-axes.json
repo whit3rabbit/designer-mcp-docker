@@ -1,0 +1,32 @@
+{
+ "id": "matrix-risk-grid-signal-axes",
+ "title": "Matrix · 3×3 risk rubric · signal-bar axes · graded action cells",
+ "description": "A 3×3 risk assessment rubric framed by directional top and left axis rails with ascending three-bar level meters, an origin escalation compass, nine semantic-tinted rating cells with response actions, and a bottom severity key.",
+ "usageNote": "Use for an executive 3×3 risk or severity rubric (such as probability vs impact, frequency vs consequence, or exposure vs criticality) where each of the nine cells carries both its supplied rating level and a concise response or governance action. Ratings are categorical and explicitly supplied per cell; never implies numeric scores. Not for plotting individual keyed risk entries or grids larger than 3×3.",
+ "categories": [
+  "matrix",
+  "framework"
+ ],
+ "width": 852,
+ "height": 583,
+ "bytes": 64446,
+ "sha256": "eae77251d2a616e5a7f3289cbcad53405b8faa4a11e15cb0c1f81b3d69f9222c",
+ "thumbWidth": 1200,
+ "thumbHeight": 821,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:01:55.435Z",
+  "summary": "Subtitle now opens with Example and says probability to match the axis; two cell actions gained the missing article the with balanced rewraps; greys moved to zinc, audit clean.",
+  "changes": {
+   "textLines": 3,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 317796,
+   "docxBytes": 250204,
+   "at": "2026-12-13T22:01:20.270Z"
+  }
+ }
+}

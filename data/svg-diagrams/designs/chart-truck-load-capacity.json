@@ -1,0 +1,32 @@
+{
+ "id": "chart-truck-load-capacity",
+ "title": "Chart · trucks on one shared scale · trailer length drawn to capacity · cargo cells loaded to the exact amount · utilisation beside",
+ "description": "Three to five side-view trucks start their cargo holds on one line, each a cab with window, mirror, bumper and wheel arch, a chassis rail, fuel tank, wheels with rims and hubs, and a box body whose hold is exactly as long as its capacity on a shared scale. Ribs divide the hold into equal cargo cells; crates on pallets fill the cells from the cab end to exactly the supplied load, a partly used cell filled for its share. Each row names the item on the left and gives the derived utilisation and the load against capacity in one aligned column on the right, with a key for the cell size.",
+ "usageNote": "Use to compare how full several resources are when each has its own capacity in one counted unit: pallets per route or vehicle, story points committed per team against capacity, seats sold per flight or bus, beds occupied per ward, parcels per depot. Hold lengths compare capacities and filled cells compare loads, so a big half-empty truck and a small full one read at a glance. Utilisation is derived from load and capacity. Not for loads above capacity, non-integer amounts, capacities under fifteen percent of the largest, more than five items, or trends over time.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 916,
+ "height": 643,
+ "bytes": 115094,
+ "sha256": "d06febf30cac6b4c8e3b78e6bba297db0513bbe23bdd815508b85fbc4605e918",
+ "thumbWidth": 1200,
+ "thumbHeight": 842,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:35:17.891Z",
+  "summary": "Made the four vehicle descriptions parallel and balanced their two-line wraps, moved near-miss accent blues #184099 and #2459cb to #1e40af and #1d4ed8, and mapped greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 6,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 414677,
+   "docxBytes": 346682,
+   "at": "2026-12-13T22:33:50.908Z"
+  }
+ }
+}

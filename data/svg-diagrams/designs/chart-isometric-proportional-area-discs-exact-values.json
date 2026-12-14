@@ -1,0 +1,32 @@
+{
+ "id": "chart-isometric-proportional-area-discs-exact-values",
+ "title": "Proportional area chart · isometric low discs in one front-aligned row · top areas to scale · exact values above · names on the plinth",
+ "description": "Three to seven projected low discs of one uniform height stand side by side in one row on a shared plinth, their front edges on one line; each disc's top area is exactly proportional to its amount, the exact value sits upright above its top, its name on the plinth's front face below, and a note under the plinth names the measure and states that areas are to scale and height carries no data.",
+ "usageNote": "Use for one positive measure across independent peers whose amounts span a wide range, where columns would flatten the small ones: market size by segment, revenue by country, users by platform, spend by department, deal value by account. Not for nested subsets of one total, shares that must add up to a whole, zero or negative amounts, time series, more than seven items or reading precise differences between close values.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 808,
+ "height": 355,
+ "bytes": 154085,
+ "sha256": "dbe01e8708f8a0839cb8402f6e098740818bed9a2597428d23c6ec6d61c5a138",
+ "thumbWidth": 1200,
+ "thumbHeight": 527,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:35:19.630Z",
+  "summary": "Harmonised greys onto the zinc ramp while keeping the plinth front (#e4e4e7) and right bevel (#d4d4d8) distinct from the plinth top (#f4f4f5), and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 0,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 193173,
+   "docxBytes": 143272,
+   "at": "2026-12-13T21:34:27.385Z"
+  }
+ }
+}

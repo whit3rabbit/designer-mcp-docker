@@ -1,0 +1,32 @@
+{
+ "id": "framework-hexagonal-prism-cluster-adjacent-capabilities",
+ "title": "Framework · hexagonal prism cluster · raised hub · adjacent labeled tiles",
+ "description": "Short solid hexagonal prisms touch edge to edge on a projected honeycomb around one raised hub prism; each tile carries its label on its lit top face, and touching tiles mark related parts.",
+ "usageNote": "Use for capabilities around a core offer, skills around a team's purpose, services around a platform or workstreams around a programme goal, where which parts sit next to each other matters. Touching shows relatedness only; it does not show order, sequence, size, importance or measured dependency.",
+ "categories": [
+  "framework",
+  "hub-and-spoke"
+ ],
+ "width": 646,
+ "height": 490,
+ "bytes": 84814,
+ "sha256": "272b781da000db25611d01a0fe537c4da72122d2fdb2c0f3a801d0491e5f3dce",
+ "thumbWidth": 1200,
+ "thumbHeight": 910,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:52:34.925Z",
+  "summary": "Made the lifecycle tile label plural to match its sibling Campaigns, and let apply move the greys onto the zinc ramp; no colour edits were needed since the audit was already clean.",
+  "changes": {
+   "textLines": 1,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 177146,
+   "docxBytes": 125692,
+   "at": "2026-12-13T15:51:32.185Z"
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "cycle-clover-contour-arrow-bands-upright-phase-captions",
+ "title": "Cycle · clover contour · arrow bands · upright phase captions",
+ "description": "Three connected lobed arrow bands form one recurring loop. Each lobe owns a phase title and activity; the central opening names the common purpose.",
+ "usageNote": "Three-phase improvement rhythms, creative iteration or learning cycles. Follows the supplied order clockwise from the top. Adds a lobed silhouette to circular, square and triangular cycles; it does not encode timing, proportions or three independent loops.",
+ "categories": [
+  "cycle"
+ ],
+ "width": 634,
+ "height": 648,
+ "bytes": 109124,
+ "sha256": "c4dd17b9dab9be793b427ad0229802621b3daf7d09c62ed7d3a55947ee05fae0",
+ "thumbWidth": 1200,
+ "thumbHeight": 1226,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:20:27.027Z",
+  "summary": "Rebalanced the Shape caption to Choose one / useful change so no line holds an orphaned word; greys moved onto the zinc ramp automatically, all text already met contrast.",
+  "changes": {
+   "textLines": 2,
+   "colors": 3
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 191690,
+   "docxBytes": 137080,
+   "at": "2026-12-13T13:19:19.853Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "gantt-season-wheel",
+ "title": "Gantt chart · seasonal work on month rings",
+ "description": "Each task spans its actual months on one annual wheel. The list uses matching colors and printed month ranges.",
+ "usageNote": "Use for a January–December schedule. Start and end are inclusive month numbers from 1 to 12 within the same year.",
+ "categories": [
+  "timeline",
+  "process"
+ ],
+ "width": 451,
+ "height": 385,
+ "bytes": 52293,
+ "sha256": "dca1767c2f940d747d123a7a60810490ae8bbc36192a853c368c7d0d629815e9",
+ "thumbWidth": 1200,
+ "thumbHeight": 1024,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:38:10.089Z",
+  "summary": "Snapped the off-brand blue of the Prepare beds arc and legend swatch to the accent family step 1d4ed8, keeping all four task colours distinct; wording was already clean and needed no change.",
+  "changes": {
+   "textLines": 0,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 222815,
+   "docxBytes": 172364,
+   "at": "2026-12-13T15:34:42.049Z"
+  }
+ }
+}

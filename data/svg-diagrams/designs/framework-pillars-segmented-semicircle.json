@@ -1,0 +1,31 @@
+{
+ "id": "framework-pillars-segmented-semicircle",
+ "title": "Pillars · segmented half-circle foundation",
+ "description": "Show 2–5 distinct peer pillars as equal segments of a semicircle around one shared foundation. Pillars and foundation have labels up to 28 characters and independently optional specific descriptions up to 80. Preserve pillar order. Equal segment area expresses peer concepts, not numerical proportions or rank.",
+ "usageNote": "Show 2–5 distinct peer pillars as equal segments of a semicircle around one shared foundation. Pillars and foundation have labels up to 28 characters and independently optional specific descriptions up to 80. Preserve pillar order. Equal segment area expresses peer concepts, not numerical proportions or rank.",
+ "categories": [
+  "framework"
+ ],
+ "width": 741,
+ "height": 456,
+ "bytes": 49320,
+ "sha256": "6d558df17ecb6076ad7da593c54066b4093b39f45999d156269c7a07ef28579b",
+ "thumbWidth": 1200,
+ "thumbHeight": 738,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:10:07.054Z",
+  "summary": "Tightened the subtitle and footer wording, moved neutrals onto the zinc ramp, and aligned all three semicircle segments cleanly onto zinc-300, zinc-200, and zinc-100.",
+  "changes": {
+   "textLines": 2,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 164752,
+   "docxBytes": 114572,
+   "at": "2026-12-13T21:09:20.769Z"
+  }
+ }
+}

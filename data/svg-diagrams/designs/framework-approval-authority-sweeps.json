@@ -1,0 +1,32 @@
+{
+ "id": "framework-approval-authority-sweeps",
+ "title": "Delegated approval · nested authority sweeps · inclusive ceilings",
+ "description": "Concentric sweeps show what each role can individually approve on one amount scale. An open sector beyond the furthest limit gives unlisted authority its own space.",
+ "usageNote": "Use for spending, reimbursement, or discount policies stated as inclusive amount ceilings for individual roles.",
+ "categories": [
+  "framework",
+  "comparison"
+ ],
+ "width": 772,
+ "height": 501,
+ "bytes": 54528,
+ "sha256": "f0b830b65d5e241d3d33dd3644623e7229faef7f2d7872336c77aadfead4ddb6",
+ "thumbWidth": 1200,
+ "thumbHeight": 779,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:56:23.609Z",
+  "summary": "Subtitle now leads with Example instead of Illustrative; greys moved onto the zinc ramp, all other colours kept.",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 284611,
+   "docxBytes": 230269,
+   "at": "2026-12-13T14:55:35.015Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "matrix-pairwise-correlation-roof",
+ "title": "Matrix · pairwise correlation roof · horizontal chevron lanes · 45-degree diamond grid · coded key",
+ "description": "Three to six horizontal rounded-chevron factor lanes on the left feeding seamlessly into a 45-degree triangular roof of rounded-diamond pairwise intersection cells on the right. Coded diamonds encode supplied qualitative relationships between exact factor pairs in distinct shaded colors with centered code letters, paired with a matching right-side relationship key.",
+ "usageNote": "Suits pairwise trade-off, synergy, dependency, and House-of-Quality correlation analyses across 3–6 factors, requirements, or initiatives: architecture trade-offs, product requirements, portfolio synergies, or strategic objectives. Uncoded pairs stay visibly open rather than implying neutrality. Not for directed flows, hierarchies, or numeric heatmaps.",
+ "categories": [
+  "matrix",
+  "framework"
+ ],
+ "width": 760,
+ "height": 481,
+ "bytes": 58018,
+ "sha256": "ce124a16f060051f2ba39fd32154a4555d8366004adb33ea5137cdf389d65440",
+ "thumbWidth": 1200,
+ "thumbHeight": 759,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:06:34.906Z",
+  "summary": "Removed illustrative hedge from heading, prefixed subtitle with Example, rewrapped orphaned line in lane 04, tightened key copy, moved greys to zinc, and aligned near-miss accent blues to gallery blue tokens.",
+  "changes": {
+   "textLines": 6,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 333872,
+   "docxBytes": 280044,
+   "at": "2026-12-13T22:05:26.091Z"
+  }
+ }
+}

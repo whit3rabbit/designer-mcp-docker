@@ -1,0 +1,31 @@
+{
+ "id": "architecture-pipeline-stage-columns-labeled-links",
+ "title": "Architecture · pipeline stage columns · logo cards · labeled links",
+ "description": "Two to five numbered stage columns hold measured logo cards with tool names and optional details. Separate labeled runs and curved arrows connect distinct ports in adjacent stages, preserving individual data flows.",
+ "usageNote": "Use for data moving through two to five stages of tools, such as an analytics stack, an ETL or ELT pipeline, event streaming, or an ML feature pipeline, with two to fifteen tools and labeled flows between neighboring stages. Not for layered web stacks, components grouped into cloud networks, process flows with decisions, timelines, or comparisons.",
+ "categories": [
+  "architecture"
+ ],
+ "width": 1688,
+ "height": 510,
+ "bytes": 70862,
+ "sha256": "fb27f91a8e82222ff71816137e95988cb6316af69ad78117c055a02c9ad8a4f0",
+ "thumbWidth": 1200,
+ "thumbHeight": 363,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:49:09.094Z",
+  "summary": "Moved the badge numeral colour from the near-miss #184099 to accent-family #1e40af and let the greys settle onto the zinc ramp; wording already read as parallel, data-accurate labels so no text changed.",
+  "changes": {
+   "textLines": 0,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 184596,
+   "docxBytes": 130921,
+   "at": "2026-12-13T13:46:50.717Z"
+  }
+ }
+}

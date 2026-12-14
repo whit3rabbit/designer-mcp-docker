@@ -1,0 +1,31 @@
+{
+ "id": "chart-forecast-history-line-scenario-range-bands",
+ "title": "Forecast · actual history line · dashed base scenario · low–high range band",
+ "description": "A solid line of supplied actual values over three to eight ordered periods, then two to five forecast periods with a dashed base scenario continuing from the last actual inside a shaded band between supplied low and high scenarios. Header tabs and a dashed divider mark where the forecast begins; scenario names and final values label the line ends, and the value axis spans the supplied values rather than always starting at zero.",
+ "usageNote": "Suits a supplied outlook continuing a measured history: revenue or bookings scenarios, headcount or demand plans, cost projections, user growth targets and capacity forecasts. Needs actual values for the history and exactly three supplied scenarios (low, base, high) for every forecast period, in one unit. The band is a scenario range, not a statistical confidence interval. Not for comparing unrelated series, history without a forecast, or forecasts without scenarios; use a line chart for those.",
+ "categories": [
+  "chart"
+ ],
+ "width": 732,
+ "height": 443,
+ "bytes": 56073,
+ "sha256": "8ce8f5c99e31ae5d0742eabeb8b2718efbd3d863ac6e276a168fdce807e459cc",
+ "thumbWidth": 1200,
+ "thumbHeight": 726,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:15:59.105Z",
+  "summary": "Subtitle now leads with Example, the FORECAST label moved from the off-palette #184099 to accent-dark #1e40af and the forecast band tint from #e5ecfd to #dbeafe, with greys onto zinc; wording, layout and audit stay otherwise untouched and clean.",
+  "changes": {
+   "textLines": 1,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 183200,
+   "docxBytes": 124932,
+   "at": "2026-12-13T16:07:35.465Z"
+  }
+ }
+}

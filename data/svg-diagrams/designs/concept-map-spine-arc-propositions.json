@@ -1,0 +1,32 @@
+{
+ "id": "concept-map-spine-arc-propositions",
+ "title": "Concept map · one vertical spine · nested arcs carrying linking phrases · dashed arcs linking back",
+ "description": "Concepts stacked on one spine from the most general at the top to the most specific at the bottom, shaded deeper the more general they are. Every proposition is an arc on the right from one concept down to another with its linking phrase at the arc's crest, nested so longer-range links wrap shorter ones; links that climb back up run as dashed accent arcs on the left.",
+ "usageNote": "Use for four to eight concepts whose relationships mostly run one way, where long-range links and feedback matter as much as neighbors: a cause-and-effect chain with feedback (how rates cool inflation), a learning progression, a policy's logic, or a value chain. Not for a broad hierarchy with many siblings (use the tiered concept map), a central topic with branches, quantities, or dated sequences.",
+ "categories": [
+  "mind-map",
+  "framework"
+ ],
+ "width": 426,
+ "height": 650,
+ "bytes": 55708,
+ "sha256": "bde3d7fb1b341415798a61ca77fae86922a638666df92d87d7eb8db51cc95649",
+ "thumbWidth": 1136,
+ "thumbHeight": 1733,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:22:00.442Z",
+  "summary": "Rebalanced the heading wrap to two even lines and let apply move the greys onto the zinc ramp; the blue value scale and all link phrases were left as data.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 273622,
+   "docxBytes": 208331,
+   "at": "2026-12-13T14:20:29.614Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "chart-isometric-concentric-progress-arcs-owned-callouts",
+ "title": "Progress · isometric concentric arc tracks · directly owned callouts",
+ "description": "Two or three concentric solid tracks share one zero and 270-degree full sweep. Accent lengths show independent supplied percentages beside neutral remainders; upright callouts attach directly to each track's start.",
+ "usageNote": "Use for independent launch workstreams, fundraising targets, training completion or sustainability commitments. Each track is out of its own 100%; the percentages are not components of one total and do not establish aggregate readiness, priority or success. Radius, width and uniform shallow height carry no amount. Zero and complete tracks remain exact.",
+ "categories": [
+  "chart",
+  "stats"
+ ],
+ "width": 612,
+ "height": 409,
+ "bytes": 129686,
+ "sha256": "d12677879af46d382d77993140c25c8ce821a5eea915f5f606c5cbe5300ae1f7",
+ "thumbWidth": 1200,
+ "thumbHeight": 802,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:12:31.578Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, moved greys onto the zinc ramp, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 201479,
+   "docxBytes": 156655,
+   "at": "2026-12-13T21:11:27.956Z"
+  }
+ }
+}

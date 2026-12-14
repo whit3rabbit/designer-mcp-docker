@@ -1,0 +1,32 @@
+{
+ "id": "process-option-corridor-selected-path-boundaries",
+ "title": "Process · choice corridor · supplied selection path",
+ "description": "Stage-owned available choices form a counted corridor around an explicitly flagged proposed route.",
+ "usageNote": "For site selection, supplier screening, or program planning. Shows supplied options per stage and one proposed choice in each; does not infer access between all alternatives or completed decisions.",
+ "categories": [
+  "process",
+  "comparison"
+ ],
+ "width": 778,
+ "height": 532,
+ "bytes": 53207,
+ "sha256": "bc5e26f9741ce10d494a88fcb349bf6f0a8f36071c6c0edf53fe6d28abb40501",
+ "thumbWidth": 1200,
+ "thumbHeight": 820,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:18:51.826Z",
+  "summary": "Balanced two-line stage headings around verb/noun-phrase breaks, aligned the final stage heading with Proposed selection, tightened the corridor footnote, and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 7,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 200639,
+   "docxBytes": 140307,
+   "at": "2026-12-13T21:16:55.321Z"
+  }
+ }
+}

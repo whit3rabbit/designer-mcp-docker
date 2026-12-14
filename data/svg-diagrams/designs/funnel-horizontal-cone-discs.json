@@ -1,0 +1,32 @@
+{
+ "id": "funnel-horizontal-cone-discs",
+ "title": "Horizontal cone funnel · 3D elliptical cross-section discs · translucent frustum skin · alternating callout cards",
+ "description": "A horizontal expanding 3D perspective cone sliced by 4–6 extruded elliptical cross-section discs along a dashed optical axis, wrapped in a translucent shaded frustum envelope. Optional numeric values scale each disc's cross-sectional area proportionally. Left origin and right outcome cards anchor the axis while alternating above/below callout cards with icon badges link to each disc's rim.",
+ "usageNote": "Suits progressive expansion, compounding growth, reach amplification, or staged rollout models of 4–6 stages moving from a starting premise to a full-scale outcome: revenue expansion, market reach, platform adoption, capability scaling, or multi-stage audience growth. When numeric values are supplied, disc areas are proportional to value; otherwise expansion is schematic. Not for shrinking attrition funnels or unordered comparisons.",
+ "categories": [
+  "funnel",
+  "process"
+ ],
+ "width": 1084,
+ "height": 667,
+ "bytes": 69873,
+ "sha256": "bad0229dd9ba2a4e9c7ae50b6d09b11b4354232518aabc1a5e66843c36ef2c8d",
+ "thumbWidth": 1200,
+ "thumbHeight": 738,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:20:21.244Z",
+  "summary": "Dropped the parenthetical hedge from the heading, marked the subtitle as example data, rebalanced four card paragraphs and fixed vague wording, and raised the Enterprise, Global and Category Scale titles to readable grey and teal shades.",
+  "changes": {
+   "textLines": 13,
+   "colors": 12
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 486463,
+   "docxBytes": 419533,
+   "at": "2026-12-13T15:19:27.762Z"
+  }
+ }
+}

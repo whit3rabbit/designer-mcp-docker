@@ -1,0 +1,31 @@
+{
+ "id": "process-pipeline-valve-checkpoints",
+ "title": "Process · horizontal pipeline · one flanged valve per checkpoint with handwheel and icon face · flow arrows in the pipe · outlet elbow dripping into an outcome pool · numbered captions below",
+ "description": "Three to six stages drawn as valves set into one continuous lit pipe, read left to right from an open inlet. Each valve has a round bolted body with the stage icon in its face, flanged joints with bolts on both sides, and a bonnet, stem and spoked handwheel on top; a flow arrow runs inside the pipe between valves. After the last valve the pipe turns down through a constant-width elbow into a nozzle whose drops fall into a pool carrying the outcome. Number, label and description sit upright under each valve on one shared baseline, with the outcome's label on the same line under the pool.",
+ "usageNote": "Suits a fixed sequence of checks or controls that everything passes through before it is delivered: a data pipeline, a software release pipeline, an approval workflow, quality gates on a production line, a content review process, a hiring screen. Valves are equal in size and evenly spaced, so they say nothing about volume, duration or pass rates. Not for branching flows, loops back to an earlier stage, or stage values: use a funnel or capacity pipe for quantities and a flowchart for branches.",
+ "categories": [
+  "process"
+ ],
+ "width": 962,
+ "height": 413,
+ "bytes": 70327,
+ "sha256": "888fc3067400fc44443a08e6abfa09bf3eb186fa178b3c9b27bf58a10aaa7e2f",
+ "thumbWidth": 1200,
+ "thumbHeight": 515,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:20:44.452Z",
+  "summary": "Rewrote the subtitle to start with Example, balanced the step descriptions to remove orphaned words and fix IDs casing, and aligned the badge text blue to #1e40af alongside the automatic zinc neutral mapping.",
+  "changes": {
+   "textLines": 10,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 252699,
+   "docxBytes": 196223,
+   "at": "2026-12-13T21:20:05.070Z"
+  }
+ }
+}

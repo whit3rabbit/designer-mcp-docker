@@ -1,0 +1,31 @@
+{
+ "id": "mind-map-radial-curved-branches-leaf-rails",
+ "title": "Mind map · radial curved branches · icon anchors and leaf rails",
+ "description": "A central topic fans outward to icon-marked branches around a radial field; each branch carries a directly attached rail of subtopics, retaining explicit parent membership.",
+ "usageNote": "Use for one topic with 3–6 unordered branches and up to 3 subtopics each in a radial composition. Branch positions do not imply sequence, ranking or quantitative shares. Not reporting trees, workflows or arbitrary cross-links.",
+ "categories": [
+  "mind-map"
+ ],
+ "width": 738,
+ "height": 523,
+ "bytes": 58297,
+ "sha256": "45dd1be94027c0dd5bf033872ec817e57e6b52e61115c673c434a97141a10c9d",
+ "thumbWidth": 1200,
+ "thumbHeight": 850,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:08:55.761Z",
+  "summary": "Tightened the heading to Plan a customer research program and moved greys onto the zinc ramp; audit was already clean so colours and layout stay as they are.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 243394,
+   "docxBytes": 189881,
+   "at": "2026-12-13T13:07:38.614Z"
+  }
+ }
+}

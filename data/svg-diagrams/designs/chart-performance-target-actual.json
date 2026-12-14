@@ -1,0 +1,32 @@
+{
+ "id": "chart-performance-target-actual",
+ "title": "Performance · actual bars and target ticks",
+ "description": "Compare 2–8 supplied actual amounts with corresponding targets on one common zero scale. Metrics have distinct labels up to 28 characters and finite nonnegative value and target. Optional beforeLabel and afterLabel up to 16 characters name actual and target; omit both for Actual and Target. Do not infer favorable outcomes from an increase.",
+ "usageNote": "Compare 2–8 supplied actual amounts with corresponding targets on one common zero scale. Metrics have distinct labels up to 28 characters and finite nonnegative value and target. Optional beforeLabel and afterLabel up to 16 characters name actual and target; omit both for Actual and Target. Do not infer favorable outcomes from an increase.",
+ "categories": [
+  "chart",
+  "stats"
+ ],
+ "width": 675,
+ "height": 374,
+ "bytes": 50641,
+ "sha256": "8f44865eef22bf264d0433aaa51d31c8c2b1a488de6b81d8627412b6196bb8f1",
+ "thumbWidth": 1200,
+ "thumbHeight": 665,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:02:15.829Z",
+  "summary": "Tightened the subtitle and row value labels, moved neutrals to zinc, and restored zinc-200 contrast on the bar tracks against the plot panel.",
+  "changes": {
+   "textLines": 4,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 135406,
+   "docxBytes": 81604,
+   "at": "2026-12-13T22:01:37.909Z"
+  }
+ }
+}

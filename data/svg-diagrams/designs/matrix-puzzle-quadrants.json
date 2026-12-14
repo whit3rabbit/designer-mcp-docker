@@ -1,0 +1,32 @@
+{
+ "id": "matrix-puzzle-quadrants",
+ "title": "Matrix · sculpted four-piece interlocking puzzle · beveled 3D jigsaw tiles · centered circular icon badges · flanking callouts",
+ "description": "Four peer quadrants forming a 2×2 square of interlocking 3D jigsaw puzzle pieces in a four-fold rotational pinwheel lock: each piece carries one tab and one socket with an exact uniform seam channel, an extruded thickness skirt along every downward-facing edge and socket recess, a directional chamfered bevel rim, a pillowed face, and a centered circular icon badge over a grounded contact shadow. Right-aligned left callouts and left-aligned right callouts anchor to the outer puzzle edges with markers and leaders.",
+ "usageNote": "Use for four interdependent pillars, functions, strategic dimensions, or system components that lock together into one whole: go-to-market alignment, operating model pillars, platform architecture capabilities, or cross-functional ownership areas. Piece areas are schematic and carry no numeric weight, sequence, or axis coordinates. Not for quantitative shares, 2×2 axis-plotted scores, ordered steps, hierarchies, or models with more or fewer than four parts.",
+ "categories": [
+  "matrix",
+  "framework"
+ ],
+ "width": 870,
+ "height": 511,
+ "bytes": 81915,
+ "sha256": "3f50ff2683be39dc70de655266b02fc85557b820f8efee02b5be36400d7211e6",
+ "thumbWidth": 1200,
+ "thumbHeight": 705,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:03:39.063Z",
+  "summary": "Rewrapped the Sales execution description to eliminate an orphaned final word, aligned the Product positioning label to accent blue #1e40af, and moved neutrals onto the zinc ramp.",
+  "changes": {
+   "textLines": 3,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 439000,
+   "docxBytes": 378998,
+   "at": "2026-12-13T22:02:43.359Z"
+  }
+ }
+}

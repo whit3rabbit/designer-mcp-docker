@@ -1,0 +1,32 @@
+{
+ "id": "matrix-peeled-corner-quadrants",
+ "title": "Matrix · 2x2 peeled-corner tiles · recessed pocket indices · side callout cards",
+ "description": "A compact 2x2 rounded-square quadrant matrix where each tile's outer corner peels inward along a smooth S-curved shaded flap, revealing a recessed slate pocket with a bold quadrant number underneath while the front face carries an icon badge, flanked by four aligned outer callout cards.",
+ "usageNote": "Use for four-part strategic frameworks, operating models, balanced scorecards, or 2x2 thematic quadrants where each quadrant carries an equal visual weight and a concise explanation. Works across growth levers, leadership pillars, risk domains, and product strategy quadrants. Not for quantitative scatter plots, ordered multi-step flows beyond four items, or hierarchical trees.",
+ "categories": [
+  "matrix",
+  "framework"
+ ],
+ "width": 962,
+ "height": 457,
+ "bytes": 63043,
+ "sha256": "6ea7deaed22416773f9d96aa66f2df2df0ea70b43aff39df662cc509639bb092",
+ "thumbWidth": 1200,
+ "thumbHeight": 570,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:05:19.857Z",
+  "summary": "Recoloured the four pocket numerals to dark zinc for contrast and rebalanced multi-line callout descriptions to remove orphaned words.",
+  "changes": {
+   "textLines": 10,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 307347,
+   "docxBytes": 250519,
+   "at": "2026-12-13T22:02:54.989Z"
+  }
+ }
+}

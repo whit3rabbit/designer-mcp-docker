@@ -1,0 +1,32 @@
+{
+ "id": "concept-map-tiered-curved-phrases",
+ "title": "Concept map · general-to-specific tiers · linking phrases set in the links · dashed cross-links",
+ "description": "Concept capsules placed in tiers from the most general at the top to the most specific at the bottom, each tier on its own band and shaded deeper the more general it is. Every link is a rounded route with its linking phrase set in a gap of the line, so concept, phrase and concept read as one statement; a link that does not step down exactly one tier is drawn dashed in the accent as a cross-link.",
+ "usageNote": "Use for four to twelve concepts joined by labeled relationships with no single centre: a study topic (what plants need, how a bill becomes law), how the parts of a product, market or policy relate, or onboarding material that explains a domain. Not for a central topic with branches and no linking words (use a mind map), ordered process steps, org charts, or system architecture.",
+ "categories": [
+  "mind-map",
+  "framework"
+ ],
+ "width": 652,
+ "height": 872,
+ "bytes": 62726,
+ "sha256": "7aca1361fcb4d596a002ab5103f706580dd415b7775b9675d8f80c3424a66f09",
+ "thumbWidth": 1200,
+ "thumbHeight": 1605,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:34:50.360Z",
+  "summary": "No wording or colour edits were needed: the heading, linking phrases and legend already read cleanly and every text passes contrast, so the publish carries only the automatic grey-to-zinc move and the widened embedded font, leaving the tier shading scale and blue cross-link untouched.",
+  "changes": {
+   "textLines": 0,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 224695,
+   "docxBytes": 158736,
+   "at": "2026-12-13T14:32:04.028Z"
+  }
+ }
+}

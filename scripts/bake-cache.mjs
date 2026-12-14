@@ -144,6 +144,21 @@ async function copyDir(name) {
   return { name, bytes: st.bytes, msg: `  ${name.padEnd(14)} ${fmt(st.bytes)}${detail}` };
 }
 
+/** Copy one file when it exists, keeping its mtime, and return its size. */
+async function copyIfPresent(from, to, stats) {
+  if (!existsSync(from)) return 0;
+  await mkdir(dirname(to), { recursive: true });
+  const sInfo = await stat(from);
+  const dInfo = await stat(to).catch(() => null);
+  if (dInfo && dInfo.size === sInfo.size && Math.abs(dInfo.mtimeMs - sInfo.mtimeMs) < 2) {
+    stats.skipped++;
+  } else {
+    await fastCopyFile(from, to, sInfo);
+    stats.copied++;
+  }
+  return sInfo.size;
+}
+
 /** Sync a single file, reporting what it cost. */
 async function syncFile(name, { required = false } = {}) {
   const from = join(SRC, name);
@@ -309,6 +324,26 @@ async function main() {
     console.log(`  libraries       ${index.total} entries  ${fmt(libBytes)}`);
   } else {
     console.log("  libraries       skipped (no data/libraries/index.json)");
+  }
+
+  // ------------------------------------------------------ SVG diagrams
+  // Versioned offline vector diagrams in data/svg-diagrams/. fonts/ stays out:
+  // it is an edit-time input, not runtime layer content.
+  const diagramRoot = join(ROOT, "data", "svg-diagrams");
+  if (existsSync(join(diagramRoot, "catalog.json"))) {
+    const diagramStats = { bytes: 0, copied: 0, skipped: 0 };
+    for (const name of ["catalog.json", "README.md"]) {
+      const info = await copyIfPresent(join(diagramRoot, name), join(OUT, "svg-diagrams", name), diagramStats);
+      if (info) diagramStats.bytes += info;
+    }
+    for (const name of ["designs", "svg", "thumbs"]) {
+      if (existsSync(join(diagramRoot, name))) await syncTree(join(diagramRoot, name), join(OUT, "svg-diagrams", name), diagramStats);
+    }
+    totalBytes += diagramStats.bytes;
+    const catalog = JSON.parse(await readFile(join(diagramRoot, "catalog.json"), "utf8"));
+    console.log(`  svg-diagrams    ${catalog.baked} of ${catalog.total} designs  ${fmt(diagramStats.bytes)}`);
+  } else {
+    console.log("  svg-diagrams    skipped (no data/svg-diagrams/catalog.json)");
   }
 
   // ------------------------------------- vendored design-system templates

@@ -1,0 +1,31 @@
+{
+ "id": "cycle-interlaced-s-arcs",
+ "title": "Cycle · interlaced concave arcs in a braided ring · over-under weave with cast-shadow creases · bay numerals and flanking icon rows",
+ "description": "Four to eight outward-facing concave C-shaped arcs interlock around a central open ring like a braided scalloped flower. Every arc crosses over its clockwise neighbor and under its counter-clockwise neighbor in a true cyclic weave with subtle cast-shadow creases at each crossing, holding its bold step numeral inside the scalloped bay. Flanking left and right columns align color-matched icon badges, step pills, titles and descriptions directly across from their bays.",
+ "usageNote": "Use for four to eight recurring stages of a closed cycle where each stage leads into the next and the final stage feeds back into the first: a product growth loop, a continuous improvement cycle, an annual planning rhythm, a customer lifecycle or a research loop. Equal arcs show sequence and recurrence only, never duration, weight or volume. Not for one-way linear steps, branching workflows, fewer than four stages or quantitative comparisons.",
+ "categories": [
+  "cycle"
+ ],
+ "width": 1012,
+ "height": 511,
+ "bytes": 65321,
+ "sha256": "4bbd3ec58c61412dcf15b90b76cb506eba7077b53e8cbbf9105efcba02d513ac",
+ "thumbWidth": 1200,
+ "thumbHeight": 606,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:19:15.722Z",
+  "summary": "Rebalanced the Launch description into three even lines to drop the orphaned word and lifted the Refine title to zinc 71717a so it meets contrast; greys moved onto the zinc ramp.",
+  "changes": {
+   "textLines": 3,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 407038,
+   "docxBytes": 350962,
+   "at": "2026-12-13T14:15:50.801Z"
+  }
+ }
+}

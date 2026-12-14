@@ -1,0 +1,31 @@
+{
+ "id": "funnel-folded-ribbon-narrowing-turns",
+ "title": "Funnel · Folded ribbon",
+ "description": "A continuous narrowing folded ribbon alternates front faces and dark return folds. Each face owns its stage title and description, with a restrained single-color progression.",
+ "usageNote": "Use for three to five qualitative narrowing stages in enrolment, recruitment or sales. Shape shows sequence, not quantitative proportions.",
+ "categories": [
+  "funnel"
+ ],
+ "width": 492,
+ "height": 539,
+ "bytes": 54116,
+ "sha256": "31c55c412ee569601f3b86fea01b940c841ed2f1fd258aacf036ca6c2f6dacfa",
+ "thumbWidth": 1200,
+ "thumbHeight": 1315,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:28:59.731Z",
+  "summary": "Moved the neutral text onto the zinc ramp and widened the embedded font; wording, the four-step blue stage progression and layout were already clean, so they stay as they are.",
+  "changes": {
+   "textLines": 0,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 194575,
+   "docxBytes": 134319,
+   "at": "2026-12-13T13:27:47.199Z"
+  }
+ }
+}

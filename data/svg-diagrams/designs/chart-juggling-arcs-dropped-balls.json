@@ -1,0 +1,32 @@
+{
+ "id": "chart-juggling-arcs-dropped-balls",
+ "title": "Chart · juggling arcs side by side over one floor · one lit ball per item in the air, area by size · safe stretch of each arc set by its limit, over-limit stretch marked · dropped balls resting on the floor below",
+ "description": "Three to five juggling patterns side by side above one projected floor slab. Each group throws a parabolic arc between two cupped catch points, with a quieter return pass beneath it; the arc is as long as its slots, one fixed pitch per slot, so a group juggling more draws a taller, wider arc. Each item in progress is a lit sphere in the next slot along the arc, its area proportional to its supplied size. The first slots up to the group's limit form the arc's safe stretch; slots past the limit run on a marked over-limit stretch behind a limit tick, and unused safe slots stay as dashed open rings. Each dropped item lies on the floor below its group as a sphere of its own size with a contact shadow. Under the floor each group's name, count in the air against its limit and count dropped; a key below names the ball states and the size scale.",
+ "usageNote": "Use to show work in progress against a limit for several people or teams, with what slipped: engineering teams' tickets against their WIP limits with missed items, account managers' open deals against a safe load with lost ones, project leads' active projects against capacity with late ones, support agents' open cases with escalations dropped. Three to five groups, up to ten slots each, up to five dropped items each, every item with a positive size in one unit. Not for amounts that are not countable items, groups without a limit, or trends over time.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 776,
+ "height": 479,
+ "bytes": 82415,
+ "sha256": "08a5903947c18fce5034e392cef8662bb581f704c95fcbc75526e9eacb9ca277",
+ "thumbWidth": 1200,
+ "thumbHeight": 741,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:34:59.159Z",
+  "summary": "Replaced Illustrative with Example in the subtitle and mapped slate greys onto the zinc ramp with a widened embedded font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 311573,
+   "docxBytes": 258250,
+   "at": "2026-12-13T21:33:18.183Z"
+  }
+ }
+}

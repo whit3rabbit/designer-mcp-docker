@@ -1,0 +1,32 @@
+{
+ "id": "plan-adjustable-shelf-fit",
+ "title": "Adjustable shelf · paired cabinet cutaways · vertical fit",
+ "description": "Two cabinet cutaways compare the same stored items at two shelf elevations. True vertical clearance and any interference are visible at both openings.",
+ "usageNote": "Use to compare divider elevations in a cupboard, storage rack, or display case when the item heights and clear cabinet dimensions are known.",
+ "categories": [
+  "comparison",
+  "anatomy"
+ ],
+ "width": 726,
+ "height": 565,
+ "bytes": 99283,
+ "sha256": "c5e6bb294367442027c268d2ea366d7b25e1bae1f592bdecd2c0971ede02dcb1",
+ "thumbWidth": 1200,
+ "thumbHeight": 934,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:36:40.468Z",
+  "summary": "Subtitle now marked as example data, and the tote side face normalized from the near-miss blue 245cd6 to the accent-family 1d4ed8 while greys moved to zinc.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 242838,
+   "docxBytes": 181510,
+   "at": "2026-12-13T15:34:28.896Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "framework-hype-cycle-phase-bands-positioned-entries",
+ "title": "Hype cycle · expectation curve over five stage bands · entries placed on the curve · time-to-plateau key",
+ "description": "A schematic expectations curve across the five fixed hype-cycle stages, with quiet alternating stage bands named below it. 4–14 labeled entries, at most four per stage, sit on the curve inside their stage in supplied order, each label placed clear of the curve; optional time-to-plateau marker kinds are keyed underneath.",
+ "usageNote": "Suits adoption assessments of emerging technologies, product categories, management practices, marketing channels or consumer trends, where each entry is placed in a hype-cycle stage. Not for measured adoption data, dated timelines or rankings: positions are qualitative and the curve is schematic.",
+ "categories": [
+  "framework",
+  "chart"
+ ],
+ "width": 984,
+ "height": 635,
+ "bytes": 66301,
+ "sha256": "1fd540098b9a654c1cf9996363d99ef35a403c28487882d1f8b9fbf08a58b856",
+ "thumbWidth": 1200,
+ "thumbHeight": 774,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:43:22.397Z",
+  "summary": "Reworded subtitle to start with Example, mapped greys to zinc, and darkened TIME label to #52525b for contrast.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 316280,
+   "docxBytes": 235861,
+   "at": "2026-12-13T22:43:00.072Z"
+  }
+ }
+}

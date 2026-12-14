@@ -1,0 +1,32 @@
+{
+ "id": "layers-offset-cylinder-stack",
+ "title": "Layers · offset 3D cylinder stack · alternating icon cans · proportional heights",
+ "description": "Three to six stacked 3D cylindrical discs offset left and right in an alternating column, each with a double-rimmed metallic top lid carrying its step index, a shaded curved wall with an icon badge, a cast shadow onto the lid below, and a paired alternating callout card.",
+ "usageNote": "Use for three to six ordered system layers, cost or latency breakdowns, maturity tiers, or sequential operational stages where alternating left-right visual rhythm and optional proportional layer heights highlight both stack order and relative weight. Works across cloud architecture layers, budget allocations, supply-chain cost stacks, and phased delivery stages. Not for branching workflows, hierarchical trees, or datasets with extreme value ratios where one layer is too thin to hold its wall mark.",
+ "categories": [
+  "layers",
+  "process"
+ ],
+ "width": 938,
+ "height": 485,
+ "bytes": 64362,
+ "sha256": "dff083d8f419e3a5d505f45b107227e4819a96b5914338a9b5d57fd6fcc0decf",
+ "thumbWidth": 1200,
+ "thumbHeight": 621,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:47:27.014Z",
+  "summary": "Rewrote the subtitle to drop the layout word alternating and spell out the ms unit in words; greys moved onto the zinc ramp automatically; all data values, labels and the blue scale kept as they were.",
+  "changes": {
+   "textLines": 1,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 432027,
+   "docxBytes": 359174,
+   "at": "2026-12-13T15:44:17.963Z"
+  }
+ }
+}

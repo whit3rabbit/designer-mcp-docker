@@ -1,0 +1,32 @@
+{
+ "id": "chart-stage-panels-continuous-curve",
+ "title": "Stage curve · aligned metric panels · continuous stage-colored area curve · time axis",
+ "description": "Aligned stage panels over one continuous monotone area curve on a shared vertical scale and bottom time axis. Each stage panel has a notched accent header with an icon and title, a short description, aligned attribute rows, and its own colored slice of the continuous curve with an exact marker, dashed drop line, and value pill.",
+ "usageNote": "Suits multi-stage progressions where each phase has qualitative operating attributes and one quantitative metric plotted on a shared curve over time: product life cycles, SaaS growth stages, campaign lifecycles, customer adoption phases, and R&D or funding stages. Needs 3–5 ordered stages, 2–4 shared attributes with one short value per stage, one finite curve value per stage in one unit, and a time span label per stage. Not for multiple competing series on one chart, proportional-width timelines, or unordered categories.",
+ "categories": [
+  "chart",
+  "cycle"
+ ],
+ "width": 940,
+ "height": 601,
+ "bytes": 70633,
+ "sha256": "ed7db90c00be495ce75a8221ea7352a86a52722a53417640da177828b573cea6",
+ "thumbWidth": 1200,
+ "thumbHeight": 767,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:26:13.910Z",
+  "summary": "Removed the heading hedge, marked the subtitle as example data, made stage copy and attribute labels parallel without line orphans, fixed attribute label contrast to #52525b, and aligned #184099 to #1e40af.",
+  "changes": {
+   "textLines": 16,
+   "colors": 13
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 391202,
+   "docxBytes": 308681,
+   "at": "2026-12-13T22:24:57.993Z"
+  }
+ }
+}

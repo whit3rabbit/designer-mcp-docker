@@ -1,0 +1,32 @@
+{
+ "id": "process-isometric-unit-backlog-bottleneck",
+ "title": "Process · bottleneck · unit cubes piled before a funnel neck · throat as wide as capacity · passed cubes in rows",
+ "description": "A projected floor with a solid funnel neck in the middle: the items waiting before the constraint stand as a staircase pile of unit cubes against the funnel mouth, the throat is exactly as many cubes wide as the constraint handles per period, and the items already through stand in neat rows past the outlet. Every cube is the same number of items and a shorter cube holds the remainder; labels above name each stage with its count and the constraint with its capacity.",
+ "usageNote": "Use to show a queue held up by one constraint with real counts: support tickets waiting for triage, candidates waiting for interviews, releases waiting for review, orders waiting for packing. Cube counts and throat width are to scale; the pile's shape and the funnel's taper are schematic. Not for multi-stage funnels, conversion rates, trends over time or more than one constraint.",
+ "categories": [
+  "process",
+  "chart"
+ ],
+ "width": 658,
+ "height": 547,
+ "bytes": 85775,
+ "sha256": "1d916c77bf24fbd3ea5cc26aa72dfb714986c7b904b4c5cbc703662a21b86b45",
+ "thumbWidth": 1200,
+ "thumbHeight": 997,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:58:13.563Z",
+  "summary": "Moved near-miss accent blues (#184099 to #1e40af, #245cd6 to #1d4ed8) onto the accent ramp alongside automatic zinc neutral mapping and widened embedded font; kept existing clear wording.",
+  "changes": {
+   "textLines": 0,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 295673,
+   "docxBytes": 231254,
+   "at": "2026-12-13T22:57:13.295Z"
+  }
+ }
+}

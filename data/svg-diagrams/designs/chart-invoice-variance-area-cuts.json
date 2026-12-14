@@ -1,0 +1,32 @@
+{
+ "id": "chart-invoice-variance-area-cuts",
+ "title": "Invoice variance · shared price and quantity scales · area cuts",
+ "description": "Each item's quoted and billed footprints share an origin. Their overlapping, removed and added areas show how changes in quantity and unit price reconcile to the net invoice variance.",
+ "usageNote": "Use for two or three matched order lines on a common unit and price basis. Amounts are drawn before any separate taxes, fees or credits.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 642,
+ "height": 519,
+ "bytes": 59493,
+ "sha256": "fdc0ae2dbe15359fe8faebd51a14c9469dd8a132b198326f2e5fc611f6022085",
+ "thumbWidth": 1200,
+ "thumbHeight": 970,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:07:29.019Z",
+  "summary": "Changed subtitle from Illustrative to Example, aligned greys to zinc and accent blue stroke/tint to #1d4ed8/#dbeafe.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 208968,
+   "docxBytes": 147249,
+   "at": "2026-12-13T21:05:59.372Z"
+  }
+ }
+}

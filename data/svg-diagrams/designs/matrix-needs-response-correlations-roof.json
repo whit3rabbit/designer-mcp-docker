@@ -1,0 +1,32 @@
+{
+ "id": "matrix-needs-response-correlations-roof",
+ "title": "Matrix · contributions · shared-column compatibility roof",
+ "description": "A contribution grid and triangular response-pair roof share one exact set of response columns.",
+ "usageNote": "For customer needs and product features, event objectives and program choices, or workplace needs and site provisions. Shows supplied proposed relationships without scores, importance weights or inferred absences.",
+ "categories": [
+  "matrix",
+  "framework"
+ ],
+ "width": 689,
+ "height": 583,
+ "bytes": 53028,
+ "sha256": "18bfe5c59a41abd3928126debf7619993fcceb804940a96ff8f6ec3a8cbaea39",
+ "thumbWidth": 1200,
+ "thumbHeight": 1016,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:02:52.431Z",
+  "summary": "Tightened the heading, rebalanced the Clear service plan pill wrap, made the legend items parallel noun phrases with colons, simplified the footnote, and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 7,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 189972,
+   "docxBytes": 128017,
+   "at": "2026-12-13T22:02:13.515Z"
+  }
+ }
+}

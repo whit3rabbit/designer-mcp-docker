@@ -1,0 +1,32 @@
+{
+ "id": "chart-haystack-needles-found-hidden-ratio",
+ "title": "Chart · needle in a haystack · cutaway mound with hidden needles · tray of found needles and dashed missing slots · hit and find rates",
+ "description": "A shaded haystack mound tagged with the total searched, its front wedge cut away to show the relevant items still hidden inside as needles. Beside it a tray holds one solid needle per found unit and a dashed outline for each unit still hidden, with the derived hit rate (relevant of total) and find rate (found of relevant) below.",
+ "usageNote": "Use to show a few relevant items inside a very large pool and how many of them were found: real intrusions among security alerts, strong candidates among applicants, fraudulent payments among transactions, defects among inspected parts. Needs the total searched, the relevant count and the found count. Stack size and needle positions are schematic. Not for trends over time, several categories, or ratios that are not rare finds.",
+ "categories": [
+  "chart",
+  "stats"
+ ],
+ "width": 724,
+ "height": 575,
+ "bytes": 180246,
+ "sha256": "b4ba6680ed25835605d2d358adb225f56169758a7ba78ce4c2974047aa153c6a",
+ "thumbWidth": 1200,
+ "thumbHeight": 953,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:27:55.274Z",
+  "summary": "Tightened the legend footnote to 1 needle = 1 fraudulent payment and let apply move the greys onto the zinc ramp; wording and colours were otherwise already clean.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 464290,
+   "docxBytes": 405445,
+   "at": "2026-12-13T16:23:35.486Z"
+  }
+ }
+}

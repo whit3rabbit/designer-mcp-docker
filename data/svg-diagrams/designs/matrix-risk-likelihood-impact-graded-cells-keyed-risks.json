@@ -1,0 +1,31 @@
+{
+ "id": "matrix-risk-likelihood-impact-graded-cells-keyed-risks",
+ "title": "Risk matrix · likelihood by impact · cells graded by supplied rating · keyed entries with residual moves · register",
+ "description": "A grid of three to five ordered likelihood rows by three to five ordered impact columns, each cell washed in the tone of its supplied rating from least to most severe. Keyed short-code markers sit in their assessed cells; an optional dashed arrow, straight or bowed around other markers, moves an entry to its expected cell after treatment. A register beside the grid lists every entry with its assessed rating and, when it moves, its residual rating, and a legend keys the ratings and marker kinds.",
+ "usageNote": "Use to show where a set of risks, hazards or issues sits on a likelihood and impact scale and where treatment is expected to move them: programme and project risk registers, operational, security, compliance, supplier, health and safety or financial risk reviews. Ratings are supplied per cell, not computed from position. Not for numeric scatter data, for priority sorting of tasks (use a priority matrix), or for continuous heat values.",
+ "categories": [
+  "matrix"
+ ],
+ "width": 1042,
+ "height": 677,
+ "bytes": 68656,
+ "sha256": "26c83728f59c76a32df6bc6d4b6bfa99e5d9eb2799669e1d80733e7d0f017fff",
+ "thumbWidth": 1200,
+ "thumbHeight": 780,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:19:25.736Z",
+  "summary": "Subtitle now marked as example data; greys moved onto the zinc ramp; rating tints and text kept as they already met contrast.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 367879,
+   "docxBytes": 283354,
+   "at": "2026-12-13T14:15:56.125Z"
+  }
+ }
+}

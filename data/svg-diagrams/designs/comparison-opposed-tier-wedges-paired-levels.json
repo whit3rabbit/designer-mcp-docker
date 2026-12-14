@@ -1,0 +1,32 @@
+{
+ "id": "comparison-opposed-tier-wedges-paired-levels",
+ "title": "Comparison · opposed tapered tiers · paired levels",
+ "description": "Two opposing tapered stacks preserve exact descriptions at shared ordered levels around a central correspondence rail.",
+ "usageNote": "For paired support and ownership roles, training perspectives or current and future responsibilities. Ordered levels correspond exactly; taper is schematic and does not establish numeric contributions or assessed progress.",
+ "categories": [
+  "comparison",
+  "pyramid"
+ ],
+ "width": 776,
+ "height": 435,
+ "bytes": 50397,
+ "sha256": "c7672e3b72ba557b2b5b7a1a0bb8d788f9571da12e5a09c036bda9b004437788",
+ "thumbWidth": 1200,
+ "thumbHeight": 673,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:04:30.189Z",
+  "summary": "Rebalanced three two-line panel wraps so no line is cramped against its allowance, and let the automatic grey-to-zinc recolour run; audit stayed clean.",
+  "changes": {
+   "textLines": 6,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 218262,
+   "docxBytes": 162944,
+   "at": "2026-12-13T14:02:15.248Z"
+  }
+ }
+}

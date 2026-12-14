@@ -1,0 +1,32 @@
+{
+ "id": "chart-pitch-moving-goalposts-target-revisions",
+ "title": "Chart · solid pitch with yard lines as a value scale · goal frame at each revised target, earlier ones ghosted · arcs with the derived shift · ball at the actual value",
+ "description": "A solid turf pitch runs left to right with its yard lines as one value scale, numbered on the pitch's front wall. Each supplied target revision stands as a goal frame with posts, crossbar and net at its target value; earlier revisions are ghosted and the latest is solid. Curved arrows above the goals hop from each target to the next with the derived change, and a ball sits on the pitch at the actual value, with the stretch between it and the current goal shaded. Dated labels with the target and reason, and the actual with its derived gap, sit in a row under the pitch.",
+ "usageNote": "Use for one measure whose target was revised two to six times while results came in: a sales quota raised mid-quarter, a project's scope rebaselined, a KPI definition tightened, a fundraising goal lifted after a match pledge. Positions along the pitch are exact values; the order of revisions is supplied. Not for several measures, mixed units, targets without an actual value, or a plain plan-versus-actual series over many periods (use a line chart).",
+ "categories": [
+  "chart",
+  "stats"
+ ],
+ "width": 864,
+ "height": 435,
+ "bytes": 96234,
+ "sha256": "ed156972d42bfa6f897d40b9b23c35c0b3e925cea7f95fa4948d97ee53a2978e",
+ "thumbWidth": 1200,
+ "thumbHeight": 604,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:02:51.269Z",
+  "summary": "Rewrapped two callouts to eliminate orphaned words, aligned gap wording from target to quota, moved greys onto zinc, snapped accent blue #184099 to #1e40af, and widened the embedded font.",
+  "changes": {
+   "textLines": 5,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 318816,
+   "docxBytes": 260325,
+   "at": "2026-12-13T22:01:58.602Z"
+  }
+ }
+}

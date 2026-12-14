@@ -1,0 +1,32 @@
+{
+ "id": "funnel-hourglass-tube-core",
+ "title": "Funnel · two-sided hourglass tube · open input mouth · core collar · lane-sized mouths · lead-line labels",
+ "description": "A hollow surface of revolution lies along the horizontal axis: a flared cone narrows from an open left mouth, whose darker interior shows, into a throat clamped by a projected core collar carrying the core's title and description, then widens to a right mouth. Each mouth is exactly as tall as its side's lanes and the throat one lane; straight lead lines run from right-aligned input labels into the left mouth and from the right lip out to left-aligned output labels.",
+ "usageNote": "Use for many inputs converging through one shared core and fanning out to many outputs: data sources, a platform and its uses; intake channels, one service desk and its services; suppliers, one plant and its markets. Two to six items per side; mouth height counts the items exactly, and flow is collective with no input-to-output pairing. Not for ordered stages, conversion counts, quantities per item or several cores.",
+ "categories": [
+  "funnel",
+  "process"
+ ],
+ "width": 1072,
+ "height": 523,
+ "bytes": 122416,
+ "sha256": "a7b1086edf824a4a294c1caad7dec6c258b5b9f750ea651c68fc8f7b2e56f88f",
+ "thumbWidth": 1200,
+ "thumbHeight": 585,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:34:57.984Z",
+  "summary": "Darkened the core collar to the accent darker step so white core text meets contrast, marked the subtitle as an example, and rebalanced seven two-line labels that ended in orphaned words.",
+  "changes": {
+   "textLines": 15,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 315672,
+   "docxBytes": 258097,
+   "at": "2026-12-13T15:26:56.346Z"
+  }
+ }
+}

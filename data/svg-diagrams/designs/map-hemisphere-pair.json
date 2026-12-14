@@ -1,0 +1,31 @@
+{
+ "id": "map-hemisphere-pair",
+ "title": "Map · opposing hemispheres with keyed observations",
+ "description": "A pair of opposing globes covers the world. Locate each measured site by its numbered pin, then read its reported amount in the key.",
+ "usageNote": "Use for dispersed sites on multiple continents.",
+ "categories": [
+  "map"
+ ],
+ "width": 564,
+ "height": 527,
+ "bytes": 260700,
+ "sha256": "d1f08efb4ac96ab123f32bbbc97ddcfafea3a5ba4ccf21e4b8e940217bd913fc",
+ "thumbWidth": 1200,
+ "thumbHeight": 1121,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:28:59.704Z",
+  "summary": "Subtitle reworded to begin with Example and greys moved to the zinc ramp; no colour or layout defects found.",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 293746,
+   "docxBytes": 245212,
+   "at": "2026-12-13T13:27:44.277Z"
+  }
+ }
+}

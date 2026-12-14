@@ -1,0 +1,32 @@
+{
+ "id": "process-queue-order-wait-braid",
+ "title": "Queue order · paired schedules · waiting-time braid",
+ "description": "Matched run ribbons connect every job across first-in order and shortest-run-first order. The shared clock exposes exactly who waits longer and how average waiting changes.",
+ "usageNote": "Use for a small complete batch of work ready at the same time on one uninterrupted resource.",
+ "categories": [
+  "process",
+  "comparison"
+ ],
+ "width": 768,
+ "height": 727,
+ "bytes": 61456,
+ "sha256": "fd1aba82aee8d49a3308bdb8fbcf3900adc454a0b3c26d063d90e7ef9014562f",
+ "thumbWidth": 1200,
+ "thumbHeight": 1136,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:26:33.791Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, applied the zinc neutral ramp, and set Job B table text to its darker slate stroke colour so it stays distinct from Job E.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 320201,
+   "docxBytes": 253272,
+   "at": "2026-12-13T21:25:54.794Z"
+  }
+ }
+}

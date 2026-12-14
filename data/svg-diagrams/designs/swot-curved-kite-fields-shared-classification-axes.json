@@ -1,0 +1,32 @@
+{
+ "id": "swot-curved-kite-fields-shared-classification-axes",
+ "title": "SWOT · curved kite fields · shared classification axes",
+ "description": "Four shallow curved fields meet along one classification cross. Upright headings and points stay on their own top faces; shared column headings identify helpful/harmful factors and shared row headings identify internal/external factors. Equal depth carries no numeric meaning.",
+ "usageNote": "A compact SWOT for a programme, product launch or personal development. The four fixed classifications remain visible without a detached hub or four separate cards. Field area does not encode priority or likelihood.",
+ "categories": [
+  "swot",
+  "framework"
+ ],
+ "width": 744,
+ "height": 512,
+ "bytes": 131587,
+ "sha256": "39033de004dbe2b39de5df519b7a9b0f05aa35373ccfac8bd7b893755e520a6b",
+ "thumbWidth": 1200,
+ "thumbHeight": 826,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:28:08.182Z",
+  "summary": "Moved neutral greys onto the zinc ramp and widened the embedded font; existing copy and pastel quadrant tints already read cleanly.",
+  "changes": {
+   "textLines": 0,
+   "colors": 3
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 221689,
+   "docxBytes": 167260,
+   "at": "2026-12-13T22:27:50.074Z"
+  }
+ }
+}

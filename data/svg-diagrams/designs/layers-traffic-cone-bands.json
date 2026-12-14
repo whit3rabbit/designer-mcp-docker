@@ -1,0 +1,32 @@
+{
+ "id": "layers-traffic-cone-bands",
+ "title": "Layers · 3D banded traffic cone on a beveled square plinth · alternating colored and reflective bands with centered icon badges · alternating side callouts",
+ "description": "An upright 3D traffic cone drawn as a tapered conical frustum with a rounded top collar and beveled perspective square plinth base, divided into three to six curved horizontal bands that alternate rich palette hues with subtly tinted reflective collars. Each band carries a centered circular icon badge inside its curved seams and connects from a marker on the cone flank to its title and description, alternating left and right from top to bottom.",
+ "usageNote": "Use for three to six ordered layers, safeguards, priority tiers, or readiness checkpoints read from top to bottom—such as incident response safeguards, production launch readiness, safety compliance checks, risk mitigation layers, or quality assurance gates. Band heights and the cone's taper are schematic and carry no quantitative size. Not for proportional funnels, numeric comparisons, cycles, branching flows, or dated timelines.",
+ "categories": [
+  "layers",
+  "list"
+ ],
+ "width": 888,
+ "height": 545,
+ "bytes": 72372,
+ "sha256": "d52dbc7b7a9cae0dfdaf6c667cf83d298d68855acd4a2dd627de3e108030843f",
+ "thumbWidth": 1200,
+ "thumbHeight": 736,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:42:26.798Z",
+  "summary": "Rewrapped four callout bodies to drop orphaned last lines (plus a send-updates grammar fix), moved the near-miss blue title to accent #1e40af, and lifted the Synthetic probes title to zinc #71717a for contrast.",
+  "changes": {
+   "textLines": 11,
+   "colors": 12
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 438361,
+   "docxBytes": 371198,
+   "at": "2026-12-13T14:39:42.728Z"
+  }
+ }
+}

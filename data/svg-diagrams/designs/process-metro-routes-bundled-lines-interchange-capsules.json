@@ -1,0 +1,33 @@
+{
+ "id": "process-metro-routes-bundled-lines-interchange-capsules",
+ "title": "Process · metro map · named routes left to right · bundled shared runs · interchange capsules",
+ "description": "Two to four colored routes run left to right through their ordered stations on octilinear lines. Stations shared by several routes become one interchange capsule where the routes meet and run side by side before parting with 45° bends; stations on one route are ring markers. Station names sit above or below their marks, clear of every line, under a key of route names.",
+ "usageNote": "Use when several paths share some steps and not others, and the reader needs to see where they meet and where each goes its own way: learning or career paths sharing core modules, onboarding tracks by role, product workstreams converging on shared milestones, customer journeys by segment sharing touchpoints. Order only: no dates, durations or distances. Not for a single path, for paths that share nothing, or for networks whose routes visit shared stations in conflicting orders.",
+ "categories": [
+  "process",
+  "roadmap",
+  "journey"
+ ],
+ "width": 935,
+ "height": 366,
+ "bytes": 57591,
+ "sha256": "778319312a727d30f2e98fd596f7e02a08b9a6a2814800ac8ff39d548afcc68d",
+ "thumbWidth": 1200,
+ "thumbHeight": 470,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:13:12.234Z",
+  "summary": "Moved slate greys onto the zinc ramp and widened the embedded Inter font; wording, route colours, and layout needed no changes.",
+  "changes": {
+   "textLines": 0,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 180633,
+   "docxBytes": 127335,
+   "at": "2026-12-13T21:11:47.955Z"
+  }
+ }
+}

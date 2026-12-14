@@ -1,0 +1,32 @@
+{
+ "id": "chart-survival-step-curves-at-risk-table",
+ "title": "Chart · Kaplan-Meier survival step curves · step confidence bands · censoring ticks · median drop lines · at-risk table on the shared time axis",
+ "description": "Two to four groups each drawn as an exact product-limit step curve on a 0–100% survival axis over a shared linear time axis, derived from supplied event and censoring counts. Each curve carries its own quiet step-shaped 95% confidence band, a vertical tick wherever members leave observation without an event, and, where it first reaches 50%, a ring on a dashed 50% reference line with a drop line and median chip at the time axis. Curve ends carry the group name and final derived survival. Under the axis, an at-risk table aligns one derived count per supplied checkpoint time beneath its tick, one keyed row per group.",
+ "usageNote": "Suits time-to-event comparisons between groups that started together: subscription or customer retention by plan, employee tenure by hiring channel, equipment time to first failure by supplier, patient or program survival by arm, loan time to default by cohort. Needs each group's starting count and, per observation time, the members with the event and the members censored, so every member is accounted for. The band is a derived 95% Greenwood confidence interval. Not for supplied survival percentages without counts, continuous metrics over time, or groups that did not start at time zero; use a line chart or a cohort heatmap for those.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 794,
+ "height": 573,
+ "bytes": 70739,
+ "sha256": "abd03e2152966c97f7b1ccfaa69a91aeaf430f8948053f5880755e19f0b51f83",
+ "thumbWidth": 1200,
+ "thumbHeight": 866,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:27:59.725Z",
+  "summary": "Reworded the subtitle to plain Example phrasing, aligned the blue median chip and label onto the accent blue palette, and moved greys onto zinc.",
+  "changes": {
+   "textLines": 1,
+   "colors": 11
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 210007,
+   "docxBytes": 144542,
+   "at": "2026-12-13T22:26:43.434Z"
+  }
+ }
+}

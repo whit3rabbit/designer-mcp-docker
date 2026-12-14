@@ -1,0 +1,31 @@
+{
+ "id": "matrix-movement-arrows-current-target-positions",
+ "title": "Movement matrix · supplied split axes · four named quadrants · current-to-destination arrows · quadrant move ledger",
+ "description": "Three to ten entries on two numeric axes split by supplied thresholds into four named quadrants, each a hollow marker at its current position with an optional arrow to a solid marker at its destination, labeled at the destination, with a key and a ledger of each entry's quadrant move. Numbered plotted keys match the complete entry names in the adjacent movement ledger.",
+ "usageNote": "Plans and observed shifts where entries move between positions: a portfolio repositioning plan by customer value and profitability, a capability shift by maturity and importance, accounts migrating by spend and engagement, markets moving by attractiveness and strength. Not for a single snapshot without movement (use a numeric quadrant matrix or scatter), for sized entries (use a bubble matrix) or for categorical positions.",
+ "categories": [
+  "matrix"
+ ],
+ "width": 884,
+ "height": 597,
+ "bytes": 61178,
+ "sha256": "40b59073ec36146db07778b0717baf743eda06fb87c6313795416f6726366a7d",
+ "thumbWidth": 1200,
+ "thumbHeight": 811,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:48:43.131Z",
+  "summary": "Subtitle now leads with Example; the two low-contrast quadrant labels were darkened to #52525b; greys moved to zinc.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 288761,
+   "docxBytes": 219160,
+   "at": "2026-12-13T13:46:47.210Z"
+  }
+ }
+}

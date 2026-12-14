@@ -1,0 +1,32 @@
+{
+ "id": "pyramid-stacked-prism-castle",
+ "title": "Pyramid · stacked 3D triangular prism castle · open voids · linked callouts",
+ "description": "Three or six projected 3D triangular prisms stacked in a Sierpinski-style modular pyramid with crisp open triangular voids between rows, shaded left beveled side faces carrying step indices, lit front triangle faces carrying icons, and balanced left/right linked callout cards.",
+ "usageNote": "Use for a three- or six-part modular hierarchy, capability pyramid, or operating model where foundational base blocks support middle pillars and a single top apex. Not for linear timelines, branching flows, or quantitative charts.",
+ "categories": [
+  "pyramid",
+  "framework"
+ ],
+ "width": 916,
+ "height": 467,
+ "bytes": 61835,
+ "sha256": "7e2e4662eb51d9b8d2e9792e2b36b9da7c613f390d8bc1c2a43cafd0dff63a09",
+ "thumbWidth": 1200,
+ "thumbHeight": 612,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:22:48.333Z",
+  "summary": "Updated subtitle to start with Example, balanced card 04 line wrap, and darkened bottom-tier card headers and side-face stop to fix all 6 contrast issues.",
+  "changes": {
+   "textLines": 3,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 366461,
+   "docxBytes": 303919,
+   "at": "2026-12-13T22:21:17.684Z"
+  }
+ }
+}

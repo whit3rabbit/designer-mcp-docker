@@ -1,0 +1,32 @@
+{
+ "id": "list-key-shaft-segments",
+ "title": "List · flat key seen front-on · goal in the round bow · numbered icon segments along the blade, each ending in a tooth · labels alternating above and below on leaders",
+ "description": "A large horizontal key with a visible edge thickness: a round metal bow pierced by a keyring hole holds the goal, a shouldered neck leads into a blade cut into equal colored segments, each segment carrying an icon badge and its number and ending in a tooth, and a chamfered metal tip closes the blade. Each segment's title and description sit on a leader, alternating above and below the blade.",
+ "usageNote": "Use for three to six ordered factors behind one goal: keys to success, critical success factors for a launch or a hire, the conditions that unlock a funding round, the essentials of a safety or onboarding programme. Read from the bow to the tip; equal segments imply no weight, size or duration. Not for quantities, rankings by value, long titles, hierarchies or cycles.",
+ "categories": [
+  "list",
+  "process"
+ ],
+ "width": 986,
+ "height": 399,
+ "bytes": 58662,
+ "sha256": "8b5b0c98621def71cf22c9e9ecd5435eb7ab5b7a78d42bcbb57619f980bbfbd9",
+ "thumbWidth": 1200,
+ "thumbHeight": 486,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:57:52.243Z",
+  "summary": "Darkened segment 02 face gradient and Launch metrics label to pass contrast, moved all greys to the zinc ramp, and reworded the sales enablement note to read objection guide ready a week ahead.",
+  "changes": {
+   "textLines": 1,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 305724,
+   "docxBytes": 249216,
+   "at": "2026-12-13T15:56:12.703Z"
+  }
+ }
+}

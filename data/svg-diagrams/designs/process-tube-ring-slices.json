@@ -1,0 +1,31 @@
+{
+ "id": "process-tube-ring-slices",
+ "title": "Process · projected hollow tube ring slices · alternating top/bottom callouts",
+ "description": "Three to six projected 3D hollow cylindrical tube slices aligned in a horizontal overlapping chain, each with a shaded left cut-section face carrying an alternating top/bottom step index, a recessed inner bore, a lit outer cylindrical barrel holding an icon, and linked alternating above/below callout cards.",
+ "usageNote": "Use for a three-to-six step sequential process, pipeline, methodology, or lifecycle where stages form a continuous linear chain. Not for branching workflows, parallel tracks, or quantitative charts.",
+ "categories": [
+  "process"
+ ],
+ "width": 878,
+ "height": 515,
+ "bytes": 67134,
+ "sha256": "21ad840ee4f02f870f7b1f3f01e5bf3fe4b745465e27c829e2928ab23d5b15ef",
+ "thumbWidth": 1200,
+ "thumbHeight": 704,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:39:57.242Z",
+  "summary": "Subtitle now leads with Example instead of Illustrative and says market research to match stage 01; the low-contrast 01. Market research heading was darkened to #5c6d94, and greys moved onto the zinc ramp.",
+  "changes": {
+   "textLines": 1,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 380050,
+   "docxBytes": 310772,
+   "at": "2026-12-13T21:39:12.937Z"
+  }
+ }
+}

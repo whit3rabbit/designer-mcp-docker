@@ -16,6 +16,8 @@ follow it:
 | PDF creation, forms, merging, OCR | [pdf/SKILL.md](pdf/SKILL.md) |
 | Reading PDFs from disk | [pdf-reading/SKILL.md](pdf-reading/SKILL.md) |
 
+When a document needs a *diagram* (a process, a timeline, a layered architecture, a comparison grid), pick one with the `design_diagram` MCP tool. Then follow [references/diagrams.md](references/diagrams.md): it covers fetching the SVG, rewording its example labels, rasterising, and placing it in each format.
+
 ## Authority
 
 The sub-skills supply file mechanics and the render-and-inspect QA loop. They

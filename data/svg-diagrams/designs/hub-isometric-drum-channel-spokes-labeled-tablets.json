@@ -1,0 +1,31 @@
+{
+ "id": "hub-isometric-drum-channel-spokes-labeled-tablets",
+ "title": "Hub · isometric central drum · floor-channel spokes · labeled satellite tablets",
+ "description": "One plinth seen corner-on carries a central drum with the hub's title and description on its round front and an optional icon on its roof; four to eight low tablets stand in two columns either side, each joined to the drum by its own channel cut into the plinth and carrying its title, optional icon and one-line role on its front face.",
+ "usageNote": "For a core platform, team or offer and the four to eight parts that each depend on it directly, such as the services on a shared data platform, the departments around a customer team, the channels fed by one campaign, or the partners around a core product. Each satellite states its own role toward the hub. Tablet positions and channel lengths are schematic: they show direct association, not sequence, rank or quantity. Not for links between satellites, more than eight parts or long descriptions.",
+ "categories": [
+  "hub-and-spoke"
+ ],
+ "width": 816,
+ "height": 458,
+ "bytes": 120465,
+ "sha256": "31955a21da7a3e8d0b3b7986c717d3a488477bd77a41ca1bb203f8d95ee9f528",
+ "thumbWidth": 1200,
+ "thumbHeight": 674,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:51:22.893Z",
+  "summary": "Rebalanced three role/description wraps (Sales, Finance, drum description) so no line ends in a lone word; colours left to the automatic zinc grey move, audit already clean.",
+  "changes": {
+   "textLines": 7,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 332861,
+   "docxBytes": 272855,
+   "at": "2026-12-13T13:50:09.975Z"
+  }
+ }
+}

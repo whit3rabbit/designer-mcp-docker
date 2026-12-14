@@ -1,0 +1,32 @@
+{
+ "id": "layers-iceberg-visible-hidden",
+ "title": "Iceberg · visible tip and hidden layers",
+ "description": "Show 3–6 ordered layers of an iceberg: the first visible layer above a waterline and the remaining hidden layers below it. Each distinct label is up to 28 characters with independently optional specific description up to 80. Preserve the supplied order and whether hidden layers are proposed or established. Areas are schematic, not numeric quantities.",
+ "usageNote": "Show 3–6 ordered layers of an iceberg: the first visible layer above a waterline and the remaining hidden layers below it. Each distinct label is up to 28 characters with independently optional specific description up to 80. Preserve the supplied order and whether hidden layers are proposed or established. Areas are schematic, not numeric quantities.",
+ "categories": [
+  "layers",
+  "framework"
+ ],
+ "width": 619,
+ "height": 515,
+ "bytes": 52079,
+ "sha256": "f5aa70057b4584a7c995fa3214d8b8d4724973e6e82607f2becad6382bfab698",
+ "thumbWidth": 1200,
+ "thumbHeight": 998,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:55:51.078Z",
+  "summary": "Rewrote the subtitle to open with Example without duplicating the footer note, aligned the first hidden-cause description as a parallel clause, moved greys onto the zinc ramp, and restored zinc-200 fill on the iceberg layers so they stay distinct over the underwater panel.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 167287,
+   "docxBytes": 116855,
+   "at": "2026-12-13T21:54:21.616Z"
+  }
+ }
+}

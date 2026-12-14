@@ -1,0 +1,32 @@
+{
+ "id": "chart-window-slot-parcel-lanes",
+ "title": "Chart · front-on oblique route lanes on one exact clock axis · glass slot per promised window · one solid taped parcel per arrival at its exact time · early, in-window and late tones · derived in-window share per lane",
+ "description": "Three to six projected lane plates, one per route, stacked down the page on one shared hour-gridded clock axis. On each plate a translucent glass box spans the route's promised window exactly, and one small solid parcel with tape stands at each supplied arrival time, tinted early, in window or late against that window; close arrivals step to a back or front row without leaving their time. Beside each lane its name and window, and to its right the derived share and counts of arrivals in the window, with a network total under the axis and a key.",
+ "usageNote": "Use for timed arrivals against a promised window on one same-day clock: parcel or grocery deliveries per route, field-service visits against booked slots, inbound trucks against dock appointments, patient arrivals against clinic slots, shuttle arrivals against scheduled bands. Not for dates across several days, windows that cross midnight, more than eight arrivals per lane, more than three arrivals within sixteen minutes on one lane, or spans longer than twelve hours.",
+ "categories": [
+  "chart",
+  "timeline"
+ ],
+ "width": 926,
+ "height": 527,
+ "bytes": 205609,
+ "sha256": "7ed8bc5bc76aa51c7aa2e5fa16f346d512f73ea43b6c85a520c794c8c4c73d10",
+ "thumbWidth": 1200,
+ "thumbHeight": 683,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:40:36.521Z",
+  "summary": "Reworded the subtitle to open with Example, mapped greys onto the zinc ramp while keeping the lane-plate front bevels distinct at #e4e4e7, and widened the embedded Inter font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 377339,
+   "docxBytes": 303341,
+   "at": "2026-12-13T22:40:12.097Z"
+  }
+ }
+}

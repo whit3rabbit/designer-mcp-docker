@@ -1,0 +1,32 @@
+{
+ "id": "chart-three-stage-aggregate-transfer-node-balance-bands",
+ "title": "Chart · adjacent aggregate transfers · neutral middle totals · separate ribbon bays",
+ "description": "Two independent sets of proportional pairwise transfers meet opposite faces of a neutral intermediate total rail. Complete adjacent ledgers, exact middle conservation and one cohort scale preserve supplied aggregates without constructing individual paths.",
+ "usageNote": "For an explicitly closed conserved cohort classified into two categories at each of three ordered stages, with all eight adjacent pair counts including known zeros: enquiries by origin, route and offer; students by entry track, course and outcome; patients by referral, pathway and setting; or orders by channel, warehouse and carrier. Missing pairs are unsupported, not zero. This shows adjacent aggregates only; no individual end-to-end trajectory, within-stage timing, cause, probability or recommendation is inferred.",
+ "categories": [
+  "chart",
+  "process"
+ ],
+ "width": 812,
+ "height": 499,
+ "bytes": 57835,
+ "sha256": "8b883a5f4814bde31081bf7b36127953f5706474ff3a683bce76b7f83fad4f5b",
+ "thumbWidth": 1200,
+ "thumbHeight": 738,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:37:07.485Z",
+  "summary": "Reworded subtitle from Illustrative to Example, moved greys onto the zinc ramp, and kept the two middle balance bands at zinc-200 (#e4e4e7) so they stay distinct from the Route panel.",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 211007,
+   "docxBytes": 152360,
+   "at": "2026-12-13T22:35:58.631Z"
+  }
+ }
+}

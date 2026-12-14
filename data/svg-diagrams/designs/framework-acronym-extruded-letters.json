@@ -1,0 +1,32 @@
+{
+ "id": "framework-acronym-extruded-letters",
+ "title": "Framework · acronym · each initial a solid extruded letter column · term and description above its letter",
+ "description": "Three to six terms of an acronym framework, each drawn as its initial letter: the letter's real outline from the diagram's font, raised as a solid column with lit top, shaded walls and open counters, standing in one row that spells the acronym. Each term's name and description stand above its own letter.",
+ "usageNote": "Use for frameworks named by an acronym whose letters are the initials of their parts: PESTLE or PESTEL, SWOT read as four terms, AIDA, SMART goals, VRIO, the 4Ps or a team's own values acronym. Equal columns show membership and spelling order only, never weight, rank or sequence. Not for words whose letters are not initials of the parts, quantities, or more than six terms.",
+ "categories": [
+  "framework",
+  "list"
+ ],
+ "width": 1070,
+ "height": 395,
+ "bytes": 206883,
+ "sha256": "eb3c8486db5bef2feb3ef7821e8fb79d4a361f027ceb505d92f027e0466cd2eb",
+ "thumbWidth": 1200,
+ "thumbHeight": 443,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:55:37.411Z",
+  "summary": "Rewrapped the Technological, Legal and Social descriptions to remove orphaned lines and match the noun-phrase form of the sibling columns, and lifted the Legal and Environmental heading colours to contrast-safe grey and teal.",
+  "changes": {
+   "textLines": 8,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 264024,
+   "docxBytes": 205838,
+   "at": "2026-12-13T14:52:55.868Z"
+  }
+ }
+}

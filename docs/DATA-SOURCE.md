@@ -104,7 +104,6 @@ all 52 collection pages: **0 style ids appear in collections that are missing
 from the sitemap.** The sitemap is the complete universe.
 
 ## The non-Refero sources
-
 The other sources are public git repositories and package registries, not
 scraped pages. The robots.txt reasoning above applies only to Refero: a git
 repository has no robots.txt, and its licence is the permission.

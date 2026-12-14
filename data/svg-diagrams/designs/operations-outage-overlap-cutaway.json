@@ -1,0 +1,32 @@
+{
+ "id": "operations-outage-overlap-cutaway",
+ "title": "Service outages · shared clock · overlap cutaway",
+ "description": "Aligned outage intervals feed a stepped profile showing concurrent outages and an exact union of affected time.",
+ "usageNote": "Use for overlapping component outages, regional service disruptions, or downtime across production stations. The combined figure measures time with at least one listed service down.",
+ "categories": [
+  "timeline",
+  "chart"
+ ],
+ "width": 764,
+ "height": 407,
+ "bytes": 53353,
+ "sha256": "3db599af0350f665a5168779a11f318be4870349e7b43defc724324e39fe9b20",
+ "thumbWidth": 1200,
+ "thumbHeight": 639,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:58:51.099Z",
+  "summary": "Changed subtitle from Illustrative to Example, moved greys onto zinc ramp, and aligned the profile stroke blue to #1e40af.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 161427,
+   "docxBytes": 97739,
+   "at": "2026-12-13T22:57:43.044Z"
+  }
+ }
+}

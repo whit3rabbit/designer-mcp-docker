@@ -1,0 +1,32 @@
+{
+ "id": "journey-service-blueprint-linked-visibility-bays",
+ "title": "Journey · service blueprint · linked visibility bays",
+ "description": "A chronological customer-action ribbon sits above paired frontstage and backstage bays. Opposed fitted shoulders and exact vertical support arrows cross a shared line of visibility.",
+ "usageNote": "Appointment services, delivery experiences and student enrolment where each customer action has a supplied visible response and its corresponding hidden enabling activity. This is a compact service blueprint rather than an emotion map or free-form journey grid. No inferred observations, durations or unrelated cross-stage dependencies.",
+ "categories": [
+  "journey",
+  "process"
+ ],
+ "width": 786,
+ "height": 455,
+ "bytes": 57924,
+ "sha256": "02d2e749df35fb5d6f97fc4165d4cbf4f44e41f9514239a3f094de04d1e1c75f",
+ "thumbWidth": 1200,
+ "thumbHeight": 695,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:44:00.437Z",
+  "summary": "Subtitle now opens with Example and drops the padded proposed, and the Line of visibility badge moved from near-miss blue #184099 to accent #1e40af; text otherwise already parallel, though the Behind the scenes wrap keeps its short second line because the label is pinned at its width allowance",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 202321,
+   "docxBytes": 144582,
+   "at": "2026-12-13T15:42:36.994Z"
+  }
+ }
+}

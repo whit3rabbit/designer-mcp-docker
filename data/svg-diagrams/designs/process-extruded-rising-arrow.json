@@ -1,0 +1,31 @@
+{
+ "id": "process-extruded-rising-arrow",
+ "title": "Process · extruded ribbon dipping into a smile and climbing into an arrowhead · one numbered piece per step · icons above · labels below",
+ "description": "One thick ribbon of real material in projected depth: its lit face sweeps back from a smooth front edge that dips into a curve and climbs steeply into an extruded arrowhead, with a front lip showing its thickness. The ribbon is cut into one piece per step, numbered on its face and shaded on a one-hue ramp from faint to deep, each cut showing its end where it faces the viewer. Each step's icon badge sits above its piece and its title and description below.",
+ "usageNote": "Use for three to seven ordered steps that build toward an outcome: customer onboarding journeys, product launch plans, hiring pipelines, transformation programmes, sales cycles. Equal pieces and the dip and climb show order only, never duration, effort or growth figures. Not for cycles, branching processes, dated timelines or quantitative trends.",
+ "categories": [
+  "process"
+ ],
+ "width": 1012,
+ "height": 585,
+ "bytes": 164233,
+ "sha256": "e9fc3b6c961fd2da2cdc36dec41850742203a84326205ee766b57fc04199d457",
+ "thumbWidth": 1200,
+ "thumbHeight": 694,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:08:47.145Z",
+  "summary": "Made step 1 title and description grammatically parallel to sibling steps, rebalanced step 6 line breaks, and widened the embedded font.",
+  "changes": {
+   "textLines": 8,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 385625,
+   "docxBytes": 320430,
+   "at": "2026-12-13T21:07:10.120Z"
+  }
+ }
+}

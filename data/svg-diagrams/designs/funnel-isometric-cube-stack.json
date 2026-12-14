@@ -1,0 +1,31 @@
+{
+ "id": "funnel-isometric-cube-stack",
+ "title": "Funnel · five isometric cubes in a V-stack · face numerals and icons · stepped capsule wings · apex outcome",
+ "description": "Five true isometric cubes lock edge-to-edge in a converging three-tier V-funnel: two outer cubes at the top framing a centered funnel-mouth label, two inner cubes in the middle, and one apex cube at the bottom. Each cube shows three lit isometric faces with a slanted stage numeral (01–05) on the left face and a matching icon on the shaded right face, while stepped capsule wing banners extend outward left and right from each tier in matching face shades to carry each stage's title, optional description, and the converged outcome.",
+ "usageNote": "Use for five-stage qualitative funnels that converge from a broad entry pool to a single outcome across three tiers: a B2B sales funnel, a recruiting pipeline, a product discovery-to-launch funnel, or a content conversion path. Cube size and V-taper are schematic and carry no quantitative scale. Not for measured conversion counts, proportional volumes, cycles, or funnels with fewer or more than five stages.",
+ "categories": [
+  "funnel"
+ ],
+ "width": 994,
+ "height": 577,
+ "bytes": 74158,
+ "sha256": "01f3cb8239cddd62b874628e1661bb30f9fad1067fc8cd5d56c338ee7759bef0",
+ "thumbWidth": 1200,
+ "thumbHeight": 696,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:29:08.016Z",
+  "summary": "Rebalanced the Contract close description to remove the orphaned word execution, moved the apex cube near-miss accent blue 245cd6 to the table step 1d4ed8, and let apply move the greys onto zinc; audit was and stays clean.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 367416,
+   "docxBytes": 303976,
+   "at": "2026-12-13T14:26:48.654Z"
+  }
+ }
+}

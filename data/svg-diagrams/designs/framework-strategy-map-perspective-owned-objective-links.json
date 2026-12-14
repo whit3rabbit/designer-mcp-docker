@@ -1,0 +1,31 @@
+{
+ "id": "framework-strategy-map-perspective-owned-objective-links",
+ "title": "Framework · strategy map · perspective-owned objective links",
+ "description": "Four continuous perspective fields hold exact keyed objectives. Explicit upward influence hypotheses fork and join between learning and growth, internal processes, customers and financial objectives, with upright measured text and shared routed corridors.",
+ "usageNote": "For a selective proposed strategy map using the standard four business perspectives and explicitly supplied adjacent-perspective influence hypotheses. Empty perspectives and unlinked objectives remain visible. Not a complete balanced scorecard, a chronological work plan, measured causal proof, a numeric target dashboard or inferred links between independent goal lists.",
+ "categories": [
+  "framework"
+ ],
+ "width": 848,
+ "height": 455,
+ "bytes": 53315,
+ "sha256": "1abafeccb7887ad6f4bdde617a021bb119b8e4b1cccbcc10afa0a98725a5c075",
+ "thumbWidth": 1200,
+ "thumbHeight": 644,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:26:40.401Z",
+  "summary": "Tightened the heading and rewrote the subtitle in plain Example phrasing while moving all slate neutrals onto the zinc ramp.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 185044,
+   "docxBytes": 130015,
+   "at": "2026-12-13T21:26:03.914Z"
+  }
+ }
+}

@@ -22,6 +22,7 @@ license: Apache-2.0. LICENSE.txt has complete terms. Rewritten to be agent/harne
 | **Bulk data** in or out | `pandas` (`read_excel`, `to_excel`) |
 | **Quick look** at a sheet | `markitdown file.xlsx` — `## SheetName` per sheet; reads `.xlsm` too. No cell coordinates, so don't plan edits from it |
 | **Read** a model (formulas *and* values) | two `load_workbook` passes — see gotchas |
+| **Put a diagram on a sheet** (pick a reviewed SVG, rasterise, place it) | [../references/diagrams.md](../references/diagrams.md) |
 
 > Check availability before relying on a library: write the script and import directly, and only `pip install` what fails to import (or the `markitdown` command, if it's missing). Don't assume any of it is or isn't installed.
 

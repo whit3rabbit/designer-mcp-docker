@@ -1,0 +1,32 @@
+{
+ "id": "plan-equipment-service-zones",
+ "title": "Equipment layout · service-face clearance · obstruction cutouts",
+ "description": "Each machine's required service envelope extends from its stated face. The floor plan shows exactly where that envelope intrudes into a body, obstacle, or wall.",
+ "usageNote": "Use for a supplied rectangular room or workbay layout to review access to equipment fronts, cabinets, or fixtures.",
+ "categories": [
+  "anatomy",
+  "comparison"
+ ],
+ "width": 796,
+ "height": 637,
+ "bytes": 58978,
+ "sha256": "496eb232182590c289ca12c6ddaa2c5a25630dc284e200c507ea314fa00a120c",
+ "thumbWidth": 1200,
+ "thumbHeight": 960,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:38:32.987Z",
+  "summary": "Marked the subtitle as example data, removed a repeated word in the room line, moved the near-miss accent badge blue to #1e40af, and darkened the low-contrast teal legend letter C to #007f9f; greys moved to zinc automatically and the audit is clean.",
+  "changes": {
+   "textLines": 2,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 261872,
+   "docxBytes": 189363,
+   "at": "2026-12-13T15:34:49.730Z"
+  }
+ }
+}

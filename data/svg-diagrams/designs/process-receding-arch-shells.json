@@ -1,0 +1,31 @@
+{
+ "id": "process-receding-arch-shells",
+ "title": "Process · isometric arch shells receding along an arrow path · numbered front faces · optional duration-scaled depth · labels alternating below and above",
+ "description": "Three to six half-annulus arch shells with real thickness stand one behind another astride a projected path that recedes up and to the right and ends in an arrow solid. Each arch shows its numbered front face, its lit outer roof and, through the opening, its shaded inner wall, and casts its shadow on the path behind it. Arch depth along the path is drawn to scale from supplied durations, or equal when none are given. Stage titles and descriptions sit alternately below and above the path with leaders to their arch, and an optional goal sits at the arrow's tip.",
+ "usageNote": "Use for three to six sequential stages toward one goal: a product rollout, programme or migration phases, a customer adoption journey, a hiring or onboarding path. Supplied durations set each arch's depth on one shared scale; without them arch depths are equal and schematic. Not for cycles, branching processes, parallel tracks or more than six stages.",
+ "categories": [
+  "process"
+ ],
+ "width": 1140,
+ "height": 784,
+ "bytes": 184902,
+ "sha256": "762b9318777d417e5eed46996157171216a60c26fbd1895ddf8181e82c5f581c",
+ "thumbWidth": 1200,
+ "thumbHeight": 825,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:26:25.277Z",
+  "summary": "Rewrapped six multi-line labels to remove single-word orphans and awkward breaks, and shifted dark blue pill text from #184099 to #1e40af with greys mapped to zinc.",
+  "changes": {
+   "textLines": 15,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 425148,
+   "docxBytes": 356969,
+   "at": "2026-12-13T21:25:21.422Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "pyramid-wrapped-cone-petals",
+ "title": "Pyramid · wrapped origami cone · alternating petal layers · flanking callouts",
+ "description": "Five-level schematic pyramid formed by overlapping origami-wrapped conical ribbon layers alternating left and right from apex to rounded base, with shaded back-collar turns, clipped inter-layer cast shadows, conical specular sheen, centered face icons, ring-anchored flanking callouts, and a Schematic shape disclosure.",
+ "usageNote": "Suits five-level hierarchies, strategic priorities, maturity stacks, or layered frameworks ordered from apex to base where each tier wraps around and supports the layers above it. Taper and wrap areas are schematic. Not for proportional area charts or branching trees.",
+ "categories": [
+  "pyramid",
+  "layers"
+ ],
+ "width": 896,
+ "height": 507,
+ "bytes": 60475,
+ "sha256": "be6dd0080f22781677beea3b4ca2dce34dbdd4f4ba2bdce52591f80127dfb9dc",
+ "thumbWidth": 1200,
+ "thumbHeight": 679,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:53:03.219Z",
+  "summary": "Dropped the illustrative hedge from the heading, marked the subtitle as an example framework, and rebalanced the five callout paragraphs so no line ends in an orphaned word; greys moved to zinc automatically and the data-encoding blue and teal scale stayed untouched.",
+  "changes": {
+   "textLines": 16,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 366240,
+   "docxBytes": 310093,
+   "at": "2026-12-13T14:51:46.117Z"
+  }
+ }
+}

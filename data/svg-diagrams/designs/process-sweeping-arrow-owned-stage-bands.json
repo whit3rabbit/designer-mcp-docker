@@ -1,0 +1,32 @@
+{
+ "id": "process-sweeping-arrow-owned-stage-bands",
+ "title": "Process · sweeping arrow · owned stage bands",
+ "description": "A broad rising sweep integrates ordered stage bands and directly attached action notes, with one shared forward destination.",
+ "usageNote": "Campaign development; Service launch; Proposal preparation. Schematic sequence, not measured growth, effort or a dated schedule.",
+ "categories": [
+  "process",
+  "roadmap"
+ ],
+ "width": 674,
+ "height": 364,
+ "bytes": 55622,
+ "sha256": "064127735f677c3b7ced5916543340a9d59cb5beabc555da849542ffe60920bf",
+ "thumbWidth": 1200,
+ "thumbHeight": 648,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:38:21.777Z",
+  "summary": "Rewrapped the Propose note cleanly before the conjunction, moved the stage-band tint from #e5ecfd to accent blue #dbeafe, and aligned neutrals onto the zinc ramp.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 135589,
+   "docxBytes": 89619,
+   "at": "2026-12-13T21:37:49.873Z"
+  }
+ }
+}

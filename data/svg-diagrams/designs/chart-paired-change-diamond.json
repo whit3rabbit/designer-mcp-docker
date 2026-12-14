@@ -1,0 +1,32 @@
+{
+ "id": "chart-paired-change-diamond",
+ "title": "Paired comparison · change diamond · aligned difference swarm",
+ "description": "Each matched record plots its pair average and signed change inside a shared before/after domain. A second strip packs the same differences beside it on the same scale.",
+ "usageNote": "Use for matched store results, before/after service times, or paired workshop scores in the same unit. The sketch describes the supplied pairs and makes no attribution claim.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 1064,
+ "height": 435,
+ "bytes": 63852,
+ "sha256": "9c46d4eb649de222a0b4e408e12a4ab6edf8c73316f24c44cc7a6cdb9b267a61",
+ "thumbWidth": 1200,
+ "thumbHeight": 491,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:54:43.747Z",
+  "summary": "Reworded the subtitle to open with Example and match the cycle columns, renamed Record to Branch, moved greys to zinc, and widened the embedded font.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 250403,
+   "docxBytes": 195288,
+   "at": "2026-12-13T21:52:33.467Z"
+  }
+ }
+}

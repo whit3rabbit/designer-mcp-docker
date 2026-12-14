@@ -1,0 +1,32 @@
+{
+ "id": "framework-vault-door-bolts-controls",
+ "title": "Framework · round vault door in its frame · one locking bolt per control around the rim · engaged bolts thrown into their sockets, open sockets left empty",
+ "description": "A thick round vault door with a stepped edge and a spoked handle wheel, set in a square steel frame and seen at an oblique angle. Four to ten locking bolts radiate around the rim, one per named control: an engaged bolt is thrown across the gap into its socket in the frame, a disengaged one stays retracted and leaves its socket empty. Each bolt is labelled outside the frame with a lock or open-lock badge, and a nameplate on the frame gives the derived count of engaged and open bolts.",
+ "usageNote": "Use for the safeguards around one critical asset, each either in place or not: security controls on a crown-jewel system, approvals required before a release, conditions precedent before a deal closes, compliance checks on a regulated process, launch gates on a product. Counts are derived from the supplied states; bolt positions around the rim show order only. Not for scores, partial completion, more than ten controls, or controls spread across several assets.",
+ "categories": [
+  "framework",
+  "stats"
+ ],
+ "width": 842,
+ "height": 585,
+ "bytes": 255563,
+ "sha256": "3f9c7a1b911f83fa353b6f6ee4632e217ec78b427154aad91836c979db1e7c85",
+ "thumbWidth": 1200,
+ "thumbHeight": 834,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:31:44.841Z",
+  "summary": "Moved neutral greys onto the zinc ramp and widened the embedded font; existing copy and colours were already clean and high-contrast.",
+  "changes": {
+   "textLines": 0,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 336551,
+   "docxBytes": 268159,
+   "at": "2026-12-13T21:30:48.499Z"
+  }
+ }
+}

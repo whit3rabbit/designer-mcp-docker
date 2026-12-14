@@ -1,0 +1,32 @@
+{
+ "id": "scorecard-table-rating-dots-total-chips",
+ "title": "Scorecard · candidate rows · rating dots · total score chips",
+ "description": "A measured table of named candidates with optional notes, three to five rating dots per criterion, and optional equal-weight totals. All highest totals share the same filled chip.",
+ "usageNote": "Use for two to eight options, vendors, candidates, or ideas rated on the same two to five criteria with whole-number scores out of three to five. Not for yes-or-no feature comparisons, items with statuses, processes, timelines, or requests that give no ratings.",
+ "categories": [
+  "table",
+  "comparison"
+ ],
+ "width": 690,
+ "height": 442,
+ "bytes": 56776,
+ "sha256": "f5e299b5b562bb3e8301a6dcc7a6ab3dd24bb4cb4db30ed38e5ebcef9497a8b5",
+ "thumbWidth": 1200,
+ "thumbHeight": 769,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:52:41.474Z",
+  "summary": "Normalised the total chips to the standard accent ramp: tint #e5ecfd to #dbeafe and chip text #234fad to #1e40af; wording left as the data already reads clean.",
+  "changes": {
+   "textLines": 0,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 150623,
+   "docxBytes": 99747,
+   "at": "2026-12-13T15:51:34.611Z"
+  }
+ }
+}

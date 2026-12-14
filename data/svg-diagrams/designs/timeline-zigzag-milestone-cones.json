@@ -1,0 +1,32 @@
+{
+ "id": "timeline-zigzag-milestone-cones",
+ "title": "Timeline · zigzag baseline · inverted 3D milestone cones · alternating captions",
+ "description": "Four to six inverted 3D conical milestone pins with machined elliptical top lids, step numerals, conical specular shading, and face icons standing on alternating high and low anchor sockets along a bold zigzag baseline, with pocket-nested alternating captions and optional value-proportional cone heights.",
+ "usageNote": "Suits sequential roadmaps, launch plans, and 4–6 milestone timelines where alternating rhythm keeps each stage visually distinct, such as product launches, quarterly rollouts, project phases, or growth milestones. Supports optional numeric values to scale cone heights proportionally. Not for branching workflows or dense calendars.",
+ "categories": [
+  "timeline",
+  "process"
+ ],
+ "width": 884,
+ "height": 403,
+ "bytes": 59756,
+ "sha256": "2707e860b660de5182dcb603eed0fcaea745a7243f8fa36abf88e853ab90f5c6",
+ "thumbWidth": 1200,
+ "thumbHeight": 547,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:13:43.619Z",
+  "summary": "Removed illustrative hedge from heading, marked subtitle as an example, balanced the Post-Launch caption lines, and darkened T16 and T7 to #71717a for contrast.",
+  "changes": {
+   "textLines": 4,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 317619,
+   "docxBytes": 261162,
+   "at": "2026-12-13T22:11:45.153Z"
+  }
+ }
+}

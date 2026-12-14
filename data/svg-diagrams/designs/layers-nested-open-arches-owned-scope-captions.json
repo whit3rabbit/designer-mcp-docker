@@ -1,0 +1,32 @@
+{
+ "id": "layers-nested-open-arches-owned-scope-captions",
+ "title": "Layers · nested open arches · owned scope captions",
+ "description": "Three open arches nest around each other, with every added scope named inside its crown.",
+ "usageNote": "Cumulative support packages, learning stages or service coverage. Supply inner to outer; every outer scope includes the earlier scopes.",
+ "categories": [
+  "layers",
+  "pricing"
+ ],
+ "width": 736,
+ "height": 547,
+ "bytes": 205071,
+ "sha256": "7504ecefbe54a01a7ae597f7d4b34996ad7ff1f0500a693b1895da1850469bba",
+ "thumbWidth": 1200,
+ "thumbHeight": 892,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:15:04.082Z",
+  "summary": "Reworded the subtitle to state the inclusion rule plainly and recast the three crown captions as parallel noun phrases naming each tier scope; no colour plan beyond the automatic zinc move of the greys.",
+  "changes": {
+   "textLines": 3,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 252153,
+   "docxBytes": 194097,
+   "at": "2026-12-13T14:12:45.695Z"
+  }
+ }
+}

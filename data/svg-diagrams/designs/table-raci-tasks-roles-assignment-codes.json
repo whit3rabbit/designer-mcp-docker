@@ -1,0 +1,32 @@
+{
+ "id": "table-raci-tasks-roles-assignment-codes",
+ "title": "RACI matrix · task rows by role columns · coded assignment marks · per-role totals",
+ "description": "A responsibility matrix of two to twelve tasks, optionally in consecutive groups, against three to eight role columns headed by icons or initials. Each cell carries one code mark: solid accountable, solid inside an accent ring for responsible and accountable, tinted responsible, neutral consulted, an outlined letter for informed and a dash for not involved. Per-role accountable and responsible totals and a letter key close the card.",
+ "usageNote": "Use to show who does, owns, advises on and hears about each piece of work: product or campaign launches, process ownership, governance and approvals, onboarding plans, procurement or incident response. Every task has exactly one accountable role. Not for task schedules or dependencies, reporting lines, or rating options against criteria.",
+ "categories": [
+  "table",
+  "matrix"
+ ],
+ "width": 838,
+ "height": 798,
+ "bytes": 80384,
+ "sha256": "2359f0ab1d69466cc8c5d2f82ab02b62edd767db8ab42a623518eb10df9e555b",
+ "thumbWidth": 1200,
+ "thumbHeight": 1143,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:33:57.071Z",
+  "summary": "Subtitle now marked as example data and the Informed legend line reads as an active verb phrase like its siblings; all greys moved onto the zinc ramp automatically, no other colour changes needed.",
+  "changes": {
+   "textLines": 2,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 409469,
+   "docxBytes": 331990,
+   "at": "2026-12-13T14:31:21.561Z"
+  }
+ }
+}

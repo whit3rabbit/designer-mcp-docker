@@ -1,0 +1,31 @@
+{
+ "id": "layers-isometric-nested-hexagonal-terraces-direct-labels",
+ "title": "Layers · isometric nested hexagonal terraces · direct labels",
+ "description": "Three to four touching hexagonal solids form one nested terraced mass. Each outer terrace surrounds the inner layers, and every upright front face owns a directly readable title and description.",
+ "usageNote": "Protection layers, a product core with its surrounding platform, or organizational spheres of involvement. A dimensional containment alternative to concentric rings, distinct from a supporting slab stack or floating dependency plates. Schematic sizes, without quantitative shares or implied dependency direction.",
+ "categories": [
+  "layers"
+ ],
+ "width": 576,
+ "height": 561,
+ "bytes": 61135,
+ "sha256": "039f5fa524e15a2bd50773b50baa167251437836d9d20f69c8c8f9cfabc2085d",
+ "thumbWidth": 1200,
+ "thumbHeight": 1169,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:04:44.773Z",
+  "summary": "Subtitle rephrased from Illustrative nested scopes to Example of nested protection layers; greys moved to the zinc ramp; no colour or layout defects found.",
+  "changes": {
+   "textLines": 1,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 172371,
+   "docxBytes": 115963,
+   "at": "2026-12-13T14:00:50.941Z"
+  }
+ }
+}

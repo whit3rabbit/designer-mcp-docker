@@ -1,0 +1,32 @@
+{
+ "id": "hub-connected-lobes-branch-fields",
+ "title": "Hub · connected lobes · branch-owned fields",
+ "description": "Direct branch membership is expressed by continuous core-to-lobe interfaces with branch content integrated in each lobe.",
+ "usageNote": "For shared service offerings, campaign programs or community support. Every lobe belongs directly to the same core; interfaces do not imply flow, priority or measured contribution.",
+ "categories": [
+  "hub-and-spoke",
+  "framework"
+ ],
+ "width": 640,
+ "height": 716,
+ "bytes": 50065,
+ "sha256": "9506f1cf99f5e937faba03d55f783d4c09a85db5805078a2976254b89d033090",
+ "thumbWidth": 1200,
+ "thumbHeight": 1342,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:35:12.477Z",
+  "summary": "Tightened the heading to a single line, balanced the left and right lobe descriptions to remove orphaned words, and moved neutral greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 8,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 209406,
+   "docxBytes": 158433,
+   "at": "2026-12-13T21:34:05.231Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "process-folded-arch-wave-arrows",
+ "title": "Process · folded 3D sine-wave ribbon arrows · crest labels · endpoint cards",
+ "description": "Four to five 3D-folded arched ribbon arrows alternating up and down in a continuous sine wave—each arch rises as a lit front curved strip carrying its step index, folds over its rounded crest into a shaded receding back-strip ending in a pointed arrowhead with an icon that hands off into the next inverted arch, paired with crest/trough titles and left/right endpoint cards.",
+ "usageNote": "Suits 4–5 stage iterative workflows, alternating feedback processes, or rhythmic end-to-end pipelines framed by a starting input and final outcome, such as experimentation loops, design-build-test cycles, customer journeys, or supply-chain handoffs. Not for branching workflows or quantitative charts.",
+ "categories": [
+  "process",
+  "timeline"
+ ],
+ "width": 1016,
+ "height": 443,
+ "bytes": 58466,
+ "sha256": "b6a4eba0f97c22087478f62edc8af19d61b14f9e877d30236dc5c294fcb52581",
+ "thumbWidth": 1200,
+ "thumbHeight": 523,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:25:14.465Z",
+  "summary": "Darkened the upper gradient stop of the second folded-arch front strip (#71717a to #5c6a7e) so white label 02 clears 4.5:1 contrast (4.95:1) while preserving the slate arch shading and existing text edits.",
+  "changes": {
+   "textLines": 2,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 279891,
+   "docxBytes": 223943,
+   "at": "2026-12-13T23:24:46.865Z"
+  }
+ }
+}

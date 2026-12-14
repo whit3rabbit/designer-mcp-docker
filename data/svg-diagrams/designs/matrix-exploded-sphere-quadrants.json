@@ -1,0 +1,32 @@
+{
+ "id": "matrix-exploded-sphere-quadrants",
+ "title": "Matrix · exploded 3D sphere quadrants · sliced inner faces · corner cards",
+ "description": "An exploded four-quadrant 3D spherical dome matrix separated by a crisp central cross-gap, where each quarter-sphere wedge renders a radial-shaded convex outer dome carrying an icon and short label alongside two mitered, deeply shaded inner cut-plane faces, paired with four rim-linked corner detail cards.",
+ "usageNote": "Suits four-pillar frameworks, 2x2 capability matrices, strategic models, or balanced four-part systems where four distinct dimensions compose one unified whole, such as platform pillars, balanced scorecards, growth levers, or organizational capabilities. Fixed at four quadrants; not for quantitative scatter plots or sequential timelines.",
+ "categories": [
+  "matrix",
+  "framework"
+ ],
+ "width": 824,
+ "height": 443,
+ "bytes": 59595,
+ "sha256": "8708f3c8e8604cbb7c2ac34e95da0a6d56f0287e14b408208a187f72d0d23674",
+ "thumbWidth": 1200,
+ "thumbHeight": 645,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:06:12.576Z",
+  "summary": "Dropped the illustrative hedge from the heading, marked the subtitle as example data, rebalanced the velocity card rewrap, moved card 01 title and pill to accent blue #1e40af, and darkened the Velocity and Reliability dome gradients so their white labels meet contrast; greys moved to zinc automatically",
+  "changes": {
+   "textLines": 4,
+   "colors": 11
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 339890,
+   "docxBytes": 289289,
+   "at": "2026-12-13T22:05:31.562Z"
+  }
+ }
+}

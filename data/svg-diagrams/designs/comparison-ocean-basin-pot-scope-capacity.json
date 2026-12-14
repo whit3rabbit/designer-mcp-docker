@@ -1,0 +1,32 @@
+{
+ "id": "comparison-ocean-basin-pot-scope-capacity",
+ "title": "Comparison · wide shallow basin holding the whole scope · small pot on a burner holding one period's capacity · one volume scale · nested part rings in the basin · front quarter cut away",
+ "description": "A wide, shallow projected basin whose water volume is the supplied total, and beside it a small pot on a gas burner whose water volume is the capacity of one period, both drawn to one volume scale. The front quarter of both vessels is cut away to show the water's depth. Optional parts of the total sit in the basin as nested rings from its centre outwards, each ring's water as much as its part, with leaders to their names and amounts. Under the vessels, the total and the capacity are named with their derived ratio and the number of periods the total takes at that capacity.",
+ "usageNote": "Use to show that a scope is far larger than what can be delivered in one period, and how it can be cut into phases: data sources against a team's quarterly throughput, every market against one launch wave, a full migration against a sprint, a programme's backlog against annual budget. The total and capacity share one unit and the capacity is held constant. Not for capacities that change over time, for comparing several capacities, or for parts that do not belong to one total.",
+ "categories": [
+  "comparison",
+  "chart"
+ ],
+ "width": 728,
+ "height": 487,
+ "bytes": 230249,
+ "sha256": "1033a583d65f09e989b0ed4d562abe0727e5cffdc27a6e8cef2e3b976e72633c",
+ "thumbWidth": 1200,
+ "thumbHeight": 803,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:43:51.752Z",
+  "summary": "Balanced the two-line heading to remove the orphaned word, aligned the callout blue from #184099 to #1e40af alongside zinc grey normalization, and nudged the Operations ring marker along its ring so the Customer and sales leader line no longer crosses it.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 324282,
+   "docxBytes": 271544,
+   "at": "2026-12-13T22:42:38.422Z"
+  }
+ }
+}

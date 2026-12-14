@@ -1,0 +1,32 @@
+{
+ "id": "pricing-rows-right-price-feature-pills",
+ "title": "Pricing · stacked rows · right price · feature pills · optional plan label",
+ "description": "Two to five plan rows with side icon badges, a name and optional audience, feature pills in a shared middle column, optional prices aligned on the right, and an explicitly supplied plan label.",
+ "usageNote": "Use for two to five plans, memberships, or packages with a price (or none), who each is for, and a few short key features, and optionally one recommended plan. Not for feature-by-feature tables, usage rates by volume, processes, or a single product's details.",
+ "categories": [
+  "pricing",
+  "list"
+ ],
+ "width": 670,
+ "height": 547,
+ "bytes": 55094,
+ "sha256": "dc11394c253d29facc30b05da07ef5c9403fc0b5c2d5d72c62dcf1da345b917f",
+ "thumbWidth": 1200,
+ "thumbHeight": 980,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:04:47.491Z",
+  "summary": "Rebalanced the three two-line audience labels to remove orphaned words, moved pill text and tint to the accent family steps #1e40af / #dbeafe, and let apply move the greys to zinc; audit stayed clean.",
+  "changes": {
+   "textLines": 6,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 229672,
+   "docxBytes": 178039,
+   "at": "2026-12-13T14:02:47.310Z"
+  }
+ }
+}

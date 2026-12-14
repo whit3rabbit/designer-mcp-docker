@@ -1,0 +1,31 @@
+{
+ "id": "timeline-history-large-years-grid",
+ "title": "Timeline · history grid · large year numerals · line with markers under the years · text entries",
+ "description": "A dated history in balanced rows of two to four entries, with large year labels above connected markers and measured titles and descriptions below.",
+ "usageNote": "Use for three to eight dated moments in a history where the years matter most, such as a company's founding story, the history of a technology, a brand's heritage, or an organization's anniversaries. Not for undated steps, plans without years, comparisons, hierarchies, or cycles that repeat.",
+ "categories": [
+  "timeline"
+ ],
+ "width": 680,
+ "height": 458,
+ "bytes": 52022,
+ "sha256": "ceac045e8ed6c3c380bd5e5b3aad813a170742876fb2d8fc3c27158e59ed176b",
+ "thumbWidth": 1200,
+ "thumbHeight": 808,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:56:37.423Z",
+  "summary": "Rewrapped the four three-line entry descriptions so no line ends in a single orphaned word (T4, T7, T10, T19); colours were already compliant and unchanged apart from the automatic grey-to-zinc move.",
+  "changes": {
+   "textLines": 11,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 217447,
+   "docxBytes": 164828,
+   "at": "2026-12-13T14:56:04.476Z"
+  }
+ }
+}

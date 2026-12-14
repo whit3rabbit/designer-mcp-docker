@@ -1,0 +1,31 @@
+{
+ "id": "cycle-flywheel-center-hub-labeled-arcs",
+ "title": "Cycle · flywheel · center icon hub · labeled arcs",
+ "description": "Three to five clockwise arc arrows and outside driver cards form a reinforcing loop around an icon and central outcome, with spokes linking the hub to each arc.",
+ "usageNote": "Use for three to five forces that reinforce each other around one outcome, such as a growth, marketplace, content, or community flywheel. Not for one-way processes, timelines, comparisons, hierarchies, funnels, or loops without a central outcome.",
+ "categories": [
+  "cycle"
+ ],
+ "width": 734,
+ "height": 387,
+ "bytes": 51667,
+ "sha256": "07a7bf2e8bb09ca20e1e7d84e80302822a2df19cbe4eab5bc551f360fca36bdf",
+ "thumbWidth": 1200,
+ "thumbHeight": 633,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:39:58.509Z",
+  "summary": "Rewrapped the two card paragraphs that ended in a single orphaned word so all four flywheel cards read in balanced three-line blocks; no colour changes were needed and the automatic zinc grey move was kept.",
+  "changes": {
+   "textLines": 6,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 231723,
+   "docxBytes": 182183,
+   "at": "2026-12-13T13:36:59.634Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "pyramid-spiral-cone-tiers",
+ "title": "Pyramid · upright cone of twisted tiers · lit ledges on tilted joints · numbered faces · alternating side labels",
+ "description": "An upright cone of revolution cut into three to five tiers by tilted joint planes whose tilt turns a little further around the axis at every joint, so the bands wind upward like a twisted spiral to a sharp pointed apex. Each tier is a solid with a round lit side and a lit ledge where the narrower tier above stands on it, and carries its number on its front face. Labels with a title and description sit upright on alternating sides, each joined by a leader from its tier's flank.",
+ "usageNote": "Use for three to five levels that narrow from a broad base to one point, read bottom to top: strategy cascading from mission to quarterly priorities, a focus funnel from all ideas to the one bet, priority levels, a skills progression to mastery. Supply the base first. Tier sizes and the twist are schematic, never amounts, effort or importance. Not for quantities, cycles, unordered categories or more than five levels.",
+ "categories": [
+  "pyramid",
+  "process"
+ ],
+ "width": 788,
+ "height": 509,
+ "bytes": 157500,
+ "sha256": "51e0521d44488038c190a842cf43978ac46b2d7e6a4ad6bbc3829f3fb9e76b91",
+ "thumbWidth": 1200,
+ "thumbHeight": 775,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:55:13.694Z",
+  "summary": "Rebalanced the Quarterly priorities description so no orphaned fragment hangs on its own line; greys moved onto the zinc ramp automatically and the blue tier scale was kept.",
+  "changes": {
+   "textLines": 2,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 266358,
+   "docxBytes": 210089,
+   "at": "2026-12-13T21:52:16.315Z"
+  }
+ }
+}

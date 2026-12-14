@@ -1,0 +1,32 @@
+{
+ "id": "process-arrow-shaft-open-c-rings-scope",
+ "title": "Process · long solid arrow with open C-rings threaded on its shaft · ring diameter to scale with each stage's scope · alternating stage labels with leaders",
+ "description": "One long solid arrow, a round shaft with a cone head, runs left to right, and each stage is a thick open C-ring threaded on the shaft at equal steps, its opening facing up. Each ring's outer diameter is exactly proportional to its stage's supplied scope, the shaft passes behind the back of each ring and in front of nothing it should not, and stage names, scope figures and descriptions alternate above and below the arrow on leaders.",
+ "usageNote": "Use for three to six ordered stages that each carry one positive scope figure in a shared unit: programme phases with their headcount in scope, rollout waves by sites or users, onboarding stages by accounts. Ring diameter carries the scope; equal spacing and the arrow show order only, never time or effort. Not for stages without a figure, figures in different units, cycles, branching paths or scopes where the smallest is under a third of the largest.",
+ "categories": [
+  "process",
+  "roadmap"
+ ],
+ "width": 748,
+ "height": 609,
+ "bytes": 237684,
+ "sha256": "a3de281e4b54a75e8dd1d632ac4b4be90f8889f7857ee55614a3969a3bebea08",
+ "thumbWidth": 1200,
+ "thumbHeight": 977,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:07:22.838Z",
+  "summary": "Rebalanced three stage descriptions to drop orphaned last lines, moved the scope figures and leader dots to ramp dark blue #1e40af, and normalized the darkest ring band from near-miss #245cd6 to #1d4ed8, keeping the three band shades distinct.",
+  "changes": {
+   "textLines": 6,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 317616,
+   "docxBytes": 258103,
+   "at": "2026-12-13T16:05:13.852Z"
+  }
+ }
+}

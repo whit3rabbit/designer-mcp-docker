@@ -1,0 +1,31 @@
+{
+ "id": "tree-indented-outline-guide-lines",
+ "title": "Tree · indented outline · guide lines",
+ "description": "Indented depth-first hierarchy outline with structural vertical and elbow guide lines.",
+ "usageNote": "Suited for document outlines, folder structures, topic hierarchies, taxonomy trees, or feature breakdowns presented as a compact depth-first vertical list with structural guide lines.",
+ "categories": [
+  "tree"
+ ],
+ "width": 434,
+ "height": 609,
+ "bytes": 52414,
+ "sha256": "6d6f6562dd0b124a28d413d47bb1256a4ed9464ca9e6ccb84ccd7fdae4d4e784",
+ "thumbWidth": 1157,
+ "thumbHeight": 1624,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:43:31.705Z",
+  "summary": "Subtitle now says child sections instead of client details to match the tree, and greys moved onto the zinc ramp",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 327711,
+   "docxBytes": 255842,
+   "at": "2026-12-13T14:42:29.786Z"
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "pyramid-projected-cube-tier-components",
+ "title": "Pyramid · projected cube assembly · tier-owned components",
+ "description": "Consistently projected three-face blocks form a triangular assembly; each keyed block retains its exact tier and component label.",
+ "usageNote": "Use for a capability foundation, a service operating model or levels of a learning programme. The complete assembly has one component at the top, two below and so on; individual blocks mean components, not measured volume or importance.",
+ "categories": [
+  "pyramid"
+ ],
+ "width": 461,
+ "height": 446,
+ "bytes": 69920,
+ "sha256": "b8255aa5855596dbd48f1da1c5312ce49cccf22745f9ee9227bf6dee8bdb72c5",
+ "thumbWidth": 1200,
+ "thumbHeight": 1161,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:47:53.347Z",
+  "summary": "Rebalanced the heading wrap to avoid an orphaned word and moved the near-miss accent blue #184099 to the accent family step #1e40af; greys moved to zinc automatically.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 184227,
+   "docxBytes": 130810,
+   "at": "2026-12-13T13:45:07.122Z"
+  }
+ }
+}

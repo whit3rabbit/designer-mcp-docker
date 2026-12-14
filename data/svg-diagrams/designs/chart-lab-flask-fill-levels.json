@@ -1,0 +1,32 @@
+{
+ "id": "chart-lab-flask-fill-levels",
+ "title": "Chart · laboratory glassware filled to area-exact percentages · graduation ticks · value in the liquid · titles beneath",
+ "description": "Two to four pieces of laboratory glassware (a conical flask, a round-bottom flask, a beaker and a measuring cylinder in turn) drawn with glass rims and highlights, each filled with a two-tone liquid whose share of the vessel's area is exactly its percentage. Ticks mark a quarter, half and three quarters of each vessel's area; the value sits in or above the liquid and the metric's title and description beneath.",
+ "usageNote": "Use for two to four percentages of one theme: test or pilot results, completion or adoption rates, capacity used, survey agreement. Fill is exact by area, so vessels of different shapes compare fairly by the share they hold, not by liquid height. Not for amounts that are not percentages, more than four metrics, or trends over time.",
+ "categories": [
+  "chart",
+  "stats"
+ ],
+ "width": 780,
+ "height": 451,
+ "bytes": 53855,
+ "sha256": "8f1a589f7e5ae0a3e88ea17db7e35603884eee0a99a4ca8bfbc8e596968fbb54",
+ "thumbWidth": 1200,
+ "thumbHeight": 694,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:38:14.425Z",
+  "summary": "Balanced the middle caption wrap, aligned the blue and zinc two-tone liquid shadows, and set the 35% label to white to match the other percentages.",
+  "changes": {
+   "textLines": 2,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 219467,
+   "docxBytes": 165959,
+   "at": "2026-12-13T21:37:15.286Z"
+  }
+ }
+}

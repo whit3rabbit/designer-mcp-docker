@@ -1,0 +1,32 @@
+{
+ "id": "market-audience-intersections",
+ "title": "Audience overlap · exclusive membership combinations",
+ "description": "Read the size of each exclusive audience combination and the total reach of each channel from a single aligned intersection plot.",
+ "usageNote": "Supply named audiences, mutually exclusive combinations with whole-person counts and membership edges from a combination id to each included audience id. Omit the outside-all-audiences population.",
+ "categories": [
+  "chart",
+  "matrix"
+ ],
+ "width": 520,
+ "height": 475,
+ "bytes": 53083,
+ "sha256": "f0480dd3d83f91c2e4d9b7ce081387923636f90b91d30e2eb254788e7479495c",
+ "thumbWidth": 1200,
+ "thumbHeight": 1096,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:59:28.235Z",
+  "summary": "Replace Illustrative with Example in the subtitle, balance the two-line unique-reach caption to remove an orphaned word, and map slate greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 3,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 178333,
+   "docxBytes": 122018,
+   "at": "2026-12-13T22:57:36.900Z"
+  }
+ }
+}

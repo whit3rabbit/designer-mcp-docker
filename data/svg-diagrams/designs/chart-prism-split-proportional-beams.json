@@ -1,0 +1,31 @@
+{
+ "id": "chart-prism-split-proportional-beams",
+ "title": "Chart · one beam entering a solid glass prism · fan of beams each as thick as its share · labels at each beam's end",
+ "description": "A neutral beam as thick as the whole enters a projected triangular glass prism, shows through it, and leaves its far face as three to seven colored slab beams fanning apart. Each beam's thickness is exactly its value's share of the whole, so together they match the entering beam; each ends level with its label, value, share and description.",
+ "usageNote": "Use for one whole split into three to seven parts that add up to it exactly: a budget into allocations, a market into segments, revenue by source, survey responses by theme, a team's hours across work. Fan angles show order only. Not for flows that lose or gain along the way, multistage flows, change over time or parts below 4% of the whole.",
+ "categories": [
+  "chart"
+ ],
+ "width": 1076,
+ "height": 651,
+ "bytes": 79244,
+ "sha256": "60949bab93c7e1adce879e4d2a45d722edd0d6e8cc904ef46c6495b96857dea3",
+ "thumbWidth": 1200,
+ "thumbHeight": 726,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:04:57.342Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, balanced the Paid search description wrap, aligned licenses to US spelling, moved Paid search text from #184099 to #1e40af, fixed low contrast on Social ads and Research and tools, and mapped greys onto zinc.",
+  "changes": {
+   "textLines": 5,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 387112,
+   "docxBytes": 316438,
+   "at": "2026-12-13T22:03:11.189Z"
+  }
+ }
+}

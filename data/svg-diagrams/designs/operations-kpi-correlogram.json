@@ -1,0 +1,32 @@
+{
+ "id": "operations-kpi-correlogram",
+ "title": "Operating metrics · correlation ellipses and paired observations",
+ "description": "Compare the direction and strength of every pairwise Pearson correlation. The upper triangle uses covariance ellipses, the lower triangle reports coefficients and the diagonal traces the original metric series on its own scale.",
+ "usageNote": "Supply two to six nonconstant measures observed at the same ordered periods. Each metric/period pair must have one value. Correlation describes co-movement over the supplied sample.",
+ "categories": [
+  "matrix",
+  "chart"
+ ],
+ "width": 450,
+ "height": 431,
+ "bytes": 53095,
+ "sha256": "5d3590a3cc0b35cc73bbe9a9014e6d0a49cfe485b7dd782b3b30ef3c39c5b260",
+ "thumbWidth": 1200,
+ "thumbHeight": 1149,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:55:41.137Z",
+  "summary": "Balanced the two-line heading to remove an orphaned word, rephrased the subtitle to start with Example across balanced lines, and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 4,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 233699,
+   "docxBytes": 179111,
+   "at": "2026-12-13T22:55:08.672Z"
+  }
+ }
+}

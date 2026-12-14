@@ -1,0 +1,31 @@
+{
+ "id": "cycle-synchronized-rings-shared-phase-seams",
+ "title": "Cycle · synchronized concentric tracks · shared phase seams",
+ "description": "Two independently named cyclic tracks cross exactly the same phase seams, retaining one activity at every track-phase intersection.",
+ "usageNote": "Use for aligned customer and delivery routines, planning and execution reviews or supplier and store replenishment. Both tracks repeat clockwise through the same three to five phase names. Equal sectors and bands are schematic, not durations or volumes.",
+ "categories": [
+  "cycle"
+ ],
+ "width": 607,
+ "height": 694,
+ "bytes": 51901,
+ "sha256": "364a4413829f69ab434fba0a94ca1ecc00aa024e8d37fab9e4d66b352b95ac42",
+ "thumbWidth": 1200,
+ "thumbHeight": 1372,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:08:41.311Z",
+  "summary": "Widened the line spacing of the two rotated two-line labels (Share experience, Deliver useful help) to clear the audited overlaps, and moved the near-miss pill blue #184099 to the accent-family #1e40af; audit went from 2 overlapping pairs to none.",
+  "changes": {
+   "textLines": 0,
+   "colors": 3
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 267579,
+   "docxBytes": 218410,
+   "at": "2026-12-13T15:04:38.381Z"
+  }
+ }
+}

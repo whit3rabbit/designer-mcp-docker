@@ -1,6 +1,6 @@
 # Designer MCP Tools Reference
 
-`scripts/mcp-server.mjs` exposes **18 `design_*` tools** over the offline local cache (or a hosted static site via `DESIGN_REMOTE_URL` / `--url`).
+`scripts/mcp-server.mjs` exposes **19 `design_*` tools** over the offline local cache (or a hosted static site via `DESIGN_REMOTE_URL` / `--url`).
 
 For the upstream `refero_*` server (`scripts/mcp-entry.mjs`), see [refero-legacy.md](refero-legacy.md).
 
@@ -12,8 +12,9 @@ For the upstream `refero_*` server (`scripts/mcp-entry.mjs`), see [refero-legacy
   - `extras` (`design_preset`, `design_library`, `design_assets`)
   - `dashboards` (`design_dashboards`)
   - `catalogue` (`design_catalogue`)
+  - `diagrams` (`design_diagram`)
   - `picks` (`design_picks`, `design_resolve`)
-- **Legacy compatibility (`--legacy-tools` / `DESIGN_LEGACY_TOOLS=1`):** Re-exposes the 50 pre-v2 granular `design_*` tool names alongside the 18 consolidated tools.
+- **Legacy compatibility (`--legacy-tools` / `DESIGN_LEGACY_TOOLS=1`):** Re-exposes the 50 pre-v2 granular `design_*` tool names alongside the 19 consolidated tools.
 - **Heading-based doc navigation (`outline` & `section`):** On `design_get` (`include: "markdown"`) and `design_kit_docs`, pass `outline: true` to list headings with byte offsets, then `section: "<heading>"` to read a single section instead of paging a 100–380 KB doc.
 - **Reply size limit:** Default 120,000 bytes (`DESIGN_MCP_MAX_RESPONSE_BYTES`). Large text/file replies page via `offset` and `maxBytes` (default 40,000, max 100,000).
 
@@ -98,6 +99,15 @@ Search or inspect 192 real mobile & web apps (127 mobile, 65 web; 66,846 searcha
 - `apps` / `screens` filters: `query?`, `app?`, `platform?` (`mobile` | `web`), `topic?`, `hasImage?` (only screens with baked WebP previews), `offset?`, `limit?`.
 - `mode: "app"` with `app` (and optional `query`, `hasImage`, `offset`, `limit` for screens). Returns `platformRoute` and `localMediaPath` when the screen WebP is baked on disk.
 - Canonical refs: `designer:catalogue:app:<slug>` and `designer:catalogue:app:<slug>:<position>`.
+
+### `design_diagram`
+Find an SVG diagram by the shape of the content across 1,073 offline vector diagrams in 27 categories (timelines, flowcharts, architecture, org charts, SWOT, funnels, cycles, roadmaps, charts). Gallery route: `/svg-diagrams`.
+- `mode?` (`search` | `get` | `facets`, default `search`).
+- `mode: "search"`: `query?` (words describing the shape of the content, not the topic, such as "customer journey" or "pros and cons"), `category?` (`timeline`, `flowchart`, `architecture`, `swot`, `funnel`, `cycle`, `chart`, `roadmap`, `org-chart`, …), `offset?`, `limit?` (1–100, default 20).
+- `mode: "get"`: `design` (required, exact design id) returns the description and usage note, then where the SVG is: `svgPath` inside the layer, `thumbPath`, `localSvgPath` on the server's disk, `galleryRoute`, and `remoteSvgUrl` in remote mode.
+- Read each result's `usageNote`: it says what the diagram is for and what it is not for.
+- Each SVG is ready to place in a document, with example placeholder labels. Reword the `<text>` elements to use your own copy. The designer-documents skill's `references/diagrams.md` has the steps for a deck, a page, and a PDF.
+- Canonical refs: `designer:diagram:<id>`.
 
 ### `design_picks`
 Read or manage the user's queued gallery picks (`action`: `list` | `add` | `remove` | `clear`, `ref?`, `label?`, `note?`, `resolve?`). Reads from `DESIGN_GALLERY_URL/api/picks` or `DESIGN_PICKS_FILE`. Also exposed as MCP resource `designer://picks`.

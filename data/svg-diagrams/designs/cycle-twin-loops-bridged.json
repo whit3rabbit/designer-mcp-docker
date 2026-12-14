@@ -1,0 +1,31 @@
+{
+ "id": "cycle-twin-loops-bridged",
+ "title": "Cycle · twin extruded segmented rings · crossing handoff bridges with an overpass · numbered faces · outer stage labels · hub names",
+ "description": "Two rings of thick beveled material seen in plan oblique, each cut into two to four numbered arc segments with a sloped inner bevel and visible walls, the loop's name and icon on a hub coin inside. Two extruded bridges leave one ring tangentially and enter the other with a pointed end, crossing between the loops in a figure eight: the forward bridge rises over the return bridge and casts its shadow on it. Each bridge carries its handoff label along its face; stage labels sit outside the rings.",
+ "usageNote": "Use for two linked loops that feed each other through one handoff in each direction: product discovery and delivery, build and learn, sales and customer success, research and operations, plan and review. Equal segments show order only, never duration or effort. Not for one loop, more than two loops, more than four stages per loop, several handoffs between the same loops or quantities.",
+ "categories": [
+  "cycle"
+ ],
+ "width": 944,
+ "height": 433,
+ "bytes": 234777,
+ "sha256": "d3d4d5f6824f0ff073bf4dd5582fc2802e8e972e1522d2b9019d334fc309f789",
+ "thumbWidth": 1200,
+ "thumbHeight": 550,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:11:37.815Z",
+  "summary": "Moved the near-miss blues onto the accent family: blue ring extrusion walls #245cd6 to #1d4ed8 (kept darker than the #2563eb tops so the shading stays distinct) and the Discovery hub icon #184099 to #1e40af; wording left unchanged as it was already parallel and clean.",
+  "changes": {
+   "textLines": 0,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 328491,
+   "docxBytes": 275603,
+   "at": "2026-12-13T15:07:46.035Z"
+  }
+ }
+}

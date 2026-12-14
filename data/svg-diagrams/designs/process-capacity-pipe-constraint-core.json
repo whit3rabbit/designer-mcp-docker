@@ -1,0 +1,31 @@
+{
+ "id": "process-capacity-pipe-constraint-core",
+ "title": "Capacity pipe · round pipe with diameter as stage capacity · constraint-wide core stream · names above, capacities and unused amounts below",
+ "description": "Four to six ordered stages drawn as one continuous lit round pipe, its diameter at each stage exactly proportional to that stage's supplied capacity on one zero-based scale, with flared reducers and collars between stages and an open end showing the wall. A solid core stream as wide as the narrowest stage runs the whole length, so the pale shell around it is the capacity each wider stage leaves unused; the narrowest stage is filled by the core and marked as the constraint. Stage names sit above, capacities and derived unused amounts below, with a diameter scale and key.",
+ "usageNote": "Suits a line of stages whose throughput is set by its tightest stage when the capacities are known: order fulfilment, a manufacturing line, a hiring pipeline, a data pipeline, a support queue, a release process. Needs one positive capacity per stage in one unit. It shows where the constraint is and how much capacity elsewhere goes unused, not how many items survive each stage: use a funnel for narrowing counts and a schematic bottleneck when no capacities are supplied. Not for branching or parallel flows.",
+ "categories": [
+  "process"
+ ],
+ "width": 812,
+ "height": 491,
+ "bytes": 88507,
+ "sha256": "e301a79313a6dcfac6d2d11e81ec91f43c096cd22942e8cf8c03264fb6e4eb7b",
+ "thumbWidth": 1200,
+ "thumbHeight": 726,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:12:05.126Z",
+  "summary": "Subtitle now opens with Example, and the Constraint badge text moved from #184099 to the accent-family #1e40af; layout and the 77-step diameter scale are unchanged",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 225922,
+   "docxBytes": 168270,
+   "at": "2026-12-13T16:10:32.105Z"
+  }
+ }
+}

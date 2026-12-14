@@ -1,0 +1,31 @@
+{
+ "id": "journey-stage-columns-touchpoints-emotion-curve",
+ "title": "Journey · stage columns · touchpoint pills · optional ordinal emotion curve",
+ "description": "Chronological stage cards contain icons, titles and touchpoint pills. Explicitly supplied feelings appear on a labeled five-level ordinal scale; curves connect adjacent observed stages only, with missing feelings listed outside the scale.",
+ "usageNote": "Use for a customer or user journey with three to six stages and stage-specific touchpoints, optionally with supplied feelings. Not for timelines, numerical satisfaction scores, internal process diagrams or inferred emotional assessments.",
+ "categories": [
+  "journey"
+ ],
+ "width": 1050,
+ "height": 714,
+ "bytes": 62707,
+ "sha256": "766adb2eaeaad32c2b31319b7aa9862a31cb91046dede9c0eb6f751b2392af73",
+ "thumbWidth": 1200,
+ "thumbHeight": 816,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:10:00.175Z",
+  "summary": "Renamed the Delivery stage to Receive so the five stage names read as parallel verbs, and moved the pill-text navy #234fad onto the accent ramp as #1e40af; greys moved to zinc automatically and the audit stayed clean.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 284339,
+   "docxBytes": 222509,
+   "at": "2026-12-13T13:08:45.250Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "hub-orbital-electron-rings",
+ "title": "Orbital hub · 4-axis interwoven elliptical rings · 3D satellite spheres · balanced side callout cards",
+ "description": "Four symmetrically tilted elliptical orbits (0°, 45°, 90°, 135°) woven with over-and-under surface cutout crossings around a layered central hub medallion, carrying 4–6 dimensional shaded satellite spheres with centered icons. Balanced left and right detail cards link to each orbital satellite via clean orthogonal elbow leaders.",
+ "usageNote": "Suits hub-and-spoke architectures, ecosystems, or core-and-capability models with one unifying center and 4–6 interdependent surrounding domains: cloud platform cores, zero-trust security models, revenue operations hubs, product ecosystems, or core competency frameworks. Not for linear sequences, hierarchies, or quantitative comparisons.",
+ "categories": [
+  "hub-and-spoke",
+  "framework"
+ ],
+ "width": 984,
+ "height": 471,
+ "bytes": 63806,
+ "sha256": "85ffaae37fe87e5bdad5ab7208e52ee8ee4a8f4d8f7ca7819d18da1083fd5bab",
+ "thumbWidth": 1200,
+ "thumbHeight": 574,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:38:27.627Z",
+  "summary": "Removed parenthetical hedge from heading, marked example in subtitle, and raised contrast on Edge Delivery and Cost Governance headings.",
+  "changes": {
+   "textLines": 2,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 413898,
+   "docxBytes": 358670,
+   "at": "2026-12-13T21:38:06.407Z"
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "this-or-that-angled-halves-icon-tags",
+ "title": "This or that · angled halves · icons and tag pills",
+ "description": "One panel split along an angled seam, with a centered VS badge. Each half holds an icon badge, a name, and two or three descriptive tag pills.",
+ "usageNote": "Use for a quick, punchy either-or between exactly two options, such as cats or dogs, tea or coffee, or two products, each summed up by a few one- or two-word tags. Not for detailed point-by-point contrasts, three or more options, pros and cons, processes, or timelines.",
+ "categories": [
+  "comparison"
+ ],
+ "width": 720,
+ "height": 271,
+ "bytes": 51087,
+ "sha256": "6853af9bcc593f9fcd106f3b7b520d1ba7af67f67779b40cf611a65d5b4ab9c3",
+ "thumbWidth": 1200,
+ "thumbHeight": 452,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:52:45.838Z",
+  "summary": "Normalised the near-miss blues to the accent ramp (tag text to 1e40af, pill tint to dbeafe) while greys moved to zinc, and hyphenated the Low-upkeep tag so the cat tags read in parallel.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 134617,
+   "docxBytes": 84635,
+   "at": "2026-12-13T15:51:24.801Z"
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "comparison-isometric-balance-beam-weighted-blocks",
+ "title": "Comparison · solid isometric balance · tilt from weight totals · weighted trait blocks",
+ "description": "A solid isometric balance: a plinth and pillar carry a beam whose two ends hold level platforms on posts; each platform stacks one block per trait, its height exactly proportional to its whole-number weight, with the trait label on the block's front face and its weight on the end face, the side name and exact total on the platform, and the difference on the plinth. The heavier side drops 2° per point of difference, capped at 12°; equal totals keep the beam level.",
+ "usageNote": "For weighing two options or positions by scored reasons, such as pros against cons, build against buy, benefits against risks, or two vendors, hires or locations, when each reason carries a 1-5 importance weight. Weights are judged importance, not measured amounts. Not for more than two sides, more than four reasons per side, unweighted lists or measured quantities with units.",
+ "categories": [
+  "comparison"
+ ],
+ "width": 562,
+ "height": 761,
+ "bytes": 100393,
+ "sha256": "803718f0bce506a2720f58bea08f9cd396ddc0a211f7443c929dc438ed5e7edd",
+ "thumbWidth": 1200,
+ "thumbHeight": 1625,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:49:04.408Z",
+  "summary": "Plinth label no longer repeats the right-side name (now Weight totals), subtitle names what is weighted, and the stack labels read as parallel noun phrases (Data model fit, Vendor upkeep); greys moved to zinc automatically, no contrast or layout defects found.",
+  "changes": {
+   "textLines": 4,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 341197,
+   "docxBytes": 280938,
+   "at": "2026-12-13T13:44:41.295Z"
+  }
+ }
+}

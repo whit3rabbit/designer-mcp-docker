@@ -1,0 +1,31 @@
+{
+ "id": "chart-bubble-trail-growth-arrow",
+ "title": "Chart · packed disc trail curving up into an arrowhead · area by value · numbered milestone rings with callouts · first and last values",
+ "description": "Eight to thirty periods of one measure as a trail of discs, one per period in order, packed tangent to each other along a curve that leaves the lower left almost level and bends up into a steep climb, ending in an arrowhead that caps the last disc. Each disc's area is proportional to its value, so the trail swells as the measure grows; the discs deepen in one accent from first to last. Two to four supplied milestones get a broken ring round their disc, a numbered badge on the ring and a callout with the event, value and period on the inside of the bend; the first and last values sit on the outside, with the measure's name and the area note under the bend.",
+ "usageNote": "Suits a measure that grows over many periods where the swelling build-up and a few turning points are the story: monthly active users with launches, recurring revenue with funding rounds, subscribers with campaigns, installed base with releases, members with programme stages. Needs eight to thirty positive values in time order, the last above the first, each large enough relative to the largest to stay visible. Not for exact reading of close values, a measure that ends lower than it started, several series, or a few periods: use a line or column chart.",
+ "categories": [
+  "chart"
+ ],
+ "width": 970,
+ "height": 869,
+ "bytes": 63260,
+ "sha256": "54371572f306a48d595664dd3468112eb0e7c4fda13098c76ee406df7b12b52a",
+ "thumbWidth": 1200,
+ "thumbHeight": 1075,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:53:52.289Z",
+  "summary": "Subtitle now opens with Example instead of Illustrative, and the note panel states the unit (Users per month) instead of repeating the heading; greys moved to zinc, audit stays clean.",
+  "changes": {
+   "textLines": 2,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 513487,
+   "docxBytes": 438060,
+   "at": "2026-12-13T14:53:07.813Z"
+  }
+ }
+}

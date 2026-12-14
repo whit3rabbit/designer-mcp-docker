@@ -1,0 +1,32 @@
+{
+ "id": "infrastructure-rack-elevation",
+ "title": "Infrastructure capacity · equipment rack elevation",
+ "description": "Position each server, switch or storage appliance in its supplied rack units. The elevation reveals contiguous expansion space, while the load summary checks usable power headroom.",
+ "usageNote": "Supply usable rack height in U, its usable watt budget and installed devices. The bottom slot is U1. Device ranges cannot overlap; power is the declared planning load, which may exceed budget.",
+ "categories": [
+  "architecture",
+  "comparison"
+ ],
+ "width": 482,
+ "height": 413,
+ "bytes": 66457,
+ "sha256": "08bc65f750e4bbc3feb67e6d0a488a115c818f811c3e076389e6ef1a56375d6c",
+ "thumbWidth": 1200,
+ "thumbHeight": 1028,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:51:16.342Z",
+  "summary": "Subtitle now opens with Example and wraps in two balanced lines; greys moved onto the zinc ramp, no colour edits needed as all text already met contrast.",
+  "changes": {
+   "textLines": 2,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 259938,
+   "docxBytes": 203959,
+   "at": "2026-12-13T14:48:00.100Z"
+  }
+ }
+}

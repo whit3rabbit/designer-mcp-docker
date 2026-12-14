@@ -1,0 +1,31 @@
+{
+ "id": "plan-isometric-cutaway-rooms-shared-wall-door-openings",
+ "title": "Venue plan · isometric cutaway rooms · shared walls and door openings",
+ "description": "Three adjoining rectangular spaces form one cutaway venue. Real shared partitions contain exact supplied openings; a labeled outer entrance belongs to its supplied room.",
+ "usageNote": "A simple venue wayfinding infographic for an office visit, event venue or pop-up store. Supplied rectangles tile one footprint: a full-depth left space and two stacked right spaces. One outer entrance opens into the left space, and two supplied openings connect it to the right spaces. Relative extents and opening positions remain exact. Uniform low wall height and thickness are schematic cutaway material, not ceiling or construction dimensions. No furniture, occupancy, circulation direction or building-code claim is inferred.",
+ "categories": [
+  "architecture"
+ ],
+ "width": 708,
+ "height": 539,
+ "bytes": 91916,
+ "sha256": "40cbe1c458cadc309d1fc29ca6f23a86f43ccdfeb1770f862c396cd0389c8111",
+ "thumbWidth": 1200,
+ "thumbHeight": 914,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:04:41.133Z",
+  "summary": "Subtitle now marks the data as an example (Example venue layout for a workshop day); greys moved to the zinc ramp, blue and cyan room tints kept; audit already clean for contrast, canvas bounds and overlaps.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 243215,
+   "docxBytes": 185502,
+   "at": "2026-12-13T14:02:33.400Z"
+  }
+ }
+}

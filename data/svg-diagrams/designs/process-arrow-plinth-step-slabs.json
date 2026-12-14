@@ -1,0 +1,32 @@
+{
+ "id": "process-arrow-plinth-step-slabs",
+ "title": "Process · isometric arrow plinth · upright numbered icon slabs · optional phase brackets",
+ "description": "Three to eight ordered steps stand as upright projected slabs in a left-to-right row on a single extruded horizontal arrow plinth, each carrying a top number badge, centered title and bottom icon badge, with optional phase brackets beneath the plinth.",
+ "usageNote": "Use for an ordered horizontal progression or change model of three to eight steps, optionally grouped into consecutive phases: organizational change models, rollout playbooks, onboarding flows, implementation stages or approval pipelines. Steps are equal and schematic, showing sequence rather than measured duration or value. Not for repeating cycles, branching decisions or parallel tracks.",
+ "categories": [
+  "process",
+  "framework"
+ ],
+ "width": 1058,
+ "height": 435,
+ "bytes": 90395,
+ "sha256": "fccc26aba54a3e5fccc3282dd87f6ecee43bdb5e7262e8ee526fa270c6be84bf",
+ "thumbWidth": 1200,
+ "thumbHeight": 493,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:15:17.386Z",
+  "summary": "Moved neutral greys onto the zinc ramp, widened the embedded font, and unified all eight step titles to #18181b for consistent contrast across the blue slab scale.",
+  "changes": {
+   "textLines": 0,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 275425,
+   "docxBytes": 214045,
+   "at": "2026-12-13T22:14:19.696Z"
+  }
+ }
+}

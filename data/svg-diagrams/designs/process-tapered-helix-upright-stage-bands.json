@@ -1,0 +1,31 @@
+{
+ "id": "process-tapered-helix-upright-stage-bands",
+ "title": "Process · tapered helix · upright stage bands",
+ "description": "One open ribbon winds upward through three widening turns. Short captions sit directly on the broad front bands, while quiet return faces connect each turn to the next.",
+ "usageNote": "A learning progression, a product launch or a volunteer onboarding sequence. Read numbered phases from bottom to top. Widening and height are schematic, not quantities, improving results or repeated cycles.",
+ "categories": [
+  "process"
+ ],
+ "width": 436,
+ "height": 545,
+ "bytes": 48444,
+ "sha256": "12f156e86817b9a47569e80c5a7b5b95413be7dc8f0839bb00f8517aac37ebd6",
+ "thumbWidth": 1163,
+ "thumbHeight": 1453,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:37:50.831Z",
+  "summary": "Rewrapped the heading into two balanced lines to remove the orphaned word, snapped the near-miss return-face blue to #1e40af, and moved neutral text onto the zinc ramp.",
+  "changes": {
+   "textLines": 2,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 204732,
+   "docxBytes": 137128,
+   "at": "2026-12-13T21:36:40.380Z"
+  }
+ }
+}

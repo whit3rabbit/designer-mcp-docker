@@ -1,0 +1,31 @@
+{
+ "id": "process-isometric-block-arrow-ascent",
+ "title": "Process · isometric block arrow ascent · stacked stage slabs · extruded arrowhead goal · alternating icon callouts",
+ "description": "Three to six stages stack diagonally as slabs, each resting on the back of the one below, into one rising projected arrow whose final stage is an extruded arrowhead prism. Each stage carries an icon badge on its exposed top and an upright callout, alternating left and right, with a leader to its own block.",
+ "usageNote": "Use for an ordered progression that builds toward one goal: maturity roadmaps, capability build-ups, product launch phases, career or skill ladders, transformation programmes. Steps are equal and schematic, not measured effort, time or value. Not for repeating cycles, parallel tracks or independent options.",
+ "categories": [
+  "process"
+ ],
+ "width": 972,
+ "height": 625,
+ "bytes": 76464,
+ "sha256": "a5327bc3c9564d08fa6a7e0833984ad0a4cf36dc791bc9cb583780a463bd5678",
+ "thumbWidth": 1200,
+ "thumbHeight": 772,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:10:13.483Z",
+  "summary": "Reworded the subtitle to start with Example, shortened the final stage heading to Decide for parallel single-verb stages, rebalanced the Predict description wrap, and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 4,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 304430,
+   "docxBytes": 244068,
+   "at": "2026-12-13T21:09:18.570Z"
+  }
+ }
+}

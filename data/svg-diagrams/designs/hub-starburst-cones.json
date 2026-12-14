@@ -1,0 +1,31 @@
+{
+ "id": "hub-starburst-cones",
+ "title": "Hub · starburst of tapered 3D cones · circular icon caps · flanking callout columns",
+ "description": "Four to eight tapered 3D cones radiate evenly from a single central vanishing apex clockwise from twelve o'clock, each shaded with cylindrical lighting and capped by a flat circular disc holding its two-digit index and icon badge, flanked on the left and right by balanced callout columns with accent-colored headings and descriptions.",
+ "usageNote": "Use for four to eight peer components, pillars, capabilities, or stages radiating from one central theme: product launch readiness pillars, platform capabilities, operating model dimensions, or customer touchpoints. Equal cone lengths are schematic and imply no size or value. Not for quantitative shares, hierarchies, or branching flows.",
+ "categories": [
+  "hub-and-spoke"
+ ],
+ "width": 924,
+ "height": 509,
+ "bytes": 71345,
+ "sha256": "05d197b8d8b26c7d5baa24b5f4adda75863c94df906c14720e9caddfca73db82",
+ "thumbWidth": 1200,
+ "thumbHeight": 661,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:22:45.828Z",
+  "summary": "Fixed the 02 badge number contrast by darkening its text to near-black, and reworded the Core positioning line to proof points for target buyers for term consistency with the Market research block.",
+  "changes": {
+   "textLines": 2,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 603943,
+   "docxBytes": 539910,
+   "at": "2026-12-13T14:21:12.753Z"
+  }
+ }
+}

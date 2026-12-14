@@ -12,9 +12,12 @@ Route by task and load only the reference you need:
 |---|---|
 | **Create a new deck** (`pptxgenjs`, structured themes/layouts, visual craft) | [references/create-pptxgenjs.md](references/create-pptxgenjs.md) |
 | **Edit an existing `.pptx`/`.potx`** (unpack, `add_slide.py`, `clean.py`, OOXML) | [references/edit-ooxml.md](references/edit-ooxml.md) |
+| **Put a diagram on a slide** (pick a reviewed SVG, rasterise, place) | [../references/diagrams.md](../references/diagrams.md) |
 | **QA & render to images** (required before delivering any deck) | [references/qa.md](references/qa.md) |
 
 When the `design-system` skill is available, research the visual direction there first (or pick a vendored template via `design_template` / `design_file`) rather than using generic palettes.
+
+For a slide that needs a *diagram* rather than a bullet list, find one with the `design_diagram` MCP tool. Then see [../references/diagrams.md](../references/diagrams.md) to fetch it and place it.
 
 ## Scripts (relative to this skill directory)
 

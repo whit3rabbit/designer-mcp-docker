@@ -1,0 +1,32 @@
+{
+ "id": "chart-mirrored-age-pyramid",
+ "title": "Chart · mirrored age pyramid · central label spine with total callout · stepped earlier-period silhouette · gain and shortfall segments",
+ "description": "Two nonnegative series per ordered band extend left and right from a central spine that carries the band labels, a derived total callout and the unit, on one shared symmetric scale. The current period is drawn as tinted bars with accent edges and rounded outer ends; the earlier period is a continuous stepped silhouette over both halves, with the gain beyond it filled solid and the shortfall inside it left as a dotted empty slot. Side headers carry derived side totals and changes.",
+ "usageNote": "For age or tenure structure compared across two periods: workforce or customer base by age band and gender or business unit, population pyramids, membership by tenure band and plan, patient mix by age and sex. Values share one unit and basis on both sides and in both periods; totals and changes are computed. Not for signed values, unrelated categories without an order, more than two periods, or mixed units.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 786,
+ "height": 557,
+ "bytes": 72395,
+ "sha256": "74baed5b89991922f4ff814c79fd5d0744013c309572bea92fe2ec9e7de04da7",
+ "thumbWidth": 1200,
+ "thumbHeight": 850,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:50:55.153Z",
+  "summary": "Reworded the subtitle to lead with Example, moved the near-miss accent silhouette colour to #1e40af, and let apply move the greys onto the zinc ramp",
+  "changes": {
+   "textLines": 1,
+   "colors": 11
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 242740,
+   "docxBytes": 179384,
+   "at": "2026-12-13T21:49:44.395Z"
+  }
+ }
+}

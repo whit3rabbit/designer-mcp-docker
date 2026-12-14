@@ -1,0 +1,32 @@
+{
+ "id": "comparison-suitcase-packed-overflow-scope",
+ "title": "Comparison · it won't all fit in the suitcase · open hard-shell case as the capacity · work items packed as blocks to scale in priority order · the rest stacked outside · derived room left and overflow",
+ "description": "An open hard-shell suitcase whose interior length is the supplied capacity. Every work item is a block of the same depth and height whose length is its supplied effort on that scale. Blocks are packed into the case in the supplied priority order until the next one no longer fits; it and every later item stand stacked beside the case. Packed items are named with their effort on the open lid's lining, items left out on callouts beside the stack. The case front states the capacity and the derived room left; the stack's heading states the effort left out and the derived amount by which the whole scope exceeds the capacity.",
+ "usageNote": "Use for scope that exceeds a fixed capacity, taken in priority order: features against a release's engineering days, projects against a year's budget, campaign tasks against a quarter's hours, course topics against term weeks. Needs three to eight items with supplied efforts on one basis, a capacity no smaller than any single item, more total effort than capacity, and the first item fitting. Not for capacities spread over several periods or resources, or for items that can be split.",
+ "categories": [
+  "comparison",
+  "chart"
+ ],
+ "width": 920,
+ "height": 595,
+ "bytes": 130529,
+ "sha256": "c76abdf1a129e32ab74ad0d7e864a7878b9c37007282f0375eb29f20d9ac4f50",
+ "thumbWidth": 1200,
+ "thumbHeight": 776,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:41:28.480Z",
+  "summary": "Tightened subtitle grammar, made Enterprise SSO parallel with sibling roadmap items, shifted near-miss side-face blue #245cd6 to #1d4ed8, and mapped greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 3,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 408520,
+   "docxBytes": 335705,
+   "at": "2026-12-13T22:40:32.672Z"
+  }
+ }
+}

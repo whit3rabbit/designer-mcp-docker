@@ -1,0 +1,32 @@
+{
+ "id": "architecture-parallel-backup-bays",
+ "title": "Service reliability · parallel backup bays · series handoffs",
+ "description": "A modular circuit splits into interchangeable routes within each bay and rejoins at each required handoff. Availability is derived for every bay and the whole chain.",
+ "usageNote": "Use for a service chain, fulfillment channel, or approval circuit with all stages required and one functioning route sufficient per stage. Supply component availabilities for one comparable period under an explicitly independent failure model.",
+ "categories": [
+  "architecture",
+  "process"
+ ],
+ "width": 806,
+ "height": 505,
+ "bytes": 74080,
+ "sha256": "72ee5e65e34f3ce8596ab010a94ca98a80854afb240efedafb61e5cad8e57598",
+ "thumbWidth": 1200,
+ "thumbHeight": 752,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T12:58:42.631Z",
+  "summary": "Subtitle begins with Example, the two-line note was rebalanced, and the six percentage labels on tinted panels were darkened to #52525b to clear contrast.",
+  "changes": {
+   "textLines": 3,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 246992,
+   "docxBytes": 184206,
+   "at": "2026-12-13T12:58:02.109Z"
+  }
+ }
+}

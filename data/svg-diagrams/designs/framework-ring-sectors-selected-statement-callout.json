@@ -1,0 +1,32 @@
+{
+ "id": "framework-ring-sectors-selected-statement-callout",
+ "title": "Framework · ring sectors · selected option statement callout",
+ "description": "Equal schematic sectors surround one shared core. The explicitly selected sector alone carries a measured statement callout; the source order of the options remains clockwise.",
+ "usageNote": "For one supplied choice among three or four considered options with a single statement about the selected one: a target audience and its positioning, a pilot region and why it goes first, a shortlisted vendor and the deciding reason, or a chosen scenario and its premise. Selection must be explicit. Sector size does not establish population, priority, share or score; unselected options are considered, not rejected as ineligible. Not for ranking, weighted scoring or a separate statement per option.",
+ "categories": [
+  "framework",
+  "hub-and-spoke"
+ ],
+ "width": 622,
+ "height": 435,
+ "bytes": 49239,
+ "sha256": "e286dbf09aedea223411481b8cce2aa48b701ee46e4cae4b73216f6cfa4a8c0f",
+ "thumbWidth": 1200,
+ "thumbHeight": 839,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:20:50.973Z",
+  "summary": "Tightened the heading, subtitle, and callout copy, balanced the positioning wrap, moved greys onto zinc, and kept the selected sector distinct at #e4e4e7.",
+  "changes": {
+   "textLines": 5,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 172743,
+   "docxBytes": 125985,
+   "at": "2026-12-13T21:20:08.305Z"
+  }
+ }
+}

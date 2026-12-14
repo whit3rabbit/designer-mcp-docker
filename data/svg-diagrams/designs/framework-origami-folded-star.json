@@ -1,0 +1,32 @@
+{
+ "id": "framework-origami-folded-star",
+ "title": "Framework · folded paper star around a center disc · five to eight kite points, each creased into a lit and a shaded half · point length scored 1 to 5 on labelled rings · score marker at each tip · icon entries in two columns with leaders",
+ "description": "A paper star seen from above, folded from five to eight kite-shaped points around a white center disc that carries the topic. Each point is creased along its center line and both halves are shaded from their own facet normal under one light from the upper left, so which half is lit changes truthfully around the star. A point's length beyond the star's body is its score on a shared 1 to 5 scale drawn as labelled rings, with a numbered marker past each tip; a leader runs from it to the factor's icon, title and description in the column on its side.",
+ "usageNote": "Use for five to eight factors of one topic, each with a supplied 1 to 5 score: drivers of customer renewal rated by importance, capabilities of a team rated by maturity, risks of a launch rated by severity, criteria of a vendor choice rated by weight. Points read clockwise from the top; position implies no rank. Length is exact on the 1 to 5 scale; colors only tell the points apart. Not for unscored lists, values on other scales, sequences, or more than eight factors.",
+ "categories": [
+  "framework",
+  "hub-and-spoke"
+ ],
+ "width": 1116,
+ "height": 701,
+ "bytes": 65594,
+ "sha256": "39e0dfb47450954aa2e67b62922e2f2044b24d5790985f353a73d53562b75055",
+ "thumbWidth": 1200,
+ "thumbHeight": 754,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:28:14.699Z",
+  "summary": "Subtitle now leads with Example, two descriptions rewrapped to drop orphan lines, and the six low-contrast score numerals darkened to readable shades of their own hues; audit is clean.",
+  "changes": {
+   "textLines": 5,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 472550,
+   "docxBytes": 407818,
+   "at": "2026-12-13T16:26:58.900Z"
+  }
+ }
+}

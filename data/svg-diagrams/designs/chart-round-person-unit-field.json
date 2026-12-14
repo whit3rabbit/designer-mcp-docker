@@ -1,0 +1,32 @@
+{
+ "id": "chart-round-person-unit-field",
+ "title": "Chart · round field of one hundred person figures · filled from the bottom like a level · headline share beside · part key with notes",
+ "description": "Exactly one hundred standing person figures packed in centered rows that fill a disc. Consecutive highlighted parts fill whole figures from the bottom row upward, left to right, in one-hue tones over a tinted level; the final part stays neutral at the top. A derived headline share with its label sits left of the disc, and a key with exact shares, optional notes and a one-figure unit glyph sits right.",
+ "usageNote": "Use for one population expressed as whole people out of one hundred: customers who renewed, employees who completed training, respondents who agree, patients who recovered, voters who turned out. The highlighted parts add up to the headline share and the neutral part is the rest. Not for fractional percentages rounded to a hundred, non-person units such as money or time, overlapping categories, or more than three highlighted parts.",
+ "categories": [
+  "chart",
+  "stats"
+ ],
+ "width": 916,
+ "height": 463,
+ "bytes": 60009,
+ "sha256": "cf5477ebc0472489681ec28adda96f191f831c5a4d0a5cb1b316809d6fc2c31a",
+ "thumbWidth": 1200,
+ "thumbHeight": 606,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:15:24.662Z",
+  "summary": "Reworded the subtitle to use Example, replaced the headline label to state combined plan renewal instead of repeating the title, tightened two legend notes into complete active sentences, and aligned two near-miss accent blues to the palette.",
+  "changes": {
+   "textLines": 6,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 230108,
+   "docxBytes": 173479,
+   "at": "2026-12-13T22:13:59.641Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "architecture-runtime-compatibility-layers",
+ "title": "Release compatibility · exploded version grids · one selected pair",
+ "description": "Each runtime has the same client-by-adapter grid. A vertical marker follows one selected pair through compatible and unsupported layers.",
+ "usageNote": "Use for three small version axes with a complete allowlist of supported exact combinations.",
+ "categories": [
+  "architecture",
+  "matrix"
+ ],
+ "width": 604,
+ "height": 751,
+ "bytes": 114691,
+ "sha256": "f3fec4545d33c97b18a0eb618ae83a8f340604bb95b699743c3d4358b5636f4c",
+ "thumbWidth": 1200,
+ "thumbHeight": 1492,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T12:58:54.467Z",
+  "summary": "Subtitle now opens with Example instead of Illustrative, and the colour legend says Supported to match the supported-pair wording used everywhere else; greys moved onto the zinc ramp with the audit still clean.",
+  "changes": {
+   "textLines": 2,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 339906,
+   "docxBytes": 282408,
+   "at": "2026-12-13T12:58:14.384Z"
+  }
+ }
+}

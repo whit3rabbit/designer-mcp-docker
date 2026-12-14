@@ -1,0 +1,32 @@
+{
+ "id": "chart-toll-plaza-lane-queues",
+ "title": "Chart · projected toll plaza · one lane per channel under a shared canopy · one queued car per unit waiting · hourly rate on each gantry sign · derived wait painted at each queue's tail · longest wait highlighted",
+ "description": "A projected toll plaza seen from the approach: three to six lanes side by side, each with its own booth, closed boom arm and stop line under one canopy whose fascia carries a sign per lane with its icon, name and the number of items it handles per time unit. Behind each stop line the waiting items queue as exact unit cars (a shorter car holds the remainder), and a painted marking just behind each queue's tail gives the waiting count and the wait it implies, the queue divided by the lane's rate. The lane with the longest derived wait is painted in the accent.",
+ "usageNote": "Use to compare queues waiting at parallel service points that each work at their own rate: support requests by channel, checkout counters, loading docks by carrier, review queues by team, call-centre skills. Car counts are exact at the stated items per car and the painted wait is derived and rounded. Not for sequential stages, a single queue, arrivals over time or more than six service points.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 982,
+ "height": 751,
+ "bytes": 191767,
+ "sha256": "c81b996b289f42b85677cd285f17eedd9221bd665270ce6b49b77373e0403e7d",
+ "thumbWidth": 1200,
+ "thumbHeight": 918,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:34:20.174Z",
+  "summary": "Reworded the subtitle to begin with Example, moved neutrals onto the zinc ramp, and snapped the off-palette shaded blue (#245cd6) to #1d4ed8 while keeping all 3D car faces distinct.",
+  "changes": {
+   "textLines": 1,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 485998,
+   "docxBytes": 388492,
+   "at": "2026-12-13T22:33:09.622Z"
+  }
+ }
+}

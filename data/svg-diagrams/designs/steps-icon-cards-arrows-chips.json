@@ -1,0 +1,31 @@
+{
+ "id": "steps-icon-cards-arrows-chips",
+ "title": "Steps · horizontal icon cards · arrows between cards · optional duration or owner chips",
+ "description": "A horizontal sequence of icon cards joined by arrows, with measured titles and optional descriptions. Optional bottom pills visibly identify supplied owners or durations.",
+ "usageNote": "Use for three to five ordered process steps with hand-offs, such as approval, fulfillment, and request workflows. Optional metadata identifies either a supplied owner or a duration for every step. Not for parallel tracks, cycles, dated histories, or unordered lists.",
+ "categories": [
+  "process"
+ ],
+ "width": 992,
+ "height": 276,
+ "bytes": 52649,
+ "sha256": "17a3c955e49ea6840c9c33da7006f9bb225cd20bbd5b6d2c540819816d8ce814",
+ "thumbWidth": 1200,
+ "thumbHeight": 334,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:58:08.533Z",
+  "summary": "Made step titles and descriptions parallel, eliminated three single-word orphan lines across the cards, and snapped the off-ramp blue text and tint to the accent blue palette.",
+  "changes": {
+   "textLines": 11,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 170660,
+   "docxBytes": 117994,
+   "at": "2026-12-13T21:57:36.300Z"
+  }
+ }
+}

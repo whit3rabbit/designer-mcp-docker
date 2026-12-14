@@ -1,0 +1,32 @@
+{
+ "id": "chart-yamazumi-takt-plane",
+ "title": "Chart · operator balance (Yamazumi) · face-on block columns stacked from task elements · exact durations · translucent takt plane at exact height · over and under flags",
+ "description": "Three to six projected block columns stand face-on in one row on a shared floor plinth, each stacked from its task elements in the order they are done, every block's height exactly proportional to its duration on one common scale and colored by class (value-adding, necessary non-value-adding, waste). A thin translucent plane crosses every column at the exact height of the target cycle time, so blocks above it pass through it; the longest column over it carries a solid Bottleneck flag with its excess, other columns over it their excess, and columns under it a dashed ghost block up to the plane with the remaining gap. Each block carries its task name and exact duration on its front face, or beside the column on a leader when too short; station names and derived totals sit on the plinth's front face and the class key below.",
+ "usageNote": "Use to balance work content across stations, roles or stages against one target cycle time: assembly line balancing against takt, hospital admission steps per role against a patient arrival rate, warehouse pick-pack-ship stations, release stages against a sprint cadence or call-centre steps per role against a service target. Not for durations in different units, more than six stations or six task elements per station, values without a target, or work that runs in parallel inside one station.",
+ "categories": [
+  "chart",
+  "process"
+ ],
+ "width": 1128,
+ "height": 599,
+ "bytes": 136497,
+ "sha256": "03d624c39c131725c96fc00b17a3f2fbe5ef0461c4c51c7001c688f118a1f7cd",
+ "thumbWidth": 1200,
+ "thumbHeight": 637,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:33:01.448Z",
+  "summary": "Moved neutral greys to the zinc ramp and widened the embedded font; text and colours were already clear and met contrast.",
+  "changes": {
+   "textLines": 0,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 356775,
+   "docxBytes": 283350,
+   "at": "2026-12-13T22:32:14.316Z"
+  }
+ }
+}

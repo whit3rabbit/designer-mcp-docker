@@ -1,0 +1,31 @@
+{
+ "id": "chart-monte-carlo-unit-cube-gates",
+ "title": "Chart · Monte Carlo forecast · unit-cube histogram on a date plinth · derived confidence gates · committed-date split",
+ "description": "A histogram of identical projected unit cubes in a shallow front-on view, one touching column per consecutive finish window on a shared date plinth, each holding exactly its runs divided by the cube value. Thin translucent gates stand across the axis at the end of the first windows whose cumulative runs reach 50%, 85% and 95%, each flagged with its share and date. The plinth's front face carries the dates, a row below gives the cumulative share at each date, and an optional committed date splits the cubes into on-time and late colors with a callout of its probability.",
+ "usageNote": "Use for any simulated or sampled finish date shown as a distribution with confidence dates: a backlog's delivery forecast, a construction phase's completion, a hiring plan's fill date, a migration cutover, launch readiness. Needs five to twelve consecutive equal windows with whole run counts that divide by one cube value. Not for unequal windows, raw run lists, continuous densities or several forecasts compared side by side.",
+ "categories": [
+  "chart"
+ ],
+ "width": 800,
+ "height": 939,
+ "bytes": 71867,
+ "sha256": "21fc8d26e7da3b5e66bc1f9340997d1ec315e8fb46122dc59f70b90915be663d",
+ "thumbWidth": 1200,
+ "thumbHeight": 1409,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:57:36.344Z",
+  "summary": "Balanced the heading and plinth row label to remove orphaned words, reworded Illustrative to Example in the subtitle, aligned near-miss accent blues to the palette, and preserved 3D shading on the zinc plinth and late cubes.",
+  "changes": {
+   "textLines": 5,
+   "colors": 11
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 312190,
+   "docxBytes": 215277,
+   "at": "2026-12-13T21:56:33.482Z"
+  }
+ }
+}

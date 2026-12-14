@@ -1,0 +1,33 @@
+{
+ "id": "pyramid-nested-relief-triangles",
+ "title": "Pyramid · nested concentric relief triangles · stepped elevation · alternating callouts",
+ "description": "Four to six concentric rounded triangles stacked forward like stepped paper-cut relief layers from a deep-toned foundation base to a bright front apex, each casting layered elevation shadows onto the tier behind it, with centerline icons, sloped-edge anchor markers, horizontal leaders, and alternating white-rimmed numbered medallions flanking left and right.",
+ "usageNote": "Suits hierarchical maturity models, capability stacks, progressive value ladders, and 4–6 tier frameworks ordered from foundation base to peak apex, such as customer maturity, platform capability tiers, Maslow-style hierarchies, or operational excellence levels. Not for proportional area charts, funnels, or branching trees.",
+ "categories": [
+  "pyramid",
+  "layers",
+  "framework"
+ ],
+ "width": 1104,
+ "height": 573,
+ "bytes": 64430,
+ "sha256": "70fa394af37ba5a8ff5ef55cc2613830b8e8fed473e39da4de9bd09787dc620d",
+ "thumbWidth": 1200,
+ "thumbHeight": 623,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:24:15.809Z",
+  "summary": "Removed parenthetical hedge from heading, marked subtitle as an example, balanced the Advocacy and Expansion three-line callouts to remove orphaned words, clarified the bottom caption to Not to scale, and moved neutral greys onto the zinc ramp while preserving the stepped blue scale.",
+  "changes": {
+   "textLines": 8,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 424793,
+   "docxBytes": 360104,
+   "at": "2026-12-13T22:21:43.612Z"
+  }
+ }
+}

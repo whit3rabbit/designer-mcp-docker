@@ -1,0 +1,31 @@
+{
+ "id": "org-chart-radial-department-arcs-member-ring",
+ "title": "Org chart · radial · leader disc · department arc band sized by headcount · member avatar ring · outside name labels",
+ "description": "The leader sits in a central disc with an initials avatar, name and role. Around it, a ring of department bands sweeps an arc exactly proportional to each department's member count, with the department name set across its band. An outer band carries every member as an initials avatar inside their department's arc, with measured name and role labels placed radially outside the ring. Constant seams separate departments in both bands.",
+ "usageNote": "Use for one leader over two to six teams with one to six people each and three to sixteen people in total, when the relative size of each team matters as much as who belongs to it: company departments under a CEO, hospital teams under a ward lead, club committees under a chair, project workstreams under a lead. Names may be supplied independently; unnamed people use role icons. Not for reporting chains deeper than one level, for larger organisations, or for teams without people listed.",
+ "categories": [
+  "org-chart"
+ ],
+ "width": 738,
+ "height": 729,
+ "bytes": 62739,
+ "sha256": "895017c1ec330b07f0ad30305fd8e89866ba823fec4f429f2c993fcd5ef50790",
+ "thumbWidth": 1200,
+ "thumbHeight": 1185,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:03:56.860Z",
+  "summary": "Moved department label blue onto the accent family (#184099 to #1e40af), nudged the rotated DESIGN and OPERATIONS headcount labels along their arcs to clear the flagged overlaps, and left the already consistent wording untouched",
+  "changes": {
+   "textLines": 0,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 391275,
+   "docxBytes": 333449,
+   "at": "2026-12-13T13:52:08.624Z"
+  }
+ }
+}

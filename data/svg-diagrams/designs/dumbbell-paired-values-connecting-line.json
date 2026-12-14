@@ -1,0 +1,32 @@
+{
+ "id": "dumbbell-paired-values-connecting-line",
+ "title": "Dumbbell · two values per row joined by a line · shared numeric axis · values beside the dots · color legend",
+ "description": "Three to ten rows, each with two dots for its two supplied values joined by a line on one shared numeric axis with quiet gridlines, the exact values beside the dots, and a two-color legend naming the two sides.",
+ "usageNote": "Use to compare the same measure on two sides for several items, such as before and after, last year and this year, or actual and target, where the gap per item matters, such as page speed by flow before and after a release. Not for one value per item (use the bar chart), more than two values per item, series over ordered categories (use the line chart), shares of one whole, or requests that give no numbers.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 658,
+ "height": 339,
+ "bytes": 54060,
+ "sha256": "179b0a6122e0303df92a4a978e843150d7574f7da9df1dee2676a694b9965f00",
+ "thumbWidth": 1200,
+ "thumbHeight": 618,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:36:55.632Z",
+  "summary": "Moved slate greys onto the zinc ramp and widened the embedded Inter font; wording, data values, and accent blue needed no changes.",
+  "changes": {
+   "textLines": 0,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 178433,
+   "docxBytes": 126387,
+   "at": "2026-12-13T22:35:43.153Z"
+  }
+ }
+}

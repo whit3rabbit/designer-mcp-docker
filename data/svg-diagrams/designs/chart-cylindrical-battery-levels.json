@@ -1,0 +1,32 @@
+{
+ "id": "chart-cylindrical-battery-levels",
+ "title": "Battery percentage chart · 3D cylindrical glass cells · exact meniscus datum · shared 0–100% scale",
+ "description": "Three to five 3D cylindrical glass-cased battery cells standing on a shared calibrated 0–100% vertical percentage scale. Each cell features metallic top and bottom caps, a positive terminal nub, etched quarter-scale glass graduations, an exact-height cylindrical charge column read at its lit elliptical meniscus center, a bold percentage readout above, and a caption card below.",
+ "usageNote": "Suits comparing 3–5 percentage readiness, capacity, completion, or charge metrics on a shared 0–100% scale: infrastructure readiness across regions, team capacity utilization, project completion milestones, system resilience scores, or battery/storage reserves. Percentages are supplied on a 0–100 scale (50 means 50%) and read at the center of each column's top ellipse; 0% renders a flat datum ring. Not for values outside 0–100%, multi-series breakdowns, or parts of a single whole.",
+ "categories": [
+  "chart",
+  "stats"
+ ],
+ "width": 792,
+ "height": 515,
+ "bytes": 60845,
+ "sha256": "2310a086dc6397dc2570b2df83cb7c91b45e8939d89673cfef0e0314141f49e2",
+ "thumbWidth": 1200,
+ "thumbHeight": 780,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:42:42.303Z",
+  "summary": "Dropped the illustrative hedge from the heading, marked the subtitle as an example and aligned its wording with the heading, rebalanced the Northern Depot caption lines; greys moved to the zinc ramp automatically",
+  "changes": {
+   "textLines": 4,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 298354,
+   "docxBytes": 229188,
+   "at": "2026-12-13T15:38:48.352Z"
+  }
+ }
+}

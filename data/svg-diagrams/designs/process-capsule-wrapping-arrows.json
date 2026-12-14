@@ -1,0 +1,31 @@
+{
+ "id": "process-capsule-wrapping-arrows",
+ "title": "Process · alternating high and low capsules · constant-width arrow bands weaving over and under · folded tuck behind each capsule · numbered bands · icon, label and note inside",
+ "description": "Three to six upright capsules in a row, every second one hanging lower, each a raised plate holding its step's icon badge concentric with one rounded end, its label and a short note. One thick constant-width arrow band per step leaves from behind its own capsule's end, where a shaded fold shows it turning over the rim, arcs in a semicircle over the top or under the bottom, and lands its arrowhead on the next capsule's opposite end, casting a shadow on it; the bands alternate over and under so they weave a continuous path, and each carries its step number at its apex. The last band hands on past the final capsule.",
+ "usageNote": "Use for three to six sequential steps where work passes from one stage, team or owner to the next: content production, order fulfilment, hiring pipelines, incident handling, product delivery, customer onboarding. Equal capsules and spacing show order only, never duration or effort. Not for branching or parallel flows, cycles, dated timelines or quantities.",
+ "categories": [
+  "process"
+ ],
+ "width": 1092,
+ "height": 721,
+ "bytes": 253202,
+ "sha256": "77140e767c84bfec78634292f29ad19a0a28718d9c1918691fddeb7524ce0b23",
+ "thumbWidth": 1200,
+ "thumbHeight": 792,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:18:00.156Z",
+  "summary": "Rebalanced the Publish note so no line is a single orphaned word, and unified the band numerals: dark text on the lighter bands 01-03, white on the darker bands 04-05.",
+  "changes": {
+   "textLines": 2,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 363140,
+   "docxBytes": 298947,
+   "at": "2026-12-13T16:16:29.836Z"
+  }
+ }
+}

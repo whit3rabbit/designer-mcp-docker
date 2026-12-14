@@ -1,0 +1,31 @@
+{
+ "id": "architecture-nested-containers-routed-links-logo-nodes",
+ "title": "Architecture · nested containers · routed links · logo node cards",
+ "description": "Measured component cards inside containers that nest up to three levels deep, joined by directed links routed around the boxes, with optional link labels.",
+ "usageNote": "Use for two to fourteen components inside containers that hold other containers, such as an AWS account with a VPC and its subnets, a GCP project with a VPC, or a Kubernetes cluster with its namespaces. Not for flat columns of networks side by side (use the grouped panels design), plain layer stacks, data pipelines from sources to dashboards, process flows, org charts, or comparisons.",
+ "categories": [
+  "architecture"
+ ],
+ "width": 1278,
+ "height": 443,
+ "bytes": 63272,
+ "sha256": "85622090049fb73311514003fb19ca0b05e3e7f0e4025a87a722421efaac2433",
+ "thumbWidth": 1200,
+ "thumbHeight": 416,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:42:58.788Z",
+  "summary": "Darkened the three low-contrast CIDR labels to the readable grey and moved greys onto the zinc ramp; wording needed no change.",
+  "changes": {
+   "textLines": 0,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 186360,
+   "docxBytes": 124796,
+   "at": "2026-12-13T13:37:24.828Z"
+  }
+ }
+}

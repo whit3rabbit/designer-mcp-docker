@@ -1,0 +1,32 @@
+{
+ "id": "framework-source-fan-tagged-branch-fields",
+ "title": "Framework · shared source fan · tagged branch fields",
+ "description": "One shared source opens into three or four widening fan fields. Each continuous branch owns its name, a tag capsule and its own tailored title and detail; upright reading fields preserve exact correspondence.",
+ "usageNote": "For one shared basis adapted per branch: an offer tailored to audiences with their channels, a platform packaged into tiers with their prices, a policy applied per region with its owner, or a curriculum adapted per cohort with its format. Every branch keeps its name, tag and tailored detail together. Branch order, field size and tag position express ownership rather than sequence, size, priority or expected return. Not for unrelated subjects without a shared basis, observed results, forecasts or flat lists without branch-specific detail.",
+ "categories": [
+  "framework",
+  "hub-and-spoke"
+ ],
+ "width": 826,
+ "height": 405,
+ "bytes": 54137,
+ "sha256": "f7b0d25ab683e65382ec7422bbf4688185fe2b19bd60db233ef1576f4be31d95",
+ "thumbWidth": 1200,
+ "thumbHeight": 588,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:20:39.814Z",
+  "summary": "Marked the subtitle as example data, balanced the shared-offer heading over two lines, and moved the tag-capsule blue and icon tint onto the accent palette.",
+  "changes": {
+   "textLines": 3,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 255470,
+   "docxBytes": 195375,
+   "at": "2026-12-13T21:20:10.185Z"
+  }
+ }
+}

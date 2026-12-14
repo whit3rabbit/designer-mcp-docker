@@ -1,0 +1,32 @@
+{
+ "id": "chart-brick-stack-columns",
+ "title": "Column chart · toy brick stacks · one brick per unit · count on the top brick · labels above",
+ "description": "A row of three to six columns, each a stack of identical toy bricks with real thickness, one brick per supplied unit, seams between the bricks and round studs on the top brick. The top brick's front face carries the column's count, its label and description stand above the stack, and a key brick says what one brick stands for.",
+ "usageNote": "Use to compare a few small whole-number counts where each unit is a building block: approved hires by team, features shipped per quarter, new stores per region, enterprise deals by segment. Each column takes a whole count from 1 to 10 in the supplied order. Not for fractional, large or negative amounts, zero counts, or more than six columns.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 966,
+ "height": 665,
+ "bytes": 129137,
+ "sha256": "d9b7ccc43d5ca4ce384b817803d76a291761d4d7e51ecafb0fcf1b08a5f718a4",
+ "thumbWidth": 1200,
+ "thumbHeight": 826,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:53:03.876Z",
+  "summary": "Rebalanced the Payments and Platform description wraps to remove orphaned last words and matched the Mobile app count colour to the other dark counts; text and audits were otherwise already clean.",
+  "changes": {
+   "textLines": 5,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 313775,
+   "docxBytes": 233578,
+   "at": "2026-12-13T14:50:33.515Z"
+  }
+ }
+}

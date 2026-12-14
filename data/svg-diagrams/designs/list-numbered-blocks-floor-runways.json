@@ -1,0 +1,32 @@
+{
+ "id": "list-numbered-blocks-floor-runways",
+ "title": "List · numbered solid blocks stepping down one diagonal · each block's floor runway carrying its title and description",
+ "description": "Three to six numbered solid blocks stand side by side in one descending diagonal, each at the back end of its own solid runway lying on the floor. The runways run toward the viewer in parallel, and each carries its item's title and description set flat along it; the number sits on the block's front face.",
+ "usageNote": "Use for three to six ordered points that each need a short explanation: strategic priorities, rollout steps, onboarding stages, method principles, quarterly goals. The diagonal and equal spacing show order only, never size, effort, duration or rank by value. Not for quantities, cycles, branching paths or comparisons.",
+ "categories": [
+  "list",
+  "process"
+ ],
+ "width": 1190,
+ "height": 625,
+ "bytes": 88163,
+ "sha256": "928d7d34741f55a397b33dcfa1eeed894e416d80d32925c23a1f4918a4cbcaf2",
+ "thumbWidth": 1200,
+ "thumbHeight": 630,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:51:48.602Z",
+  "summary": "Rebalanced the three runway descriptions that ended in orphaned single words, and moved the greys onto the zinc ramp; no contrast or layout defects to fix.",
+  "changes": {
+   "textLines": 9,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 421062,
+   "docxBytes": 350663,
+   "at": "2026-12-13T15:51:04.327Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "chart-growth-plants-root-depth-cutaway",
+ "title": "Chart · plants growing left to right over a soil cutaway · height on a result scale · root depth on an investment scale · value tags at both tips · stage cards below",
+ "description": "Three to six drawn plants stand in a row on a solid soil slab cut open at the front. Each plant's height above the ground line is its stage's result and its taproot reaches down into the cut face to the stage's investment, both on one value scale read on one axis whose zero is the ground. Leaves and lateral roots grow with each measure, each tip carries its exact value tag, and a card under each plant holds the stage label, title and description.",
+ "usageNote": "Use for three to six ordered stages where a visible result rests on a hidden investment: startup revenue on capital invested, customer spend on marketing spend, billable hours on training hours. Both measures share one unit. Even spacing shows order only. Not for unvalued steps, negative values, measures in different units or more than two measures.",
+ "categories": [
+  "chart",
+  "process"
+ ],
+ "width": 896,
+ "height": 657,
+ "bytes": 85302,
+ "sha256": "a15d724f62b0385e88db75db9a0a7ede68dc29c7fbbec47af66ef9b211f45603",
+ "thumbWidth": 1200,
+ "thumbHeight": 880,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:22:57.364Z",
+  "summary": "Subtitle now opens with Example; stage-card lines rebalanced into complete sentences with no orphaned words; navy accent text snapped to the blue ramp (#184099 -> #1e40af, #234fad -> #1d4ed8) on top of the automatic zinc grey move",
+  "changes": {
+   "textLines": 10,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 375504,
+   "docxBytes": 306093,
+   "at": "2026-12-13T16:19:09.701Z"
+  }
+ }
+}

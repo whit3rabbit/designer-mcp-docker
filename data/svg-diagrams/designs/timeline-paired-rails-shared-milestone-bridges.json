@@ -1,0 +1,32 @@
+{
+ "id": "timeline-paired-rails-shared-milestone-bridges",
+ "title": "Timeline · paired rails · shared milestone bridges",
+ "description": "Two period-aligned history rails keep independent milestones on their own sides. A fitted spanning bridge joins the rails only for one event explicitly shared by both histories.",
+ "usageNote": "Product and company histories, two organizations around a partnership, or research and delivery histories with both independent and shared milestones. Shared ownership is a supplied fact rather than inferred simultaneity. Unlike ordinary parallel timelines, a shared event is drawn once and visibly belongs to both tracks. Schematic periods, not exact elapsed dates or causal dependencies.",
+ "categories": [
+  "timeline",
+  "comparison"
+ ],
+ "width": 800,
+ "height": 400,
+ "bytes": 56367,
+ "sha256": "a7aadda2642a6682ab1c05c5265ddab9fc5f96020f0b690d5f81716e525879a4",
+ "thumbWidth": 1200,
+ "thumbHeight": 600,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:57:27.715Z",
+  "summary": "Tightened the heading to name the timelines, marked the subtitle as an example, and let the automatic zinc grey move apply; no colour or layout defects were found.",
+  "changes": {
+   "textLines": 2,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 153382,
+   "docxBytes": 101332,
+   "at": "2026-12-13T15:55:49.693Z"
+  }
+ }
+}

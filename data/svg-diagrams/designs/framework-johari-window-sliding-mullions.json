@@ -1,0 +1,32 @@
+{
+ "id": "framework-johari-window-sliding-mullions",
+ "title": "Framework · Johari window as a projected four-pane window · mullion and transom set by the counts · tinted glass panes listing traits · earlier split marked on the frame",
+ "description": "A Johari window drawn as a real window in front-oblique projection: a frame with depth, a sill, and a mullion and transom that split the glass into Open, Blind, Hidden and Unknown panes. The panes' widths are the shares of traits known and not known to self, their heights the shares known and not known to others, so Open grows with feedback and disclosure. Each glass pane carries its name, its count and its traits; brackets above and to the left name the four sides with their counts. Optionally, triangles on the head and jamb mark where the splits stood at an earlier assessment, with arrows to where they stand now.",
+ "usageNote": "Use for self-awareness and feedback exercises: a person's adjective exercise, a leader's 360 review before and after, a team's working-style discovery, a brand's perception audit comparing what the company and customers know. Not for other two-by-two matrices (the pane names are fixed), numeric scores, or more than six traits in one pane.",
+ "categories": [
+  "framework",
+  "matrix"
+ ],
+ "width": 790,
+ "height": 639,
+ "bytes": 112744,
+ "sha256": "20b42c7a819aa911608d4702085d629afc9f5e3ed00f5cc7ba80885cc02af4d2",
+ "thumbWidth": 1200,
+ "thumbHeight": 970,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:14:16.354Z",
+  "summary": "Marked the subtitle as example data in plain words and moved the near-miss accent blue #184099 to the standard darker accent #1e40af on the OPEN and UNKNOWN pane labels; wording and all counts unchanged.",
+  "changes": {
+   "textLines": 1,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 329360,
+   "docxBytes": 257002,
+   "at": "2026-12-13T16:12:31.794Z"
+  }
+ }
+}

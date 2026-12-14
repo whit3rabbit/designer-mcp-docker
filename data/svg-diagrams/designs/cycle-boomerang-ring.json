@@ -1,0 +1,32 @@
+{
+ "id": "cycle-boomerang-ring",
+ "title": "Cycle · sculpted beveled boomerang ring · cradled icon badges · flanking stage columns",
+ "description": "Four to six sculpted beveled boomerang blades point inward around a central hub medallion with a quiet clockwise orbital flow ring. Each boomerang cradles a circular icon badge in its outer V-pocket, linked by clean horizontal leaders to symmetrical flanking stage columns with numbered headings and concise descriptions.",
+ "usageNote": "Use for a four-to-six-stage repeating cycle or closed-loop process where every stage converges on and sustains a shared core outcome: product growth lifecycles, continuous quality improvement, customer retention flywheels, or security operations loops. Stage arcs are equal and schematic; not for measured durations, proportional volumes, linear timelines, or branching decision workflows.",
+ "categories": [
+  "cycle",
+  "process"
+ ],
+ "width": 864,
+ "height": 481,
+ "bytes": 93732,
+ "sha256": "8a8fcb1ad31934ce7ac8c38edb4caf9dc67b47c7a10505e1318d5eb9ee99d96b",
+ "thumbWidth": 1200,
+ "thumbHeight": 668,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:49:44.576Z",
+  "summary": "Subtitle now opens with Example, Ship and Measure descriptions rewrapped to remove orphaned last words, greys moved to the zinc ramp; the six-step blue scale and all other colours stay as they are.",
+  "changes": {
+   "textLines": 7,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 395045,
+   "docxBytes": 339033,
+   "at": "2026-12-13T13:48:11.439Z"
+  }
+ }
+}

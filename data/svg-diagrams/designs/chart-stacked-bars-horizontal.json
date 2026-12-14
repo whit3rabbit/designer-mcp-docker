@@ -1,0 +1,31 @@
+{
+ "id": "chart-stacked-bars-horizontal",
+ "title": "Stacked bars · horizontal segments",
+ "description": "Compare 2–4 additive nonnegative series over 2–6 distinct supplied categories as horizontal stacked bars. Each series has a distinct name up to 28 characters, each category up to 24, with exactly one finite nonnegative value per category. Segments must share a unit and form a meaningful sum. Preserve zero segments and category and series order.",
+ "usageNote": "Compare 2–4 additive nonnegative series over 2–6 distinct supplied categories as horizontal stacked bars. Each series has a distinct name up to 28 characters, each category up to 24, with exactly one finite nonnegative value per category. Segments must share a unit and form a meaningful sum. Preserve zero segments and category and series order.",
+ "categories": [
+  "chart"
+ ],
+ "width": 660,
+ "height": 428,
+ "bytes": 51345,
+ "sha256": "18003444ee934ee64b9d369e087e9dd007ddcf6af9ca7156ddeb1b170deeb7e2",
+ "thumbWidth": 1200,
+ "thumbHeight": 778,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:20:38.671Z",
+  "summary": "Clarified subtitle unit wording, formatted bar totals as k-k, and moved slate neutrals onto the zinc ramp.",
+  "changes": {
+   "textLines": 5,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 135446,
+   "docxBytes": 79963,
+   "at": "2026-12-13T22:20:00.069Z"
+  }
+ }
+}

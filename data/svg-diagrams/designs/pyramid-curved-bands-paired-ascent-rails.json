@@ -1,0 +1,31 @@
+{
+ "id": "pyramid-curved-bands-paired-ascent-rails",
+ "title": "Pyramid · curved bands · paired ascent rails",
+ "description": "Curved level boundaries form one tapered model with two explicitly named upward progressions beside it.",
+ "usageNote": "Use for a capability pathway, a service hierarchy or levels of learning. The paired rails name two whole-model progressions, without per-level pair claims or measured gradients.",
+ "categories": [
+  "pyramid"
+ ],
+ "width": 766,
+ "height": 459,
+ "bytes": 48884,
+ "sha256": "d156f46d49ee98d1c48cce07c42f17c1e0901b3e4297bc6636ce4e69cbb06143",
+ "thumbWidth": 1200,
+ "thumbHeight": 719,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:08:52.816Z",
+  "summary": "Rewrapped the three band descriptions to drop orphaned second lines and moved the rail badge blue from near-miss #184099 to the accent-family #1e40af; band shade order is now set by the automatic zinc pass",
+  "changes": {
+   "textLines": 6,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 176616,
+   "docxBytes": 123508,
+   "at": "2026-12-13T13:07:10.294Z"
+  }
+ }
+}

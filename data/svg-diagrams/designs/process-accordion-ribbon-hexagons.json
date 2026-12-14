@@ -1,0 +1,32 @@
+{
+ "id": "process-accordion-ribbon-hexagons",
+ "title": "Process · folded accordion ribbon · hexagon icon medallions · alternating captions",
+ "description": "A continuous 3D zigzagging folded accordion ribbon alternating between three to six slanted front panels (with rounded opposite corners, stage numerals, proud rounded-hexagon icon medallions, and clipped diagonal cast shadows) and darker shaded diagonal fold-back connector straps carrying directional chevrons, with alternating captions above and below.",
+ "usageNote": "Suits 3–6 step sequential processes, customer onboarding playbooks, delivery pipelines, and phased roadmaps where alternating top/bottom captions keep dense step explanations scannable along one compact horizontal ribbon. Not for branching workflows, parallel tracks, or quantitative charts.",
+ "categories": [
+  "process",
+  "timeline"
+ ],
+ "width": 800,
+ "height": 515,
+ "bytes": 64580,
+ "sha256": "ae19b134a5ca19b51313baee7be1a61f3b43196ea4e7ee602a26be7959976c76",
+ "thumbWidth": 1200,
+ "thumbHeight": 773,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:58:19.458Z",
+  "summary": "Dropped the parenthetical hedge from the heading and marked the subtitle as example data, rebalanced the kickoff caption to remove an orphaned word, and darkened the step numerals on the blue and slate panels plus the Value Review heading so every text meets contrast",
+  "changes": {
+   "textLines": 4,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 354811,
+   "docxBytes": 299274,
+   "at": "2026-12-13T15:56:41.361Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "cards-wide-side-icon-features",
+ "title": "Cards · wide rows · left icon tile · title and description",
+ "description": "Wide cards in one column for two or three features, or two balanced columns for four to eight. Each card centers a left icon badge beside a title and description; all cards share measured dimensions.",
+ "usageNote": "Use for two to eight parallel features, benefits, services, use cases, or principles that each need a sentence or two of explanation. Not for steps in order, timelines, comparisons of options, hierarchies, pricing tiers, or tables of numbers.",
+ "categories": [
+  "cards",
+  "list"
+ ],
+ "width": 804,
+ "height": 405,
+ "bytes": 54195,
+ "sha256": "819110a05a1618d581f28cca6bd44bce6c43a78df4e27d8ff24e714be6ec10aa",
+ "thumbWidth": 1200,
+ "thumbHeight": 604,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:22:32.896Z",
+  "summary": "Tightened the subtitle and rewrapped three card descriptions so lines no longer break on dangling words; greys moved to zinc automatically and no contrast or colour fixes were needed.",
+  "changes": {
+   "textLines": 7,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 272636,
+   "docxBytes": 219493,
+   "at": "2026-12-13T13:17:37.733Z"
+  }
+ }
+}

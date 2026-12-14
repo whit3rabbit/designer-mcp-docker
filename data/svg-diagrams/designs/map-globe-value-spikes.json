@@ -1,0 +1,32 @@
+{
+ "id": "map-globe-value-spikes",
+ "title": "Spike map · globe turned to the supplied places · upright spikes as tall as their values · tip labels · height key",
+ "description": "An orthographic globe turned so every supplied place is in view, with shaded ocean, land and a faint graticule. At each place's exact position stands a slim upright spike whose height is proportional to the supplied value, all on one page scale so heights compare directly, each labeled at its tip with the place and its value. A key shows the tallest and shortest spikes with their amounts.",
+ "usageNote": "Use for two to nine places on one side of the world with one amount each, when a few values tower over the rest: capacity by site, revenue by city, users by metro, emissions by plant. Not for places on opposite sides of the globe, values by whole country (use a choropleth), flows between places, or many similar values that need exact comparison (use a bar chart).",
+ "categories": [
+  "map",
+  "chart"
+ ],
+ "width": 722,
+ "height": 603,
+ "bytes": 183353,
+ "sha256": "534f1ac78edfa5360f5ab0b6d8c6bdf5c3778d90e35fc905b3e0d7d3a3c7ad4b",
+ "thumbWidth": 1200,
+ "thumbHeight": 1002,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:52:55.203Z",
+  "summary": "Updated subtitle to begin with Example, aligned near-miss accent blue to #1d4ed8, moved greys onto zinc ramp, and widened embedded font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 527394,
+   "docxBytes": 475814,
+   "at": "2026-12-13T22:52:19.799Z"
+  }
+ }
+}

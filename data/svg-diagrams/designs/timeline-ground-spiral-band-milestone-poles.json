@@ -1,0 +1,32 @@
+{
+ "id": "timeline-ground-spiral-band-milestone-poles",
+ "title": "Timeline · solid road spiralling out across the floor from the first date to the last · numbered flag poles at their exact elapsed time along the road · numbered dated labels in two columns",
+ "description": "A thick solid road lies on the floor in a widening spiral, starting tight at the centre on the first date and curling outward to the foreground on the last. Four to eight milestones stand on it as solid poles with numbered flags, each placed along the road's length in proportion to the time elapsed since the first date. Matching numbered labels with month and year, title and description read in date order, the earlier half in a column left of the spiral and the later half on the right.",
+ "usageNote": "Use for four to eight exactly dated milestones of something that grew over time: a company history, a product's evolution, a programme expanding, a research lab's discoveries. Distance along the road is elapsed time; the widening road is schematic and shows no amount. Not for undated or merely ordered steps, many events, durations or values (use a chart).",
+ "categories": [
+  "timeline",
+  "roadmap"
+ ],
+ "width": 1002,
+ "height": 541,
+ "bytes": 201306,
+ "sha256": "6333a931bc85373aef51dfc99ad995cce0a63c2acf27bfb8238c8aca02e541e0",
+ "thumbWidth": 1200,
+ "thumbHeight": 648,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:52:38.579Z",
+  "summary": "Reworded subtitle to start with Example, rebalanced three milestone descriptions to remove orphaned last words, and moved date labels from near-miss blue 184099 to accent 1e40af",
+  "changes": {
+   "textLines": 10,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 406790,
+   "docxBytes": 348209,
+   "at": "2026-12-13T14:50:56.801Z"
+  }
+ }
+}

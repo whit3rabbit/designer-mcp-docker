@@ -1,0 +1,32 @@
+{
+ "id": "framework-evidence-source-folds",
+ "title": "Evidence provenance · folded source sheets · report families",
+ "description": "Reports trace through explicitly supplied reuses to their original artifacts. A single source sheet collects all reports that ultimately draw on the same root.",
+ "usageNote": "Use for market reports, incident narratives or feedback summaries with a complete single-parent provenance chain for each item. Distinct roots are documented artifacts.",
+ "categories": [
+  "framework",
+  "tree"
+ ],
+ "width": 672,
+ "height": 741,
+ "bytes": 58581,
+ "sha256": "a43647fc32d0c821eeb93e7c12c4140bff0616c3b0697320c204db2ae95d5ae2",
+ "thumbWidth": 1200,
+ "thumbHeight": 1323,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:41:39.396Z",
+  "summary": "Subtitle now begins with Example in plain words instead of Illustrative, and greys moved onto the zinc ramp; the data scale and panel tints were left alone.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 296901,
+   "docxBytes": 220226,
+   "at": "2026-12-13T15:33:12.379Z"
+  }
+ }
+}

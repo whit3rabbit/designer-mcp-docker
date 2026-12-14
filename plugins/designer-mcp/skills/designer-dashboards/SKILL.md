@@ -40,6 +40,8 @@ Read [rules/AGENTS.md](rules/AGENTS.md) before generating any dashboard code. Ac
 
 - **Design authority:** The [design-system](../design-system/SKILL.md) skill owns the research workflow, reference lock, and `DESIGN.md` contract. Use [designer-mcp](../designer-mcp/SKILL.md) for component-library docs and code (`design_kit_list`, `design_kit_search`, `design_kit_docs`, `design_kit_code`) and catalog setup, and [designer-documents](../designer-documents/SKILL.md) for file deliverables.
 
+Sibling skills ship together in the plugin. If one linked here is missing (this skill was installed alone), [designer-mcp's skill directory](../designer-mcp/references/skill-directory.md) has the install commands.
+
 ## Audit Command
 
 `<designer-dashboards-root>` is the directory holding this `SKILL.md`. The last step of every build is `node <designer-dashboards-root>/scripts/verify-dashboard.mjs <project>`, then the WCAG 2.1 AA, RTL, and security gate in [audit/SKILL.md](audit/SKILL.md).

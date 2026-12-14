@@ -1,0 +1,31 @@
+{
+ "id": "framework-five-point-direction-owned-action-fields",
+ "title": "Framework · five-point review · role-owned action fields",
+ "description": "Five integrated pointed fields surround a common review center and retain fixed less/more/start/keep/stop roles.",
+ "usageNote": "For project retrospectives, service reviews or personal working practices. Each field names a proposed action in a fixed role, without implying priority, measured performance or completion.",
+ "categories": [
+  "framework"
+ ],
+ "width": 624,
+ "height": 670,
+ "bytes": 50777,
+ "sha256": "94660140966d5d5709a56d9f561137c635c9da21ef097ea7283bba3f9a2636ab",
+ "thumbWidth": 1200,
+ "thumbHeight": 1288,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:41:24.580Z",
+  "summary": "Rebalanced the three field descriptions to remove orphaned last lines (More of, Start, Keep), with resolving reworded to clearing; greys moved onto the zinc ramp automatically",
+  "changes": {
+   "textLines": 9,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 270678,
+   "docxBytes": 216430,
+   "at": "2026-12-13T15:39:13.920Z"
+  }
+ }
+}

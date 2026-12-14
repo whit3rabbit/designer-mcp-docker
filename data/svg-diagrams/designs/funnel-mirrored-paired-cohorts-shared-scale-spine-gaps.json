@@ -1,0 +1,32 @@
+{
+ "id": "funnel-mirrored-paired-cohorts-shared-scale-spine-gaps",
+ "title": "Funnel · two cohorts mirrored · shared count scale · stage spine · kept shares and gaps",
+ "description": "Two funnels share one exact count scale and the same three to six ordered stages: the first cohort's bands extend left and the second's right from a central spine of stage names, joined by tapered transitions. Each band end carries its exact count and the share kept from the previous stage; the spine carries the gap between the two kept shares in percentage points, and each side's header its overall conversion.",
+ "usageNote": "Use to compare two cohorts through the same funnel stages: A/B test variants, this quarter against last, mobile against desktop visitors, two regions' hiring pipelines, two channels' sign-up journeys. Shows where the two funnels diverge. Not for more than two cohorts, stages that differ between cohorts, counts that increase between stages, schematic funnels without counts, or flows that split and rejoin.",
+ "categories": [
+  "funnel",
+  "comparison"
+ ],
+ "width": 818,
+ "height": 467,
+ "bytes": 53153,
+ "sha256": "36bd1bbdcb5824dc0c38de06dba01ccc34306e1d7190fb9da376c36900cd0c4c",
+ "thumbWidth": 1200,
+ "thumbHeight": 685,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:49:57.987Z",
+  "summary": "Subtitle now marked as example data and the footnote rewrapped into two balanced lines; greys moved to the zinc ramp, audit stays clean.",
+  "changes": {
+   "textLines": 3,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 236459,
+   "docxBytes": 171170,
+   "at": "2026-12-13T14:47:58.868Z"
+  }
+ }
+}

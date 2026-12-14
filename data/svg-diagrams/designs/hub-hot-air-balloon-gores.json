@@ -1,0 +1,32 @@
+{
+ "id": "hub-hot-air-balloon-gores",
+ "title": "Hub · hot air balloon · shaded curved gores holding icon badges · leaders to labels on both sides · woven basket with optional goal",
+ "description": "A hot air balloon whose round envelope is divided into three to six curved vertical gores, lit from the upper left and narrowing to the mouth, over a skirt, ropes, a burner and a woven basket. Each gore holds one item's icon badge, and a leader runs from it past the envelope to the item's title and description, half the items on each side. An optional short goal sits on a plate on the basket.",
+ "usageNote": "Use for three to six peer drivers that together lift one goal or outcome: growth levers, success factors, team strengths, funding sources, campaign pillars. Order runs down the left side, then the right; which gore holds an item implies no rank or size. Not for processes, quantities, hierarchies or comparisons.",
+ "categories": [
+  "hub-and-spoke",
+  "framework"
+ ],
+ "width": 894,
+ "height": 691,
+ "bytes": 87889,
+ "sha256": "cc5c431c555647a87162992004e6872de4cd96dd08c9e74d7bbbbcb0c741bf63",
+ "thumbWidth": 1200,
+ "thumbHeight": 928,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:36:17.475Z",
+  "summary": "Balanced three-line descriptions to remove single-word orphans, fixed low-contrast headings on Executive reviews and Partner integrations, and moved neutrals to zinc.",
+  "changes": {
+   "textLines": 8,
+   "colors": 11
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 497108,
+   "docxBytes": 425421,
+   "at": "2026-12-13T21:35:50.001Z"
+  }
+ }
+}

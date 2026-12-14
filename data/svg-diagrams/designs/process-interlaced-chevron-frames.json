@@ -1,0 +1,31 @@
+{
+ "id": "process-interlaced-chevron-frames",
+ "title": "Process · interlaced chevron arches · numbered peaks · aligned stage columns",
+ "description": "Three to five thick rounded inverted-V chevron arches cascade horizontally along a shared baseline, each overlapping the previous arch's descending leg with clipped directional cast-shadow creases. Bold two-digit stage numerals sit centered in each rounded peak beneath an aligned accent-colored heading and concise description column.",
+ "usageNote": "Use for a three-to-five-stage sequential process where stages build on and overlap one another along a common foundation: enterprise customer onboarding, regulatory approval phases, quarterly capital planning, or manufacturing quality progression. Arch spans are equal and schematic; not for measured durations, volumes, timelines, or branching decision flows.",
+ "categories": [
+  "process"
+ ],
+ "width": 1022,
+ "height": 523,
+ "bytes": 59310,
+ "sha256": "495eed952926947899cebe882e51483ecec842887139384dbd493a744af1b093",
+ "thumbWidth": 1200,
+ "thumbHeight": 614,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:07:35.582Z",
+  "summary": "Subtitle now leads with Example, two stage descriptions rebalanced across their lines, greys moved to the zinc ramp; blue scale kept intact.",
+  "changes": {
+   "textLines": 4,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 295574,
+   "docxBytes": 235267,
+   "at": "2026-12-13T21:06:21.800Z"
+  }
+ }
+}

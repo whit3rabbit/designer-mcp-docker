@@ -1,0 +1,31 @@
+{
+ "id": "density-plot-contour-hills-named-peaks",
+ "title": "Density plot · nested contour bands on two axes · one-hue elevation ramp · named peaks with shares · band key",
+ "description": "Two to five groups of observations on two numeric axes, drawn as a topographic map of where the observations sit: smooth nested contour bands traced from the summed density of the groups, tinted in one hue from pale lowland to deep summit. Each contour encloses a stated share of all observations, so hills that merge, stand apart or rise higher are read directly. Every group's center carries a marker with its name, derived share and count, and a stepped key gives the share enclosed by each band.",
+ "usageNote": "Suits many observations that cluster on two measures: customers by visits and spend, deals by size and cycle length, sessions by duration and pages, employees by tenure and pay. Needs each group's center, spread on both axes and count; the density is modelled from those summaries, not from raw points, and says so. It shows how many clusters there are, how big, how concentrated and how far apart; use a scatter plot for a handful of named observations, and a histogram or ridgeline for one measure.",
+ "categories": [
+  "chart"
+ ],
+ "width": 830,
+ "height": 616,
+ "bytes": 81442,
+ "sha256": "e07e06329a8f429543decaa13a79ed825e1e08756ec9d10f50aa11b5a4dc69fd",
+ "thumbWidth": 1200,
+ "thumbHeight": 891,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:37:43.350Z",
+  "summary": "Align heading and peak labels in parallel, replace Illustrative with Example data, fix spelling and orphan wrap in the footnote, and move greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 7,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 370869,
+   "docxBytes": 304839,
+   "at": "2026-12-13T22:36:44.682Z"
+  }
+ }
+}

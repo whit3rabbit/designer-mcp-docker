@@ -1,0 +1,32 @@
+{
+ "id": "finance-cash-conversion-clock",
+ "title": "Working capital · cash conversion clock",
+ "description": "Read purchase, sale, collection and supplier payment on one day scale. Concentric tracks show inventory days, receivable days, supplier credit and the residual cash interval.",
+ "usageNote": "Supply the average inventory, receivable and payable durations in days for a common period. A negative residual means the business collects before paying suppliers.",
+ "categories": [
+  "cycle",
+  "chart"
+ ],
+ "width": 510,
+ "height": 407,
+ "bytes": 54558,
+ "sha256": "adfad75c37c43f59ab3d411a1ca6431b7abf488ebecd0c618d4c21ed8b65810e",
+ "thumbWidth": 1200,
+ "thumbHeight": 958,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:44:00.000Z",
+  "summary": "Replaced 'Illustrative' with 'Example' in the subtitle and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 223645,
+   "docxBytes": 174449,
+   "at": "2026-12-13T22:43:35.680Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "chart-segment-mix-reversal",
+ "title": "Segment mix · linked population mosaics · pooled versus within-group rates",
+ "description": "Mirrored sample mosaics give each segment its actual population share and mark its observed success rate. A matched rate ledger reveals when the pooled comparison reverses the within-segment result.",
+ "usageNote": "Use for two observed variants across the same three audience, quality or service strata. Each variant has a positive sample, and every success is counted within its own stratum.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 662,
+ "height": 723,
+ "bytes": 57363,
+ "sha256": "7d4aacfbb09298cd54440bd5b311f6d86bda26fabd39ec4c58af1f80a7e137a7",
+ "thumbWidth": 1200,
+ "thumbHeight": 1311,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:21:10.215Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, unified segment wording to channel across labels, fixed footer capitalization, and moved neutrals onto the zinc ramp.",
+  "changes": {
+   "textLines": 5,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 261155,
+   "docxBytes": 187325,
+   "at": "2026-12-13T22:19:13.376Z"
+  }
+ }
+}

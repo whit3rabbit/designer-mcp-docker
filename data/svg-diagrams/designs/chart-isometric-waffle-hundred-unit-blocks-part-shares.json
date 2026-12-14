@@ -1,0 +1,32 @@
+{
+ "id": "chart-isometric-waffle-hundred-unit-blocks-part-shares",
+ "title": "Waffle · isometric hundred-unit block field · exact part shares",
+ "description": "One fitted ten-by-ten field contains exactly one hundred equal shallow blocks. Consecutive supplied parts occupy their exact integer percentage-point counts, with three distinguishable category tones, complete part shares and a one-block-equals-one-percent key.",
+ "usageNote": "Use for complete mutually exclusive compositions supplied as whole percentages: single-choice survey responses, budget allocation or product sales mix. Each block is one supplied percentage point, not an inferred person or arbitrary sample unit. Preserve zero parts in the key. Not for overlapping categories, fractional shares rounded to a hundred or incomplete totals.",
+ "categories": [
+  "chart",
+  "stats"
+ ],
+ "width": 536,
+ "height": 321,
+ "bytes": 80945,
+ "sha256": "9099a54c4d0aab4395ee013123f7bc5b3490a4fd9f4092738fc8d6c41596e704",
+ "thumbWidth": 1200,
+ "thumbHeight": 719,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:34:24.848Z",
+  "summary": "Replaced Illustrative with Example in the subtitle and applied automatic zinc greys while keeping the ten-step blue scale.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 297160,
+   "docxBytes": 251116,
+   "at": "2026-12-13T21:33:22.671Z"
+  }
+ }
+}

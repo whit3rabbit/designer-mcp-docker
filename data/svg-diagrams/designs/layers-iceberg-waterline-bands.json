@@ -1,0 +1,32 @@
+{
+ "id": "layers-iceberg-waterline-bands",
+ "title": "Layers · faceted iceberg at a waterline · visible tip and submerged bands · icon in each band · alternating side labels with leaders",
+ "description": "A low-poly iceberg in facets of one hue, its tip above a calm waterline and its submerged mass cut into two to five bands that deepen in tone with depth. The tip and every band carry an icon badge, and each is labelled beside the berg, alternately right and left, with a leader from its edge to its title and description. Two keys on the waterline name what lies above and below it.",
+ "usageNote": "Use for one visible part resting on hidden layers: a symptom over its root causes, a product over the work behind it, behaviour over beliefs and values, a cost over its hidden drivers. The first layer is the tip; the rest run from just below the surface to the deepest. Band sizes and the berg's outline are schematic and carry no value. Not for quantities, processes, cycles or rankings by score.",
+ "categories": [
+  "layers",
+  "framework"
+ ],
+ "width": 948,
+ "height": 681,
+ "bytes": 114724,
+ "sha256": "c57af9746ac2a37198727a1ad16e2c7ae454fc03c94a5d0de65885f3d8e7df5d",
+ "thumbWidth": 1200,
+ "thumbHeight": 862,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:57:50.971Z",
+  "summary": "Tightened subtitle, layer headings, and descriptions into parallel active phrasing, moved #184099 to #1e40af, and raised all 11 low-contrast labels onto readable diagram and zinc tones.",
+  "changes": {
+   "textLines": 8,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 425507,
+   "docxBytes": 346619,
+   "at": "2026-12-13T21:56:33.050Z"
+  }
+ }
+}

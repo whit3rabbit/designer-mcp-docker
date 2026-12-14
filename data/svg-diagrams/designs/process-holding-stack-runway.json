@@ -1,0 +1,32 @@
+{
+ "id": "process-holding-stack-runway",
+ "title": "Process · stacked isometric holding racetracks, one queued item per altitude level · plane silhouettes with one trail tile per unit waited · runway below with its throughput and the item landing now",
+ "description": "Two to six oval racetrack rings with real thickness hang one above another on a mast over a ground beacon, one ring per queued item, the lowest holding the item served next. A plane silhouette flies at the same point of every ring, trailed by one tile per whole unit of time it has waited; a numbered label beside each ring gives the item and its wait. A dashed descent leads from the lowest plane to a projected runway slab with threshold and centerline markings, where an optional plane is touching down. The runway's name, its throughput as written and the item landing now sit below it.",
+ "usageNote": "Use for a queue of items waiting on one constrained resource that takes them one at a time: projects waiting for an architecture review board, features waiting for a launch slot, requests waiting on a data team, patients waiting for a theatre slot. The altitude order is the queue order and the trail tiles count the wait exactly; equal spacing between rings shows order only. Not for several parallel resources, for priorities without an order, or for waits above 24 units.",
+ "categories": [
+  "process",
+  "chart"
+ ],
+ "width": 542,
+ "height": 643,
+ "bytes": 226360,
+ "sha256": "dc8c4461cb9ff2cf2bdf99cc06a6e9df538d3154a332465cffa38e824b779723",
+ "thumbWidth": 1200,
+ "thumbHeight": 1424,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:59:49.083Z",
+  "summary": "Rebalanced the heading wrap, changed the subtitle to lead with Example, and fixed the legend grammar from '1 Weeks holding' to '1 week holding'.",
+  "changes": {
+   "textLines": 4,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 380150,
+   "docxBytes": 325529,
+   "at": "2026-12-13T22:59:02.662Z"
+  }
+ }
+}

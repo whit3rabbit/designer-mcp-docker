@@ -1,0 +1,31 @@
+{
+ "id": "cycle-closed-chain-links",
+ "title": "Cycle · closed ring of interlocked oval chain links · alternating over and under at every junction · number in each opening · captions in two columns with leaders",
+ "description": "Four to seven stadium-shaped chain links of real wire width sit across the radii of a regular polygon, each link's ends reaching into its two neighbours' openings. Every neighbouring pair crosses twice, one link over at the inner crossing and under at the outer, with a thin ground-colored gap at each crossing, so the ring reads as a true closed chain. Each wire carries a quiet round-wire shading, each opening holds its stage number, and captions stand upright in two columns, each with a leader to its link, reading clockwise from the top.",
+ "usageNote": "Use for a loop of stages where each depends on the next and the last feeds the first: a continuous improvement loop, a closed supply chain, a customer retention cycle, a learning cycle, a revenue flywheel. The chain is a motif for dependence around the loop; link size and overlap encode no quantities. Not for one-way processes with an end, timelines, hierarchies or comparisons.",
+ "categories": [
+  "cycle"
+ ],
+ "width": 760,
+ "height": 427,
+ "bytes": 61166,
+ "sha256": "4d62716adc381a09701938eb8377ee2b0749a2014c58333f6e69555c6fd86a11",
+ "thumbWidth": 1200,
+ "thumbHeight": 674,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:10:30.189Z",
+  "summary": "Tightened heading, marked subtitle as an example, rebalanced the Measure and Analyze caption wraps to remove orphaned last lines; greys moved to the zinc ramp and the wire shading blues left as they meet contrast",
+  "changes": {
+   "textLines": 8,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 312032,
+   "docxBytes": 262312,
+   "at": "2026-12-13T13:10:17.606Z"
+  }
+ }
+}

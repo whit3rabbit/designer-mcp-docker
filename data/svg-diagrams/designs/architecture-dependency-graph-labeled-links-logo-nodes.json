@@ -1,0 +1,31 @@
+{
+ "id": "architecture-dependency-graph-labeled-links-logo-nodes",
+ "title": "Architecture · dependency graph · layered flow · labeled links · logo node cards",
+ "description": "Measured component cards placed in layers by the direction of their links, joined by orthogonal links routed around the cards, each optionally labeled with its protocol or what flows, with cycles and two-way links allowed.",
+ "usageNote": "Use for three to twelve components that call or depend on each other with no fixed tiers, such as a microservice call map, a service dependency graph, or data lineage between systems, with links labeled by protocol or what flows (gRPC, REST, events). Not for components grouped in networks, subnets, or accounts (use the grouped-panels architecture), stacked layers, data pipelines in stages, process flows, org charts, or comparisons.",
+ "categories": [
+  "architecture"
+ ],
+ "width": 1697,
+ "height": 428,
+ "bytes": 66317,
+ "sha256": "628d329cf264d49ab15b7eeb9e4aa4347ac390e843e0048bbe868300337aa091",
+ "thumbWidth": 1200,
+ "thumbHeight": 303,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:08:58.811Z",
+  "summary": "Rebalanced the Orders service subtitle wrap to drop the orphaned word and let apply move all greys onto the zinc ramp; audit was already clean for contrast, canvas and overlaps.",
+  "changes": {
+   "textLines": 2,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 156244,
+   "docxBytes": 107475,
+   "at": "2026-12-13T13:07:40.958Z"
+  }
+ }
+}

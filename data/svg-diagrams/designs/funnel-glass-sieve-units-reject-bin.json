@@ -1,0 +1,32 @@
+{
+ "id": "funnel-glass-sieve-units-reject-bin",
+ "title": "Funnel · vertical glass funnel · sieve plates between stages · one shaded dot per counted unit · side glass bin stacking the units lost at each stage · stage counts and conversion on the left, losses on the right",
+ "description": "A vertical glass funnel with a lit rim narrows to a spout; three to five stacked bands inside it hold exactly one shaded dot per counted unit, packed in staggered rows that narrow with the walls, and a glass sieve plate separates each band from the next. From every plate an outlet runs to a glass bin beside the funnel that holds exactly the units lost between stages, stacked from its floor in the color of the stage they left. Stage names, counts and derived conversion from the previous stage sit left of the funnel; each bin layer's derived loss, the bin heading and the derived total sit beside and under the bin, with a note stating what one dot stands for.",
+ "usageNote": "Use for three to five stages of one cohort with supplied, non-increasing whole counts, where both what passes and what drops out should stay countable: a sales lead funnel, job applicants through hiring rounds, grant or proposal review, sign-ups through onboarding. One dot stands for a supplied number of units that divides every count, with 1 to 60 dots per stage. The funnel's taper is schematic; the dots carry the counts. Not for counts that grow, stages without counts, fractional amounts or very large volumes that no whole dot value divides.",
+ "categories": [
+  "funnel",
+  "chart"
+ ],
+ "width": 756,
+ "height": 587,
+ "bytes": 110096,
+ "sha256": "9e5dc26222c63f8163d437b9f51e8d05af17ea7a427ecad7322e93493a736497",
+ "thumbWidth": 1200,
+ "thumbHeight": 932,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:48:53.292Z",
+  "summary": "Reworded the subtitle to open with Example and align with the Filtered out label, tightened the footnote grammar and capitalisation, moved greys onto the zinc ramp, and widened the embedded font.",
+  "changes": {
+   "textLines": 2,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 367279,
+   "docxBytes": 309799,
+   "at": "2026-12-13T22:47:56.125Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "framework-chair-ring-slots-contenders",
+ "title": "Framework · musical chairs · isometric ring of solid chairs facing outward, one per slot · one token per contender on a dashed walking loop · seated tokens on chairs, surplus left standing · slot, contender and shortfall counts with the unseated names",
+ "description": "A ring of projected chairs, each with a seat, a back and four legs of real thickness, facing outward around a dashed walking loop. There is one chair per supplied slot and one solid token per named contender: the first contenders sit on the chairs, named beside their chair, and the surplus tokens stand on the loop between the chairs in a warning tone. A column beside the ring counts the slots, the contenders and the derived shortfall, and lists the names left standing.",
+ "usageNote": "Use when more named contenders compete for a fixed number of slots and the request says who gets one: candidates for open roles in a reorganisation, products for shelf space, projects for budget slots, teams for launch windows, vendors for a shortlist. Chair spacing around the ring shows order only. Not for quantities, partial allocations, rankings by score, or cases where every contender is placed.",
+ "categories": [
+  "framework",
+  "chart"
+ ],
+ "width": 842,
+ "height": 453,
+ "bytes": 215869,
+ "sha256": "16fe8d1e91befa655b0e10c2752b26a9b79a264af370593cf6fd2dcc2a1ee849",
+ "thumbWidth": 1200,
+ "thumbHeight": 646,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:43:23.267Z",
+  "summary": "Moved greys to zinc, aligned accent blue numeral #184099 to #1e40af, and widened the embedded font.",
+  "changes": {
+   "textLines": 0,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 249994,
+   "docxBytes": 200067,
+   "at": "2026-12-13T22:42:55.704Z"
+  }
+ }
+}

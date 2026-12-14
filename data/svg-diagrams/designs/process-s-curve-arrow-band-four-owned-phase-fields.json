@@ -1,0 +1,31 @@
+{
+ "id": "process-s-curve-arrow-band-four-owned-phase-fields",
+ "title": "Process · S-curve arrow band · four owned phase fields",
+ "description": "Four fitted arrow phases form one open S-shaped ribbon. Each curved field owns an upright title and description, with distinct start and finish.",
+ "usageNote": "Four-stage onboarding, editorial production or product delivery. A single ordered process without recurrence, branches or quantitative duration.",
+ "categories": [
+  "process"
+ ],
+ "width": 844,
+ "height": 584,
+ "bytes": 153581,
+ "sha256": "019d777dbadd33ba1b65c682a760e8fc8c322486cafa2f6095d3f20986952307",
+ "thumbWidth": 1200,
+ "thumbHeight": 830,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:32:49.433Z",
+  "summary": "Tightened the heading, balanced the phase descriptions onto parallel two-line wraps without orphaned words, and moved the slate text onto the zinc ramp.",
+  "changes": {
+   "textLines": 7,
+   "colors": 2
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 233830,
+   "docxBytes": 176764,
+   "at": "2026-12-13T21:31:34.417Z"
+  }
+ }
+}

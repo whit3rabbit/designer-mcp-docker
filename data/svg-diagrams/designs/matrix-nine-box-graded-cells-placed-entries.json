@@ -1,0 +1,31 @@
+{
+ "id": "matrix-nine-box-graded-cells-placed-entries",
+ "title": "Nine-box grid · two three-level axes · cells graded toward high/high · named entries with initials",
+ "description": "A three-by-three grid of cells formed by two axes of three ordered levels, shaded in one accent that deepens as both levels rise. Each cell has an optional name and a count pill, and lists its entries as initials avatars with names and optional descriptions. Axis arrows, level labels and captions frame the grid.",
+ "usageNote": "Use to place named people, businesses, accounts, suppliers or products into the cell of two supplied three-level assessments: talent reviews (performance against potential), GE-McKinsey style portfolios (attractiveness against strength), account or supplier segmentation. Levels are categories, not scores. Not for numeric positions (use a scatter or quadrant plot), for two-by-two classifications or for more than four entries per cell.",
+ "categories": [
+  "matrix"
+ ],
+ "width": 830,
+ "height": 673,
+ "bytes": 66331,
+ "sha256": "b0e4aab42d63508aae902f2fd35079e99384a536e220f8c08ccce3abacb0f855",
+ "thumbWidth": 1200,
+ "thumbHeight": 973,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:05:43.466Z",
+  "summary": "Subtitle rewritten to mark the data as an example and the count-pill and avatar initials text moved from the near-miss blue #234fad to the accent family step #1e40af; the graded cell tints stay as data.",
+  "changes": {
+   "textLines": 1,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 374835,
+   "docxBytes": 293055,
+   "at": "2026-12-13T14:00:54.753Z"
+  }
+ }
+}

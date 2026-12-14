@@ -1,0 +1,32 @@
+{
+ "id": "matrix-circular-plus-quadrants",
+ "title": "Matrix · sculpted circular plus quadrants · beveled 3D arc brackets · inlaid central plus hub · centered circular icon badges · flanking callouts",
+ "description": "Four peer quadrants forming a sculpted dimensional circle whose stepped inner cutouts carve a central negative-space plus sign around an inlaid central hub carrying the shared outcome label. Each quadrant arc is drawn with an extruded 3D thickness skirt along its downward-facing arcs and stepped walls, a directional chamfered bevel rim, a pillowed face, lit crest highlights, and a centered circular icon badge over a flat grounded contact shadow. Right-aligned left callouts and left-aligned right callouts anchor to the exact outer circle with markers and leaders.",
+ "usageNote": "Use for four mutually reinforcing pillars, capabilities, or dimensions that combine to create one shared outcome or core value named in the center: platform resilience, product value, workplace effectiveness, or operational excellence. Section areas are schematic and carry no numeric weight, sequence, or axis coordinates. Not for quantitative shares, 2×2 axis-plotted scores, ordered steps, hierarchies, or models with more or fewer than four parts.",
+ "categories": [
+  "matrix",
+  "framework"
+ ],
+ "width": 880,
+ "height": 529,
+ "bytes": 77182,
+ "sha256": "ec8f1c4176fad6888e95337f73244dd9f82118f9e6d4d414154f00cd0df4ce7c",
+ "thumbWidth": 1200,
+ "thumbHeight": 721,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:55:33.914Z",
+  "summary": "Rewrapped the two three-line callouts to eliminate orphaned final words, updated the Fault isolation heading from #184099 to #1e40af, and mapped neutrals onto the zinc ramp.",
+  "changes": {
+   "textLines": 4,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 421248,
+   "docxBytes": 362937,
+   "at": "2026-12-13T21:54:49.662Z"
+  }
+ }
+}

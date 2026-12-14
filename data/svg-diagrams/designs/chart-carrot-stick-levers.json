@@ -1,0 +1,32 @@
+{
+ "id": "chart-carrot-stick-levers",
+ "title": "Chart · carrot and stick · ranked rows on two mirrored effect half-axes · carrot roots and bark sticks drawn to exact length · carrot tops in a central gutter",
+ "description": "Three to eight levers ranked from the largest measured effect down, each drawn on one row as an object whose length from its zero line is exactly its effect on one shared scale. Incentives are tapered carrot roots with ridged skin running right from the central gutter, their feathery tops growing inside it; penalties and mandates are wooden sticks with bark grain, a knot, a side twig and a cut end running left. Each lever's label sits across the gutter on the empty side, its value at the object's tip, over mirrored axes with matching ticks and a caption naming the measure.",
+ "usageNote": "For comparing the measured effect of incentive levers against penalty or mandate levers on one outcome: adoption drivers in a rollout, behaviour-change or public-health policies, compliance programs, sales-team motivation schemes, customer payment terms. Every effect is positive and shares one unit, with at least one carrot and one stick. Not for judged scores without a measurement, levers that reduced the outcome, unrelated measures, or forces for and against a change (use a force-field design).",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 784,
+ "height": 561,
+ "bytes": 78654,
+ "sha256": "939be94b1d301557f9e3240bbd24e4fd61b229fad13a5465d92caf075fb0c07b",
+ "thumbWidth": 1200,
+ "thumbHeight": 859,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:06:38.114Z",
+  "summary": "Subtitle now leads with Example instead of Illustrative; rewrapped two lever labels to remove orphaned words; greys moved to zinc",
+  "changes": {
+   "textLines": 5,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 282288,
+   "docxBytes": 220477,
+   "at": "2026-12-13T15:05:15.103Z"
+  }
+ }
+}

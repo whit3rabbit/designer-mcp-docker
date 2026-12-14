@@ -1,0 +1,32 @@
+{
+ "id": "sankey-two-columns-proportional-flow-bands",
+ "title": "Sankey · two columns · proportional flow bands · exact-value key",
+ "description": "Positive measured flows join two ordered columns with quantity-scaled bands, derived node totals and a side key of exact edge values.",
+ "usageNote": "Use for supplied flows of one common quantity from named sources to named destinations, such as traffic routing or expenditure allocation. Unlike a two-column mapping, band thickness encodes value and totals derive from edges. Not a multi-stage conservation model, arbitrary dependencies, inferred missing flows or mixed units.",
+ "categories": [
+  "chart",
+  "architecture"
+ ],
+ "width": 796,
+ "height": 550,
+ "bytes": 51453,
+ "sha256": "bb73c76ac8cb5d4955bf268a5840437f0cb2d3b98c0ce22c87ee7212ce29d68e",
+ "thumbWidth": 1200,
+ "thumbHeight": 829,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T23:06:35.925Z",
+  "summary": "Replaced Illustrative with Example in the heading, tightened the two-line scale note, moved neutrals to zinc, and restored separation for the Telephone flow band and destination bars.",
+  "changes": {
+   "textLines": 3,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 203565,
+   "docxBytes": 144612,
+   "at": "2026-12-13T23:04:16.357Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "steps-ascending-cylinder-tiers",
+ "title": "Process · ascending 3D cylinder staircase · top-face icon medallions · stair-stepped callouts",
+ "description": "Three to six 3D cylindrical discs climbing diagonally from bottom-left to top-right, each resting on the right shoulder of the tier below with a lit elliptical top face holding an icon badge, a shaded curved wall holding its step index, cast contact shadows, optional value-proportional wall heights, and stair-stepped right-hand callout cards.",
+ "usageNote": "Use for three to six progressive stages, maturity tiers, revenue expansion ladders, or capability milestones that build upward step by step. Optionally scale cylinder heights proportionally to supplied positive values. Works across SaaS account expansion, organizational maturity, phased implementation roadmaps, and cumulative funding tiers. Not for branching decisions, cyclical loops, or datasets with extreme value ratios where a tier wall becomes too thin to read.",
+ "categories": [
+  "process",
+  "layers"
+ ],
+ "width": 870,
+ "height": 622,
+ "bytes": 64650,
+ "sha256": "32a9dd4f4820a41431badd120841e897e12bc3e8fb2cb24cdb81ed373be2e5b3",
+ "thumbWidth": 1200,
+ "thumbHeight": 858,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:51:36.051Z",
+  "summary": "Moved slate and black neutrals onto the zinc ramp and widened the embedded Inter font to 242 characters; text and 42-step blue value scale kept unchanged.",
+  "changes": {
+   "textLines": 0,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 438367,
+   "docxBytes": 361775,
+   "at": "2026-12-13T21:50:30.261Z"
+  }
+ }
+}

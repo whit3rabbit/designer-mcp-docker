@@ -1,0 +1,32 @@
+{
+ "id": "timeline-parallel-rails-period-aligned-milestones",
+ "title": "Timeline · parallel rails · period-aligned milestones · point markers",
+ "description": "Parallel track rails across equal-width schematic period columns, showing discrete milestone events with point markers, concise captions, and vertical stacks for coincident milestones.",
+ "usageNote": "Use for two to four parallel tracks (teams, products, or historical streams) across three to six shared periods with two to twelve total milestone events. Shows discrete point-in-time milestones aligned to periods, with empty positions preserved and coincident events stacked vertically. Does not show continuous duration bars (use roadmap-swimlanes-period-columns-bars) or single linear timelines.",
+ "categories": [
+  "timeline",
+  "roadmap"
+ ],
+ "width": 1248,
+ "height": 624,
+ "bytes": 64040,
+ "sha256": "c2a4871e178fc2885a9aaa30a4a7b216654a8dd5a24590c38684ed2157d77108",
+ "thumbWidth": 1200,
+ "thumbHeight": 600,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:05:32.553Z",
+  "summary": "Subtitle now opens with Example instead of Illustrative, and the two three-line card captions were rewrapped so no line ends on a single orphaned word; greys moved to the zinc ramp.",
+  "changes": {
+   "textLines": 6,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 285451,
+   "docxBytes": 223769,
+   "at": "2026-12-13T15:03:25.361Z"
+  }
+ }
+}

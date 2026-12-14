@@ -1,0 +1,32 @@
+{
+ "id": "comparison-road-loops-rework-detours",
+ "title": "Comparison · parallel solid roads from one start line to one end line · one self-crossing loop with an overpass per supplied repeat · straight direct route · derived multiples of the direct route",
+ "description": "Two to five solid asphalt roads with real width and thickness run side by side across a floor seen from above, from one shared start line to a checkered end line. The direct route runs straight; every other road ties itself into one loop per supplied repeat, each loop crossing itself on a raised deck that casts its shadow on the road below. Beside each road its name, loop count, value and reason; past the end line its value as a multiple of the direct route's.",
+ "usageNote": "Use to compare routes through the same work by how often each goes back over the same ground: process variants with rework rounds, approval chains with resubmissions, customer journeys with repeat contacts, delivery paths with re-handoffs. Exactly one route is direct; up to four loops per road. Loop size and road length are schematic. Not for sequential steps, branching flows, timelines or routes with no shared start and end.",
+ "categories": [
+  "comparison",
+  "process"
+ ],
+ "width": 886,
+ "height": 635,
+ "bytes": 122748,
+ "sha256": "3d8058c6d68f4b1e0c2dc43aa5c1f43d276eaaf77c334197a2cc3ee1a632e010",
+ "thumbWidth": 1200,
+ "thumbHeight": 860,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:49:40.605Z",
+  "summary": "Rewrapped route descriptions and footer to remove orphaned and mid-phrase line breaks, unified the four multiple captions to read direct route, and moved the near-miss text blue 184099 to the accent-family 1e40af.",
+  "changes": {
+   "textLines": 12,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 451688,
+   "docxBytes": 388831,
+   "at": "2026-12-13T13:48:13.583Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "comparison-winners-podium",
+ "title": "Comparison · winners podium of touching solid blocks · heights to scale from the values · first place center, second left, third right · rank medallion on each front face · value, name and description above",
+ "description": "Three to five touching blocks with real thickness stand on a shared neutral stage as a podium: first place in the middle, second to its left, third to its right and further places outward. Each block's height is its value to scale from zero at the stage top, which carries the scale note, its front face carries a medallion with its derived rank, and its value, name and description stand above its top.",
+ "usageNote": "Use for three to five ranked entries measured in one unit: top sellers by revenue, regions by growth, vendors by evaluation score, teams by votes, products by adoption. Heights are the values to scale from zero, and ranks follow the values, with ties sharing a rank. Not for unranked options, values in different units, negative values, or an entry under 30% of the leader's value.",
+ "categories": [
+  "comparison",
+  "chart"
+ ],
+ "width": 1166,
+ "height": 617,
+ "bytes": 76583,
+ "sha256": "ae7f325eab69c4d5cb7a1d5dc4b3f062dba3495dc748e55b1aa1bdbf21208e1e",
+ "thumbWidth": 1200,
+ "thumbHeight": 635,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:42:28.266Z",
+  "summary": "Rewrapped four podium descriptions to remove orphaned words and moved neutrals onto the zinc ramp.",
+  "changes": {
+   "textLines": 9,
+   "colors": 13
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 300457,
+   "docxBytes": 229364,
+   "at": "2026-12-13T22:41:12.828Z"
+  }
+ }
+}

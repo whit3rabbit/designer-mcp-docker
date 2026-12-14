@@ -1,0 +1,32 @@
+{
+ "id": "chart-spiral-fan-petals",
+ "title": "Spiral fan chart · area-proportional curved teardrop petals · ringed hub · balanced side callouts",
+ "description": "Five to eight curved teardrop petals radiating in a clockwise Nautilus-style spiral around a ringed central hub icon, where every petal is uniformly scaled by sqrt(value / maxValue) so petal area encodes exact numeric magnitude. Each petal carries a directional gradient, specular edge highlight, and contrast-checked icon inside its outer lobe, paired with balanced left and right detail cards carrying value pills and non-crossing leaders.",
+ "usageNote": "Suits ranked breakdowns, budget allocations, spend mixes, or share comparisons of 5–8 quantitative categories where readers want to see relative magnitude at a glance in an expressive radial spiral: cloud spend by service, revenue mix by segment, budget allocation, or channel volume. Petal areas are strictly proportional to supplied values. Not for negative values, time-series trends, or unordered qualitative lists.",
+ "categories": [
+  "chart",
+  "hub-and-spoke"
+ ],
+ "width": 894,
+ "height": 455,
+ "bytes": 61899,
+ "sha256": "e132f4b3f56d841109746b4dae7ad32fb62724b414f65013bc123d3d22066250",
+ "thumbWidth": 1200,
+ "thumbHeight": 611,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:21:14.234Z",
+  "summary": "Removed (illustrative) from the heading, marked the subtitle as example data, shifted Observability text from #184099 to #1e40af, and raised contrast on Data Warehouse and Core Compute headings using their card pill colours.",
+  "changes": {
+   "textLines": 2,
+   "colors": 12
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 352395,
+   "docxBytes": 298370,
+   "at": "2026-12-13T22:19:41.506Z"
+  }
+ }
+}

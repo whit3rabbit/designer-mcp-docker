@@ -1,0 +1,32 @@
+{
+ "id": "chart-diverging-scale-neutral-centered-rows",
+ "title": "Chart · five-class ordered scale · diverging neutral-centered rows · count ledgers",
+ "description": "Two or three rows split their supplied counts across one five-class ordered scale: lower classes extend left, higher classes right and the neutral class straddles the center. Lettered class keys, whole-count ledgers and a shared share ruler preserve each row's exact composition.",
+ "usageNote": "For complete supplied counts on one five-class ordered scale compared across two or three groups: survey agreement by segment, review star ratings by product, risk ratings by business unit, performance grades by team or difficulty ratings by release. The neutral class is centered geometrically while its full count stays in the ledger; empty rows keep zero counts without invented proportions. Not for scales with other than five classes, unordered categories, signed values, averages or an inferred score, favorability, significance or verdict.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 800,
+ "height": 423,
+ "bytes": 58723,
+ "sha256": "8953fb887171384fadd72965088476f2a525f3a7e7a5218a6e9e9c0a244ad5c3",
+ "thumbWidth": 1200,
+ "thumbHeight": 635,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:51:23.592Z",
+  "summary": "Subtitle now opens with Example instead of Fictional; greys moved onto the zinc ramp; the five-step blue scale and all other text kept as data.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 183504,
+   "docxBytes": 128547,
+   "at": "2026-12-13T15:49:03.788Z"
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "layers-snail-unrolled-bands",
+ "title": "Layers · snail coil of nested bands · each band unrolls into its own label lane · folded number tabs · icon badges on a shared spoke",
+ "description": "Four to seven nested levels drawn as concentric bands of real thickness, the core innermost. Each band is one continuous strip: three quarters of a circle around the core, joined tangentially to a straight lane that runs right and carries the level's title and optional description, ending in a numbered tab folded up off the floor. Icon badges sit where every band crosses one shared diagonal spoke, and the bands deepen in tone toward the core.",
+ "usageNote": "Use for levels that each contain or build on the one inside them: rollout rings from the core team to general availability, circles of stakeholders from owners to the public, nested data-access or security scopes, a maturity model where each level extends the last. Not for unrelated categories, a process with a start and an end, or sized quantities: equal band widths and lane lengths show order and nesting, not size.",
+ "categories": [
+  "layers"
+ ],
+ "width": 760,
+ "height": 591,
+ "bytes": 182120,
+ "sha256": "9d12d5ce052fde86060a1a42ed20f8bbd54c6464113ee3ed30ae813cf8b7de38",
+ "thumbWidth": 1200,
+ "thumbHeight": 933,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:11:48.992Z",
+  "summary": "No text or colour edits were needed: the wording was already tight and the twelve blues are a value scale kept as data, so only the automatic zinc grey moves and the widened embedded font changed the diagram, with the audit clean at zero low contrast, zero past-canvas and zero overlaps.",
+  "changes": {
+   "textLines": 0,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 331744,
+   "docxBytes": 271463,
+   "at": "2026-12-13T14:11:21.371Z"
+  }
+ }
+}

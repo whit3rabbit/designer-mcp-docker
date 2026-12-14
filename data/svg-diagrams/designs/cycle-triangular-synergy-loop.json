@@ -1,0 +1,32 @@
+{
+ "id": "cycle-triangular-synergy-loop",
+ "title": "Cycle · triangular synergy loop · three interlocking ribbons · callout cards",
+ "description": "Three 120-degree rotationally symmetric interlocking ribbon arms form a closed equilateral synergy triangle with uniform channel seams, centered icon badges, and three leader-linked callout cards.",
+ "usageNote": "Explaining three mutually reinforcing pillars, forces, or capabilities that interlock into one continuous synergy loop (such as People-Process-Technology, Insight-Execution-Ownership, or Strategy-Operations-Culture). Fixed three-part schematic structure; not for variable counts, quantitative shares, or branching workflows.",
+ "categories": [
+  "cycle",
+  "framework"
+ ],
+ "width": 816,
+ "height": 475,
+ "bytes": 54203,
+ "sha256": "451dc4ebde87b4cebad1675690d649f38155432cad84d157820230d277b94b73",
+ "thumbWidth": 1200,
+ "thumbHeight": 699,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:51:41.390Z",
+  "summary": "Subtitle now leads with Example, the Customer Insight body was rewrapped to remove the orphaned last word, and the near-miss accent stop #245cd6 moved to the accent-family #1d4ed8; audit stays at zero findings.",
+  "changes": {
+   "textLines": 5,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 264112,
+   "docxBytes": 210821,
+   "at": "2026-12-13T14:49:19.752Z"
+  }
+ }
+}

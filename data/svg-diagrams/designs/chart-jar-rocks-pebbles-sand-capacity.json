@@ -1,0 +1,32 @@
+{
+ "id": "chart-jar-rocks-pebbles-sand-capacity",
+ "title": "Capacity chart · glass jar filled to exact height · big rocks, pebbles and sand as counted stones and grains · unused room below the capacity line · labels on leaders",
+ "description": "A lidded glass jar whose body, from floor to a dashed capacity line, holds the supplied capacity. Three layers fill it from the floor in priority order, each exactly as tall as its value: big rocks and pebbles as shaded, packed stones counted against a stated value per stone, curving with the jar's round front, and sand as fine grains. The room left above the fill is the unused capacity. A ruler beside the jar marks each cumulative level, leaders tie every layer and the unused room to its label, value and description, and a key states what one rock and one pebble hold.",
+ "usageNote": "Use to show how one fixed capacity is filled most important first, the big rocks metaphor: a working week by priority, a budget by must-have, nice-to-have and filler items, sprint points by committed, stretch and small tasks, portfolio capacity by strategic bets, improvements and upkeep. Layer heights are exact on the capacity's scale, so the layers together must fit within it. Not for more or fewer than three layers, amounts over capacity, comparisons of several capacities, or trends.",
+ "categories": [
+  "chart",
+  "stats"
+ ],
+ "width": 636,
+ "height": 583,
+ "bytes": 110861,
+ "sha256": "bffe5e1e6545cffe804df886084a174de7a24fd0f16f9381cfdc3207d2f1afde",
+ "thumbWidth": 1200,
+ "thumbHeight": 1100,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:34:35.599Z",
+  "summary": "Balanced the Big rocks and Pebbles multi-line descriptions to eliminate the orphaned word and align list conjunctions, moved #184099 to #1e40af, and applied zinc neutrals with widened embedded Inter font.",
+  "changes": {
+   "textLines": 6,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 540769,
+   "docxBytes": 479048,
+   "at": "2026-12-13T21:33:45.553Z"
+  }
+ }
+}

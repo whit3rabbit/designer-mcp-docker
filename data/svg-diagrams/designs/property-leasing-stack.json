@@ -1,0 +1,32 @@
+{
+ "id": "property-leasing-stack",
+ "title": "Commercial property · leasing stack and rent roll",
+ "description": "Read leased and available floor area from a building section. The rent roll keys each lease to its floor segment and expiry year.",
+ "usageNote": "Supply floors in bottom-to-top order, their rentable areas and a complete rent roll in square meters. Each lease is a separate suite, with a unique suite label. Unallocated area is vacant. Width represents area; the drawing is a schematic section.",
+ "categories": [
+  "framework",
+  "comparison"
+ ],
+ "width": 624,
+ "height": 359,
+ "bytes": 61843,
+ "sha256": "04c5618404ca6625525d9741877c266842d1367af643e9acb86fad2650dcfa74",
+ "thumbWidth": 1200,
+ "thumbHeight": 690,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:21:26.800Z",
+  "summary": "Replaced Illustrative with Example in the subtitle and applied the zinc neutral ramp while preserving all suite tints and rent roll data.",
+  "changes": {
+   "textLines": 1,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 184161,
+   "docxBytes": 134051,
+   "at": "2026-12-13T22:19:42.355Z"
+  }
+ }
+}

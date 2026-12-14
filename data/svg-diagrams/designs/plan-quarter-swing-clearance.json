@@ -1,0 +1,32 @@
+{
+ "id": "plan-quarter-swing-clearance",
+ "title": "Swing clearance · matched floor plans · exact sweep overlap",
+ "description": "Two floor plans preserve the same pivot, panel reach and obstacles. The hatched portions show precisely where an obstacle intersects the panel's quarter-turn sweep.",
+ "usageNote": "Use for nominal full-height intersections with a hinged door, gate or equipment access panel. The model treats the panel as a straight radius swinging from the positive X axis to the positive Y axis.",
+ "categories": [
+  "comparison",
+  "anatomy"
+ ],
+ "width": 800,
+ "height": 637,
+ "bytes": 57140,
+ "sha256": "bdea175f4ea29e220b90b3aef2ef26330a13bbb291c8f178bab3ce9f47824d3d",
+ "thumbWidth": 1200,
+ "thumbHeight": 956,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:43:02.860Z",
+  "summary": "Subtitle now leads with Example, the all-caps section label is sentence case, and the term obstacle is used consistently in the two panel status lines; greys moved to zinc automatically.",
+  "changes": {
+   "textLines": 4,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 286204,
+   "docxBytes": 207748,
+   "at": "2026-12-13T15:39:49.220Z"
+  }
+ }
+}

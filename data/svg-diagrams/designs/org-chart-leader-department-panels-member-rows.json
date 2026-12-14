@@ -1,0 +1,31 @@
+{
+ "id": "org-chart-leader-department-panels-member-rows",
+ "title": "Org chart · leader card over department panels · elbow links · initials member rows",
+ "description": "One measured leader card connects through a shared hierarchy rail to two to five department panels. Each panel has a measured icon header and ordered member cards, with initials for supplied names and role icons for unnamed people. Member ordering shows membership rather than additional reporting lines.",
+ "usageNote": "Use for people grouped into two to five teams under one leader, with one to six members per team and up to twenty total. Names may be supplied independently; unnamed people use role icons. Use a reporting-tree design for deep individual reporting chains.",
+ "categories": [
+  "org-chart"
+ ],
+ "width": 1032,
+ "height": 659,
+ "bytes": 64671,
+ "sha256": "054b0cd24a73766da72de1e6125afb120056d311e90904e08860df871126bd64",
+ "thumbWidth": 1200,
+ "thumbHeight": 766,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:19:33.961Z",
+  "summary": "Normalized the initials and icon blue #234fad to the accent-family step #1e40af; text kept as authored since the diagram is name and role data and the audit was already clean.",
+  "changes": {
+   "textLines": 0,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 325047,
+   "docxBytes": 254349,
+   "at": "2026-12-13T13:18:23.759Z"
+  }
+ }
+}

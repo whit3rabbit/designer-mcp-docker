@@ -1,0 +1,32 @@
+{
+ "id": "framework-barbell-plates-safe-risky-ends",
+ "title": "Framework · barbell · solid plates loaded at a safe and a risky end · plate face area proportional to amount · empty middle bracket · leadered plate labels",
+ "description": "A solid barbell lies in three-quarter view: a lit cylindrical bar with collars and clamps, and at each end one to five named parts loaded as true cylindrical plates with rims, recessed faces and hubs. Each plate's face area is exactly proportional to its supplied amount on one shared scale, so the bar tilts until both ends rest on the floor. The bare middle of the bar carries a bracket with the supplied empty-middle caption; each plate has a leader to its name and amount, and each end its name, derived total and share.",
+ "usageNote": "Use for a barbell strategy that concentrates amounts at two extremes and deliberately leaves the middle empty: an investment portfolio split between very safe and very speculative holdings, a product portfolio of core bets and moonshots, a time or skills mix of deep fundamentals and wild experiments, a budget of guaranteed and high-risk spend. Every part needs a positive supplied amount in one common unit. Not for a spread of moderate options, more than two groups, amounts with mixed units, or ends without amounts.",
+ "categories": [
+  "framework",
+  "chart"
+ ],
+ "width": 592,
+ "height": 591,
+ "bytes": 174075,
+ "sha256": "7bd33af32428ca460f7701b7e4220e445a1165783489d11716091d4fee509913",
+ "thumbWidth": 1200,
+ "thumbHeight": 1198,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:44:49.816Z",
+  "summary": "Reworded the subtitle to begin with Example, made the scale caption parallel, and moved the greys onto the zinc ramp while keeping the blue plate scale.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 285213,
+   "docxBytes": 227856,
+   "at": "2026-12-13T22:43:54.450Z"
+  }
+ }
+}

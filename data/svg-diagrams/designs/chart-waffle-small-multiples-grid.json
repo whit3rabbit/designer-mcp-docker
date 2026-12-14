@@ -1,0 +1,32 @@
+{
+ "id": "chart-waffle-small-multiples-grid",
+ "title": "Waffle small multiples · 10×10 beveled unit-tile panels · 50% midline ticks · aligned captions",
+ "description": "Three or four side-by-side 100-cell waffle panels, each displaying an exact integer percentage (0–100) as beveled unit tiles filled bottom-to-top, left-to-right inside a recessed 10×10 tray with 50% midline reference ticks, a bold percentage header, an exact out-of-100 pill, and an aligned title and description below.",
+ "usageNote": "Suits comparing 3–4 independent integer percentage metrics out of 100 side by side: workflow self-service rates, survey agreement across questions, regional adoption shares, compliance pass rates, or capacity utilization. Each panel encodes an exact integer 0–100 (1 cell = 1%) with explicit unit key and reading-order note. Not for fractional percentages, values outside 0–100, or parts of a single shared whole.",
+ "categories": [
+  "chart",
+  "stats"
+ ],
+ "width": 936,
+ "height": 485,
+ "bytes": 114475,
+ "sha256": "6ed4682cebeedbbcea04910f477267d52f17a9d99d0552bef9e51993265be61c",
+ "thumbWidth": 1200,
+ "thumbHeight": 622,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:34:09.923Z",
+  "summary": "Removed (illustrative) from the heading to mark the subtitle as example data, aligned self-service wording in Plan Changes, and moved #184099 text to #1e40af with zinc neutrals.",
+  "changes": {
+   "textLines": 3,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 311262,
+   "docxBytes": 225229,
+   "at": "2026-12-13T22:33:06.388Z"
+  }
+ }
+}

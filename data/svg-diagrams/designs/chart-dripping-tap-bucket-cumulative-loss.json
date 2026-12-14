@@ -1,0 +1,32 @@
+{
+ "id": "chart-dripping-tap-bucket-cumulative-loss",
+ "title": "Cumulative loss chart · dripping tap over a cutaway bucket · one water layer per period, as thick as its loss · rim at the supplied capacity · derived periods until full",
+ "description": "A standpipe tap drips into a tapered bucket cut open down its axis. The bucket's inside depth is one value scale from zero at its floor to the supplied capacity at its rim. Each period's supplied loss is a layer of water in the cut section, as thick as that loss, stacked in time order so every layer's top is the running total; the water surface is the latest total, struck by the falling drops. Each layer is labeled with its period, running total and added loss, and the rim label derives how many periods remain until the bucket is full if the latest loss repeats.",
+ "usageNote": "Use for small recurring losses that add up toward a limit: revenue leakage against a write-off tolerance, churned seats against a retention allowance, unplanned downtime hours against a service budget, scrap against a waste allowance, cost overruns against a contingency. Needs three to eight positive losses at equal periods in one unit, totaling less than the capacity. Not for stocks that fall or recover, several series, losses split by cause (use a leaky bucket) or unequal period spacing.",
+ "categories": [
+  "chart",
+  "stats"
+ ],
+ "width": 576,
+ "height": 539,
+ "bytes": 173375,
+ "sha256": "bcd92ba694329d6aec1917f28f0c81b4d16f867d30c278df5de79e064b3adb0b",
+ "thumbWidth": 1200,
+ "thumbHeight": 1123,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:52:05.320Z",
+  "summary": "Rewrapped the subtitle into two balanced lines, removing the orphaned word tolerance; no colour edits were needed as all text already passed contrast and the water scale is data.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 242533,
+   "docxBytes": 187828,
+   "at": "2026-12-13T15:51:11.643Z"
+  }
+ }
+}

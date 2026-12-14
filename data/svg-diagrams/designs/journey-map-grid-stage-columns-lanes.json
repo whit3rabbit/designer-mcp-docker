@@ -1,0 +1,32 @@
+{
+ "id": "journey-map-grid-stage-columns-lanes",
+ "title": "Journey map · stage columns · labeled perspective lanes",
+ "description": "Three to five chronological stage columns, each with an icon and title, cross labeled lanes of supplied actions, thoughts, pain points and opportunities. Missing perspectives are explicit; wholly absent lanes are omitted.",
+ "usageNote": "Use for customer or user journeys with stage-specific actions and observations, such as onboarding research or service design. Not for dated timelines, option comparisons or internal process charts without a user perspective.",
+ "categories": [
+  "journey",
+  "table"
+ ],
+ "width": 1160,
+ "height": 482,
+ "bytes": 61357,
+ "sha256": "0004bac996aee4d24d027ba71d6648a85109b9075151934cdaf9d23e8312e8f0",
+ "thumbWidth": 1200,
+ "thumbHeight": 499,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:09:35.269Z",
+  "summary": "Made stage names parallel verb phrases (First value to See value), reworded three cells to drop apostrophes (I hope this is quick, does not know, each plan limit), keeping all facts; greys moved to zinc, audit stayed clean.",
+  "changes": {
+   "textLines": 4,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 297662,
+   "docxBytes": 242136,
+   "at": "2026-12-13T13:08:48.452Z"
+  }
+ }
+}

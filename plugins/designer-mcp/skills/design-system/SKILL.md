@@ -39,7 +39,10 @@ Ground every visual decision in real product evidence before implementation—ne
 | PDFs (`.pdf`) | [../designer-documents/pdf/SKILL.md](../designer-documents/pdf/SKILL.md) |
 | New vendored design-system template | [design-template-authoring/SKILL.md](design-template-authoring/SKILL.md) |
 | Web UI craft for the locked direction | [frontend-design/SKILL.md](frontend-design/SKILL.md) |
+| Tailwind v4 class lint, v3 migration, `@theme` token audit | [../designer-tailwindcss/SKILL.md](../designer-tailwindcss/SKILL.md) |
 | Component libraries (HeroUI, Mantine, daisyUI, Base UI, shadcn, UI kits, `@ui-sdk/*`) | [../designer-mcp/SKILL.md](../designer-mcp/SKILL.md) |
+
+Sibling skills ship together in the plugin. If a linked sibling is missing (this skill was installed alone), [../designer-mcp/references/skill-directory.md](../designer-mcp/references/skill-directory.md) has the install commands; without it, continue with the craft references below.
 
 ## Craft & Workflow References (Load On Demand)
 

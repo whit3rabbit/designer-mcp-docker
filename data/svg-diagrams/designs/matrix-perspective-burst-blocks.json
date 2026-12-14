@@ -1,0 +1,32 @@
+{
+ "id": "matrix-perspective-burst-blocks",
+ "title": "Perspective burst matrix · 1-point 3D extruded frustum blocks · central chevron hub · corner detail cards",
+ "description": "Four 1-point perspective 3D square frustum blocks bursting diagonally outward from a central four-quadrant rounded-chevron base plate. Each block renders receding depth-shaded inner side walls converging mathematically toward the central vanishing point and a lit rounded front face carrying a centered icon. When numeric values are supplied, front face areas scale proportionally to value and projection distance follows exact pinhole perspective. Four aligned corner detail cards link to each block.",
+ "usageNote": "Suits four-quadrant allocation models, strategic investment portfolios, balanced scorecards, or four-pillar matrices where each quadrant has a distinct weight or equal role: R&D budget allocation, portfolio priorities, growth levers, or capability investments. When numeric values are supplied, front face areas are proportional to value; otherwise all four blocks are equal schematic shapes. Not for linear processes or hierarchies.",
+ "categories": [
+  "matrix",
+  "framework"
+ ],
+ "width": 964,
+ "height": 483,
+ "bytes": 59224,
+ "sha256": "de184ab55473185df5c68092f6a44fab18eeff7bd62440f0d60dd408cf92a0ec",
+ "thumbWidth": 1200,
+ "thumbHeight": 601,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:08:23.904Z",
+  "summary": "Removed parenthetical hedge from title, marked example in subtitle, balanced Security & Trust card wrap, and mapped greys to zinc.",
+  "changes": {
+   "textLines": 4,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 287278,
+   "docxBytes": 230575,
+   "at": "2026-12-13T22:06:51.808Z"
+  }
+ }
+}

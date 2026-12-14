@@ -1,0 +1,31 @@
+{
+ "id": "chart-bathtub-section-hazard-regimes",
+ "title": "Bathtub curve · tub cut through its length · inner floor traced through each period's rate · interior banded by phase · clawfoot shell on the period axis",
+ "description": "A bathtub cut along its length and seen square to the cut, with real wall thickness, rolled rims, a back wall and claw feet standing on the period axis. The inner floor of the cut is a smooth no-overshoot curve through each period's rate on a value scale from zero at the left; the interior behind the cut is tinted in three bands, one per supplied phase, bracketed and captioned above. Period labels and their exact values run in two rows under the feet.",
+ "usageNote": "Use for a rate that falls, settles and then rises with age or tenure, the bathtub curve: equipment failure rate by years in service, customer churn by months since signup, employee attrition by tenure, warranty claims by product age. Needs 6 to 20 consecutive equal-length periods and three phases with supplied boundaries. Not for cumulative totals, unordered categories, several series, or a rate without a falling, flat and rising phase.",
+ "categories": [
+  "chart"
+ ],
+ "width": 754,
+ "height": 559,
+ "bytes": 207449,
+ "sha256": "ec45058e13af7f887e069a213f309d30b407de2b235b40f72af1c47a35a78120",
+ "thumbWidth": 1200,
+ "thumbHeight": 890,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:25:49.988Z",
+  "summary": "Reworded the subtitle to fleet tracked 2014 to 2025, rebalanced the Early failures caption so no line is an orphan, and made the Useful life caption a clause parallel to its siblings; greys moved onto the zinc ramp and the scale colours stayed.",
+  "changes": {
+   "textLines": 4,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 252171,
+   "docxBytes": 191777,
+   "at": "2026-12-13T14:23:47.991Z"
+  }
+ }
+}

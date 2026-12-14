@@ -1,0 +1,31 @@
+{
+ "id": "swot-quadrant-letter-badges-bullets",
+ "title": "SWOT quadrants with letter badges and points",
+ "description": "Four measured SWOT cards with initials derived from displayed labels and bullet points, keeping internal factors above external factors.",
+ "usageNote": "Use for a classic SWOT analysis of one company, product, team, or plan with two to six points per part. Not for comparisons of two options, pros and cons lists, 2×2 matrices with other axes, or processes.",
+ "categories": [
+  "swot"
+ ],
+ "width": 716,
+ "height": 424,
+ "bytes": 52808,
+ "sha256": "59d54f9874804068d6983c71025e9bc55e27ba281c0d4c7ef7e43876ae5637fd",
+ "thumbWidth": 1200,
+ "thumbHeight": 711,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:20:48.987Z",
+  "summary": "Rebalanced the two-line strengths bullet so no line is a single orphaned word, moved the off-ramp badge letter blue #234fad to the accent ramp step #1e40af, and let the greys settle on the zinc ramp.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 242723,
+   "docxBytes": 186049,
+   "at": "2026-12-13T13:18:39.816Z"
+  }
+ }
+}

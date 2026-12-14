@@ -1,0 +1,32 @@
+{
+ "id": "chart-knockout-bracket",
+ "title": "Knockout bracket · mirrored halves meeting at a central final · runs thickening per win · highlighted champion path · round lanes · per-slot scores",
+ "description": "A single-elimination bracket of 8 or 16 entrants in two mirrored halves of round lanes that converge on a central final. Every entrant draws a run toward the centre through rounded elbow junctions that merge each pair into the slot it feeds; a run thickens with each match won, an eliminated run stops in a dot just short of the winner's turn, and the champion's run is drawn in the accent on a tint casing from its first slot through the final marker to a champion card with a trophy badge. Slots carry each entrant's name at the outer edge and its supplied score at the inner edge; advancing slots are bordered cards, eliminated slots quiet, the champion's tinted.",
+ "usageNote": "Use for head-to-head elimination results with 8 or 16 entrants: feature or product playoffs, sales-region contests, pitch competitions, idea challenges, vendor shortlists, internal tournaments. Every match needs a supplied winner; scores are optional for every match or none. Not for round-robin standings, rankings without head-to-head matches, brackets of other sizes, or contests still in progress.",
+ "categories": [
+  "comparison",
+  "tree"
+ ],
+ "width": 1724,
+ "height": 507,
+ "bytes": 73328,
+ "sha256": "021a8398e13956edf6568af5840bb1b32000a35749aad5fedc63b52ce5825536",
+ "thumbWidth": 1200,
+ "thumbHeight": 353,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:09:53.243Z",
+  "summary": "Reworded the subtitle into a full sentence and normalised the champion blue to the accent ramp: text to #1e40af, tint to #dbeafe; greys moved to zinc automatically. Audit stays clean.",
+  "changes": {
+   "textLines": 1,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 251300,
+   "docxBytes": 198292,
+   "at": "2026-12-13T13:08:42.014Z"
+  }
+ }
+}

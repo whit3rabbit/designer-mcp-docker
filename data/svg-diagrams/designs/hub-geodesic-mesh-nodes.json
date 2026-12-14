@@ -1,0 +1,32 @@
+{
+ "id": "hub-geodesic-mesh-nodes",
+ "title": "Geodesic mesh hub · triangulated polyhedral wireframe · double-rimmed numbered nodes · linked side cards",
+ "description": "A central ringed hub medallion embedded inside a deterministic multi-tier triangulated geodesic wireframe sphere with subtle directional low-poly facet shading and precision lattice vertex dots. Four to seven double-rimmed numbered outer nodes anchor to the mesh perimeter with accent-tinted structural chords and pair 1-to-1 with balanced left and right detail cards via non-crossing orthogonal leaders.",
+ "usageNote": "Suits networked ecosystems, distribution meshes, multi-stakeholder hubs, or interconnected architecture models with one central coordinator and 4–7 peer outer nodes: partner distribution networks, microservice meshes, supply-chain hubs, knowledge graphs, or stakeholder ecosystems. Not for linear timelines, hierarchies, or quantitative comparisons.",
+ "categories": [
+  "hub-and-spoke",
+  "architecture"
+ ],
+ "width": 992,
+ "height": 479,
+ "bytes": 73941,
+ "sha256": "2b397346f240bfb6b5e30ddccad8419d306f0b7a524466d571e75193a47aa043",
+ "thumbWidth": 1200,
+ "thumbHeight": 580,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:04:36.950Z",
+  "summary": "Dropped the illustrative hedge from the heading, marked the subtitle as an example, recoloured the three low-contrast labels and the near-miss blue card title, and rewrapped the co-sell line so spend drawdown stays together",
+  "changes": {
+   "textLines": 4,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 437092,
+   "docxBytes": 380023,
+   "at": "2026-12-13T14:00:25.752Z"
+  }
+ }
+}

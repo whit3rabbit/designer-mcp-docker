@@ -1,0 +1,31 @@
+{
+ "id": "chart-rose-equal-angle-sectors-area-values-rim-labels",
+ "title": "Chart · rose · equal-angle sectors · area proportional to value · reference rings · rim labels",
+ "description": "Four to twelve equal-angle sectors run clockwise from the top in supplied order, each filled out to the radius at which its area is exactly proportional to its value from a shared zero at the centre. Quiet reference rings carry their measured values on the top seam, every sector's label and exact value sit outside the rim, and a caption names the measure and the area encoding.",
+ "usageNote": "Use for one measure across a cycle of periods or a small set of peer categories, when the shape of the whole pattern matters: monthly sales seasonality, support requests by hour band, weekday footfall, spending by category. Values share one unit and may be zero. Not for negative values, parts that must be read as shares of a total, more than twelve categories, or precise side-by-side comparison of close values.",
+ "categories": [
+  "chart"
+ ],
+ "width": 558,
+ "height": 717,
+ "bytes": 58471,
+ "sha256": "5911c2070a45916cb2ba95f7df329a48a8bb8fa920fc04953a117261e1ca86bc",
+ "thumbWidth": 1200,
+ "thumbHeight": 1542,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T02:45:15.218Z",
+  "summary": "Subtitle now leads with Example instead of Fictional; greys moved to the zinc ramp while the value-shaded blue scale stays untouched.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 329912,
+   "docxBytes": 275278,
+   "at": "2026-12-13T02:43:09.767Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "architecture-cloud-segments",
+ "title": "Architecture · solid cloud slab cut into vertical slices · lit top wall and shaded cut faces · icon badge and title on each slice · rain lines to descriptions beneath",
+ "description": "A puffy cloud drawn as one solid slab of merged round lobes over a flat base, receding up and to the right so its top wall catches the light. The slab is cut into three to six equal vertical slices separated by narrow gaps that reveal each slice's shaded cut face. Each slice carries an icon badge and its title on its front face, and a thin rain line drops from it to a marker and the slice's description beneath.",
+ "usageNote": "Use for three to six peer parts of one hosted or shared whole: the services of a cloud platform, the modules of a SaaS product, the tiers of a hosted architecture, the workstreams of a shared programme, ideas collected in one brainstorm. Slices run left to right in supplied order; their widths are equal and the cloud's outline is schematic, so a slice's height or area carries no value. Not for quantities, processes, hierarchies or rankings.",
+ "categories": [
+  "architecture",
+  "framework"
+ ],
+ "width": 930,
+ "height": 535,
+ "bytes": 76975,
+ "sha256": "7f936e3138330a6a74b96e76f217e98c0a9c6221c939abd8b742507a50f63258",
+ "thumbWidth": 1200,
+ "thumbHeight": 690,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:19:25.032Z",
+  "summary": "Rewrapped the Analytics description so no line ends in an orphaned word (refreshed hourly / for every team); greys moved onto the zinc ramp automatically and no colour edits were needed since every label already met contrast.",
+  "changes": {
+   "textLines": 2,
+   "colors": 11
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 315783,
+   "docxBytes": 249821,
+   "at": "2026-12-13T13:18:00.278Z"
+  }
+ }
+}

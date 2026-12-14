@@ -1,0 +1,31 @@
+{
+ "id": "map-latitude-register",
+ "title": "Map · world map with a latitude-aligned register",
+ "description": "Align a register of supplied observations with the mapped latitude of each site.",
+ "usageNote": "Use for comparing sites from north to south. Keep the actual coordinates and reported amounts.",
+ "categories": [
+  "map"
+ ],
+ "width": 676,
+ "height": 377,
+ "bytes": 261951,
+ "sha256": "12881d0a2aca0938893095bc3ee45be53b3bf71b11858c59bbfba565e2197152",
+ "thumbWidth": 1200,
+ "thumbHeight": 669,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:50:11.103Z",
+  "summary": "Subtitle now opens with Example and names the four sites; greys moved onto the zinc ramp; accent blue and the teal and periwinkle site lines kept.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 300459,
+   "docxBytes": 255299,
+   "at": "2026-12-13T13:38:25.568Z"
+  }
+ }
+}

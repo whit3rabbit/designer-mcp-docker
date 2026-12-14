@@ -1,0 +1,31 @@
+{
+ "id": "chart-candlestick-opening-gap-volume",
+ "title": "Candlestick chart · opening gap · session volume",
+ "description": "Exact OHLC candles sit above matching traded-volume marks. The largest close-to-next-open jump has its own band between the two candles.",
+ "usageNote": "Use for 8 to 13 consecutive market sessions with supplied nonnegative prices and traded unit counts on one consistent basis.",
+ "categories": [
+  "chart"
+ ],
+ "width": 640,
+ "height": 655,
+ "bytes": 57748,
+ "sha256": "b509a1a22418fadb1e34a55ce1ead1bca60aeb13b6b907d8d41e6dd89192e75a",
+ "thumbWidth": 1200,
+ "thumbHeight": 1228,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:07:49.754Z",
+  "summary": "Subtitle now begins with Example instead of Illustrative; greys moved onto the zinc ramp; no colour or layout defects found (audit clean before and after).",
+  "changes": {
+   "textLines": 1,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 197705,
+   "docxBytes": 135522,
+   "at": "2026-12-13T15:06:05.756Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "warehouse-order-pick-path",
+ "title": "Fulfillment · warehouse pick path and walking distance",
+ "description": "Trace one order from dispatch through parallel aisles and back. Storage bays, numbered stops and the travel total all follow the supplied aisle spacing and picking sequence.",
+ "usageNote": "Use a front-cross-aisle return layout. Supply aisle and bay counts, centerline spacings in meters and stops in pick order. Dispatch sits one aisle spacing left of aisle one. Between different aisles, the picker returns to the front.",
+ "categories": [
+  "map",
+  "process"
+ ],
+ "width": 516,
+ "height": 387,
+ "bytes": 60323,
+ "sha256": "94964ead59b8a80b739773538f3cdc8f00bb3b93106060eb0deb94638c92dbd6",
+ "thumbWidth": 1200,
+ "thumbHeight": 900,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:15:59.197Z",
+  "summary": "Reworded subtitle to begin with Example, moved greys onto zinc ramp, and widened embedded font.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 204168,
+   "docxBytes": 145995,
+   "at": "2026-12-13T22:15:34.672Z"
+  }
+ }
+}

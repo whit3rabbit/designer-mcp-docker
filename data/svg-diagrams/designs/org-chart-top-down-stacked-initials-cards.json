@@ -1,0 +1,32 @@
+{
+ "id": "org-chart-top-down-stacked-initials-cards",
+ "title": "Org chart · top-down · elbow links to a manager row · reports stacked on rails · initials cards",
+ "description": "One leader card connects through a shared hierarchy rail to a row of manager cards. Each manager’s direct reports stack on a separate side rail. Measured avatars show supplied initials or role icons, with names and roles in coordinated cards.",
+ "usageNote": "Use for three to fifteen people over up to three reporting levels, with two to five direct reports to the leader and up to five reports per manager. Useful for leadership teams and departments whose teams fit compact vertical stacks. Names may be supplied independently. Use a general tree layout for deeper hierarchies.",
+ "categories": [
+  "org-chart",
+  "tree"
+ ],
+ "width": 968,
+ "height": 619,
+ "bytes": 59505,
+ "sha256": "9b3b3903a9fc71745a384fc1f1b95ae4199812f0f5b81843f59643a93076051c",
+ "thumbWidth": 1200,
+ "thumbHeight": 767,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:43:48.363Z",
+  "summary": "Marked the fictional subtitle as example data and moved the initials badge blue and its tint onto the accent family (#1e40af on #dbeafe); audit was and stays clean.",
+  "changes": {
+   "textLines": 1,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 265998,
+   "docxBytes": 196557,
+   "at": "2026-12-13T14:42:43.782Z"
+  }
+ }
+}

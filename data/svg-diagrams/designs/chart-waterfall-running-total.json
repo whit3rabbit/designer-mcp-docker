@@ -1,0 +1,31 @@
+{
+ "id": "chart-waterfall-running-total",
+ "title": "Waterfall · changes and closing total",
+ "description": "Show how one supplied finite signed opening value and 1–8 ordered changes produce a closing total. Changes have distinct labels up to 24 characters and finite signed values. The renderer computes the running totals; never invent balancing changes. Optional beforeLabel and afterLabel up to 16 characters name the opening and closing totals; omit both for Opening and Closing.",
+ "usageNote": "Show how one supplied finite signed opening value and 1–8 ordered changes produce a closing total. Changes have distinct labels up to 24 characters and finite signed values. The renderer computes the running totals; never invent balancing changes. Optional beforeLabel and afterLabel up to 16 characters name the opening and closing totals; omit both for Opening and Closing.",
+ "categories": [
+  "chart"
+ ],
+ "width": 640,
+ "height": 440,
+ "bytes": 51507,
+ "sha256": "ec045c6d551a0fdbab22bd9cc342347c77167a81593233d29720479bc8132a29",
+ "thumbWidth": 1200,
+ "thumbHeight": 825,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:32:23.972Z",
+  "summary": "Moved slate greys onto the zinc ramp and widened the embedded font; text and accent blue were already clean.",
+  "changes": {
+   "textLines": 0,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 137665,
+   "docxBytes": 77924,
+   "at": "2026-12-13T22:31:41.347Z"
+  }
+ }
+}

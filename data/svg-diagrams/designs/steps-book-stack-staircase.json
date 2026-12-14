@@ -1,0 +1,31 @@
+{
+ "id": "steps-book-stack-staircase",
+ "title": "Steps · hardcover books stacked into a rising staircase · numbered title on each spine · ruled page edges · optional graduation-cap goal · descriptions beside each book",
+ "description": "Three to six hardcover books lying flat, each resting a fixed step further right on the one below so the stack climbs as a staircase. Every book is a solid with two cover boards, a spine across its front carrying the step's number and title between raised bands, and a page block recessed between the boards with ruled page edges on its exposed end. An optional goal stands on the top book as a mortarboard with a tassel. Descriptions sit beside their books, alternating left and right, each on a leader from a marker on its book.",
+ "usageNote": "Use for three to six levels that each build on the one before: learning paths, curricula, certification or skill levels, onboarding programmes, knowledge building in a research or product team. Equal books show order and dependence only, never size, effort or time. Not for cycles, unrelated categories, quantities, parallel tracks or long step titles.",
+ "categories": [
+  "process"
+ ],
+ "width": 1188,
+ "height": 455,
+ "bytes": 145708,
+ "sha256": "b14f5bd6801481c021c9c293928899c9edfd1cd75944d200ed3e6d0566cb5e93",
+ "thumbWidth": 1200,
+ "thumbHeight": 460,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:56:29.767Z",
+  "summary": "Removed orphaned filler word on step 3 with vertical re-centering, rebalanced step 2 line wrap, moved badge 1 text to #1e40af, and mapped greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 3,
+   "colors": 14
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 308413,
+   "docxBytes": 251034,
+   "at": "2026-12-13T21:55:41.195Z"
+  }
+ }
+}

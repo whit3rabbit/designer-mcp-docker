@@ -1,0 +1,32 @@
+{
+ "id": "process-prism-input-output-rays",
+ "title": "Prism · one input into output perspectives",
+ "description": "Decompose one supplied input into 2–5 distinct output perspectives through a triangular prism. Inputs contains exactly one label up to 28 characters. Outputs have distinct labels up to 28 and independently optional specific descriptions up to 80. Rays express conceptual decomposition, not optical measurements or quantitative shares.",
+ "usageNote": "Decompose one supplied input into 2–5 distinct output perspectives through a triangular prism. Inputs contains exactly one label up to 28 characters. Outputs have distinct labels up to 28 and independently optional specific descriptions up to 80. Rays express conceptual decomposition, not optical measurements or quantitative shares.",
+ "categories": [
+  "process",
+  "framework"
+ ],
+ "width": 607,
+ "height": 453,
+ "bytes": 49448,
+ "sha256": "b4ffc062a65ee7addab5eece1e0b9439056b3670843dd5eea529d0f80465c814",
+ "thumbWidth": 1200,
+ "thumbHeight": 895,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:19:05.422Z",
+  "summary": "Replace jargon in the subtitle and footer caption, remove the repeated word in the product description, mute the footer caption to secondary zinc, and move neutrals onto the zinc ramp.",
+  "changes": {
+   "textLines": 3,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 156597,
+   "docxBytes": 105711,
+   "at": "2026-12-13T22:18:16.015Z"
+  }
+ }
+}

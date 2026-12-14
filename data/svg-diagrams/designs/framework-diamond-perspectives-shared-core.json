@@ -1,0 +1,31 @@
+{
+ "id": "framework-diamond-perspectives-shared-core",
+ "title": "Framework · diamond facets · shared core premise",
+ "description": "Four broad diamond facets surround one central premise with complete peer-perspective text integrated in the facets.",
+ "usageNote": "For program plans, career development or partnership design. Four facets show peer perspectives around a common premise, not numerical weights, assessed alignment or a chronological process.",
+ "categories": [
+  "framework"
+ ],
+ "width": 652,
+ "height": 698,
+ "bytes": 50204,
+ "sha256": "d0beaa01e3d61a44931e53858fda1f17f5ef3d28af8537bc109b1941fb4081b5",
+ "thumbWidth": 1200,
+ "thumbHeight": 1284,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:29:30.709Z",
+  "summary": "Sharpened the heading to name the structure, rebalanced the Who-we-serve rewrap to drop its orphaned word; greys moved to zinc automatically, no colour edits needed.",
+  "changes": {
+   "textLines": 3,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 208028,
+   "docxBytes": 151360,
+   "at": "2026-12-13T15:26:51.244Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "table-grouped-option-headers-explicit-shared-cell-bands",
+ "title": "Table · grouped option headers · explicit shared cell bands",
+ "description": "Two column-group headers span four option columns. Each row is a complete partition of explicitly supplied contiguous cells, so shared terms visibly bridge the precise options they apply to.",
+ "usageNote": "Compare service packages by delivery mode, learning formats by provider group, or equipment variants by product family. Shared cells must be supplied as exact contiguous column memberships. Not inferred equivalence, automatic text merging, numeric ranking or a generic spreadsheet.",
+ "categories": [
+  "table",
+  "comparison"
+ ],
+ "width": 648,
+ "height": 485,
+ "bytes": 52107,
+ "sha256": "d24a9935c2f244be65232d903ea052a352599eb83b54bc30426a4db14d9d1812",
+ "thumbWidth": 1200,
+ "thumbHeight": 898,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:52:42.286Z",
+  "summary": "Subtitle now begins with Example, first row label renamed from Service terms to Plans at 14px to match sibling row labels; greys moved to the zinc ramp, blue tints kept, audit stays clean.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 210704,
+   "docxBytes": 148601,
+   "at": "2026-12-13T15:51:33.254Z"
+  }
+ }
+}

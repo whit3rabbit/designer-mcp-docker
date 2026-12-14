@@ -1,0 +1,32 @@
+{
+ "id": "timeline-advent-calendar-doors-countdown",
+ "title": "Timeline · advent calendar box · numbered doors swung open on their hinges to reveal an icon when done · today's door outlined · late doors tinted · derived countdown band · numbered key",
+ "description": "A solid calendar box whose front holds eight to twenty-four numbered doors in reading order. A done door stands open on its hinge, a leaf with real thickness turned out toward the viewer, and reveals a recess holding the icon of the completed work; doors still to come stay closed and print their number. Today's door is outlined, earlier doors not done stay closed in the negative tint, and a band across the box counts the opened, late and remaining doors. A key beside the box lists the opened, late and current doors by number.",
+ "usageNote": "Use for a countdown of working days, weeks, sprints or milestones toward one goal, where each slot is either done or not: the days before a product launch, the weeks of an onboarding programme, the cutover steps of a migration, the sprints before a release. Equal doors show order only, never duration or effort; late is derived from today's door. Not for quantities, percentages, branching plans or tasks without a single order.",
+ "categories": [
+  "timeline",
+  "roadmap"
+ ],
+ "width": 926,
+ "height": 683,
+ "bytes": 148472,
+ "sha256": "8c90fb1a92d59d2d454482d367741a11cafb6bfbf0497e0a27ab76b982d98b4f",
+ "thumbWidth": 1200,
+ "thumbHeight": 885,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:44:08.697Z",
+  "summary": "Subtitle unified on launch wording: release countdown becomes launch countdown; no colour moves needed as all text passes contrast and the blue ramp is data; greys moved to zinc automatically; audit stays clean",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 380592,
+   "docxBytes": 296311,
+   "at": "2026-12-13T14:42:47.244Z"
+  }
+ }
+}

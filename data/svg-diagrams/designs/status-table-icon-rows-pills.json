@@ -1,0 +1,31 @@
+{
+ "id": "status-table-icon-rows-pills",
+ "title": "Status table · icon rows · uppercase headers · status pills",
+ "description": "A table panel with uppercase column headers and icon rows, each showing a title, optional subtitle, up to three shared value columns, and optional fixed-tone status pills. Numbers align right and progress values include measured bars.",
+ "usageNote": "Use for two to eight items that each have the same few facts and, optionally, a status, such as projects with owners and due dates, services with uptime, or leads with priority. Not for comparing options feature by feature, processes, timelines, or hierarchies.",
+ "categories": [
+  "table"
+ ],
+ "width": 644,
+ "height": 529,
+ "bytes": 57923,
+ "sha256": "3008a00d0918500840c045e58e4c053394e530934f16181f9d456bce7a68e28d",
+ "thumbWidth": 1200,
+ "thumbHeight": 986,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:19:16.397Z",
+  "summary": "Data table already read well, so no wording change; greys moved onto the zinc ramp and the embedded font was widened, with contrast and layout clean before and after.",
+  "changes": {
+   "textLines": 0,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 209632,
+   "docxBytes": 155851,
+   "at": "2026-12-13T13:17:38.186Z"
+  }
+ }
+}

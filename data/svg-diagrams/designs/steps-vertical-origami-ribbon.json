@@ -1,0 +1,32 @@
+{
+ "id": "steps-vertical-origami-ribbon",
+ "title": "Vertical origami ribbon · accordion-folded zig-zag steps · swallowtail entry · arrowhead exit",
+ "description": "A continuous vertical accordion-folded paper ribbon zig-zagging top-to-bottom across 4–6 sequential steps. The top bar opens with a swallowtail notched entry tail on the left, alternating darkened diagonal back-fold strips connect each bar behind the fold in true zig-zag order, and the final bar exits right into a pointed arrowhead. Each bar carries alternating icons, step indices, titles, and concise subtitles, flanked by top-left entry and bottom-right outcome cards.",
+ "usageNote": "Suits linear 4–6 step operational workflows, approval chains, onboarding sequences, or staged handoffs moving from a defined starting trigger to a clear final deliverable: procurement approval, release pipelines, customer onboarding, or compliance sign-off. Not for branching decisions, parallel tracks, or quantitative charts.",
+ "categories": [
+  "process",
+  "timeline"
+ ],
+ "width": 1016,
+ "height": 513,
+ "bytes": 58931,
+ "sha256": "5f42c0011671ee4d3e7bea122e016cf23db036aa6dab65de0616a7905590f0a0",
+ "thumbWidth": 1200,
+ "thumbHeight": 606,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:15:40.700Z",
+  "summary": "Removed parenthetical hedge from heading, marked subtitle as example, aligned step 5 subtitle to imperative form, and fixed contrast on steps 01, 02, and Contract Executed.",
+  "changes": {
+   "textLines": 3,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 342106,
+   "docxBytes": 268225,
+   "at": "2026-12-13T22:15:04.372Z"
+  }
+ }
+}

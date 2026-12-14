@@ -1,0 +1,32 @@
+{
+ "id": "framework-umbrella-covered-cards-rain-outside",
+ "title": "Umbrella · named canopy with one panel per covered item · cards standing dry beneath · uncovered cards out in the rain",
+ "description": "An open umbrella seen from the front whose canopy carries the umbrella's name and has exactly one panel, between two ribs, for each covered item, so it is only as wide as what it covers. The covered items stand as cards in the dry space beneath, one under each panel, around the shaft and its hooked handle. Items that are not covered stand outside the canopy as dashed cards under a supplied heading, where the rain that the canopy keeps off the others falls.",
+ "usageNote": "Use for two to seven things gathered under one name and, optionally, up to three that are left outside it: an umbrella brand and its sub-brands, what an insurance policy or a contract covers and excludes, the initiatives of a programme, or the teams under one function. Not for a hierarchy deeper than one level, steps in order, quantities, or a comparison of two options.",
+ "categories": [
+  "framework",
+  "hub-and-spoke"
+ ],
+ "width": 946,
+ "height": 501,
+ "bytes": 60575,
+ "sha256": "0819a965ec9df5521f58942cc9ebbc0adabeb0faefb606a54668d0bd89f8a0e0",
+ "thumbWidth": 1200,
+ "thumbHeight": 635,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:34:01.681Z",
+  "summary": "Rewrote subtitle to plain Example phrasing, balanced multi-line card and section wraps, moved umbrella rib strokes to #1d4ed8 and greys to zinc, and darkened the separate-brands heading to #52525b.",
+  "changes": {
+   "textLines": 7,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 265605,
+   "docxBytes": 208101,
+   "at": "2026-12-13T21:33:06.730Z"
+  }
+ }
+}

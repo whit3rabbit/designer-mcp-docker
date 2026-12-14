@@ -1,0 +1,31 @@
+{
+ "id": "comparison-balance-scale",
+ "title": "Comparison · balance scale · beam tilt derived from the two values · icon discs in hanging pans · side labels with values",
+ "description": "A balance scale on a stepped plinth: a beam pivots on its column and tilts toward the heavier option by an angle derived from the two values, two pans hang level from its ends with each option's icon disc resting in them, and each side carries the option's name, value and description.",
+ "usageNote": "Use when two options of one decision have measured weights in one unit: weighted vendor scores, cost against benefit, votes for two proposals, risk against reward. The tilt shows the difference as a share of the heavier side, not a gauge of its own. Not for more than two options, unmeasured pros and cons, or values in different units.",
+ "categories": [
+  "comparison"
+ ],
+ "width": 1042,
+ "height": 491,
+ "bytes": 52149,
+ "sha256": "c15c4881a669107acd41a4750c0c82db6170a1579c5650c0e3d4ee66c4d86f2f",
+ "thumbWidth": 1200,
+ "thumbHeight": 565,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:29:46.151Z",
+  "summary": "Rewrapped the buy-side description into three balanced lines so no line ends in an orphaned word, and moved the near-miss blue 184099 on the build-side value to the accent family step 1e40af; greys moved to zinc automatically.",
+  "changes": {
+   "textLines": 3,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 230098,
+   "docxBytes": 174043,
+   "at": "2026-12-13T13:27:55.294Z"
+  }
+ }
+}

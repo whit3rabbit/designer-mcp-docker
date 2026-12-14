@@ -1,0 +1,32 @@
+{
+ "id": "cycle-dimensional-infinity-single-overpass-owned-phases",
+ "title": "Cycle · dimensional infinity · one route and one separated overpass",
+ "description": "One substantial continuous figure-eight carries four upright stage captions in two named phases. The return physically recedes behind the crossing, preserving a single route without a junction or extra state.",
+ "usageNote": "Use for one ordered four-stage process repeating through two phases, two stages per phase. Source order remains the closed recurrence through all four stages. Quiet phase names sit in the openings; the crossing is a true overpass, not a handoff or independently recurring loop. All lengths, areas and depth are schematic and imply no quantities, durations or observed completion.",
+ "categories": [
+  "cycle",
+  "process"
+ ],
+ "width": 664,
+ "height": 419,
+ "bytes": 134450,
+ "sha256": "3e0897cc5e2e933b8bbf052808130f3dec741b80730621a4bb5e11dbd01dd9b4",
+ "thumbWidth": 1200,
+ "thumbHeight": 757,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:27:23.640Z",
+  "summary": "Subtitle now opens with Example, and the ribbon base and dark patches moved to darker accent steps (#1d4ed8, #1e40af) so the white stage captions clear 4.5:1; the light receding slivers keep the overpass depth cue.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 187077,
+   "docxBytes": 140799,
+   "at": "2026-12-13T14:21:41.817Z"
+  }
+ }
+}

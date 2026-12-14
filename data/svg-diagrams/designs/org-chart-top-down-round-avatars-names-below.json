@@ -1,0 +1,32 @@
+{
+ "id": "org-chart-top-down-round-avatars-names-below",
+ "title": "Org chart · top-down tree · round avatars · names below",
+ "description": "A reporting tree of measured round avatars and centered name/role captions, with one shared reporting rail per parent and space reserved for every subtree.",
+ "usageNote": "Use for a compact picture of three to twenty people over at most three levels, with up to six direct reports each, such as a small company's whole team, a department with its leads and members, or a committee, with or without names. Not for processes, timelines, comparisons, taxonomies of things, or orgs deeper than three levels.",
+ "categories": [
+  "org-chart",
+  "tree"
+ ],
+ "width": 952,
+ "height": 433,
+ "bytes": 59887,
+ "sha256": "a3717bf0dc5a34d560de14074acc19882569b9ef2066917cf2b3e9c0547bcecd",
+ "thumbWidth": 1200,
+ "thumbHeight": 546,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:42:21.556Z",
+  "summary": "Marked the fictional roster as example data in the subtitle, and normalized the avatar badge near-miss blues onto the accent ramp (#184099 to #1e40af text, #e5ecfd to #dbeafe tint).",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 197459,
+   "docxBytes": 142700,
+   "at": "2026-12-13T14:39:39.934Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "cycle-borromean-arrow-rings",
+ "title": "Cycle · three clockwise ring arrows · Borromean over-under weave · icon badge on each band · aim in the shared opening · notes beside each arrow",
+ "description": "Three equal ring arrows centered on an equilateral triangle, each an arc band closing on itself with an arrowhead, all running clockwise. The rings form true Borromean rings: each passes over the next at both of their crossings, with a thin ground-colored gap and a quiet shade at all six crossings, so no two rings are linked yet the three cannot come apart. Each band carries its driver's icon badge, the shared aim sits with its icon in the opening inside all three rings, and each driver's note sits upright beside its arrow.",
+ "usageNote": "Use for three self-reinforcing drivers that only hold together as a set around one aim: acquisition, engagement and retention behind growth; skills, trust and process behind a resilient team; cue, routine and reward behind a habit. The weave is a motif for mutual dependence; equal rings and arrows imply no size, rank, measured effect or sequence between the drivers. Not for two or four or more parts, sequential processes or quantities.",
+ "categories": [
+  "cycle",
+  "framework"
+ ],
+ "width": 942,
+ "height": 749,
+ "bytes": 109665,
+ "sha256": "8104edd6a3fb2060608941775770cb7550abde051ef73157e63c154a8e992ea6",
+ "thumbWidth": 1200,
+ "thumbHeight": 954,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:42:12.443Z",
+  "summary": "Reworded the subtitle to start with Example, rewrapped the three driver notes into balanced lines without orphaned last words, and unified their end punctuation; no colour changes were needed as all text already met contrast",
+  "changes": {
+   "textLines": 9,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 319864,
+   "docxBytes": 261570,
+   "at": "2026-12-13T14:39:48.839Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "chart-benchmark-peer-range-rows-subject-marker",
+ "title": "Benchmark · metric rows with their own scales · peer range bars · optional quartile bands · median ticks · subject markers",
+ "description": "One row per metric, each on its own scale: a neutral bar spans the supplied peer minimum to maximum, an optional darker band spans the 25th to 75th percentile, a dark tick marks the peer median and an accent marker with a value pill shows the subject, inside or outside the peer range. Every peer value sits under its mark, an optional hint gives the favorable direction, and a legend names the peer group and subject.",
+ "usageNote": "Use to place one subject against a peer group's spread on two to eight metrics with different units: company or product benchmarks, a store or region against its network, salary or offer positioning against a market survey, a team or school against its organization. Rows are independently scaled, so bar lengths do not compare across metrics. Not for comparing several subjects at once, for time series, or for metrics without a supplied peer minimum, median and maximum.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 684,
+ "height": 651,
+ "bytes": 62650,
+ "sha256": "88795f13bd95a22c2bb78c85a070091438e115d285a7a6838420fafe70f2faac",
+ "thumbWidth": 1200,
+ "thumbHeight": 1142,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:35:54.569Z",
+  "summary": "Subtitle now begins with Example instead of Illustrative; greys moved onto the zinc ramp, no other changes needed",
+  "changes": {
+   "textLines": 1,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 289839,
+   "docxBytes": 229662,
+   "at": "2026-12-13T14:35:04.316Z"
+  }
+ }
+}

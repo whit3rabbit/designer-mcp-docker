@@ -1,0 +1,31 @@
+{
+ "id": "matrix-benefit-horizon-grid-listed-entries",
+ "title": "Benefit and horizon grid · ordered benefit rows by time-horizon columns · entries listed in their cell",
+ "description": "A grid of three or four ordered benefit levels (highest at the top, each with its ordinal step marks) against three or four time horizons (soonest at the left, under a time arrow). Each cell lists its entries as compact text rows with dot or icon bullets, rows sized to their fullest cell; empty cells stay empty.",
+ "usageNote": "Use to sort named technologies, initiatives, product bets, regulations or market trends by an expected benefit level and the time horizon until it matters, as in an analyst priority matrix, an innovation radar summary, a product bet portfolio or a policy horizon scan. Levels are supplied categories, not scores. Not for numeric positions (use a scatter or quadrant plot), for a curve of expectations over time (use a hype cycle), or for more than six entries in one cell.",
+ "categories": [
+  "matrix"
+ ],
+ "width": 1028,
+ "height": 519,
+ "bytes": 67448,
+ "sha256": "a5693fb8cc713f2d33b3839e7eb8efae186a1658a1225118608ffae6ff55cac5",
+ "thumbWidth": 1200,
+ "thumbHeight": 606,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:20:36.908Z",
+  "summary": "Subtitle now leads with Example, and header and row label text moved from near-miss navy #184099 to accent blue-800 #1e40af with greys on the zinc ramp; the Computer vision checkout wrap keeps its short second line, which the 93px cell allowance cannot improve",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 318189,
+   "docxBytes": 256950,
+   "at": "2026-12-13T13:19:07.973Z"
+  }
+ }
+}

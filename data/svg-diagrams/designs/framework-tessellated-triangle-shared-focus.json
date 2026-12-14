@@ -1,0 +1,31 @@
+{
+ "id": "framework-tessellated-triangle-shared-focus",
+ "title": "Framework · tessellated contribution triangle · shared focus",
+ "description": "Three integrated facets tile one triangular whole around a shared seam and explicit common focus.",
+ "usageNote": "Use for service principles, programme contributions or product foundations. Three peer facets support a common subject; their areas do not encode shares or rank.",
+ "categories": [
+  "framework"
+ ],
+ "width": 644,
+ "height": 543,
+ "bytes": 50821,
+ "sha256": "9529b8f3a0d43b87e2eff41cc350a4bcafb9126d8819539abeb2df6b66e2f819",
+ "thumbWidth": 1200,
+ "thumbHeight": 1012,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:32:56.694Z",
+  "summary": "Rebalanced the three facet descriptions to remove the orphaned word in People, centred the Reliable delivery pill label, and aligned the neutrals and accent blue pill to the gallery zinc and blue palette.",
+  "changes": {
+   "textLines": 6,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 172709,
+   "docxBytes": 120543,
+   "at": "2026-12-13T21:31:54.978Z"
+  }
+ }
+}

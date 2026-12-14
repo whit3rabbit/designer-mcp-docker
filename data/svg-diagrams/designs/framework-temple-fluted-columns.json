@@ -1,0 +1,31 @@
+{
+ "id": "framework-temple-fluted-columns",
+ "title": "Framework · classical temple · pediment and entablature carrying the goal · fluted round columns with icon badges · labels under each column · stepped podium foundation",
+ "description": "A classical temple seen straight on from a little above: a triangular pediment over an entablature whose architrave carries the goal, three to six fluted round columns with stone bases and capitals standing before a shaded cella wall, each in its own color with an icon badge and its title and description beneath, all on stepped stone tiers over a podium that carries an optional foundation.",
+ "usageNote": "Use when one overarching goal rests on several parallel supports: strategic priorities under a company aim, brand values under a promise, workstreams under a programme, principles under a school's ethos. Columns are equal and carry no value, rank or sequence. Not for quantities, processes, hierarchies or timelines.",
+ "categories": [
+  "framework"
+ ],
+ "width": 752,
+ "height": 773,
+ "bytes": 179187,
+ "sha256": "fbc5387df182f804e50d1b94e5a208f5aa07c0a14588addc00e556fcf9db3c0c",
+ "thumbWidth": 1200,
+ "thumbHeight": 1234,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:26:29.597Z",
+  "summary": "Balanced column description line wraps, removed the orphan word in T10, aligned all four descriptions as parallel sentences, and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 7,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 494858,
+   "docxBytes": 401273,
+   "at": "2026-12-13T21:25:38.099Z"
+  }
+ }
+}

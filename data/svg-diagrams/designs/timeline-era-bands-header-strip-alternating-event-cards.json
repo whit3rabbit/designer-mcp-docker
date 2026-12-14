@@ -1,0 +1,31 @@
+{
+ "id": "timeline-era-bands-header-strip-alternating-event-cards",
+ "title": "Timeline · era background bands · header strip · alternating event cards · year ruler",
+ "description": "Two to five named eras run as full-height tinted bands across one proportional year axis, each spanning exactly its supplied inclusive years, with its name and year range in a header strip. Four to twelve dated events sit as markers on a central line inside the band of their year, with measured label cards alternating above and below on leaders. A year ruler runs under the bands; years outside every era stay unbanded.",
+ "usageNote": "Use when events read best against the periods that frame them: a company history across leadership or strategy eras, product generations with their launches, policy or regulatory periods with key decisions, a career across roles. Band widths show how long each era lasted, and each event sits inside its era at its year. Positions are whole years, so events in one year share a position; at most two events per year. Not for overlapping periods (use a phase-bar timeline), day- or month-precise dates, or undated stages.",
+ "categories": [
+  "timeline"
+ ],
+ "width": 870,
+ "height": 423,
+ "bytes": 59206,
+ "sha256": "14d3609971323306ab7e7aa23c1420658e715ece009d6e8580fdffbb8ea2ded9",
+ "thumbWidth": 1200,
+ "thumbHeight": 583,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:48:38.503Z",
+  "summary": "Subtitle now marks the data as an example and greys sit on the zinc ramp; layout and blues were already clean.",
+  "changes": {
+   "textLines": 1,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 254765,
+   "docxBytes": 192576,
+   "at": "2026-12-13T14:46:58.102Z"
+  }
+ }
+}

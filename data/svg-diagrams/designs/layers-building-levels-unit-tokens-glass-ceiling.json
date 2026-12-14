@@ -1,0 +1,33 @@
+{
+ "id": "layers-building-levels-unit-tokens-glass-ceiling",
+ "title": "Layers · cutaway building · one storey per level · two rows of unit tokens per storey · glass floor at the largest share fall",
+ "description": "A projected cutaway building with solid floor slabs and back walls, one storey per level from the entry level at the bottom to the most senior at the top. Each storey holds two rows of identical unit tokens, cylinders for the tracked group and cubes for everyone else, one token per stated number of members, counted in fives. The slab between the two levels where the tracked share falls the most is a translucent pane of glass. A ledger beside the building gives each level's name, both counts and the tracked share, with the glass floor's fall stated between its two levels, and a key gives the token value.",
+ "usageNote": "Use for two groups counted at each of four to six ordered levels where one group's share thins out going up: women or under-represented groups by seniority, promotion pipelines, customers from free to enterprise tiers, members from trial to top tier. Token counts are to scale; storey height is schematic. Not for more than two groups, unordered categories, shares that never fall, or rows that would need more than 20 tokens.",
+ "categories": [
+  "chart",
+  "layers",
+  "stats"
+ ],
+ "width": 660,
+ "height": 667,
+ "bytes": 143920,
+ "sha256": "c141ae8ff53d2fc337cc368a17433aa3a9a15a6e8d54adc5fa6a54fffba74618",
+ "thumbWidth": 1200,
+ "thumbHeight": 1213,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:58:04.068Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, matched the Level column header to its siblings in case, size, and baseline, moved #184099 to #1e40af, and applied the zinc grey ramp.",
+  "changes": {
+   "textLines": 2,
+   "colors": 11
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 333796,
+   "docxBytes": 273014,
+   "at": "2026-12-13T22:57:36.338Z"
+  }
+ }
+}

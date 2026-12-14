@@ -1,0 +1,32 @@
+{
+ "id": "comparison-twisted-crossover-bands",
+ "title": "Comparison · opposing twisted crossover bands · tonal ramps · shoulder icons",
+ "description": "Two opposing stacks of 3–4 horizontal tonal-ramp bands that sweep inward along smooth cubic Bezier curves and twist over-and-under through a central scissor nexus, with shoulder-mounted icons, cast crossover shadows, side header pills, and measured titles and descriptions inside each band.",
+ "usageNote": "Suits before-and-after transformations, old-vs-new operating models, competing strategic approaches, or two opposing sets of 3–4 parallel factors meeting at a central inflection point: legacy vs modern architecture, product-led vs sales-led motion, reactive vs proactive operations, and current vs target state. Not for quantitative charts, hierarchies, or multi-step sequential timelines.",
+ "categories": [
+  "comparison",
+  "framework"
+ ],
+ "width": 920,
+ "height": 475,
+ "bytes": 59462,
+ "sha256": "537ca7ab7217ee359bbed2414e838c68fc0875ea2060e57ab60e432d299f86e5",
+ "thumbWidth": 1200,
+ "thumbHeight": 620,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:00:19.542Z",
+  "summary": "Dropped the illustrative hedge from the heading, marked the subtitle as an example, and rebalanced six two-line descriptions to remove orphaned last words; colours kept as-is aside from the automatic grey-to-zinc move, with the tonal ramps untouched.",
+  "changes": {
+   "textLines": 16,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 374314,
+   "docxBytes": 308469,
+   "at": "2026-12-13T13:55:41.242Z"
+  }
+ }
+}

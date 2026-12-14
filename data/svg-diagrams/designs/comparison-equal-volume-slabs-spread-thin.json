@@ -1,0 +1,32 @@
+{
+ "id": "comparison-equal-volume-slabs-spread-thin",
+ "title": "Comparison · one budget spread by two or three options · equal-footprint solid slabs as thick as each amount on one shared floor grid · minimum-effective height ghosted on thin slabs",
+ "description": "Two or three options share one plinth with a printed floor grid. Each option spreads the same total over its own allocations, drawn as solid slabs of equal footprint whose thickness is the amount, so every option holds the same volume: few allocations stand as thick blocks and many become thin films. A supplied minimum effective amount is drawn as a dashed waterline on slabs that reach it and as a dashed ghost of the missing thickness on slabs below it. The plinth's front edge names each option with its derived count, average and how many allocations fall below the minimum.",
+ "usageNote": "Use to argue focus versus spreading: an investment budget across few or many bets, a team's attention across projects, marketing spend across channels, a grant pool across recipients, R&D hours across prototypes. Every option must spread the same supplied total, and a minimum effective amount per allocation must be supplied. Slabs are sorted thickest to the back within each option, so it does not identify individual allocations; not for different totals, time series or named line items.",
+ "categories": [
+  "comparison",
+  "chart"
+ ],
+ "width": 956,
+ "height": 411,
+ "bytes": 156645,
+ "sha256": "5057feb971e6c2b7d1ff1adf3f2e2eb5b25f2c69a0a9f3accca3a291fe9093d2",
+ "thumbWidth": 1200,
+ "thumbHeight": 516,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:38:19.948Z",
+  "summary": "Aligned wording and sibling option labels across the subtitle, legend, and plinth, snapped the near-miss slab blues to the gallery accent ramp, and moved greys onto zinc.",
+  "changes": {
+   "textLines": 3,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 269291,
+   "docxBytes": 200612,
+   "at": "2026-12-13T22:37:07.555Z"
+  }
+ }
+}

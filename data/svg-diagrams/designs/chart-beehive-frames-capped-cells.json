@@ -1,0 +1,32 @@
+{
+ "id": "chart-beehive-frames-capped-cells",
+ "title": "Chart · open hive box · honeycomb frames lifted out in a staggered column · one hundred hex cells per frame, capped as far as its load fills",
+ "description": "An open wooden hive box with one frame per item lifted out above it, each frame higher and further back than the one before. Every frame holds a fixed comb of one hundred hexagonal cells; the cells capped with honey are its supplied load as a percentage of its own capacity, filled row by row from the top, and the rest stay empty wax. Each frame's name and percentage sit on its top bar, and the box front carries the derived unweighted average.",
+ "usageNote": "Use for how busy several teams or resources are against their own capacity: team utilization in a quarter, booked hours per consultant, warehouse bays in use per site, sprint capacity committed per squad. Needs three to six items, each with a whole percentage from 0 to 100. Not for loads above capacity, absolute amounts, or trends over time.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 388,
+ "height": 763,
+ "bytes": 220207,
+ "sha256": "0417828d64790f5757b606436b9a0f46245f24c76e562d1e64ecad62a2f61382",
+ "thumbWidth": 1035,
+ "thumbHeight": 2035,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:34:46.174Z",
+  "summary": "Rebalanced the heading and subtitle line wraps so no line ends in an orphaned word, with the honey palette and all figures left as they were.",
+  "changes": {
+   "textLines": 4,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 746167,
+   "docxBytes": 670899,
+   "at": "2026-12-13T14:31:34.693Z"
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "roadmap-now-next-later-card-columns",
+ "title": "Roadmap · Now / Next / Later columns · stacked item cards · optional status pills",
+ "description": "Three fixed Now, Next, and Later columns with measured icon headers and aligned work cards. Each card holds a title, optional description, and optional supplied status; horizon time notes appear only when provided.",
+ "usageNote": "Use for three to fifteen pieces of work sorted by how soon they happen rather than by date, such as a product roadmap, a platform plan, or a team's priorities, with optional statuses and horizon notes. Not for dated schedules, comparisons, hierarchies, or step-by-step processes.",
+ "categories": [
+  "roadmap"
+ ],
+ "width": 802,
+ "height": 633,
+ "bytes": 54406,
+ "sha256": "faf8cd1e67cc39c4b16225bd8ee8f69aa563c0406e927227a0af9d471beffc88",
+ "thumbWidth": 1200,
+ "thumbHeight": 947,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:19:15.985Z",
+  "summary": "Rebalanced the two orphaned card descriptions onto even lines and moved the icon chip tint to the accent blue ramp step dbeafe.",
+  "changes": {
+   "textLines": 4,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 239006,
+   "docxBytes": 178466,
+   "at": "2026-12-13T13:17:41.633Z"
+  }
+ }
+}

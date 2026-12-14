@@ -1,0 +1,31 @@
+{
+ "id": "flowchart-top-down-diamonds-side-branches",
+ "title": "Flowchart · top-down · decision diamonds · side branches that rejoin · labeled shapes",
+ "description": "A vertical main path from a start pill to an end pill through process boxes and tinted decision diamonds; each decision's second answer steps out to a side column and rejoins the main path from the side or ends in its own pill, with Yes/No pills on the arrows.",
+ "usageNote": "Use for a forward-moving process of four to twelve steps with one to three yes/no decisions, such as an order approval, a support triage, a signup check, or a refund policy. Not for loops that retry, flows without decisions, swimlanes of several actors, timelines, or hierarchies.",
+ "categories": [
+  "flowchart"
+ ],
+ "width": 554,
+ "height": 870,
+ "bytes": 53841,
+ "sha256": "98c56fdc0d06afa31e66181205e65465b9396ecdc8ce8d0d8f1e00015318e50c",
+ "thumbWidth": 1200,
+ "thumbHeight": 1885,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:28:20.671Z",
+  "summary": "Rewrapped the side-branch label to balance its two lines and moved the near-miss blue text colour to the accent family dark step #1e40af, with greys moved to zinc automatically; the diagram was already clean on contrast, canvas and overlap.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 223894,
+   "docxBytes": 162969,
+   "at": "2026-12-13T13:26:58.977Z"
+  }
+ }
+}

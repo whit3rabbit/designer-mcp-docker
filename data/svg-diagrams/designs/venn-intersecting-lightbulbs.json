@@ -1,0 +1,32 @@
+{
+ "id": "venn-intersecting-lightbulbs",
+ "title": "Venn · two tilted overlapping glass lightbulbs with screw bases and filaments · shared intersection lens and side point callouts",
+ "description": "Two symmetrically tilted illustrated glass lightbulbs with stepped metallic Edison screw bases, glass stem mounts, and coiled tungsten filaments leaning toward each other to form a central intersection lens crowned by radial light-burst ticks. Each bulb holds its side title inside its upper-outer glass lobe and anchors via a shoulder marker and leader to one to three supporting points in its flanking column, while the highlighted intersection lens carries the shared outcome title with a centered callout below for its description.",
+ "usageNote": "Use to synthesize two complementary forces, ideas, capabilities, or perspectives into one shared outcome—such as customer discovery and technical leverage producing a defensible product moat, editorial craft and distribution building durable audience reach, or clinical evidence and workflow fit driving adoption. Areas are schematic and do not encode quantities. Not for proportional set counts, three-set overlaps, timelines, rankings, or sequential processes.",
+ "categories": [
+  "venn",
+  "comparison"
+ ],
+ "width": 958,
+ "height": 583,
+ "bytes": 64673,
+ "sha256": "81d3d7ef8960960b39830e05918cdcdbba4bd4ec3ae4218736446354845dd462",
+ "thumbWidth": 1200,
+ "thumbHeight": 730,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:03:25.634Z",
+  "summary": "Balanced the four callout bullets onto two even lines each (removing the orphaned word friction), and moved the near-miss navy #184099 on the left bulb outline and title to accent-family #1e40af alongside the automatic zinc grey moves.",
+  "changes": {
+   "textLines": 8,
+   "colors": 15
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 404155,
+   "docxBytes": 339471,
+   "at": "2026-12-13T16:02:17.517Z"
+  }
+ }
+}

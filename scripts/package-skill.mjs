@@ -2,11 +2,11 @@
 /**
  * Package the designer-mcp plugin's skills as a distributable zip.
  *
- * The plugin lives at plugins/designer-mcp/ with four skills under skills/,
+ * The plugin lives at plugins/designer-mcp/ with five skills under skills/,
  * each bundling its sub-skills in place. This script zips that skills root
  * plus the two dependency manifests into dist/designer-mcp-skill.zip,
  * preserving the skills/ prefix that skill installers expect. The archive
- * lands all four skills in one unzip step. The zip keeps its historical
+ * lands all five skills in one unzip step. The zip keeps its historical
  * name (designer-mcp-skill.zip): the gallery's /skill route and the
  * Dockerfile depend on it.
  *
@@ -117,6 +117,7 @@ const required = [
   "skills/designer-mcp/references/library-setup.md",
   "skills/designer-mcp/references/skill-directory.md",
   "skills/designer-documents/SKILL.md",
+  "skills/designer-documents/references/diagrams.md",
   "skills/designer-dashboards/SKILL.md",
   "skills/designer-dashboards/LICENSE.txt",
   "skills/designer-dashboards/rules/AGENTS.md",
@@ -213,7 +214,7 @@ console.log(`built ${marketplaceZip} (${(statSync(marketplaceZip).size / 1024).t
 
 // Print the install commands the user will need.
 console.log(`
-Install the plugin (four skills in one archive, sub-skills bundled inside):
+Install the plugin (five skills in one archive, sub-skills bundled inside):
 
   # any client that takes a zip: the archive keeps a skills/ prefix, so
   # extract it aside and copy the four skill folders into your skills root
@@ -225,7 +226,7 @@ Install the plugin (four skills in one archive, sub-skills bundled inside):
   claude plugin marketplace add ~/designer-mcp-marketplace
   claude plugin install designer-mcp@designer-mcp-docker
 
-  # skills CLI: discovers the four skills
+  # skills CLI: discovers the five skills
   npx -y skills add whit3rabbit/designer-mcp-docker
 
   # Claude Code plugin, online (from GitHub)

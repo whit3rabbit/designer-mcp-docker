@@ -1,0 +1,31 @@
+{
+ "id": "timeline-alternating-hooked-bands-integrated-date-spine",
+ "title": "Timeline · alternating hooked bands · integrated date spine",
+ "description": "Three chronological date bands alternate across one continuous upright spine. Broad rounded wings carry their own milestone title and note; the date belongs to the same band at its root.",
+ "usageNote": "A company story, a programme rollout or an exhibition schedule with three dated milestones. Vertical order is chronological; equal band spacing is schematic and does not encode elapsed time or duration.",
+ "categories": [
+  "timeline"
+ ],
+ "width": 664,
+ "height": 517,
+ "bytes": 49321,
+ "sha256": "c4d898042130aa809d53c0d13140135b419917c674d3fdffe625c0461d326fc3",
+ "thumbWidth": 1200,
+ "thumbHeight": 934,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:51:20.231Z",
+  "summary": "Subtitle now opens with Example, and the three milestone notes were rewrapped into balanced two-line blocks with no orphaned words; greys moved to zinc automatically with no contrast or overlap findings.",
+  "changes": {
+   "textLines": 7,
+   "colors": 4
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 188579,
+   "docxBytes": 133013,
+   "at": "2026-12-13T14:48:00.485Z"
+  }
+ }
+}

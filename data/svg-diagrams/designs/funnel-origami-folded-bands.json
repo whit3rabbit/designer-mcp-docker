@@ -1,0 +1,31 @@
+{
+ "id": "funnel-origami-folded-bands",
+ "title": "Funnel · origami folded bands · nested mountain folds · icons on lit faces · counts and derived shares on exit strips",
+ "description": "Stacked paper strips seen from above and the front, each a constant-width band with a cut edge of real thickness. Every band runs in flat from the left, climbs over a crease into a mountain fold with a lit and a shaded face, and drops back into a flat exit strip; the folds of the later stages sit lower and nest inside the earlier ones, back to front, with a quiet gap between bands and the hollow under each fold showing. Each stage's icon is printed on its lit face; its exit strip carries the title, the supplied count and the derived share kept from the previous stage, explained by a small key.",
+ "usageNote": "Use for three to six ordered stages of one shrinking cohort with supplied counts: sales and marketing funnels, hiring pipelines, user activation, admissions, checkout flows. Fold heights are schematic and show order only; the counts and shares are read from the strips. Not for qualitative stages without counts, growing or branching flows, or comparisons of several cohorts.",
+ "categories": [
+  "funnel"
+ ],
+ "width": 1052,
+ "height": 645,
+ "bytes": 68715,
+ "sha256": "cd342dc088345e5f22f3a6ed8670dc3fc687d39683a6b4fe18cb77b753903482",
+ "thumbWidth": 1200,
+ "thumbHeight": 736,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:34:54.978Z",
+  "summary": "Subtitle now opens with Example instead of Fictional; greys moved onto the zinc ramp, all band text and the blue value scale unchanged.",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 382869,
+   "docxBytes": 275309,
+   "at": "2026-12-13T14:32:10.587Z"
+  }
+ }
+}

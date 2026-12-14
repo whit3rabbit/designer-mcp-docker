@@ -1,0 +1,32 @@
+{
+ "id": "chart-pipe-manifold-proportional-feeds",
+ "title": "Chart · pipe manifold · hoppers on branch pipes as wide as each source · header pipe stepping wider at every join · open outlet with the total",
+ "description": "Three to six sources, each an open hopper on a vertical branch pipe whose diameter is drawn to scale with its amount. The branches drop into one horizontal header pipe that steps wider at a flanged joint before every join, so each section's diameter is the running total, and the header ends in an open outlet labeled with the derived total. Each hopper carries the source's name, amount and rounded share.",
+ "usageNote": "Use for three to six sources feeding one shared total in a common unit: lead sources filling a sales pipeline, data feeds loading a warehouse, hiring channels filling a candidate pool, donation channels funding a campaign. Pipe diameters are to scale; equal spacing and equal hoppers show order only. Not for percentages of an unknown whole, values that decrease along a process, losses, or sources under 4% of the total.",
+ "categories": [
+  "chart",
+  "funnel"
+ ],
+ "width": 918,
+ "height": 491,
+ "bytes": 284437,
+ "sha256": "dc5358177607596a57c741b61d47357ca6865cf76f4da0554c31c962220c8d99",
+ "thumbWidth": 1200,
+ "thumbHeight": 642,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:11:37.415Z",
+  "summary": "Harmonised greys onto the zinc ramp, moved near-miss accent blues #184099 and #234fad to #1e40af and #1d4ed8, and widened the embedded Inter font while keeping all text unchanged.",
+  "changes": {
+   "textLines": 0,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 291726,
+   "docxBytes": 235255,
+   "at": "2026-12-13T22:06:48.712Z"
+  }
+ }
+}

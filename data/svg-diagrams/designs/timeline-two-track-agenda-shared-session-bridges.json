@@ -1,0 +1,32 @@
+{
+ "id": "timeline-two-track-agenda-shared-session-bridges",
+ "title": "Timeline · two-track agenda · shared session bridges",
+ "description": "Two named schedule columns share one exact minute ruler. Parallel sessions occupy their own track, while a shared session spans both columns once at its actual time and duration.",
+ "usageNote": "Conference tracks, parallel training workshops or a two-team rehearsal. Heights preserve same-day minutes, empty times stay empty, and shared sessions occupy both tracks. Not inferred attendance or overlapping sessions within a track.",
+ "categories": [
+  "timeline",
+  "table"
+ ],
+ "width": 593,
+ "height": 745,
+ "bytes": 54116,
+ "sha256": "9b65a7c43a74005c74e4170a7c9b780620915b9112a47390fff26bd3708c6cdc",
+ "thumbWidth": 1200,
+ "thumbHeight": 1508,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:20:28.831Z",
+  "summary": "Subtitle now marks the data as an example (Example workshop agenda); greys moved to the zinc ramp, blue track and shared-session tints kept as they were.",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 259361,
+   "docxBytes": 172803,
+   "at": "2026-12-13T15:19:31.019Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "timeline-dispatch-cutoff-sorts",
+ "title": "Dispatch cutoffs · shared clock · order assignment lanes",
+ "description": "Orders stand at their supplied readiness times. Each drop follows the first eligible cutoff to its dispatch, and records beyond the final cutoff stay visible.",
+ "usageNote": "Use for same-window order pickups, courier sweeps, or intake batches when eligibility depends only on readiness at a known cutoff.",
+ "categories": [
+  "timeline",
+  "process"
+ ],
+ "width": 856,
+ "height": 657,
+ "bytes": 61026,
+ "sha256": "2f9c370febcc4f0d743f32d6d9d694f3895ba108b48f271fe4f4fcad763e9076",
+ "thumbWidth": 1200,
+ "thumbHeight": 921,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:14:00.462Z",
+  "summary": "Replaced Illustrative with Example in the subtitle, unified tickets to orders in the footnote, and remapped neutral greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 304831,
+   "docxBytes": 238218,
+   "at": "2026-12-13T22:13:00.355Z"
+  }
+ }
+}

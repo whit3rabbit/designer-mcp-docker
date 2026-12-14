@@ -1,0 +1,32 @@
+{
+ "id": "framework-lotus-bloom-petals",
+ "title": "Framework · layered lotus bloom · curved overlapping petals · flanking icon callouts",
+ "description": "Four or six gracefully curved pointed lotus petals fanning symmetrically from a shared stem base in a 3D overlapping bloom with crisp separation gutters, clipped under-petal cast shadows, centered icons, an optional unifying base label, and icon-badged flanking callouts linked by quiet leaders.",
+ "usageNote": "Suits 4- or 6-pillar holistic frameworks, capability models, brand architectures, and balanced strategic themes radiating from one shared foundation. Not for sequential step-by-step processes, strict hierarchies, or quantitative charts.",
+ "categories": [
+  "framework",
+  "hub-and-spoke"
+ ],
+ "width": 980,
+ "height": 453,
+ "bytes": 65300,
+ "sha256": "6a3bd93adaad81a49f1d98f710f62e46fe0a9eee68242730bcedfa7e7a84e2db",
+ "thumbWidth": 1200,
+ "thumbHeight": 555,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:21:19.707Z",
+  "summary": "Dropped the heading hedge, moved the example marker to the subtitle as plain Example wording, balanced the two three-line captions to remove orphaned words, and darkened the Unified Data and Ecosystem Fit titles to meet contrast.",
+  "changes": {
+   "textLines": 8,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 402552,
+   "docxBytes": 345633,
+   "at": "2026-12-13T16:19:04.529Z"
+  }
+ }
+}

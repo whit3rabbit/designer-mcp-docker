@@ -1,0 +1,32 @@
+{
+ "id": "process-interlocked-chain-steps",
+ "title": "Process · interlocked tubular chain links · alternating narrow and tall stadium links · true over-under weave · staggered numbered callouts",
+ "description": "Four to seven sequential stages drawn as a taut horizontal chain of alternating sculpted 3D stadium links woven with true over-under crossings (narrow horizontal links passing over tall open-face links along the top rim and under them along the bottom rim). Tall links hold centered numbered circular badges inside their apertures with staggered callouts below, while narrow links carry stem-mounted numbered badges and callouts above, deepening along a progressive tonal ramp from first handoff to final stage.",
+ "usageNote": "Use for 4–7 tightly coupled sequential handoffs, supply-chain stages, order-to-cash workflows, or dependent operational pipelines where every link depends directly on its neighbors. Equal link widths are schematic and carry no duration or volume weight. Not for branching workflows, parallel tracks, quantitative funnels, or processes with fewer than four or more than seven stages.",
+ "categories": [
+  "process",
+  "framework"
+ ],
+ "width": 960,
+ "height": 441,
+ "bytes": 62261,
+ "sha256": "31a5e811b6116ffd9cc8d7d656d7adcad6f3c570aebea1bbc2129c0f944bad6d",
+ "thumbWidth": 1200,
+ "thumbHeight": 551,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:18:17.547Z",
+  "summary": "Balanced the two-line wrap on the Invoicing callout, aligned step-title blues to #1e40af, and moved neutrals onto the zinc ramp.",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 310479,
+   "docxBytes": 254907,
+   "at": "2026-12-13T22:17:35.632Z"
+  }
+ }
+}

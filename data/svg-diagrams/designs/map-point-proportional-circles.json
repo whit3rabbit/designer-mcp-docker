@@ -1,0 +1,32 @@
+{
+ "id": "map-point-proportional-circles",
+ "title": "Point map · world · circles sized by value at exact positions · direct labels · size key",
+ "description": "A world map in the Equal Earth projection with one translucent circle per place, centered on the place's exact position with a dot at its middle, its area proportional to the supplied value. Each place is named beside its circle with its value, and a key shows the largest and smallest circles with the amounts they stand for.",
+ "usageNote": "Use for two to ten places around the world with one amount each, where both where and how much matter: staff by office, customers by city, shipments by port, visitors by venue. Not for values by whole country or state (use a choropleth), routes or flows between places, places all within one country, or more than ten places.",
+ "categories": [
+  "map",
+  "chart"
+ ],
+ "width": 874,
+ "height": 613,
+ "bytes": 261631,
+ "sha256": "e66e8118422499c359020165ccec9d27bd08f5baf0d49227336f3191e2940938",
+ "thumbWidth": 1200,
+ "thumbHeight": 842,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:56:12.585Z",
+  "summary": "Replace Illustrative with Example in the subtitle, make the size-key note refer to headcount, move greys onto the zinc ramp, and widen the embedded Inter font.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 517253,
+   "docxBytes": 465152,
+   "at": "2026-12-13T22:53:31.386Z"
+  }
+ }
+}

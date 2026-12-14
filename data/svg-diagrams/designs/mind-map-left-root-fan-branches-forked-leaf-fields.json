@@ -1,0 +1,32 @@
+{
+ "id": "mind-map-left-root-fan-branches-forked-leaf-fields",
+ "title": "Mind map · left root · fan branches · forked leaf fields",
+ "description": "A left topic fans into three continuous branch fields. Each icon and branch label owns two fitted leaf prongs, keeping the second level part of the branch rather than separate cards.",
+ "usageNote": "Research planning, an operating-model outline or a learning curriculum. The two leaf fields belong explicitly to their branch; repeated terms across branches stay separate and no flow or weights are inferred.",
+ "categories": [
+  "mind-map",
+  "tree"
+ ],
+ "width": 586,
+ "height": 515,
+ "bytes": 81557,
+ "sha256": "dc13072573dec4c732d59dcf6d65f1858b825260ee97e3891f33700655ff15ff",
+ "thumbWidth": 1200,
+ "thumbHeight": 1054,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:19:25.866Z",
+  "summary": "Heading names the subject (customer research), subtitle now opens with Example to mark illustrative data; greys moved onto the zinc ramp automatically, no other colour changes needed.",
+  "changes": {
+   "textLines": 2,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 189436,
+   "docxBytes": 132197,
+   "at": "2026-12-13T14:15:55.668Z"
+  }
+ }
+}

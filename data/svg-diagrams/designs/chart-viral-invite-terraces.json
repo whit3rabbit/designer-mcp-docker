@@ -1,0 +1,32 @@
+{
+ "id": "chart-viral-invite-terraces",
+ "title": "Chart · invitation generations as projected terraces stepping down toward the viewer · one tile per unit of invites on each terrace · raised unit cubes on the accepted tiles · derived k pill and acceptance per generation · derived total",
+ "description": "A stepped mass of projected terraces, the seed users on the highest terrace at the back and each later invitation generation one step lower in front of it, all starting from one shared left edge. Each generation's terrace top is laid with one inset tile per markValue of invites sent to it, and every accepted unit stands on its tile as a raised cube, filled column by column from the shared edge, so the cube run is a bar of the users who joined and the bare tiles are the invites that were not taken up. The seed terrace carries only cubes. Cubes are in the accent while a generation is at least as large as the one before it and amber once it shrinks. Each terrace is labeled on its left with its generation, the derived k (users joined over the previous generation's users), the users joined, the invites and the derived acceptance share; a key row gives the derived total and what a cube and a tile stand for.",
+ "usageNote": "Use for an invitation or referral loop measured generation by generation from supplied counts: users inviting users after a launch, customers referring customers, members recruiting members, a shared document spreading to new editors. Cubes and tiles are to scale; terrace heights are schematic steps. Not for single-step funnels, rates without counts, or counts that no whole cube value divides.",
+ "categories": [
+  "chart",
+  "process"
+ ],
+ "width": 714,
+ "height": 597,
+ "bytes": 99370,
+ "sha256": "3069173c82a3b72b712b486cfa031cfb31c3c2dd30a52953449702856c15ecc0",
+ "thumbWidth": 1200,
+ "thumbHeight": 1003,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:33:02.938Z",
+  "summary": "Unified subtitle wording from invitations to invites to match the terrace and legend labels, moved greys onto zinc, and aligned the blue text (#184099) and shaded cube face (#245cd6) to the accent blue ramp (#1e40af and #1d4ed8).",
+  "changes": {
+   "textLines": 1,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 416395,
+   "docxBytes": 340260,
+   "at": "2026-12-13T22:31:11.849Z"
+  }
+ }
+}

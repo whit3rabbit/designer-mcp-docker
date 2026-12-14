@@ -1,0 +1,32 @@
+{
+ "id": "chart-bump-race-braided-lanes",
+ "title": "Chart · bump race · braided ribbon lanes · climbers cross in front · rank and value markers · finish standing and places moved",
+ "description": "Three to six named lanes run left to right across three to six periods as thick ribbons on one race panel. Each lane's height at a period is its rank derived from the supplied values (rank 1 on top); between periods the ribbons braid, and where two swap the climbing lane passes in front with a panel-colored gap edge and a soft shadow on the lane beneath. Every period carries a rank marker with the supplied value beside it; names sit at the start line behind subtle chevrons, a checkered finish line closes the race, and each lane ends in its final rank and the places it gained or lost since the first period.",
+ "usageNote": "Use for how the order of three to six named competitors changes over three to six periods when one value per period decides the rank: sales regions by bookings, products by downloads, brands by market share, teams by points, funds by return, candidates by poll share. Ranks are derived from the values and the direction stated as better, so ties are rejected rather than broken. Lane height shows order only, not the size of the gaps between values. Not for exact value trends on a scale, more than six competitors or periods, or data with tied or missing values.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 1282,
+ "height": 479,
+ "bytes": 160002,
+ "sha256": "08e2883aee13e185c7fa328c873d380fa4ae23eba284685e3019cce39066b757",
+ "thumbWidth": 1200,
+ "thumbHeight": 448,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:58:17.770Z",
+  "summary": "Marked the subtitle as example data, rebalanced the ranked-by kicker so no line is an orphan, and darkened the Pacific, Southeast and Mountain rank numbers to meet 4.5:1 contrast on white.",
+  "changes": {
+   "textLines": 3,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 357346,
+   "docxBytes": 307014,
+   "at": "2026-12-13T14:57:07.276Z"
+  }
+ }
+}

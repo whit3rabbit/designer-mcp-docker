@@ -1,0 +1,31 @@
+{
+ "id": "framework-isometric-strategy-house-roof-pillars-foundation",
+ "title": "Framework · isometric strategy house · roof · pillars · foundation",
+ "description": "A genuine solid gabled roof rests on two to four distinct pillar solids, all seated on one shared foundation. Each support owns a short explanation on its upright front face.",
+ "usageNote": "Use for a familiar strategy house: business priorities supporting a goal, a school's ethos, or a public-service charter built on shared principles. Roof names the shared aim, pillars explain parallel supports and foundation names the common enabling principle. Dimensions are schematic; no sequence, numerical strength or guaranteed outcome is implied.",
+ "categories": [
+  "framework"
+ ],
+ "width": 636,
+ "height": 407,
+ "bytes": 59298,
+ "sha256": "8e5c217c90d7083a7e4fb3ba68bbaf80724444784410c56734e09ffb737afcfc",
+ "thumbWidth": 1200,
+ "thumbHeight": 768,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:17:12.589Z",
+  "summary": "Subtitle now opens with Example, the two pillar captions rewrapped into balanced two-line labels, greys moved to zinc; the isometric blue shading ramp stays.",
+  "changes": {
+   "textLines": 5,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 199185,
+   "docxBytes": 140157,
+   "at": "2026-12-13T16:09:29.853Z"
+  }
+ }
+}

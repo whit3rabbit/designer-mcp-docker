@@ -1,0 +1,31 @@
+{
+ "id": "framework-gemstone-crown-facets",
+ "title": "Framework · faceted brilliant-cut gemstone in projected view · one crown facet and sector per quality · numbered leaders on both sides · optional table heading",
+ "description": "A brilliant-cut gemstone seen from slightly above, built as a true faceted solid: a table on top, star, crown and upper-girdle facets, a thin girdle band, and pavilion facets converging to the culet, every facet shaded by one light. Three to six qualities each own one front crown facet and the sector of the stone below it; a marker on that facet leads to a numbered entry with title and description, half the entries on each side. An optional heading sits on the table.",
+ "usageNote": "Use for three to six peer qualities that together make one valuable whole: a value proposition, what makes a product premium, core values, the hallmarks of a great service, the qualities of an ideal hire. Order runs left to right across the stone; facets are cut equal, so size and position imply no weight or rank. Not for processes, hierarchies, quantities, comparisons or more than six items.",
+ "categories": [
+  "framework"
+ ],
+ "width": 1020,
+ "height": 407,
+ "bytes": 61434,
+ "sha256": "c5b203f2eb21e25202dedb4cfb8dc365dd37ab287b57facf2b35cf1e0bee1ea3",
+ "thumbWidth": 1200,
+ "thumbHeight": 479,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:51:41.611Z",
+  "summary": "Retitled the stone from the repeated heading text to The plan and made the Priority access description a noun phrase like its four siblings; greys moved to zinc, blue scale kept, audit clean.",
+  "changes": {
+   "textLines": 3,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 375855,
+   "docxBytes": 321082,
+   "at": "2026-12-13T15:48:43.072Z"
+  }
+ }
+}

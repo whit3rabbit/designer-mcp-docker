@@ -1,0 +1,31 @@
+{
+ "id": "framework-peer-ring-labeled-relations",
+ "title": "Framework · equal peer ring · keyed directed relationships",
+ "description": "Equally positioned named peers retain exact directed links with clear on-link keys and a complete relationship ledger.",
+ "usageNote": "For partnership maps, stakeholder relations or cross-functional dependencies. A fixed circular reading pattern makes peers and sparse relations visible without a central hub, hierarchy or rank; line crossings are not additional nodes.",
+ "categories": [
+  "framework"
+ ],
+ "width": 795,
+ "height": 604,
+ "bytes": 52435,
+ "sha256": "195d88c10d5e3b28b8c19ba34f6b122124bf87fa551555c3909c03aa96b5da03",
+ "thumbWidth": 1200,
+ "thumbHeight": 912,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:29:03.004Z",
+  "summary": "Retitled the heading from imperative to title form, and darkened the two cyan 3-key numerals to #007f9f for 4.5:1 contrast; greys moved to zinc automatically.",
+  "changes": {
+   "textLines": 1,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 267888,
+   "docxBytes": 216797,
+   "at": "2026-12-13T16:27:53.646Z"
+  }
+ }
+}

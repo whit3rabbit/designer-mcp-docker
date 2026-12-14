@@ -1,0 +1,31 @@
+{
+ "id": "stats-headline-panel-divided-side-values",
+ "title": "Stats · headline panel · divided supporting values",
+ "description": "One explicitly designated headline metric beside two to four supporting values, with measured labels, optional supplied context and aligned divided rows.",
+ "usageNote": "Use for a supplied headline figure with supporting metrics. Values retain their exact supplied formatting and units. Headline designation controls emphasis, never comparisons across unrelated quantities. Use trend or share charts when quantitative geometry is required.",
+ "categories": [
+  "stats"
+ ],
+ "width": 686,
+ "height": 341,
+ "bytes": 48328,
+ "sha256": "1111c5ffc5ef8423bcb6cfeb73b24b6b6fa29865aae12549b070b1ff507860ff",
+ "thumbWidth": 1200,
+ "thumbHeight": 597,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:43:05.909Z",
+  "summary": "Reworded the subtitle to Example headline metric with supporting figures; greys moved onto zinc automatically, no colour edits needed",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 131394,
+   "docxBytes": 81608,
+   "at": "2026-12-13T13:38:59.788Z"
+  }
+ }
+}

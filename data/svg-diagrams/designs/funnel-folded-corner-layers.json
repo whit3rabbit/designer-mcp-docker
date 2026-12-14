@@ -1,0 +1,31 @@
+{
+ "id": "funnel-folded-corner-layers",
+ "title": "Funnel · folded-corner layers · centered icons and values · stepped side descriptions",
+ "description": "Three to five stacked narrowing trapezoid layers with folded numbered right corners, centered icons and optional supplied values, and right-aligned stage descriptions stepped along the left taper. A visible note identifies the schematic shape.",
+ "usageNote": "Use for a sales, marketing, hiring, or onboarding funnel with three to five stages where each stage carries an icon, short description, and optional supplied figure. Layer widths are schematic and do not encode quantitative scale. Not for proportional width comparison, branching flows, or cycles.",
+ "categories": [
+  "funnel"
+ ],
+ "width": 768,
+ "height": 509,
+ "bytes": 61908,
+ "sha256": "19bcf471d938881ca069e72062be05c0e69de478e0bf40ae78b986b3cf063246",
+ "thumbWidth": 1200,
+ "thumbHeight": 795,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T13:20:09.200Z",
+  "summary": "Subtitle now leads with Example, closed-won description rewrapped to balance its two lines, schematic note reworded to Not to scale; greys moved onto the zinc ramp with no colour or audit issues remaining",
+  "changes": {
+   "textLines": 4,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 255484,
+   "docxBytes": 196608,
+   "at": "2026-12-13T13:19:05.594Z"
+  }
+ }
+}

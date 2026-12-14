@@ -1,0 +1,32 @@
+{
+ "id": "option-cards-row-icon-points",
+ "title": "Option cards · row · icons and taglines · checked strengths · best-for pills",
+ "description": "Two to four equal cards in one row, with icon badges, names and taglines, checked strengths below a shared divider line, and optional best-for pills aligned along the bottom.",
+ "usageNote": "Use for choosing between approaches, tools, plans, or vendors with independent strengths and optional audience guidance. Not for corresponding feature rows, ratings, processes, or timelines.",
+ "categories": [
+  "comparison",
+  "cards"
+ ],
+ "width": 814,
+ "height": 431,
+ "bytes": 55537,
+ "sha256": "bbf09cc107fea1626e43b2ca73286c9a040ec483a48a0710cbef4b2b1623ffdf",
+ "thumbWidth": 1200,
+ "thumbHeight": 635,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:28:02.022Z",
+  "summary": "Rewrapped six two-line bullets so no line ends in an orphaned word, and moved the pill text and tint onto the accent blue family steps (#1e40af text on #dbeafe tint).",
+  "changes": {
+   "textLines": 12,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 278382,
+   "docxBytes": 220001,
+   "at": "2026-12-13T15:24:35.710Z"
+  }
+ }
+}

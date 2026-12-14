@@ -1,0 +1,32 @@
+{
+ "id": "funnel-glass-bands-stepped-panel",
+ "title": "Funnel · glass cone of stacked tiers · each tier runs out as a band · stepped panel of count bars to scale · computed conversion",
+ "description": "A projected glass funnel, point down, holding three to six stacked tiers with elliptical rims, a lit front wall and a gap between tiers. Each tier leaves the cone's right wall as a flat band at exactly the tier's height, so the funnel and the side panel share one row axis. In the panel each band carries the stage's count and title, then continues as a bar whose length is the count on one shared scale over a tinted track of the first stage's count, so the band ends descend as steps. A chip at each row gives the conversion from the previous stage.",
+ "usageNote": "Use for three to six ordered stages that narrow one counted cohort: trial and checkout journeys, sales pipelines, hiring, admissions, grant or vendor screening. Bar lengths are to scale and conversion is calculated from the supplied counts; the cone's taper is schematic. Not for uncounted conceptual stages, branching routes or stages that can grow.",
+ "categories": [
+  "funnel",
+  "chart"
+ ],
+ "width": 884,
+ "height": 607,
+ "bytes": 56536,
+ "sha256": "6ce6f432fc9e3a4061db36cb7d79501ee23336f13158f28d934251fe04eec601",
+ "thumbWidth": 1200,
+ "thumbHeight": 824,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:47:46.588Z",
+  "summary": "Replaced illustrative subtitle with plain Example wording, made stage labels parallel noun phrases, clarified funnel note as Schematic cone, moved chip text from #184099 to #1e40af, and applied zinc neutrals.",
+  "changes": {
+   "textLines": 4,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 309532,
+   "docxBytes": 227053,
+   "at": "2026-12-13T22:47:07.793Z"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "timeline-clock-face-scheduled-arcs",
+ "title": "Timeline · 24-hour clock face · scheduled arcs",
+ "description": "Exact same-day intervals occupy proportional arcs on a 24-hour clock face and retain their complete event descriptions in a matched ledger.",
+ "usageNote": "For meeting agendas, event programs or training days with exact supplied local times. Requires ordered, nonoverlapping same-day intervals; does not infer current time, completion or attendance.",
+ "categories": [
+  "timeline",
+  "process"
+ ],
+ "width": 743,
+ "height": 556,
+ "bytes": 55127,
+ "sha256": "6a0ada121f351eb59a5361ed679ad9944bd02f9d969683ee2667e5c1c97b650d",
+ "thumbWidth": 1200,
+ "thumbHeight": 898,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:14:12.551Z",
+  "summary": "Sharpened the heading, balanced all three two-line session descriptions to remove orphaned words, tightened filler wording, and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 8,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 231323,
+   "docxBytes": 178342,
+   "at": "2026-12-13T22:13:13.530Z"
+  }
+ }
+}

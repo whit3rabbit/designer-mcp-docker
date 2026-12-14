@@ -379,6 +379,27 @@ const CORE_TOOLS = [
     },
   },
   {
+    name: "design_diagram",
+    description:
+      "Find an SVG diagram by the shape of the content (1,073 reviewed, import-ready designs: timelines, flowcharts, architecture, org charts, SWOT, funnels, cycles, charts, roadmaps). Search by words like 'customer journey' or 'pros and cons', or narrow by category. get returns the reviewed SVG to place in a document. Free for commercial use.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        mode: {
+          type: "string",
+          enum: ["search", "get", "facets"],
+          description: "Query mode (default search).",
+        },
+        query: { type: "string", description: "Free words describing the shape of the content." },
+        category: { type: "string", description: "Category id: timeline, flowchart, architecture, swot, funnel, cycle, chart, roadmap, org-chart, …" },
+        design: { type: "string", description: "Exact design id (mode: get)." },
+        offset: { type: "integer", minimum: 0, description: "Row offset (default 0)." },
+        limit: { type: "integer", minimum: 1, maximum: 100, description: "Max rows (default 20)." },
+      },
+      additionalProperties: false,
+    },
+  },
+  {
     name: "design_catalogue",
     description: "Search or inspect 192 real mobile & web apps (66,846 searchable screen captions and offline screen previews).",
     inputSchema: {
@@ -431,6 +452,7 @@ const TOOL_SETS = {
   uikits: ["design_uikit_list", "design_uikit_search", "design_uikit_get_docs", "design_uikit_get_source"],
   dashboards: ["design_dashboards", "design_dashboards_list", "design_dashboards_get"],
   catalogue: ["design_catalogue"],
+  diagrams: ["design_diagram"],
   picks: ["design_picks", "design_resolve"],
 };
 

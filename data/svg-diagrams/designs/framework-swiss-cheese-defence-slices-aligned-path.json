@@ -1,0 +1,32 @@
+{
+ "id": "framework-swiss-cheese-defence-slices-aligned-path",
+ "title": "Swiss cheese model · upright defence slices in a row · holes for weaknesses · one hazard arrow through the aligned holes · weakness notes under each slice",
+ "description": "The Swiss cheese model of how failures get through: three to five layers of defence drawn as upright slices of cheese standing one behind the other, each with holes. One arrow starts at the named hazard, passes through the hole that lines up in every slice, and ends at the named loss. Each slice is named below with the weakness that let the hazard through that layer.",
+ "usageNote": "Suits explaining how an incident or failure got past several safeguards, or could: a security breach, a patient-safety or workplace incident, a production outage, a fraud or quality escape. Needs a hazard, a resulting loss and three to five layers of defence, each with the weakness in it. Not for a single cause, a ranked list of risks or a likelihood and impact assessment: use a fishbone, a risk matrix or a bow-tie. Hole sizes and positions are schematic.",
+ "categories": [
+  "framework",
+  "process"
+ ],
+ "width": 980,
+ "height": 489,
+ "bytes": 55450,
+ "sha256": "78276d4d37b492c21ca90ab475100f6b9a49b725ccd5b9cbf0cac3d5fa0a104e",
+ "thumbWidth": 1200,
+ "thumbHeight": 599,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:25:50.989Z",
+  "summary": "Changed the subtitle to begin with Example, balanced the two three-line slice captions to remove orphaned single words, mapped the near-miss blue hole accent to #1d4ed8, and moved greys onto the zinc ramp.",
+  "changes": {
+   "textLines": 7,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 261402,
+   "docxBytes": 200129,
+   "at": "2026-12-13T21:24:23.723Z"
+  }
+ }
+}

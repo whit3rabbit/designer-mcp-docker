@@ -1,0 +1,32 @@
+{
+ "id": "concept-map-paired-perspectives",
+ "title": "Concept map · facing subjects with shared concepts",
+ "description": "Two subjects face one another across a shared set of concepts. Read each side inward.",
+ "usageNote": "Use when two source concepts each relate to all of the same two to four targets. Use one linking phrase per edge.",
+ "categories": [
+  "mind-map",
+  "framework"
+ ],
+ "width": 488,
+ "height": 400,
+ "bytes": 51143,
+ "sha256": "6dda9aeefc322225d92504dc06cf15c212b5e6147e3673021d0230b0afcaae26",
+ "thumbWidth": 1200,
+ "thumbHeight": 984,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:11:03.502Z",
+  "summary": "Rewrapped heading and subtitle to drop orphaned words and moved the near-miss designer blues to accent-family #1e40af",
+  "changes": {
+   "textLines": 4,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 183811,
+   "docxBytes": 122514,
+   "at": "2026-12-13T14:10:15.434Z"
+  }
+ }
+}

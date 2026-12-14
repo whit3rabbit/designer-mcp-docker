@@ -1,0 +1,32 @@
+{
+ "id": "chart-mix-paired-half-rings",
+ "title": "Composition · mirrored half rings · count versus value",
+ "description": "Two equal semicircular rings divide a cohort by count and by a second additive measure. Every segment keeps its position in the shared reading order.",
+ "usageNote": "Use for customer outcomes by account count and opening revenue, shipments by parcel count and weight, or purchases by order count and spend. Each half totals its own complete denominator.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 784,
+ "height": 525,
+ "bytes": 98950,
+ "sha256": "dc5bd7a2606f866af1a03b31b465b29c265641d14e9fd27bc2691f84fdbb640d",
+ "thumbWidth": 1200,
+ "thumbHeight": 803,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:47:01.872Z",
+  "summary": "Unified opening ARR terminology in heading, replaced Illustrative with Example renewal data in subtitle, and mapped greys to zinc",
+  "changes": {
+   "textLines": 2,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 259828,
+   "docxBytes": 208197,
+   "at": "2026-12-13T21:45:17.138Z"
+  }
+ }
+}

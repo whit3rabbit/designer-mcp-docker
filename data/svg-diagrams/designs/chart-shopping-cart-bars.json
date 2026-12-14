@@ -1,0 +1,32 @@
+{
+ "id": "chart-shopping-cart-bars",
+ "title": "Chart · pictorial wire-frame shopping cart columns · shared zero-based scale · icon badges and exact values · labels beneath",
+ "description": "Three to five realistic steel-wire shopping carts standing along one horizontal floor, each holding an exact zero-based vertical column that rises from the basket deck to its supplied value on a shared elevation scale. Quiet left ticks and horizontal guidelines mark the scale, the front wire mesh overlaps the lower bar with cast wire shadows, an icon badge and formatted value mark each column, and aligned labels and optional descriptions sit beneath each cart.",
+ "usageNote": "Use to compare three to five nonnegative quantities on one shared scale where purchasing, baskets, storefronts, checkout, inventory, or customer spend is a fitting theme: average order value by channel, monthly spend by category, cart volume by region, fulfillment units by warehouse, or marketplace revenue by segment. Not for negative values, percentages of a whole that need a pie or stacked share chart, more than five items, or time-series trends.",
+ "categories": [
+  "chart",
+  "comparison"
+ ],
+ "width": 848,
+ "height": 523,
+ "bytes": 69277,
+ "sha256": "a125fc9c979efcfd4922d1da6ee729b0a2b8eca3d1b283e42d3d4580d2630480",
+ "thumbWidth": 1200,
+ "thumbHeight": 740,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T22:19:41.038Z",
+  "summary": "Tightened the Direct web and Marketplace captions into parallel two-line blocks without orphaned words, aligned the zinc neutral palette and Direct web value accent, and darkened the Marketplace value label to pass contrast.",
+  "changes": {
+   "textLines": 6,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 288042,
+   "docxBytes": 221769,
+   "at": "2026-12-13T22:18:49.161Z"
+  }
+ }
+}

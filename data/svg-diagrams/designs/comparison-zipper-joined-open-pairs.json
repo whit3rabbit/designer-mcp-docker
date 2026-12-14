@@ -1,0 +1,31 @@
+{
+ "id": "comparison-zipper-joined-open-pairs",
+ "title": "Comparison · vertical zipper · two named tapes · hooked teeth interlocked above the slider · facing teeth across the open gap",
+ "description": "A vertical zipper whose two fabric tapes are the two named sides. Each row is one pair of counterparts, labelled on its tape beside a hooked tooth. Joined pairs interlock into one closed seam above the slider; below it the tapes curve apart and the remaining teeth face each other across an open gap that holds the derived count still open.",
+ "usageNote": "Use to show how far two sides have been joined pair by pair, such as the workstreams of a merger integration, a migration from an old system to a new one, feature parity between two products, or two teams adopting one process, with four to eight pairs of which at least one is joined and one still open. Joined pairs are listed first; the closed length is the count of joined pairs, not effort, value or time. Not for scored comparisons, pros and cons, timelines with dates, or pairs with partial progress.",
+ "categories": [
+  "comparison"
+ ],
+ "width": 538,
+ "height": 595,
+ "bytes": 63411,
+ "sha256": "265426040c713ebacd580673b03cfaf98ffc584d868dea6316f64a9210e2e90a",
+ "thumbWidth": 1200,
+ "thumbHeight": 1327,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:33:36.608Z",
+  "summary": "Subtitle now begins with Example instead of Illustrative; greys moved onto the zinc ramp, audit stays clean.",
+  "changes": {
+   "textLines": 1,
+   "colors": 9
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 294416,
+   "docxBytes": 234727,
+   "at": "2026-12-13T14:30:22.709Z"
+  }
+ }
+}

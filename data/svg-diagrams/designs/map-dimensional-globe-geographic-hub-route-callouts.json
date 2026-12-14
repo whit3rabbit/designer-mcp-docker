@@ -1,0 +1,32 @@
+{
+ "id": "map-dimensional-globe-geographic-hub-route-callouts",
+ "title": "Geographic globe · one hub · regional connection callouts",
+ "description": "A geographic Earth positions a supplied business hub and one to four regional locations using sourced orthographic coordinates. Direct arrows retain supplied connections, with continuous land and upright role captions.",
+ "usageNote": "Office support, regional coordination and service coverage between two to five catalogued cities in the fixed 40°E equatorial orthographic hemisphere. Every supplied regional location receives one explicit directed connection from the same hub. Exact Natural Earth positions never move to fit labels. Arrows express connectivity, not travel paths, distances, amounts or flow. No arbitrary-name geocoding, unsupported locations, reverse connections or inferred links; overlapping city markers, crowded labels and connections crossing another city remain explicit layout failures.",
+ "categories": [
+  "map",
+  "hub-and-spoke"
+ ],
+ "width": 625,
+ "height": 696,
+ "bytes": 229124,
+ "sha256": "c79ef26a354c0089aee3139e941838a60a3fc297a994d21969593d589c28c5b6",
+ "thumbWidth": 1200,
+ "thumbHeight": 1336,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T14:33:49.286Z",
+  "summary": "Subtitle rewritten to begin with Example per the illustrative-data rule; greys moved onto the zinc ramp automatically; audit was and stays clean.",
+  "changes": {
+   "textLines": 1,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 220046,
+   "docxBytes": 168210,
+   "at": "2026-12-13T14:26:51.845Z"
+  }
+ }
+}

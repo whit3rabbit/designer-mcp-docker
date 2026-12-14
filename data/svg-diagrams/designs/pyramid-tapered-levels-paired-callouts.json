@@ -1,0 +1,32 @@
+{
+ "id": "pyramid-tapered-levels-paired-callouts",
+ "title": "Pyramid · tapered hierarchy levels · paired comparison callouts",
+ "description": "Three to six labeled pyramid bands share one base-to-apex hierarchy. Two named sides have corresponding callout cards at every level, joined by quiet leaders. Taper and areas are schematic.",
+ "usageNote": "Compare two supplied systems at the same ordered levels, such as two learning programs from foundations to advanced practice or two operating models from execution to strategy. Each level holds both sides' content. Not for unrelated lists, numeric population pyramids, conversion funnels, timelines or hierarchies with different levels.",
+ "categories": [
+  "pyramid",
+  "comparison"
+ ],
+ "width": 892,
+ "height": 471,
+ "bytes": 54764,
+ "sha256": "87d11333ef0305e48db474f0f85eecbbe7b182ae01a2f2b4fcd139168fe93991",
+ "thumbWidth": 1200,
+ "thumbHeight": 634,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:48:57.080Z",
+  "summary": "Reworded the subtitle to read level by level and let apply move all greys onto the zinc ramp; no colour or layout defects to fix.",
+  "changes": {
+   "textLines": 1,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 244215,
+   "docxBytes": 182625,
+   "at": "2026-12-13T15:47:42.932Z"
+  }
+ }
+}

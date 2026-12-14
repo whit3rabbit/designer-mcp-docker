@@ -1,0 +1,32 @@
+{
+ "id": "framework-isometric-cube-interlocking-blocks",
+ "title": "Framework · isometric cube of crossed block tiers · number on each block face · leadered icon labels on both sides",
+ "description": "Three to eight solid blocks assemble one isometric cube in two or three slightly separated tiers whose cuts cross from tier to tier, so the blocks interlock like a log-cabin stack. Each block carries its number in the plane of a visible face, and a leader runs from the block's outer edge to an icon label with its title and description in a column on either side.",
+ "usageNote": "Use for three to eight parts that together make one complete whole: the components of a solution, the building blocks of a strategy, the parts of a full offering, the pillars of an operating model. Block sizes and positions follow a fixed assembly for each count and carry no value or rank; the drawing says so in a note. Not for quantities, rankings, sequences or cycles.",
+ "categories": [
+  "framework",
+  "list"
+ ],
+ "width": 1078,
+ "height": 623,
+ "bytes": 78824,
+ "sha256": "71d21c13f9067c08a96bff30df1d265c5e24282f9923317b7fc25ae394369487",
+ "thumbWidth": 1200,
+ "thumbHeight": 693,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:12:37.311Z",
+  "summary": "Moved the near-miss accent blue #245cd6 to #1d4ed8 and let the automatic zinc ramp take the greys; wording was already consistent so text is unchanged.",
+  "changes": {
+   "textLines": 0,
+   "colors": 8
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 427175,
+   "docxBytes": 360876,
+   "at": "2026-12-13T16:10:28.857Z"
+  }
+ }
+}

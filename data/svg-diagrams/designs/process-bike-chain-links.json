@@ -1,0 +1,31 @@
+{
+ "id": "process-bike-chain-links",
+ "title": "Process · sinuous roller-chain links on exact tangent arcs · recessed icon sprockets · bay-aligned captions",
+ "description": "Four to six sequential steps form an articulated bicycle chain weaving in a three-tier S-wave from left to right. Consecutive circular sprocket heads are joined by smooth concave waisted link plates built from exact externally tangent arcs with stamped inner chamfers and layered overlap at each shared joint. Each sprocket carries a recessed disc with a circular icon badge; step number, label and optional description sit in the open bay beside each sprocket.",
+ "usageNote": "Use for a sequential operational process where every step physically couples to the next: supply chain fulfillment, incident response, software delivery, manufacturing assembly, or customer onboarding. Sprockets and link pitches are equal and schematic; not for step volumes, durations, branching decisions, or return loops.",
+ "categories": [
+  "process"
+ ],
+ "width": 1070,
+ "height": 633,
+ "bytes": 61126,
+ "sha256": "5cae681bb2542bf64d3ea289a477002234f21710126a58db18357aff50f2b20f",
+ "thumbWidth": 1200,
+ "thumbHeight": 710,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T16:23:36.210Z",
+  "summary": "Subtitle now leads with Example, step 03 description rewrapped to drop the orphaned word, and the near-miss accent navy #184099 moved to #1e40af",
+  "changes": {
+   "textLines": 4,
+   "colors": 5
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 448604,
+   "docxBytes": 388408,
+   "at": "2026-12-13T16:18:20.901Z"
+  }
+ }
+}

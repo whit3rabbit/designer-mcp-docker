@@ -1,0 +1,32 @@
+{
+ "id": "framework-cube-core-face-pyramids",
+ "title": "Framework · isometric core cube · square pyramid rising from each face · leadered icon labels in two columns",
+ "description": "One isometric cube stands for the core, and a square pyramid rises from the middle of each of its faces, one per component: the top and front faces for three, the four side faces for four, the top and all four sides for five. Every facet is shaded by one shared light and nearer pyramids cover farther ones. A leader runs from each pyramid's apex to an icon label in a column on either side, and the core's label sits under the cube on a leader from its front edge.",
+ "usageNote": "Use for one core with three to five components that extend it: a platform and the products built on it, a shared service and the teams it equips, a brand and its sub-brands, a mission and its programmes. Pyramids are equal and schematic, so they carry no value, rank or order; the drawing says so in a note. Not for quantities, sequences, hierarchies or more than five components.",
+ "categories": [
+  "framework",
+  "hub-and-spoke"
+ ],
+ "width": 1050,
+ "height": 699,
+ "bytes": 65326,
+ "sha256": "aaf1448cc0bc4db95f0405167fe60e26d15024d4ec5893a1a7f6d19e16dcef58",
+ "thumbWidth": 1200,
+ "thumbHeight": 799,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:21:42.373Z",
+  "summary": "Rebalanced four two-line product descriptions so no line trails short, normalized behaviour to behavior for spelling consistency with Personalization, and snapped the pyramid near-miss blue 245fe0 to the accent ramp 2563eb; greys moved to zinc automatically",
+  "changes": {
+   "textLines": 8,
+   "colors": 10
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 332975,
+   "docxBytes": 268221,
+   "at": "2026-12-13T15:19:48.810Z"
+  }
+ }
+}

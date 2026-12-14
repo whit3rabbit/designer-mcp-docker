@@ -1,0 +1,32 @@
+{
+ "id": "map-detour-splice-distance",
+ "title": "Detour · shared approach and exit · mapped distance splice",
+ "description": "Two drawn routes share their approach and exit. A common distance ruler shows exactly which stretch changes and whether the alternate route adds or saves distance.",
+ "usageNote": "Use for comparing an original and alternate pedestrian, service, or material-handling route with supplied planar coordinates and one replaced stretch.",
+ "categories": [
+  "map",
+  "comparison"
+ ],
+ "width": 788,
+ "height": 779,
+ "bytes": 60111,
+ "sha256": "4fb446803fc2ac9339b9f4e7efa8d1cdab88cae88cd67dde97b78bab39514a94",
+ "thumbWidth": 1200,
+ "thumbHeight": 1186,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T15:13:21.398Z",
+  "summary": "Subtitle now begins with Example instead of Illustrative; greys moved onto the zinc ramp with no other colour changes needed",
+  "changes": {
+   "textLines": 1,
+   "colors": 7
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 277013,
+   "docxBytes": 204423,
+   "at": "2026-12-13T15:10:51.091Z"
+  }
+ }
+}

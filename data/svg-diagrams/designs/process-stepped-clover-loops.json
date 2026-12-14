@@ -1,0 +1,32 @@
+{
+ "id": "process-stepped-clover-loops",
+ "title": "Process · stepped clover double-loops · orthogonal over-under arms · flanking cards",
+ "description": "A diagonal rising chain of three to five double-looped clover ribbon units with orthogonal over-and-under cross-arms, upper-left icon medallions, lower-right step indices, and flanking callout cards linked by non-crossing horizontal leaders.",
+ "usageNote": "Use for three to five linked operating stages, quarterly cadences, or ascending iterative workflows where each phase connects tightly to the next along a rising diagonal spine. Works across OKR operating cadences, agile release cycles, consulting engagements, and onboarding progressions. Not for branching decisions, hierarchical trees, or quantitative comparisons.",
+ "categories": [
+  "process",
+  "cycle"
+ ],
+ "width": 995,
+ "height": 509,
+ "bytes": 60623,
+ "sha256": "ed0cb755e2dbfd90fe08546ff6926e4464a18d012922a2ae273f8a5ecb77beee",
+ "thumbWidth": 1200,
+ "thumbHeight": 614,
+ "review": {
+  "status": "reviewed",
+  "at": "2026-12-13T21:35:28.857Z",
+  "summary": "Made the four step headings parallel in sentence case, balanced all four card descriptions to remove single-word orphan lines, and moved greys onto the zinc ramp while preserving the progressive blue scale.",
+  "changes": {
+   "textLines": 16,
+   "colors": 6
+  },
+  "import": {
+   "ok": true,
+   "rendered": true,
+   "pptxBytes": 346735,
+   "docxBytes": 287182,
+   "at": "2026-12-13T21:34:30.259Z"
+  }
+ }
+}
