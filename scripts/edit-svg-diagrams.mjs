@@ -550,10 +550,10 @@ const commands = {
     const cache = store.readCatalog(store.cacheLayer);
     let catalog = store.readCatalog(DATA_DIR);
     if (!catalog) {
-      catalog = { updatedAt: null, source: cache?.source || null, categories: cache?.categories || [], total: 0, baked: 0, designs: [] };
+      catalog = { updatedAt: null, categories: cache?.categories || [], total: 0, baked: 0, designs: [] };
     }
+    delete catalog.source;
     if (cache) {
-      if (!catalog.source) catalog.source = cache.source;
       const known = new Set(catalog.categories.map((c) => c.id));
       for (const c of cache.categories || []) if (!known.has(c.id)) catalog.categories.push({ id: c.id, title: c.title });
     }

@@ -326,16 +326,13 @@ async function main() {
     console.log("  libraries       skipped (no data/libraries/index.json)");
   }
 
-  // ------------------------------------------------------ reviewed SVG diagrams
-  // The layer is versioned: data/svg-diagrams holds every reviewed diagram
-  // and is the only source baked here. The fetch cache is where
-  // scripts/fetch-svg-diagrams.mjs writes new renders, which reach data/
-  // through `node scripts/edit-svg-diagrams.mjs import`. fonts/ stays out:
-  // it is an edit-time input, not layer content.
+  // ------------------------------------------------------ SVG diagrams
+  // Versioned offline vector diagrams in data/svg-diagrams/. fonts/ stays out:
+  // it is an edit-time input, not runtime layer content.
   const diagramRoot = join(ROOT, "data", "svg-diagrams");
   if (existsSync(join(diagramRoot, "catalog.json"))) {
     const diagramStats = { bytes: 0, copied: 0, skipped: 0 };
-    for (const name of ["catalog.json", "provenance.json", "NOTICE.md", "README.md"]) {
+    for (const name of ["catalog.json", "README.md"]) {
       const info = await copyIfPresent(join(diagramRoot, name), join(OUT, "svg-diagrams", name), diagramStats);
       if (info) diagramStats.bytes += info;
     }

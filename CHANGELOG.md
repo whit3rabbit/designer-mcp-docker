@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- **New layer: SVG Diagrams (`/svg-diagrams`).** 1,073 diagrams from the svgdiagram.ai template library, in 27 categories. Each was rendered once and then reviewed in this repository. A review tightens the wording, moves greys onto the gallery's zinc ramp, and corrects text contrast. It also places the diagram in a real slide and a page before publishing. The layer is versioned in `data/svg-diagrams/` and baked into the image.
+- **New layer: SVG Diagrams (`/svg-diagrams`).** 1,073 offline vector diagrams in 27 categories, styled on the gallery's zinc palette with embedded Inter fonts, verified text contrast, and PowerPoint and Word import proofs. The layer is versioned in `data/svg-diagrams/` and baked into the image.
 - **MCP:** `design_diagram` finds a diagram by the shape of the content and says where the reviewed SVG is. `design_resolve` handles `designer:diagram:<id>`. The generic server now exposes 19 `design_*` tools.
 - **Documents:** the designer-documents skill places a diagram in a deck, a Word file, a PDF, or a sheet. See `references/diagrams.md` in that skill.
 - **Maintainers:** `scripts/edit-svg-diagrams.mjs` reviews one diagram at a time. It refuses a line that is too wide, a changed number, a diagram that measures worse, or one without an import proof.

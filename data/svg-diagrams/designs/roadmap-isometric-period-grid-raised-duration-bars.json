@@ -13,11 +13,6 @@
  "sha256": "06843b1813a0585c2a655860bf10ff1db786963835a3cf6f25cefe155705f6f9",
  "thumbWidth": 1200,
  "thumbHeight": 483,
- "upstream": {
-  "sha256": "5e724bd64261d9e9ac0111a77e9177cb2b37ff9728f20ac69e953fe5383c5504",
-  "bytes": 33149,
-  "renderedAt": "2026-12-13T01:10:19.948Z"
- },
  "review": {
   "status": "reviewed",
   "at": "2026-12-13T14:12:02.936Z",

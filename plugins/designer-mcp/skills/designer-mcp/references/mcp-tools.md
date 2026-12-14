@@ -101,13 +101,12 @@ Search or inspect 192 real mobile & web apps (127 mobile, 65 web; 66,846 searcha
 - Canonical refs: `designer:catalogue:app:<slug>` and `designer:catalogue:app:<slug>:<position>`.
 
 ### `design_diagram`
-Find an SVG diagram by the shape of the content. The catalogue is the svgdiagram.ai library (1,073 designs in 27 categories: timelines, flowcharts, architecture, org charts, SWOT, funnels, cycles, roadmaps, charts). Gallery route: `/svg-diagrams`.
+Find an SVG diagram by the shape of the content across 1,073 offline vector diagrams in 27 categories (timelines, flowcharts, architecture, org charts, SWOT, funnels, cycles, roadmaps, charts). Gallery route: `/svg-diagrams`.
 - `mode?` (`search` | `get` | `facets`, default `search`).
 - `mode: "search"`: `query?` (words describing the shape of the content, not the topic, such as "customer journey" or "pros and cons"), `category?` (`timeline`, `flowchart`, `architecture`, `swot`, `funnel`, `cycle`, `chart`, `roadmap`, `org-chart`, …), `offset?`, `limit?` (1–100, default 20).
-- `mode: "get"`: `design` (required, exact design id) returns the description and usage note, then where the reviewed render is: `svgPath` inside the layer, `thumbPath`, `localSvgPath` on the server's disk, `galleryRoute`, and `remoteSvgUrl` in remote mode.
+- `mode: "get"`: `design` (required, exact design id) returns the description and usage note, then where the SVG is: `svgPath` inside the layer, `thumbPath`, `localSvgPath` on the server's disk, `galleryRoute`, and `remoteSvgUrl` in remote mode.
 - Read each result's `usageNote`: it says what the diagram is for and what it is not for.
-- A render is ready to place in a document, and its labels are an example. To use your own words, reword the `<text>` elements. The designer-documents skill's `references/diagrams.md` has the steps for a deck, a page, and a PDF.
-- Free for commercial use, no attribution. To draw new content into a layout instead of rewording a render, the svgdiagram.ai render endpoint does it over the network.
+- Each SVG is ready to place in a document, with example placeholder labels. Reword the `<text>` elements to use your own copy. The designer-documents skill's `references/diagrams.md` has the steps for a deck, a page, and a PDF.
 - Canonical refs: `designer:diagram:<id>`.
 
 ### `design_picks`

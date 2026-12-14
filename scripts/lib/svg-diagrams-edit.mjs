@@ -9,10 +9,8 @@
  *   data/svg-diagrams/designs/<id>.json   its record: sizes, hashes, review notes
  *   data/svg-diagrams/catalog.json        the index of every published design
  *
- * `scripts/fetch-svg-diagrams.mjs` only writes the fetch cache
- * (~/.design-cache/svg-diagrams). Nothing here writes to that cache. A diagram
- * is copied out of it into a staging directory the first time it is opened,
- * edited there, and copied into data/ by `publish`.
+ * Nothing here writes to ~/.design-cache. A diagram is copied into a staging
+ * directory while editing and written back into data/ by `publish`.
  *
  * A diagram is not edited as raw markup. It is read as an inventory of text
  * blocks and colours, changed through a plan, and measured again:
@@ -1753,8 +1751,6 @@ export function openStore({ cacheDir, stageDir, dataDir }) {
         sha256: sha256(buffer),
         thumbWidth: thumb.info.width,
         thumbHeight: thumb.info.height,
-        // What the fetcher rendered, before any edit here.
-        upstream: pristine ? { sha256: sha256(pristine), bytes: pristine.length, renderedAt: upstream.renderedAt ?? null } : null,
         review: {
           status: edited || !pristine ? "reviewed" : "unchanged",
           at: new Date().toISOString(),
@@ -1766,7 +1762,7 @@ export function openStore({ cacheDir, stageDir, dataDir }) {
       };
       writeJsonAtomic(dataPath(id, "designs", "json"), record);
       withLock(join(dataDir, ".catalog.lock"), () => {
-        const catalog = readCatalog(dataDir) || { updatedAt: null, source: null, categories: [], total: 0, baked: 0, designs: [] };
+        const catalog = readCatalog(dataDir) || { updatedAt: null, categories: [], total: 0, baked: 0, designs: [] };
         let target = catalog.designs.find((d) => d.id === id);
         if (!target) catalog.designs.push((target = { id }));
         Object.assign(target, store.rowFromRecord(record));
@@ -1777,7 +1773,7 @@ export function openStore({ cacheDir, stageDir, dataDir }) {
     },
     /** The catalog row a record adds up to, without its review notes. */
     rowFromRecord(record) {
-      const { review, upstream, ...flat } = record;
+      const { review, ...flat } = record;
       return { ...flat, svg: `svg/${record.id}.svg`, thumb: `thumbs/${record.id}.webp`, reviewed: review.status !== "imported" };
     },
     /** Recompute the totals of a catalog from its rows. */

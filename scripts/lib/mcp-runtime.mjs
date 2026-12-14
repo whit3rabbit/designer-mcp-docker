@@ -3740,10 +3740,9 @@ function diagramRender(design) {
 /**
  * The SVG Diagrams layer: find a diagram by the shape of the content.
  *
- * The catalogue is the public svgdiagram.ai library index (1,073 designs).
- * A reviewed design ships as a rendered SVG on the gallery's palette, and its
- * labels are the template's example content: a caller places the render as it
- * is, or rewords the labels first.
+ * The catalogue holds 1,073 offline vector diagrams on the gallery's palette.
+ * Each diagram carries example labels: a caller places the SVG as it is, or
+ * rewords the `<text>` elements first.
  */
 async function handleDiagram(args = {}) {
   const mode = asEnum(args.mode, "mode", ["search", "get", "facets"]) || "search";
@@ -3751,7 +3750,7 @@ async function handleDiagram(args = {}) {
   if (!catalog?.designs?.length) {
     return {
       available: false,
-      reason: "The SVG Diagrams layer is not baked. Run `npm run svg-diagrams`, then `npm run bake`.",
+      reason: "The SVG Diagrams layer is not baked. Run `npm run bake`.",
     };
   }
 
@@ -3776,7 +3775,7 @@ async function handleDiagram(args = {}) {
       ...diagramRender(design),
       renderHint: design.svg
         ? "Ready to place. The labels are example content: reword the <text> elements to use your own (any Latin-script text is covered by the embedded font), and look at a PNG render before it goes in a document. In a deck, rasterise to PNG first."
-        : "No reviewed render of this design is baked. See the layout in the gallery, or draw your own content with the svgdiagram.ai render endpoint (network).",
+        : "No SVG for this diagram is baked yet. Run `npm run bake` to include data/svg-diagrams/.",
     };
   }
 

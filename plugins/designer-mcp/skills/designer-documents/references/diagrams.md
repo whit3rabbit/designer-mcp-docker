@@ -40,16 +40,12 @@ SVG is:
 
 ## 3. The labels are an example
 
-A render carries the template's example content: a made-up company, invented
+Each diagram carries example placeholder text: a made-up company, invented
 figures, and a subtitle that begins with "Example". Never present it as the
 reader's own facts. Two uses are honest:
 
 - **As a shape.** Reword the labels with the reader's content.
 - **As an illustration of the layout itself**, in a deck about diagrams.
-
-To draw new content into a layout instead of rewording a render, the
-svgdiagram.ai render API does it over the network
-(https://docs.svgdiagram.ai/templates).
 
 ### Rewording the labels
 
@@ -184,8 +180,7 @@ Place the PNG. `openpyxl.drawing.image.Image` accepts no other picture type.
 - **Look before delivery.** Render the page or slide and check the diagram, as
   the sub-skill's QA step asks.
 
-## Licence
+## Fonts and assets
 
-Diagrams drawn from the templates are free for personal and commercial use,
-with no attribution. The default "Made with svgdiagram.ai" caption is not
-drawn. Third-party logos inside a render are the user's responsibility.
+Each SVG embeds Inter 4.0 Regular and Bold (SIL Open Font License 1.1).
+Third-party logos inside a diagram remain the user's responsibility.

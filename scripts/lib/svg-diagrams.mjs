@@ -1,18 +1,17 @@
 /**
  * svg-diagrams.mjs — the SVG Diagrams layer: readers and search.
  *
- * The layer holds rendered SVG diagrams from the svgdiagram.ai public
- * template library, plus an index of every published design.
+ * The layer holds offline vector diagrams in 27 categories, plus an index of
+ * every diagram:
  *
- *   <cache>/svg-diagrams/catalog.json   the index: every published design
- *   <cache>/svg-diagrams/svg/<id>.svg    a rendered diagram
+ *   <cache>/svg-diagrams/catalog.json   the index of every diagram
+ *   <cache>/svg-diagrams/svg/<id>.svg    the vector diagram
  *   <cache>/svg-diagrams/thumbs/<id>.webp a rasterised thumbnail
- *   <cache>/svg-diagrams/designs/<id>.json  per-design metadata
+ *   <cache>/svg-diagrams/designs/<id>.json  per-diagram metadata
  *
- * The files are versioned in data/svg-diagrams/ and baked into the cache.
- * scripts/fetch-svg-diagrams.mjs downloads a render into the fetch cache, and
- * scripts/edit-svg-diagrams.mjs reviews it there and publishes it into data/.
- * See docs/DATA-SOURCE.md, "The SVG Diagrams layer", for the permission basis.
+ * The files are versioned in data/svg-diagrams/ and baked into the cache by
+ * `npm run bake`. `scripts/edit-svg-diagrams.mjs` edits, audits, and publishes
+ * diagrams in data/svg-diagrams/.
  *
  * Everything here reads from disk. No function in this file makes a network
  * request, which keeps Rule 1 (the image runs fully offline) true.

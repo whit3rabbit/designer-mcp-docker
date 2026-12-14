@@ -245,8 +245,8 @@ function cardHtml(design, { showCategory = false } = {}) {
 }
 
 /**
- * The gallery page. `catalog` is the index written by the fetcher;
- * `facets` carries the per-category counts.
+ * The gallery page. `catalog` is the diagram index; `facets` carries the
+ * per-category counts.
  */
 export function svgDiagramsHtml(catalog, facets) {
   const designs = catalog.designs || [];
@@ -259,10 +259,10 @@ export function svgDiagramsHtml(catalog, facets) {
 ${nav("svg-diagrams")}
 <main id="main-content" class="wrap">
   <div class="hero"><h1>SVG Diagrams</h1></div>
-  <p class="lead">Rendered vector diagrams from the svgdiagram.ai template library, baked offline and searchable by shape of content.</p>
+  <p class="lead">Offline vector diagrams across 27 categories, searchable by shape of content.</p>
   <div class="empty">
     The SVG Diagrams layer is not baked yet.<br>
-    Run <code>npm run svg-diagrams</code> to fetch it, then <code>npm run bake</code>.
+    Run <code>npm run bake</code> to bake it from <code>data/svg-diagrams/</code>.
   </div>
 </main>
 </body></html>`;
@@ -308,7 +308,7 @@ ${svgDiagramsSubnav("svg-diagrams", { total: facets.total })}
     <h1>SVG Diagrams</h1>
     <span class="btn" aria-hidden="true">${rendered.length === designs.length ? `${rendered.length} rendered diagrams` : `${rendered.length} of ${designs.length} rendered`}</span>
   </div>
-  <p class="lead">Vector diagrams for timelines, flowcharts, architecture, org charts, SWOT, funnels and more. Pick a layout by the shape of your content, then fill it. Rendered output is free for commercial use with no credit line. The templates belong to svgdiagram.ai and are not redistributed here.</p>
+  <p class="lead">Offline vector diagrams for timelines, flowcharts, architecture, org charts, SWOT, funnels, and more. Pick a layout by the shape of your content, download the SVG, and edit the text labels directly.</p>
 
   <div class="toolbar">
     <div class="search-row">
@@ -320,7 +320,7 @@ ${svgDiagramsSubnav("svg-diagrams", { total: facets.total })}
 
   <div class="status-bar">
     <span id="svg-diagrams-count">${rendered.length} rendered diagrams</span>
-    <span>Diagrams drawn from templates are free for commercial use &middot; <a href="https://svgdiagram.ai/terms">Licence</a></span>
+    <span>Offline SVG library &middot; embedded Inter font &middot; ready for slides and documents</span>
   </div>
 
   <div id="svg-diagrams-root" data-active-category="">
@@ -332,8 +332,8 @@ ${svgDiagramsSubnav("svg-diagrams", { total: facets.total })}
 }
 
 /**
- * The detail page for one design: the rendered SVG, how to place it in a
- * document, and how svgdiagram.ai draws new content into the layout.
+ * The detail page for one diagram: preview, download, and how to place it in
+ * a slide or document.
  */
 export function svgDiagramDetailHtml(design, detail, { catalog = null } = {}) {
   const css = shellStyle("svg-diagrams", SVG_DIAGRAMS_CSS);
@@ -341,7 +341,7 @@ export function svgDiagramDetailHtml(design, detail, { catalog = null } = {}) {
   const href = `/svg-diagrams/${encodeURIComponent(design.id)}`;
   const media = design.svg
     ? `<img src="/svg-diagrams/${encodeURIComponent(design.id)}.webp" alt="${esc(design.title)}" width="1200" height="900">`
-    : `<div class="no-render">This design is indexed but has no baked render.<br>Render it live with the svgdiagram.ai MCP server.</div>`;
+    : `<div class="no-render">This diagram is indexed but has no baked SVG yet.</div>`;
 
   const options = detail?.options || {};
   const optionRows = Object.entries(options)
@@ -403,11 +403,7 @@ ${svgDiagramsSubnav("svg-diagrams")}
         <p class="note">Give the reference to an agent that runs the designer MCP server. It answers with the file and the steps for a deck, a page, or a PDF.</p>
       </div>` : ""}
 
-      <div class="panel">
-        <h2>Draw new content into this layout</h2>
-        <p class="note">This layout belongs to svgdiagram.ai, which draws new content into it over the network. Call its MCP server (<code>list_diagram_designs</code>, <code>get_diagram_design</code>, <code>render_diagram</code>), or post ${schema ? "the schema below" : "its schema"} to <code>POST /rest/v1/designs/${esc(design.id)}/render</code>. Nothing in this gallery does that for you.</p>
-        ${detail?.guidance ? `<p class="note" style="margin-top:8px">${esc(detail.guidance)}</p>` : ""}
-      </div>
+      ${detail?.guidance ? `<div class="panel"><h2>Guidance</h2><p class="note">${esc(detail.guidance)}</p></div>` : ""}
 
       ${optionRows ? `<div class="panel"><h2>Style options</h2><div class="opts">${optionRows}</div></div>` : ""}
       ${schema ? `<div class="panel"><h2>Content schema</h2>${schema}</div>` : ""}
