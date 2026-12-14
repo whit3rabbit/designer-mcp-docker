@@ -248,7 +248,7 @@ jobs:
           sleep 12
           docker exec designer-mcp-verify node -e "
             const base = 'http://127.0.0.1:8787';
-            const checks = ['/healthz', '/components', '/presets', '/api/designs', '/api/designs-index.json', '/api/components-hub.json', '/refero-styles', '/api/refero-styles', '/heroui', '/api/heroui', '/mantine', '/api/mantine', '/daisyui', '/api/daisyui', '/uikits', '/api/uikits'];
+            const checks = ['/healthz', '/components', '/presets', '/api/designs', '/api/designs-index.json', '/api/components-hub.json', '/refero-styles', '/api/refero-styles', '/heroui', '/api/heroui', '/mantine', '/api/mantine', '/daisyui', '/api/daisyui', '/uikits', '/api/uikits', '/svg-diagrams', '/api/svg-diagrams', '/api/svg-diagrams.json', '/svg-diagrams/anatomy-center-subject-side-callouts-markers', '/svg-diagrams/anatomy-center-subject-side-callouts-markers.svg', '/svg-diagrams/anatomy-center-subject-side-callouts-markers.webp'];
             let bad = 0;
             for (const p of checks) {
               try {

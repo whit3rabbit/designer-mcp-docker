@@ -1,11 +1,16 @@
 # Changelog
 
-## Unreleased
+## v2.6.0 (2026-12-14)
 
-- **New layer: SVG Diagrams (`/svg-diagrams`).** 1,073 offline vector diagrams in 27 categories, styled on the gallery's zinc palette with embedded Inter fonts, verified text contrast, and PowerPoint and Word import proofs. The layer is versioned in `data/svg-diagrams/` and baked into the image.
-- **MCP:** `design_diagram` finds a diagram by the shape of the content and says where the reviewed SVG is. `design_resolve` handles `designer:diagram:<id>`. The generic server now exposes 19 `design_*` tools.
+- Image: `ghcr.io/whit3rabbit/designer-mcp:v2.6.0`
+- **New layer: SVG Diagrams (`/svg-diagrams`).** 1,073 offline vector diagrams in 27 categories (timelines, flowcharts, architecture, org charts, SWOT, funnels, cycles, roadmaps, and charts). Each one is styled on the gallery's zinc palette, embeds Inter 4.0 Regular and Bold, passes a 4.5:1 text-contrast audit, and was placed in a real PowerPoint slide and a real Word page before it was published. The layer is versioned in `data/svg-diagrams/` and baked into the image.
+- **Gallery and Pages:** `/svg-diagrams` lists every diagram with search and category filters, and `/svg-diagrams/:id` offers the SVG download, a copyable `designer:diagram:<id>` reference, and `+ Send to MCP`. A card's preview and its title both open the diagram. `SVG Diagrams` is the seventh top-bar tab.
+- **Navigation:** the top bar folds its tabs into the menu below 1141px, and shows an icon-only search up to 1279px, so every tab stays reachable at every width. Seven tabs no longer fit on one row above the old 860px breakpoint.
+- **Quick search (⌘K):** the palette lists the SVG Diagrams page, indexes all 1,073 diagrams, and gains a `Diagrams` scope.
+- **MCP:** `design_diagram` finds a diagram by the shape of the content and says where the SVG is. `design_resolve` handles `designer:diagram:<id>`. The generic server now exposes 19 `design_*` tools.
 - **Documents:** the designer-documents skill places a diagram in a deck, a Word file, a PDF, or a sheet. See `references/diagrams.md` in that skill.
-- **Maintainers:** `scripts/edit-svg-diagrams.mjs` reviews one diagram at a time. It refuses a line that is too wide, a changed number, a diagram that measures worse, or one without an import proof.
+- **Maintainers:** `scripts/edit-svg-diagrams.mjs` reviews one diagram at a time. It refuses a line that is too wide, a changed number, a diagram that measures worse, or one without an import proof. `publish.yml` now checks the diagram routes inside the published image, with no network.
+- **Dependencies:** bumped `cross-spawn` in `package-lock.json` (#1).
 
 ## v2.5.1 (2026-12-03)
 

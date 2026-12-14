@@ -1780,7 +1780,9 @@ const server = createServer(async (req, res) => {
       });
     }
 
-    if (p === "/api/svg-diagrams") {
+    // The index answers on both paths: the bare route, and the `.json` name the
+    // static site emits and the palette asks for, so one URL works everywhere.
+    if (p === "/api/svg-diagrams" || p === "/api/svg-diagrams.json") {
       const catalog = await readSvgDiagramCatalog();
       const facets = svgDiagramFacets(catalog);
       return json(res, 200, {

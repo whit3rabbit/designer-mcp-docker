@@ -2,11 +2,11 @@
  * svg-diagrams-ui.mjs: HTML views for the SVG Diagrams pillar.
  *
  * Covers:
- *   - `/svg-diagrams`           Browse every published design, grouped by
- *                               category, with the rendered subset previewed.
- *   - `/svg-diagrams/:id`       One design: the rendered SVG, a copyable
- *                               reference for placing it in a document, and
- *                               the upstream route for drawing new content.
+ *   - `/svg-diagrams`           Browse every diagram, grouped by category, with
+ *                               search and category filters.
+ *   - `/svg-diagrams/:id`       One diagram: the preview, the SVG download, and
+ *                               a copyable reference for placing it in a
+ *                               document.
  *
  * Zero outbound network requests: every preview and SVG resolves locally
  * from the baked cache.
@@ -65,6 +65,9 @@ const SVG_DIAGRAMS_CSS = `
     background:var(--panel); overflow:hidden; transition:border-color .12s;
   }
   .card:hover { border-color:var(--line-strong); }
+  /* The preview is a second way into the page. The title link stays the tab
+     stop and the accessible name, so the image link skips both. */
+  a.card-media { color:inherit; text-decoration:none; cursor:pointer; }
   .card-media {
     position:relative; display:flex; align-items:center; justify-content:center;
     background:var(--panel2); border-bottom:1px solid var(--line); aspect-ratio:4/3; overflow:hidden;
@@ -231,7 +234,7 @@ function cardHtml(design, { showCategory = false } = {}) {
     ? `<img src="/svg-diagrams/${encodeURIComponent(design.id)}.webp" alt="${esc(design.title)} preview" loading="lazy" decoding="async" width="${design.thumbWidth || 1200}" height="${design.thumbHeight || 900}">`
     : `<div class="no-render">Index entry<br>render on demand</div>`;
   return `<article class="card" data-card data-cat="${esc((design.categories || []).join(" "))}" data-search="${esc(search)}">
-  <div class="card-media">${media}</div>
+  <a class="card-media" href="${href}" tabindex="-1" aria-hidden="true">${media}</a>
   <div class="card-body">
     <h3><a href="${href}">${esc(design.title)}</a></h3>
     ${design.description ? `<p class="card-desc">${esc(design.description)}</p>` : ""}

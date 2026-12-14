@@ -2,6 +2,8 @@
 
 Source of truth: `scripts/lib/ui.mjs` (`nav()`, `subnav()`, `PILLAR_FOR`), `scripts/lib/components-ui.mjs` (`componentsSubnav()`), route table in `scripts/preview.mjs`. The static build (`scripts/build-static.mjs`) reuses the same HTML, so the map applies to Pages too.
 
+Update (2026-12-14): the diagram below is an audit snapshot and predates two pillars. `Inspiration` (`/catalogue`, `/catalogue/mobile`, `/catalogue/web`, `/catalogue/app/:slug`) and `SVG Diagrams` (`/svg-diagrams`, `/svg-diagrams/:id`) are both top-bar tabs now, so the bar has seven. The palette indexes the diagrams and carries a `Diagrams` scope.
+
 Legend: solid arrow = top-bar tab or in-page link, dashed arrow = subnav strip or cross-link, red = orphan or no visible path, amber = duplicated entry point, blue = page with no sibling strip (dead end except via the top bar).
 
 ```mermaid
