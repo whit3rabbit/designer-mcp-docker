@@ -1,7 +1,8 @@
 # Changelog
 
-## Unreleased
+## v2.7.0 (2026-12-14)
 
+- Image: `ghcr.io/whit3rabbit/designer-mcp:v2.7.0`
 - **New skill: `designer-apple`.** The Apple HIG and design-craft auditor, moved in from the standalone `apple-design-skill` repo (now its source of truth). Audits iOS/macOS/cross-platform source, screenshots, live sites (via design-system capture), rendered documents, `DESIGN.md` packages, and Xcode accessibility results with 123 HIG pages, a compiled quote-verified rule graph, and Python 3 stdlib scanners. design-system, designer-mcp, designer-documents, and the dashboards audit route reviews to it. Its references now name the real `design_file` and `design_markdown_check` tools.
 - **Selftest:** the docs-drift check no longer reads script names like `design_md_audit.py` as tools; a new check keeps designer-apple's page table and `references/hig/` in step; the skill-zip check requires six skills.
 
