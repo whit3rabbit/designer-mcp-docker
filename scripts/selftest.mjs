@@ -3249,8 +3249,11 @@ section("11. Docs and skills stay in sync with the server");
   const ghosts = new Map();
   for (const file of docFiles) {
     const text = readFileSync(file, "utf8");
-    // The lookbehind keeps refero_design_md and my_design_tokens out.
-    for (const m of text.matchAll(/(?<![A-Za-z0-9_-])design_[a-z_]*[a-z]/g)) {
+    // The lookbehind keeps refero_design_md and my_design_tokens out. The
+    // lookahead skips script names (designer-apple's design_md_audit.py);
+    // its [a-z_] stops a backtrack to a shorter prefix that is followed by
+    // a letter.
+    for (const m of text.matchAll(/(?<![A-Za-z0-9_-])design_[a-z_]*[a-z](?![a-z_]|\.py)/g)) {
       if (isToolOrPrefix(m[0])) continue;
       if (!ghosts.has(m[0])) ghosts.set(m[0], file.slice(ROOT.length + 1));
     }
@@ -3293,6 +3296,27 @@ section("11. Docs and skills stay in sync with the server");
   wrongPins.length === 0
     ? ok(`plugin MCP registrations pin the image to v${version}`)
     : bad(`image tag is not pinned to v${version} in: ${wrongPins.map((f) => f.slice(ROOT.length + 1)).join(", ")}`);
+
+  // 5. designer-apple's SKILL.md names every HIG page, and names no page that
+  //    does not exist. An unknown --slug returns zero rules and no error, so
+  //    the table is the only guard against a silent "no guideline" answer.
+  //    Ported from the standalone repo's shell checks (see its MAINTAINING.md).
+  const appleDir = join(skillsDir, "designer-apple");
+  const appleSkill = join(appleDir, "SKILL.md");
+  const higDir = join(appleDir, "references", "hig");
+  if (!existsSync(appleSkill) || !existsSync(higDir)) {
+    bad("designer-apple skill or its references/hig/ is missing");
+  } else {
+    const skillText = readFileSync(appleSkill, "utf8");
+    const pageTable = skillText.split(/^### Every page.*$/m)[1]?.split(/^## /m)[0] || "";
+    const pages = readdirSync(higDir).filter((f) => f.endsWith(".md"));
+    const unlisted = pages.filter((f) => !pageTable.includes(`\`${f}\``));
+    const named = [...new Set([...skillText.matchAll(/`([a-z0-9-]+\.md)`/g)].map((m) => m[1]))];
+    const phantom = named.filter((f) => !pages.includes(f));
+    unlisted.length === 0 && phantom.length === 0 && pages.length > 100
+      ? ok(`designer-apple page table matches references/hig/ (${pages.length} pages)`)
+      : bad(`designer-apple page table drift: not in table [${unlisted.join(", ")}], no such page [${phantom.join(", ")}] (${pages.length} pages)`);
+  }
 }
 
 // ------------------------------------------- 12. degraded-mode behavior
@@ -3591,12 +3615,12 @@ section("13. Offline install archives (skill zip, local marketplace)");
     bad(`package-skill.mjs failed: ${(packed.stderr || packed.stdout).slice(0, 200)}`);
   } else {
     const skillEntries = list("designer-mcp-skill.zip");
-    const skillTops = ["design-system", "designer-mcp", "designer-documents", "designer-dashboards", "designer-tailwindcss"];
+    const skillTops = ["design-system", "designer-mcp", "designer-documents", "designer-dashboards", "designer-tailwindcss", "designer-apple"];
     // The README's install command copies skills/. out of an extracted
     // copy; this keeps that command true to the real layout.
     skillTops.every((t) => skillEntries.includes(`skills/${t}/SKILL.md`)) &&
     !skillEntries.some((e) => /^[^/]+\/SKILL\.md$/.test(e))
-      ? ok("skill zip keeps the five skills under skills/ (matches the documented copy command)")
+      ? ok("skill zip keeps the six skills under skills/ (matches the documented copy command)")
       : bad("skill zip layout changed: update the README install command");
     const mEntries = list("designer-mcp-marketplace.zip");
     const mRequired = [

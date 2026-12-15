@@ -16,6 +16,7 @@ Ground every visual decision in real product evidence before implementation—ne
 | **Explore / design from scratch** | Research 3–5 angles → synthesize 1 dominant direction → lock target → build | [references/research-playbook.md](references/research-playbook.md) |
 | **Build** the locked direction as web UI | Apply the craft rules, plan, build, critique against the lock | [frontend-design/SKILL.md](frontend-design/SKILL.md) |
 | **Visual QA / Verify a build** | Render target, resample applied roles, check coverage & visual fidelity | [references/visual-workflow.md](references/visual-workflow.md) |
+| **Audit** an existing app, site, document, or `DESIGN.md` (HIG, accessibility, craft) | Capture first if it is a live site, then hand the package to the auditor | [../designer-apple/SKILL.md](../designer-apple/SKILL.md) |
 
 > **Scope note:** This offline deployment covers `DESIGN.md` systems from four sources (Refero, Refero Styles deep profiles, OpenDesign, System Templates), offline **Mobile (127) & Web (65) App Screens** (`design_catalogue`, 66,846 captions + top-20 WebP previews/app), plus UI kits, presets, and library manifests. The [designer-mcp](../designer-mcp/SKILL.md) skill says which `design_*` tool to call for each. Paid Refero **Screens** and **Flows** (`refero_*`) are not included; use `design_catalogue` for real app screens/flows alongside the craft references below.
 
@@ -40,6 +41,7 @@ Ground every visual decision in real product evidence before implementation—ne
 | New vendored design-system template | [design-template-authoring/SKILL.md](design-template-authoring/SKILL.md) |
 | Web UI craft for the locked direction | [frontend-design/SKILL.md](frontend-design/SKILL.md) |
 | Tailwind v4 class lint, v3 migration, `@theme` token audit | [../designer-tailwindcss/SKILL.md](../designer-tailwindcss/SKILL.md) |
+| Apple HIG / accessibility / craft audit of native, web, or document UI | [../designer-apple/SKILL.md](../designer-apple/SKILL.md) |
 | Component libraries (HeroUI, Mantine, daisyUI, Base UI, shadcn, UI kits, `@ui-sdk/*`) | [../designer-mcp/SKILL.md](../designer-mcp/SKILL.md) |
 
 Sibling skills ship together in the plugin. If a linked sibling is missing (this skill was installed alone), [../designer-mcp/references/skill-directory.md](../designer-mcp/references/skill-directory.md) has the install commands; without it, continue with the craft references below.

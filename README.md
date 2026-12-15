@@ -22,7 +22,7 @@
 
 ### 1. Install the Plugin (Claude Code & ZCode)
 
-Installing the plugin sets up all five agent skills and registers the Docker MCP server automatically.
+Installing the plugin sets up all six agent skills and registers the Docker MCP server automatically.
 
 **Claude Code:**
 

@@ -75,3 +75,7 @@ Temporary Items
 # the skill's scrape.mjs -> parse.mjs -> organize.mjs.
 plugins/designer-mcp/skills/designer-tailwindcss/data/*/raw/
 plugins/designer-mcp/skills/designer-tailwindcss/data/*/parsed/
+
+# designer-apple maintainer caches (raw HIG JSON, LLM rule-extract and QC
+# caches, optional tree-sitter venv). Rebuilt by the skill's own scripts.
+plugins/designer-mcp/skills/designer-apple/.cache/

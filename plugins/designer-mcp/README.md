@@ -1,15 +1,16 @@
 # designer-mcp plugin
 
-`plugins/designer-mcp/` is a marketplace plugin with five skills. It carries
+`plugins/designer-mcp/` is a marketplace plugin with six skills. It carries
 the research-first design methodology (`design-system`, which bundles the
 `frontend-design` and `design-template-authoring` sub-skills), the offline
 catalog, its component-library guides, and MCP setup (`designer-mcp`, which
 bundles heroui and ui-sdk), the document toolchains (`designer-documents`,
 which bundles docx, pptx, xlsx, pdf, and pdf-reading), the dashboard
-builder (`designer-dashboards`), and the Tailwind v4 class linter
-(`designer-tailwindcss`). The Docker
+builder (`designer-dashboards`), the Tailwind v4 class linter
+(`designer-tailwindcss`), and the Apple HIG and craft auditor
+(`designer-apple`). The Docker
 image copies the whole directory into the image, and
-`scripts/package-skill.mjs` zips the five skills into the single
+`scripts/package-skill.mjs` zips the six skills into the single
 `designer-mcp-skill.zip` served at `/skill`, so treat every file as
 distributable: no secrets, no scratch material.
 
@@ -24,10 +25,12 @@ distributable: no secrets, no scratch material.
 | `skills/design-system/references/`, `agents/`, `evals/` | Craft references, agent interface metadata, eval harness | See repo |
 | `skills/designer-documents/` | Routing skill bundling `docx/`, `pptx/`, `xlsx/`, `pdf/`, `pdf-reading/`: file mechanics and render-and-inspect QA, design decisions come from a design-system reference lock | See repo (sub-skills: Apache-2.0 `LICENSE.txt` in each, verbatim from [anthropics/skills](https://github.com/anthropics/skills)) |
 | `skills/designer-dashboards/` | Multi-framework dashboard builder (`init`, `design`, `ui`, `login`, `pages`, `audit`) with 24 starters, 26 tech-stack profiles, 20 UI/CSS framework kits, 21 OpenDesign presets, 16 industry verticals, and `design_dashboards` MCP tool | See repo |
+| `skills/designer-tailwindcss/` | Tailwind CSS v4 class linter, design helper, and offline v4 docs (only `data/<version>/organized/` ships) | See repo |
+| `skills/designer-apple/` | Design auditor: Apple HIG pages pulled from developer.apple.com (`references/hig/`, quoted verbatim), compiled rule graph (`rules/`), Python 3 stdlib scanners and linters, `DESIGN.md` package auditor; `MAINTAINING.md` covers the refresh pipeline | See repo (HIG text: Apple Inc.) |
 | `.zcode-plugin/plugin.json`, `.claude-plugin/plugin.json`, `.codex-plugin/plugin.json`, `.cursor-plugin/plugin.json`, `.mcp.json` | Plugin manifests and the auto-registered Docker MCP server | See repo |
 | `requirements.txt`, `package.json` | Dependency manifests for the sub-skills' scripts | See repo |
 
-The four top-level skills carry their own `SKILL.md`, and the bundled
+The six top-level skills carry their own `SKILL.md`, and the bundled
 sub-skills keep theirs, so a harness that scans nested skill files can still
 route by trigger descriptions. The top-level skills route by path otherwise.
 
@@ -41,7 +44,7 @@ route by trigger descriptions. The top-level skills route by path otherwise.
   then `claude plugin install designer-mcp@designer-mcp-docker`. The
   marketplace command also takes a path, so a checkout can install itself:
   `claude plugin marketplace add /path/to/this-repo`.
-- **Codex and other harnesses.** The skills CLI discovers the five skills
+- **Codex and other harnesses.** The skills CLI discovers the six skills
   and asks which to install: `npx -y skills add whit3rabbit/designer-mcp-docker`.
   Add `--all` to install everything without prompts, or `-s <skill>` for
   one. This path copies the skill directories only, so the plugin-root

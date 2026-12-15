@@ -6,7 +6,7 @@ matches an entry below, name the skill exactly, say one line about what it
 covers, and follow it. If its files are missing from this install, offer to
 install it before proceeding.
 
-## The five skills
+## The six skills
 
 Paths resolve relative to this skill's own directory, the same convention as
 script paths elsewhere in the plugin.
@@ -17,6 +17,7 @@ script paths elsewhere in the plugin.
 | designer-documents | Document toolchains, one bundled sub-skill per format, with render-and-inspect QA loops | [../../designer-documents/SKILL.md](../../designer-documents/SKILL.md) |
 | designer-dashboards | Multi-framework dashboard builder & scaffolder (24 starters, 26 tech stacks, 20 UI/CSS framework kits, 21 presets, 16 verticals, `design_dashboards` MCP tools) | [../../designer-dashboards/SKILL.md](../../designer-dashboards/SKILL.md) |
 | designer-tailwindcss | Tailwind CSS v4 offline: class linter (v3 leftovers, a11y focus rings, token leakage, AI-slop patterns), idiomatic component recipes, `@theme` token audits, offline v4 docs | [../../designer-tailwindcss/SKILL.md](../../designer-tailwindcss/SKILL.md) |
+| designer-apple | Design auditor: Apple HIG (123 pages, compiled rules) plus a craft lens for iOS/macOS/cross-platform source, web, screenshots, rendered documents, `DESIGN.md` packages, and Xcode accessibility results; Python 3 stdlib scripts | [../../designer-apple/SKILL.md](../../designer-apple/SKILL.md) |
 | designer-mcp | This skill: which catalog tool to call for which ask (gallery picks, `designer:*` refs, themes, component libraries, presets), plus MCP setup and install snippets | [SKILL.md](../SKILL.md) |
 
 ## Bundled sub-skills
@@ -90,7 +91,7 @@ When the task matches a skill that is missing:
    command:
 
    ```bash
-   # Full plugin: all five skills, and the .mcp.json registers the MCP server
+   # Full plugin: all six skills, and the .mcp.json registers the MCP server
    claude plugin marketplace add whit3rabbit/designer-mcp-docker
    claude plugin install designer-mcp@designer-mcp-docker
 
@@ -103,7 +104,7 @@ When the task matches a skill that is missing:
 
    On ZCode the full plugin also installs through the Plugin Marketplace UI:
    Add, paste the repo, install Designer MCP. The zip from the `/skill`
-   route installs all five skills at once.
+   route installs all six skills at once.
 
 4. After installing, read the new skill's SKILL.md and follow it for the
    task.
@@ -134,6 +135,10 @@ Rules:
   then its bundled frontend-design for execution craft.
 - "Fix these Tailwind classes", "migrate to Tailwind v4", or "audit our
   `@theme` tokens" → designer-tailwindcss.
+- "Audit this app / screen / site against the HIG", "is this good UI",
+  "App Review rejected our design", or "tab bar or sidebar?" →
+  designer-apple. For a live site, design-system captures the `DESIGN.md`
+  package first and designer-apple audits it.
 - "Install shadcn / tailwind / react" → this skill's `design_library`
   (see [library-setup.md](library-setup.md)).
 - "Build this in Mantine / daisyUI / Base UI" → this skill's kit table, which routes to
@@ -145,4 +150,4 @@ Rules:
 - "Show me mobile onboarding or web SaaS checkout flows" → this skill's
   `design_catalogue` (`platform: "mobile" | "web"`, `mode: "apps" | "screens" | "app"`).
 - "What skills do I have for documents?" → walk the directory above and
-  report the five skills and their sub-skills with install status.
+  report the six skills and their sub-skills with install status.

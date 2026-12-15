@@ -169,6 +169,27 @@ never requested. Nothing outside the llms.txt index is crawled.
 A page that fails to fetch is recorded as a gap in `baseui/provenance.json`
 and the previous bake is left in place.
 
+### Apple Human Interface Guidelines (designer-apple skill)
+
+The designer-apple skill ships Apple's HIG as Markdown in
+`plugins/designer-mcp/skills/designer-apple/references/hig/` (123 pages that
+apply to iOS, iPadOS, or macOS). This is a skill asset, not a gallery layer:
+no runtime surface serves it, it reaches users only inside the plugin, the
+skill zip, and the image.
+
+| Source | Licence | What is taken |
+|---|---|---|
+| `developer.apple.com/tutorials/data/design/human-interface-guidelines/<slug>.json`, the JSON behind the public HIG pages | Apple Inc., all rights reserved; no open licence | page text, rendered to Markdown and quoted verbatim with each page's source URL; images and videos are dropped |
+
+The fetcher is the skill's own `scripts/pull-hig.mjs`, run by a maintainer
+only (6 requests in parallel by default). Apple's `robots.txt` does not
+disallow `/tutorials/data/` or `/design/` for generic agents (checked
+2026-12-12). `rules/` holds short quote-verified excerpts compiled from those
+pages. `references/heritage.md` summarizes Apple's archived guidelines in the
+skill's own words and reproduces none of them. The pages moved here from the
+standalone `whit3rabbit/apple-design-skill` repository, which published the
+same text.
+
 ## What is not requested
 
 - The blocked API, ever: `styles.refero.design/api/styles`, which robots.txt

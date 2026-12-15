@@ -67,6 +67,7 @@ The server is a stdio process over a baked local cache (or a hosted static site 
 | Admin dashboard, SaaS console, internal tool | [designer-dashboards](../designer-dashboards/SKILL.md) |
 | Word, PowerPoint, Excel, or PDF deliverable | [designer-documents](../designer-documents/SKILL.md) |
 | Lint, fix, or migrate Tailwind v4 classes; audit `@theme` tokens | [designer-tailwindcss](../designer-tailwindcss/SKILL.md) |
+| Audit UI, a site, a document, or a `DESIGN.md` against Apple HIG and design craft | [designer-apple](../designer-apple/SKILL.md) |
 
 A sibling skill is missing: [references/skill-directory.md](references/skill-directory.md) has the installed-check and install commands.
 

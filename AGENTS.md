@@ -80,7 +80,7 @@ local cache and built frontend with zero outbound network calls:
 | `/api/designs`, `/api/search?q=`, `/api/facets`, `/api/libraries`, `/api/library/:id` | JSON endpoints for programmatic picking and MCP remote mode |
 | `/api/picks` and `/api/picks/:ref` | Live `GET`/`POST`/`DELETE` MCP Picks queue on `preview.mjs` (`DESIGN_PICKS_FILE`, default `~/.designer-mcp/picks.json`), powering the floating **MCP Picks Tray** and `+ Send to MCP` buttons (disabled cleanly on static Pages builds via `data-picks-api=""`) |
 | `/thumb/:id` | Local WebP thumbnail bytes (jpg/png/SVG fallback; never redirects to a CDN) |
-| `/skill` and `/skill/marketplace.zip` | The plugin skills zip for offline download (five skills), and the same plugin as a local marketplace for offline `claude plugin marketplace add` |
+| `/skill` and `/skill/marketplace.zip` | The plugin skills zip for offline download (six skills), and the same plugin as a local marketplace for offline `claude plugin marketplace add` |
 
 - New pages/routes must be answerable from the cache alone (Rule 1).
 - Keep the `DESIGN.md` output byte-identical to what `refero_design_md` returns.
@@ -392,7 +392,7 @@ five concrete ways:
   `node_modules/fidgetcoding-refero-mcp`. Adapt in `scripts/` so upstream
   updates drop in cleanly.
 - The plugin (`plugins/designer-mcp/`) ships inside the image, is zipped at
-  build time (`scripts/package-skill.mjs`, five skills under its `skills/`
+  build time (`scripts/package-skill.mjs`, six skills under its `skills/`
   with the bundled sub-skills inside them, manifests at the zip root) and
   served at `/skill`. The Dockerfile runs the packager itself, so the zip
   always matches the tagged checkout.
@@ -449,7 +449,7 @@ five concrete ways:
   the Pages output and never packages one.
 - The skills install remotely with the skills CLI
   (`npx skills add whit3rabbit/designer-mcp-docker`). Discovery offers
-  five skills: a shallower `SKILL.md` shadows any nested one, so the
+  six skills: a shallower `SKILL.md` shadows any nested one, so the
   bundled sub-skills ride along inside their parents.
 - Do not publish deeper `SKILL.md` files expecting separate listings.
 - Remote installs serve the last-pushed commit on main. A skill change is
@@ -467,21 +467,29 @@ five concrete ways:
   by `design_catalogue`. Route general UX flow questions to `design_catalogue`
   plus the craft references. Never invent precedent.
 - The designer-mcp skill carries the plugin's skill directory
-  (`skills/designer-mcp/references/skill-directory.md`): the five skills,
+  (`skills/designer-mcp/references/skill-directory.md`): the six skills,
   their bundled sub-skills, trigger phrases, an installed-check, and the
   offer-to-install commands. Keep it in sync when skills move or change
   names. It routes and recommends, and never bundles the other skills.
-- Five skills carry the surface: `design-system` (methodology, capture,
+- Six skills carry the surface: `design-system` (methodology, capture,
   craft references, and the bundled `frontend-design/` build pass and
   `design-template-authoring/`), `designer-mcp` (which catalog tool to
   call for which ask, MCP setup, install snippets, and the bundled
   `ui-sdk/` and four `heroui/` sub-skills), `designer-documents`
-  (bundled `docx/`, `pptx/`, `xlsx/`, `pdf/`, `pdf-reading/`), and
+  (bundled `docx/`, `pptx/`, `xlsx/`, `pdf/`, `pdf-reading/`),
   `designer-dashboards`
   (multi-framework dashboard scaffolder, OpenDesign token compiler, and the
   six bundled sub-skills `init/`, `design/`, `ui/`, `login/`, `pages/`,
   `audit/`), and `designer-tailwindcss` (Tailwind v4 class linter, design
-  helper, and offline v4 docs; only `data/<version>/organized/` ships).
+  helper, and offline v4 docs; only `data/<version>/organized/` ships), and
+  `designer-apple` (Apple HIG and craft auditor: HIG pages in
+  `references/hig/`, compiled `rules/`, Python 3 stdlib scanners; its
+  `MAINTAINING.md` holds the refresh pipeline and sync checks).
+- designer-apple's `scripts/pull-hig.mjs` is a fetcher (network, run by a
+  maintainer only) and `extract_rules.py` / `qc_rules.py` call LLM APIs only
+  when a maintainer runs them. None run in the image. Its `.cache/` is
+  ignored by git, Docker and both zips. `selftest.mjs` section 11 keeps its
+  `SKILL.md` page table and `references/hig/` in step in both directions.
 - Dependency manifests live at the plugin root
   (`plugins/designer-mcp/requirements.txt`, `package.json` there), not per
   skill. They cover the sub-skills' core Node and Python needs, and the

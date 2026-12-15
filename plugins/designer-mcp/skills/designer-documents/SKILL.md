@@ -27,6 +27,10 @@ the [design-system](../design-system/SKILL.md) skill instead of falling back
 to default document styling. Script paths inside each sub-skill are relative
 to that sub-skill's own directory.
 
+For a design review of a rendered document (hierarchy, type floors, contrast,
+writing), render its pages to images and hand them to
+[designer-apple](../designer-apple/SKILL.md) as screenshots.
+
 ## Runtimes and dependencies
 
 The sub-skills span two runtimes. Match the runtime to the task, and do not
