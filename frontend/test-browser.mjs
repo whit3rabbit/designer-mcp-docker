@@ -153,8 +153,8 @@ try {
   // Send a Design System to MCP from card footer + verify Live MCP Sync tray
   await page.locator("#ds-grid .ds-card .mcp-send-btn").first().click();
   await expect(page.locator("#mcp-tray-cnt")).toHaveText("1");
-  const picksAfterDesign = await json("/api/picks");
-  assert.equal(picksAfterDesign.total, 1, "Send to MCP should persist to /api/picks");
+  // The tray count updates before the POST resolves, so wait for the save.
+  await expect.poll(async () => (await json("/api/picks")).total, { message: "Send to MCP should persist to /api/picks" }).toBe(1);
 
   // Unified Components Hub: library filter bar, explicit badges & Cross-Library Comparator
   await page.goto(origin + "/components");
