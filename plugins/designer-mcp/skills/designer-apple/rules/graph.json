@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "built_at": "2026-11-25T01:53:43Z",
+  "built_at": "2026-12-31T18:44:40Z",
   "stats": {
     "node_count": 124,
     "edge_count": 503,
-    "api_symbol_count": 908,
-    "total_hig_tokens_est": 290265
+    "api_symbol_count": 909,
+    "total_hig_tokens_est": 290753
   },
   "hubs": [
     {
@@ -669,9 +669,9 @@
       "last_changed": "2026-06-08",
       "is_curated": false,
       "abstract": "Apple Pay is a secure, easy way to make payments for physical goods and services, donations, and subscriptions in apps and in any browser.",
-      "sha256": "acd45a39e7f1ba3b283f834c3879b315abc91733d6124d8895aa455183e81cff",
+      "sha256": "bab1440a8ca0d4c13ea16f469a85f2d8fc6e75856f393cae837b05555c87529f",
       "line_count": 313,
-      "est_tokens": 8074,
+      "est_tokens": 8086,
       "headings": [
         "Contents",
         "Offering Apple Pay",
@@ -779,8 +779,7 @@
         "UIResponder",
         "UIScribbleInteraction",
         "UITextField",
-        "UITextView",
-        "UIView"
+        "UITextView"
       ],
       "apple_doc_frameworks": [
         "pencilkit",
@@ -960,7 +959,6 @@
         "UISwitch",
         "UITabBarController",
         "UITextField",
-        "UIView",
         "bezelColor",
         "tintColor"
       ],
@@ -1323,9 +1321,9 @@
       "last_changed": "2025-12-16",
       "is_curated": false,
       "abstract": "Judicious use of color can enhance communication, evoke your brand, provide visual continuity, communicate status and feedback, and help people understand information.",
-      "sha256": "26342e4043b363ceb45e8d74c037fc4d3e48109e2c689645733817da2c99708d",
+      "sha256": "3d08109e95e53ea70dd4b2c4ed19221b42d731204d602e2096ec118aee9c4d27",
       "line_count": 211,
-      "est_tokens": 6952,
+      "est_tokens": 6762,
       "headings": [
         "Contents",
         "Best practices",
@@ -1826,10 +1824,8 @@
         "GeometryReader",
         "NSButton",
         "NSFont",
-        "NSView",
         "UIButton",
-        "UIFont",
-        "UIView"
+        "UIFont"
       ],
       "apple_doc_frameworks": [
         "corehaptics",
@@ -1890,8 +1886,6 @@
         "UISwipeGestureRecognizer",
         "UITableViewRowAction",
         "UITraitCollection",
-        "UIView",
-        "UIViewController",
         "dynamicTypeSize",
         "font",
         "foregroundStyle"
@@ -1955,7 +1949,6 @@
         "UISplitViewController",
         "UITraitEnvironment",
         "UIView.layoutMargins",
-        "UIViewController",
         "onDrop",
         "onPaste",
         "traitCollection",
@@ -2351,7 +2344,6 @@
         "NSSecureTextField",
         "NSTextField",
         "NSTextFieldDelegate",
-        "NSView",
         "NumberFormatter",
         "Picker",
         "SecureField",
@@ -2432,15 +2424,11 @@
         "NSAlert",
         "NSImageView",
         "NSTextField",
-        "NSView",
-        "NSViewController",
         "UIAccessibility",
         "UIAlertController",
         "UIImageView",
         "UILabel",
         "UINotificationFeedbackGenerator",
-        "UIView",
-        "UIViewController",
         "accessibilityHint",
         "accessibilityLabel",
         "overlay"
@@ -2564,7 +2552,6 @@
         "FocusState",
         "NSResponder",
         "NSTableView",
-        "NSView",
         "UICollectionViewCell",
         "UIFocusGroupPriority",
         "UIFocusHaloEffect",
@@ -2627,8 +2614,7 @@
       "swift_apis": [
         ".keyboardShortcut",
         "GCController",
-        "GCControllerElement",
-        "NSEvent"
+        "GCControllerElement"
       ],
       "apple_doc_frameworks": [
         "bundleresources",
@@ -2785,8 +2771,14 @@
       "out_degree": 7,
       "hub_score": 17.0,
       "swift_apis": [
+        ".onContinuousHover",
+        ".onHover",
         ".swipeActions",
-        "Gestures"
+        "Gestures",
+        "NSTrackingArea",
+        "mouseDown",
+        "mouseDragged",
+        "mouseEntered"
       ],
       "apple_doc_frameworks": [
         "appkit",
@@ -2973,9 +2965,9 @@
       "last_changed": "2025-06-09",
       "is_curated": false,
       "abstract": "An effective icon is a graphic asset that expresses a single concept in ways people instantly understand.",
-      "sha256": "9ede78fd1d711bdc5a189af6f2b63676a9bf6a5bd38c920e471e1164fd4978f5",
+      "sha256": "f3c3975c0255485d93376c0a06d7551f7e2cbb0ee3160e8147ec638d0515e56d",
       "line_count": 215,
-      "est_tokens": 3794,
+      "est_tokens": 4055,
       "headings": [
         "Contents",
         "Best practices",
@@ -3264,9 +3256,9 @@
       "last_changed": "2025-06-09",
       "is_curated": false,
       "abstract": "A physical keyboard can be an essential input device for entering text, playing games, controlling apps, and more.",
-      "sha256": "d6f2cc8fc71269683902274ef16725f1eca434d411ec9c0f24cd55de42efdc98",
+      "sha256": "08468726369924b367209da0a0d20e60a0545a367568bf9b212552230f7aaf70",
       "line_count": 213,
-      "est_tokens": 4312,
+      "est_tokens": 4348,
       "headings": [
         "Contents",
         "Best practices",
@@ -3515,7 +3507,6 @@
         "NSLayoutGuide",
         "NSSplitViewController",
         "NSStackView",
-        "NSView",
         "NSVisualEffectView",
         "NSWindow",
         "NavigationSplitView",
@@ -3535,7 +3526,6 @@
         "UIStackView",
         "UITabBarController",
         "UITraitChangeObservable",
-        "UIView",
         "UserInterfaceSizeClass",
         "ViewThatFits",
         "adjustsFontForContentSizeCategory",
@@ -3862,7 +3852,6 @@
         "NSSplitViewController",
         "NSTabViewController",
         "NSTableView",
-        "NSView",
         "NavigationSplitView",
         "Picker",
         "PictureInPictureController",
@@ -3880,7 +3869,6 @@
         "UITabBarController",
         "UITableView",
         "UITableViewSection",
-        "UIView",
         "UIView.animate",
         "fullScreenCover",
         "gesture",
@@ -3942,7 +3930,6 @@
         "NSProgressIndicator",
         "NSTableView",
         "NSTextField",
-        "NSView",
         "ProgressView",
         "Task",
         "UIActivityIndicatorView",
@@ -3950,7 +3937,6 @@
         "UILabel",
         "UIProgressView",
         "UITableView",
-        "UIView",
         "URLSession",
         "URLSessionConfiguration",
         "redacted",
@@ -4062,7 +4048,6 @@
         "NSProgressIndicator",
         "NSSecureTextField",
         "NSTextField",
-        "NSViewController",
         "NavigationLink",
         "ProgressView",
         "SecureField",
@@ -4074,8 +4059,7 @@
         "UILabel",
         "UIProgressView",
         "UISwitch",
-        "UITextField",
-        "UIViewController"
+        "UITextField"
       ],
       "apple_doc_frameworks": [
         "authenticationservices",
@@ -4756,7 +4740,6 @@
         "NSControl",
         "NSGestureRecognizer",
         "NSImageView",
-        "NSViewController",
         "NavigationLink",
         "NavigationStack",
         "TipKit",
@@ -4764,7 +4747,6 @@
         "UIGestureRecognizer",
         "UIImageView",
         "UINavigationController",
-        "UIViewController",
         "onAppear",
         "onTapGesture",
         "requestReview",
@@ -4985,7 +4967,6 @@
         "Picker",
         "UIDatePicker",
         "UIPickerView",
-        "UIViewController",
         "popover",
         "preferredDatePickerStyle",
         "sheet"
@@ -5160,11 +5141,9 @@
         "AVPlayerViewController",
         "NSProgressIndicator",
         "NSResponder",
-        "NSViewController",
         "ProgressView",
         "UIActivityIndicatorView",
         "UIKeyCommand",
-        "UIViewController",
         "VideoPlayer",
         "addKeyCommand",
         "aspectRatio",
@@ -5194,9 +5173,9 @@
       "last_changed": "2026-10-28",
       "is_curated": false,
       "abstract": "People can use a pointing device like a trackpad or mouse to navigate the interface and initiate actions.",
-      "sha256": "afcdd2c977d5a96a6d09bf07029cdd57e9f33740a76af4e8bbb8f1260f8214a9",
+      "sha256": "c0acfb6dfcdd6535305d9230f28544305b4bd0bede6b9826af696fb3ef000970",
       "line_count": 191,
-      "est_tokens": 7381,
+      "est_tokens": 7750,
       "headings": [
         "Contents",
         "Best practices",
@@ -5231,6 +5210,8 @@
       "out_degree": 4,
       "hub_score": 12.5,
       "swift_apis": [
+        ".onContinuousHover",
+        ".onHover",
         "NSCursor.arrow",
         "NSCursor.closedHand",
         "NSCursor.columnResize",
@@ -5240,6 +5221,7 @@
         "NSCursor.openHand",
         "NSCursor.pointingHand",
         "NSCursor.rowResize",
+        "NSTrackingArea",
         "PointerStyle.columnResize",
         "PointerStyle.default",
         "PointerStyle.frameResize",
@@ -5253,6 +5235,9 @@
         "UIPointerAccessory",
         "columnResize",
         "frameResize",
+        "mouseDown",
+        "mouseDragged",
+        "mouseEntered",
         "rowResize"
       ],
       "apple_doc_frameworks": [
@@ -7297,7 +7282,6 @@
         "UIImage",
         "UILabel",
         "UIStackView",
-        "UIView",
         "ViewThatFits",
         "bold",
         "boldSystemFont",
@@ -11792,6 +11776,18 @@
         "origin": "llm"
       }
     ],
+    ".onContinuousHover": [
+      {
+        "slug": "pointing-devices",
+        "weight": 3,
+        "origin": "curated"
+      },
+      {
+        "slug": "gestures",
+        "weight": 2,
+        "origin": "curated"
+      }
+    ],
     ".onDelete": [
       {
         "slug": "design-principles",
@@ -11821,6 +11817,18 @@
         "slug": "color-wells",
         "weight": 2,
         "origin": "llm"
+      }
+    ],
+    ".onHover": [
+      {
+        "slug": "pointing-devices",
+        "weight": 3,
+        "origin": "curated"
+      },
+      {
+        "slug": "gestures",
+        "weight": 2,
+        "origin": "curated"
       }
     ],
     ".onMove": [
@@ -14169,13 +14177,6 @@
         "origin": "llm"
       }
     ],
-    "NSEvent": [
-      {
-        "slug": "game-controls",
-        "weight": 2,
-        "origin": "llm"
-      }
-    ],
     "NSExtensionContext": [
       {
         "slug": "activity-views",
@@ -15300,6 +15301,18 @@
         "origin": "llm"
       }
     ],
+    "NSTrackingArea": [
+      {
+        "slug": "pointing-devices",
+        "weight": 3,
+        "origin": "curated"
+      },
+      {
+        "slug": "gestures",
+        "weight": 2,
+        "origin": "curated"
+      }
+    ],
     "NSUndoManager": [
       {
         "slug": "design-principles",
@@ -15314,43 +15327,6 @@
         "origin": "llm"
       }
     ],
-    "NSView": [
-      {
-        "slug": "designing-for-games",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "entering-data",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "feedback",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "focus-and-selection",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "layout",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "live-viewing-apps",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "loading",
-        "weight": 2,
-        "origin": "llm"
-      }
-    ],
     "NSView.layoutMargins": [
       {
         "slug": "boxes",
@@ -15361,28 +15337,6 @@
     "NSView.toolTip": [
       {
         "slug": "offering-help",
-        "weight": 2,
-        "origin": "llm"
-      }
-    ],
-    "NSViewController": [
-      {
-        "slug": "feedback",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "managing-accounts",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "onboarding",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "playing-video",
         "weight": 2,
         "origin": "llm"
       }
@@ -18775,53 +18729,6 @@
         "origin": "doc:uikit"
       }
     ],
-    "UIView": [
-      {
-        "slug": "apple-pencil-and-scribble",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "branding",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "designing-for-games",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "designing-for-ios",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "feedback",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "layout",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "live-viewing-apps",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "loading",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "typography",
-        "weight": 2,
-        "origin": "llm"
-      }
-    ],
     "UIView.ReservedRegion": [
       {
         "slug": "designing-for-iphone-duo",
@@ -18866,43 +18773,6 @@
       },
       {
         "slug": "designing-for-ipados",
-        "weight": 2,
-        "origin": "llm"
-      }
-    ],
-    "UIViewController": [
-      {
-        "slug": "designing-for-ios",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "designing-for-ipados",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "feedback",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "managing-accounts",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "onboarding",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "pickers",
-        "weight": 2,
-        "origin": "llm"
-      },
-      {
-        "slug": "playing-video",
         "weight": 2,
         "origin": "llm"
       }
@@ -20269,6 +20139,42 @@
         "slug": "sliders",
         "weight": 2,
         "origin": "llm"
+      }
+    ],
+    "mouseDown": [
+      {
+        "slug": "gestures",
+        "weight": 3,
+        "origin": "curated"
+      },
+      {
+        "slug": "pointing-devices",
+        "weight": 2,
+        "origin": "curated"
+      }
+    ],
+    "mouseDragged": [
+      {
+        "slug": "gestures",
+        "weight": 3,
+        "origin": "curated"
+      },
+      {
+        "slug": "pointing-devices",
+        "weight": 2,
+        "origin": "curated"
+      }
+    ],
+    "mouseEntered": [
+      {
+        "slug": "pointing-devices",
+        "weight": 3,
+        "origin": "curated"
+      },
+      {
+        "slug": "gestures",
+        "weight": 2,
+        "origin": "curated"
       }
     ],
     "navigationBar.prefersLargeTitles": [
