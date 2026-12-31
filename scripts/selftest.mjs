@@ -3298,8 +3298,7 @@ section("11. Docs and skills stay in sync with the server");
     : bad(`image tag is not pinned to v${version} in: ${wrongPins.map((f) => f.slice(ROOT.length + 1)).join(", ")}`);
 
   // 5. designer-apple's SKILL.md names every HIG page, and names no page that
-  //    does not exist. An unknown --slug returns zero rules and no error, so
-  //    the table is the only guard against a silent "no guideline" answer.
+  //    does not exist. The table is where an agent picks a --slug from.
   //    Ported from the standalone repo's shell checks (see its MAINTAINING.md).
   const appleDir = join(skillsDir, "designer-apple");
   const appleSkill = join(appleDir, "SKILL.md");
@@ -3316,6 +3315,93 @@ section("11. Docs and skills stay in sync with the server");
     unlisted.length === 0 && phantom.length === 0 && pages.length > 100
       ? ok(`designer-apple page table matches references/hig/ (${pages.length} pages)`)
       : bad(`designer-apple page table drift: not in table [${unlisted.join(", ")}], no such page [${phantom.join(", ")}] (${pages.length} pages)`);
+
+    // 6. Every `file.md › Heading` citation names a heading that is on the
+    //    page. Users are told to open these, and a wrong one reads as invented.
+    const headings = new Map(
+      pages.map((f) => [
+        f,
+        new Set(
+          readFileSync(join(higDir, f), "utf8")
+            .replace(/^```[\s\S]*?^```/gm, "")
+            .split("\n")
+            .map((line) => line.match(/^#{1,6}\s+(.+?)\s*$/)?.[1])
+            .filter(Boolean),
+        ),
+      ]),
+    );
+    const badCitations = [];
+    let citationCount = 0;
+    const cite = (where, file, heading) => {
+      citationCount++;
+      if (!headings.get(file)?.has(heading)) badCitations.push(`${where}: ${file} › ${heading}`);
+    };
+    const handWritten = [
+      "SKILL.md",
+      "references/hig/liquid-glass.md",
+      ...readdirSync(join(appleDir, "references"))
+        .filter((f) => f.endsWith(".md"))
+        .map((f) => `references/${f}`),
+    ];
+    for (const rel of handWritten) {
+      for (const m of readFileSync(join(appleDir, rel), "utf8").matchAll(/([a-z0-9-]+\.md) › ([^`\n]+)`/g)) {
+        // `file.md › Heading` and `<Heading>` show the format, they cite nothing.
+        if (m[1] !== "file.md" && m[2] !== "<Heading>") cite(rel, m[1], m[2].trim());
+      }
+    }
+    const markdownCitations = citationCount;
+    const { rules } = JSON.parse(readFileSync(join(appleDir, "rules", "hig-rules.json"), "utf8"));
+    for (const rule of rules) {
+      const [file, heading] = rule.citation.split(" › ");
+      cite(rule.id, file, heading);
+    }
+    badCitations.length === 0 && markdownCitations > 30 && rules.length > 1000
+      ? ok(`designer-apple citations resolve (${markdownCitations} in Markdown, ${rules.length} rules)`)
+      : bad(`designer-apple citations with no such heading (${badCitations.length} of ${citationCount}): ${badCitations.slice(0, 5).join("; ")}`);
+
+    // 7. Color tables hold Apple's values. The pull script once dropped the
+    //    swatch text and left image names, so agents had no value to compute with.
+    const colorPage = readFileSync(join(higDir, "color.md"), "utf8");
+    !colorPage.includes("*image:") && colorPage.includes("#0088ff")
+      ? ok("designer-apple color.md has system color values")
+      : bad("designer-apple color.md has image placeholders instead of system color values");
+
+    // 8. The web build track: the example embeds the stylesheet as shipped,
+    //    and neither loads anything from another host (Rule 1).
+    const webCss = readFileSync(join(appleDir, "assets", "apple-web.css"), "utf8").trim();
+    const webExample = readFileSync(join(appleDir, "assets", "apple-web-example.html"), "utf8");
+    const remote = [webCss, webExample].flatMap((text) => text.match(/(?:https?:)?\/\/[a-z0-9-]+\.[a-z]+|@import/gi) || []);
+    webExample.includes(webCss) && remote.length === 0
+      ? ok("designer-apple web example embeds the stylesheet and loads nothing remote")
+      : bad(`designer-apple web example: stylesheet embedded ${webExample.includes(webCss)}, remote references [${remote.join(", ")}]`);
+
+    // 9. The scripts an agent relies on for a verdict. No bytecode: this
+    //    folder is packaged into the image and the skill zip.
+    const python = (script, ...args) =>
+      spawnSync("python3", [join(appleDir, "scripts", script), ...args], {
+        encoding: "utf8",
+        env: { ...process.env, PYTHONDONTWRITEBYTECODE: "1" },
+      });
+    const contrast = python(
+      "contrast.py",
+      "--css", join(appleDir, "assets", "apple-web.css"),
+      "--tokens", join(appleDir, "references", "web-tokens.md"),
+    );
+    if (contrast.error) {
+      bad(`python3 is needed for the designer-apple script checks: ${contrast.error.message}`);
+    } else {
+      contrast.status === 0
+        ? ok("designer-apple stylesheet passes contrast.py and matches web-tokens.md")
+        : bad(`designer-apple contrast.py exit ${contrast.status}: ${(contrast.stdout + contrast.stderr).split("\n").filter((l) => /FAIL|mismatch|error/i.test(l)).slice(0, 4).join("; ")}`);
+      const lowPair = python("contrast.py", "--fg", "#999999", "--bg", "#ffffff");
+      lowPair.status === 1 && lowPair.stdout.includes("2.85:1")
+        ? ok("designer-apple contrast.py fails a low-contrast pair")
+        : bad(`designer-apple contrast.py on #999999/#ffffff: exit ${lowPair.status}, ${lowPair.stdout.trim()}`);
+      const typo = python("hig_context.py", "--slug", "tab-barz");
+      typo.status === 2 && typo.stderr.includes("tab-bars")
+        ? ok("designer-apple hig_context.py rejects an unknown --slug and suggests a name")
+        : bad(`designer-apple hig_context.py --slug tab-barz: exit ${typo.status}, stderr: ${typo.stderr.trim().slice(0, 120)}`);
+    }
   }
 }
 

@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
-  "built_at": "2026-11-25T01:53:43Z",
+  "built_at": "2026-12-31T18:44:40Z",
   "stats": {
-    "total_rules": 1412,
+    "total_rules": 1414,
     "by_tier": {
-      "semantic": 870,
+      "semantic": 872,
       "static": 279,
       "visual": 263
     },
     "by_origin": {
-      "curated": 24,
+      "curated": 26,
       "llm": 1388
     },
     "pages_covered": 124
@@ -412,7 +412,7 @@
       "pattern": "(?:\\uf8ff|\\\\u\\{?[fF]8[fF]{2}\\}?|&#x[fF]8[fF]{2};)",
       "origin": "curated",
       "source_file": "references/hig/apple-pay.md",
-      "source_sha256": "acd45a39e7f1ba3b283f834c3879b315abc91733d6124d8895aa455183e81cff",
+      "source_sha256": "bab1440a8ca0d4c13ea16f469a85f2d8fc6e75856f393cae837b05555c87529f",
       "citation": "apple-pay.md › Referring to Apple Pay"
     },
     {
@@ -546,7 +546,7 @@
       "pattern": "\\bButton\\s*\\(\\s*\\\"[^\\\"]*Apple\\s*Pay[^\\\"]*\\\"",
       "origin": "curated",
       "source_file": "references/hig/apple-pay.md",
-      "source_sha256": "acd45a39e7f1ba3b283f834c3879b315abc91733d6124d8895aa455183e81cff",
+      "source_sha256": "bab1440a8ca0d4c13ea16f469a85f2d8fc6e75856f393cae837b05555c87529f",
       "citation": "apple-pay.md › Offering Apple Pay"
     },
     {
@@ -776,10 +776,65 @@
       "citation": "sheets.md › Mobile (iOS, iPadOS)"
     },
     {
+      "id": "HIG-TOUCH-001",
+      "slug": "pointing-devices",
+      "heading": "Touch support for hidden controls",
+      "tier": "semantic",
+      "severity": "high",
+      "platforms": [
+        "macos"
+      ],
+      "swiftui_apis": [
+        ".onHover",
+        ".onContinuousHover"
+      ],
+      "uikit_apis": [],
+      "appkit_apis": [
+        "NSTrackingArea",
+        "mouseEntered"
+      ],
+      "rule": "On a Mac, give essential controls that appear only on hover a touch path: reveal on tap, and list them in a context menu.",
+      "anti_pattern": "An essential action rendered only while `.onHover` or an NSTrackingArea reports the pointer inside",
+      "fix_swiftui": "Also reveal the control on a tap in its area without changing the selection, and repeat it in `.contextMenu`. Leave tooltips alone.",
+      "fix_uikit": "",
+      "quote": "These controls need another way to appear when someone uses touch on a Mac that supports it.",
+      "pattern": null,
+      "origin": "curated",
+      "source_file": "references/hig/pointing-devices.md",
+      "source_sha256": "c0acfb6dfcdd6535305d9230f28544305b4bd0bede6b9826af696fb3ef000970",
+      "citation": "pointing-devices.md › Touch support for hidden controls"
+    },
+    {
+      "id": "HIG-TOUCH-002",
+      "slug": "gestures",
+      "heading": "Desktop (macOS)",
+      "tier": "semantic",
+      "severity": "medium",
+      "platforms": [
+        "macos"
+      ],
+      "swiftui_apis": [],
+      "uikit_apis": [],
+      "appkit_apis": [
+        "mouseDown",
+        "mouseDragged"
+      ],
+      "rule": "On a Mac, enlarge tap targets for touch, not the controls: keep layout and control sizes the same.",
+      "anti_pattern": "Custom grips, dividers, or handles hit-tested at their visible size, or a layout that grows when a touch display is present",
+      "fix_swiftui": "Extend the hit area with `.contentShape(.rect.inset(by: -8))` and keep the visual size. In AppKit, accept touches slightly outside the visible bounds.",
+      "fix_uikit": "",
+      "quote": "Make tap targets bigger, not the controls themselves.",
+      "pattern": null,
+      "origin": "curated",
+      "source_file": "references/hig/gestures.md",
+      "source_sha256": "5df1fa6d77469ba89477ac1c5c6b849e520fdf178665db1e3571ed35e5c4aa91",
+      "citation": "gestures.md › Desktop (macOS)"
+    },
+    {
       "id": "HIG-ACCES-L01",
       "slug": "accessibility",
-      "heading": "Overview",
-      "citation": "accessibility.md › Overview",
+      "heading": "Vision",
+      "citation": "accessibility.md › Vision",
       "tier": "static",
       "severity": "critical",
       "platforms": [
@@ -812,8 +867,8 @@
     {
       "id": "HIG-ACCES-L02",
       "slug": "accessibility",
-      "heading": "Overview",
-      "citation": "accessibility.md › Overview",
+      "heading": "Vision",
+      "citation": "accessibility.md › Vision",
       "tier": "static",
       "severity": "high",
       "platforms": [
@@ -842,8 +897,8 @@
     {
       "id": "HIG-ACCES-L03",
       "slug": "accessibility",
-      "heading": "Overview",
-      "citation": "accessibility.md › Overview",
+      "heading": "Vision",
+      "citation": "accessibility.md › Vision",
       "tier": "visual",
       "severity": "critical",
       "platforms": [
@@ -878,8 +933,8 @@
     {
       "id": "HIG-ACCES-L04",
       "slug": "accessibility",
-      "heading": "Overview",
-      "citation": "accessibility.md › Overview",
+      "heading": "Vision",
+      "citation": "accessibility.md › Vision",
       "tier": "semantic",
       "severity": "high",
       "platforms": [
@@ -911,8 +966,8 @@
     {
       "id": "HIG-ACCES-L05",
       "slug": "accessibility",
-      "heading": "Overview",
-      "citation": "accessibility.md › Overview",
+      "heading": "Vision",
+      "citation": "accessibility.md › Vision",
       "tier": "visual",
       "severity": "high",
       "platforms": [
@@ -946,8 +1001,8 @@
     {
       "id": "HIG-ACCES-L06",
       "slug": "accessibility",
-      "heading": "Overview",
-      "citation": "accessibility.md › Overview",
+      "heading": "Hearing",
+      "citation": "accessibility.md › Hearing",
       "tier": "semantic",
       "severity": "critical",
       "platforms": [
@@ -975,8 +1030,8 @@
     {
       "id": "HIG-ACCES-L07",
       "slug": "accessibility",
-      "heading": "Overview",
-      "citation": "accessibility.md › Overview",
+      "heading": "Hearing",
+      "citation": "accessibility.md › Hearing",
       "tier": "semantic",
       "severity": "high",
       "platforms": [
@@ -1003,8 +1058,8 @@
     {
       "id": "HIG-ACCES-L08",
       "slug": "accessibility",
-      "heading": "Overview",
-      "citation": "accessibility.md › Overview",
+      "heading": "Mobility",
+      "citation": "accessibility.md › Mobility",
       "tier": "static",
       "severity": "critical",
       "platforms": [
@@ -1036,8 +1091,8 @@
     {
       "id": "HIG-ACCES-L09",
       "slug": "accessibility",
-      "heading": "Overview",
-      "citation": "accessibility.md › Overview",
+      "heading": "Mobility",
+      "citation": "accessibility.md › Mobility",
       "tier": "visual",
       "severity": "high",
       "platforms": [
@@ -1069,8 +1124,8 @@
     {
       "id": "HIG-ACCES-L10",
       "slug": "accessibility",
-      "heading": "Overview",
-      "citation": "accessibility.md › Overview",
+      "heading": "Mobility",
+      "citation": "accessibility.md › Mobility",
       "tier": "semantic",
       "severity": "high",
       "platforms": [
@@ -1101,8 +1156,8 @@
     {
       "id": "HIG-ACCES-L11",
       "slug": "accessibility",
-      "heading": "Overview",
-      "citation": "accessibility.md › Overview",
+      "heading": "Speech",
+      "citation": "accessibility.md › Speech",
       "tier": "static",
       "severity": "critical",
       "platforms": [
@@ -1134,8 +1189,8 @@
     {
       "id": "HIG-ACCES-L12",
       "slug": "accessibility",
-      "heading": "Overview",
-      "citation": "accessibility.md › Overview",
+      "heading": "Cognitive",
+      "citation": "accessibility.md › Cognitive",
       "tier": "semantic",
       "severity": "high",
       "platforms": [
@@ -1166,8 +1221,8 @@
     {
       "id": "HIG-ACCES-L13",
       "slug": "accessibility",
-      "heading": "Overview",
-      "citation": "accessibility.md › Overview",
+      "heading": "Cognitive",
+      "citation": "accessibility.md › Cognitive",
       "tier": "semantic",
       "severity": "high",
       "platforms": [
@@ -1196,8 +1251,8 @@
     {
       "id": "HIG-ACCES-L14",
       "slug": "accessibility",
-      "heading": "Overview",
-      "citation": "accessibility.md › Overview",
+      "heading": "Cognitive",
+      "citation": "accessibility.md › Cognitive",
       "tier": "visual",
       "severity": "critical",
       "platforms": [
@@ -4306,7 +4361,7 @@
       "quote": "Offer Apple Pay on all devices and browsers that support it.",
       "origin": "llm",
       "source_file": "references/hig/apple-pay.md",
-      "source_sha256": "acd45a39e7f1ba3b283f834c3879b315abc91733d6124d8895aa455183e81cff"
+      "source_sha256": "bab1440a8ca0d4c13ea16f469a85f2d8fc6e75856f393cae837b05555c87529f"
     },
     {
       "id": "HIG-APPPAY-L02",
@@ -4332,7 +4387,7 @@
       "quote": "Make Apple Pay the primary — but not necessarily sole — payment option everywhere you use the APIs.",
       "origin": "llm",
       "source_file": "references/hig/apple-pay.md",
-      "source_sha256": "acd45a39e7f1ba3b283f834c3879b315abc91733d6124d8895aa455183e81cff"
+      "source_sha256": "bab1440a8ca0d4c13ea16f469a85f2d8fc6e75856f393cae837b05555c87529f"
     },
     {
       "id": "HIG-APPPAY-L03",
@@ -4362,7 +4417,7 @@
       "quote": "Use Apple Pay buttons only to initiate payment or, when appropriate, the Apple Pay setup process.",
       "origin": "llm",
       "source_file": "references/hig/apple-pay.md",
-      "source_sha256": "acd45a39e7f1ba3b283f834c3879b315abc91733d6124d8895aa455183e81cff"
+      "source_sha256": "bab1440a8ca0d4c13ea16f469a85f2d8fc6e75856f393cae837b05555c87529f"
     },
     {
       "id": "HIG-APPPAY-L04",
@@ -4386,7 +4441,7 @@
       "quote": "If you use a custom button to start the Apple Pay payment process, make sure your custom button doesn't display \"Apple Pay\" or the Apple Pay logo.",
       "origin": "llm",
       "source_file": "references/hig/apple-pay.md",
-      "source_sha256": "acd45a39e7f1ba3b283f834c3879b315abc91733d6124d8895aa455183e81cff"
+      "source_sha256": "bab1440a8ca0d4c13ea16f469a85f2d8fc6e75856f393cae837b05555c87529f"
     },
     {
       "id": "HIG-APPPAY-L05",
@@ -4410,7 +4465,7 @@
       "quote": "Use the Apple Pay mark graphic only to communicate that you accept Apple Pay.",
       "origin": "llm",
       "source_file": "references/hig/apple-pay.md",
-      "source_sha256": "acd45a39e7f1ba3b283f834c3879b315abc91733d6124d8895aa455183e81cff"
+      "source_sha256": "bab1440a8ca0d4c13ea16f469a85f2d8fc6e75856f393cae837b05555c87529f"
     },
     {
       "id": "HIG-APPPAY-L06",
@@ -4441,7 +4496,7 @@
       "quote": "Don't hide an Apple Pay button or make it appear unavailable.",
       "origin": "llm",
       "source_file": "references/hig/apple-pay.md",
-      "source_sha256": "acd45a39e7f1ba3b283f834c3879b315abc91733d6124d8895aa455183e81cff"
+      "source_sha256": "bab1440a8ca0d4c13ea16f469a85f2d8fc6e75856f393cae837b05555c87529f"
     },
     {
       "id": "HIG-APPPAY-L07",
@@ -4465,7 +4520,7 @@
       "quote": "If Apple Pay is available, assume people want to use it.",
       "origin": "llm",
       "source_file": "references/hig/apple-pay.md",
-      "source_sha256": "acd45a39e7f1ba3b283f834c3879b315abc91733d6124d8895aa455183e81cff"
+      "source_sha256": "bab1440a8ca0d4c13ea16f469a85f2d8fc6e75856f393cae837b05555c87529f"
     },
     {
       "id": "HIG-APPPAY-L08",
@@ -4489,7 +4544,7 @@
       "quote": "Collect necessary information, like color and size options, before people reach the Apple Pay button.",
       "origin": "llm",
       "source_file": "references/hig/apple-pay.md",
-      "source_sha256": "acd45a39e7f1ba3b283f834c3879b315abc91733d6124d8895aa455183e81cff"
+      "source_sha256": "bab1440a8ca0d4c13ea16f469a85f2d8fc6e75856f393cae837b05555c87529f"
     },
     {
       "id": "HIG-APPPAY-L09",
@@ -4517,7 +4572,7 @@
       "quote": "Only present and request essential information.",
       "origin": "llm",
       "source_file": "references/hig/apple-pay.md",
-      "source_sha256": "acd45a39e7f1ba3b283f834c3879b315abc91733d6124d8895aa455183e81cff"
+      "source_sha256": "bab1440a8ca0d4c13ea16f469a85f2d8fc6e75856f393cae837b05555c87529f"
     },
     {
       "id": "HIG-APPPAY-L10",
@@ -4545,7 +4600,7 @@
       "quote": "Use line items to explain additional charges, discounts, pending costs, add-on donations, recurring payments, and future payments.",
       "origin": "llm",
       "source_file": "references/hig/apple-pay.md",
-      "source_sha256": "acd45a39e7f1ba3b283f834c3879b315abc91733d6124d8895aa455183e81cff"
+      "source_sha256": "bab1440a8ca0d4c13ea16f469a85f2d8fc6e75856f393cae837b05555c87529f"
     },
     {
       "id": "HIG-APPPAY-L11",
@@ -4573,7 +4628,7 @@
       "quote": "Provide a business name after the word *Pay* on the same line as the total.",
       "origin": "llm",
       "source_file": "references/hig/apple-pay.md",
-      "source_sha256": "acd45a39e7f1ba3b283f834c3879b315abc91733d6124d8895aa455183e81cff"
+      "source_sha256": "bab1440a8ca0d4c13ea16f469a85f2d8fc6e75856f393cae837b05555c87529f"
     },
     {
       "id": "HIG-APPPAY-L12",
@@ -4599,7 +4654,7 @@
       "quote": "Explain the problem clearly and succinctly when data is invalid or incorrectly formatted.",
       "origin": "llm",
       "source_file": "references/hig/apple-pay.md",
-      "source_sha256": "acd45a39e7f1ba3b283f834c3879b315abc91733d6124d8895aa455183e81cff"
+      "source_sha256": "bab1440a8ca0d4c13ea16f469a85f2d8fc6e75856f393cae837b05555c87529f"
     },
     {
       "id": "HIG-APPPAY-L13",
@@ -4623,7 +4678,7 @@
       "quote": "Design a data validation process that's intelligent enough to ignore irrelevant data and infer missing data whenever possible.",
       "origin": "llm",
       "source_file": "references/hig/apple-pay.md",
-      "source_sha256": "acd45a39e7f1ba3b283f834c3879b315abc91733d6124d8895aa455183e81cff"
+      "source_sha256": "bab1440a8ca0d4c13ea16f469a85f2d8fc6e75856f393cae837b05555c87529f"
     },
     {
       "id": "HIG-APPPAY-L14",
@@ -4651,7 +4706,7 @@
       "quote": "Include line items that reiterate billing frequency, discounts, and additional upfront fees.",
       "origin": "llm",
       "source_file": "references/hig/apple-pay.md",
-      "source_sha256": "acd45a39e7f1ba3b283f834c3879b315abc91733d6124d8895aa455183e81cff"
+      "source_sha256": "bab1440a8ca0d4c13ea16f469a85f2d8fc6e75856f393cae837b05555c87529f"
     },
     {
       "id": "HIG-APPPAY-L15",
@@ -4679,7 +4734,7 @@
       "quote": "Always use the Apple-provided API to display Apple Pay buttons.",
       "origin": "llm",
       "source_file": "references/hig/apple-pay.md",
-      "source_sha256": "acd45a39e7f1ba3b283f834c3879b315abc91733d6124d8895aa455183e81cff"
+      "source_sha256": "bab1440a8ca0d4c13ea16f469a85f2d8fc6e75856f393cae837b05555c87529f"
     },
     {
       "id": "HIG-APPPEN-L01",
@@ -7980,7 +8035,7 @@
       "quote": "Use color consistently throughout your interface, especially when you use it to help communicate information like status or interactivity.",
       "origin": "llm",
       "source_file": "references/hig/color.md",
-      "source_sha256": "26342e4043b363ceb45e8d74c037fc4d3e48109e2c689645733817da2c99708d",
+      "source_sha256": "3d08109e95e53ea70dd4b2c4ed19221b42d731204d602e2096ec118aee9c4d27",
       "qc_model": "anthropic/claude-sonnet-4.5"
     },
     {
@@ -8014,7 +8069,7 @@
       "quote": "Make sure all your app's colors work well in light, dark, and increased contrast contexts.",
       "origin": "llm",
       "source_file": "references/hig/color.md",
-      "source_sha256": "26342e4043b363ceb45e8d74c037fc4d3e48109e2c689645733817da2c99708d",
+      "source_sha256": "3d08109e95e53ea70dd4b2c4ed19221b42d731204d602e2096ec118aee9c4d27",
       "qc_model": "anthropic/claude-sonnet-4.5"
     },
     {
@@ -8045,7 +8100,7 @@
       "quote": "Test your app's color scheme under a variety of lighting conditions.",
       "origin": "llm",
       "source_file": "references/hig/color.md",
-      "source_sha256": "26342e4043b363ceb45e8d74c037fc4d3e48109e2c689645733817da2c99708d"
+      "source_sha256": "3d08109e95e53ea70dd4b2c4ed19221b42d731204d602e2096ec118aee9c4d27"
     },
     {
       "id": "HIG-COLOR-L04",
@@ -8075,7 +8130,7 @@
       "quote": "If your app lets people choose colors, prefer system-provided color controls where available.",
       "origin": "llm",
       "source_file": "references/hig/color.md",
-      "source_sha256": "26342e4043b363ceb45e8d74c037fc4d3e48109e2c689645733817da2c99708d",
+      "source_sha256": "3d08109e95e53ea70dd4b2c4ed19221b42d731204d602e2096ec118aee9c4d27",
       "qc_model": "anthropic/claude-sonnet-4.5"
     },
     {
@@ -8108,7 +8163,7 @@
       "quote": "Avoid relying solely on color to differentiate between objects, indicate interactivity, or communicate essential information.",
       "origin": "llm",
       "source_file": "references/hig/color.md",
-      "source_sha256": "26342e4043b363ceb45e8d74c037fc4d3e48109e2c689645733817da2c99708d",
+      "source_sha256": "3d08109e95e53ea70dd4b2c4ed19221b42d731204d602e2096ec118aee9c4d27",
       "qc_model": "anthropic/claude-sonnet-4.5"
     },
     {
@@ -8139,7 +8194,7 @@
       "quote": "Avoid using colors that make it hard to perceive content in your app.",
       "origin": "llm",
       "source_file": "references/hig/color.md",
-      "source_sha256": "26342e4043b363ceb45e8d74c037fc4d3e48109e2c689645733817da2c99708d",
+      "source_sha256": "3d08109e95e53ea70dd4b2c4ed19221b42d731204d602e2096ec118aee9c4d27",
       "qc_model": "anthropic/claude-sonnet-4.5"
     },
     {
@@ -8170,7 +8225,7 @@
       "quote": "Avoid hard-coding system color values in your app.",
       "origin": "llm",
       "source_file": "references/hig/color.md",
-      "source_sha256": "26342e4043b363ceb45e8d74c037fc4d3e48109e2c689645733817da2c99708d",
+      "source_sha256": "3d08109e95e53ea70dd4b2c4ed19221b42d731204d602e2096ec118aee9c4d27",
       "qc_model": "anthropic/claude-sonnet-4.5"
     },
     {
@@ -8201,7 +8256,7 @@
       "quote": "Avoid redefining the semantic meanings of dynamic system colors.",
       "origin": "llm",
       "source_file": "references/hig/color.md",
-      "source_sha256": "26342e4043b363ceb45e8d74c037fc4d3e48109e2c689645733817da2c99708d",
+      "source_sha256": "3d08109e95e53ea70dd4b2c4ed19221b42d731204d602e2096ec118aee9c4d27",
       "qc_model": "anthropic/claude-sonnet-4.5"
     },
     {
@@ -8234,7 +8289,7 @@
       "quote": "Apply color sparingly to the Liquid Glass material, and to symbols or text on the material.",
       "origin": "llm",
       "source_file": "references/hig/color.md",
-      "source_sha256": "26342e4043b363ceb45e8d74c037fc4d3e48109e2c689645733817da2c99708d",
+      "source_sha256": "3d08109e95e53ea70dd4b2c4ed19221b42d731204d602e2096ec118aee9c4d27",
       "qc_model": "anthropic/claude-sonnet-4.5"
     },
     {
@@ -8265,7 +8320,7 @@
       "quote": "Avoid using similar colors in control labels if your app has a colorful background.",
       "origin": "llm",
       "source_file": "references/hig/color.md",
-      "source_sha256": "26342e4043b363ceb45e8d74c037fc4d3e48109e2c689645733817da2c99708d",
+      "source_sha256": "3d08109e95e53ea70dd4b2c4ed19221b42d731204d602e2096ec118aee9c4d27",
       "qc_model": "anthropic/claude-sonnet-4.5"
     },
     {
@@ -8296,7 +8351,7 @@
       "quote": "Apply color profiles to your images.",
       "origin": "llm",
       "source_file": "references/hig/color.md",
-      "source_sha256": "26342e4043b363ceb45e8d74c037fc4d3e48109e2c689645733817da2c99708d"
+      "source_sha256": "3d08109e95e53ea70dd4b2c4ed19221b42d731204d602e2096ec118aee9c4d27"
     },
     {
       "id": "HIG-COLOR-L12",
@@ -8326,7 +8381,7 @@
       "quote": "Use wide color to enhance the visual experience on compatible displays.",
       "origin": "llm",
       "source_file": "references/hig/color.md",
-      "source_sha256": "26342e4043b363ceb45e8d74c037fc4d3e48109e2c689645733817da2c99708d"
+      "source_sha256": "3d08109e95e53ea70dd4b2c4ed19221b42d731204d602e2096ec118aee9c4d27"
     },
     {
       "id": "HIG-COLOR-L13",
@@ -8354,7 +8409,7 @@
       "quote": "In general, use the grouped background colors (systemGroupedBackground, secondarySystemGroupedBackground, and tertiarySystemGroupedBackground) when you have a grouped table view; otherwise, use the system set of background colors (systemBackground, secondarySystemBackground, and tertiarySystemBackground).",
       "origin": "llm",
       "source_file": "references/hig/color.md",
-      "source_sha256": "26342e4043b363ceb45e8d74c037fc4d3e48109e2c689645733817da2c99708d",
+      "source_sha256": "3d08109e95e53ea70dd4b2c4ed19221b42d731204d602e2096ec118aee9c4d27",
       "qc_model": "anthropic/claude-sonnet-4.5"
     },
     {
@@ -8382,7 +8437,7 @@
       "quote": "Beginning in macOS 11, you can specify an accent color to customize the appearance of your app's buttons, selection highlighting, and sidebar icons.",
       "origin": "llm",
       "source_file": "references/hig/color.md",
-      "source_sha256": "26342e4043b363ceb45e8d74c037fc4d3e48109e2c689645733817da2c99708d"
+      "source_sha256": "3d08109e95e53ea70dd4b2c4ed19221b42d731204d602e2096ec118aee9c4d27"
     },
     {
       "id": "HIG-COLVIE-L01",
@@ -16051,7 +16106,7 @@
       "quote": "Too many details can make an interface icon confusing or unreadable.",
       "origin": "llm",
       "source_file": "references/hig/icons.md",
-      "source_sha256": "9ede78fd1d711bdc5a189af6f2b63676a9bf6a5bd38c920e471e1164fd4978f5"
+      "source_sha256": "f3c3975c0255485d93376c0a06d7551f7e2cbb0ee3160e8147ec638d0515e56d"
     },
     {
       "id": "HIG-ICONS-L02",
@@ -16085,7 +16140,7 @@
       "quote": "Whether you use only custom icons or mix custom and system-provided ones, all interface icons in your app need to use a consistent size, level of detail, stroke thickness (or weight), and perspective.",
       "origin": "llm",
       "source_file": "references/hig/icons.md",
-      "source_sha256": "9ede78fd1d711bdc5a189af6f2b63676a9bf6a5bd38c920e471e1164fd4978f5"
+      "source_sha256": "f3c3975c0255485d93376c0a06d7551f7e2cbb0ee3160e8147ec638d0515e56d"
     },
     {
       "id": "HIG-ICONS-L03",
@@ -16119,7 +16174,7 @@
       "quote": "In general, match the weights of interface icons and adjacent text.",
       "origin": "llm",
       "source_file": "references/hig/icons.md",
-      "source_sha256": "9ede78fd1d711bdc5a189af6f2b63676a9bf6a5bd38c920e471e1164fd4978f5"
+      "source_sha256": "f3c3975c0255485d93376c0a06d7551f7e2cbb0ee3160e8147ec638d0515e56d"
     },
     {
       "id": "HIG-ICONS-L04",
@@ -16153,7 +16208,7 @@
       "quote": "If necessary, add padding to a custom interface icon to achieve optical alignment.",
       "origin": "llm",
       "source_file": "references/hig/icons.md",
-      "source_sha256": "9ede78fd1d711bdc5a189af6f2b63676a9bf6a5bd38c920e471e1164fd4978f5"
+      "source_sha256": "f3c3975c0255485d93376c0a06d7551f7e2cbb0ee3160e8147ec638d0515e56d"
     },
     {
       "id": "HIG-ICONS-L05",
@@ -16184,7 +16239,7 @@
       "quote": "You don't need to provide selected and unselected appearances for an icon that's used in standard system components such as toolbars, tab bars, and buttons.",
       "origin": "llm",
       "source_file": "references/hig/icons.md",
-      "source_sha256": "9ede78fd1d711bdc5a189af6f2b63676a9bf6a5bd38c920e471e1164fd4978f5"
+      "source_sha256": "f3c3975c0255485d93376c0a06d7551f7e2cbb0ee3160e8147ec638d0515e56d"
     },
     {
       "id": "HIG-ICONS-L06",
@@ -16214,7 +16269,7 @@
       "quote": "Use inclusive images.",
       "origin": "llm",
       "source_file": "references/hig/icons.md",
-      "source_sha256": "9ede78fd1d711bdc5a189af6f2b63676a9bf6a5bd38c920e471e1164fd4978f5"
+      "source_sha256": "f3c3975c0255485d93376c0a06d7551f7e2cbb0ee3160e8147ec638d0515e56d"
     },
     {
       "id": "HIG-ICONS-L07",
@@ -16244,7 +16299,7 @@
       "quote": "Include text in your design only when it's essential for conveying meaning.",
       "origin": "llm",
       "source_file": "references/hig/icons.md",
-      "source_sha256": "9ede78fd1d711bdc5a189af6f2b63676a9bf6a5bd38c920e471e1164fd4978f5"
+      "source_sha256": "f3c3975c0255485d93376c0a06d7551f7e2cbb0ee3160e8147ec638d0515e56d"
     },
     {
       "id": "HIG-ICONS-L08",
@@ -16274,7 +16329,7 @@
       "quote": "If you create a custom interface icon, use a vector format like PDF or SVG.",
       "origin": "llm",
       "source_file": "references/hig/icons.md",
-      "source_sha256": "9ede78fd1d711bdc5a189af6f2b63676a9bf6a5bd38c920e471e1164fd4978f5"
+      "source_sha256": "f3c3975c0255485d93376c0a06d7551f7e2cbb0ee3160e8147ec638d0515e56d"
     },
     {
       "id": "HIG-ICONS-L09",
@@ -16307,7 +16362,7 @@
       "quote": "Provide alternative text labels for custom interface icons.",
       "origin": "llm",
       "source_file": "references/hig/icons.md",
-      "source_sha256": "9ede78fd1d711bdc5a189af6f2b63676a9bf6a5bd38c920e471e1164fd4978f5"
+      "source_sha256": "f3c3975c0255485d93376c0a06d7551f7e2cbb0ee3160e8147ec638d0515e56d"
     },
     {
       "id": "HIG-ICONS-L10",
@@ -16337,7 +16392,7 @@
       "quote": "Avoid using replicas of Apple hardware products.",
       "origin": "llm",
       "source_file": "references/hig/icons.md",
-      "source_sha256": "9ede78fd1d711bdc5a189af6f2b63676a9bf6a5bd38c920e471e1164fd4978f5"
+      "source_sha256": "f3c3975c0255485d93376c0a06d7551f7e2cbb0ee3160e8147ec638d0515e56d"
     },
     {
       "id": "HIG-ICONS-L11",
@@ -16361,7 +16416,7 @@
       "quote": "Your document icon can display as small as 16x16 px, so you want to create designs that remain recognizable at every size.",
       "origin": "llm",
       "source_file": "references/hig/icons.md",
-      "source_sha256": "9ede78fd1d711bdc5a189af6f2b63676a9bf6a5bd38c920e471e1164fd4978f5"
+      "source_sha256": "f3c3975c0255485d93376c0a06d7551f7e2cbb0ee3160e8147ec638d0515e56d"
     },
     {
       "id": "HIG-ICONS-L12",
@@ -16385,7 +16440,7 @@
       "quote": "Icon details that are clear in large versions can look blurry and be hard to recognize in small versions.",
       "origin": "llm",
       "source_file": "references/hig/icons.md",
-      "source_sha256": "9ede78fd1d711bdc5a189af6f2b63676a9bf6a5bd38c920e471e1164fd4978f5"
+      "source_sha256": "f3c3975c0255485d93376c0a06d7551f7e2cbb0ee3160e8147ec638d0515e56d"
     },
     {
       "id": "HIG-ICONS-L13",
@@ -16409,7 +16464,7 @@
       "quote": "Avoid placing important content in the top-right corner of your background fill.",
       "origin": "llm",
       "source_file": "references/hig/icons.md",
-      "source_sha256": "9ede78fd1d711bdc5a189af6f2b63676a9bf6a5bd38c920e471e1164fd4978f5"
+      "source_sha256": "f3c3975c0255485d93376c0a06d7551f7e2cbb0ee3160e8147ec638d0515e56d"
     },
     {
       "id": "HIG-ICONS-L14",
@@ -16433,7 +16488,7 @@
       "quote": "Define a margin that measures about 10% of the image canvas and keep most of the image within it.",
       "origin": "llm",
       "source_file": "references/hig/icons.md",
-      "source_sha256": "9ede78fd1d711bdc5a189af6f2b63676a9bf6a5bd38c920e471e1164fd4978f5"
+      "source_sha256": "f3c3975c0255485d93376c0a06d7551f7e2cbb0ee3160e8147ec638d0515e56d"
     },
     {
       "id": "HIG-IMAVIE-L01",
@@ -16619,8 +16674,8 @@
     {
       "id": "HIG-IMAWEL-L01",
       "slug": "image-wells",
-      "heading": "Overview",
-      "citation": "image-wells.md › Overview",
+      "heading": "Best practices",
+      "citation": "image-wells.md › Best practices",
       "tier": "semantic",
       "severity": "high",
       "platforms": [
@@ -16643,8 +16698,8 @@
     {
       "id": "HIG-IMAWEL-L02",
       "slug": "image-wells",
-      "heading": "Overview",
-      "citation": "image-wells.md › Overview",
+      "heading": "Best practices",
+      "citation": "image-wells.md › Best practices",
       "tier": "static",
       "severity": "critical",
       "platforms": [
@@ -17308,7 +17363,7 @@
       "quote": "Available in iOS, iPadOS, macOS, and visionOS, Full Keyboard Access lets people navigate and activate windows, menus, controls, and system features using only the keyboard.",
       "origin": "llm",
       "source_file": "references/hig/keyboards.md",
-      "source_sha256": "d6f2cc8fc71269683902274ef16725f1eca434d411ec9c0f24cd55de42efdc98"
+      "source_sha256": "08468726369924b367209da0a0d20e60a0545a367568bf9b212552230f7aaf70"
     },
     {
       "id": "HIG-KEYBO-L02",
@@ -17333,7 +17388,7 @@
       "quote": "Although iPadOS supports keyboard navigation in text fields, text views, and sidebars, and provides APIs you can use to support it in collection views and other custom views, avoid supporting keyboard navigation for controls, such as buttons, segmented controls, and switches.",
       "origin": "llm",
       "source_file": "references/hig/keyboards.md",
-      "source_sha256": "d6f2cc8fc71269683902274ef16725f1eca434d411ec9c0f24cd55de42efdc98"
+      "source_sha256": "08468726369924b367209da0a0d20e60a0545a367568bf9b212552230f7aaf70"
     },
     {
       "id": "HIG-KEYBO-L03",
@@ -17363,7 +17418,7 @@
       "quote": "While using most apps, people generally expect to rely on the standard keyboard shortcuts that work in other apps and throughout the system.",
       "origin": "llm",
       "source_file": "references/hig/keyboards.md",
-      "source_sha256": "d6f2cc8fc71269683902274ef16725f1eca434d411ec9c0f24cd55de42efdc98"
+      "source_sha256": "08468726369924b367209da0a0d20e60a0545a367568bf9b212552230f7aaf70"
     },
     {
       "id": "HIG-KEYBO-L04",
@@ -17393,7 +17448,7 @@
       "quote": "In general, don't repurpose standard keyboard shortcuts for custom actions.",
       "origin": "llm",
       "source_file": "references/hig/keyboards.md",
-      "source_sha256": "d6f2cc8fc71269683902274ef16725f1eca434d411ec9c0f24cd55de42efdc98"
+      "source_sha256": "08468726369924b367209da0a0d20e60a0545a367568bf9b212552230f7aaf70"
     },
     {
       "id": "HIG-KEYBO-L05",
@@ -17423,7 +17478,7 @@
       "quote": "Define custom keyboard shortcuts for only the most frequently used app-specific commands.",
       "origin": "llm",
       "source_file": "references/hig/keyboards.md",
-      "source_sha256": "d6f2cc8fc71269683902274ef16725f1eca434d411ec9c0f24cd55de42efdc98"
+      "source_sha256": "08468726369924b367209da0a0d20e60a0545a367568bf9b212552230f7aaf70"
     },
     {
       "id": "HIG-KEYBO-L06",
@@ -17453,7 +17508,7 @@
       "quote": "Prefer the Command key as the main modifier key in a custom keyboard shortcut.",
       "origin": "llm",
       "source_file": "references/hig/keyboards.md",
-      "source_sha256": "d6f2cc8fc71269683902274ef16725f1eca434d411ec9c0f24cd55de42efdc98"
+      "source_sha256": "08468726369924b367209da0a0d20e60a0545a367568bf9b212552230f7aaf70"
     },
     {
       "id": "HIG-KEYBO-L07",
@@ -17483,7 +17538,7 @@
       "quote": "If you use more than one modifier key in a custom shortcut, always list them in this order: Control, Option, Shift, Command.",
       "origin": "llm",
       "source_file": "references/hig/keyboards.md",
-      "source_sha256": "d6f2cc8fc71269683902274ef16725f1eca434d411ec9c0f24cd55de42efdc98"
+      "source_sha256": "08468726369924b367209da0a0d20e60a0545a367568bf9b212552230f7aaf70"
     },
     {
       "id": "HIG-KEYBO-L08",
@@ -17513,7 +17568,7 @@
       "quote": "Avoid adding Shift to a shortcut that uses the upper character of a two-character key.",
       "origin": "llm",
       "source_file": "references/hig/keyboards.md",
-      "source_sha256": "d6f2cc8fc71269683902274ef16725f1eca434d411ec9c0f24cd55de42efdc98"
+      "source_sha256": "08468726369924b367209da0a0d20e60a0545a367568bf9b212552230f7aaf70"
     },
     {
       "id": "HIG-KEYBO-L09",
@@ -17543,7 +17598,7 @@
       "quote": "Avoid creating a new shortcut by adding a modifier to an existing shortcut for an unrelated command.",
       "origin": "llm",
       "source_file": "references/hig/keyboards.md",
-      "source_sha256": "d6f2cc8fc71269683902274ef16725f1eca434d411ec9c0f24cd55de42efdc98"
+      "source_sha256": "08468726369924b367209da0a0d20e60a0545a367568bf9b212552230f7aaf70"
     },
     {
       "id": "HIG-KEYBO-L10",
@@ -17573,7 +17628,7 @@
       "quote": "For example, pressing Command while dragging moves items as a group, and pressing Shift while drag-resizing constrains resizing to the item's aspect ratio.",
       "origin": "llm",
       "source_file": "references/hig/keyboards.md",
-      "source_sha256": "d6f2cc8fc71269683902274ef16725f1eca434d411ec9c0f24cd55de42efdc98"
+      "source_sha256": "08468726369924b367209da0a0d20e60a0545a367568bf9b212552230f7aaf70"
     },
     {
       "id": "HIG-KEYBO-L11",
@@ -17603,7 +17658,7 @@
       "quote": "Avoid using the Control key as a modifier.",
       "origin": "llm",
       "source_file": "references/hig/keyboards.md",
-      "source_sha256": "d6f2cc8fc71269683902274ef16725f1eca434d411ec9c0f24cd55de42efdc98"
+      "source_sha256": "08468726369924b367209da0a0d20e60a0545a367568bf9b212552230f7aaf70"
     },
     {
       "id": "HIG-KEYBO-L12",
@@ -17633,7 +17688,7 @@
       "quote": "Use the Option modifier sparingly for less-common commands or power features.",
       "origin": "llm",
       "source_file": "references/hig/keyboards.md",
-      "source_sha256": "d6f2cc8fc71269683902274ef16725f1eca434d411ec9c0f24cd55de42efdc98"
+      "source_sha256": "08468726369924b367209da0a0d20e60a0545a367568bf9b212552230f7aaf70"
     },
     {
       "id": "HIG-KEYBO-L13",
@@ -17663,7 +17718,7 @@
       "quote": "It's usually safe to use the Command key as a modifier, but avoid using an additional modifier with characters that aren't available on all keyboards.",
       "origin": "llm",
       "source_file": "references/hig/keyboards.md",
-      "source_sha256": "d6f2cc8fc71269683902274ef16725f1eca434d411ec9c0f24cd55de42efdc98"
+      "source_sha256": "08468726369924b367209da0a0d20e60a0545a367568bf9b212552230f7aaf70"
     },
     {
       "id": "HIG-LABEL-L01",
@@ -26092,8 +26147,8 @@
     {
       "id": "HIG-PLAAUD-L11",
       "slug": "playing-audio",
-      "heading": "Overview",
-      "citation": "playing-audio.md › Overview",
+      "heading": "Playing audio",
+      "citation": "playing-audio.md › Playing audio",
       "tier": "semantic",
       "severity": "critical",
       "platforms": [
@@ -26115,8 +26170,8 @@
     {
       "id": "HIG-PLAAUD-L12",
       "slug": "playing-audio",
-      "heading": "Overview",
-      "citation": "playing-audio.md › Overview",
+      "heading": "Playing audio",
+      "citation": "playing-audio.md › Playing audio",
       "tier": "semantic",
       "severity": "high",
       "platforms": [
@@ -26139,8 +26194,8 @@
     {
       "id": "HIG-PLAAUD-L13",
       "slug": "playing-audio",
-      "heading": "Overview",
-      "citation": "playing-audio.md › Overview",
+      "heading": "Best practices",
+      "citation": "playing-audio.md › Best practices",
       "tier": "semantic",
       "severity": "high",
       "platforms": [
@@ -26950,7 +27005,7 @@
       "quote": "Be consistent when responding to mouse and trackpad gestures.",
       "origin": "llm",
       "source_file": "references/hig/pointing-devices.md",
-      "source_sha256": "afcdd2c977d5a96a6d09bf07029cdd57e9f33740a76af4e8bbb8f1260f8214a9"
+      "source_sha256": "c0acfb6dfcdd6535305d9230f28544305b4bd0bede6b9826af696fb3ef000970"
     },
     {
       "id": "HIG-POIDEV-L02",
@@ -26972,7 +27027,7 @@
       "quote": "Avoid redefining systemwide trackpad gestures.",
       "origin": "llm",
       "source_file": "references/hig/pointing-devices.md",
-      "source_sha256": "afcdd2c977d5a96a6d09bf07029cdd57e9f33740a76af4e8bbb8f1260f8214a9"
+      "source_sha256": "c0acfb6dfcdd6535305d9230f28544305b4bd0bede6b9826af696fb3ef000970"
     },
     {
       "id": "HIG-POIDEV-L03",
@@ -26996,7 +27051,7 @@
       "quote": "Provide a consistent experience in your app, whether people are using gestures, eyes, a pointing device, or a keyboard.",
       "origin": "llm",
       "source_file": "references/hig/pointing-devices.md",
-      "source_sha256": "afcdd2c977d5a96a6d09bf07029cdd57e9f33740a76af4e8bbb8f1260f8214a9"
+      "source_sha256": "c0acfb6dfcdd6535305d9230f28544305b4bd0bede6b9826af696fb3ef000970"
     },
     {
       "id": "HIG-POIDEV-L04",
@@ -27018,7 +27073,7 @@
       "quote": "Let people use the pointer to reveal and hide controls that automatically minimize or fade out.",
       "origin": "llm",
       "source_file": "references/hig/pointing-devices.md",
-      "source_sha256": "afcdd2c977d5a96a6d09bf07029cdd57e9f33740a76af4e8bbb8f1260f8214a9"
+      "source_sha256": "c0acfb6dfcdd6535305d9230f28544305b4bd0bede6b9826af696fb3ef000970"
     },
     {
       "id": "HIG-POIDEV-L05",
@@ -27042,7 +27097,7 @@
       "quote": "When someone clicks and drags the pointer over multiple items to select them, the pointer expands into a visible rectangle that encompasses the selection.",
       "origin": "llm",
       "source_file": "references/hig/pointing-devices.md",
-      "source_sha256": "afcdd2c977d5a96a6d09bf07029cdd57e9f33740a76af4e8bbb8f1260f8214a9"
+      "source_sha256": "c0acfb6dfcdd6535305d9230f28544305b4bd0bede6b9826af696fb3ef000970"
     },
     {
       "id": "HIG-POIDEV-L06",
@@ -27064,7 +27119,7 @@
       "quote": "Distinguish between pointer and finger input only if it provides value.",
       "origin": "llm",
       "source_file": "references/hig/pointing-devices.md",
-      "source_sha256": "afcdd2c977d5a96a6d09bf07029cdd57e9f33740a76af4e8bbb8f1260f8214a9"
+      "source_sha256": "c0acfb6dfcdd6535305d9230f28544305b4bd0bede6b9826af696fb3ef000970"
     },
     {
       "id": "HIG-POIDEV-L07",
@@ -27086,7 +27141,7 @@
       "quote": "When possible, support the system-provided content effects.",
       "origin": "llm",
       "source_file": "references/hig/pointing-devices.md",
-      "source_sha256": "afcdd2c977d5a96a6d09bf07029cdd57e9f33740a76af4e8bbb8f1260f8214a9"
+      "source_sha256": "c0acfb6dfcdd6535305d9230f28544305b4bd0bede6b9826af696fb3ef000970"
     },
     {
       "id": "HIG-POIDEV-L08",
@@ -27108,7 +27163,7 @@
       "quote": "In general, it works well to add about 12 points of padding around elements that include a bezel; for elements without a bezel, it works well to add about 24 points of padding around the element's visible edges.",
       "origin": "llm",
       "source_file": "references/hig/pointing-devices.md",
-      "source_sha256": "afcdd2c977d5a96a6d09bf07029cdd57e9f33740a76af4e8bbb8f1260f8214a9"
+      "source_sha256": "c0acfb6dfcdd6535305d9230f28544305b4bd0bede6b9826af696fb3ef000970"
     },
     {
       "id": "HIG-POIDEV-L09",
@@ -27130,7 +27185,7 @@
       "quote": "Create contiguous hit regions for custom bar buttons.",
       "origin": "llm",
       "source_file": "references/hig/pointing-devices.md",
-      "source_sha256": "afcdd2c977d5a96a6d09bf07029cdd57e9f33740a76af4e8bbb8f1260f8214a9"
+      "source_sha256": "c0acfb6dfcdd6535305d9230f28544305b4bd0bede6b9826af696fb3ef000970"
     },
     {
       "id": "HIG-POIDEV-L10",
@@ -27152,7 +27207,7 @@
       "quote": "Prefer system-provided pointer effects for custom elements that behave like standard elements.",
       "origin": "llm",
       "source_file": "references/hig/pointing-devices.md",
-      "source_sha256": "afcdd2c977d5a96a6d09bf07029cdd57e9f33740a76af4e8bbb8f1260f8214a9"
+      "source_sha256": "c0acfb6dfcdd6535305d9230f28544305b4bd0bede6b9826af696fb3ef000970"
     },
     {
       "id": "HIG-POIDEV-L11",
@@ -27174,7 +27229,7 @@
       "quote": "Use pointer effects in consistent ways throughout your app.",
       "origin": "llm",
       "source_file": "references/hig/pointing-devices.md",
-      "source_sha256": "afcdd2c977d5a96a6d09bf07029cdd57e9f33740a76af4e8bbb8f1260f8214a9"
+      "source_sha256": "c0acfb6dfcdd6535305d9230f28544305b4bd0bede6b9826af696fb3ef000970"
     },
     {
       "id": "HIG-POIDEV-L12",
@@ -27196,7 +27251,7 @@
       "quote": "Avoid creating gratuitous pointer and content effects.",
       "origin": "llm",
       "source_file": "references/hig/pointing-devices.md",
-      "source_sha256": "afcdd2c977d5a96a6d09bf07029cdd57e9f33740a76af4e8bbb8f1260f8214a9"
+      "source_sha256": "c0acfb6dfcdd6535305d9230f28544305b4bd0bede6b9826af696fb3ef000970"
     },
     {
       "id": "HIG-POIDEV-L13",
@@ -27218,7 +27273,7 @@
       "quote": "Keep custom pointer shapes simple.",
       "origin": "llm",
       "source_file": "references/hig/pointing-devices.md",
-      "source_sha256": "afcdd2c977d5a96a6d09bf07029cdd57e9f33740a76af4e8bbb8f1260f8214a9"
+      "source_sha256": "c0acfb6dfcdd6535305d9230f28544305b4bd0bede6b9826af696fb3ef000970"
     },
     {
       "id": "HIG-POIDEV-L14",
@@ -27260,7 +27315,7 @@
       "quote": "macOS offers a variety of standard pointer styles, which your app can use to communicate the interactive state of an interface element or the result of a drag operation.",
       "origin": "llm",
       "source_file": "references/hig/pointing-devices.md",
-      "source_sha256": "afcdd2c977d5a96a6d09bf07029cdd57e9f33740a76af4e8bbb8f1260f8214a9"
+      "source_sha256": "c0acfb6dfcdd6535305d9230f28544305b4bd0bede6b9826af696fb3ef000970"
     },
     {
       "id": "HIG-POPUP-L01",
@@ -33193,8 +33248,8 @@
     {
       "id": "HIG-SIRI-L10",
       "slug": "siri",
-      "heading": "Overview",
-      "citation": "siri.md › Overview",
+      "heading": "Customizing your app’s experience with Siri",
+      "citation": "siri.md › Customizing your app’s experience with Siri",
       "tier": "semantic",
       "severity": "high",
       "platforms": [
@@ -33217,8 +33272,8 @@
     {
       "id": "HIG-SIRI-L11",
       "slug": "siri",
-      "heading": "Overview",
-      "citation": "siri.md › Overview",
+      "heading": "Customizing your app’s experience with Siri",
+      "citation": "siri.md › Customizing your app’s experience with Siri",
       "tier": "semantic",
       "severity": "high",
       "platforms": [
@@ -33241,8 +33296,8 @@
     {
       "id": "HIG-SIRI-L12",
       "slug": "siri",
-      "heading": "Overview",
-      "citation": "siri.md › Overview",
+      "heading": "Customizing your app’s experience with Siri",
+      "citation": "siri.md › Customizing your app’s experience with Siri",
       "tier": "semantic",
       "severity": "high",
       "platforms": [
@@ -33265,8 +33320,8 @@
     {
       "id": "HIG-SIRI-L13",
       "slug": "siri",
-      "heading": "Overview",
-      "citation": "siri.md › Overview",
+      "heading": "Customizing your app’s experience with Siri",
+      "citation": "siri.md › Customizing your app’s experience with Siri",
       "tier": "semantic",
       "severity": "high",
       "platforms": [
@@ -37611,8 +37666,8 @@
     {
       "id": "HIG-VOICE-L01",
       "slug": "voiceover",
-      "heading": "Overview",
-      "citation": "voiceover.md › Overview",
+      "heading": "Descriptions",
+      "citation": "voiceover.md › Descriptions",
       "tier": "static",
       "severity": "critical",
       "platforms": [
@@ -37644,8 +37699,8 @@
     {
       "id": "HIG-VOICE-L02",
       "slug": "voiceover",
-      "heading": "Overview",
-      "citation": "voiceover.md › Overview",
+      "heading": "Descriptions",
+      "citation": "voiceover.md › Descriptions",
       "tier": "semantic",
       "severity": "critical",
       "platforms": [
@@ -37677,8 +37732,8 @@
     {
       "id": "HIG-VOICE-L03",
       "slug": "voiceover",
-      "heading": "Overview",
-      "citation": "voiceover.md › Overview",
+      "heading": "Descriptions",
+      "citation": "voiceover.md › Descriptions",
       "tier": "semantic",
       "severity": "high",
       "platforms": [
@@ -37710,8 +37765,8 @@
     {
       "id": "HIG-VOICE-L04",
       "slug": "voiceover",
-      "heading": "Overview",
-      "citation": "voiceover.md › Overview",
+      "heading": "Descriptions",
+      "citation": "voiceover.md › Descriptions",
       "tier": "static",
       "severity": "medium",
       "platforms": [
@@ -37740,8 +37795,8 @@
     {
       "id": "HIG-VOICE-L05",
       "slug": "voiceover",
-      "heading": "Overview",
-      "citation": "voiceover.md › Overview",
+      "heading": "Navigation",
+      "citation": "voiceover.md › Navigation",
       "tier": "semantic",
       "severity": "high",
       "platforms": [
@@ -37773,8 +37828,8 @@
     {
       "id": "HIG-VOICE-L06",
       "slug": "voiceover",
-      "heading": "Overview",
-      "citation": "voiceover.md › Overview",
+      "heading": "Navigation",
+      "citation": "voiceover.md › Navigation",
       "tier": "semantic",
       "severity": "high",
       "platforms": [
@@ -37804,8 +37859,8 @@
     {
       "id": "HIG-VOICE-L07",
       "slug": "voiceover",
-      "heading": "Overview",
-      "citation": "voiceover.md › Overview",
+      "heading": "Navigation",
+      "citation": "voiceover.md › Navigation",
       "tier": "semantic",
       "severity": "critical",
       "platforms": [
@@ -37834,8 +37889,8 @@
     {
       "id": "HIG-VOICE-L08",
       "slug": "voiceover",
-      "heading": "Overview",
-      "citation": "voiceover.md › Overview",
+      "heading": "Navigation",
+      "citation": "voiceover.md › Navigation",
       "tier": "static",
       "severity": "medium",
       "platforms": [
@@ -37865,8 +37920,8 @@
     {
       "id": "HIG-WEBVIE-L01",
       "slug": "web-views",
-      "heading": "Overview",
-      "citation": "web-views.md › Overview",
+      "heading": "Best practices",
+      "citation": "web-views.md › Best practices",
       "tier": "semantic",
       "severity": "high",
       "platforms": [
@@ -37895,8 +37950,8 @@
     {
       "id": "HIG-WEBVIE-L02",
       "slug": "web-views",
-      "heading": "Overview",
-      "citation": "web-views.md › Overview",
+      "heading": "Best practices",
+      "citation": "web-views.md › Best practices",
       "tier": "semantic",
       "severity": "high",
       "platforms": [

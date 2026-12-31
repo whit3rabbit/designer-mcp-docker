@@ -42,4 +42,31 @@ Desktop (Tauri, Electron):
 - A native menu bar with every command, standard shortcuts, standard window controls, resizable
   and multi-window layouts, right-click context menus, hover and pointer feedback, and settings
   under the app menu.
+- Nothing essential behind hover alone. Touch has no hover, so on a Mac also reveal the control on a
+  tap and offer it in a context menu (`pointing-devices.md › Touch support for hidden controls`).
 - Prefer the platform's real materials and window chrome over a web imitation.
+
+## Tokens per framework
+
+Use the framework's own semantic colors where it has them. Copy values from
+`references/web-tokens.md` only for the web (Tauri, Electron). Check these names against the
+framework version in use.
+
+| Role | Flutter, in `CupertinoColors` | React Native on iOS, with `PlatformColor` | Web, in `assets/apple-web.css` |
+| --- | --- | --- | --- |
+| System blue | `systemBlue` | `systemBlue` | `--accent` |
+| Primary label | `label` | `label` | `--label` |
+| Grouped background | `systemGroupedBackground` | `systemGroupedBackground` | `--bg-grouped` |
+
+| Setting to follow | Flutter | React Native | Tauri or Electron |
+| --- | --- | --- | --- |
+| Light and dark | `MediaQuery.platformBrightnessOf`. Leave `brightness` in `CupertinoThemeData` unset, because a set value overrides the system | `useColorScheme` | `prefers-color-scheme` in CSS. In Electron, also `nativeTheme.shouldUseDarkColors` |
+| Text size | `MediaQuery.textScalerOf` | `allowFontScaling`, on by default. Leave it on | `rem` units in CSS |
+
+- **Flutter's Cupertino colors are constants, not system lookups.** `systemBlue` was still
+  `#007aff` / `#0a84ff` when this was written, the blue Apple used before June 2025
+  (`color.md › System colors` has the current one). Mention it, but don't flag it as a defect.
+- **Flutter with Material:** map the same roles to `ColorScheme` and `TextTheme`.
+- **React Native:** the names above resolve on iOS only. Give Android its own palette.
+- **Electron:** `nativeTheme` emits `updated` when the appearance changes. Repaint then if the app
+  draws its own background.
