@@ -1,0 +1,29 @@
+{
+  "id": "openprops",
+  "name": "Open Props",
+  "category": "css",
+  "summary": "Zero-framework CSS custom properties for fluid typography, spacing, easings, shadows, and aspect ratios.",
+  "requires": [],
+  "keywords": ["open-props", "openprops", "css-variables", "tokens", "easings", "fluid", "no-framework"],
+  "license": "MIT",
+  "install": {
+    "cli": [],
+    "npm": ["open-props", "postcss-jit-props"],
+    "cdn": ["https://unpkg.com/open-props"],
+    "steps": [
+      "Zero-build / static HTML: link https://unpkg.com/open-props in <head> or import the specific sub-sheets you need.",
+      "With Vite / PostCSS: npm install open-props postcss-jit-props and configure postcss-jit-props so only used custom properties ship.",
+      "Browse baked token sheets offline with design_kit_search (kit: \"openprops\") and design_kit_code."
+    ]
+  },
+  "files": [
+    {
+      "path": "src/styles/tokens.css",
+      "role": "Plain CSS layer setup importing Open Props tokens with custom brand roles",
+      "language": "css",
+      "content": "@import \"open-props/style\";\n\n@layer tokens {\n  :root {\n    --color-canvas: var(--gray-0);\n    --color-surface: #ffffff;\n    --color-ink: var(--gray-10);\n    --color-accent: oklch(0.54 0.16 196);\n    --radius-control: var(--radius-2);\n  }\n}\n"
+    }
+  ],
+  "notes": "Gives plain CSS projects calibrated spacing, fluid sizes, shadows, and easing curves without adopting Tailwind or React.",
+  "related": ["design_kit_search", "design_kit_code"]
+}

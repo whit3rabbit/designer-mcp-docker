@@ -5,7 +5,7 @@ Typography is 90% of web design. Get it right and everything else falls into pla
 ## Contents
 
 - [0. Context First](#0-context-first)
-- [1. The Safe SaaS Preset](#1-the-safe-saas-preset)
+- [1. Baseline Scale & Neutral Fallback](#1-baseline-scale--neutral-fallback)
 - [2. Type Scale](#2-type-scale)
   - [Common Ratios](#common-ratios)
   - [Practical Scale (Minor Third × 16px base)](#practical-scale-minor-third--16px-base)
@@ -89,13 +89,13 @@ This mindset helps avoid over-designed typography in functional contexts. For br
 
 ---
 
-## 1. The Safe SaaS Preset
+## 1. Baseline Scale & Neutral Fallback
 
-Before customizing anything, this works:
+Before customizing anything, start from a clean neutral fallback and swap in your research-picked font family (see `/components/fonts` or `design_library` `fontsource` for offline bundled families):
 
 ```css
 :root {
-  --font-family: 'Inter', system-ui, sans-serif;
+  --font-family: system-ui, -apple-system, sans-serif; /* replace with research-picked face — avoid Inter by default */
   --text-base: 16px;
   --line-height: 1.55;
   --scale: 1.2;
@@ -112,7 +112,7 @@ Before customizing anything, this works:
 }
 ```
 
-**If you use this preset as-is, your typography is already good.** Everything below is refinement.
+**Use this scale as a baseline, then lock your typeface to the reference.** Everything below is refinement.
 
 ---
 
@@ -232,23 +232,23 @@ If you don't have a strong reason — one font, different weights.
 
 | Strategy | Example |
 |----------|---------|
-| Serif + Sans | Instrument Serif + Inter |
-| Display + System | Cal Sans + system-ui |
-| Mono accent | JetBrains Mono (code) + Inter (UI) |
+| Serif + Sans | Source Serif 4 + DM Sans |
+| Display + System | Bricolage Grotesque + system-ui |
+| Mono accent | JetBrains Mono (code) + IBM Plex Sans (UI) |
 
 **Pairing rules:**
 1. Contrast in structure — serif with sans, not two serifs
 2. Similar x-height — letters feel proportional
 3. Intentional contrast — mixing eras (Didot + geometric) can work as a deliberate choice, not an accident
 
-### Safe Font Choices by Product Type
+### Font Choices by Product Type
 
 | Product | Font |
 |---------|------|
-| **SaaS / Tech** | Inter, SF Pro, Geist |
-| **Finance / Enterprise** | Inter, IBM Plex Sans |
-| **Startup** | Inter, DM Sans, Plus Jakarta |
-| **Dev tools** | Inter + JetBrains Mono (code) |
+| **SaaS / Tech** | Geist, Plus Jakarta Sans, system-ui (Inter only if brand-specified) |
+| **Finance / Enterprise** | IBM Plex Sans, Public Sans |
+| **Startup** | DM Sans, Plus Jakarta Sans, Figtree |
+| **Dev tools** | Geist / IBM Plex Sans + JetBrains Mono (code) |
 
 ---
 
@@ -680,9 +680,9 @@ Beautiful typography on a slow page is bad typography.
 ```css
 /* Always use font-display: swap */
 @font-face {
-  font-family: 'Inter';
+  font-family: 'BrandSans';
   font-display: swap;
-  src: url('/fonts/inter.woff2') format('woff2');
+  src: url('/fonts/brand-sans.woff2') format('woff2');
 }
 ```
 
@@ -794,7 +794,7 @@ Reference implementation with all tokens:
 ```css
 :root {
   /* Font Families */
-  --font-body: 'Inter', system-ui, sans-serif;
+  --font-body: system-ui, -apple-system, sans-serif; /* swap for your brand/reference face */
   --font-mono: 'JetBrains Mono', monospace;
 
   /* Font Sizes (Minor Third scale) */

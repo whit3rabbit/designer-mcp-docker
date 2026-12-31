@@ -1,0 +1,29 @@
+{
+  "id": "vanilla-extract",
+  "name": "vanilla-extract",
+  "category": "css",
+  "summary": "Zero-runtime stylesheets in TypeScript (.css.ts) with type-safe theme contracts and static CSS extraction.",
+  "requires": [],
+  "keywords": ["vanilla-extract", "zero-runtime", "css-in-ts", "createThemeContract", "recipes", "type-safe"],
+  "license": "MIT",
+  "install": {
+    "cli": [],
+    "npm": ["@vanilla-extract/css", "@vanilla-extract/recipes", "@vanilla-extract/vite-plugin"],
+    "cdn": [],
+    "steps": [
+      "npm install @vanilla-extract/css @vanilla-extract/recipes and add @vanilla-extract/vite-plugin (or Next.js plugin).",
+      "Define semantic roles with createThemeContract in theme.css.ts and bind light/dark values via createTheme.",
+      "Pair with headless primitives (Base UI, Ark UI, or React Aria) and read docs via design_kit_docs (kit: \"vanilla-extract\")."
+    ]
+  },
+  "files": [
+    {
+      "path": "src/styles/theme.css.ts",
+      "role": "Type-safe theme contract and light theme implementation",
+      "language": "ts",
+      "content": "import { createTheme, createThemeContract } from \"@vanilla-extract/css\";\n\nexport const vars = createThemeContract({\n  color: { canvas: null, surface: null, ink: null, muted: null, border: null, accent: null },\n  radius: { control: null },\n});\n\nexport const lightTheme = createTheme(vars, {\n  color: {\n    canvas: \"#fafafa\",\n    surface: \"#ffffff\",\n    ink: \"#141416\",\n    muted: \"#5b5f66\",\n    border: \"#e2e4e9\",\n    accent: \"#0d9488\",\n  },\n  radius: { control: \"6px\" },\n});\n"
+    }
+  ],
+  "notes": "Compiles to static CSS at build time with zero runtime overhead and strict TypeScript token enforcement.",
+  "related": ["design_kit_docs", "design_kit_search"]
+}

@@ -13,6 +13,7 @@ Your design must NOT look AI-generated. AI interfaces converge on the same tired
 - [🚨 THE #7 TELL: REFERENCE AVERAGING](#the-7-tell-reference-averaging)
 - [🚨 THE #8 TELL: TOKEN ROLE DRIFT](#the-8-tell-token-role-drift)
 - [🚨 THE #9 TELL: FAKE GRAPHICS OR TEXT-ONLY COLLAPSE](#the-9-tell-fake-graphics-or-text-only-collapse)
+- [THE #10 TELL: FILLER IN PLACE OF FUNCTION](#the-10-tell-filler-in-place-of-function)
 - [What Makes Design Look Generic](#what-makes-design-look-generic)
 - [The Antidote: Intentional Design](#the-antidote-intentional-design)
 - [The AI Slop Detector Checklist](#the-ai-slop-detector-checklist)
@@ -191,6 +192,32 @@ available and appropriate.
 
 ---
 
+## THE #10 TELL: FILLER IN PLACE OF FUNCTION
+
+The nine tells above are about how a screen looks. This one is about what the screen is.
+An agent that has not settled the screen's job fills it with things that look like
+product. That means a row of metric cards, a chart with no question behind it, badges,
+an activity feed, a welcome banner. Each piece can be well styled, and the screen still
+reads as generated, because nothing on it is there for the user.
+
+**RULE: Every chart, metric, badge, and panel answers a question the user arrived with.
+If you cannot name the question, the element is filler. Remove it.**
+
+Red flags:
+- A KPI card row placed on a page before anyone decided what the page is for.
+- Numbers with no source: percentages, counts, and trends that exist to fill the grid.
+- A welcome banner, a hero header, or a summary strip inside a working tool.
+- A side feed or "recent activity" list that no decision depends on.
+- Charts that repeat a number already printed beside them.
+- Placeholder strings short enough to hide overflow ("Total users", "Acme Inc.").
+
+Ask of each region: what does the user do differently because this is here? An overview
+page can answer "they watch these four numbers", and that is a real answer. A queue,
+editor, settings, or list page usually has no answer, so its first screen is the table,
+the canvas, or the form.
+
+---
+
 ## What Makes Design Look Generic
 
 **Typography symptoms:**
@@ -212,6 +239,11 @@ available and appropriate.
 - Calm editorial landing layout applied to products that need utility, speed, or proof
 - Signature reference layouts collapsed into generic section stacks
 - Centered everything with no visual tension
+
+**Content symptoms:**
+- Metric cards, charts, and badges that no user question needs
+- Demo numbers and placeholder names left in place of real data
+- A working screen that opens on a banner instead of the task
 
 **Visual symptoms:**
 - Abstract blob backgrounds, generic 3D illustrations
@@ -262,6 +294,9 @@ Before shipping any design:
 □ Strong reference traits were preserved, not averaged away
 □ Source token/component roles were preserved
 □ Image/media roles are preserved with a real asset, appropriate primitive, or intentional placeholder
+□ Every chart, metric, and badge answers a user question
+□ Working pages open on their task, not on a banner or a KPI row
+□ Checked with real-length content and with empty, loading, and error data
 □ ALL CAPS text has letter-spacing
 □ Would pass the "screenshot test" next to real products
 □ Font choices are intentional and contextual
@@ -287,6 +322,10 @@ Run these against your design before shipping:
 
 **Brand test:** If the brand disappears after hiding the nav → hierarchy is too weak. Make brand louder — bigger logo, brand color in hero, distinctive typography.
 
+**Filler test:** For each region, ask what the user does differently because it is there. No answer means remove it.
+
+**Real-data test:** Swap the placeholders for a long name, a zero, a four-digit count, and an empty result. If anything clips, overlaps, or changes size, the layout was sized for the demo.
+
 **Copy test:** If deleting 30% of copy improves the page → keep deleting. AI over-writes; real designers edit down.
 
 **Identity test:** If the first viewport could belong to any other company → branding is too weak. Add the one detail that makes this unmistakably THIS brand.
@@ -303,12 +342,14 @@ Safe (forgettable):
 - 3-column pricing because "everyone does it"
 - Hero with left text + right image because "it works"
 - Card grid with equal spacing because "it's clean"
+- A KPI row on every page because it is a dashboard
 - Cream background + serif headline + olive accent because it feels tasteful
 
 Intentional (memorable):
 - 2-column pricing because your product only has 2 tiers
 - Full-width hero image with overlay because it fits the brand
 - Asymmetrical layout because you want visual tension
+- A KPI row on the overview page because the user's job there is watching four numbers
 - Serif editorial system because the product is actually publishing, culture, fashion, hospitality, or another content-led brand
 
 "I chose this because [specific reason for THIS project]" beats "I chose this because everyone does it."

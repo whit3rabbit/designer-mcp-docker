@@ -402,6 +402,7 @@ const DOC_SECTIONS = ["core", "react", "web", "references", "skill"];
 const UIKIT_IDS = [
   "chakra", "mui", "antd", "primereact", "coss", "magicui", "motion",
   "unocss", "panda", "vanilla-extract", "stylex", "openprops", "ark",
+  "react-aria", "webawesome", "reka-ui", "bits-ui", "picocss",
   "reactbits", "aceternity", "twentyfirst",
 ];
 const UIKIT_ALIASES = {
@@ -411,6 +412,17 @@ const UIKIT_ALIASES = {
   "panda-css": "panda",
   "open-props": "openprops",
   "ark-ui": "ark",
+  "reactaria": "react-aria",
+  "react-aria-components": "react-aria",
+  "web-awesome": "webawesome",
+  "shoelace": "webawesome",
+  "reka": "reka-ui",
+  "rekaui": "reka-ui",
+  "radix-vue": "reka-ui",
+  "bits": "bits-ui",
+  "bitsui": "bits-ui",
+  "pico": "picocss",
+  "pico-css": "picocss",
   "react-bits": "reactbits",
   "aceternity-ui": "aceternity",
   "21st-dev": "twentyfirst",

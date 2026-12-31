@@ -1,0 +1,29 @@
+{
+  "id": "animejs",
+  "name": "Anime.js",
+  "category": "animation",
+  "summary": "Lightweight, framework-agnostic JavaScript animation engine for timelines, SVG paths, scroll choreography, and DOM/CSS transforms.",
+  "requires": [],
+  "keywords": ["animejs", "anime", "animation", "motion", "svg", "vanilla-js", "no-react"],
+  "license": "MIT",
+  "install": {
+    "cli": [],
+    "npm": ["animejs"],
+    "cdn": ["https://cdn.jsdelivr.net/npm/animejs/lib/anime.iife.min.js"],
+    "steps": [
+      "npm install animejs (works in plain JS, Astro, Vue, Svelte, or React).",
+      "Always guard non-essential motion with window.matchMedia(\"(prefers-reduced-motion: reduce)\").matches.",
+      "Prefer CSS transitions and View Transitions first; reach for Anime.js when orchestrating multi-element timelines or SVG motion without React."
+    ]
+  },
+  "files": [
+    {
+      "path": "src/motion/reveal.ts",
+      "role": "Reduced-motion-safe staggered reveal using Anime.js ESM API",
+      "language": "ts",
+      "content": "import { animate, stagger } from \"animejs\";\n\nexport function revealHero(selector: string) {\n  if (window.matchMedia(\"(prefers-reduced-motion: reduce)\").matches) return;\n  animate(selector, {\n    opacity: [0, 1],\n    translateY: [12, 0],\n    delay: stagger(60),\n    duration: 420,\n    ease: \"outCubic\",\n  });\n}\n"
+    }
+  ],
+  "notes": "Framework-free alternative to motion/react alongside CSS transitions, Web Animations API, and GSAP (served in the offline CDN).",
+  "related": []
+}

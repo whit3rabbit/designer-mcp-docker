@@ -1,0 +1,29 @@
+{
+  "id": "stylex",
+  "name": "StyleX",
+  "category": "css",
+  "summary": "Meta's compile-time atomic CSS-in-JS system with deterministic specificity and defineVars token contracts.",
+  "requires": [],
+  "keywords": ["stylex", "@stylexjs/stylex", "atomic", "compile-time", "defineVars", "zero-runtime"],
+  "license": "MIT",
+  "install": {
+    "cli": [],
+    "npm": ["@stylexjs/stylex", "@stylexjs/unplugin"],
+    "cdn": [],
+    "steps": [
+      "npm install @stylexjs/stylex and npm install -D @stylexjs/unplugin.",
+      "Wire the StyleX bundler plugin in Vite/Next/Rollup.",
+      "Define tokens with stylex.defineVars in a *.stylex.ts file and read docs via design_kit_docs (kit: \"stylex\")."
+    ]
+  },
+  "files": [
+    {
+      "path": "src/styles/tokens.stylex.ts",
+      "role": "StyleX token contract for semantic colors and radii",
+      "language": "ts",
+      "content": "import * as stylex from \"@stylexjs/stylex\";\n\nexport const tokens = stylex.defineVars({\n  canvas: \"#fafafa\",\n  surface: \"#ffffff\",\n  ink: \"#141416\",\n  accent: \"#0d9488\",\n  radiusControl: \"6px\",\n});\n"
+    }
+  ],
+  "notes": "Collision-free atomic CSS compiled away at build time; well-suited to large multi-team apps.",
+  "related": ["design_kit_docs", "design_kit_search"]
+}

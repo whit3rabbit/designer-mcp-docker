@@ -184,10 +184,15 @@ design-system/
    of itself in the package so a consumer can regenerate with Node.js alone.
    Open the generated token preview, each
    component example, and the starter to verify that they load and use the
-   shared rules. In `readme.md`, link the entry points and describe any missing
-   fonts or assets. To change tokens, edit `DESIGN.md`, refresh `theme.json`
-   from the parsed token rows, and run the builder again. Commit the input files
-   and output together when the user is keeping the package in a repository.
+   shared rules. In `readme.md`, link the entry points, describe any missing
+   fonts or assets, and include a short **Stack & Token Rules** block pinning
+   the styling layer, token file path, palette lock, and primitives (when
+   scaffolding a repo, copy that block into `AGENTS.md` / `CLAUDE.md` — see
+   [styling-and-stack.md](styling-and-stack.md) for plain CSS, Tailwind v4
+   `@theme`, and `vanilla-extract` / Panda adapters). To change tokens, edit
+   `DESIGN.md`, refresh `theme.json` from the parsed token rows, and run the
+   builder again. Commit the input files and output together when the user is
+   keeping the package in a repository.
 
 ```sh
 node scripts/build-design-system.mjs /path/to/design-system

@@ -7,7 +7,7 @@ description: "Dashboard quality, token adherence, WCAG 2.1 AA, RTL, dependency h
 
 Use this skill before releasing a dashboard, after major UI changes, or when upgrading an existing template to Designer Dashboards standards.
 
-Consult [08-a11y-i18n-motion.md](../references/08-a11y-i18n-motion.md) for the full 18-point WCAG 2.1 AA spec.
+Consult [08-a11y-i18n-motion.md](../references/08-a11y-i18n-motion.md) for the full 18-point WCAG 2.1 AA spec. Step 2's checks are the dashboard form of the tenth tell in the sibling [design-system](../../design-system/references/anti-ai-slop.md) skill, which carries the full detector checklist.
 
 ## Step 1: Run Automated Verification Script
 
@@ -28,7 +28,19 @@ It automatically checks:
 
 On a Tailwind v4 stack, also run the [designer-tailwindcss](../../designer-tailwindcss/SKILL.md) linter (`lint.mjs --code src/ --strict`) for v3 leftovers, missing focus rings, and default-palette leakage, which this script does not check. For an accessibility and HIG/craft review of the rendered screens, hand screenshots or the source to [designer-apple](../../designer-apple/SKILL.md).
 
-## Step 2: Complete the 18-Point WCAG 2.1 AA Checklist
+## Step 2: Product Fit and Slop Gate
+
+The script cannot see whether a page does its job, so check each page by hand:
+
+- **First screen is the task:** A queue, list, editor, or settings page opens on its table, canvas, or form. No welcome banner, hero header, or summary strip sits above the work.
+- **Every widget answers a user question:** Each KPI card, chart, badge, and feed has a decision behind it. Delete anything that only fills a grid cell, including demo widgets left over from a starter or a vertical recipe.
+- **No filler metrics:** Remove any percentage, count, or trend with no data source behind it. Mock data belongs in the data layer (`data/mock.ts`), not typed into a component.
+- **Real data fits:** Render a long name, a zero, a four-digit count, an empty result, and a failed request. Nothing clips, overlaps, or changes size between states.
+- **Chrome is earned:** No eyebrow label above a page title, no badge or icon well that repeats its label, and no card nested inside a card.
+
+Report the gate as `pass`, `revise`, or `exception`. An exception is a check that conflicts with the design system, a requirement, or accessibility. Keep the higher priority and name the tradeoff.
+
+## Step 3: Complete the 18-Point WCAG 2.1 AA Checklist
 
 Review and fix any gaps across:
 - **Shell:** Skip-to-content link, semantic `<header>/<nav>/<main>`, heading hierarchy (`h1` -> `h2`), `aria-current="page"`, focus management on route change (`<main tabIndex={-1}>`).
@@ -37,10 +49,10 @@ Review and fix any gaps across:
 - **Charts & Live Regions:** `role="img"` + `aria-label` + accessible data-table toggle on every chart; `aria-live="polite"` on toasts, skeletons, and AI streaming.
 - **Tokens & Preferences:** Global `:focus-visible` ring token (`--color-primary-focus-ring`), `@media (prefers-reduced-motion: reduce)`, `prefers-contrast` / `forced-colors` fallbacks, `eslint-plugin-jsx-a11y` (React) / `eslint-plugin-vuejs-accessibility` (Vue) / `@angular-eslint/template/*` (Angular) + `axe-core` in CI.
 
-## Step 3: RTL & Localization Spot-Check
+## Step 4: RTL & Localization Spot-Check
 
 - Switch to Arabic (`ar`) and verify `<html lang="ar" dir="rtl">` (+ Radix `DirectionProvider`) updates automatically, `translateKey` values resolve from `locales/*.json` with zero untranslated UI strings, sidebar flips to inline-start, chart axes mirror cleanly, no clipped text, and numbers/dates format via `Intl.NumberFormat` / `Intl.DateTimeFormat` + `dayjs.locale(...)`.
 
-## Step 4: Report Findings
+## Step 5: Report Findings
 
-Summarize pass/fail counts by category (Design Tokens, Contrast, WCAG AA, RTL, Dependencies, Security) with exact clickable file paths for every remaining issue.
+Summarize pass/fail counts by category (Product Fit, Design Tokens, Contrast, WCAG AA, RTL, Dependencies, Security) with exact clickable file paths for every remaining issue. Lead with the product-fit verdict from Step 2.

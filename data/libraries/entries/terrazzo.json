@@ -1,0 +1,29 @@
+{
+  "id": "terrazzo",
+  "name": "Terrazzo",
+  "category": "tokens",
+  "summary": "Modern W3C DTCG token compiler with built-in CSS, Sass, Tailwind, and JS outputs.",
+  "requires": [],
+  "keywords": ["terrazzo", "@terrazzo/cli", "dtcg", "design-tokens", "css", "tokens"],
+  "license": "MIT",
+  "install": {
+    "cli": ["npx tz build"],
+    "npm": ["@terrazzo/cli", "@terrazzo/plugin-css"],
+    "cdn": [],
+    "steps": [
+      "npm install -D @terrazzo/cli @terrazzo/plugin-css.",
+      "Author tokens in tokens.json using W3C DTCG syntax and run npx tz build.",
+      "Import the generated tokens.css into your @layer tokens stylesheet or Tailwind @theme inline block."
+    ]
+  },
+  "files": [
+    {
+      "path": "terrazzo.config.mjs",
+      "role": "Terrazzo config emitting semantic CSS variables from DTCG tokens",
+      "language": "js",
+      "content": "import { defineConfig } from \"@terrazzo/cli\";\nimport css from \"@terrazzo/plugin-css\";\n\nexport default defineConfig({\n  tokens: [\"./tokens.json\"],\n  outDir: \"./src/styles/\",\n  plugins: [\n    css({\n      filename: \"tokens.css\",\n    }),\n  ],\n});\n"
+    }
+  ],
+  "notes": "Zero-config alternative to Style Dictionary for web-focused W3C DTCG token pipelines.",
+  "related": ["design_markdown_check"]
+}

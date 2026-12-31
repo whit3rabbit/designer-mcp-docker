@@ -1,0 +1,35 @@
+{
+  "id": "style-dictionary",
+  "name": "Style Dictionary",
+  "category": "tokens",
+  "summary": "W3C DTCG design token compiler emitting CSS custom properties, Tailwind @theme blocks, JSON, iOS Swift, and Android XML from one source.",
+  "requires": [],
+  "keywords": ["style-dictionary", "dtcg", "tokens", "design-tokens", "css-variables", "multi-platform"],
+  "license": "Apache-2.0",
+  "install": {
+    "cli": [],
+    "npm": ["style-dictionary"],
+    "cdn": [],
+    "steps": [
+      "npm install -D style-dictionary.",
+      "Store semantic tokens in W3C DTCG JSON ($value, $type) alongside DESIGN.md.",
+      "Run style-dictionary build to emit CSS custom properties (plain CSS, Tailwind @theme, or native targets) so styling engines stay swappable."
+    ]
+  },
+  "files": [
+    {
+      "path": "tokens/tokens.json",
+      "role": "Sample W3C DTCG token source",
+      "language": "json",
+      "content": "{\n  \"color\": {\n    \"canvas\": { \"$type\": \"color\", \"$value\": \"#fafafa\" },\n    \"surface\": { \"$type\": \"color\", \"$value\": \"#ffffff\" },\n    \"ink\": { \"$type\": \"color\", \"$value\": \"#141416\" },\n    \"accent\": { \"$type\": \"color\", \"$value\": \"#0d9488\" }\n  },\n  \"dimension\": {\n    \"radius-control\": { \"$type\": \"dimension\", \"$value\": \"6px\" }\n  }\n}\n"
+    },
+    {
+      "path": "sd.config.mjs",
+      "role": "Style Dictionary ESM config emitting CSS custom properties",
+      "language": "js",
+      "content": "export default {\n  source: [\"tokens/**/*.json\"],\n  platforms: {\n    css: {\n      transformGroup: \"css\",\n      buildPath: \"src/styles/\",\n      files: [{ destination: \"tokens.css\", format: \"css/variables\" }],\n    },\n  },\n};\n"
+    }
+  ],
+  "notes": "Recommended when teams share tokens across web and native apps or want to regenerate CSS/Tailwind/vanilla-extract themes from DTCG JSON.",
+  "related": ["design_markdown_check"]
+}

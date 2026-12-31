@@ -9,7 +9,7 @@
  *     --out ./my-admin \
  *     --pm pnpm \
  *     --hosting vercel \
- *     --preset saas-violet
+ *     --preset slate-minimal
  */
 
 import fs from 'node:fs';
@@ -29,7 +29,7 @@ function parseArgs(argv) {
     out: '',
     pm: 'pnpm',
     hosting: 'vercel',
-    preset: 'saas-violet',
+    preset: 'slate-minimal',
     mode: 'demo',
     backend: 'mock',
     allFonts: false,
@@ -596,6 +596,21 @@ ${stackEnvLines}`;
       path.join(out, '.husky', 'pre-commit'),
       `${opts.pm} exec lint-staged\n${opts.pm} run tokens:check\n`,
     );
+  }
+
+  // 8c. Project-level AGENTS.md pinning stack & token rules across sessions
+  const projectAgentsPath = path.join(out, 'AGENTS.md');
+  if (!fs.existsSync(projectAgentsPath)) {
+    const stackId = stack?.id || opts.starter;
+    const projectAgents = `# ${opts.name} — Stack & Token Rules
+
+- **Runtime & Stack:** ${starter.name} (\`${stackId}\`) — do not introduce another frontend framework or styling engine.
+- **Tokens:** Semantic design tokens live in \`design-system/styles.css\` (generated from \`design-system/DESIGN.md\` and \`design-system/theme.json\` via \`tokens:build\`, preset: \`${preset.slug}\`). Never hardcode raw hex colors or ad-hoc pixel radii in components.
+- **Palette:** Use semantic token variables/utilities (\`var(--color-*)\`), not default Tailwind \`indigo\`/\`violet\`/\`purple\` utilities unless explicitly part of the brand.
+- **Single-Engine Law:** Keep one icon pipeline, one chart engine, one table engine, one form engine, and one toast engine. Do not install unrequested UI kits (such as shadcn/ui) alongside an existing component layer.
+- **Chrome & Contrast:** WCAG 2.1 AA contrast enforced (\`tokens:check\`); no pure \`#000000\` backgrounds/body text, no pre-heading eyebrows, decorative chips/badges, or nested card cages.
+`;
+    writeFile(projectAgentsPath, projectAgents);
   }
 
   const stackLabel = stack ? `, stack: ${stack.id}` : '';

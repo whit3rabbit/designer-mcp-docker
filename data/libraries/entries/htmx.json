@@ -1,0 +1,29 @@
+{
+  "id": "htmx",
+  "name": "htmx",
+  "category": "framework",
+  "summary": "HTML-over-the-wire hypermedia attributes (hx-get, hx-post, hx-swap) for server-rendered apps without a client SPA.",
+  "requires": [],
+  "keywords": ["htmx", "hypermedia", "ssr", "html", "mpa", "no-react"],
+  "license": "0BSD",
+  "install": {
+    "cli": [],
+    "npm": ["htmx.org"],
+    "cdn": ["https://cdn.jsdelivr.net/npm/htmx.org@2/dist/htmx.min.js"],
+    "steps": [
+      "Static / server-rendered HTML: include <script src=\"https://cdn.jsdelivr.net/npm/htmx.org@2/dist/htmx.min.js\"></script> (or self-host from npm install htmx.org).",
+      "Return HTML fragments from your server routes and bind triggers with hx-get / hx-post / hx-target / hx-swap.",
+      "Pair with plain CSS or Pico CSS for interactive CRUD apps without client-side state stores."
+    ]
+  },
+  "files": [
+    {
+      "path": "search.html",
+      "role": "Live-filtered HTML search using htmx partial swaps",
+      "language": "html",
+      "content": "<form>\n  <label for=\"q\">Filter records</label>\n  <input\n    id=\"q\"\n    name=\"q\"\n    type=\"search\"\n    hx-get=\"/api/records\"\n    hx-trigger=\"input changed delay:250ms, search\"\n    hx-target=\"#results\"\n  />\n</form>\n<div id=\"results\" aria-live=\"polite\"></div>\n"
+    }
+  ],
+  "notes": "Eliminates JSON-hydration boilerplate when your backend (Go, Python, Rails, Node, PHP) already renders HTML.",
+  "related": []
+}

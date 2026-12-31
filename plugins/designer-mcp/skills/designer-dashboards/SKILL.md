@@ -18,7 +18,7 @@ Read [rules/AGENTS.md](rules/AGENTS.md) before generating any dashboard code. Ac
 | Build dashboard UI primitives: sizing, icons, `chartPresets` + `<ChartWrapper>` + `<LiveChart>`, `<RegionMap>`, TanStack server-mode `<DataGrid>`, `<FilterBar>`, `<KpiCard>`, `<WidgetCard>`, `<EmptyState>`, `<Skeleton>`, forms, Sonner + native Top-Layer/headless overlays | `designer-dashboards:ui` | [ui/SKILL.md](ui/SKILL.md) |
 | Build auth pages (login, register, forgot, reset, 2FA/OTP, verify-email, 401/403), shell variants, RBAC guards, JWT/OAuth/session & backend-aware security | `designer-dashboards:login` | [login/SKILL.md](login/SKILL.md) |
 | Define unified Nav IR, derived page chrome, vertical dashboards, 11 app shells, `data-layer`, `fake-db`/API routes, print invoices, multi-framework layouts, AI slot | `designer-dashboards:pages` | [pages/SKILL.md](pages/SKILL.md) |
-| Verify token parity, Nav IR & modern web lint rules (`lint-nav.mjs`), ESLint (`typescript-eslint` + `jsx-a11y`), WCAG 2.1 AA 18-point spec, RTL logical properties, state/data hygiene, dependency hygiene, and secret safety | `designer-dashboards:audit` | [audit/SKILL.md](audit/SKILL.md) |
+| Verify product fit (every widget answers a user question), token parity, Nav IR & modern web lint rules (`lint-nav.mjs`), ESLint (`typescript-eslint` + `jsx-a11y`), WCAG 2.1 AA 18-point spec, RTL logical properties, state/data hygiene, dependency hygiene, and secret safety | `designer-dashboards:audit` | [audit/SKILL.md](audit/SKILL.md) |
 
 ## MCP Tools & Authority
 
@@ -44,7 +44,7 @@ Sibling skills ship together in the plugin. If one linked here is missing (this 
 
 ## Audit Command
 
-`<designer-dashboards-root>` is the directory holding this `SKILL.md`. The last step of every build is `node <designer-dashboards-root>/scripts/verify-dashboard.mjs <project>`, then the WCAG 2.1 AA, RTL, and security gate in [audit/SKILL.md](audit/SKILL.md).
+`<designer-dashboards-root>` is the directory holding this `SKILL.md`. The last step of every build is `node <designer-dashboards-root>/scripts/verify-dashboard.mjs <project>`, then the product-fit, WCAG 2.1 AA, RTL, and security gate in [audit/SKILL.md](audit/SKILL.md).
 
 ## Security & Auth Baseline
 

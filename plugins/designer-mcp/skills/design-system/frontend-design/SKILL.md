@@ -59,7 +59,8 @@ For calibration, AI-generated design right now clusters around some traits:
 
 All traits are legitimate for some briefs, but they are defaults rather than choices, and they appear regardless of subject. Where the brief pins down a visual direction, follow it exactly — the brief's own words always win, including when it asks for one of these looks. Where it leaves an axis free, don't spend that freedom on one of these defaults. As with a hired human designer, there's often a careful balance between doing what you're good at and taking each project as a chance to experiment and learn.
 
-Work in two passes. First, brainstorm a short design plan based on the client's design brief: create a compact token system with color, type, layout, and principles.
+Work in two passes. First, brainstorm a short design plan based on the client's design brief: create a compact token system with stack, color, type, layout, and principles.
+- Stack: match the runtime and styling layer to the existing repo or artifact (plain HTML + modern CSS for single-file tools and static pages; headless primitives + chosen styling engine for apps — see [../references/styling-and-stack.md](../references/styling-and-stack.md)).
 - Color: describe the core base palette as 4–6 named hex values.
 - Type: the typefaces and their roles.
 - Layout: a layout concept, using one-sentence prose descriptions and ASCII wireframes to ideate and compare. Include alignment guidance; should the content be left aligned, center aligned, justified?
@@ -74,6 +75,18 @@ When writing the code, be careful of structuring your CSS selector specificities
 Spend your boldness in one place. Let one element be the memorable thing, keep everything around it quiet and disciplined, and cut any decoration that does not serve the brief. Build to a quality floor without announcing it: responsive down to mobile, visible keyboard focus, reduced motion respected, visually accessible, harmonious color palettes. Critique your own work as you build, taking screenshots to review if your environment supports it — a picture is worth 1000 tokens. Consider Chanel's advice: before leaving the house, take a look in the mirror and remove one accessory. Human creatives have memory and always try to do something new, so if you have a space to quickly jot down notes about what you've tried, it can help you in future passes.
 
 Fix what the critique names, rebuild, and re-inspect before handing off. Stop when a fresh pass surfaces nothing new.
+
+### Final gate
+
+Before handoff, run two checklists and report the result. The detector checklist is in [../references/anti-ai-slop.md](../references/anti-ai-slop.md), and the pre-ship checklist is in [../references/decorative-clutter.md](../references/decorative-clutter.md). For each miss, say whether you fixed it or kept it, and why. On a Tailwind v4 stack, also run the [designer-tailwindcss](../../designer-tailwindcss/SKILL.md) linter on the changed files and fix its errors.
+
+The gate has three outcomes:
+
+- **Pass:** no misses.
+- **Revise:** misses you can fix. Fix them and run the gate again.
+- **Exception:** a check conflicts with the locked design system, the brief, or accessibility. Keep the higher priority and name the tradeoff.
+
+An anti-slop rule is the lowest priority of the three. It never overrides a locked reference, a user requirement, or an accessibility need.
 
 ## More on writing in design
 

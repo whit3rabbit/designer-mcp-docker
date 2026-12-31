@@ -207,7 +207,102 @@ function lintCode(target) {
           file: rel,
           line,
           rule: "arbitrary-hex-color",
-          message: `Arbitrary hex color (${hexHits.join(", ")}) — consider @theme tokens or palette utilities`,
+          message: `Arbitrary hex color (${hexHits.join(", ")}) — replace with semantic @theme tokens`,
+        });
+      }
+
+      // Arbitrary font sizes (missing type scale)
+      const fontSizeHits = tokens.filter((t) => /^(?:[a-z0-9-]+:)*text-\[\d+(?:\.\d+)?(?:px|rem|em)\]$/.test(t));
+      if (fontSizeHits.length > 0) {
+        findings.push({
+          level: "warning",
+          file: rel,
+          line,
+          rule: "arbitrary-font-size",
+          message: `Arbitrary font size (${fontSizeHits.join(", ")}) — define a type-scale token in @theme instead`,
+        });
+      }
+
+      // Default indigo/violet/purple palette leakage
+      const indigoHits = tokens.filter((t) =>
+        /^(?:[a-z0-9-]+:)*(?:bg|text|border|ring|from|via|to|fill|stroke|outline)-(?:indigo|violet|purple)-\d{2,3}(?:\/\d+)?$/.test(t)
+      );
+      if (indigoHits.length > 0) {
+        findings.push({
+          level: "warning",
+          file: rel,
+          line,
+          rule: "default-indigo-palette",
+          message: `Default Tailwind indigo/violet/purple utility (${indigoHits.join(", ")}) — use semantic @theme tokens (and --color-*: initial) unless the brand explicitly owns these hues`,
+        });
+      }
+
+      // Generated-UI tells. A design system can legitimately call for each effect,
+      // so these stay warnings and name the condition that earns the effect.
+      // A backdrop blur on a full-cover overlay (inset-0) is a scrim, not a glass panel.
+      const isOverlay = tokens.includes("inset-0");
+      const glassHits = isOverlay
+        ? []
+        : tokens.filter((t) => /^(?:[a-z0-9-]+:)*backdrop-blur(?:-(?:xs|sm|md|lg|xl|2xl|3xl))?$/.test(t));
+      if (glassHits.length > 0) {
+        findings.push({
+          level: "warning",
+          file: rel,
+          line,
+          rule: "glass-panel",
+          message: `Backdrop blur (${glassHits.join(", ")}) reads as a generated glass panel — use a solid surface with a 1px border unless the design system calls for glass`,
+        });
+      }
+
+      // Decorative gradients and gradient text
+      const gradientHits = tokens.filter((t) => /^(?:[a-z0-9-]+:)*(?:bg-(?:gradient|linear|radial|conic)(?:-|$)|bg-clip-text$)/.test(t));
+      if (gradientHits.length > 0) {
+        findings.push({
+          level: "warning",
+          file: rel,
+          line,
+          rule: "decorative-gradient",
+          message: `Decorative gradient or gradient text (${gradientHits.join(", ")}) — use a solid token fill unless the brand system calls for a gradient`,
+        });
+      }
+
+      // Hover transforms: scale, translate, or rotate on hover. Press feedback
+      // (active:scale-*) is user-triggered and is not flagged.
+      const hoverTransformHits = tokens.filter((t) => /^(?:[a-z0-9-]+:)*(?:group-|peer-)?hover:-?(?:scale|translate|rotate)-\S+$/.test(t));
+      if (hoverTransformHits.length > 0) {
+        findings.push({
+          level: "warning",
+          file: rel,
+          line,
+          rule: "hover-transform",
+          message: `Hover transform (${hoverTransformHits.join(", ")}) is the generic default and reads as generated — change background, border, or shadow instead`,
+        });
+      }
+
+      // Colored shadows (glow): a default palette color (shadow-sky-500/50) or
+      // any shadow token with an opacity modifier (shadow-primary/40).
+      // Black and white shadows stay allowed.
+      const glowHits = tokens.filter((t) =>
+        /^(?:[a-z0-9-]+:)*shadow-(?:(?:slate|gray|zinc|neutral|stone|red|orange|amber|yellow|lime|green|emerald|teal|cyan|sky|blue|indigo|violet|purple|fuchsia|pink|rose)-\d{2,3}(?:\/\d{1,3})?|(?!black(?:\/|$)|white(?:\/|$))[a-z][\w-]*\/\d{1,3})$/.test(t)
+      );
+      if (glowHits.length > 0) {
+        findings.push({
+          level: "warning",
+          file: rel,
+          line,
+          rule: "colored-glow",
+          message: `Colored shadow (${glowHits.join(", ")}) reads as a glow — use a neutral shadow-* token unless the design system defines the glow`,
+        });
+      }
+
+      // Long utility-class soup on a single attribute
+      if (tokens.length >= 18) {
+        findings.push({
+          level: "warning",
+          file: rel,
+          line,
+          rule: "utility-soup",
+          message: `Long utility chain (${tokens.length} classes) — extract into a component or @utility / @layer components class`,
         });
       }
 

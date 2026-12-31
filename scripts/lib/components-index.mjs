@@ -130,6 +130,11 @@ const UIKIT_STACK = {
   panda: { stack: "CSS", styling: "Build-time CSS-in-JS" },
   "vanilla-extract": { stack: "CSS", styling: "Zero-runtime TS CSS" },
   stylex: { stack: "CSS", styling: "Atomic JS CSS" },
+  "react-aria": { stack: "React", styling: "Headless" },
+  webawesome: { stack: "Web Components (HTML)", styling: "CSS Custom Properties" },
+  "reka-ui": { stack: "Vue", styling: "Headless" },
+  "bits-ui": { stack: "Svelte", styling: "Headless" },
+  picocss: { stack: "HTML + CSS", styling: "Classless / Semantic CSS" },
   reactbits: { stack: "React", styling: "Pointer (llms.txt)" },
   aceternity: { stack: "React", styling: "Pointer (llms.txt)" },
   twentyfirst: { stack: "React", styling: "Pointer (llms.txt)" },
@@ -533,7 +538,7 @@ export function buildUnifiedComponentsHub({
       short: kitRow.name,
       stack: meta.stack,
       styling: meta.styling,
-      previewable: kitItems.some((i) => i.previewable),
+      previewable: kitItems.some((i) => i.previewable || Boolean(frontend?.kitPreviewPath?.(kitRow.kit, i.slug))),
       href: `/uikits/${encodeURIComponent(kitRow.kit)}`,
       count: kitItems.length,
       kind: kitRow.kind,
@@ -578,7 +583,7 @@ export function buildUnifiedComponentsHub({
     .filter((c) => c.implementations.length >= 2)
     .map((c) => {
       // Order implementations: live previews first, then major libraries
-      const libOrder = ["shadcn", "reui", "heroui", "mantine", "daisyui", "hyperui", "baseui", "uikit:chakra", "uikit:mui", "uikit:antd", "uikit:primereact", "uikit:ark", "uikit:coss", "uikit:magicui", "gradientdeck"];
+      const libOrder = ["shadcn", "reui", "heroui", "mantine", "daisyui", "hyperui", "baseui", "uikit:webawesome", "uikit:react-aria", "uikit:reka-ui", "uikit:bits-ui", "uikit:picocss", "uikit:chakra", "uikit:mui", "uikit:antd", "uikit:primereact", "uikit:ark", "uikit:coss", "uikit:magicui", "gradientdeck"];
       c.implementations.sort((a, b) => {
         if (a.previewable !== b.previewable) return a.previewable ? -1 : 1;
         const ia = libOrder.indexOf(a.lib);

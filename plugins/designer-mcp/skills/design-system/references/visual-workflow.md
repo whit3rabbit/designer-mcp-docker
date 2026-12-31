@@ -94,12 +94,15 @@ After implementation, run a visual QA pass for substantial UI/design work:
 Source truth: [reference lock / selected mockup / screenshot / Figma / URL capture]
 Implementation evidence: [local screenshot, deployed URL screenshot, or captured app state]
 Viewport/state: [desktop/mobile, route, theme, interaction state]
+Slop gate: [anti-ai-slop.md detector checklist + decorative-clutter.md pre-ship checklist: misses found, fixed, or kept with a reason]
 Final result: [passed / blocked]
 ```
 
 Check typography, spacing/layout, colors/tokens, imagery/assets, relevant component
 states, and product copy. Use the relevant craft references during QA when judging
 typography, color, motion, icons, accessibility, images, copy, and generic-design drift.
+
+Then run the detector checklist in [anti-ai-slop.md](anti-ai-slop.md) and the pre-ship checklist in [decorative-clutter.md](decorative-clutter.md), and record the misses under `Slop gate`. A check that conflicts with the reference lock or with accessibility is an exception. Keep the higher priority and note the tradeoff.
 
 ### What to Capture
 
@@ -111,11 +114,15 @@ screenshots directly:
 - **Desktop, below the fold** — scroll down and capture at least one further section.
   A page that only looks right on screen one is not verified.
 - **Mobile, `390x844`** — the standard iPhone viewport.
+- **Empty, loading, and error states**: each working view with no data, while data loads, and after a failed request.
+- **Real-length content**: a long name, a zero, a four-digit count, and a translated label in place of short placeholder strings.
 
 Inspect for:
 
 - Single-line desktop navigation, and clean separation once a fixed header is scrolled.
 - No text or visual collisions.
+- Stable box sizes across loading, empty, and error states. Nothing moves when data arrives.
+- No invented filler. Every metric, chart, and badge answers a user question.
 - The visual ambition and body-type hierarchy sustained all the way to the footer —
   not collapsing into generic three-column card rows on screen two.
 - **Zero horizontal overflow** and no clipped display words, on desktop and mobile.

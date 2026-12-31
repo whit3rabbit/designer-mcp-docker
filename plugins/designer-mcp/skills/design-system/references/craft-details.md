@@ -2,6 +2,8 @@
 
 Implementation details that separate polished products from rough ones. Most AI models miss these.
 
+Snippets lead with standard HTML, CSS, and DOM APIs; React/JSX notes apply only when the project already uses React.
+
 ## Contents
 
 - [1. Focus States](#1-focus-states)
@@ -133,12 +135,12 @@ Forms are where users struggle most. These details reduce friction.
 
 ### Never Block Paste
 
-```jsx
-/* ❌ NEVER — accessibility violation, user hostile */
-<input onPaste={(e) => e.preventDefault()} />
+```html
+<!-- ❌ NEVER — blocking paste via listener is user-hostile and breaks accessibility -->
+<input type="text" onpaste="return false">
 
-/* ✅ Let users paste */
-<input />
+<!-- ✅ Let users paste -->
+<input type="text">
 ```
 
 ### Disable Spellcheck Where Appropriate
@@ -191,15 +193,12 @@ Forms are where users struggle most. These details reduce friction.
 
 ### Submit Button States
 
-```jsx
-/* ✅ Button enabled until request starts, then shows spinner */
-<button 
-  type="submit" 
-  disabled={isSubmitting}
->
-  {isSubmitting ? <Spinner /> : 'Save Changes'}
-</button>
+```html
+<!-- ✅ Button stays enabled until submit starts, then marks busy/disabled -->
+<button type="submit" aria-busy="false">Save changes</button>
 ```
+
+In JS/framework code, set `disabled = true` and `aria-busy="true"` while the request is in flight, and restore on completion.
 
 ### Error Handling
 
@@ -310,9 +309,11 @@ button, a {
 - Single primary input per page maximum
 - Must be justified — not "just because"
 
-```jsx
-/* ✅ Desktop-only autofocus */
-<input autoFocus={!isMobile} />
+```js
+/* ✅ Desktop-only autofocus (or autoFocus={!isMobile} in JSX) */
+if (window.matchMedia('(pointer: fine)').matches) {
+  primaryInput.focus();
+}
 ```
 
 ---
@@ -393,7 +394,7 @@ const handleSubmit = () => {
   <!-- Preload critical fonts -->
   <link 
     rel="preload" 
-    href="/fonts/inter.woff2" 
+    href="/fonts/brand-sans.woff2" 
     as="font" 
     type="font/woff2" 
     crossorigin
@@ -483,37 +484,36 @@ URL should reflect app state. Users expect to bookmark, share, and use back butt
 
 ### URL Reflects State
 
-```jsx
-/* ✅ Filters, tabs, pagination in URL */
-// /products?category=shoes&sort=price&page=2
-
-/* Use nuqs or similar for easy URL state sync */
-import { useQueryState } from 'nuqs';
-const [category, setCategory] = useQueryState('category');
+```js
+/* ✅ Filters, tabs, pagination in URL: /products?category=shoes&sort=price&page=2 */
+const params = new URLSearchParams(window.location.search);
+params.set('category', category);
+history.replaceState(null, '', `?${params.toString()}`);
+/* In React/Next.js apps, `nuqs` (`useQueryState`) wraps this pattern. */
 ```
 
 ### Links Support Browser Features
 
-```jsx
-/* ❌ onClick navigation — breaks Cmd+click, middle-click */
-<div onClick={() => navigate('/page')}>Go</div>
+```html
+<!-- ❌ onClick navigation — breaks Cmd+click, middle-click -->
+<div onclick="location.href='/page'">Go</div>
 
-/* ✅ Proper link — all browser features work */
-<Link href="/page">Go</Link>
+<!-- ✅ Proper link — all browser features work (use framework <Link> inside SPA routers) -->
+<a href="/page">Go</a>
 ```
 
 ### Destructive Actions Need Confirmation
 
-```jsx
-/* ❌ Immediate destructive action */
-<button onClick={deleteAccount}>Delete Account</button>
-
-/* ✅ With confirmation */
-<button onClick={() => setShowConfirmModal(true)}>Delete Account</button>
-
-/* Or with undo window */
-<button onClick={deleteWithUndo}>Delete Account</button>
-// Toast: "Account deleted. Undo (10s)"
+```html
+<!-- ✅ Native <dialog> confirmation (or offer an undo toast window) -->
+<button type="button" onclick="confirmDelete.showModal()">Delete account</button>
+<dialog id="confirmDelete">
+  <p>Delete this account permanently?</p>
+  <form method="dialog">
+    <button value="cancel">Cancel</button>
+    <button value="confirm">Delete account</button>
+  </form>
+</dialog>
 ```
 
 ---

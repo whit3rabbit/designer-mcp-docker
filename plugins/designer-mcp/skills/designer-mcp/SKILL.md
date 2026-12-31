@@ -34,7 +34,7 @@ Icons, fonts, and charts have no list tool. The user picks them in the gallery a
 
 ## Component libraries
 
-Use the library the project already depends on.
+Use the library the project already depends on. For greenfield work, match the stack to the artifact instead of defaulting unexamined to React + Tailwind + shadcn: plain HTML + modern CSS (`openprops`, `picocss`) or Web Components (`webawesome`) for tools and static pages; headless primitives (`baseui`, `react-aria`, `ark`, `reka-ui` for Vue, `bits-ui` for Svelte, `ui-sdk`) + CSS Modules, `vanilla-extract`, `panda`, `stylex`, `unocss`, or token-locked Tailwind v4 for apps; or a full suite (`mantine`, `chakra`, `mui`, `antd`, `heroui`, `daisyui`) when requested — see [styling-and-stack.md](../design-system/references/styling-and-stack.md).
 
 | Project uses | `kit` | Start with |
 |---|---|---|
@@ -43,6 +43,7 @@ Use the library the project already depends on.
 | Mantine (`@mantine/core`) | `mantine` | `design_kit_search`, then `design_kit_code` for the full TSX and CSS module |
 | daisyUI 5 (plain HTML classes) | `daisyui` | `design_kit_search`, then `design_kit_code` for classes and example HTML |
 | Base UI (`@base-ui/react`, headless) | `baseui` | `design_kit_docs` for a component, `design_kit_docs` (`kind: "guide"`) for the handbook |
+| React Aria, Web Awesome, Reka UI (Vue), Bits UI (Svelte), Pico CSS | `react-aria`, `webawesome`, `reka-ui`, `bits-ui`, `picocss` | `design_kit_search`, then `design_kit_docs` / `design_kit_code` |
 | shadcn/ui, HyperUI (Tailwind) | `shadcn`, `hyperui` | `design_kit_search`, then `design_kit_code` |
 | Chakra, MUI, Ant Design, PrimeReact, Magic UI, and 11 more kits | id from `design_kit_list` | `design_kit_search`, then `design_kit_docs` for usage and `design_kit_code` for code |
 

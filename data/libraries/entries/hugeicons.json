@@ -1,0 +1,29 @@
+{
+  "id": "hugeicons",
+  "name": "Hugeicons",
+  "category": "icons",
+  "summary": "Modern 1.5px-stroke rounded icon set (@hugeicons/react + @hugeicons/core-free-icons) with clean editorial geometry.",
+  "requires": ["react"],
+  "keywords": ["hugeicons", "@hugeicons/react", "@hugeicons/core-free-icons", "icons", "svg"],
+  "license": "MIT",
+  "install": {
+    "cli": [],
+    "npm": ["@hugeicons/react", "@hugeicons/core-free-icons"],
+    "cdn": [],
+    "steps": [
+      "npm install @hugeicons/react @hugeicons/core-free-icons.",
+      "Render with <HugeiconsIcon icon={ArrowRight01Icon} size={20} strokeWidth={1.5} />.",
+      "Browse and copy raw SVG or JSX offline in /components/icons, or resolve with design_resolve (designer:icon:hugeicons:<name>)."
+    ]
+  },
+  "files": [
+    {
+      "path": "src/components/HugeiconExample.tsx",
+      "role": "Hugeicons React component usage",
+      "language": "tsx",
+      "content": "import { HugeiconsIcon } from \"@hugeicons/react\";\nimport { ArrowRight01Icon } from \"@hugeicons/core-free-icons\";\n\nexport function GoButton() {\n  return (\n    <button type=\"button\">\n      Continue <HugeiconsIcon icon={ArrowRight01Icon} size={18} strokeWidth={1.5} aria-hidden=\"true\" />\n    </button>\n  );\n}\n"
+    }
+  ],
+  "notes": "Provides a softer, slightly wider-proportioned look than Lucide; raw SVGs also work framework-free via /components/icons.",
+  "related": ["design_resolve"]
+}

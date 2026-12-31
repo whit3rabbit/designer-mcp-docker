@@ -46,7 +46,7 @@ node scripts/scaffold-starter.mjs \
   --out ./my-saas-admin \
   --pm pnpm \
   --hosting vercel \
-  --preset saas-violet
+  --preset teal-precision
 ```
 
 ---

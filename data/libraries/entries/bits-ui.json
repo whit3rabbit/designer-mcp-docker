@@ -1,0 +1,29 @@
+{
+  "id": "bits-ui",
+  "name": "Bits UI",
+  "category": "primitives",
+  "summary": "Headless, accessible UI component primitives built natively for Svelte 5 runes and snippets.",
+  "requires": [],
+  "keywords": ["bits-ui", "svelte", "svelte5", "headless", "primitives", "a11y", "dialog", "select"],
+  "license": "MIT",
+  "install": {
+    "cli": [],
+    "npm": ["bits-ui"],
+    "cdn": [],
+    "steps": [
+      "npm install bits-ui in a Svelte 5 project.",
+      "Style components via standard Svelte scoped <style> blocks, CSS custom properties, or utility classes.",
+      "Read component APIs offline with design_kit_docs (kit: \"bits-ui\")."
+    ]
+  },
+  "files": [
+    {
+      "path": "src/lib/ConfirmDialog.svelte",
+      "role": "Svelte 5 component using Bits UI Dialog primitives and scoped CSS",
+      "language": "svelte",
+      "content": "<script lang=\"ts\">\n  import { Dialog } from \"bits-ui\";\n</script>\n\n<Dialog.Root>\n  <Dialog.Trigger class=\"btn\">Open</Dialog.Trigger>\n  <Dialog.Portal>\n    <Dialog.Overlay class=\"overlay\" />\n    <Dialog.Content class=\"panel\">\n      <Dialog.Title>Confirm</Dialog.Title>\n      <Dialog.Description>Accessible Svelte 5 primitive without forced styling.</Dialog.Description>\n      <Dialog.Close class=\"btn\">Close</Dialog.Close>\n    </Dialog.Content>\n  </Dialog.Portal>\n</Dialog.Root>\n\n<style>\n  :global(.overlay) { position: fixed; inset: 0; background: rgb(0 0 0 / 0.45); }\n  :global(.panel) { position: fixed; inset: 50% auto auto 50%; transform: translate(-50%, -50%); background: var(--color-surface); padding: 1.5rem; border-radius: var(--radius-control); }\n</style>\n"
+    }
+  ],
+  "notes": "First-class Svelte 5 alternative to React + Radix/shadcn.",
+  "related": ["design_kit_docs", "design_kit_search"]
+}

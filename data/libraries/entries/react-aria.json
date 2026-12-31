@@ -1,0 +1,29 @@
+{
+  "id": "react-aria",
+  "name": "React Aria Components",
+  "category": "primitives",
+  "summary": "Adobe's unstyled accessible React primitives (DatePicker, ComboBox, Table, Dialog, GridList) with full keyboard, pointer, and i18n support.",
+  "requires": ["react"],
+  "keywords": ["react-aria", "react-aria-components", "adobe", "a11y", "headless", "datepicker", "combobox", "table"],
+  "license": "Apache-2.0",
+  "install": {
+    "cli": [],
+    "npm": ["react-aria-components"],
+    "cdn": [],
+    "steps": [
+      "npm install react-aria-components.",
+      "Style components with plain CSS, CSS Modules, or vanilla-extract using built-in data-* attributes ([data-hovered], [data-focus-visible], [data-pressed]).",
+      "Look up component docs offline with design_kit_docs (kit: \"react-aria\")."
+    ]
+  },
+  "files": [
+    {
+      "path": "src/components/ConfirmModal.tsx",
+      "role": "React Aria DialogTrigger and Modal styled with plain CSS classes",
+      "language": "tsx",
+      "content": "import { Button, Dialog, Heading, Modal, ModalOverlay, DialogTrigger } from \"react-aria-components\";\n\nexport function ConfirmModal() {\n  return (\n    <DialogTrigger>\n      <Button className=\"ra-button\">Delete item</Button>\n      <ModalOverlay className=\"ra-overlay\">\n        <Modal className=\"ra-modal\">\n          <Dialog className=\"ra-dialog\">\n            {({ close }) => (\n              <>\n                <Heading slot=\"title\">Delete item</Heading>\n                <p>This action cannot be undone.</p>\n                <Button className=\"ra-button\" onPress={close}>Cancel</Button>\n              </>\n            )}\n          </Dialog>\n        </Modal>\n      </ModalOverlay>\n    </DialogTrigger>\n  );\n}\n"
+    }
+  ],
+  "notes": "Ideal when an app needs complex accessible widgets (DatePicker, ComboBox, RangeCalendar, Tree) with zero imposed visual styling.",
+  "related": ["design_kit_docs", "design_kit_search"]
+}

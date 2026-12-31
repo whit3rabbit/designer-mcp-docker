@@ -1,0 +1,29 @@
+{
+  "id": "ark",
+  "name": "Ark UI",
+  "category": "primitives",
+  "summary": "Headless UI primitives built on Zag.js state machines across React, Vue, Svelte, and Solid.",
+  "requires": [],
+  "keywords": ["ark", "ark-ui", "@ark-ui/react", "@ark-ui/vue", "@ark-ui/svelte", "zag", "headless", "state-machine", "a11y"],
+  "license": "MIT",
+  "install": {
+    "cli": [],
+    "npm": ["@ark-ui/react"],
+    "cdn": [],
+    "steps": [
+      "Install the package for your framework: npm install @ark-ui/react (or @ark-ui/vue, @ark-ui/svelte, @ark-ui/solid).",
+      "Style parts with CSS Modules, vanilla-extract, Panda CSS, or CSS custom properties using data-scope / data-part / data-state attributes.",
+      "Read component APIs offline with design_kit_docs (kit: \"ark\")."
+    ]
+  },
+  "files": [
+    {
+      "path": "src/components/Tabs.tsx",
+      "role": "Ark UI Tabs primitive with semantic CSS styling",
+      "language": "tsx",
+      "content": "import { Tabs } from \"@ark-ui/react/tabs\";\n\nexport function SettingsTabs() {\n  return (\n    <Tabs.Root defaultValue=\"general\" className=\"tabs-root\">\n      <Tabs.List className=\"tabs-list\">\n        <Tabs.Trigger value=\"general\" className=\"tabs-trigger\">General</Tabs.Trigger>\n        <Tabs.Trigger value=\"security\" className=\"tabs-trigger\">Security</Tabs.Trigger>\n      </Tabs.List>\n      <Tabs.Content value=\"general\" className=\"tabs-panel\">General settings</Tabs.Content>\n      <Tabs.Content value=\"security\" className=\"tabs-panel\">Security settings</Tabs.Content>\n    </Tabs.Root>\n  );\n}\n"
+    }
+  ],
+  "notes": "Ark UI runs the same Zag.js state machines across React, Vue, Svelte, and Solid, making it strong for multi-framework design systems.",
+  "related": ["design_kit_docs", "design_kit_search"]
+}

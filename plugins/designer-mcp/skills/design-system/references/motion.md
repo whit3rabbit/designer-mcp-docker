@@ -343,13 +343,14 @@ Always provide a `prefers-reduced-motion` variant.
 
 ## 7. Libraries and Tools
 
-### For Web/SaaS (React/Next)
+### For Web/SaaS
 
 | Library | Best For | Notes |
-|---------|----------|-------|
-| **CSS transitions** | Micro feedback, simple states | Best performance, no dependencies |
-| **Motion / Framer Motion** | Layout animations, springs, variants | Go-to for React projects |
-| **Web Animations API** | Native, no dependencies | When minimalism is priority |
+|---|---|---|
+| **CSS transitions / View Transitions / Scroll-Driven Animations** | Micro feedback, page transitions, scroll reveals | Zero-JS baseline, best performance |
+| **Anime.js** | Multi-element timelines, SVG paths, vanilla/Vue/Svelte UIs | Lightweight MIT JS engine (`design_library` `animejs`), no React required |
+| **Motion / Framer Motion** | React layout animations, springs, variants | Go-to when the app already uses React |
+| **Web Animations API** | Native programmatic sequences | Zero dependencies |
 
 ### For Complex Scenarios
 

@@ -53,7 +53,7 @@ src/
 | 3. Build UI & data layer | `designer-dashboards:ui` | Icon registry, Button grammar, KPI cards, ApexCharts wrapper + presets, TanStack server DataGrid, 12 form primitives, Sonner + Top-Layer/headless overlays |
 | 4. Wire auth & RBAC | `designer-dashboards:login` | 7-page auth suite, shell variants, `(guest-only)` / `(private)` guards, unified `authority` RBAC, backend adapter |
 | 5. Compose pages & nav | `designer-dashboards:pages` | Unified `navigation.config.ts`, vertical dashboards, 11 app shells, print invoice, AI assistant side-panel |
-| 6. Verify & ship | `designer-dashboards:audit` | Token parity pass, WCAG 2.1 AA checklist, RTL logical-properties check, dep & secret audit |
+| 6. Verify & ship | `designer-dashboards:audit` | Product-fit and slop gate, token parity pass, WCAG 2.1 AA checklist, RTL logical-properties check, dep & secret audit |
 
 ---
 

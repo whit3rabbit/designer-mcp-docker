@@ -1,0 +1,29 @@
+{
+  "id": "panda",
+  "name": "Panda CSS",
+  "category": "css",
+  "summary": "Build-time, type-safe CSS-in-JS with semanticTokens, cva/sva recipes, and static CSS extraction.",
+  "requires": [],
+  "keywords": ["panda", "panda-css", "@pandacss/dev", "zero-runtime", "semanticTokens", "cva", "recipes"],
+  "license": "MIT",
+  "install": {
+    "cli": ["npx panda init --postcss"],
+    "npm": ["@pandacss/dev"],
+    "cdn": [],
+    "steps": [
+      "npm install -D @pandacss/dev && npx panda init --postcss.",
+      "Add the generated styled-system entry to your CSS and configure theme.semanticTokens in panda.config.ts.",
+      "Pair with Base UI or Ark UI primitives and read docs via design_kit_docs (kit: \"panda\")."
+    ]
+  },
+  "files": [
+    {
+      "path": "panda.config.ts",
+      "role": "Panda CSS config mapping semantic color and radius tokens",
+      "language": "ts",
+      "content": "import { defineConfig } from \"@pandacss/dev\";\n\nexport default defineConfig({\n  preflight: true,\n  include: [\"./src/**/*.{ts,tsx}\"],\n  theme: {\n    extend: {\n      semanticTokens: {\n        colors: {\n          canvas: { value: { base: \"#fafafa\", _dark: \"#0f1216\" } },\n          surface: { value: { base: \"#ffffff\", _dark: \"#161a20\" } },\n          ink: { value: { base: \"#141416\", _dark: \"#f4f5f7\" } },\n          accent: { value: { base: \"#0d9488\", _dark: \"#2dd4bf\" } },\n        },\n      },\n    },\n  },\n  outdir: \"styled-system\",\n});\n"
+    }
+  ],
+  "notes": "Generates static CSS at build time with type-checked token utilities and recipes.",
+  "related": ["design_kit_docs", "design_kit_search"]
+}

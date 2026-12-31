@@ -1,0 +1,29 @@
+{
+  "id": "unocss",
+  "name": "UnoCSS",
+  "category": "css",
+  "summary": "Instant on-demand atomic CSS engine supporting presetWind4 (Tailwind-v4-compatible) and custom theme tokens.",
+  "requires": [],
+  "keywords": ["unocss", "preset-wind4", "atomic", "css", "vite", "shortcuts"],
+  "license": "MIT",
+  "install": {
+    "cli": [],
+    "npm": ["unocss", "@unocss/preset-wind4"],
+    "cdn": [],
+    "steps": [
+      "npm install -D unocss @unocss/preset-wind4.",
+      "Register UnoCSS() in vite.config.ts and import \"virtual:uno.css\" in your app entry.",
+      "Map semantic color tokens in uno.config.ts and inspect docs via design_kit_docs (kit: \"unocss\")."
+    ]
+  },
+  "files": [
+    {
+      "path": "uno.config.ts",
+      "role": "UnoCSS config with presetWind4 and semantic CSS-variable colors",
+      "language": "ts",
+      "content": "import { defineConfig, presetWind4 } from \"unocss\";\n\nexport default defineConfig({\n  presets: [presetWind4()],\n  theme: {\n    colors: {\n      surface: \"var(--color-surface)\",\n      ink: \"var(--color-ink)\",\n      accent: \"var(--color-accent)\",\n    },\n  },\n});\n"
+    }
+  ],
+  "notes": "Works across Vite, Astro, Vue, Svelte, and React with zero unused utility overhead.",
+  "related": ["design_kit_docs", "design_kit_search"]
+}

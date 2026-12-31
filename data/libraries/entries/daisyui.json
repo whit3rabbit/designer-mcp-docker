@@ -1,0 +1,29 @@
+{
+  "id": "daisyui",
+  "name": "daisyUI 5",
+  "category": "components",
+  "summary": "Semantic component classes (.btn, .card, .modal, .tabs) for Tailwind CSS v4 with custom OKLCH @plugin themes.",
+  "requires": ["tailwind"],
+  "keywords": ["daisyui", "daisyui5", "semantic-classes", "themes", "tailwind", "html"],
+  "license": "MIT",
+  "install": {
+    "cli": [],
+    "npm": ["daisyui"],
+    "cdn": [],
+    "steps": [
+      "npm install -D daisyui.",
+      "Add @plugin \"daisyui\"; below @import \"tailwindcss\"; in your CSS entry.",
+      "Define a custom @plugin \"daisyui/theme\" block mapped to your DESIGN.md OKLCH palette, and inspect classes with design_kit_search (kit: \"daisyui\")."
+    ]
+  },
+  "files": [
+    {
+      "path": "src/app.css",
+      "role": "Tailwind v4 entry registering daisyUI 5 with a custom brand theme",
+      "language": "css",
+      "content": "@import \"tailwindcss\";\n@plugin \"daisyui\";\n\n@plugin \"daisyui/theme\" {\n  name: \"brand\";\n  default: true;\n  --color-base-100: oklch(0.99 0 0);\n  --color-base-content: oklch(0.2 0.01 250);\n  --color-primary: oklch(0.54 0.16 196);\n  --radius-field: 0.375rem;\n}\n"
+    }
+  ],
+  "notes": "Works in plain HTML, Astro, Vue, Svelte, or React without React component lock-in.",
+  "related": ["design_kit_search", "design_kit_code"]
+}

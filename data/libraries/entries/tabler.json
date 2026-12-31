@@ -1,0 +1,29 @@
+{
+  "id": "tabler",
+  "name": "Tabler Icons",
+  "category": "icons",
+  "summary": "Crisp 24px pixel-perfect MIT icon pack with outline and filled variants for React, Vue, Svelte, and plain SVG.",
+  "requires": [],
+  "keywords": ["tabler", "@tabler/icons-react", "@tabler/icons", "icons", "svg"],
+  "license": "MIT",
+  "install": {
+    "cli": [],
+    "npm": ["@tabler/icons-react"],
+    "cdn": [],
+    "steps": [
+      "React: npm install @tabler/icons-react (or @tabler/icons-svelte / @tabler/icons-vue / raw SVG from @tabler/icons).",
+      "Import named icons individually: import { IconArrowRight } from \"@tabler/icons-react\".",
+      "Resolve gallery picks with design_resolve (designer:icon:tabler:<name>)."
+    ]
+  },
+  "files": [
+    {
+      "path": "src/components/TablerExample.tsx",
+      "role": "Tabler icon usage with stroke width control",
+      "language": "tsx",
+      "content": "import { IconArrowRight } from \"@tabler/icons-react\";\n\nexport function NextButton() {\n  return (\n    <button type=\"button\">\n      Next <IconArrowRight size={18} stroke={1.75} aria-hidden=\"true\" />\n    </button>\n  );\n}\n"
+    }
+  ],
+  "notes": "Over 5,000 MIT icons baked offline in the gallery's /components/icons browser.",
+  "related": ["design_resolve"]
+}

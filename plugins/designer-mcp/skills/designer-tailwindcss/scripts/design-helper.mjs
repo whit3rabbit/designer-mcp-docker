@@ -61,9 +61,9 @@ const PATTERNS = {
     notes: "v4 inset-ring-* renders crisp inner hairlines without shifting layout.",
   },
   glass: {
-    description: "Frosted glass panel using backdrop blur and translucent surface",
+    description: "Frosted glass panel (opt-in): backdrop blur over a translucent surface",
     classes: "rounded-2xl border border-white/20 bg-white/70 p-6 shadow-lg backdrop-blur-md dark:border-white/10 dark:bg-gray-950/70",
-    notes: "Pair bg-*/70 with backdrop-blur-md and a subtle 1px translucent border.",
+    notes: "Use only when the locked design system calls for glass. The default surface is a solid panel with a 1px border (see card). Pair bg-*/70 with backdrop-blur-md and a subtle 1px translucent border. lint.mjs flags backdrop-blur as a glass-panel warning.",
   },
   modal: {
     description: "Centered dialog overlay and surface",
@@ -71,9 +71,9 @@ const PATTERNS = {
     notes: "Dialog panel inside: w-full max-w-lg rounded-2xl border border-gray-200 bg-white p-6 shadow-xl dark:border-white/10 dark:bg-gray-900",
   },
   "dashboard-grid": {
-    description: "Responsive 12-column bento / KPI dashboard grid",
+    description: "Responsive 12-column grid for a monitoring page (KPI row, chart, table)",
     classes: "grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-12",
-    notes: "Use lg:col-span-3 for KPI cards, lg:col-span-8 + lg:col-span-4 for primary chart + sidebar feed.",
+    notes: "The grid is a utility, not a default page layout. Start from the page's job: a task page (queue, list, editor, settings) leads with its table, canvas, or form. Add KPI cards (lg:col-span-3) only where a decision depends on the number, and the chart + feed split (lg:col-span-8 + lg:col-span-4) only when both answer a user question.",
   },
 };
 
@@ -151,7 +151,7 @@ function cmdTokens(catalog) {
       console.log(`- ${p.title} (${p.path}): ${p.description}`);
     }
   }
-  console.log(`\nTip: In Tailwind v4, customize tokens in CSS with @theme { --color-brand: oklch(...); --font-sans: ...; }`);
+  console.log(`\nTip: In Tailwind v4, reset defaults and map semantic roles:\n  @theme { --color-*: initial; --radius-control: 6px; --font-sans: ...; }\n  @theme inline { --color-surface: var(--surface); --color-accent: var(--accent); }`);
 }
 
 function cmdPatterns(name) {

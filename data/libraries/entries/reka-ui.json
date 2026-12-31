@@ -1,0 +1,29 @@
+{
+  "id": "reka-ui",
+  "name": "Reka UI",
+  "category": "primitives",
+  "summary": "Unstyled, accessible UI primitive library for Vue 3 (successor to Radix Vue).",
+  "requires": [],
+  "keywords": ["reka", "reka-ui", "radix-vue", "vue", "vue3", "headless", "primitives", "a11y"],
+  "license": "MIT",
+  "install": {
+    "cli": [],
+    "npm": ["reka-ui"],
+    "cdn": [],
+    "steps": [
+      "npm install reka-ui in a Vue 3 project.",
+      "Import component primitives directly or register auto-imports, then style with scoped Vue CSS, CSS Modules, or UnoCSS/Tailwind.",
+      "Browse Reka UI docs offline with design_kit_docs (kit: \"reka-ui\")."
+    ]
+  },
+  "files": [
+    {
+      "path": "src/components/ConfirmDialog.vue",
+      "role": "Vue 3 SFC using Reka UI Dialog primitives and scoped CSS",
+      "language": "vue",
+      "content": "<script setup lang=\"ts\">\nimport { DialogClose, DialogContent, DialogDescription, DialogOverlay, DialogPortal, DialogRoot, DialogTitle, DialogTrigger } from \"reka-ui\";\n</script>\n\n<template>\n  <DialogRoot>\n    <DialogTrigger class=\"btn\">Open</DialogTrigger>\n    <DialogPortal>\n      <DialogOverlay class=\"overlay\" />\n      <DialogContent class=\"content\">\n        <DialogTitle>Confirm</DialogTitle>\n        <DialogDescription>Headless Vue 3 dialog primitive.</DialogDescription>\n        <DialogClose class=\"btn\">Close</DialogClose>\n      </DialogContent>\n    </DialogPortal>\n  </DialogRoot>\n</template>\n\n<style scoped>\n.overlay { position: fixed; inset: 0; background: rgb(0 0 0 / 0.45); }\n.content { position: fixed; inset: 50% auto auto 50%; transform: translate(-50%, -50%); background: var(--color-surface); padding: 1.5rem; border-radius: var(--radius-control); }\n</style>\n"
+    }
+  ],
+  "notes": "Provides Vue 3 equivalents of accessible dialog, popover, combobox, select, and tabs without pulling in React.",
+  "related": ["design_kit_docs", "design_kit_search"]
+}

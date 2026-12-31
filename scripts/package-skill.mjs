@@ -110,6 +110,7 @@ const required = [
   "skills/design-system/SKILL.md",
   "skills/design-system/references/design-md-workflow.md",
   "skills/design-system/references/research-playbook.md",
+  "skills/design-system/references/styling-and-stack.md",
   "skills/design-system/scripts/build-design-system.mjs",
   "skills/design-system/scripts/sample-document-styles.py",
   "skills/design-system/scripts/sample-web-styles.mjs",

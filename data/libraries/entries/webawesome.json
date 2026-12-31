@@ -1,0 +1,29 @@
+{
+  "id": "webawesome",
+  "name": "Web Awesome (Shoelace)",
+  "category": "components",
+  "summary": "Framework-agnostic accessible Web Components (<wa-button>, <wa-dialog>, <wa-tabs>) usable in plain HTML, Astro, htmx, Rails, Django, Vue, or React.",
+  "requires": [],
+  "keywords": ["webawesome", "shoelace", "web-components", "custom-elements", "html", "framework-agnostic", "a11y"],
+  "license": "MIT",
+  "install": {
+    "cli": [],
+    "npm": ["@awesome.me/webawesome"],
+    "cdn": [],
+    "steps": [
+      "npm install @awesome.me/webawesome (or load from a self-hosted static copy of dist/).",
+      "Import the theme stylesheet and register only the elements you use (e.g. @awesome.me/webawesome/dist/components/button/button.js).",
+      "Style via --wa-* CSS custom properties and browse component docs offline with design_kit_docs (kit: \"webawesome\")."
+    ]
+  },
+  "files": [
+    {
+      "path": "src/main.ts",
+      "role": "Tree-shaken Web Awesome custom element registration for plain HTML or any framework",
+      "language": "ts",
+      "content": "import \"@awesome.me/webawesome/dist/styles/themes/default.css\";\nimport \"@awesome.me/webawesome/dist/components/button/button.js\";\nimport \"@awesome.me/webawesome/dist/components/dialog/dialog.js\";\n"
+    }
+  ],
+  "notes": "Provides accessible dialogs, drawers, tabs, selects, and tooltips as standard HTML custom elements with zero React runtime.",
+  "related": ["design_kit_docs", "design_kit_code"]
+}

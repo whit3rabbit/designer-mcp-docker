@@ -1,0 +1,29 @@
+{
+  "id": "baseui",
+  "name": "Base UI",
+  "category": "primitives",
+  "summary": "Unstyled, accessible React component primitives (@base-ui/react) designed to be styled with plain CSS, CSS Modules, or Tailwind.",
+  "requires": ["react"],
+  "keywords": ["baseui", "base-ui", "@base-ui/react", "headless", "primitives", "dialog", "popover", "select", "a11y"],
+  "license": "MIT",
+  "install": {
+    "cli": [],
+    "npm": ["@base-ui/react"],
+    "cdn": [],
+    "steps": [
+      "npm install @base-ui/react.",
+      "Style components using standard CSS classes or data-* state attributes (e.g. [data-open], [data-disabled]) without any CSS framework dependency.",
+      "Use design_kit_docs (kit: \"baseui\") for component APIs and handbook guides."
+    ]
+  },
+  "files": [
+    {
+      "path": "src/components/Dialog.tsx",
+      "role": "Minimal Base UI dialog styled with semantic CSS custom properties (no Tailwind)",
+      "language": "tsx",
+      "content": "import { Dialog } from \"@base-ui/react/dialog\";\nimport \"./dialog.css\";\n\nexport function ConfirmDialog() {\n  return (\n    <Dialog.Root>\n      <Dialog.Trigger className=\"btn-primary\">Open dialog</Dialog.Trigger>\n      <Dialog.Portal>\n        <Dialog.Backdrop className=\"dialog-backdrop\" />\n        <Dialog.Popup className=\"dialog-popup\">\n          <Dialog.Title>Confirm action</Dialog.Title>\n          <Dialog.Description>Styled with plain CSS variables and Base UI state selectors.</Dialog.Description>\n          <Dialog.Close className=\"btn-secondary\">Close</Dialog.Close>\n        </Dialog.Popup>\n      </Dialog.Portal>\n    </Dialog.Root>\n  );\n}\n"
+    }
+  ],
+  "notes": "Base UI avoids coupling behavior to Tailwind or copied shadcn markup. Pair with plain CSS, CSS Modules, vanilla-extract, Panda CSS, or token-locked Tailwind v4.",
+  "related": ["design_kit_docs", "design_kit_search"]
+}

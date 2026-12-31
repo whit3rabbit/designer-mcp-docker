@@ -23,10 +23,7 @@ It answers the question "the user wants shadcn: what files would they need?"
 with real files, not from memory. `design_library` (without `id`) searches/lists what is
 cached, and `design_library` (with `id`) returns one entry in full.
 
-The starter set covers the stack the rest of the catalog assumes: react,
-tailwind, shadcn, radix-ui, lucide, heroicons, motion, google-fonts, and
-fontsource. Categories: framework, css, components, primitives, icons,
-animation, fonts.
+The curated catalog (31 entries) covers both the React/Tailwind defaults (`react`, `tailwind`, `shadcn`, `radix-ui`, `lucide`, `heroicons`, `motion`) and non-default alternatives: HTML-first interactivity (`alpine`, `htmx`), classless/token CSS (`picocss`, `openprops`), zero-runtime/atomic CSS (`vanilla-extract`, `panda`, `stylex`, `unocss`), headless primitives across frameworks (`baseui`, `react-aria`, `ark`, `reka-ui`, `bits-ui`), Web Components and full suites (`webawesome`, `mantine`, `daisyui`), alternative icons (`phosphor`, `tabler`, `hugeicons`), non-React motion (`animejs`), DTCG token compilers (`style-dictionary`, `terrazzo`), and webfonts (`google-fonts`, `fontsource`). Categories: framework, css, components, primitives, icons, animation, tokens, fonts.
 
 ## The workflow
 

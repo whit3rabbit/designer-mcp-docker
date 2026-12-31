@@ -102,7 +102,7 @@ Never couple layout modes to framework conditional spaghetti. Mirror a single `S
 - `data-layout="vertical|collapsed|hover|horizontal|two-column|frameless|content-overlay|compact-topbar|sidebarless"`
   - `hover`: 76px icon rail that expands on `:hover` with a pin toggle (`hover-active`).
   - `frameless`: dark/mono outer frame with inset `rounded-2xl` scrollable content card.
-  - `content-overlay`: transparent-to-sticky header over a `320px–400px` gradient hero banner with negative-margin overlapping container.
+  - `content-overlay`: transparent-to-sticky header over a `320px–400px` gradient hero banner with negative-margin overlapping container. Reserve it for marketing and front pages, because a working page opens on its task.
   - `compact-topbar`: single-row merged brand + inline nav + utilities `64px` bar.
   - `sidebarless`: focus mode hiding sidebar/rail for embedded or distraction-free views.
 - `data-navbar-style="attached|floating|detached|blur|transparent"`
@@ -115,6 +115,8 @@ Never couple layout modes to framework conditional spaghetti. Mirror a single `S
 **Ephemeral Per-Page Overrides:** Support `updatePageSettings(partial)` / `NavItem.meta.layout` so marketing/front-pages or dense apps can temporarily override `layout`, `contentWidth`, or `mode` on mount and restore `previousType` on unmount without mutating the user's persisted cookie/`localStorage`.
 
 ## 4. Standard Dashboard Page Recipe & Shell Chrome
+
+Check the page's job before applying it. The recipe fits a monitoring page, whose job is watching numbers. A task page (a queue, a list, an editor, settings) leads with its table, canvas, or form, and takes widgets only where a decision depends on them.
 
 Every vertical dashboard composes widgets over one 12-column grid (`gap: 24px`, 6–10 widgets max, `@container` widget shells, and `2xl`/`3xl` density-scaling breakpoints):
 1. **Derived Page Header:** Breadcrumb + Title/Description (left) + Date-Range Filter + optional Header Tabs (`Overview | Analytics`) + Primary Action button (right).

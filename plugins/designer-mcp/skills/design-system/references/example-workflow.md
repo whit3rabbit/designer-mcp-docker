@@ -214,7 +214,7 @@ This is the research-playbook Decision Ledger template filled in for this task, 
 
 ```css
 :root {
-  --font-sans: "Inter", system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
   --color-bg: #ffffff;
   --color-text: #171717;
   --color-muted: #6b7280;

@@ -13,6 +13,7 @@ const DOC_SECTIONS = ["core", "react", "web", "references", "skill"];
 const UIKIT_IDS = [
   "chakra", "mui", "antd", "primereact", "coss", "magicui", "motion",
   "unocss", "panda", "vanilla-extract", "stylex", "openprops", "ark",
+  "react-aria", "webawesome", "reka-ui", "bits-ui", "picocss",
   "reactbits", "aceternity", "twentyfirst",
 ];
 const UIKIT_KINDS = ["component", "guide", "topic", "tokens", "index"];

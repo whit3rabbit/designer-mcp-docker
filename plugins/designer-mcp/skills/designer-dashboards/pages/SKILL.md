@@ -19,11 +19,15 @@ Every new page or app starts in `src/configs/navigation.config.ts` (conforming t
 
 ## Step 2: Compose Vertical Dashboards Over the One Recipe
 
+Name the page's job before choosing a layout. A monitoring page (analytics, operations, a finance overview) exists to watch numbers, and the recipe below fits it. A task page (a queue, a review list, an editor, settings, a detail view) exists to do one thing. Its first screen is the table, canvas, or form, and a KPI row on top of it only makes the page look like a dashboard.
+
 Load a premade vertical recipe from `templates/verticals/` (`analytics`, `ecommerce`, `crm`, `ai-ops`, `crypto`, `saas-projects`, `pos`, `hrm`, `lms`, `logistics`, `medical`, `finance`, `helpdesk`, `real-estate`, `social-media`, `nft-gaming`) via `node <designer-dashboards-root>/scripts/generate.mjs vertical <slug> --framework <react|vue|angular> --out <project>` (which also emits colocated `<slug>.charts.ts` using `getChartPreset()`, wires `<FilterBar>` `dateRange` + `<RegionMap>`, and wraps `rightRail` verticals in `<WorkspaceRailShell>`) or compose using the 12-column page recipe (`gap-6`, `@container` widget shells, `2xl`/`3xl` density breakpoints, 6–10 widgets max):
 1. **Derived Page Header:** Breadcrumb + Title/Description + Date-Range Filter + Primary Action.
 2. **KPI Row:** 3–4 `<KpiCard>` widgets (`grid-cols-1 sm:grid-cols-2 xl:grid-cols-4`).
 3. **Chart Row:** 2-up (`8+4` or `7+5` split) pairing trend chart + composition donut or side-column activity/timeline feed.
 4. **Full-Width Block:** Server-mode `<DataGrid>`, Activity `<Timeline>`, or `<RegionMap>` (`col-span-12`).
+
+For each widget, name the decision it supports. Delete any metric, chart, badge, or feed with no answer. Demo widgets from a starter or a vertical recipe are placeholders, so keep the ones the product needs and remove the rest.
 
 ## Step 3: Build App Pages & Packaging Pages
 
@@ -45,3 +49,4 @@ Isolate each app under `src/apps/<name>/{routes.ts, data/{model.ts, mock.ts, ser
 1. Confirm sidebar collapses to an offcanvas drawer below `1024px`, header condenses cleanly on mobile, and KPI rows stack `4 -> 2 -> 1`.
 2. Confirm `data-layout` (`vertical | collapsed | hover | horizontal | two-column | frameless | content-overlay | compact-topbar | sidebarless`), `data-navbar-style` (`attached | floating | detached | blur`), `data-layout-position` (`fixed | scrollable`), and `data-content-width` (`fluid | boxed | narrow`, with per-page `NavItem.meta.container` / `meta.layout` overrides) work via CSS attributes without duplicating page views.
 3. Run `node <designer-dashboards-root>/scripts/lint-nav.mjs <project>` (and `node <designer-dashboards-root>/scripts/verify-dashboard.mjs <project>`, which invokes it automatically) to validate `navigation.config.ts` (unique keys, string icons, `item` -> `path`), modern web rules (`popover`, `position-area`, `allow-discrete`), locale keys, and token adherence.
+4. Render each page with a long name, a zero value, an empty result, and a failed request. Nothing clips, overlaps, or changes size between states.

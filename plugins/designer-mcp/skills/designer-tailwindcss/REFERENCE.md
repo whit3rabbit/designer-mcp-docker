@@ -45,7 +45,14 @@ data/
 - `--code <file-or-dir>`: Scan `.html`, `.jsx`, `.tsx`, `.vue`, `.svelte`, `.astro` for:
   - Removed v3 classes (`bg-opacity-*`, `flex-grow*`, `flex-shrink*`, `overflow-ellipsis`, `decoration-slice`)
   - Duplicate exact classes and conflicting base `display` / `text-align` utilities
-  - Arbitrary hex values (`bg-[#...]`) instead of `@theme` tokens
+  - Arbitrary hex values (`bg-[#...]`) instead of semantic `@theme` tokens
+  - Arbitrary font sizes (`text-[13px]`) instead of `@theme` type-scale tokens (`arbitrary-font-size` warning)
+  - Default `indigo`/`violet`/`purple` palette utilities (`default-indigo-palette` warning)
+  - `backdrop-blur-*` outside a full-cover overlay (`glass-panel` warning)
+  - Decorative gradients and gradient text: `bg-linear-to-*`, `bg-radial`, `bg-conic`, `bg-clip-text` (`decorative-gradient` warning)
+  - Hover transforms: `hover:scale-*`, `hover:translate-*`, `hover:rotate-*` (`hover-transform` warning)
+  - Colored shadows: `shadow-primary/40`, `shadow-sky-500/50` (`colored-glow` warning)
+  - Long utility chains of 18+ classes on one attribute (`utility-soup` warning)
   - `outline-none` (v4 meaning changed; v3 behavior is `outline-hidden`)
   - `outline-none` / `outline-hidden` without a `focus-visible:` (or `focus:`) ring or outline
 - `--strict`: Exit non-zero on warnings as well as errors.
@@ -80,7 +87,8 @@ utility_count: 44
 ## Tailwind v4 Design & Migration Checklist
 
 When reviewing pages or auditing design systems against `data/v4.3/organized/`:
-- **Theme configuration**: Tailwind v4 uses CSS-first `@theme { --color-*: ...; --font-*: ...; }` instead of `tailwind.config.js` (`02-core-concepts/theme.md`).
+- **Theme configuration**: Tailwind v4 uses CSS-first `@theme { --color-*: ...; --font-*: ...; }` instead of `tailwind.config.js` (`02-core-concepts/theme.md`). Use `@tailwindcss/vite` on Vite instead of PostCSS where possible.
+- **Anti-slop token lock**: Reset default palettes with `--color-*: initial;` inside `@theme` on branded systems, and expose semantic roles via `@theme inline` (`--color-surface`, `--color-ink`, `--color-accent`) so default `indigo-*` utilities cannot resolve.
 - **Opacity modifiers**: Use `bg-black/50`, `text-sky-600/80` instead of removed `bg-opacity-*` / `text-opacity-*`.
 - **Scale shifts**: `shadow-sm` -> `shadow-xs`, `rounded-sm` -> `rounded-xs`, `blur-sm` -> `blur-xs` for the smallest step.
 - **Flex & text renames**: `flex-grow` -> `grow`, `flex-shrink` -> `shrink`, `overflow-ellipsis` -> `text-ellipsis`, `decoration-slice` -> `box-decoration-slice`.

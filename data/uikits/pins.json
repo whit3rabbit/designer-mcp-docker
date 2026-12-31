@@ -565,6 +565,196 @@
           "note": "Community marketplace: components are uploaded by users, each under its own licence, and the registry API is key-gated. This layer caches the first-party llms.txt index only."
         }
       }
+    },
+    {
+      "kit": "react-aria",
+      "name": "React Aria Components",
+      "category": "headless",
+      "kind": "docs",
+      "homepage": "https://react-aria.adobe.com",
+      "usesTailwind": false,
+      "docsCrawl": {
+        "index": "https://react-aria.adobe.com/llms.txt",
+        "pageBase": "https://react-aria.adobe.com/",
+        "robots": "https://react-aria.adobe.com/robots.txt",
+        "mode": "relative-md",
+        "excludePrefixes": ["blog/", "releases/", "examples/"],
+        "licenseUrl": "https://raw.githubusercontent.com/adobe/react-spectrum/main/LICENSE"
+      },
+      "license": {
+        "spdx": "Apache-2.0"
+      },
+      "items": {
+        "model": "docs-tree",
+        "docsRoot": "docs"
+      }
+    },
+    {
+      "kit": "webawesome",
+      "name": "Web Awesome (Shoelace)",
+      "category": "web-components",
+      "kind": "docs+source",
+      "homepage": "https://webawesome.com",
+      "usesTailwind": false,
+      "source": {
+        "type": "github",
+        "repo": "shoelace-style/webawesome",
+        "ref": "98d8f11e09e4fa8bf5c4d230976c2cec55f6c0e6",
+        "branch": "next"
+      },
+      "license": {
+        "file": "LICENSE.md",
+        "spdx": "MIT"
+      },
+      "picks": [
+        {
+          "from": "packages/webawesome/docs/docs",
+          "to": "docs",
+          "keep": ["*.md"]
+        },
+        {
+          "from": "packages/webawesome/src/components",
+          "to": "source/components",
+          "keep": ["*.ts", "*.css"]
+        }
+      ],
+      "items": {
+        "model": "docs-tree",
+        "docsRoot": "docs",
+        "sourceRoot": "source",
+        "sourceDir": "source/components"
+      }
+    },
+    {
+      "kit": "reka-ui",
+      "name": "Reka UI",
+      "category": "headless",
+      "kind": "docs+source",
+      "homepage": "https://reka-ui.com",
+      "usesTailwind": false,
+      "source": {
+        "type": "github",
+        "repo": "unovue/reka-ui",
+        "ref": "e6c3a66a3b35ae7a649b2356d383ba3f6248fdbc",
+        "branch": "v2"
+      },
+      "license": {
+        "file": "LICENSE",
+        "spdx": "MIT"
+      },
+      "picks": [
+        {
+          "from": "docs/content/docs",
+          "to": "docs",
+          "keep": ["*.md"]
+        },
+        {
+          "from": "docs/components/demo",
+          "to": "source/demos",
+          "keep": ["*.vue", "*.css", "*.ts"]
+        }
+      ],
+      "items": {
+        "model": "docs-tree",
+        "docsRoot": "docs",
+        "sourceRoot": "source",
+        "sourceDir": "source/demos"
+      }
+    },
+    {
+      "kit": "bits-ui",
+      "name": "Bits UI",
+      "category": "headless",
+      "kind": "docs+source",
+      "homepage": "https://bits-ui.com",
+      "usesTailwind": false,
+      "source": {
+        "type": "github",
+        "repo": "huntabyte/bits-ui",
+        "ref": "dcf35fe92f965dc5bbf4a5f15f1d51d66200d92a",
+        "branch": "main"
+      },
+      "license": {
+        "file": "LICENSE",
+        "spdx": "MIT"
+      },
+      "picks": [
+        {
+          "from": "docs/content",
+          "to": "docs",
+          "keep": ["*.md"]
+        },
+        {
+          "from": "docs/src/lib/components/demos",
+          "to": "source/demos",
+          "keep": ["*.svelte", "*.ts"]
+        },
+        {
+          "from": "docs/src/lib/components/ui/button",
+          "to": "source/ui/button",
+          "keep": ["*.svelte", "*.ts"]
+        }
+      ],
+      "extraFiles": [
+        {
+          "from": "docs/src/lib/styles/app.css",
+          "to": "source/styles/app.css"
+        }
+      ],
+      "items": {
+        "model": "docs-tree",
+        "docsRoot": "docs",
+        "sourceRoot": "source",
+        "sourceDir": "source/demos"
+      }
+    },
+    {
+      "kit": "picocss",
+      "name": "Pico CSS",
+      "category": "css-framework",
+      "kind": "docs+source",
+      "homepage": "https://picocss.com",
+      "usesTailwind": false,
+      "source": {
+        "type": "github",
+        "repo": "picocss/pico",
+        "ref": "a07563ddc856e6ed31a740e33b0397814227d469",
+        "branch": "main"
+      },
+      "license": {
+        "file": "LICENSE.md",
+        "spdx": "MIT"
+      },
+      "picks": [
+        {
+          "from": "css",
+          "to": "assets",
+          "keep": [
+            "pico.min.css",
+            "pico.classless.min.css",
+            "pico.conditional.min.css",
+            "pico.fluid.classless.min.css"
+          ],
+          "root": true
+        },
+        {
+          "from": "scss",
+          "to": "source/scss",
+          "keep": ["*.scss"]
+        }
+      ],
+      "extraFiles": [
+        {
+          "from": "README.md",
+          "to": "docs/README.md"
+        }
+      ],
+      "items": {
+        "model": "pico",
+        "assetsRoot": "assets",
+        "scssRoot": "source/scss",
+        "docsRoot": "docs"
+      }
     }
   ]
 }

@@ -1,0 +1,29 @@
+{
+  "id": "alpine",
+  "name": "Alpine.js",
+  "category": "framework",
+  "summary": "Minimal 15KB declarative reactivity directly in HTML (x-data, x-show, @click) for tools, tabs, modals, and server-rendered pages without React.",
+  "requires": [],
+  "keywords": ["alpine", "alpinejs", "html", "lightweight", "no-build", "progressive-enhancement"],
+  "license": "MIT",
+  "install": {
+    "cli": [],
+    "npm": ["alpinejs"],
+    "cdn": ["https://cdn.jsdelivr.net/npm/alpinejs@3/dist/cdn.min.js"],
+    "steps": [
+      "No-build HTML: add <script defer src=\"https://cdn.jsdelivr.net/npm/alpinejs@3/dist/cdn.min.js\"></script> in <head>.",
+      "With Vite/npm: npm install alpinejs, import Alpine from \"alpinejs\", and call Alpine.start().",
+      "Pair with plain CSS or Pico CSS for interactive single-file utilities without shipping React."
+    ]
+  },
+  "files": [
+    {
+      "path": "index.html",
+      "role": "Zero-build HTML tabs widget powered by Alpine.js",
+      "language": "html",
+      "content": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <title>Alpine Tabs</title>\n    <script defer src=\"https://cdn.jsdelivr.net/npm/alpinejs@3/dist/cdn.min.js\"></script>\n  </head>\n  <body>\n    <section x-data=\"{ tab: 'overview' }\">\n      <div role=\"tablist\">\n        <button type=\"button\" role=\"tab\" :aria-selected=\"tab === 'overview'\" @click=\"tab = 'overview'\">Overview</button>\n        <button type=\"button\" role=\"tab\" :aria-selected=\"tab === 'settings'\" @click=\"tab = 'settings'\">Settings</button>\n      </div>\n      <div role=\"tabpanel\" x-show=\"tab === 'overview'\">Overview content</div>\n      <div role=\"tabpanel\" x-show=\"tab === 'settings'\">Settings content</div>\n    </section>\n  </body>\n</html>\n"
+    }
+  ],
+  "notes": "Ideal middle ground when vanilla JS DOM wiring gets verbose but a full React/SPA bundle is unjustified.",
+  "related": []
+}

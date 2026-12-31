@@ -12,7 +12,7 @@ An opinionated skill suite inside the `designer-mcp` plugin for building product
 | `designer-dashboards:ui` | Dashboard UI primitives: 4px spacing & sizing, single-pipeline icons (Iconify/Lucide), ApexCharts (29 presets + `<LiveChart>`), TanStack server-mode DataGrid, KPI stat cards, 12 form primitives + wizards, Sonner/Radix feedback & chrome, restrained motion. |
 | `designer-dashboards:login` | Auth & security: 7-page core auth suite (`login`, `register`, `forgot`, `reset`, `2FA/OTP`, `verify-email`, `401`) across reusable shells (`split/cover`, `basic`, `boxed`), single-source RBAC `authority` guards, NextAuth/Supabase/Better Auth wiring, and secret hygiene. |
 | `designer-dashboards:pages` | Information architecture & pages: unified Nav IR (`nav-ir.schema.json`), derived breadcrumbs/titles, standard dashboard recipe, 11 app shells (list-detail, board, stream, full-canvas, pos, map-split, docs-toc, workspace-rail, affix-form, masonry, resizable-split), industry verticals, print invoices, and AI assistant chrome. |
-| `designer-dashboards:audit` | Quality gate: token parity & lint adherence, 18-point WCAG 2.1 AA check, RTL logical-property verification, dependency pruning, and secret scanning. |
+| `designer-dashboards:audit` | Quality gate: product-fit and slop gate, token parity & lint adherence, 18-point WCAG 2.1 AA check, RTL logical-property verification, dependency pruning, and secret scanning. |
 
 ## Skill Layout
 
@@ -53,7 +53,7 @@ designer-dashboards/
 
 ```bash
 # 1. Scaffold a new dashboard starter
-node scripts/scaffold-starter.mjs --starter nextjs-tailwind --name my-admin --out ./my-admin --pm pnpm --preset saas-violet
+node scripts/scaffold-starter.mjs --starter nextjs-tailwind --name my-admin --out ./my-admin --pm pnpm --preset teal-precision
 
 # 2. Build/regenerate design-system artifacts (styles.css, _ds_manifest.json, _adherence.oxlintrc.json)
 node scripts/build-tokens.mjs ./my-admin/design-system

@@ -90,13 +90,17 @@ const UIKIT_CSS = `
     padding: 13px 15px; transition: border-color .15s ease, transform .15s ease; position: relative;
   }
   .uik-card:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .uik-card-link { display: flex; flex-direction: column; gap: 5px; text-decoration: none; color: inherit; flex: 1; }
   .uik-card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
   .uik-card-top strong { font-size: 14px; font-weight: 600; color: var(--fg); }
   .uik-card-top span { font-size: 11px; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
   .uik-card-desc { font-size: 12px; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .uik-card-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: auto; padding-top: 6px; }
+  .uik-card-meta { font-size: 11px; color: var(--muted); }
+  .uik-card-actions { display: flex; align-items: center; gap: 6px; }
   .uik-card-preview {
-    position: absolute; right: 12px; bottom: 12px; font-size: 11px; color: var(--accent);
-    text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px; background: var(--panel2);
+    font-size: 11px; color: var(--accent); text-decoration: none;
+    border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px; background: var(--panel2);
   }
   .uik-section-h { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 26px 0 12px; }
   .uik-mcp { margin-top: 22px; padding: 11px 14px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; font-size: 12px; color: var(--muted); }
@@ -219,12 +223,16 @@ export function uikitKitHtml(catalog) {
           : "";
         const counts = i.kind === "pointer"
           ? ""
-          : `<span style="font-size:11px;color:var(--muted)">${i.docs?.length ? `${i.docs.length} doc${i.docs.length > 1 ? "s" : ""}` : "no docs"} · ${i.source?.length || 0} files</span>`;
-        return `<a class="uik-card" href="/uikits/${urlPath(catalog.kit)}/item/${urlPath(i.slug)}">
-          <div class="uik-card-top"><strong>${esc(i.title)}</strong><span>${esc(i.slug)}</span></div>
-          <div class="uik-card-desc">${esc(i.summary || i.group || "")}</div>
-          ${counts}${preview}
-        </a>`;
+          : `<span class="uik-card-meta">${i.docs?.length ? `${i.docs.length} doc${i.docs.length > 1 ? "s" : ""}` : "no docs"} · ${i.source?.length || 0} files</span>`;
+        const ref = `designer:uikit:${catalog.kit}:${i.slug}`;
+        const sendBtn = mcpButton(ref, `${catalog.name} — ${i.title}`, { compact: true });
+        return `<div class="uik-card">
+          <a class="uik-card-link" href="/uikits/${urlPath(catalog.kit)}/item/${urlPath(i.slug)}">
+            <div class="uik-card-top"><strong>${esc(i.title)}</strong><span>${esc(i.slug)}</span></div>
+            <div class="uik-card-desc">${esc(i.summary || i.group || "")}</div>
+          </a>
+          <div class="uik-card-foot">${counts}<span class="uik-card-actions">${preview}${sendBtn}</span></div>
+        </div>`;
       })
       .join("");
   const sections = groups

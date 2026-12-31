@@ -1,0 +1,29 @@
+{
+  "id": "phosphor",
+  "name": "Phosphor Icons",
+  "category": "icons",
+  "summary": "Flexible icon family with Regular, Bold, Fill, and Duotone weights across React, Vue, and plain web projects.",
+  "requires": [],
+  "keywords": ["phosphor", "@phosphor-icons/react", "@phosphor-icons/web", "icons", "svg", "duotone"],
+  "license": "MIT",
+  "install": {
+    "cli": [],
+    "npm": ["@phosphor-icons/react"],
+    "cdn": [],
+    "steps": [
+      "React: npm install @phosphor-icons/react and import individual icons (e.g. import { ArrowRight } from \"@phosphor-icons/react\").",
+      "Plain HTML / non-React: use @phosphor-icons/web or copy raw SVG from the gallery's /components/icons Phosphor browser.",
+      "Resolve gallery icon picks with design_resolve (designer:icon:phosphor:<name>)."
+    ]
+  },
+  "files": [
+    {
+      "path": "src/components/IconExample.tsx",
+      "role": "Phosphor icon usage with explicit weight and aria-hidden for decorative icons",
+      "language": "tsx",
+      "content": "import { ArrowRight } from \"@phosphor-icons/react\";\n\nexport function ActionLink() {\n  return (\n    <a href=\"/docs\" className=\"inline-action\">\n      Read docs <ArrowRight size={18} weight=\"regular\" aria-hidden=\"true\" />\n    </a>\n  );\n}\n"
+    }
+  ],
+  "notes": "Distinctive alternative to Lucide with multi-weight support; baked offline in /components/icons.",
+  "related": ["design_resolve"]
+}

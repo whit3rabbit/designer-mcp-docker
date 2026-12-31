@@ -10,10 +10,17 @@
 // recorded instead of shipping a broken request. So is a demo whose imports
 // do not resolve (docs-site internals, packages not installed).
 
+import { createHash } from "node:crypto";
 import { existsSync, statSync } from "node:fs";
 import { mkdir, readFile, readdir, stat } from "node:fs/promises";
 import { basename, dirname, join, relative } from "node:path";
-import { build } from "esbuild";
+import { build, transform } from "esbuild";
+import {
+  parse as parseVueSfc,
+  compileScript as compileVueScript,
+  compileTemplate as compileVueTemplate,
+} from "@vue/compiler-sfc";
+import { compile as compileSvelte, compileModule as compileSvelteModule } from "svelte/compiler";
 import { validSlug } from "../scripts/lib/frontend-paths.mjs";
 import { shadcnThemeCss } from "./shadcn-theme.mjs";
 
@@ -73,7 +80,7 @@ async function stageDir(from, to, write, copy) {
     const src = join(from, name);
     const info = await stat(src);
     if (info.isDirectory()) await stageDir(src, join(to, name), write, copy);
-    else if (/\.(tsx?|jsx?|mjs)$/.test(name)) await write(join(to, name), sanitizeDemoCode(await readFile(src, "utf8")));
+    else if (/\.(tsx?|jsx?|mjs|vue|svelte)$/.test(name)) await write(join(to, name), sanitizeDemoCode(await readFile(src, "utf8")));
     else await copy(src, join(to, name));
   }
 }
@@ -204,8 +211,12 @@ const primereact = {
 // baked ReUI runtime, which the ReUI previews already compile.
 
 function resolveCandidate(base) {
-  for (const ext of ["", ".tsx", ".ts", ".jsx", ".js", "/index.tsx", "/index.ts"]) {
+  for (const ext of ["", ".tsx", ".ts", ".jsx", ".js", ".svelte", "/index.tsx", "/index.ts", "/index.js"]) {
     if (existsSync(base + ext) && statSync(base + ext).isFile()) return base + ext;
+  }
+  if (/\.js$/.test(base)) {
+    const ts = base.replace(/\.js$/, ".ts");
+    if (existsSync(ts) && statSync(ts).isFile()) return ts;
   }
   return null;
 }
@@ -406,7 +417,274 @@ const chakra = {
   },
 };
 
-export const KIT_SPECS = [antd, mui, primereact, magicui, coss, motion, chakra];
+function vueSfcPlugin() {
+  return {
+    name: "vue-sfc",
+    setup(b) {
+      b.onLoad({ filter: /\.vue$/ }, async (args) => {
+        const source = await readFile(args.path, "utf8");
+        const { descriptor, errors } = parseVueSfc(source, { filename: args.path });
+        if (errors.length) {
+          return { errors: errors.map((e) => ({ text: e.message || String(e) })) };
+        }
+        const id = createHash("sha256").update(args.path).digest("hex").slice(0, 8);
+        if (descriptor.script || descriptor.scriptSetup) {
+          const compiled = compileVueScript(descriptor, {
+            id,
+            isProd: true,
+            inlineTemplate: true,
+            templateOptions: { filename: args.path, id },
+          });
+          return { contents: compiled.content, loader: "ts", resolveDir: dirname(args.path) };
+        }
+        const tpl = compileVueTemplate({
+          source: descriptor.template?.content || "",
+          filename: args.path,
+          id,
+        });
+        return { contents: `${tpl.code}\nexport default { render };`, loader: "ts", resolveDir: dirname(args.path) };
+      });
+    },
+  };
+}
+
+/**
+ * Scope bare element resets (button, input, h3, etc.) inside Reka UI's demo
+ * styles.css to `.kit-demo-body :where(...)` so they cannot clobber the shell
+ * headings, while leaving `.ClassName` and `@keyframes` rules global for portals.
+ */
+function scopeRekaCss(raw) {
+  let depth = 0;
+  let out = "";
+  let i = 0;
+  while (i < raw.length) {
+    if (raw[i] === "/" && raw[i + 1] === "*") {
+      const end = raw.indexOf("*/", i + 2);
+      const chunk = end === -1 ? raw.slice(i) : raw.slice(i, end + 2);
+      out += chunk;
+      i = end === -1 ? raw.length : end + 2;
+      continue;
+    }
+    if (depth === 0) {
+      const brace = raw.indexOf("{", i);
+      if (brace === -1) {
+        out += raw.slice(i);
+        break;
+      }
+      const header = raw.slice(i, brace);
+      const trimmed = header.trim();
+      if (!trimmed || trimmed.startsWith("@")) {
+        out += header + "{";
+      } else {
+        const scoped = header
+          .split(",")
+          .map((sel) => {
+            const s = sel.trim();
+            if (!s) return sel;
+            if (/^[a-zA-Z][a-zA-Z0-9_-]*(?:\s*,\s*|\s|$|:|\[)/.test(s) && !s.startsWith("from") && !s.startsWith("to")) {
+              return `.kit-demo-body :where(${s})`;
+            }
+            return s;
+          })
+          .join(", ");
+        out += scoped + " {";
+      }
+      depth = 1;
+      i = brace + 1;
+    } else {
+      const ch = raw[i];
+      if (ch === "{") depth++;
+      else if (ch === "}") depth--;
+      out += ch;
+      i++;
+    }
+  }
+  return out;
+}
+
+async function rekaStylesCss({ stage, modules }) {
+  const demosRoot = join(stage, "demos");
+  const colorImports = new Set();
+  const bodies = [];
+  for (const name of (await readdir(demosRoot).catch(() => [])).sort()) {
+    const cssPath = join(demosRoot, name, "css", "styles.css");
+    if (!existsSync(cssPath)) continue;
+    const raw = await readFile(cssPath, "utf8");
+    const lines = [];
+    for (const line of raw.split(/\r?\n/)) {
+      const m = /^\s*@import\s+['"](@radix-ui\/colors\/[^'"]+)['"]\s*;?\s*$/.exec(line);
+      if (m) colorImports.add(m[1]);
+      else lines.push(line);
+    }
+    bodies.push(`/* ${name} */\n` + scopeRekaCss(lines.join("\n")));
+  }
+  const importsCss = [...colorImports]
+    .sort()
+    .map((p) => `@import ${JSON.stringify(join(modules, p))};`)
+    .join("\n");
+  const canvasCss = `.kit-demo-body { padding: 20px; min-height: 110px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; background: linear-gradient(135deg, #f8fafc 0%, #eef2f6 100%); border-radius: 6px; position: relative; }`;
+  return [importsCss, canvasCss, ...bodies].join("\n\n");
+}
+
+const camelToTitle = (s) => String(s).replace(/([a-z0-9])([A-Z])/g, "$1 $2");
+const camelToKebab = (s) =>
+  String(s)
+    .replace(/([a-z0-9])([A-Z])/g, "$1-$2")
+    .toLowerCase()
+    .replace(/[^a-z0-9-]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+
+const rekaUi = {
+  kit: "reka-ui",
+  requires: ["vue", "reka-ui", "@radix-ui/colors"],
+  root: "reka-preview-root.mjs",
+  define: {
+    __VUE_OPTIONS_API__: "true",
+    __VUE_PROD_DEVTOOLS__: "false",
+    __VUE_PROD_HYDRATION_MISMATCH_DETAILS__: "false",
+  },
+  plugins: (ctx) => [
+    vueSfcPlugin(),
+    {
+      name: "reka-iconify-offline",
+      setup(b) {
+        b.onResolve({ filter: /^@iconify\/vue$/ }, () => ({ path: join(ctx.here, "reka-iconify-shim.mjs") }));
+      },
+    },
+  ],
+  async prepare({ kitDir, stage, write, copy }) {
+    await stageDir(join(kitDir, "source", "demos"), join(stage, "demos"), write, copy);
+  },
+  async collect({ kitDir, stage }, item) {
+    if (item.group !== "components") return [];
+    const doc = (item.docs || [])[0];
+    if (!doc) return [];
+    const md = await readFile(join(kitDir, doc), "utf8").catch(() => "");
+    const names = [...md.matchAll(/<ComponentPreview\b[^>]*name=["']([^"']+)["']/g)].map((m) => m[1]);
+    if (!names.length) {
+      names.push(item.slug.split("-").map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(""));
+    }
+    const demos = [];
+    for (const name of names) {
+      const id = camelToKebab(name);
+      if (demos.some((d) => d.id === id)) continue;
+      const file = join(stage, "demos", name, "css", "index.vue");
+      if (existsSync(file)) {
+        demos.push({ id, title: camelToTitle(name), file, source: `source/demos/${name}/css/index.vue` });
+      }
+    }
+    return demos;
+  },
+  extraCss: (ctx) => rekaStylesCss(ctx),
+};
+
+function sveltePlugin() {
+  return {
+    name: "bits-svelte-sfc",
+    setup(b) {
+      b.onLoad({ filter: /\.svelte$/ }, async (args) => {
+        const source = await readFile(args.path, "utf8");
+        const { js } = compileSvelte(source, {
+          filename: args.path,
+          generate: "client",
+          css: "injected",
+          dev: false,
+        });
+        return { contents: js.code, loader: "js" };
+      });
+      b.onLoad({ filter: /\.svelte\.(?:js|ts)$/ }, async (args) => {
+        let source = await readFile(args.path, "utf8");
+        if (args.path.endsWith(".ts")) {
+          const stripped = await transform(source, { loader: "ts", format: "esm" });
+          source = stripped.code;
+        }
+        const { js } = compileSvelteModule(source, {
+          filename: args.path,
+          generate: "client",
+          dev: false,
+        });
+        return { contents: js.code, loader: "js" };
+      });
+    },
+  };
+}
+
+function bitsPreviewTitle(name, slug) {
+  const prefix = `${slug}-demo`;
+  const trimmed = name === prefix ? "Default" : name.startsWith(`${prefix}-`) ? name.slice(prefix.length + 1) : name;
+  return trimmed
+    .split("-")
+    .filter(Boolean)
+    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+    .join(" ");
+}
+
+async function bitsStylesCss({ kitDir, stage, modules }) {
+  const raw = await readFile(join(kitDir, "source", "styles", "app.css"), "utf8").catch(() => "");
+  const cleaned = raw
+    .replace(/@import\s+url\([^)]+\)\s*;?\s*/g, "")
+    .replace(/@font-face\s*\{[^}]*CalSans-SemiBold[^}]*\}\s*/g, "")
+    .replace(/@import\s+["']tailwindcss["'];?/, [
+      `@import ${JSON.stringify(join(modules, "tailwindcss", "index.css"))} source(none);`,
+      `@source ${JSON.stringify(join(stage, "components"))};`,
+    ].join("\n"))
+    .replace(
+      /@import\s+["']tw-animate-css["'];?/,
+      `@import ${JSON.stringify(join(modules, "tw-animate-css", "dist", "tw-animate.css"))};`,
+    );
+  const canvasCss = `.kit-demo-body { padding: 20px; min-height: 110px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; background: var(--background, #fff); color: var(--foreground, #171717); border-radius: 6px; position: relative; }`;
+  return [cleaned, canvasCss, SHELL_CSS.replace("background: #fff;", "")].join("\n\n");
+}
+
+const bitsUi = {
+  kit: "bits-ui",
+  requires: ["svelte", "bits-ui", "phosphor-svelte", "tailwindcss"],
+  root: "svelte-preview-root.mjs",
+  conditions: ["svelte", "browser"],
+  plugins: (ctx) => [
+    sveltePlugin(),
+    aliasPlugin(ctx, [], [["#lib", ctx.stage]]),
+  ],
+  async prepare({ kitDir, stage, write, copy }) {
+    await stageDir(join(kitDir, "source", "demos"), join(stage, "components", "demos"), write, copy);
+    if (existsSync(join(kitDir, "source", "ui"))) {
+      await stageDir(join(kitDir, "source", "ui"), join(stage, "components", "ui"), write, copy);
+    }
+    await write(
+      join(stage, "utils", "styles.js"),
+      `import { clsx } from "clsx";\nimport { twMerge } from "tailwind-merge";\nexport function cn(...inputs) {\n  return twMerge(clsx(inputs));\n}\n`,
+    );
+    await write(
+      join(stage, "utils", "index.js"),
+      `export * from "./styles.js";\nexport class UseClipboard {\n  copied = false;\n  copy() { this.copied = true; }\n}\n`,
+    );
+    await write(
+      join(stage, "components", "demo-container.svelte"),
+      `<script lang="ts">\n  let { children, class: className = "" } = $props();\n</script>\n<div class={className}>{@render children?.()}</div>\n`,
+    );
+  },
+  async collect({ kitDir, stage }, item) {
+    if (item.group !== "components") return [];
+    const doc = (item.docs || [])[0];
+    if (!doc) return [];
+    const md = await readFile(join(kitDir, doc), "utf8").catch(() => "");
+    const names = [...md.matchAll(/<ComponentPreview\b[^>]*name=["']([^"']+)["']/g)].map((m) => m[1]);
+    if (!names.length) names.push(`${item.slug}-demo`);
+    const demos = [];
+    for (const name of names) {
+      const id = camelToKebab(name);
+      if (demos.some((d) => d.id === id)) continue;
+      const file = join(stage, "components", "demos", `${name}.svelte`);
+      if (existsSync(file)) {
+        demos.push({ id, title: bitsPreviewTitle(name, item.slug), file, source: `source/demos/${name}.svelte` });
+      }
+    }
+    return demos;
+  },
+  css: (ctx) => bitsStylesCss(ctx),
+};
+
+export const KIT_SPECS = [antd, mui, primereact, magicui, coss, motion, chakra, rekaUi, bitsUi];
 
 // ------------------------------------------------------------------ builder
 
@@ -415,7 +693,7 @@ export const KIT_SPECS = [antd, mui, primereact, magicui, coss, motion, chakra];
  * package (they are then left external, so this stays fast), and relative
  * imports must resolve. Returns null when the demo can be bundled.
  */
-async function demoProblem(scratch, modules, file, skipImports = [], plugins = []) {
+async function demoProblem(scratch, modules, file, skipImports = [], plugins = [], define = {}, conditions = undefined) {
   const code = await readFile(file, "utf8");
   if (NEEDS_NETWORK.test(code)) return "loads remote data or scripts";
   const blocked = skipImports.find((re) => re.test(code));
@@ -423,7 +701,8 @@ async function demoProblem(scratch, modules, file, skipImports = [], plugins = [
   try {
     await build({
       absWorkingDir: scratch, entryPoints: [file], bundle: true, write: false, format: "esm",
-      platform: "browser", jsx: "automatic", logLevel: "silent",
+      platform: "browser", jsx: "automatic", logLevel: "silent", define,
+      ...(conditions ? { conditions } : {}),
       loader: { ".md": "empty", ".css": "empty", ".svg": "dataurl", ".png": "dataurl", ".jpg": "dataurl" },
       nodePaths: [modules],
       plugins: [...plugins, {
@@ -497,7 +776,7 @@ export async function buildKitPreviews({ scratch, out, cache, modules, here, ven
       const found = await spec.collect(ctx, item);
       const demos = [];
       for (const demo of found) {
-        const problem = await demoProblem(scratch, modules, demo.file, spec.skipImports, plugins);
+        const problem = await demoProblem(scratch, modules, demo.file, spec.skipImports, plugins, spec.define || {}, spec.conditions);
         if (problem) skipped.push(`${item.slug}/${demo.id}: ${problem}`);
         else demos.push(demo);
       }
@@ -510,6 +789,8 @@ export async function buildKitPreviews({ scratch, out, cache, modules, here, ven
     const bundleOptions = {
       jsxImportSource: "react",
       plugins,
+      define: { "process.env.NODE_ENV": '"production"', ...(spec.define || {}) },
+      ...(spec.conditions ? { conditions: spec.conditions } : {}),
       // A failed batch is reported below (first three errors) and retried.
       logLevel: "silent",
       loader: { ".md": "empty", ".css": "empty", ".svg": "dataurl", ".png": "dataurl", ".jpg": "dataurl" },
@@ -524,6 +805,7 @@ export async function buildKitPreviews({ scratch, out, cache, modules, here, ven
       for (const e of (error.errors || []).slice(0, 3)) console.log(`  - ${e.text} (${e.location?.file || "?"})`);
       const fullBuild = (entryPoint) => build({ absWorkingDir: scratch, entryPoints: [entryPoint], bundle: true, write: false,
         format: "esm", platform: "browser", jsx: "automatic", jsxImportSource: "react", nodePaths: [modules],
+        ...(spec.conditions ? { conditions: spec.conditions } : {}),
         logLevel: "silent", loader: bundleOptions.loader, plugins });
       const firstError = (e) => String(e.errors?.[0]?.text || e.message).split("\n")[0];
       for (const [slug, entry] of Object.entries(entries)) {
@@ -561,10 +843,11 @@ export async function buildKitPreviews({ scratch, out, cache, modules, here, ven
       await mkdir(outDir, { recursive: true });
       tailwind(cssEntry, join(outDir, "preview.css"));
     } else {
+    const extraCss = typeof spec.extraCss === "function" ? await spec.extraCss(ctx) : (spec.extraCss || "");
     await write(cssEntry, [
       ...(spec.cssImports || []).map((path) => `@import ${JSON.stringify(join(modules, path))};`),
       SHELL_CSS,
-      spec.extraCss || "",
+      extraCss,
     ].join("\n"));
     await build({
       absWorkingDir: scratch, entryPoints: [cssEntry], outdir: outDir, bundle: true, minify: true,

@@ -372,17 +372,28 @@ async function filesUnder(rootDir, dir, test) {
  * is just where the tree was re-rooted. Kits with a component source dir
  * (chakra) attach the matching source/<dir>/ files to each component item.
  */
+function camelKebab(name) {
+  return kebab(String(name).replace(/([a-z0-9])([A-Z])/g, "$1-$2"));
+}
+
 async function buildDocsTreeItems(stagedKit, spec) {
   const root = spec.docsRoot;
   const docsFiles = (await walkFiles(join(stagedKit, root), "")).filter((f) => DOC_EXT.test(f)).sort();
   const bySlugSource = {};
+  const flatSourceStems = [];
   if (spec.sourceDir) {
     const sourceFiles = await filesUnder(stagedKit, spec.sourceDir, () => true);
     const prefix = spec.sourceDir.endsWith("/") ? spec.sourceDir : `${spec.sourceDir}/`;
     for (const f of sourceFiles) {
       const rest = f.startsWith(prefix) ? f.slice(prefix.length) : f;
       const top = rest.split("/")[0];
-      if (top) (bySlugSource[kebab(top.replace(/\.[jt]sx?$/, ""))] ??= []).push(f);
+      if (!top) continue;
+      const stem = top.replace(/\.(?:[jt]sx?|svelte|vue)$/, "");
+      if (!rest.includes("/")) flatSourceStems.push([kebab(stem), f]);
+      const k1 = kebab(stem);
+      const k2 = camelKebab(stem);
+      (bySlugSource[k1] ??= []).push(f);
+      if (k2 !== k1) (bySlugSource[k2] ??= []).push(f);
     }
   }
   const items = [];
@@ -391,7 +402,21 @@ async function buildDocsTreeItems(stagedKit, spec) {
     const segs = noExt.split("/");
     const isComponent = segs[0] === "components";
     const slug = kebab(isComponent && segs.length > 1 ? segs.slice(1).join("-") : segs.join("-"));
-    const title = (await docTitle(join(stagedKit, root, f))) || segs[segs.length - 1];
+    const docPath = join(stagedKit, root, f);
+    const title = (await docTitle(docPath)) || segs[segs.length - 1];
+    const sourceSet = new Set(bySlugSource[slug] || []);
+    if (spec.sourceDir) {
+      const docBody = await readFile(docPath, "utf8").catch(() => "");
+      for (const m of docBody.matchAll(/<ComponentPreview\s+[^>]*name="([^"]+)"/g)) {
+        for (const sf of bySlugSource[camelKebab(m[1])] || []) sourceSet.add(sf);
+      }
+      if (isComponent) {
+        const demoPrefix = `${slug}-demo`;
+        for (const [stem, sf] of flatSourceStems) {
+          if (stem === demoPrefix || stem.startsWith(`${demoPrefix}-`)) sourceSet.add(sf);
+        }
+      }
+    }
     items.push({
       slug,
       title,
@@ -399,7 +424,7 @@ async function buildDocsTreeItems(stagedKit, spec) {
       kind: isComponent ? "component" : "guide",
       summary: "",
       docs: [`${root}/${f}`],
-      source: (bySlugSource[slug] || []).sort(),
+      source: [...sourceSet].sort(),
     });
   }
   return items;
@@ -615,6 +640,58 @@ async function buildOpenpropsItems(stagedKit, spec) {
   return items;
 }
 
+/** pico model: compiled css bundles + modular scss files, with README as doc on the main bundle. */
+async function buildPicoItems(stagedKit, spec) {
+  const items = [];
+  const usedSlugs = new Set();
+  const readme = join(stagedKit, spec.docsRoot, "README.md");
+  const css = (await filesUnder(stagedKit, spec.assetsRoot, (f) => f.endsWith(".css"))).sort();
+  for (const f of css) {
+    const base = f.split("/").pop();
+    const stem = base.replace(/\.min\.css$/, "").replace(/\.css$/, "");
+    let slug = kebab(stem) || kebab(base);
+    if (usedSlugs.has(slug)) slug = `bundle-${slug}`;
+    usedSlugs.add(slug);
+    const main = stem === "pico";
+    items.push({
+      slug,
+      title: stem || base,
+      group: "bundles",
+      kind: "tokens",
+      summary: main ? "Classless and semantic HTML CSS bundle with built-in dark/light variables." : `${stem} CSS bundle.`,
+      docs: main && existsSync(readme) ? [`${spec.docsRoot}/README.md`] : [],
+      source: [f],
+    });
+  }
+  const scssRoot = spec.scssRoot || "source/scss";
+  const prefix = scssRoot.endsWith("/") ? scssRoot : `${scssRoot}/`;
+  const scss = (await filesUnder(stagedKit, scssRoot, (f) => f.endsWith(".scss"))).sort();
+  for (const f of scss) {
+    const rel = f.startsWith(prefix) ? f.slice(prefix.length) : f;
+    const base = rel.split("/").pop();
+    if (base === "_index.scss" || base === "_settings.scss") continue;
+    const segs = rel.split("/");
+    const group = segs.length > 1 ? kebab(segs[0]) : "core";
+    const stem = base.replace(/^_/, "").replace(/\.scss$/, "");
+    let slug = kebab(stem);
+    if (!slug) continue;
+    if (usedSlugs.has(slug)) slug = `${group}-${slug}`;
+    if (usedSlugs.has(slug)) slug = `${kebab(rel.replace(/\.scss$/, ""))}`;
+    usedSlugs.add(slug);
+    const title = stem.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+    items.push({
+      slug,
+      title,
+      group,
+      kind: ["components", "content", "forms"].includes(group) ? "component" : "guide",
+      summary: "",
+      docs: [],
+      source: [f],
+    });
+  }
+  return items;
+}
+
 const ITEM_BUILDERS = {
   "docs-tree": buildDocsTreeItems,
   mui: buildMuiItems,
@@ -622,6 +699,7 @@ const ITEM_BUILDERS = {
   primereact: buildPrimereactItems,
   shadcn: buildShadcnItems,
   openprops: buildOpenpropsItems,
+  pico: buildPicoItems,
 };
 
 function summarizeText(text, max = 160) {
@@ -667,13 +745,34 @@ async function fetchDocsCrawl(stagedKit, crawl, pin, provenance, gaps) {
   const index = (await fetchBuffer(crawl.index)).toString("utf8");
   const frame = crawl.framework || "react";
   const pages = [];
-  for (const rawLine of index.split(/\r?\n/)) {
-    const m = /^- \[(.+?)\]\((https?:\/\/[^)]+?)\)(?::\s*(.*))?$/.exec(rawLine.trim());
-    if (!m) continue;
-    const [, label, url] = m;
-    const u = new URL(url);
-    const mm = new RegExp(`^/${frame}/docs/(.+)$`).exec(u.pathname);
-    if (mm) pages.push({ label, path: mm[1] });
+  if (crawl.mode === "relative-md") {
+    const excludePrefixes = crawl.excludePrefixes || [];
+    const seenDest = new Set();
+    for (const rawLine of index.split(/\r?\n/)) {
+      const m = /^- \[(.+?)\]\(([^)\s]+\.md)\)(?::\s*(.*))?$/.exec(rawLine.trim());
+      if (!m) continue;
+      const [, label, relPath] = m;
+      if (relPath.startsWith("http") || relPath.startsWith("/") || relPath.startsWith("..")) continue;
+      if (excludePrefixes.some((p) => relPath.startsWith(p))) continue;
+      if (!crawl.includeNested && relPath.includes("/")) continue;
+      const stem = relPath.split("/").pop().replace(/\.md$/, "");
+      const slug = kebab(stem.replace(/([a-z0-9])([A-Z])/g, "$1-$2"));
+      if (!slug) continue;
+      const bucket = /^[A-Z]/.test(stem) ? "components" : "guides";
+      const destRel = `${bucket}/${slug}.md`;
+      if (seenDest.has(destRel)) continue;
+      seenDest.add(destRel);
+      pages.push({ label, path: relPath, destRel });
+    }
+  } else {
+    for (const rawLine of index.split(/\r?\n/)) {
+      const m = /^- \[(.+?)\]\((https?:\/\/[^)]+?)\)(?::\s*(.*))?$/.exec(rawLine.trim());
+      if (!m) continue;
+      const [, label, url] = m;
+      const u = new URL(url);
+      const mm = new RegExp(`^/${frame}/docs/(.+)$`).exec(u.pathname);
+      if (mm) pages.push({ label, path: mm[1], destRel: `${mm[1].replace(/[^\w./-]/g, "")}.md` });
+    }
   }
   if (!pages.length) throw new Error("llms.txt index yielded no doc pages");
   const cap = 200;
@@ -685,7 +784,7 @@ async function fetchDocsCrawl(stagedKit, crawl, pin, provenance, gaps) {
     const clean = page.path.replace(/[^\w./-]/g, "");
     try {
       const text = await fetchBuffer(crawl.pageBase + clean);
-      const dest = join(docsDir, `${clean}.md`);
+      const dest = join(docsDir, page.destRel);
       await mkdir(dirname(dest), { recursive: true });
       await writeFile(dest, text);
       done += 1;
@@ -693,7 +792,7 @@ async function fetchDocsCrawl(stagedKit, crawl, pin, provenance, gaps) {
       gaps.push(`docs crawl: ${page.path} failed (${e.message})`);
     }
   }
-  provenance.docsCrawl = { index: crawl.index, framework: frame, pages: pages.length, baked: done, cap };
+  provenance.docsCrawl = { index: crawl.index, mode: crawl.mode || "framework-docs", framework: frame, pages: pages.length, baked: done, cap };
   return done;
 }
 

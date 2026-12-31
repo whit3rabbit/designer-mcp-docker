@@ -1,0 +1,29 @@
+{
+  "id": "picocss",
+  "name": "Pico CSS",
+  "category": "css",
+  "summary": "Minimalist classless and semantic HTML CSS framework for utilities, docs, forms, and single-file tools with zero JS.",
+  "requires": [],
+  "keywords": ["pico", "picocss", "@picocss/pico", "classless", "semantic-html", "css", "no-framework"],
+  "license": "MIT",
+  "install": {
+    "cli": [],
+    "npm": ["@picocss/pico"],
+    "cdn": ["https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.classless.min.css"],
+    "steps": [
+      "Single-file HTML tool: link pico.classless.min.css (styles semantic tags like <main>, <article>, <dialog>, <table>, <form> with zero classes).",
+      "With npm: npm install @picocss/pico and import \"@picocss/pico/css/pico.min.css\" (or pico.classless.min.css).",
+      "Override --pico-primary and --pico-font-family in :root to match your DESIGN.md tokens, and inspect baked sheets via design_kit_search (kit: \"picocss\")."
+    ]
+  },
+  "files": [
+    {
+      "path": "index.html",
+      "role": "Single-file semantic HTML tool styled with Pico classless CSS + custom brand accent",
+      "language": "html",
+      "content": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <title>Utility Tool</title>\n    <link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.classless.min.css\" />\n    <style>\n      :root { --pico-primary: #0d9488; --pico-border-radius: 6px; }\n    </style>\n  </head>\n  <body>\n    <main>\n      <article>\n        <header><strong>Unit Converter</strong></header>\n        <label>Amount <input type=\"number\" value=\"100\" /></label>\n        <footer><button type=\"button\">Convert</button></footer>\n      </article>\n    </main>\n  </body>\n</html>\n"
+    }
+  ],
+  "notes": "Ideal default for calculators, converters, docs, and simple forms where shipping React + Tailwind is overkill.",
+  "related": ["design_kit_search", "design_kit_code"]
+}

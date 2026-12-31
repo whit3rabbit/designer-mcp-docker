@@ -11,10 +11,10 @@
     "npm": ["tailwindcss", "@tailwindcss/postcss"],
     "cdn": ["https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"],
     "steps": [
-      "V4 with a build step (recommended): npm install tailwindcss @tailwindcss/postcss, add postcss.config.mjs, and put @import \"tailwindcss\" at the top of your CSS entry. No tailwind.config.js is needed in v4; theme customization lives in CSS via @theme blocks.",
-      "No-build prototype: add the install.cdn script tag to the page head and use Tailwind classes directly in markup. The browser build compiles on the fly and is meant for prototypes only.",
-      "V3 projects: tailwind.config.js plus content globs and a PostCSS setup are still the shape. Prefer v4 for anything new.",
-      "Then wire a component library on top: the shadcn entry builds directly on this one."
+      "V4 with Vite (recommended): npm install tailwindcss @tailwindcss/vite, register tailwindcss() in vite.config.ts, and put @import \"tailwindcss\"; at the top of your CSS entry. No tailwind.config.js is needed in v4; theme customization lives in CSS via @theme blocks.",
+      "V4 with PostCSS (Next.js / general): npm install tailwindcss @tailwindcss/postcss, add postcss.config.mjs, and @import \"tailwindcss\";.",
+      "Anti-slop token lock: in branded systems, add @theme { --color-*: initial; } to wipe default indigo/violet palettes and expose semantic roles (--color-surface, --color-ink, --color-accent) via @theme inline.",
+      "No-build prototype: add the install.cdn script tag to the page head for throwaway browser prototypes only."
     ]
   },
   "files": [
@@ -26,9 +26,9 @@
     },
     {
       "path": "src/app.css",
-      "role": "CSS entry: Tailwind v4 needs exactly one @import, no config file",
+      "role": "CSS entry: Tailwind v4 with default color reset and semantic @theme inline roles",
       "language": "css",
-      "content": "@import \"tailwindcss\";\n"
+      "content": "@import \"tailwindcss\";\n\n:root {\n  --surface: #ffffff;\n  --ink: #141416;\n  --accent: oklch(0.54 0.16 196);\n}\n\n@theme {\n  --color-*: initial;\n  --radius-control: 6px;\n}\n\n@theme inline {\n  --color-surface: var(--surface);\n  --color-ink: var(--ink);\n  --color-accent: var(--accent);\n}\n"
     },
     {
       "path": "index.html (no-build prototype)",

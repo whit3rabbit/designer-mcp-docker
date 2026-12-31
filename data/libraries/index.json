@@ -1,55 +1,209 @@
 {
-  "updatedAt": "2026-11-22",
-  "total": 9,
+  "updatedAt": "2026-12-03",
+  "total": 31,
   "libraries": [
     {
       "id": "react",
       "name": "React",
       "category": "framework",
-      "summary": "The UI runtime every component layer here assumes: the 109 AI components, the shadcn-style records, and the dashboards all emit React TSX.",
+      "summary": "The UI runtime for interactive SPA/React component layers; avoid shipping it for single-file utilities or static content pages.",
+      "requires": []
+    },
+    {
+      "id": "alpine",
+      "name": "Alpine.js",
+      "category": "framework",
+      "summary": "Minimal 15KB declarative reactivity directly in HTML (x-data, x-show, @click) for tools, tabs, modals, and server-rendered pages without React.",
+      "requires": []
+    },
+    {
+      "id": "htmx",
+      "name": "htmx",
+      "category": "framework",
+      "summary": "HTML-over-the-wire hypermedia attributes (hx-get, hx-post, hx-swap) for server-rendered apps without a client SPA.",
       "requires": []
     },
     {
       "id": "tailwind",
       "name": "Tailwind CSS",
       "category": "css",
-      "summary": "The styling layer the component and dashboard layers assume: every AI component and shadcn-style record emits Tailwind class strings, and the presets speak Tailwind color scales.",
+      "summary": "CSS-first utility framework (v4); pair with --color-*: initial and @theme inline semantic roles to prevent default palette drift.",
+      "requires": []
+    },
+    {
+      "id": "openprops",
+      "name": "Open Props",
+      "category": "css",
+      "summary": "Zero-framework CSS custom properties for fluid typography, spacing, easings, shadows, and aspect ratios.",
+      "requires": []
+    },
+    {
+      "id": "picocss",
+      "name": "Pico CSS",
+      "category": "css",
+      "summary": "Minimalist classless and semantic HTML CSS framework for utilities, docs, forms, and single-file tools with zero JS.",
+      "requires": []
+    },
+    {
+      "id": "vanilla-extract",
+      "name": "vanilla-extract",
+      "category": "css",
+      "summary": "Zero-runtime stylesheets in TypeScript (.css.ts) with type-safe theme contracts and static CSS extraction.",
+      "requires": []
+    },
+    {
+      "id": "panda",
+      "name": "Panda CSS",
+      "category": "css",
+      "summary": "Build-time, type-safe CSS-in-JS with semanticTokens, cva/sva recipes, and static CSS extraction.",
+      "requires": []
+    },
+    {
+      "id": "stylex",
+      "name": "StyleX",
+      "category": "css",
+      "summary": "Meta's compile-time atomic CSS-in-JS system with deterministic specificity and defineVars token contracts.",
+      "requires": []
+    },
+    {
+      "id": "unocss",
+      "name": "UnoCSS",
+      "category": "css",
+      "summary": "Instant on-demand atomic CSS engine supporting presetWind4 (Tailwind-v4-compatible) and custom theme tokens.",
       "requires": []
     },
     {
       "id": "shadcn",
       "name": "shadcn/ui",
       "category": "components",
-      "summary": "Copy-in components wired on Radix primitives and Tailwind: the component layer here is shadcn-style, and the two dashboard starters are built on it.",
+      "summary": "Copy-in components wired on Base UI or Radix primitives and Tailwind; use when requested or already installed.",
       "requires": ["tailwind", "react"]
+    },
+    {
+      "id": "mantine",
+      "name": "Mantine UI",
+      "category": "components",
+      "summary": "Complete React component suite (forms, modals, dates, notifications, data UI) built on CSS Modules with zero Tailwind dependency.",
+      "requires": ["react"]
+    },
+    {
+      "id": "daisyui",
+      "name": "daisyUI 5",
+      "category": "components",
+      "summary": "Semantic component classes (.btn, .card, .modal, .tabs) for Tailwind CSS v4 with custom OKLCH @plugin themes.",
+      "requires": ["tailwind"]
+    },
+    {
+      "id": "webawesome",
+      "name": "Web Awesome (Shoelace)",
+      "category": "components",
+      "summary": "Framework-agnostic accessible Web Components (<wa-button>, <wa-dialog>, <wa-tabs>) usable in plain HTML, Astro, htmx, Rails, Django, Vue, or React.",
+      "requires": []
     },
     {
       "id": "radix-ui",
       "name": "Radix UI",
       "category": "primitives",
-      "summary": "Unstyled accessible primitives (dialog, dropdown, tabs, tooltip): the behavior layer underneath shadcn and most of the 109 AI components.",
+      "summary": "Unstyled accessible React primitives (dialog, dropdown, tabs, tooltip) for custom styling.",
       "requires": ["react"]
+    },
+    {
+      "id": "baseui",
+      "name": "Base UI",
+      "category": "primitives",
+      "summary": "Unstyled, accessible React component primitives (@base-ui/react) designed to be styled with plain CSS, CSS Modules, or Tailwind.",
+      "requires": ["react"]
+    },
+    {
+      "id": "ark",
+      "name": "Ark UI",
+      "category": "primitives",
+      "summary": "Headless UI primitives built on Zag.js state machines across React, Vue, Svelte, and Solid.",
+      "requires": []
+    },
+    {
+      "id": "react-aria",
+      "name": "React Aria Components",
+      "category": "primitives",
+      "summary": "Adobe's unstyled accessible React primitives (DatePicker, ComboBox, Table, Dialog, GridList) with full keyboard, pointer, and i18n support.",
+      "requires": ["react"]
+    },
+    {
+      "id": "reka-ui",
+      "name": "Reka UI",
+      "category": "primitives",
+      "summary": "Unstyled, accessible UI primitive library for Vue 3 (successor to Radix Vue).",
+      "requires": []
+    },
+    {
+      "id": "bits-ui",
+      "name": "Bits UI",
+      "category": "primitives",
+      "summary": "Headless, accessible UI component primitives built natively for Svelte 5 runes and snippets.",
+      "requires": []
     },
     {
       "id": "lucide",
       "name": "Lucide icons",
       "category": "icons",
-      "summary": "The default icon set for shadcn and for most of the 109 AI components here (components.json sets iconLibrary to lucide).",
+      "summary": "Crisp 24px open-source icons (ISC) baked in the gallery's offline /components/icons browser.",
       "requires": ["react"]
     },
     {
       "id": "heroicons",
       "name": "Heroicons",
       "category": "icons",
-      "summary": "Tailwind Labs' icon set, made by the Tailwind team and a natural fit in Tailwind projects (the icons craft reference recommends it for Tailwind work).",
+      "summary": "Tailwind Labs' icon set, made by the Tailwind team and a natural fit in Tailwind projects.",
+      "requires": ["react"]
+    },
+    {
+      "id": "phosphor",
+      "name": "Phosphor Icons",
+      "category": "icons",
+      "summary": "Flexible icon family with Regular, Bold, Fill, and Duotone weights across React, Vue, and plain web projects.",
+      "requires": []
+    },
+    {
+      "id": "tabler",
+      "name": "Tabler Icons",
+      "category": "icons",
+      "summary": "Crisp 24px pixel-perfect MIT icon pack with outline and filled variants for React, Vue, Svelte, and plain SVG.",
+      "requires": []
+    },
+    {
+      "id": "hugeicons",
+      "name": "Hugeicons",
+      "category": "icons",
+      "summary": "Modern 1.5px-stroke rounded icon set (@hugeicons/react + @hugeicons/core-free-icons) with clean editorial geometry.",
       "requires": ["react"]
     },
     {
       "id": "motion",
       "name": "Motion",
       "category": "animation",
-      "summary": "The animation library for React UIs (the package formerly published as framer-motion). The motion craft reference and several AI components assume it.",
+      "summary": "Animation library for React UIs (formerly framer-motion) with spring and layout transitions.",
       "requires": ["react"]
+    },
+    {
+      "id": "animejs",
+      "name": "Anime.js",
+      "category": "animation",
+      "summary": "Lightweight, framework-agnostic JavaScript animation engine for timelines, SVG paths, scroll choreography, and DOM/CSS transforms.",
+      "requires": []
+    },
+    {
+      "id": "style-dictionary",
+      "name": "Style Dictionary",
+      "category": "tokens",
+      "summary": "W3C DTCG design token compiler emitting CSS custom properties, Tailwind @theme blocks, JSON, iOS Swift, and Android XML from one source.",
+      "requires": []
+    },
+    {
+      "id": "terrazzo",
+      "name": "Terrazzo",
+      "category": "tokens",
+      "summary": "Modern W3C DTCG token compiler with built-in CSS, Sass, Tailwind, and JS outputs.",
+      "requires": []
     },
     {
       "id": "google-fonts",

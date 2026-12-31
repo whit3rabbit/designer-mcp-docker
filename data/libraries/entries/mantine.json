@@ -1,0 +1,29 @@
+{
+  "id": "mantine",
+  "name": "Mantine UI",
+  "category": "components",
+  "summary": "Complete React component suite (forms, modals, dates, notifications, data UI) built on CSS Modules with zero Tailwind dependency.",
+  "requires": ["react"],
+  "keywords": ["mantine", "@mantine/core", "@mantine/hooks", "css-modules", "no-tailwind", "components"],
+  "license": "MIT",
+  "install": {
+    "cli": [],
+    "npm": ["@mantine/core", "@mantine/hooks"],
+    "cdn": [],
+    "steps": [
+      "npm install @mantine/core @mantine/hooks.",
+      "Import \"@mantine/core/styles.css\" once at app root and wrap with <MantineProvider theme={theme}>.",
+      "Use design_kit_search / design_kit_code (kit: \"mantine\") for 123 ready-made TSX + CSS module blocks."
+    ]
+  },
+  "files": [
+    {
+      "path": "src/App.tsx",
+      "role": "MantineProvider root with custom primary color and CSS-module-friendly defaults",
+      "language": "tsx",
+      "content": "import \"@mantine/core/styles.css\";\nimport { createTheme, MantineProvider } from \"@mantine/core\";\n\nconst theme = createTheme({\n  primaryColor: \"teal\",\n  defaultRadius: \"md\",\n});\n\nexport function App({ children }: { children: React.ReactNode }) {\n  return <MantineProvider theme={theme}>{children}</MantineProvider>;\n}\n"
+    }
+  ],
+  "notes": "Strong non-Tailwind alternative to shadcn/ui when an application needs rich forms, dates, and overlays immediately.",
+  "related": ["design_kit_search", "design_kit_code"]
+}

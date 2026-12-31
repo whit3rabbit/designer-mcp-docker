@@ -2,7 +2,7 @@
 
 Layout chrome that carries no information. Each pattern below is a default that appears
 regardless of subject, so each is a tell. They are banned in the same spirit as
-[anti-ai-slop.md](anti-ai-slop.md)'s nine tells: default is no, and a brief has to earn
+[anti-ai-slop.md](anti-ai-slop.md)'s ten tells: default is no, and a brief has to earn
 the exception.
 
 ## Contents

@@ -48,6 +48,7 @@ Use this skill when building or upgrading the component layer of a dashboard. Co
 
 ## 4. KPI Cards & Widget Cards
 
+- Add a `<KpiCard>` only when a decision depends on its number and the user checks it often enough to pin it. A metric that explains a chart belongs in that chart's header, and a metric nobody acts on belongs nowhere. An icon well that repeats the label as a picture is chrome, so add one only when the icon carries a meaning the label lacks.
 - Build `<KpiCard>` accepting `{ label, value, format?, currency?, delta, deltaLabel, icon, tone, variant?, sparkline?, onClick?, loading? }` with `Intl.NumberFormat`, `tabular-nums`, `line` (gradient) / `bar` (peak-highlighted) / `radial` sparklines, and skeleton state.
 - Build `<WidgetCard>` with `@container` body, `skeletonVariant` (`chart | table | list`), header (title, subtitle, `tabs`, `periodOptions`, `onRefresh`, `collapsible`, kebab menu, **Fullscreen** & **Pin** actions), body (built-in `loading` skeleton & `empty` state), and optional footer.
 
@@ -70,3 +71,4 @@ Use this skill when building or upgrading the component layer of a dashboard. Co
 Before completing UI work:
 1. Verify zero raw hex colors or unauthorized fonts in new components (run `node <designer-dashboards-root>/scripts/verify-dashboard.mjs <project>`).
 2. Confirm every icon-only button has an `aria-label`, every chart has a data-table fallback, and dark mode + RTL (`dir="rtl"`) render cleanly.
+3. Confirm every `KpiCard`, chart, and badge answers a user question, and that loading, empty, and error states keep the same box size.

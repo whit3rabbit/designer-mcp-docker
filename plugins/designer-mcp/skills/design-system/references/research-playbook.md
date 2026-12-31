@@ -162,6 +162,7 @@ Product patterns:
 
 Recommendation:
 - [what to design and why]
+- Stack & styling: [existing repo stack, or artifact-matched choice — see styling-and-stack.md]
 ```
 
 ## Decision Ledger
@@ -196,6 +197,8 @@ Before final delivery, confirm:
   content role justify them?
 - Does the opening screen's form match the page's job — live content instead of a
   marketing banner for tools, feeds, docs, and dashboards?
+- Does the runtime and styling layer match the artifact (rather than defaulting
+  unexamined to React + Tailwind + shadcn)?
 - Does the implementation avoid decorative chrome — eyebrows, decorative chips,
   button walls, decorative numbering, fake telemetry, nested cards? See
   [decorative-clutter.md](decorative-clutter.md).

@@ -25,7 +25,7 @@ Ground every visual decision in real product evidence before implementation—ne
 1. **Research before designing.** Ground open-ended work in real styles (`design_search` / `design_get`). If MCP is unavailable, use the craft references below.
 2. **One dominant direction.** When references conflict, commit to one primary direction and preserve its sharp traits—never average references into a safe middle.
 3. **Preserve token roles & media.** Use colors, fonts, radii, and shadows only for their stated roles. Preserve photography/illustration roles; never fake complex imagery with weak CSS boxes.
-4. **Lock before building.** A brief is not a build target: lock a user source, existing system, selected mockup, or explicit reference-locked direction first. A **reference lock** is a short block stated before any code: the primary reference, the traits to preserve, what is borrowed from other references, and the role rules for color, type, and media. [example-workflow.md](references/example-workflow.md) shows one filled in, and the Decision Ledger in [research-playbook.md](references/research-playbook.md) traces each choice to its source.
+4. **Lock before building.** A brief is not a build target: lock a user source, existing system, selected mockup, or explicit reference-locked direction first. A **reference lock** is a short block stated before any code: the primary reference, the traits to preserve, what is borrowed from other references, the role rules for color, type, and media, and the **stack and styling layer** (matching an existing repo's stack, or an artifact-matched greenfield choice rather than defaulting unexamined to React + Tailwind + shadcn; see [styling-and-stack.md](references/styling-and-stack.md)). [example-workflow.md](references/example-workflow.md) shows one filled in, and the Decision Ledger in [research-playbook.md](references/research-playbook.md) traces each choice to its source.
 5. **Single design authority.** Do not use generic external design skills as a parallel authority. The bundled [frontend-design](frontend-design/SKILL.md) sub-skill is the build pass, and component-library docs and code come from the [designer-mcp](../designer-mcp/SKILL.md) skill.
 6. **Verify after building.** Compare the rendered output against the locked target before handoff and fix concrete defects.
 
@@ -48,7 +48,7 @@ Sibling skills ship together in the plugin. If a linked sibling is missing (this
 
 ## Craft & Workflow References (Load On Demand)
 
-- **Workflows:** [design-md-workflow.md](references/design-md-workflow.md) · [research-playbook.md](references/research-playbook.md) · [visual-workflow.md](references/visual-workflow.md) · [example-workflow.md](references/example-workflow.md)
+- **Workflows:** [design-md-workflow.md](references/design-md-workflow.md) · [research-playbook.md](references/research-playbook.md) · [styling-and-stack.md](references/styling-and-stack.md) · [visual-workflow.md](references/visual-workflow.md) · [example-workflow.md](references/example-workflow.md)
 - **Craft:** [anti-ai-slop.md](references/anti-ai-slop.md) · [decorative-clutter.md](references/decorative-clutter.md) · [hero-and-opening-screen.md](references/hero-and-opening-screen.md) · [typography.md](references/typography.md) · [color.md](references/color.md) · [craft-details.md](references/craft-details.md) · [motion.md](references/motion.md) · [copywriting.md](references/copywriting.md) · [icons.md](references/icons.md)
 
 ## Provenance
