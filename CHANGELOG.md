@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+- **designer-apple: web build track.** The skill can now build a web screen that looks like iOS or macOS, not only audit one: `references/web-build.md`, a stylesheet and example page in `assets/`, and `references/web-tokens.md`, which says which values are Apple's and which are suggestions. Any other look still belongs to design-system.
+- **designer-apple: touch on a Mac.** A code-audit table for hover-only controls, custom mouse handling, and small targets, plus two curated rules. `onHover`, `NSTrackingArea`, and mouse overrides now return the pointing-device and gesture rules.
+- **designer-apple: `contrast.py`.** Measures one color pair or a whole stylesheet in light and dark.
+- **designer-apple: system color values.** `color.md` and four other pages had image placeholders where Apple publishes RGB values and glyph descriptions. They now have the text.
+- **designer-apple fixes:** 33 rules cited a heading that wasn't on the page. An unknown `--slug` now fails and suggests close names instead of returning nothing. `NSView` and similar base types no longer return game rules. `build_graph.py` warns when it drops LLM rules, and `--keep-verified` keeps the ones whose quote is still on the page.
+- **Credit:** the skill now carries the MIT notice of `dickwu/apple-design-skill`, which its scripts and prose descend from. v2.7.0 left it out.
+- **Selftest:** new checks cover designer-apple's citations, web files, contrast, and slug errors. `npm test` now needs `python3`.
+
 ## v2.7.0 (2026-12-14)
 
 - Image: `ghcr.io/whit3rabbit/designer-mcp:v2.7.0`

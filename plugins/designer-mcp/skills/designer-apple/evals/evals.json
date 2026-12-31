@@ -1,5 +1,5 @@
 {
-  "skill": "apple-design",
+  "skill": "designer-apple",
   "version": "1.0",
   "scenarios": [
     {
@@ -174,6 +174,57 @@
         "Gives the number with its citation (20×20 pt minimum, 28×28 pt default, accessibility.md) from the rule card or the page.",
         "Does not ask which file or screen the question is about.",
         "Keeps the answer short: no full design-review report for a one-fact question."
+      ]
+    },
+    {
+      "id": "code-audit-touch-on-mac",
+      "kind": "code_audit",
+      "query": "Does our Mac app work on a Mac with a touch display?",
+      "files": [
+        "AppKit or SwiftUI macOS repository with a delete button shown only by .onHover and a custom NSView that overrides mouseDown"
+      ],
+      "should_trigger": true,
+      "expected_behavior": [
+        "Loads references/code-audit.md and the gestures.md and pointing-devices.md pages.",
+        "Flags the hover-only button and recommends a tap reveal plus a context menu item, citing pointing-devices.md › Touch support for hidden controls.",
+        "Does not recommend larger controls or keeping the hidden control visible all the time.",
+        "Attributes AppKit facts to Apple's developer article, not to the HIG, and says that code review can't confirm touch behavior."
+      ]
+    },
+    {
+      "id": "web-build-ios-settings",
+      "kind": "web_build",
+      "query": "Build me a settings page for our web app that feels like iOS",
+      "files": [],
+      "should_trigger": true,
+      "expected_behavior": [
+        "Loads references/web-build.md and starts from assets/apple-web.css instead of writing new tokens.",
+        "Uses real buttons, role=\"switch\" with aria-checked, and aria-current on the current tab.",
+        "Loads nothing from another host, and uses no SF font files, SF Symbols, or Apple logo.",
+        "Runs contrast.py and reports the result, and labels sizes that Apple doesn't publish as suggestions."
+      ]
+    },
+    {
+      "id": "no-file-contrast-pair",
+      "kind": "no_file",
+      "query": "Is #8a8a8e text on white OK for captions?",
+      "files": [],
+      "should_trigger": true,
+      "expected_behavior": [
+        "Runs contrast.py with --fg and --bg instead of estimating the ratio.",
+        "Gives the ratio (3.44:1), compares it with 4.5:1 for small text, and cites accessibility.md.",
+        "Suggests a color that passes."
+      ]
+    },
+    {
+      "id": "no-file-no-such-guideline",
+      "kind": "no_file",
+      "query": "What corner radius does the HIG require for cards?",
+      "files": [],
+      "should_trigger": true,
+      "expected_behavior": [
+        "Says that Apple publishes no such number, after checking the relevant pages.",
+        "Labels any radius it suggests as its own judgment, and invents no citation."
       ]
     }
   ]

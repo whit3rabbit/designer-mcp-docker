@@ -1,7 +1,10 @@
 # Maintaining designer-apple
 
 Operating manual for agents editing this skill. It moved here from the standalone
-`whit3rabbit/apple-design-skill` repo; paths below are relative to this skill directory.
+`whit3rabbit/apple-design-skill` repo, a fork of
+[dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill) (MIT, credited in
+`LICENSE.txt`; keep that file when anything here is copied out). Paths below are relative to this
+skill directory.
 
 ## Contents
 
@@ -15,7 +18,7 @@ Operating manual for agents editing this skill. It moved here from the standalon
 
 ## What this skill is
 
-designer-apple: a design-review skill (`SKILL.md`) backed by 123 pages of Apple's Human
+designer-apple: a design-review skill (`SKILL.md`), with a build track for Apple-style web screens, backed by 123 pages of Apple's Human
 Interface Guidelines pulled from developer.apple.com into `references/hig/`, one curated guide,
 a generated lookup table, a compiled HIG knowledge graph and quote-verified rule registry in
 `rules/`, and the scripts that regenerate and query all of it.
@@ -58,11 +61,16 @@ a generated lookup table, a compiled HIG knowledge graph and quote-verified rule
 | --- | --- | --- |
 | `SKILL.md` | The skill: stance, principles, lenses, report format, improvement mode | Yes |
 | `MAINTAINING.md` | This file | Yes |
+| `LICENSE.txt` | Upstream's MIT notice, and what it doesn't cover | Only to add a notice |
 | `references/hig-lookup.md` | Generated table of every page with Apple's summary and change date, plus an omitted-pages list | No, re-run the script |
 | `references/hig/*.md` | 123 generated pages in Apple's wording | No, re-run the script |
 | `references/hig/liquid-glass.md` | Curated Liquid Glass guide; the script never touches it | Yes |
 | `references/cross-platform.md` | Apple's vocabulary and conventions for Flutter, React Native, Tauri, and Electron | Yes |
-| `references/code-audit.md` | Code patterns to search for (Apple Pay, Liquid Glass, iPhone Duo), with citations and replacements | Yes |
+| `references/code-audit.md` | Code patterns to search for (Apple Pay, Liquid Glass, iPhone Duo, touch on a Mac), with citations and replacements | Yes |
+| `references/web-build.md` | Steps, components, checks, and limits for building an Apple-style web screen | Yes |
+| `references/web-tokens.md` | Where each value in `assets/apple-web.css` comes from. `contrast.py --tokens` checks it | Yes, with the stylesheet |
+| `assets/apple-web.css` | Starting stylesheet, and the only place component sizes live | Yes, with `web-tokens.md` and the example |
+| `assets/apple-web-example.html` | Self-contained example page. Embeds the stylesheet verbatim | Yes, with the stylesheet |
 | `references/design-md-audit.md` | Audit rubric, compatibility profiles, and workflow for Google `DESIGN.md`, Open Design, Claude Design, and Designer-MCP capture packages | Yes |
 | `references/heritage.md` | Classic principles from Apple's archived 1980 to 2014 guidelines, summarized in our own words, mapped to today's | Yes |
 | `evals/evals.json` | Evaluation scenarios covering review modes, trigger paraphrases, and scope limits | Yes |
@@ -77,6 +85,7 @@ a generated lookup table, a compiled HIG knowledge graph and quote-verified rule
 | `scripts/hig_lint.py` | Dedicated Tier-1 Swift & `Info.plist` linter with `.hig-baseline.json` ratcheting, `--diff`/`--staged`, `--engine auto\|ast\|regex`, Xcode warnings, CI `--fail-on`, and `--export-swiftlint` | Yes |
 | `scripts/hig_swift_ast.py` | Optional `tree-sitter-swift` AST backend for `hig_lint.py` (gracefully falls back to zero-dep stdlib regex/brace engine when uninstalled) | Yes |
 | `scripts/hig_runtime_audit.py` | Tier-3 Xcode `performAccessibilityAudit()` bridge: parses `.xcresult` bundles (`xcrun xcresulttool`) or `xcodebuild` logs into compact HIG-cited diagnostics, plus `--print-xctest` template | Yes |
+| `scripts/contrast.py` | Contrast ratio for one pair or a stylesheet, reusing the color math in `design_md_audit.py` | Yes |
 | `scripts/design_md_audit.py` | Deterministic design-system auditor (Google `DESIGN.md`, `design.extensions.yaml`, Open Design `manifest.json`/`tokens.css`, Claude Design `design-system.json`/`tokens.json`, capture packages): computes WCAG 2.2 contrast ratios, cross-file drift, `{token}` aliases, & Apple HIG token floors | Yes |
 
 ## Refreshing the references
@@ -95,8 +104,9 @@ What the script does:
 - Keeps every page that applies to iOS, iPadOS, or macOS, omits Apple-only hardware and services
   listed in `OMITTED_PAGES`, and records every omission with a reason in `hig-lookup.md`.
 - Renders Apple's JSON to Markdown faithfully: headings, paragraphs, lists, tables, notes, and
-  tabbed content as sub-headings. Images and videos are dropped except for check-mark glyphs in
-  comparison tables.
+  tabbed content as sub-headings. Images and videos are dropped, except in tables: check marks
+  stay as glyphs, and other images keep Apple's text description. Color swatches become their
+  RGB values this way.
 - Relabels platform headings by device class (`Phone (iOS)`, `Tablet (iPadOS)`,
   `Mobile (iOS, iPadOS)`, `Desktop (macOS)`, and combinations), drops sections that apply only
   to tvOS, visionOS, or watchOS (sentences that mention them stay), and rewrites cross-references
@@ -119,7 +129,8 @@ no platform metadata: if its `Platforms covered` line doesn't name a platform, a
 All Python scripts use Python 3 stdlib only (no third-party dependencies):
 
 ```bash
-python3 scripts/build_graph.py                                     # rebuild graph.json + preserve valid LLM rules
+python3 scripts/build_graph.py                                     # rebuild graph.json + keep LLM rules of unchanged pages
+python3 scripts/build_graph.py --keep-verified                     # also keep LLM rules of changed pages if their quote is still there
 python3 scripts/build_graph.py --obsidian .cache/obsidian-vault    # also export an Obsidian graph view (untracked)
 python3 scripts/extract_rules.py --provider dry-run                # check SHA-256 cache & token estimate
 python3 scripts/extract_rules.py --provider openrouter --concurrency 8   # re-compile only changed pages (Claude Haiku 4.5)
@@ -133,12 +144,22 @@ Per-page LLM outputs cache in `.cache/rule-extract/<slug>.json` keyed by source 
 pages modified by `pull-hig.mjs` re-invoke the LLM. Every rule quote is verified verbatim against
 its source file in `references/hig/`; unverified rules are dropped automatically.
 
+When a page changes, a plain `build_graph.py` drops all of its LLM rules and warns how many. Use
+`--keep-verified` when the wording around the rules didn't change, such as after a renderer fix.
+When Apple rewrote the guidance, run `extract_rules.py` instead, because a kept rule can miss new
+advice. `extract_rules.py --slugs` merges from `.cache/rule-extract/` only, so without that cache it
+loses the rules of every page you didn't name.
+
+A rule whose heading isn't on its page is moved to the section that holds its quote, or to the page
+title when the quote is in the introduction.
+
 ## Checks before finishing any change
 
 ```bash
 node --check scripts/pull-hig.mjs
 node scripts/pull-hig.mjs --cache .cache && git status --short   # second run must change nothing
-python3 -m py_compile scripts/hig_swift_catalog.py scripts/build_graph.py scripts/extract_rules.py scripts/qc_rules.py scripts/hig_context.py scripts/hig_lint.py scripts/hig_swift_ast.py scripts/hig_runtime_audit.py scripts/design_md_audit.py
+python3 -m py_compile scripts/hig_swift_catalog.py scripts/build_graph.py scripts/extract_rules.py scripts/qc_rules.py scripts/hig_context.py scripts/hig_lint.py scripts/hig_swift_ast.py scripts/hig_runtime_audit.py scripts/design_md_audit.py scripts/contrast.py
+python3 scripts/contrast.py --css assets/apple-web.css --tokens references/web-tokens.md   # every pair passes, table matches
 python3 -c "import json; r = json.load(open('rules/hig-rules.json'))['rules']; assert len(r) == len({x['id'] for x in r})"
 grep -rl 'doc://' references/hig                                  # must print nothing
 (cd ../../../.. && npx skills add . --list)                       # from the repo root: must find designer-apple
@@ -148,6 +169,10 @@ grep -o '`[a-z0-9-]*\.md`' SKILL.md | tr -d '`' | sort -u | while read -r f; do 
 
 The last two keep `SKILL.md` and `references/hig/` in step in both directions: every page is
 in the skill's "Every page, by Apple's section" table, and every page the skill names exists.
+
+`npm test` (section 11) repeats those two and also checks that every `file.md › Heading` citation in
+the hand-written files and in `rules/hig-rules.json` exists, that `color.md` has real values, that
+the web files agree with each other, and that an unknown `--slug` fails.
 
 ## Conventions
 

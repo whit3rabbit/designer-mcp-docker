@@ -384,12 +384,24 @@ function imageLabel(identifier) {
   return stem ? `*image: ${stem}*` : '';
 }
 
+/** A swatch's description, such as "R-0,G-136,B-255", with the hex value a contrast check needs. */
+function swatchText(alt) {
+  const match = alt.match(/^R-(\d{1,3}),\s*G-(\d{1,3}),\s*B-(\d{1,3})$/);
+  const channels = match?.slice(1).map(Number);
+  if (!channels || channels.some((value) => value > 255)) return null;
+  const hex = channels.map((value) => value.toString(16).padStart(2, '0')).join('');
+  return `\`#${hex}\` (${alt})`;
+}
+
 function renderImage(node, ctx) {
   if (!ctx.inTable) return '';
   const glyph = IMAGE_GLYPHS.find((entry) => entry.pattern.test(node.identifier ?? ''));
   if (glyph) return glyph.glyph;
-  const alt = (node.metadata?.abstract ?? []).map((part) => part.text ?? '').join('').trim();
-  return alt ? `*${alt}*` : imageLabel(node.identifier ?? '');
+  // A caption wins. Without one, Apple's alt text carries the content: swatch RGB values, button names.
+  const caption = (node.metadata?.abstract ?? []).map((part) => part.text ?? '').join('').trim();
+  const alt = caption || (ctx.refs[node.identifier]?.alt ?? '').trim();
+  if (!alt) return imageLabel(node.identifier ?? '');
+  return swatchText(alt) ?? `*${alt}*`;
 }
 
 function renderInlineNode(node, ctx) {

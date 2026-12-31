@@ -41,6 +41,7 @@ from hig_swift_catalog import (
     HIG_DIR,
     SWIFT_API_TO_SLUGS,
     parse_hig_markdown,
+    resolve_heading,
     verify_quote_in_source,
 )
 
@@ -98,6 +99,7 @@ def build_graph_and_rules(
     hig_dir: Path,
     existing_rules_path: Path | None = None,
     preserve_llm: bool = True,
+    keep_verified: bool = False,
 ) -> tuple[dict[str, Any], dict[str, Any]]:
     md_files = sorted(hig_dir.glob("*.md"))
     if not md_files:
@@ -145,6 +147,9 @@ def build_graph_and_rules(
     generic_doc_noise = {
         "SwiftUI", "UIKit", "AppKit", "Foundation", "View", "Text", "HStack", "VStack", "ZStack",
         "Color", "Image", "Button", "Label", "List", "Menu", "Form", "Table", "Window",
+        # Base classes every app subclasses. A single rule that names one would route every
+        # custom view to that rule's page (NSView once meant "games").
+        "NSView", "UIView", "NSViewController", "UIViewController", "NSEvent", "UIEvent",
     }
     symbol_re = re.compile(r"^[A-Z][A-Za-z0-9_.]*(?:\([^)]*\))?$|^[a-z][A-Za-z0-9_]*\([^)]*\)$")
     for slug, page in parsed_pages.items():
@@ -165,16 +170,34 @@ def build_graph_and_rules(
     # Load existing LLM-extracted rules if requested (done before finalizing api_index
     # so LLM-extracted SwiftUI/UIKit/AppKit APIs can also enrich graph routing!)
     preserved_llm_by_slug: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    dropped_llm: dict[str, int] = defaultdict(int)
     if preserve_llm and existing_rules_path and existing_rules_path.exists():
-        try:
-            old = json.loads(existing_rules_path.read_text(encoding="utf-8"))
-            for r in old.get("rules", []):
-                if r.get("origin") == "llm":
-                    r_slug = r.get("slug", "")
-                    if r_slug in parsed_pages and r.get("source_sha256") == parsed_pages[r_slug]["sha256"]:
-                        preserved_llm_by_slug[r_slug].append(r)
-        except Exception:
-            pass
+        old = json.loads(existing_rules_path.read_text(encoding="utf-8"))
+        for r in old.get("rules", []):
+            if r.get("origin") != "llm":
+                continue
+            r_slug = r.get("slug", "")
+            if r_slug not in parsed_pages:
+                dropped_llm[r_slug] += 1
+                continue
+            sha = parsed_pages[r_slug]["sha256"]
+            unchanged = r.get("source_sha256") == sha
+            if unchanged or (keep_verified and verify_quote_in_source(r["quote"], raw_texts[r_slug])):
+                heading = resolve_heading(r["heading"], r["quote"], raw_texts[r_slug])
+                preserved_llm_by_slug[r_slug].append(
+                    {**r, "heading": heading, "citation": f"{r_slug}.md › {heading}", "source_sha256": sha}
+                )
+            else:
+                dropped_llm[r_slug] += 1
+    if dropped_llm:
+        # Silent before: a rebuild after a cosmetic page change lost every compiled rule on the page.
+        detail = ", ".join(f"{s} ({n})" for s, n in sorted(dropped_llm.items()))
+        print(
+            f"Warning: dropped {sum(dropped_llm.values())} LLM-compiled rules on changed pages: {detail}. "
+            "Restore rules/ and re-run with --keep-verified to keep those whose quotes still match, "
+            "or recompile the pages with extract_rules.py.",
+            file=sys.stderr,
+        )
 
     # Fold clean LLM-extracted SwiftUI/UIKit/AppKit APIs into api_index
     llm_sym_re = re.compile(r"^\.?[A-Za-z_][A-Za-z0-9_.]*$")
@@ -241,10 +264,11 @@ def build_graph_and_rules(
             quote_failures.append(f"{rule['id']}: quote not verified in {slug}.md")
             continue
         entry = dict(rule)
+        entry["heading"] = resolve_heading(rule["heading"], rule["quote"], raw_texts[slug])
         entry["origin"] = "curated"
         entry["source_file"] = f"references/hig/{slug}.md"
         entry["source_sha256"] = parsed_pages[slug]["sha256"]
-        entry["citation"] = f"{slug}.md › {rule['heading']}"
+        entry["citation"] = f"{slug}.md › {entry['heading']}"
         rules.append(entry)
 
     for slug, page in parsed_pages.items():
@@ -260,12 +284,13 @@ def build_graph_and_rules(
             if not verify_quote_in_source(quote, raw_texts[slug]):
                 quote_failures.append(f"{rule_id}: quote not verified in {slug}.md")
                 continue
+            heading = resolve_heading(br["heading"], quote, raw_texts[slug])
             rules.append(
                 {
                     "id": rule_id,
                     "slug": slug,
-                    "heading": br["heading"],
-                    "citation": f"{slug}.md › {br['heading']}",
+                    "heading": heading,
+                    "citation": f"{slug}.md › {heading}",
                     "tier": tier,
                     "severity": severity,
                     "platforms": br["platforms"],
@@ -414,6 +439,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--graph-out", type=Path, default=DEFAULT_GRAPH_PATH, help="Output path for graph.json.")
     parser.add_argument("--rules-out", type=Path, default=DEFAULT_RULES_PATH, help="Output path for hig-rules.json.")
     parser.add_argument("--no-preserve-llm", action="store_true", help="Do not preserve existing LLM-compiled rules.")
+    parser.add_argument(
+        "--keep-verified",
+        action="store_true",
+        help="On changed pages, keep LLM rules whose quotes still match the new text (for cosmetic page changes; new guidance still needs extract_rules.py).",
+    )
     parser.add_argument("--obsidian", type=Path, default=None, help="Optional directory to export an Obsidian vault.")
     args = parser.parse_args(argv)
 
@@ -421,6 +451,7 @@ def main(argv: list[str] | None = None) -> int:
         hig_dir=args.hig_dir,
         existing_rules_path=args.rules_out,
         preserve_llm=not args.no_preserve_llm,
+        keep_verified=args.keep_verified,
     )
 
     args.graph_out.parent.mkdir(parents=True, exist_ok=True)

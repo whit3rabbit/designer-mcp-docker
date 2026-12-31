@@ -1,6 +1,6 @@
 ---
 name: designer-apple
-description: "Audit UI against Apple HIG and design craft: iOS/macOS/cross-platform source, screenshots, websites, rendered documents, DESIGN.md packages, Xcode accessibility results. Use for HIG compliance, accessibility, dark mode, Liquid Glass, \"is this good UI\", or App Review design rejections; not for backend or non-UI code."
+description: "Audit UI against Apple HIG and design craft (iOS/macOS/cross-platform source, screenshots, websites, documents, DESIGN.md packages, Xcode accessibility results), or build a web screen that looks like iOS or macOS. Use for HIG compliance, accessibility, dark mode, Liquid Glass, \"is this good UI\", \"make it look like an Apple app\", or App Review design rejections; not for backend or non-UI code."
 ---
 
 # Designer Apple
@@ -23,6 +23,7 @@ artifact only when the verdict depends on a measurement you cannot infer, and sa
 | A `DESIGN.md` or design-system package | `design_md_audit.py <path-or-dir> --show-contrast --all` |
 | An `.xcresult` bundle or `xcodebuild` log | `hig_runtime_audit.py --xcresult <bundle>` |
 | A live website or URL | Capture it first with design-system's capture workflow (`DESIGN.md` + `DESIGN.evidence.json`), then `design_md_audit.py <dir> --profile capture --platform web --show-contrast`, plus the five lenses on its screenshots. |
+| A request to build a web screen with an Apple, iOS, or macOS look | Follow `references/web-build.md`, starting from `assets/apple-web.css`. |
 | A Word, PowerPoint, Excel, or PDF deliverable | Render pages to images with the matching designer-documents sub-skill, then review them as screenshots (lenses 1, 3, 5). |
 
 For the first row, take the platform, the components, and the user's goal from their words, state
@@ -31,11 +32,12 @@ answerable from `--query "tab bar sidebar top-level navigation" --platform ipado
 
 ## Sibling skills
 
-This skill audits; its plugin siblings build and fix. Hand off rather than re-implement.
+This skill audits, and builds only web screens that should look like Apple's platforms. Its plugin
+siblings build and fix everything else. Hand off rather than re-implement.
 
 | Need | Skill |
 | --- | --- |
-| Capture a site or document as a `DESIGN.md` package, or lock and build a new direction | [../design-system/SKILL.md](../design-system/SKILL.md) |
+| Capture a site or document as a `DESIGN.md` package, or lock and build any direction that isn't Apple's | [../design-system/SKILL.md](../design-system/SKILL.md) |
 | Fetch a catalog design system to audit (`design_get`, `design_file`, `design_markdown_check`) | [../designer-mcp/SKILL.md](../designer-mcp/SKILL.md) |
 | Fix Tailwind v4 classes or `@theme` tokens a review flagged | [../designer-tailwindcss/SKILL.md](../designer-tailwindcss/SKILL.md) |
 | Render or fix a Word, PowerPoint, Excel, or PDF deliverable | [../designer-documents/SKILL.md](../designer-documents/SKILL.md) |
@@ -55,8 +57,11 @@ tokens). Query the compiled 3-tier scripts first (~97% token savings vs. raw Mar
 | `scripts/hig_runtime_audit.py` | **Tier-3 Xcode runtime audit bridge.** Parses `performAccessibilityAudit()` `--xcresult <bundle>` or `xcodebuild` logs (`--stdin` / file) into compact HIG diagnostics; `--print-xctest` prints a drop-in test template. |
 | `scripts/design_md_audit.py` | **Deterministic design-system auditor** for Google Stitch `DESIGN.md` (`design.extensions.yaml`), Open Design (`manifest.json`/`tokens.css`/`design-tokens.json`), Claude Design (`design-system.json`/`tokens.json`/`README.md`), and capture packages (`theme.json`/`DESIGN.evidence.json`). Computes WCAG 2.2 contrast ratios, cross-file drift, alias resolution, & Apple HIG token floors. |
 | `references/hig/<page>.md` | 123 pulled Apple HIG pages + `liquid-glass.md`. Open **only** for exact spec tables, full prose nuance, or deep visual audits. Bare names (`buttons.md`) mean `references/hig/buttons.md`. |
-| `references/cross-platform.md` | Load for Flutter, React Native, Tauri, or Electron vocabulary translation. |
-| `references/code-audit.md` | Load for repo-wide code audits covering Apple Pay 4.9, Liquid Glass, and iPhone Duo. |
+| `scripts/contrast.py` | **Contrast ratios.** `--fg "#hex" --bg "#hex"` for one pair (`--over` when the background is translucent), or `--css <file>` for a stylesheet that uses the `assets/apple-web.css` token names. Exits 1 when a pair fails. |
+| `references/web-build.md` | Load to build an Apple-style web screen. `assets/apple-web.css` is the starting stylesheet, `assets/apple-web-example.html` a complete page. |
+| `references/web-tokens.md` | Which web token values are Apple's, which are computed, and which are suggestions. |
+| `references/cross-platform.md` | Load for Flutter, React Native, Tauri, or Electron vocabulary and token names. |
+| `references/code-audit.md` | Load for repo-wide code audits covering Apple Pay 4.9, Liquid Glass, iPhone Duo, and touch on a Mac. |
 | `references/design-md-audit.md` | Load when auditing, validating, authoring, or checking code drift against `DESIGN.md` specs or Open Design packages. |
 | `references/heritage.md` | Load for retro/classic Apple looks or historical rationale; never overrides `references/hig/`. |
 | `references/hig-lookup.md` | One-line summaries, change dates, and omitted-pages list when a page name is ambiguous. |
@@ -98,12 +103,14 @@ python3 "$SKILL_DIR/scripts/hig_context.py" --slug accessibility,layout,color --
 python3 "$SKILL_DIR/scripts/hig_context.py" --api NavigationSplitView,.toolbar --platform macos
 python3 "$SKILL_DIR/scripts/hig_runtime_audit.py" --xcresult <bundle> --max-findings 5                       # Tier-3 Xcode runtime audit
 python3 "$SKILL_DIR/scripts/design_md_audit.py" path/to/DESIGN.md --show-contrast --all                      # Audit DESIGN.md tokens, contrast & HIG
+python3 "$SKILL_DIR/scripts/contrast.py" --fg "#8a8a8e" --bg "#ffffff"                                       # One contrast ratio
 ```
 
 ### Every page, by Apple's section
 
-These file names, minus the extension, are the valid `--slug` values. An unknown slug returns zero rules
-and no error, so check a slug against this table before concluding that no guideline exists.
+These file names, minus the extension, are the valid `--slug` values. An unknown slug exits 2 and
+suggests close names. A query with no match says so, which does not prove that no guideline exists:
+try a slug from this table first.
 
 | Section | Files in `references/hig/` |
 | --- | --- |
@@ -158,7 +165,7 @@ the verdict.
 
 1. **Accessibility (Critical):** Dynamic Type scaling; type sizes (mobile 17 pt default / 11 pt min,
    desktop 13 pt / 10 pt, avoid thin/light small text); contrast (4.5:1 up to 17 pt; 3:1 at 18 pt+
-   or bold—compute from real hex values when available); controls (mobile 44×44 default / 28×28 min,
+   or bold; compute from real hex values with `contrast.py`); controls (mobile 44×44 default / 28×28 min,
    desktop 28×28 / 20×20) with adequate spacing; never color alone; VoiceOver labels on icon-only
    controls; keyboard-only desktop navigation; Reduced Motion, Reduced Transparency, and Increased
    Contrast answers.
@@ -169,7 +176,7 @@ the verdict.
      and non-Done exit; safe areas, one-handed reach, iPhone Duo system side-bar order.
    - *Desktop:* Every toolbar command in the menu bar; standard shortcuts; fluid windows, no
      critical info in bottom bar; <= 2-level hideable sidebar; fixed-toolbar Settings under app
-     menu; hover/pointer feedback.
+     menu; hover/pointer feedback, with nothing essential on hover alone.
    - *Both:* Light/Dark with no app appearance switch, semantic colors, Liquid Glass only on the
      floating functional layer (`liquid-glass.md`).
 3. **Visual design & craft (High/Medium):** One color = one meaning; restrained type scale;
@@ -216,8 +223,8 @@ the verdict.
 - **Swift quick check, lint & runtime audit:** Run `hig_lint.py` (Tier-1 static/AST), `hig_context.py`
   (Tier-2 JIT rules, `--diff`/`--staged`/`--query`/`--slug`/`--api`), and `hig_runtime_audit.py`
   (Tier-3 `.xcresult`/log). Use compact diagnostic format.
-- **Code audit:** Follow `references/code-audit.md` (Apple Pay, Liquid Glass, iPhone Duo) and cite
-  `path:line` beside each guideline.
+- **Code audit:** Follow `references/code-audit.md` (Apple Pay, Liquid Glass, iPhone Duo,
+  touch on a Mac) and cite `path:line` beside each guideline.
 - **`DESIGN.md` & design-system package audit:** Load `references/design-md-audit.md` and run
   `scripts/design_md_audit.py <path-or-dir> --show-contrast --all`. Auto-detects Google Stitch
   `DESIGN.md` (`design.extensions.yaml`), Open Design packages, Claude Design packages, and
@@ -233,6 +240,8 @@ the verdict.
   blur, frosted, or translucent bars.
 - **iPhone Duo:** `designing-for-iphone-duo.md` + `references/code-audit.md`. Check outer/inner/fold
   poses, size classes over fixed widths, system side bars, reserved regions, and custom Flutter/JS bars.
+- **Touch on a Mac:** `gestures.md`, `pointing-devices.md`, `references/code-audit.md`. Mac apps only:
+  hover-only controls, custom mouse handling, small custom targets. Touch is never the only way in.
 - **Dark mode:** `--slug dark-mode,color,materials`. Semantic colors, softened whites, no app toggle.
 - **App icon:** `--slug app-icons,icons`. Layered, centered, no UI replicas, dark/tinted variants.
 - **Navigation / Onboarding / Forms / AI / Widgets & Live Activities:** Query `--slug` for the
@@ -253,6 +262,13 @@ Review first, then deliver a concrete plan (edit files only if asked):
 4. **Concrete framework fixes:** Exact hex/contrast, type styles, system component replacements.
 5. **Sequence:** Accessibility → conventions → craft → polish.
 6. **Final pass:** Remove one accessory (or note it's lean) and verify responsive/focus/reduced-motion/XXXL floor.
+
+## Web build mode
+
+Only when someone asks for an Apple, iOS, or macOS look on the web. Follow `references/web-build.md`:
+load the rules for what is on the screen, start from `assets/apple-web.css`, run `contrast.py`, and
+look at the page in a browser. Label sizes and radii that Apple doesn't publish as suggestions. Any
+other look goes to [design-system](../design-system/SKILL.md).
 
 ## Working rules
 
