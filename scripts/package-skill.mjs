@@ -123,6 +123,7 @@ const required = [
   "skills/designer-documents/references/diagrams.md",
   "skills/designer-dashboards/SKILL.md",
   "skills/designer-dashboards/LICENSE.txt",
+  "skills/designer-apple/LICENSE.txt",
   "skills/designer-dashboards/rules/AGENTS.md",
   "skills/designer-dashboards/init/SKILL.md",
   "skills/designer-dashboards/design/SKILL.md",

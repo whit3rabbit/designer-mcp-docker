@@ -484,12 +484,16 @@ five concrete ways:
   helper, and offline v4 docs; only `data/<version>/organized/` ships), and
   `designer-apple` (Apple HIG and craft auditor: HIG pages in
   `references/hig/`, compiled `rules/`, Python 3 stdlib scanners; its
-  `MAINTAINING.md` holds the refresh pipeline and sync checks).
+  `MAINTAINING.md` holds the refresh pipeline and sync checks). It builds
+  only web screens meant to look like iOS or macOS, from
+  `assets/apple-web.css`. Every other build belongs to `design-system`.
 - designer-apple's `scripts/pull-hig.mjs` is a fetcher (network, run by a
   maintainer only) and `extract_rules.py` / `qc_rules.py` call LLM APIs only
   when a maintainer runs them. None run in the image. Its `.cache/` is
   ignored by git, Docker and both zips. `selftest.mjs` section 11 keeps its
-  `SKILL.md` page table and `references/hig/` in step in both directions.
+  `SKILL.md` page table and `references/hig/` in step in both directions,
+  resolves every `file.md › Heading` citation, and runs its Python scripts
+  (`python3` is needed for `npm test`).
 - Dependency manifests live at the plugin root
   (`plugins/designer-mcp/requirements.txt`, `package.json` there), not per
   skill. They cover the sub-skills' core Node and Python needs, and the

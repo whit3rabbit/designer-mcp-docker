@@ -179,7 +179,7 @@ skill zip, and the image.
 
 | Source | Licence | What is taken |
 |---|---|---|
-| `developer.apple.com/tutorials/data/design/human-interface-guidelines/<slug>.json`, the JSON behind the public HIG pages | Apple Inc., all rights reserved; no open licence | page text, rendered to Markdown and quoted verbatim with each page's source URL; images and videos are dropped |
+| `developer.apple.com/tutorials/data/design/human-interface-guidelines/<slug>.json`, the JSON behind the public HIG pages | Apple Inc., all rights reserved; no open licence | page text, rendered to Markdown and quoted verbatim with each page's source URL; images and videos are dropped, but an image inside a table keeps Apple's text description, which is where the system color values come from |
 
 The fetcher is the skill's own `scripts/pull-hig.mjs`, run by a maintainer
 only (6 requests in parallel by default). Apple's `robots.txt` does not
@@ -188,7 +188,9 @@ disallow `/tutorials/data/` or `/design/` for generic agents (checked
 pages. `references/heritage.md` summarizes Apple's archived guidelines in the
 skill's own words and reproduces none of them. The pages moved here from the
 standalone `whit3rabbit/apple-design-skill` repository, which published the
-same text.
+same text. That repository is a fork of `dickwu/apple-design-skill` (MIT), whose
+notice ships as the skill's `LICENSE.txt`. The notice covers the skill's own code
+and prose, not Apple's text.
 
 ## What is not requested
 

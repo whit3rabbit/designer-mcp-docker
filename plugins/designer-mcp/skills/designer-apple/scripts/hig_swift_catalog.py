@@ -223,13 +223,20 @@ SWIFT_API_TO_SLUGS: dict[str, list[str]] = {
     "SKStoreReviewController": ["ratings-and-reviews"],
     "requestReview": ["ratings-and-reviews"],
     "FoundationModels": ["generative-ai"],
+    # Pointer and mouse handling: a touch display has no hover, so these need a touch path on a Mac
+    ".onHover": ["pointing-devices", "gestures"],
+    ".onContinuousHover": ["pointing-devices", "gestures"],
+    "NSTrackingArea": ["pointing-devices", "gestures"],
+    "mouseEntered": ["pointing-devices", "gestures"],
+    "mouseDown": ["gestures", "pointing-devices"],
+    "mouseDragged": ["gestures", "pointing-devices"],
 }
 
 # ---------------------------------------------------------------------------
 # Cross-platform UI API -> HIG slug equivalency map
 # Derived from references/cross-platform.md, code-audit.md, and liquid-glass.md.
 # Routes Flutter (.dart), React Native (.tsx/.jsx), and Tauri/Electron/Web files
-# directly into the same 1,412 quote-verified HIG rules without duplicating docs.
+# directly into the same quote-verified HIG rules without duplicating docs.
 # ---------------------------------------------------------------------------
 
 CROSS_PLATFORM_API_TO_SLUGS: dict[str, dict[str, list[str]]] = {
@@ -781,6 +788,41 @@ CURATED_STATIC_RULES: list[dict[str, Any]] = [
         "pattern": None,
         "structural": "sheet_hidden_grabber",
     },
+    # Semantic, not static: most hover code is a harmless highlight, so a linter can't tell.
+    {
+        "id": "HIG-TOUCH-001",
+        "slug": "pointing-devices",
+        "heading": "Touch support for hidden controls",
+        "tier": "semantic",
+        "severity": "high",
+        "platforms": ["macos"],
+        "swiftui_apis": [".onHover", ".onContinuousHover"],
+        "uikit_apis": [],
+        "appkit_apis": ["NSTrackingArea", "mouseEntered"],
+        "rule": "On a Mac, give essential controls that appear only on hover a touch path: reveal on tap, and list them in a context menu.",
+        "anti_pattern": "An essential action rendered only while `.onHover` or an NSTrackingArea reports the pointer inside",
+        "fix_swiftui": "Also reveal the control on a tap in its area without changing the selection, and repeat it in `.contextMenu`. Leave tooltips alone.",
+        "fix_uikit": "",
+        "quote": "These controls need another way to appear when someone uses touch on a Mac that supports it.",
+        "pattern": None,
+    },
+    {
+        "id": "HIG-TOUCH-002",
+        "slug": "gestures",
+        "heading": "Desktop (macOS)",
+        "tier": "semantic",
+        "severity": "medium",
+        "platforms": ["macos"],
+        "swiftui_apis": [],
+        "uikit_apis": [],
+        "appkit_apis": ["mouseDown", "mouseDragged"],
+        "rule": "On a Mac, enlarge tap targets for touch, not the controls: keep layout and control sizes the same.",
+        "anti_pattern": "Custom grips, dividers, or handles hit-tested at their visible size, or a layout that grows when a touch display is present",
+        "fix_swiftui": "Extend the hit area with `.contentShape(.rect.inset(by: -8))` and keep the visual size. In AppKit, accept touches slightly outside the visible bounds.",
+        "fix_uikit": "",
+        "quote": "Make tap targets bigger, not the controls themselves.",
+        "pattern": None,
+    },
 ]
 
 
@@ -827,6 +869,30 @@ def verify_quote_in_source(quote: str, source_text: str) -> bool:
     if len(sentences) >= 2 and all(s in norm_src for s in sentences):
         return True
     return False
+
+
+def resolve_heading(heading: str, quote: str, source_text: str) -> str:
+    """Return `heading` if the page has it, else the heading of the section that holds `quote`.
+
+    Citations are shown to users as `file.md › Heading`, so the heading must exist. A quote from a
+    page's introduction resolves to the page title.
+    """
+    sections: list[tuple[str, list[str]]] = [("", [])]
+    in_fence = False
+    for line in source_text.splitlines():
+        if line.startswith("```"):
+            in_fence = not in_fence
+        hm = None if in_fence else re.match(r"^#{1,6}\s+(.+?)\s*$", line)
+        if hm:
+            sections.append((hm.group(1), []))
+        else:
+            sections[-1][1].append(line)
+    if any(name == heading for name, _ in sections):
+        return heading
+    for name, body in sections:
+        if name and verify_quote_in_source(quote, "\n".join(body)):
+            return name
+    raise ValueError(f"no heading {heading!r}, and no single section holds the quote {quote[:60]!r}")
 
 
 def estimate_tokens(text: str) -> int:

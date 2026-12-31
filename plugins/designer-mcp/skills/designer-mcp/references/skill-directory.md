@@ -17,7 +17,7 @@ script paths elsewhere in the plugin.
 | designer-documents | Document toolchains, one bundled sub-skill per format, with render-and-inspect QA loops | [../../designer-documents/SKILL.md](../../designer-documents/SKILL.md) |
 | designer-dashboards | Multi-framework dashboard builder & scaffolder (24 starters, 26 tech stacks, 20 UI/CSS framework kits, 21 presets, 16 verticals, `design_dashboards` MCP tools) | [../../designer-dashboards/SKILL.md](../../designer-dashboards/SKILL.md) |
 | designer-tailwindcss | Tailwind CSS v4 offline: class linter (v3 leftovers, a11y focus rings, token leakage, AI-slop patterns), idiomatic component recipes, `@theme` token audits, offline v4 docs | [../../designer-tailwindcss/SKILL.md](../../designer-tailwindcss/SKILL.md) |
-| designer-apple | Design auditor: Apple HIG (123 pages, compiled rules) plus a craft lens for iOS/macOS/cross-platform source, web, screenshots, rendered documents, `DESIGN.md` packages, and Xcode accessibility results; Python 3 stdlib scripts | [../../designer-apple/SKILL.md](../../designer-apple/SKILL.md) |
+| designer-apple | Design auditor, plus a build track for web screens with an Apple, iOS, or macOS look: Apple HIG (123 pages, compiled rules) plus a craft lens for iOS/macOS/cross-platform source, web, screenshots, rendered documents, `DESIGN.md` packages, and Xcode accessibility results; Python 3 stdlib scripts | [../../designer-apple/SKILL.md](../../designer-apple/SKILL.md) |
 | designer-mcp | This skill: which catalog tool to call for which ask (gallery picks, `designer:*` refs, themes, component libraries, presets), plus MCP setup and install snippets | [SKILL.md](../SKILL.md) |
 
 ## Bundled sub-skills
@@ -114,10 +114,7 @@ Rules:
 - Do not install without asking.
 - Do not bundle the sibling skills here, and do not duplicate their content.
   The directory is metadata only.
-- Do not invent skills outside this plugin. The one companion named here is
-  `apple-design` (`npx -y skills add whit3rabbit/apple-design-skill`), for
-  Apple HIG review of native iOS, iPadOS, and macOS UI, which this plugin's
-  web-first craft references do not cover. If nothing above covers the
+- Do not invent skills outside this plugin. If nothing above covers the
   task, say so plainly, fall back to the craft references in design-system
   or the user's own material, and only mention the skills CLI
   (`npx -y skills add <repo>` for any GitHub skill repo) if the user asks
@@ -139,6 +136,9 @@ Rules:
   "App Review rejected our design", or "tab bar or sidebar?" →
   designer-apple. For a live site, design-system captures the `DESIGN.md`
   package first and designer-apple audits it.
+- "Build a settings page that looks like iOS" or "make this web app feel
+  like a Mac app" → designer-apple's web build track. Any other look, a
+  captured site, or a catalog design → design-system.
 - "Install shadcn / tailwind / react" → this skill's `design_library`
   (see [library-setup.md](library-setup.md)).
 - "Build this in Mantine / daisyUI / Base UI" → this skill's kit table, which routes to

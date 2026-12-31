@@ -26,6 +26,7 @@ Zero external dependencies (Python 3 stdlib only).
 from __future__ import annotations
 
 import argparse
+import difflib
 import json
 import re
 import subprocess
@@ -565,6 +566,12 @@ def build_component_groups(
 # Formatting (compact LLM-native, markdown, json)
 # ---------------------------------------------------------------------------
 
+NO_MATCH_NOTE = (
+    "No rule matched. That is not proof Apple has no guideline: try other keywords, --slug <page>, "
+    "--tier all, or a wider --platform/--severity. If nothing fits, label the point as your judgment."
+)
+
+
 def format_rule_compact(rule: dict[str, Any], include_fixes: bool = True) -> str:
     sev = rule["severity"].upper()
     parts = [f"- [{rule['id']}][{sev}] {rule['rule']} ({rule['citation']})"]
@@ -624,6 +631,8 @@ def render_compact_output(payload: dict[str, Any], include_fixes: bool = True) -
         lines.append(f"RULES ({len(payload['rules'])} of {meta['candidate_rules']} matched, budget={meta['budget_tokens']} tok):")
         for r in payload["rules"]:
             lines.append(format_rule_compact(r, include_fixes=include_fixes))
+        if not payload["rules"]:
+            lines.append(NO_MATCH_NOTE)
 
     if payload["nodes"]:
         lines.append("")
@@ -658,6 +667,8 @@ def render_markdown_output(payload: dict[str, Any], include_fixes: bool = True) 
     else:
         lines.append(f"### Applicable HIG Rules ({len(payload['rules'])})")
         lines.append("")
+        if not payload["rules"]:
+            lines.append(NO_MATCH_NOTE)
         for r in payload["rules"]:
             lines.append(f"- **`{r['id']}` [{r['severity'].upper()} / {r['tier']}]** {r['rule']} (`{r['citation']}`)")
             if include_fixes:
@@ -736,6 +747,16 @@ def main(argv: list[str] | None = None) -> int:
         return 2
     indexed_apis = set(graph.get("api_index", {}).keys())
 
+    # An unknown slug used to return an empty card, which reads as "Apple has no guideline".
+    explicit_slugs = [s.strip().removesuffix(".md").lower() for s in args.slug.split(",") if s.strip()] if args.slug else []
+    unknown = [s for s in explicit_slugs if s not in graph["nodes"]]
+    if unknown:
+        for s in unknown:
+            close = difflib.get_close_matches(s, graph["nodes"], n=3, cutoff=0.6)
+            hint = f" Did you mean: {', '.join(close)}?" if close else " See the page table in SKILL.md."
+            print(f"Error: no HIG page '{s}'.{hint}", file=sys.stderr)
+        return 2
+
     changed_map: dict[Path, set[int]] = {}
     target_files: list[Path] = []
     if args.diff or args.staged:
@@ -794,7 +815,6 @@ def main(argv: list[str] | None = None) -> int:
                 all_apis.add(t)
                 api_locations.setdefault(t, [])
 
-    explicit_slugs = [s.strip() for s in args.slug.split(",") if s.strip()] if args.slug else []
     query_terms = tokenize_query(args.query) if args.query else []
 
     if args.platform and args.platform != "all":

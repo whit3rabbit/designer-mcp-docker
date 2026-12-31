@@ -43,6 +43,7 @@ from hig_swift_catalog import (
     HIG_DIR,
     estimate_tokens,
     parse_hig_markdown,
+    resolve_heading,
     verify_quote_in_source,
 )
 
@@ -205,7 +206,6 @@ def verify_and_normalize_llm_rules(
     slug = page["slug"]
     prefix = slug_prefix(slug)
     valid_headings = {h["text"].lower(): h["text"] for h in page["headings"]}
-    valid_headings["overview"] = "Overview"
 
     verified: list[dict[str, Any]] = []
     warnings: list[str] = []
@@ -227,7 +227,12 @@ def verify_and_normalize_llm_rules(
         if not heading:
             # Fuzzy fallback: match prefix/substring of an actual heading on the page
             matches = [v for k, v in valid_headings.items() if heading_raw.lower() in k or k in heading_raw.lower()]
-            heading = matches[0] if matches else "Overview"
+            heading = matches[0] if matches else ""
+        try:
+            heading = resolve_heading(heading, quote, raw_markdown)
+        except ValueError as exc:
+            warnings.append(f"{slug}.md rule #{idx}: dropped, {exc}")
+            continue
 
         tier = str(item.get("tier", "semantic")).lower()
         if tier not in VALID_TIERS:
