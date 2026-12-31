@@ -663,7 +663,7 @@ const SHELL_NAV_JS = `(function(){
     { name: 'Inspiration — App Screens', sub: '192 real mobile & web apps with 66,846 searchable screens', kind: 'page', route: '/catalogue', tags: 'inspiration apps screens mobile web flows onboarding checkout' },
     { name: 'Mobile Apps (127)', sub: '127 iOS & Android app flows and offline screen previews', kind: 'page', route: '/catalogue/mobile', tags: 'mobile ios android app screens flows' },
     { name: 'Web Apps (65)', sub: '65 desktop & web SaaS app flows and offline screen previews', kind: 'page', route: '/catalogue/web', tags: 'web saas desktop app screens flows' },
-    { name: 'Components Hub', sub: '2,035 components across 25 offline UI libraries', kind: 'page', route: '/components', tags: 'ui react html shadcn heroui mantine daisyui' },
+    { name: 'Components Hub', sub: '2,544 components across 30 offline UI libraries', kind: 'page', route: '/components', tags: 'ui react html shadcn heroui mantine daisyui' },
     { name: 'Compare Across Libraries', sub: '49 generic UI primitives side by side', kind: 'page', route: '/components/compare', tags: 'button dialog tabs accordion table compare' },
     { name: 'Icons Browser', sub: 'Lucide, Tabler, Phosphor, Hugeicons & Radix offline icons with SVG/JSX copy', kind: 'page', route: '/components/icons', tags: 'svg lucide tabler phosphor hugeicons radix icon' },
     { name: 'Charts & Data Viz', sub: 'Chart.js, ECharts, ApexCharts, D3 & Tabulator', kind: 'page', route: '/components/charts', tags: 'graph plot chart table data visualization' },

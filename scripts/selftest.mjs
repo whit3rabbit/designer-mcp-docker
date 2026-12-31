@@ -156,9 +156,9 @@ if (!existsSync(libsIndexPath)) {
   bad(`no libraries index at ${libsIndexPath} — run: npm run bake`);
 } else {
   const libs = JSON.parse(readFileSync(libsIndexPath, "utf8"));
-  libs.total >= 9 && (libs.libraries?.length || 0) === libs.total
+  libs.total >= 31 && (libs.libraries?.length || 0) === libs.total
     ? ok(`libraries index has ${libs.total} entries`)
-    : bad(`libraries index has ${libs.total} entries, expected 9+`);
+    : bad(`libraries index has ${libs.total} entries, expected 31+`);
   let libsOk = true;
   for (const entry of libs.libraries || []) {
     let record;

@@ -55,8 +55,8 @@ Render a `DESIGN.md` draft from `name` (required), `tokens?`, and `body?`.
 ## UI Kits & Components (4 tools)
 
 ### `design_kit_list`
-List all 24+ UI kits and component libraries, page items inside one `kit` (`offset`, `limit` default 40, max 500, `detail`), or pass `kit: "concepts"` for the 49 cross-library concepts (Button, Dialog, Tabs...) with the kits that implement each.
-- Kits: `heroui`, `mantine`, `daisyui`, `baseui`, `ui-sdk`, `gradientdeck`, `reui`, `hyperui`, `shadcn`, `slopstrap`, plus 16 `uikits` (`chakra`, `mui`, `antd`, `primereact`, `coss`, `magicui`, `motion`, `unocss`, `panda`, `vanilla-extract`, `stylex`, `openprops`, `ark`, `reactbits`, `aceternity`, `twentyfirst`). `kit: "uikits"` lists only those 16. `uikit:chakra` and `chakra` are both accepted.
+List all 30+ UI kits and component libraries, page items inside one `kit` (`offset`, `limit` default 40, max 500, `detail`), or pass `kit: "concepts"` for the 49 cross-library concepts (Button, Dialog, Tabs...) with the kits that implement each.
+- Kits: `heroui`, `mantine`, `daisyui`, `baseui`, `ui-sdk`, `gradientdeck`, `reui`, `hyperui`, `shadcn`, `slopstrap`, plus 21 `uikits` (`chakra`, `mui`, `antd`, `primereact`, `coss`, `magicui`, `motion`, `unocss`, `panda`, `vanilla-extract`, `stylex`, `openprops`, `ark`, `react-aria`, `webawesome`, `reka-ui`, `bits-ui`, `picocss`, `reactbits`, `aceternity`, `twentyfirst`). `kit: "uikits"` lists only those 21. `uikit:chakra` and `chakra` are both accepted.
 - A kit page has one shape for every kit: `total`, `offset`, `returned`, `nextOffset`, `categories` (`name`, `count`: the valid `section` values), and `items` (`slug`, `ref`, `name`, `category`, `previewable`, `concept`, `desc`). HeroUI and Base UI add `guides`, daisyUI adds `themes`, UI kits add `license`.
 
 ### `design_kit_search`
