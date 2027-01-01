@@ -1,7 +1,8 @@
 # Changelog
 
-## Unreleased
+## v2.8.0 (2026-12-31)
 
+- Image: `ghcr.io/whit3rabbit/designer-mcp:v2.8.0`
 - **Five new UI kits:** React Aria, Web Awesome, Reka UI (Vue), Bits UI (Svelte), and Pico CSS, which makes 21. Reka UI and Bits UI render their upstream demos live and offline (103 items). The Components Hub now lists 2,544 components across 30 libraries.
 - **22 new library manifests** on `/assets`, for 31 in total: Alpine.js, htmx, Open Props, Panda CSS, StyleX, UnoCSS, Mantine, daisyUI, Base UI, more icon sets, and two design-token compilers among them. The Tailwind entry now leads with Vite and shows how to lock the default palette.
 - **Skills: choose the stack on purpose.** design-system gains `references/styling-and-stack.md`, and the reference lock now names the stack and styling layer instead of defaulting to React, Tailwind, and shadcn.
